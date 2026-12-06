@@ -13,7 +13,7 @@ A precision aviation logistics flagship in deep cockpit slate, glacier white, ra
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [Business](../../types/business.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Technical](../../styles/technical.md) |
-| Effects | Scroll Animation, Custom Svg, Micro-interactions |
+| Effects | Scroll Animation, Micro-interactions, Custom Svg |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add autonomous-d
 The Alpine medical VTOL drone logistics case was built by GPT-6.2 Sol in Codex; the Archipelago island clinic drone network case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Autonomous Drone Delivery Website template use?
-Autonomous Drone Delivery Website is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Autonomous Drone Delivery Website is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, micro-interactions and custom svg. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Autonomous Drone Delivery Website template free to use?
 Autonomous Drone Delivery Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

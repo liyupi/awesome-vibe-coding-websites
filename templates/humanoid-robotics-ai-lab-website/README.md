@@ -12,8 +12,8 @@ A flagship aerospace-grade website for an embodied-AI and bipedal humanoid robot
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Landing Page](../../types/landing-page.md), [Company Site](../../types/company-site.md) |
-| Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md), [Technical](../../styles/technical.md) |
-| Effects | Scroll Animation, Custom Svg, Micro-interactions |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Technical](../../styles/technical.md) |
+| Effects | Scroll Animation, Micro-interactions, Custom Svg |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add humanoid-rob
 The Aethel Robotics — M-2 Articulated Lab case was built by MiniMax M4 in MiniMax Code; the Kinetra Labs — K-04 Stride Humanoid Lab case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Humanoid Robotics AI Lab Website template use?
-Humanoid Robotics AI Lab Website is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Humanoid Robotics AI Lab Website is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, micro-interactions and custom svg. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Humanoid Robotics AI Lab Website template free to use?
 Humanoid Robotics AI Lab Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

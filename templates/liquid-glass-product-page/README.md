@@ -18,7 +18,7 @@ To adapt it, change the brand, product name, what the product is, the starting p
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
-| Style | [Minimal](../../styles/minimal.md), [Glass](../../styles/glass.md), [Editorial](../../styles/editorial.md) |
+| Style | [Glass](../../styles/glass.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Cursor Effects, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |

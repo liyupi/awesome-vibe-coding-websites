@@ -12,7 +12,7 @@ A single-page landing for a meditation app, built entirely from gradients, soft 
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Landing Page](../../types/landing-page.md), [App Landing](../../types/app-landing.md) |
-| Style | [Minimal](../../styles/minimal.md), [Aurora](../../styles/aurora.md) |
+| Style | [Aurora](../../styles/aurora.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |

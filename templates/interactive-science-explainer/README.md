@@ -18,8 +18,8 @@ To adapt it, change the publication name, the device, the noise source, the read
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
-| Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
-| Effects | Drag & Physics, Scroll Animation, Micro-interactions |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
+| Effects | Scroll Animation, Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + vanilla TypeScript + Plain CSS |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -103,7 +103,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add interactive-
 The Noise-cancelling headphones case was built by MiniMax M4 in MiniMax Code; the Noise-cancelling headphones case was built by Kimi K3.1 Pro in Kimi Code; the Noise-cancelling headphones case was built by Claude Opus 5.5 in Claude Code; the Industrial hearing protection case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Interactive Science Explainer template use?
-Interactive Science Explainer is a single-page site built with Plain HTML, with drag & physics, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interactive Science Explainer is a single-page site built with Plain HTML, with scroll animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Interactive Science Explainer template free to use?
 Interactive Science Explainer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

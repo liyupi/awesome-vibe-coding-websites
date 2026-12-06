@@ -12,7 +12,7 @@ A warm, responsive mobile-first neighborhood secondhand goods marketplace PWA (v
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Mobile App](../../types/mobile-app.md), Marketplace |
-| Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md), [Clean](../../styles/clean.md) |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
 | Effects | Micro-interactions, Mobile Pwa |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |

@@ -12,7 +12,7 @@ Transform sound into luminous Three.js geometry right in the browser. Start the 
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [App Landing](../../types/app-landing.md), [Interactive Toy](../../types/toy.md) |
-| Style | [Minimal](../../styles/minimal.md), [Aurora](../../styles/aurora.md), [Dark](../../styles/dark.md) |
+| Style | [Aurora](../../styles/aurora.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Generative / Canvas, 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + three + lucide-react |
 | Pages | 1 |

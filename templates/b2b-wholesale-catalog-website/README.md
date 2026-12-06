@@ -12,7 +12,7 @@ A tactile B2B hospitality wholesale trade platform for a fictional artisanal sto
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Web App](../../types/web-app.md) |
-| Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md), [Earthy](../../styles/earthy.md) |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Earthy](../../styles/earthy.md) |
 | Effects | Micro-interactions, Tabs, Print Pdf |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |

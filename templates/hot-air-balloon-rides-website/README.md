@@ -12,7 +12,7 @@ Hot Air Balloon Rides Website is a dawn-soft landing page for a fictional ride c
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Minimal](../../styles/minimal.md), [Aurora](../../styles/aurora.md) |
+| Style | [Aurora](../../styles/aurora.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |

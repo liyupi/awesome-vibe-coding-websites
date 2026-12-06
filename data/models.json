@@ -58,8 +58,8 @@
     "slug": "claude-fable-5-2",
     "name": "Claude Fable 5.2",
     "vendor": "Anthropic",
-    "sites": 5,
-    "templates": 5,
+    "sites": 6,
+    "templates": 6,
     "tools": [
       "Claude Code",
       "Cursor"

@@ -11,7 +11,7 @@ Social Carousel Cover Image Studio is a fast, offline-ready visual asset creator
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | Visual Generator |
+| Site type | [Visual Generator](../../types/visual-asset.md) |
 | Style | [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |

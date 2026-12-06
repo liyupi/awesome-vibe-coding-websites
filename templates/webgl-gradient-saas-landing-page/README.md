@@ -18,7 +18,7 @@ To adapt it, change the brand, slug, product and audience. The builder rewrites 
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Glass](../../styles/glass.md), [Aurora](../../styles/aurora.md) |
+| Style | [Glass](../../styles/glass.md), [Aurora](../../styles/aurora.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Generative / Canvas, Cursor Effects |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + ogl + motion + lucide-react |
 | Pages | 1 |
