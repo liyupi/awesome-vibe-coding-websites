@@ -35,16 +35,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/smart-home-control-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/smart-home-control-app/ca93c67d-0aff-4829-8ddc-fd85de297421/shot_desktop.be62ee32bb.webp" width="100%" alt="Smart Home Control App website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/smart-home-control-app">Smart Home Control App</a></b> <sup>PRO</sup><br>
-<sub>Dark frosted connected-home PWA with live lighting sliders, circular thermostat dial, and scenes.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/smart-home-control-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/smart-home-control-app/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/flashcard-language-learning-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/flashcard-language-learning-app/e50ad1d4-89e7-4a35-8244-aa4cfbd5f746/shot_desktop.4ca19a9700.webp" width="100%" alt="Flashcard Language Learning App website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/flashcard-language-learning-app">Flashcard Language Learning App</a></b><br>
 <sub>Spaced-repetition flashcard PWA with 3D flip cards, pronunciation, quiz mode, and streak stats.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/flashcard-language-learning-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/flashcard-language-learning-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/smart-home-control-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/smart-home-control-app/ca93c67d-0aff-4829-8ddc-fd85de297421/shot_desktop.be62ee32bb.webp" width="100%" alt="Smart Home Control App website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/smart-home-control-app">Smart Home Control App</a></b> <sup>PRO</sup><br>
+<sub>Dark frosted connected-home PWA with live lighting sliders, circular thermostat dial, and scenes.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/smart-home-control-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/smart-home-control-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -91,44 +91,44 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/local-secondhand-marketplace-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/local-secondhand-marketplace-app/5cfdf2d6-77a2-42b6-952d-083f76dac051/shot_desktop.ab3fbcae4e.webp" width="100%" alt="Local Secondhand Marketplace App website template — live demo built by MiniMax M4 and Kimi K3.1 Pro"></a><br>
+<b><a href="../templates/local-secondhand-marketplace-app">Local Secondhand Marketplace App</a></b><br>
+<sub>Mobile-first neighborhood secondhand goods PWA with clean item photography, offer chat, listing flow, and saved favorites.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/local-secondhand-marketplace-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/local-secondhand-marketplace-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ai-voice-notes-meeting-summary-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/ai-voice-notes-meeting-summary-app/b7fcc4d6-fe80-479e-8382-77c2cb28904b/shot_desktop.bd45360753.webp" width="100%" alt="AI Voice Notes Meeting Summary App website template — live demo built by MiniMax M4 and GPT-6.2 Sol"></a><br>
 <b><a href="../templates/ai-voice-notes-meeting-summary-app">AI Voice Notes Meeting Summary App</a></b> <sup>PRO</sup><br>
 <sub>Mobile-first AI voice recorder &amp; meeting summary PWA with waveform canvas, speaker transcript, actions and Markdown export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <a href="https://vibefather.ai/templates/ai-voice-notes-meeting-summary-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/ai-voice-notes-meeting-summary-app/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/visual-discovery-community-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/visual-discovery-community-mobile-app/27d478c9-909b-4bf8-b1cd-a5acda4fad3d/shot_desktop.2b61cb9a77.webp" width="100%" alt="Visual Discovery Community Mobile App website template — live demo built by MiniMax M4 and Kimi K3.1 Pro"></a><br>
 <b><a href="../templates/visual-discovery-community-mobile-app">Visual Discovery Community Mobile App</a></b> <sup>PRO</sup><br>
 <sub>Responsive visual discovery PWA with masonry photo feed, detail sheets, boards and local post composer.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/visual-discovery-community-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/visual-discovery-community-mobile-app/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/cafe-boba-mobile-ordering-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/cafe-boba-mobile-ordering-app/4133ce5c-2ef2-40a2-a552-3a3a1dda1c8c/shot_desktop.3259d2be18.webp" width="100%" alt="Cafe Boba Mobile Ordering App website template — live demo built by GPT-6.2 Sol"></a><br>
 <b><a href="../templates/cafe-boba-mobile-ordering-app">Cafe Boba Mobile Ordering App</a></b> <sup>PRO</sup><br>
 <sub>Mobile-first specialty coffee &amp; boba pickup PWA with drink customizer, loyalty stamp card and live pickup queue ticket.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <a href="https://vibefather.ai/templates/cafe-boba-mobile-ordering-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/cafe-boba-mobile-ordering-app/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/audiobook-chapter-player-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/audiobook-chapter-player-mobile-app/5e04fd83-e364-4a95-a8fa-c91900401a6e/shot_desktop.c91ce67aac.webp" width="100%" alt="Audiobook Chapter Player Mobile App website template — live demo built by MiniMax M4"></a><br>
 <b><a href="../templates/audiobook-chapter-player-mobile-app">Audiobook Chapter Player Mobile App</a></b><br>
 <sub>Mobile-first audiobook library &amp; chapter player PWA with Web Audio previews, speed/sleep controls, clip bookmarks, and shelves.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <a href="https://vibefather.ai/templates/audiobook-chapter-player-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/audiobook-chapter-player-mobile-app/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/pet-care-vaccine-tracker-mobile-app/ffe9ba79-c55e-48bf-adbb-e6ee6280dd2d/shot_desktop.1c5f0dc562.webp" width="100%" alt="Pet Care Vaccine Tracker Mobile App website template — live demo built by MiniMax M4"></a><br>
 <b><a href="../templates/pet-care-vaccine-tracker-mobile-app">Pet Care Vaccine Tracker Mobile App</a></b><br>
 <sub>Mobile-first pet health &amp; vaccine tracker PWA with studio pet portraits, multi-pet switcher, reminders, weight chart, and vet card.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <a href="https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/pet-care-vaccine-tracker-mobile-app/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/local-secondhand-marketplace-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/local-secondhand-marketplace-app/5cfdf2d6-77a2-42b6-952d-083f76dac051/shot_desktop.ab3fbcae4e.webp" width="100%" alt="Local Secondhand Marketplace App website template — live demo built by MiniMax M4 and Kimi K3.1 Pro"></a><br>
-<b><a href="../templates/local-secondhand-marketplace-app">Local Secondhand Marketplace App</a></b><br>
-<sub>Mobile-first neighborhood secondhand goods PWA with clean item photography, offer chat, listing flow, and saved favorites.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/local-secondhand-marketplace-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/local-secondhand-marketplace-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

@@ -35,16 +35,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/personal-resume-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/personal-resume-website/a25cff32-5889-4ec4-942b-8e5af032e403/shot_desktop.7ddc6e122c.webp" width="100%" alt="Personal Resume Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/personal-resume-website">Personal Resume Website</a></b><br>
-<sub>One-page resume site with a professional portrait, timeline, leveled skills and a print stylesheet for a designed A4 PDF.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/personal-resume-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/personal-resume-website/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/retro-desktop-os-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/retro-desktop-os-portfolio/e411c82e-b135-4649-b865-c1384d5c5cdd/shot_desktop.2d16579ccf.webp" width="100%" alt="Retro Desktop OS Portfolio website template — live demo built by MiniMax M4, GLM-5.4, Gemini 4 Carbon, Kimi K3.1 Pro, Claude Opus 5.5 and GPT-6 Astra"></a><br>
 <b><a href="../templates/retro-desktop-os-portfolio">Retro Desktop OS Portfolio</a></b> <sup>PRO</sup><br>
 <sub>A fictional 90s-style desktop OS portfolio with draggable windows, a start menu and looping motion previews.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Carbon · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6 Astra · <a href="https://vibefather.ai/templates/retro-desktop-os-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/retro-desktop-os-portfolio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/personal-resume-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/personal-resume-website/a25cff32-5889-4ec4-942b-8e5af032e403/shot_desktop.7ddc6e122c.webp" width="100%" alt="Personal Resume Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/personal-resume-website">Personal Resume Website</a></b><br>
+<sub>One-page resume site with a professional portrait, timeline, leveled skills and a print stylesheet for a designed A4 PDF.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/personal-resume-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/personal-resume-website/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -77,20 +77,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/link-in-bio-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/link-in-bio-page/8eb17451-de07-4a0b-83d7-6b7f002ab32c/shot_desktop.15322b3d43.webp" width="100%" alt="Link in Bio Page website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/link-in-bio-page">Link in Bio Page</a></b><br>
-<sub>Mobile-first link-in-bio page with the creator's portrait, big tap targets, a video card, product minis and a local email capture.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/link-in-bio-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/link-in-bio-page/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/financial-advisor-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/financial-advisor-website/18f66f24-5cae-4904-a153-f2da8269bff1/shot_desktop.479be46f88.webp" width="100%" alt="Financial Advisor Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/financial-advisor-website">Financial Advisor Website</a></b> <sup>PRO</sup><br>
-<sub>Independent advisor site with a sample retirement calculator, plain-words fee table, credentials and intro-call booking.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/financial-advisor-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/financial-advisor-website/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/musician-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/musician-website/3c3a90a5-2668-4216-9d3f-b7da49aca092/shot_desktop.433f1876c5.webp" width="100%" alt="Musician Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
 <b><a href="../templates/musician-website">Musician Website</a></b><br>
 <sub>Musician site with a custom audio player, tour dates, merch, press kit and mailing list — dark, stage-lit, fully client-side.</sub><br>
@@ -101,6 +87,20 @@
 <b><a href="../templates/creator-media-kit-page">Creator Media Kit Page</a></b><br>
 <sub>An editorial media kit with animated audience stats, partnership cases, rates, and a sponsor inquiry flow.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/creator-media-kit-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/creator-media-kit-page/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/link-in-bio-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/link-in-bio-page/8eb17451-de07-4a0b-83d7-6b7f002ab32c/shot_desktop.15322b3d43.webp" width="100%" alt="Link in Bio Page website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/link-in-bio-page">Link in Bio Page</a></b><br>
+<sub>Mobile-first link-in-bio page with the creator's portrait, big tap targets, a video card, product minis and a local email capture.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/link-in-bio-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/link-in-bio-page/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/financial-advisor-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/financial-advisor-website/18f66f24-5cae-4904-a153-f2da8269bff1/shot_desktop.479be46f88.webp" width="100%" alt="Financial Advisor Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/financial-advisor-website">Financial Advisor Website</a></b> <sup>PRO</sup><br>
+<sub>Independent advisor site with a sample retirement calculator, plain-words fee table, credentials and intro-call booking.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/financial-advisor-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/financial-advisor-website/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

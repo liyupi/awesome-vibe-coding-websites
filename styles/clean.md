@@ -41,24 +41,24 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/ai-meal-calorie-scanner-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-meal-calorie-scanner-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/local-secondhand-marketplace-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/local-secondhand-marketplace-app/5cfdf2d6-77a2-42b6-952d-083f76dac051/shot_desktop.ab3fbcae4e.webp" width="100%" alt="Local Secondhand Marketplace App website template — live demo built by MiniMax M4 and Kimi K3.1 Pro"></a><br>
+<b><a href="../templates/local-secondhand-marketplace-app">Local Secondhand Marketplace App</a></b><br>
+<sub>Mobile-first neighborhood secondhand goods PWA with clean item photography, offer chat, listing flow, and saved favorites.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/local-secondhand-marketplace-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/local-secondhand-marketplace-app/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/student-grad-school-academic-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/student-grad-school-academic-cv/18a01447-b93a-410f-b597-c3cb4afd6379/shot_desktop.25ed7b163e.webp" width="100%" alt="Student Grad School Academic CV website template — live demo built by MiniMax M4"></a><br>
 <b><a href="../templates/student-grad-school-academic-cv">Student Grad School Academic CV</a></b><br>
 <sub>Dual-mode grad school CV &amp; 1-page industry resume with live mode toggle, copy-BibTeX papers, projects, and A4/Letter PDF.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <a href="https://vibefather.ai/templates/student-grad-school-academic-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/student-grad-school-academic-cv/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/pet-care-vaccine-tracker-mobile-app/ffe9ba79-c55e-48bf-adbb-e6ee6280dd2d/shot_desktop.1c5f0dc562.webp" width="100%" alt="Pet Care Vaccine Tracker Mobile App website template — live demo built by MiniMax M4"></a><br>
 <b><a href="../templates/pet-care-vaccine-tracker-mobile-app">Pet Care Vaccine Tracker Mobile App</a></b><br>
 <sub>Mobile-first pet health &amp; vaccine tracker PWA with studio pet portraits, multi-pet switcher, reminders, weight chart, and vet card.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <a href="https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/pet-care-vaccine-tracker-mobile-app/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/local-secondhand-marketplace-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/local-secondhand-marketplace-app/5cfdf2d6-77a2-42b6-952d-083f76dac051/shot_desktop.ab3fbcae4e.webp" width="100%" alt="Local Secondhand Marketplace App website template — live demo built by MiniMax M4 and Kimi K3.1 Pro"></a><br>
-<b><a href="../templates/local-secondhand-marketplace-app">Local Secondhand Marketplace App</a></b><br>
-<sub>Mobile-first neighborhood secondhand goods PWA with clean item photography, offer chat, listing flow, and saved favorites.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/local-secondhand-marketplace-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/local-secondhand-marketplace-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

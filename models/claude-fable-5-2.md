@@ -21,14 +21,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/interactive-mascot-world-landing-page?case=21db8525-4b34-43df-9df0-3d1694e46556&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/interactive-mascot-world-landing-page/21db8525-4b34-43df-9df0-3d1694e46556/shot_desktop.12d7afa93e.webp" width="100%" alt="Interactive Mascot World Landing Page built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/interactive-mascot-world-landing-page">Interactive Mascot World Landing Page</a></b><br>
-<sub>Notes app · Claude Code · <a href="https://vibefather.ai/templates/interactive-mascot-world-landing-page?case=21db8525-4b34-43df-9df0-3d1694e46556&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-portal-worlds-journey?case=358dc16a-c6f4-4ff9-9080-7d8ad849a2f1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-portal-worlds-journey/358dc16a-c6f4-4ff9-9080-7d8ad849a2f1/shot_desktop.6ce312a713.webp" width="100%" alt="3D Portal Worlds Journey built by Claude Fable 5.2 in Claude Code"></a><br>
 <b><a href="../templates/3d-portal-worlds-journey">3D Portal Worlds Journey</a></b><br>
 <sub>Ambient visuals studio · Claude Code · <a href="https://vibefather.ai/templates/3d-portal-worlds-journey?case=358dc16a-c6f4-4ff9-9080-7d8ad849a2f1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/interactive-mascot-world-landing-page?case=21db8525-4b34-43df-9df0-3d1694e46556&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/interactive-mascot-world-landing-page/21db8525-4b34-43df-9df0-3d1694e46556/shot_desktop.12d7afa93e.webp" width="100%" alt="Interactive Mascot World Landing Page built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/interactive-mascot-world-landing-page">Interactive Mascot World Landing Page</a></b><br>
+<sub>Notes app · Claude Code · <a href="https://vibefather.ai/templates/interactive-mascot-world-landing-page?case=21db8525-4b34-43df-9df0-3d1694e46556&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
