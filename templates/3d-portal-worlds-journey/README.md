@@ -17,9 +17,9 @@ To adapt it, change the brand, intro line, city and audience variables and the d
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
+| Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Aurora](../../styles/aurora.md), [Cinematic](../../styles/cinematic.md) |
-| Effects | Generative / Canvas, Page Transitions, 3D / WebGL |
+| Effects | Page Transitions, Generative / Canvas, 3D / WebGL |
 | Stack | Vite 5 + TypeScript + three.js + Vanilla CSS + three + lucide |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A sleep and focus app: set BRAND to your app name, swap the studio drawer for app features and link the contact address to your support inbox.
-- A motion design studio: keep the eight worlds, retitle each to a past project and rewrite the drawer offers and prices for your own commissions.
-- A hotel or venue group: set VENUES to your lobbies and halls, name the worlds after your spaces and point CONTACT_EMAIL at your bookings desk.
-- A musician or ambient artist: replace the drawer copy with release notes and tour rooms, and retitle the worlds after tracks on your album.
+- A sleep and focus app: set BRAND to your product, retitle the worlds as scenes and link the drawer offer to your app's trial signup.
+- A motion designer's portfolio: use your name as BRAND, cut worlds down to your strongest three and rewrite the drawer as project credits.
+- A hotel or venue: set VENUES to your spaces, retitle worlds after your rooms and point CONTACT_EMAIL at your bookings inbox.
+- A musician's release page: set TAGLINE to the album line, retitle worlds after tracks and put the listen link in the Studio drawer.
 
 ## FAQ
 
-### What is the 3D Portal Worlds Journey template and what does it show?
-The 3D Portal Worlds Journey template is a full-screen 3D homepage that plays by itself. The camera drifts through eight code-drawn worlds, about twenty seconds in each, then flies through a capsule-shaped gate into the next. The worlds include a citrus glasshouse, a rain-soaked rooftop garden, a coral reef in open sky, a salt-flat mirror and an aurora tundra crossed by glass whales. Everything is drawn with three.js and small shaders, with no model, texture, image or audio files.
+### Is there a free 3D website template I can build with AI?
+Yes. The 3D Portal Worlds Journey is a free template on VibeFather, a full-screen real-time 3D homepage built with three.js and small shaders. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also unlocks the full prompt and the demo source code.
 
-### How do I change the worlds, their names or the order in the 3D Portal Worlds Journey?
-Each world in the 3D Portal Worlds Journey is a self-contained module with its own palette, title and caption, so you can retitle, recolor, reorder or cut worlds without touching the engine. The brand, intro line, city and audience variables sit in the content file at the top, and the drawer copy follows them. The camera timing and gate crossings stay as described unless you rewrite the engine.
+### What do the eight worlds in the 3D Portal Worlds Journey look like?
+The 3D Portal Worlds Journey drifts through eight code-drawn scenes: a citrus glasshouse in morning fog, a rain-soaked rooftop garden at blue hour, a coral reef hanging in open sky, a salt-flat mirror under a ringed planet, a library whose pages flock like starlings, a concrete canyon with waterfalls of light, an aurora tundra crossed by glass whales, and an orchard of brass clockwork trees. Each has its own palette, light, fog and one signature motion.
+
+### How do I change the worlds, titles or colors in the 3D Portal Worlds Journey?
+Each world in the 3D Portal Worlds Journey is a self-contained module with its own palette, title and caption, so you can retitle, recolor, reorder or cut worlds without touching the engine. Brand, tagline, city, venues and contact email sit in the content file, and the Studio drawer copy follows those variables. The camera drift and gate transitions stay as written.
 
 ### Does the 3D Portal Worlds Journey have sound, and can visitors turn it off?
-The 3D Portal Worlds Journey gives each world its own generated ambient soundscape. Sound stays off until a visitor asks for it, and it cross-fades at the gates. Three round controls cover pause, drag-to-look and sound, so anyone can mute the journey or stop the camera. The audio is generated in code rather than loaded from files, and no start screen blocks the first world.
+The 3D Portal Worlds Journey generates an ambient soundscape for each world, and sound stays off until a visitor asks for it. The three round controls handle pause, drag-to-look and sound, and the soundscapes cross-fade at the gates. Visitors who prefer reduced motion get a still camera with slow cross-fades instead of the full drift.
 
-### Is there a free 3D website template I can build with an AI coding agent?
-Yes. The 3D Portal Worlds Journey template is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can run the prompt in Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI and get a working 3D homepage. Commercial or client use needs Pro, which also includes the source code of the demos.
-
-### What should I change first to make the 3D Portal Worlds Journey my own?
-Start with the variables at the top of the content file: set BRAND to your studio or product name, TAGLINE to one short intro line, CITY to your home city, VENUES to where your scenes are shown and CONTACT_EMAIL to your address. The wordmark, document title, intro block and Studio drawer copy follow those values. Then retitle or recolor individual worlds in their own modules.
+### Can I use the 3D Portal Worlds Journey as a personal page instead of a studio site?
+The 3D Portal Worlds Journey is framed as an ambient-visuals studio homepage, but the brief says it suits anyone who wants a showpiece rather than a brochure, including motion designers, musicians, sleep and focus apps and a developer's personal page. Set the brand, tagline, city and venues variables, then rewrite the drawer offers and client list to match.
 
 ### How do I build a 3D portal worlds journey with AI?
 Copy the prompt from this page or run npx vibefather add 3d-portal-worlds-journey, replace [BRAND], [TAGLINE], [VENUES] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -91,7 +91,7 @@ Copy the prompt from this page or run npx vibefather add 3d-portal-worlds-journe
 The Ambient visuals studio case was built by Claude Fable 5.2 in Claude Code; the Sleep scenes app case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Portal Worlds Journey template use?
-3D Portal Worlds Journey is a single-page site built with Three.js and Plain HTML, with generative / canvas, page transitions and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Portal Worlds Journey is a single-page site built with Three.js and Plain HTML, with page transitions, generative / canvas and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the 3D Portal Worlds Journey template for a client or a business?
 The 3D Portal Worlds Journey prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

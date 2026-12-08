@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A listening-bar architect: set BRAND and STUDIO_CITY to the venue, swap the hero photograph for your room, and keep the configurator to show how horn and tube choices suit each space.
-- A bespoke turntable and tonearm workshop: keep the smoked walnut palette, replace the horn architectures with your plinth and arm options, and rewrite the metallurgy monograph for your machining stages.
-- A high-end audio dealer: set SYSTEM_BASE to your entry system, relabel the timber veneer choices to your stocked finishes, and link the audition band to your appointment calendar.
-- A furniture-grade cabinetmaker moving into acoustics: keep the birch and veneer language, rewrite the burn-in protocol as your finishing schedule, and set STUDIO_EMAIL to your workshop inbox.
+- A listening-bar architect: set BRAND and STUDIO_CITY to the venue, keep the twilight hero, and point the audition band at a table-reservation enquiry.
+- A tube amplifier workshop: keep the three-plate monograph, swap the horn architectures for your amp models, and set SYSTEM_BASE to your entry integrated price.
+- A bespoke furniture acoustic studio: rename the timber veneer options to your finishes and rewrite the burn-in protocol as a delivery and setup schedule.
+- A hi-fi dealership: use the configurator as a room-matching tool for customers and route every saved Listening Dossier to your sales inbox.
 
 ## FAQ
 
-### What does the Listening Room Acoustics & Tube Pairing Configurator actually do?
-The configurator lets a visitor slide room area from 18 to 65 m², pick one of three horn architectures (Compact Coaxial 96dB, Reference Birch Tractrix 101dB, Twin-Bass Field-Coil 104dB), choose a tube topology (300B 8W SET, 2A3 3.5W Triode, KT88 28W Push-Pull) and select a timber veneer. It then redraws a live SVG frequency-response and dispersion curve from 28Hz to 22kHz, updates headroom SPL, sensitivity, lead weeks and a bespoke pair estimate, and saves the result to a Listening Dossier Drawer in localStorage.
+### What does the Horn Speaker & Tube Audio Atelier template include?
+The Horn Speaker & Tube Audio Atelier template is a one-page flagship for a bespoke horn loudspeaker and vacuum-tube amplifier workshop. It includes a twilight listening-room hero, a Listening Room Acoustics & Tube Pairing Configurator, a three-plate craft and metallurgy monograph, a stepped attenuator and listening salon section with a four-stage burn-in protocol, and a private audition band. It ships with six warm audiophile photographs.
 
-### How do I change the brand name, studio city and starting price on this horn speaker template?
-Every editable value sits in the content file the prompt asks you to keep: set BRAND to your atelier name, STUDIO_CITY to your workshop cities, HERO_HEADLINE to your own seven-to-ten-word line, SYSTEM_BASE to your starting system price and STUDIO_EMAIL to your listening room address. The default copy is written for Klang & Kissa in Kyoto & Aarhus, so rewrite the headlines, section paragraphs and image captions to match your values at the same length and tone.
+### How does the Listening Room Acoustics & Tube Pairing Configurator work?
+The Listening Room Acoustics & Tube Pairing Configurator lets a visitor slide room area from 18 to 65 m², choose Compact Coaxial 96dB, Reference Birch Tractrix 101dB or Twin-Bass Field-Coil 104dB horn architecture, pick a 300B 8W SET, 2A3 3.5W Triode or KT88 28W Push-Pull topology, and select Oiled Walnut, Smoked Oak or Baltic Birch veneer. A live SVG frequency-response and dispersion plot updates, and the result saves to a Listening Dossier Drawer in localStorage.
 
-### Can I use the Horn Speaker & Tube Audio Atelier template for a client's hi-fi workshop?
-Commercial and client work needs Pro, and this is a Pro template: the brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only. Build the site for a paying hi-fi or acoustic craft client under Pro.
+### Can I use the Horn Speaker & Tube Audio Atelier template for a client's hi-fi business?
+Commercial and client use of the Horn Speaker & Tube Audio Atelier template needs Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. Pro templates show the brief, stack and variables publicly, while the full prompt and the source code of the demos come with Pro membership.
 
-### What sections and photography come with the Horn Speaker & Tube Audio Atelier template?
-The template is a single landing page: a twilight listening room hero with a stacked Baltic-birch horn speaker, the interactive acoustics and tube pairing configurator with its Listening Dossier Drawer, a three-plate Craft & Metallurgy Monograph covering 300B triode filaments, point-to-point silver turret wiring and laminated birch horn throat craft, a stepped attenuator and listening salon section with a four-stage 120-hour burn-in protocol, and a private listening audition band. Six warm audiophile photographs ship in the images folder.
+### Which variables do I change first in the Horn Speaker & Tube Audio Atelier template?
+Start with BRAND, STUDIO_CITY, HERO_HEADLINE, SYSTEM_BASE and STUDIO_EMAIL. BRAND sets the atelier name, STUDIO_CITY names your workshop cities, HERO_HEADLINE carries the seven-to-ten-word craft line, SYSTEM_BASE anchors the starting system price, and STUDIO_EMAIL receives listening room enquiries. The horn architectures, tube topologies, timber finishes and calibration stages live in the same content file.
 
-### How do I turn the configurator's audition requests into real enquiries?
-The configurator already saves each visitor's room area, horn architecture, tube topology and veneer into a Listening Dossier Drawer in localStorage, and the page closes with a Private Listening Audition band. Point that band's action at your booking form or mail link and set STUDIO_EMAIL to the inbox you monitor, so a visitor who has built a dossier can send it to you. The template has no backend, so keep the handoff to email or a form service you already run.
+### How do I add a private audition booking form to the Horn Speaker & Tube Audio Atelier template?
+Point the Private Listening Audition Band at your own booking flow. Set STUDIO_EMAIL to the inbox that should receive audition requests, then replace the band's call to action with a short form asking for room area, horn architecture and tube topology so the enquiry arrives with the same choices the configurator collects. Keep the Listening Dossier Drawer so visitors can review their saved pairing before sending.
 
 ### How do I build a horn speaker & tube audio atelier with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add horn-speaker-tube-audio-atelier, replace [BRAND], [STUDIO_CITY], [HERO_HEADLINE] and [SYSTEM_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add horn-speaker
 The Sora Triode — Birch Horns case was built by MiniMax M4 in MiniMax Code; the Klang & Kissa — Horn Audio case was built by GLM-5.4 in ZCode; the Klang & Kissa — Horn Audio case was built by GPT-6.2 Sol in Codex; the Klang & Kissa — Horn Audio case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Horn Speaker & Tube Audio Atelier template use?
-Horn Speaker & Tube Audio Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Horn Speaker & Tube Audio Atelier is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Horn Speaker & Tube Audio Atelier template free to use?
 Horn Speaker & Tube Audio Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

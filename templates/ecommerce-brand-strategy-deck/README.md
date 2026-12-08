@@ -11,9 +11,9 @@ An executive 11-slide 16:9 brand growth & omnichannel strategy deck for a fictio
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Slide Deck](../../types/slides.md), Presentation |
+| Site type | [Slide Deck](../../types/slides.md), [E-commerce](../../types/ecommerce.md), Presentation |
 | Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Micro-interactions, Custom Svg, Print Pdf |
+| Effects | Custom Svg, Print Pdf, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A specialty tea hardware startup: set BRAND to your label, FLAGSHIP_SKU to your brewer, and swap the coffee photographs for your own product and packaging shots.
-- An ecommerce growth consultant: keep the Channel-Mix Simulator and unit economics slides, rewrite the personas and retail cities for your client's category and markets.
-- A consumer goods founder raising a round: set DECK_TITLE and TARGET_ARR to your numbers, then replace the retail map with your own target flagship cities.
-- A kitchenware brand entering wholesale: use the Balanced Omnichannel scenario as your base case and adjust the Specialty Retail Doors slider to your planned door count.
+- A specialty kitchenware brand: set BRAND and FLAGSHIP_SKU to your hero pan or knife, and swap the coffee photographs for your own product and packaging shots.
+- A retail strategy consultancy: keep the channel-mix simulator and retail map, but rewrite the personas and unit economics for your client's category and margin structure.
+- A consumer hardware startup raising a round: set TARGET_ARR to your own three-year target and use the LTV:CAC waterfall slide to frame the investment case.
+- An in-house ecommerce growth team: change DECK_TITLE to your annual omnichannel plan and use the three simulator presets to compare DTC-first against retail-heavy scenarios.
 
 ## FAQ
 
-### What is the Ecommerce Brand Strategy Deck template and what does it include?
-The Ecommerce Brand Strategy Deck is a free 11-slide 16:9 interactive presentation for a fictional direct-to-consumer specialty coffee hardware brand. It includes six studio photographs, a cover, market stats, a three-product hardware lineup, three buyer personas, a unit economics waterfall, packaging craft, a live Channel-Mix Revenue and LTV/CAC simulator, a retail expansion map, full keyboard, grid, notes and fullscreen controls, and a print PDF export.
+### What is included in the Ecommerce Brand Strategy Deck template?
+The Ecommerce Brand Strategy Deck template is an 11-slide 16:9 interactive presentation in deep espresso walnut, warm crema oat and roasted terracotta. It includes six specialty coffee hardware photographs, a market shift slide, a three-product hardware lineup, three buyer personas, an LTV:CAC waterfall chart, a packaging slide, an interactive channel-mix revenue simulator, a retail flagship map and a print PDF export. Four variables set the brand, deck title, flagship product and revenue target.
 
-### How does the Channel-Mix Revenue Simulator slide work?
-Slide 07 of the Ecommerce Brand Strategy Deck is an interactive financial board with four sliders: DTC Web Mix, Specialty Retail Doors, Bean Subscription Attach Rate and Average Hardware AOV. Moving them updates a 3-Year Revenue Stack Chart, Blended Gross Margin, EBITDA Margin and Payback Months in real time. Three one-click scenarios, DTC-First, Balanced Omnichannel and Retail Scale, reset the sliders to preset positions.
+### How does the interactive channel-mix revenue simulator on slide 07 work?
+Slide 07 of the Ecommerce Brand Strategy Deck is an Espresso Walnut financial board with four range sliders: DTC web mix, specialty retail doors, bean subscription attach rate and average hardware AOV. Moving them recalculates 3-Year Projected Revenue, blended gross margin, EBITDA margin and payback months, and animates an SVG revenue stack chart. Three one-click presets, DTC-First, Balanced Omnichannel and Retail Scale, reset the model to common strategies.
 
-### How do I change the brand name, product and revenue target in the deck?
-The Ecommerce Brand Strategy Deck uses four variables: BRAND, FLAGSHIP_SKU, DECK_TITLE and TARGET_ARR. Set BRAND to your company, FLAGSHIP_SKU to your hero product, DECK_TITLE to your presentation headline and TARGET_ARR to your three-year revenue ambition. The prompt asks you to rewrite every headline, paragraph, label and image reference to match those values, keeping the same length and tone.
+### Can I export the Ecommerce Brand Strategy Deck as a PDF for a board meeting?
+Yes. The Ecommerce Brand Strategy Deck template has a dedicated Print / PDF button in the bottom control dock that calls the browser print dialog. A print stylesheet hides all presentation chrome and renders each of the 11 slides as one crisp 16:9 landscape page. Use your browser's Save as PDF option to produce a file you can send ahead of a board or investor meeting.
 
-### Can I export the Ecommerce Brand Strategy Deck to PDF for a board meeting?
-Yes. The Ecommerce Brand Strategy Deck includes a Print / PDF button that calls the browser print dialog, backed by a dedicated print stylesheet. It hides all presentation controls and renders each of the 11 slides at crisp 16:9 landscape proportions, one slide per page, so the exported file reads like a clean boardroom handout.
+### How do I change the brand name and products in the Ecommerce Brand Strategy Deck?
+Set BRAND, DECK_TITLE, TARGET_ARR and FLAGSHIP_SKU in the content file, then rewrite every headline, label, caption and image reference that mentions the default coffee hardware brand, the Forma Precision Brewer, the $42M target or the omnichannel strategy title. The template asks for the same length and tone so the 16:9 layouts keep their spacing. Keep the six photographs consistent with your product category.
 
-### Which AI tools can build the Ecommerce Brand Strategy Deck?
-The Ecommerce Brand Strategy Deck demos were built by Kimi K3.1 Pro in Kimi Code and GPT-6.2 Sol in Codex. You can paste the published prompt into Claude Code, Cursor, GitHub Copilot, Windsurf or Gemini CLI as well. The template ships with a Vite, React, TypeScript and Tailwind CSS setup, so any agent that can scaffold a front-end project can run it.
+### What keyboard shortcuts and presentation controls does the Ecommerce Brand Strategy Deck include?
+The Ecommerce Brand Strategy Deck template supports arrow keys, Space, Home and End for navigation, plus touch swipe on mobile. G opens an 11-slide thumbnail overview grid, N toggles a floating speaker notes drawer with a live presentation timer, F toggles fullscreen and Escape closes overlays. A thin roasted terracotta progress bar and a mono slide counter sit in the bottom control dock, which is hidden when printing.
 
 ### How do I build an ecommerce brand strategy deck with AI?
 Copy the prompt from this page or run npx vibefather add ecommerce-brand-strategy-deck, replace [BRAND], [FLAGSHIP_SKU], [DECK_TITLE] and [TARGET_ARR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add ecommerce-brand-strateg
 The Nordic kitchenware omnichannel deck case was built by GPT-6.2 Sol in Codex; the Specialty coffee hardware brand deck case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Ecommerce Brand Strategy Deck template use?
-Ecommerce Brand Strategy Deck is a single-page site built with React, Tailwind CSS and Vite, with micro-interactions, custom svg and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Ecommerce Brand Strategy Deck is a single-page site built with Tailwind CSS, React and Vite, with custom svg, print pdf and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Ecommerce Brand Strategy Deck template for a client or a business?
 The Ecommerce Brand Strategy Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

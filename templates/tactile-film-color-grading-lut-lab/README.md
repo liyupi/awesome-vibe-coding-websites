@@ -1,0 +1,76 @@
+# Tactile Film Color Grading LUT Lab <sup>PRO</sup>
+
+> Darkroom cinema color-grading desk with live Canvas RGB scopes, 3-way color wheels, Before/After wipe, and .cube 3D LUT export.
+
+<a href="https://vibefather.ai/templates/tactile-film-color-grading-lut-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-film-color-grading-lut-lab/8d272402-30cb-4cdf-8503-b98bc4b70abf/webp.f63e4133bc.webp" width="100%" alt="Tactile Film Color Grading LUT Lab — Cinema 3D LUT Color Grading Console &amp; Scopes built by GPT-6.2 Sol and Gemini 4 Neon"></a>
+
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-film-color-grading-lut-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+
+A tactile broadcast-grade cinema color grading and analog film emulation workbench built entirely on client-side HTML5 Canvas. Dressed in Anodized Darkroom Charcoal, Brushed Tungsten Steel, Film Amber, and Calibrated Phosphor Green, it lets filmmakers and designers switch between 5 richly rendered procedural cinema test plates (Golden Hour Architecture, Neon Rain Street, Coastal Mist Horizon, Portrait Studio Key, Desert Twilight) or drag-and-drop any local JPEG/PNG/WebP photo, grade live with 3 interactive rotary Lift/Gamma/Gain color wheels, analog emulsion stock presets, Exposure/Contrast/Saturation/Halation/Film Grain/Vignette precision faders, real-time Canvas RGB Parade Waveform & Luminance Histogram scopes, a draggable Before/After split wipe handle, and authentic one-click .cube 3D LUT file + 2x graded PNG download.
+
+| | |
+|---|---|
+| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Site type | [Tool](../../types/tool.md), [Interactive](../../types/interactive.md) |
+| Style | [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
+| Effects | Export Png, Interactive Controls |
+| Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
+| Pages | 1 |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/tactile-film-color-grading-lut-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+
+## Live demos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-film-color-grading-lut-lab?case=8d272402-30cb-4cdf-8503-b98bc4b70abf&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/tactile-film-color-grading-lut-lab/8d272402-30cb-4cdf-8503-b98bc4b70abf/shot_desktop.66b5d51709.webp" width="100%" alt="Tactile Film Color Grading LUT Lab — Halide Lab — Analog Emulsion &amp; LUT Bench, built by GPT-6.2 Sol in Codex"></a><br>
+<b>Halide Lab — Analog Emulsion &amp; LUT Bench</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol in Codex · <a href="https://vibefather.ai/templates/tactile-film-color-grading-lut-lab?case=8d272402-30cb-4cdf-8503-b98bc4b70abf&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-film-color-grading-lut-lab?case=b47ac9a4-b628-4356-8956-2406e2a1130e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/tactile-film-color-grading-lut-lab/b47ac9a4-b628-4356-8956-2406e2a1130e/shot_desktop.63d2d06421.webp" width="100%" alt="Tactile Film Color Grading LUT Lab — ChromaDeck 35 — Cinema Grading Console, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>ChromaDeck 35 — Cinema Grading Console</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/tactile-film-color-grading-lut-lab?case=b47ac9a4-b628-4356-8956-2406e2a1130e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+</table>
+
+## Variables
+
+Replace these in the prompt with your own values; everything else stays as written.
+
+| Variable | What it is | In the demo |
+|---|---|---|
+| `[BRAND]` | Grading studio tool name | ChromaDeck 35 |
+| `[BRAND_SLUG]` | Lowercase export file prefix | chromadeck |
+| `[CONSOLE_MODEL]` | Hardware faceplate model label | CD-350 Broadcast DI Console |
+| `[DEFAULT_STOCK]` | Default active film emulsion | Amber Daylight 250D |
+| `[PIPELINE_BADGE]` | Color pipeline status badge | Rec.709 / D65 · 17pt .CUBE |
+
+## How to use it
+
+1. Get the full prompt on the [template page](https://vibefather.ai/templates/tactile-film-color-grading-lut-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-howto) (VibeFather Pro), or read the public part in [prompt.md](prompt.md).
+2. Replace the `[VARIABLES]` with your own brand, copy and details.
+3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
+
+## FAQ
+
+### How do I build a tactile film color grading LUT lab with AI?
+Copy the full prompt (Pro) from this page or run npx vibefather add tactile-film-color-grading-lut-lab, replace [BRAND], [BRAND_SLUG], [CONSOLE_MODEL] and [DEFAULT_STOCK] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
+
+### Which AI model built the Tactile Film Color Grading LUT Lab demo?
+The Halide Lab — Analog Emulsion & LUT Bench case was built by GPT-6.2 Sol in Codex; the ChromaDeck 35 — Cinema Grading Console case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
+
+### What tech stack and pages does the Tactile Film Color Grading LUT Lab template use?
+Tactile Film Color Grading LUT Lab is a single-page site built with Tailwind CSS, React, Vite and Canvas, with export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+
+### Is the Tactile Film Color Grading LUT Lab template free to use?
+Tactile Film Color Grading LUT Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+
+### Does the Tactile Film Color Grading LUT Lab template work on mobile?
+Yes. Every Tactile Film Color Grading LUT Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
+
+---
+
+[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Tactile Film Color Grading LUT Lab on VibeFather](https://vibefather.ai/templates/tactile-film-color-grading-lut-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

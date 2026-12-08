@@ -69,27 +69,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A dessert brand's campaign page: set BRAND to the label, rename the three FLAVORS to your products and match their hex colors to the packaging.
-- A creative coding portfolio: keep the toy as the landing page, rewrite HEADLINE and INTRO to introduce your work and set ACCENT to your personal color.
-- A museum or gallery kids' corner: use a friendly BRAND and INTRO, pick three bright FLAVORS and keep the stiffness slider as the main discovery.
-- A conference or event microsite: set BRAND to the event, use HEADLINE for the theme line and color the three FLAVORS after the event palette.
+- A dessert brand running a playful campaign: set BRAND to the bakery name, rename the three FLAVORS to your actual jellies and match ACCENT to your packaging color.
+- A creative coding portfolio: keep the toy as the landing interaction, set HEADLINE to your name and point the intro at your other experiments.
+- A candy or confectionery concept store: swap FLAVORS for your product line, use the flavor label near the plate as a tasting note and link the footer to your shop.
+- A classroom demo for interaction design students: keep the stiffness slider and status readout visible and set INTRO to a short instruction on grabbing and releasing.
 
 ## FAQ
 
 ### What can visitors actually do with the Jelly Squish Physics Toy?
-Visitors can poke, grab, stretch, squash and drop a glossy fluted jelly sitting on a ceramic plate. The surface deforms under the pointer and ripples back with springy physics, a stiffness slider changes how loose or firm it feels, three flavor chips recolor it, and a Drop it button lets it fall and rebound. Sound starts only after a deliberate action and can be muted.
+Visitors to the Jelly Squish Physics Toy can poke, grab and stretch a translucent fluted jelly sitting on a ceramic plate. A quick tap applies a short inward impulse, dragging pulls the surface into a local indentation, and the Drop it button lets the jelly fall and rebound. Three flavor chips change its color and a stiffness slider moves the feel from loose wobble to a firmer bounce.
+
+### How do I change the jelly flavors and brand name in this template?
+The Jelly Squish Physics Toy template keeps all edition content in the BRAND, HEADLINE, INTRO, FLAVORS and ACCENT variables. Set FLAVORS to exactly three names with matching hex colors, change ACCENT to a dark readable shade for buttons and the slider thumb, then rewrite the headline and intro to match. The shape, lighting, control hierarchy and deformation behavior stay the same.
+
+### Does the Jelly Squish Physics Toy need sound files or a backend?
+The Jelly Squish Physics Toy needs no sound files and no backend. The squelches are synthesized in the browser with Web Audio, sound starts only after a deliberate action such as pressing Sound on, and visitors can mute it at any time. All visuals are drawn in code with Three.js, fonts are bundled locally, and the build produces static files with no account, checkout or server to configure.
 
 ### Is the Jelly Squish Physics Toy template free to use?
-The Jelly Squish Physics Toy prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the demo source code need Pro. The page shows the brief, stack and variables publicly, and Pro members see the full prompt.
+The Jelly Squish Physics Toy template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, while commercial and client use needs Pro. Pro members also get the full prompt and the source code of the demos, and the brief, stack and variables are public on the template page.
 
-### How do I change the jelly's flavors and colors in the template?
-Set the FLAVORS variable to exactly three flavor names with matching jelly color hex values, and the three flavor chips and jelly color follow. BRAND, HEADLINE, INTRO and ACCENT control the studio name, invitation, introduction and interface accent. All edition-specific copy and colors live in one content file, so you can swap them without touching the scene.
-
-### Can I add the jelly toy to a campaign or portfolio page?
-The Jelly Squish Physics Toy builds into static files with no account, checkout or server to configure, so you can host the single page anywhere static files are served. It suits creative coding portfolios, playful campaign extras and dessert concepts. To fit a larger site, set BRAND, HEADLINE and INTRO to the host project and link back from its own navigation.
-
-### Does the jelly toy need sound or external media files?
-No recordings or images are needed. The squelches are synthesized in the browser with Web Audio, sound begins only after a deliberate action and a header control mutes it, and every visual including the jelly, plate, lighting and favicon is drawn in code with Three.js. Fonts are bundled locally, so there are no external media requests.
+### How do I make the jelly firmer or looser, and what happens with reduced motion?
+A stiffness slider in the control tray maps to the solver's restoration and damping, so its endpoints feel clearly different: loose wobble at one end, a firmer bounce at the other. If a visitor has reduced-motion enabled, the Jelly Squish Physics Toy disables decorative transitions and reduces drop height, impulse amplitude and rebound duration while keeping deliberate direct manipulation working.
 
 ### How do I build a jelly squish physics toy with AI?
 Copy the prompt from this page or run npx vibefather add jelly-squish-physics-toy, replace [BRAND], [HEADLINE], [INTRO] and [FLAVORS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

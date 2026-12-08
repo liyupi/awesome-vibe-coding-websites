@@ -12,7 +12,7 @@ Company All-Hands Presentation Deck is an energetic 11-slide 16:9 widescreen web
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
+| Style | [Editorial](../../styles/editorial.md), [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A seed-stage startup running its first monthly all-hands: set BRAND and HOST_NAME, then replace the KPI cards with your burn, runway and signup numbers so the deck speaks to investors and new hires.
-- A remote design studio's quarterly sync: keep the shipped spotlights and quote wall, swap the milestones timeline for client launches, and rewrite the mantra slide as your studio principles.
-- An open-source maintainer team: point the shoutout grid at contributors and release anniversaries, and use the Q&A board to collect roadmap questions from the community during a live stream.
-- A sales or customer success org: repurpose the team priorities slide for pipeline goals and the spotlight cards for closed deals, keeping the KPI sparklines for quota and churn trends.
+- A remote design studio: set BRAND and DECK_THEME to your quarterly sync, swap the KPI sparklines for project health, and replace shipped spotlights with client launches.
+- A developer tools startup: keep the engineering latency slide, point the milestones timeline at your release train, and rewrite the quote wall for developer feedback.
+- A marketing team lead: change TEAM_SIZE to your squad, replace open roles with campaign priorities, and use the shoutout grid for new hires and anniversaries.
+- A founder running investor updates: set HOST_NAME to yourself, swap the Q&A board for an ask-and-answer slide, and edit the closing mantra to your company line.
 
 ## FAQ
 
-### How do I run the Q&A upvote board during a live all-hands?
-The Company All-Hands Presentation Deck includes a working Q&A upvote board on slide 10, where attendees click to upvote questions or type a new question directly into the slide. Because the deck is a static browser build with no backend, the board holds questions and votes in the session on the presenting machine, so one host screen collects the room's input while you present.
+### What slides and sections come in the Company All-Hands Presentation Deck template?
+The Company All-Hands Presentation Deck template ships with 11 slides: a cover with a midnight navy telemetry card, an agenda, four KPI cards with inline SVG sparklines and team filters, three What We Shipped spotlights with an impact toggle, an engineering latency bar slide, a customer quote wall, a new teammates and work-anniversary shoutout grid, a 90-day milestones timeline, team priorities and open roles, an interactive Q&A upvote board, and a closing mantra slide with a next-sync call to action.
 
-### What do I need to change first to make this all-hands deck my own company's?
-Start with the five variables in the content file: BRAND sets your company name, HOST_NAME puts the presenter on the cover, DECK_THEME is the session headline, TEAM_SIZE fills the cover badge, and MANTRA closes the deck. Then rewrite the KPI figures, shipped spotlights, customer quotes, shoutouts and milestones so every slide matches your real numbers and people.
+### How do the presenter controls and live Q&A board work in the all-hands deck?
+The Company All-Hands Presentation Deck template runs natively in the browser with arrow keys, Spacebar, Home and End for navigation, touch swipe, a G-key thumbnail overview grid, an N-key speaker notes drawer with a live talk timer, an F-key fullscreen toggle, and print CSS that paginates one slide per landscape page. The Q&A slide lets attendees click a question to upvote it or type a new mock question directly inside the slide.
 
-### Can I present this deck fullscreen and print it as a PDF handout?
-The Company All-Hands Presentation Deck has an F-key fullscreen mode for projecting the 16:9 slides, plus keyboard arrows, Spacebar, Home and End, touch swipe and a G-key thumbnail grid to jump between slides. The print stylesheet lays each slide out in landscape on its own page, so you can export a clean PDF version for people who missed the town hall.
+### Which variables do I change first to make the all-hands deck mine?
+Start with the five variables in the content file: BRAND for your company name, HOST_NAME for the presenter on the cover, DECK_THEME for the session headline, TEAM_SIZE for the cover badge, and MANTRA for the closing line. The Company All-Hands Presentation Deck prompt asks you to rewrite every headline, paragraph and label for your values, keeping the same length, tone and structure.
 
-### Are presenter notes and a talk timer included in the deck?
-Yes. Pressing N opens a presenter notes drawer in the Company All-Hands Presentation Deck, and that drawer carries a live session timer so you can pace the all-hands as you speak. Notes live alongside each slide rather than on the projected view, which keeps the audience-facing slide clean while the host sees reminders and elapsed time on the presenting screen.
+### Can I print or export the all-hands deck to PDF for people who missed the town hall?
+The Company All-Hands Presentation Deck template includes print CSS that lays out the slides in landscape with one slide per page, so you can send the deck to a PDF from the browser and share it with anyone who missed the live session. The print stylesheet is part of the published prompt, so the deck stays readable as a document as well as on a projector.
 
-### How do the KPI cards and sparklines work in the metrics slide?
-Slide 03 of the Company All-Hands Presentation Deck shows four KPI cards, each paired with an inline SVG trend sparkline and team filters you can click. The default figures are sample data for a fictional company, so replace the ARR, uptime, retention and NPS numbers and their sparkline paths with your own so leadership is presenting real metrics at the town hall.
+### Does the all-hands deck need a backend for the Q&A upvotes?
+No. The Company All-Hands Presentation Deck template builds to static files with no backend, server code or external APIs, so the Q&A upvote board runs in the browser as a live-style interaction. The questions and vote counts are mock content you edit in the content file, which keeps the deck easy to host anywhere static files are served.
 
 ### How do I build a company All-Hands presentation deck with AI?
 Copy the prompt from this page or run npx vibefather add company-all-hands-presentation-deck, replace [BRAND], [HOST_NAME], [DECK_THEME] and [TEAM_SIZE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add company-all-hands-prese
 The Remote design studio quarterly sync case was built by GLM-5.4 in ZCode; the Distributed SaaS monthly town hall case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Company All-Hands Presentation Deck template use?
-Company All-Hands Presentation Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Company All-Hands Presentation Deck is a single-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Company All-Hands Presentation Deck template for a client or a business?
 The Company All-Hands Presentation Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

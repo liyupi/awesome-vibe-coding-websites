@@ -2,7 +2,7 @@
 
 > A tidal water surface opens a tactile salt shop, harvest story and marsh visit.
 
-<a href="https://vibefather.ai/templates/sea-salt-brand-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/sea-salt-brand-website/2bd85f7b-3fff-407a-99ac-274953a33ea1/webp.ee1d5f7cc3.webp" width="100%" alt="Sea Salt Brand Website — Tidal WebGL Artisan Food Store built by MiniMax M4 and GPT-6.1 Sol"></a>
+<a href="https://vibefather.ai/templates/sea-salt-brand-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/sea-salt-brand-website/2bd85f7b-3fff-407a-99ac-274953a33ea1/webp.ee1d5f7cc3.webp" width="100%" alt="Sea Salt Brand Website — Tidal WebGL Artisan Food Store built by MiniMax M4, Gemini 4 Neon and GPT-6.1 Sol"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/sea-salt-brand-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -17,12 +17,12 @@ This is suited to a small food maker that needs both atmosphere and understandab
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Scroll Animation, Cursor Effects, 3D / WebGL |
+| Effects | Cursor Effects, Scroll Animation, 3D / WebGL |
 | Stack | Vite + TypeScript + Vanilla CSS + three |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/sea-salt-brand-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -35,12 +35,17 @@ This is suited to a small food maker that needs both atmosphere and understandab
 <sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/sea-salt-brand-website?case=2bd85f7b-3fff-407a-99ac-274953a33ea1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/sea-salt-brand-website?case=38caa187-dd14-4ed2-9c31-4411dd540ce9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/sea-salt-brand-website/38caa187-dd14-4ed2-9c31-4411dd540ce9/shot_desktop.cd8f02f6d1.webp" width="100%" alt="Sea Salt Brand Website — Alder Reach salt, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Alder Reach salt</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/sea-salt-brand-website?case=38caa187-dd14-4ed2-9c31-4411dd540ce9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/sea-salt-brand-website?case=9eeebc23-a058-4546-a448-b29ab1146a1e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/sea-salt-brand-website/9eeebc23-a058-4546-a448-b29ab1146a1e/shot_desktop.07dfe4cc49.webp" width="100%" alt="Sea Salt Brand Website — Alder Reach salt, built by GPT-6.1 Sol in Codex"></a><br>
 <b>Alder Reach salt</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.1 Sol in Codex · <a href="https://vibefather.ai/templates/sea-salt-brand-website?case=9eeebc23-a058-4546-a448-b29ab1146a1e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/sea-salt-brand-website?case=67c490d9-d1f9-41ab-b1b3-cbf43fc1cc61&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/sea-salt-brand-website/67c490d9-d1f9-41ab-b1b3-cbf43fc1cc61/shot_desktop.07962048f1.webp" width="100%" alt="Sea Salt Brand Website — Bracken Inlet salt, built by GPT-6.1 Sol in Codex"></a><br>
 <b>Bracken Inlet salt</b><br>
@@ -69,36 +74,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A coastal olive oil producer: set BRAND and COAST, swap the three salts for your oils and rewrite the harvest steps around pressing and bottling.
-- A small ceramics studio: keep the water opening, replace COLLECTION with three glaze finishes and change the marsh map to a studio visit route.
-- A honey and preserves maker: set FOUNDERS to your beekeepers, rewrite the harvest story for extraction and link the demo cart to your real shop.
-- A boutique spice blender: use ACCENT for a warm mineral tone, rename the collection to three blends and add cooking pairings to each tin.
+- A small olive oil producer: set BRAND and COAST to your grove, rewrite COLLECTION as three oils and keep the harvest story for pressing steps.
+- A coastal ceramics studio: use the water opening for glaze, swap the salt tin photos for vessels and link the visit form to studio tours.
+- A specialty coffee roaster: replace COLLECTION with three roasts, change FOUNDERS to your buyers and keep the demo cart for wholesale enquiries.
+- A designer pitching a food client: duplicate the content module to show two fictional producers with different names, coasts and salt collections.
 
 ## FAQ
 
-### What does the interactive water opening on the Sea Salt Brand Website actually do?
-The opening screen of the Sea Salt Brand Website is a tidal water surface built with Three.js. Moving a pointer or a finger across it breaks the water into small ripples over a submerged wordmark, and scrolling lowers the waterline to expose clay and clusters of salt. The material becomes the introduction to the producer, and a reduced-motion presentation is included for visitors who prefer less movement.
+### How does the interactive water opening on the Sea Salt Brand Website work?
+The Sea Salt Brand Website opens with a Three.js water surface that ripples when a pointer or finger moves across it, revealing the producer wordmark beneath. As the page scrolls, the waterline falls to expose clay and clustered salt. The scene loads immediately with a visible fallback, and a reduced-motion presentation is included for visitors who prefer less movement.
 
-### How do I change the brand name, coast and harvesters in the Sea Salt Brand Website template?
-The Sea Salt Brand Website template keeps all copy and product data in one content module, so you change BRAND, COAST, FOUNDERS, COLLECTION and ACCENT there. The water wordmark, headlines, harvest story, product names and form labels all read from those values. When you change a variable, rewrite the surrounding copy so the new producer and coast carry through every section.
+### Can I change the brand name, coast and salt collection in this template?
+Yes. The Sea Salt Brand Website is driven by five variables: BRAND, COAST, ACCENT, FOUNDERS and COLLECTION. All copy, product data, image paths and the water wordmark sit in one content module, so a second fictional producer can reuse the visual system by changing its name, coast, harvesters and three salts. The brief asks the agent to rewrite every headline and pairing when values change.
 
-### Can the Sea Salt Brand Website sell salt and take real payments?
-No, the Sea Salt Brand Website is a static demonstration. Visitors can add tins, change quantities, remove items and review an itemized demo order, but checkout does not collect payment and the marsh visit request does not send information. To sell real salt, replace those interactions with an appropriate cart and payment service when adapting the design to a working business.
+### Does the Sea Salt Brand Website cart actually take orders or payments?
+No. The cart on the Sea Salt Brand Website is a local-only demonstration: visitors can add tins, change quantities, remove items and review an itemized demo order, but nothing is submitted and no payment is collected. The marsh visit request form is also marked as a demonstration. For a working shop you would connect those interactions to a real checkout and form service.
 
-### What do I need to change first to use this template for my own salt or food brand?
-Start with the content module: set BRAND and COAST, then rewrite the three harvest steps and the COLLECTION products together so flavors, cooking pairings and tin sizes match what you actually make. Replace the unbranded photographs with your own, set ACCENT to a muted coastal or botanical hex color, and point the visit request form at a real service before publishing.
+### What sections come with the Sea Salt Brand Website template?
+The Sea Salt Brand Website is a single page with a water opening, a three-part harvest story paired with an overhead diagram and photograph, three photographic salt products with texture, tin size, price and cooking suggestions, a working demo cart, and a marsh walk section with a coastal photograph, small illustrated map and local-only visit request form. Fonts and images are bundled.
 
-### Is the Sea Salt Brand Website template suitable for a small food producer or restaurant buyer?
-The Sea Salt Brand Website template is aimed at a small food maker that needs both atmosphere and understandable products, including home cooks and small restaurant buyers. It pairs a tactile opening with a three-part harvest story, three photographic salts with cooking suggestions, a demo cart and a marsh walk section with a map and local-only request form. Commercial and client use requires Pro.
+### Can I use the Sea Salt Brand Website for a client project?
+The Sea Salt Brand Website is a Pro template. Its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Commercial and client use requires Pro; the free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only. You can preview the live demos built by GPT-6.1 Sol and MiniMax M4 before deciding.
 
 ### How do I build a sea salt brand website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add sea-salt-brand-website, replace [BRAND], [COAST], [FOUNDERS] and [COLLECTION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Sea Salt Brand Website demo?
-The Alder Reach salt case was built by MiniMax M4 in MiniMax Code; the Alder Reach salt case was built by GPT-6.1 Sol in Codex; the Bracken Inlet salt case was built by GPT-6.1 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Alder Reach salt case was built by MiniMax M4 in MiniMax Code; the Alder Reach salt case was built by Gemini 4 Neon in Antigravity; the Alder Reach salt case was built by GPT-6.1 Sol in Codex; the Bracken Inlet salt case was built by GPT-6.1 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Sea Salt Brand Website template use?
-Sea Salt Brand Website is a single-page site built with Three.js and Plain HTML, with scroll animation, cursor effects and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Sea Salt Brand Website is a single-page site built with Three.js and Plain HTML, with cursor effects, scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Sea Salt Brand Website template free to use?
 Sea Salt Brand Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A bespoke bicycle framebuilder: set BRAND to your workshop, rewrite the lever architectures as frame models and swap the roast profiles for tubing choices.
-- A specialty coffee roaster selling home espresso hardware: keep the trim configurator, point ATELIER_EMAIL at your sales inbox and replace the tasting salon with a cupping schedule.
-- An architectural hardware studio: rename the three numbered models after door and fitting lines, and use the bench-calibration stages as an installation protocol.
-- A small-batch knife maker: keep the material configurator, set MACHINE_BASE to your starting commission price and replace the roast presets with blade finishes.
+- A bespoke bicycle framebuilder: set BRAND to your workshop, keep the lever simulator as a frame geometry configurator and swap the roast presets for tubing and finish options.
+- A specialty coffee roaster opening a tasting room: use ATELIER_CITY for your neighborhood, keep the walnut portafilter spread and rewrite the calibration protocol as a brew class schedule.
+- An architectural hardware studio: replace the numbered espresso models with door and fitting collections, and reuse the chassis metal and wood trim selectors for material samples.
+- A small-batch knife or tool maker: keep the honed-basalt hero and engineering showcase, swap MACHINE_BASE for your starting price and rename the allocation drawer as a commission request.
 
 ## FAQ
 
-### How do I change the brand name, city and starting price in the Lever Espresso Machine Atelier template?
-The Lever Espresso Machine Atelier template keeps its editable values in one content file: BRAND sets the atelier name, ATELIER_CITY sets the workshop cities, HERO_HEADLINE sets the hero line, MACHINE_BASE sets the starting machine price and ATELIER_EMAIL sets the inquiry address. Replace those five values, then rewrite every headline, paragraph, label and image caption for your own house so the copy still matches the new name and price.
-
 ### What does the Lever Extraction Curve Simulator and Trim Configurator actually do?
-The Lever Extraction Curve Simulator and Atelier Trim Configurator lets a visitor pick one of three lever architectures (Dual-Spring 9-Bar Classic, Direct Manual Variable Pressure, Twin-Group Studio), a roast profile, a chassis metal and a wood trim. The live SVG pressure curve redraws pre-infusion, the peak plateau and spring decay, while boiler mass, dry weight, lead weeks and bespoke price update. The chosen build is saved as a numbered allocation dossier in the browser.
+The Lever Espresso Machine Atelier template includes a live SVG chart that redraws a 0 to 9.2 bar pressure curve as you switch between Dual-Spring 9-Bar Classic, Direct Manual Variable Pressure and Twin-Group Studio, then pick a roast profile, chassis metal and wood trim. The same panel updates boiler mass, dry weight, lead weeks and bespoke price, and saves a numbered allocation quote to localStorage.
 
-### Can I use the Lever Espresso Machine Atelier template for a client's coffee brand?
-Commercial and client work with the Lever Espresso Machine Atelier template needs a Pro membership. The template itself is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client project sits outside that.
+### How do I adapt the Lever Espresso Machine Atelier template for my own coffee brand?
+Set BRAND, ATELIER_CITY, MACHINE_BASE, ATELIER_EMAIL and HERO_HEADLINE in the content file, then rewrite every headline, paragraph and label to match your own workshop. The template's copy is written for the default Milanese atelier, so swap the machine names, tasting salon text and bench-calibration stages for your own line while keeping the layout, type and motion as they are.
 
-### How do I swap in my own studio photography and machine models?
-The Lever Espresso Machine Atelier template references six studio photographs through image paths kept in its content file, so you replace those files with your own shots and keep the same paths. The three numbered machine models, three chassis metals, three wood trims and four bench-calibration stages also live in that content file, so edit their names, prices and stage copy there without touching the layout.
+### Can I use the Lever Espresso Machine Atelier template for a client project?
+Commercial and client use of the Lever Espresso Machine Atelier template requires Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the source code of the demos. The free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### What should I check first before publishing a bespoke espresso machine site built from this prompt?
-Start with the allocation dossier: confirm the saved build, lead weeks and bespoke price read correctly after a reload in the browser, and that the inquiry email and ATELIER_EMAIL point to a real inbox. Then check the hero headline still fits the brand, that the pressure curve labels match your machine, and that the tasting workshop band reads as an invitation rather than a shop checkout.
+### How do I add a private tasting or allocation inquiry form to this template?
+The Lever Espresso Machine Atelier template ends with a Private Tasting Workshop and Allocation Inquiry band, and ATELIER_EMAIL sets the address that inquiry points to. Point that band at your own booking form or mailing list, and keep the configured allocation summary from the simulator alongside it so visitors arrive with their machine spec already chosen.
+
+### What should I change first in the Lever Espresso Machine Atelier template?
+Start with the five variables: BRAND, ATELIER_CITY, MACHINE_BASE, ATELIER_EMAIL and HERO_HEADLINE. Then replace the three numbered machine models, the roast profiles, chassis finishes and wood trims with the options you actually offer, and swap the six studio photographs for your own machines so the hero and the three-plate engineering showcase match your workshop.
 
 ### How do I build a lever espresso machine atelier with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add lever-espresso-machine-atelier, replace [BRAND], [ATELIER_CITY], [HERO_HEADLINE] and [MACHINE_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add lever-espres
 The Pistone Milano — Brass Machines case was built by MiniMax M4 in MiniMax Code; the Leva Officina — Lever Espresso case was built by GLM-5.4 in ZCode; the Leva Officina — Lever Espresso case was built by GPT-6.2 Sol in Codex; the Leva Officina — Lever Espresso case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Lever Espresso Machine Atelier template use?
-Lever Espresso Machine Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Lever Espresso Machine Atelier is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Lever Espresso Machine Atelier template free to use?
 Lever Espresso Machine Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

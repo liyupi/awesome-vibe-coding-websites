@@ -2,7 +2,7 @@
 
 > Looks borrowed from past decades: print textures, vintage palettes, old-school type.
 
-16 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/retro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+22 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/retro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -35,24 +35,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/typing-speed-race-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/typing-speed-race-game/deae1ec5-aea3-4056-97c0-d7bc34dd0998/shot_desktop.fddeee1ac1.webp" width="100%" alt="Typing Speed Race Game website template — live demo built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
-<b><a href="../templates/typing-speed-race-game">Typing Speed Race Game</a></b><br>
-<sub>Race a ghost car with every keystroke, track live WPM, and beat your personal best.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/typing-speed-race-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/typing-speed-race-game/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/risograph-indie-magazine-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/risograph-indie-magazine-website/1ac197ae-a209-4af5-bbfb-1777e739be31/shot_desktop.3a3fb0885f.webp" width="100%" alt="Risograph Indie Magazine Website website template — live demo built by GPT-6.1 Sol and GLM-5.3"></a><br>
 <b><a href="../templates/risograph-indie-magazine-website">Risograph Indie Magazine Website</a></b><br>
 <sub>A fluorescent print magazine with overprinted cover art, full stories, and a local print subscription demo.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.1 Sol · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/risograph-indie-magazine-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/risograph-indie-magazine-website/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/crowdfunding-campaign-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/crowdfunding-campaign-page/1c5a3de8-266b-4be2-b477-e9a3d243284f/shot_desktop.429cc40e90.webp" width="100%" alt="Crowdfunding Campaign Page website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
 <b><a href="../templates/crowdfunding-campaign-page">Crowdfunding Campaign Page</a></b><br>
 <sub>A warm board-game crowdfunding page with sample progress, tiers, stretch-goal unlocks and FAQ.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/crowdfunding-campaign-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/crowdfunding-campaign-page/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/typing-speed-race-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/typing-speed-race-game/deae1ec5-aea3-4056-97c0-d7bc34dd0998/shot_desktop.fddeee1ac1.webp" width="100%" alt="Typing Speed Race Game website template — live demo built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
+<b><a href="../templates/typing-speed-race-game">Typing Speed Race Game</a></b><br>
+<sub>Race a ghost car with every keystroke, track live WPM, and beat your personal best.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/typing-speed-race-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/typing-speed-race-game/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/movie-rating-community?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/movie-rating-community/d8c2b3ba-0102-4aef-8833-dfb297b8ccf1/shot_desktop.219ae68ae8.webp" width="100%" alt="Movie Rating Community website template — live demo built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
@@ -77,16 +77,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/indie-record-label-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/indie-record-label-website/9cc06e66-5b1b-4824-93cb-48d5e4915589/shot_desktop.51d76f6580.webp" width="100%" alt="Indie Record Label Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/indie-record-label-website">Indie Record Label Website</a></b><br>
-<sub>Riso-poster record label site with generative sleeves, a tour feed, and a local vinyl variant shop.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/indie-record-label-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/indie-record-label-website/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/commercial-print-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/commercial-print-shop-website/14d1e0ad-7f87-4e6f-afb3-fd05c9ab3151/shot_desktop.a25a7e5730.webp" width="100%" alt="Commercial Print Shop Website website template — live demo built by Kimi K3.1 Pro and GLM-5.3"></a><br>
 <b><a href="../templates/commercial-print-shop-website">Commercial Print Shop Website</a></b><br>
 <sub>A process-color print shop site with an instant quote calculator that shows its per-unit math on screen.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/commercial-print-shop-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/commercial-print-shop-website/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/indie-record-label-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/indie-record-label-website/9cc06e66-5b1b-4824-93cb-48d5e4915589/shot_desktop.51d76f6580.webp" width="100%" alt="Indie Record Label Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/indie-record-label-website">Indie Record Label Website</a></b><br>
+<sub>Riso-poster record label site with generative sleeves, a tour feed, and a local vinyl variant shop.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/indie-record-label-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/indie-record-label-website/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -105,16 +105,58 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/independent-bookstore-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/independent-bookstore-website/8dec5db2-0202-4fda-a8e3-30e2ae870394/shot_desktop.921314589f.webp" width="100%" alt="Independent Bookstore Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/independent-bookstore-website">Independent Bookstore Website</a></b><br>
+<sub>Bookstore site with staff picks, events, a book club and an order-for-pickup form — warm, papery and local.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/independent-bookstore-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/independent-bookstore-website/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/movie-theater-showtimes-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/movie-theater-showtimes-website/baa26fe7-9f1f-4386-80c6-18ff508d0f5c/shot_desktop.1815d8ce81.webp" width="100%" alt="Movie Theater Showtimes Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
 <b><a href="../templates/movie-theater-showtimes-website">Movie Theater Showtimes Website</a></b><br>
 <sub>A velvet-red cinema site with a bulb-lit marquee, code-drawn posters, showtimes by day and a seat picker.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/movie-theater-showtimes-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/movie-theater-showtimes-website/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/independent-bookstore-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/independent-bookstore-website/8dec5db2-0202-4fda-a8e3-30e2ae870394/shot_desktop.921314589f.webp" width="100%" alt="Independent Bookstore Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/independent-bookstore-website">Independent Bookstore Website</a></b><br>
-<sub>Bookstore site with staff picks, events, a book club and an order-for-pickup form — warm, papery and local.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/independent-bookstore-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/independent-bookstore-website/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/vinyl-record-sleeve-label-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/vinyl-record-sleeve-label-studio/e1212163-5396-431c-b7f6-0d7a0a6ee8c9/shot_desktop.d5f3f42f13.webp" width="100%" alt="Vinyl Record Sleeve Label Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/vinyl-record-sleeve-label-studio">Vinyl Record Sleeve Label Studio</a></b> <sup>PRO</sup><br>
+<sub>12-inch vinyl LP sleeve, Japanese obi-strip &amp; center label studio with 6 cover archetypes, spinning disc peek, and 2x PNG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/vinyl-record-sleeve-label-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/vinyl-record-sleeve-label-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/mechanical-morse-telegraph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mechanical-morse-telegraph-lab/2f897b09-3945-454c-b066-c4d1400ae949/shot_desktop.1b4d7e5a0b.webp" width="100%" alt="Mechanical Morse Telegraph Lab website template — live demo built by Claude Opus 5.5"></a><br>
+<b><a href="../templates/mechanical-morse-telegraph-lab">Mechanical Morse Telegraph Lab</a></b> <sup>PRO</sup><br>
+<sub>Tactile brass straight-key and iambic paddle telegraph workbench with Web Audio CW sidetone, live paper-tape recorder, and decoder.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/mechanical-morse-telegraph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mechanical-morse-telegraph-lab/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tactile-lo-fi-tape-loop-audio-deck/c5c61500-6b10-4216-b665-c37fc57214ac/shot_desktop.f0f63dba7a.webp" width="100%" alt="Tactile Lo-Fi Tape Loop Audio Deck website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/tactile-lo-fi-tape-loop-audio-deck">Tactile Lo-Fi Tape Loop Audio Deck</a></b> <sup>PRO</sup><br>
+<sub>Warm vintage 4-track lo-fi cassette loop machine with spinning SVG reels, Web Audio 4-stem synth, tape speed &amp; flutter knobs, and VU meter.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-lo-fi-tape-loop-audio-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-desk-clock-ambient-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tactile-desk-clock-ambient-dashboard/afd0b280-8dfc-43b8-b0cf-933e824946c5/shot_desktop.01b2da2781.webp" width="100%" alt="Tactile Desk Clock Ambient Dashboard website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/tactile-desk-clock-ambient-dashboard">Tactile Desk Clock Ambient Dashboard</a></b><br>
+<sub>Mechanical split-flap &amp; analog desk clock with Pomodoro timer, Web Audio chime, and world zones.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-desk-clock-ambient-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-desk-clock-ambient-dashboard/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-beat-pad-drum-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tactile-beat-pad-drum-sequencer/09efe3b8-0eb8-4015-8e98-490b0ecb13ef/shot_desktop.bd5d9a316f.webp" width="100%" alt="Tactile Beat Pad Drum Sequencer website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/tactile-beat-pad-drum-sequencer">Tactile Beat Pad Drum Sequencer</a></b><br>
+<sub>Hardware-inspired Web Audio 16-step beat pad groovebox with synth engine, oscilloscope, and URL sharing.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-beat-pad-drum-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-beat-pad-drum-sequencer/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/print-cafe-menu-poster-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/print-cafe-menu-poster-designer/d0445148-a329-4361-8615-3992007b6e64/shot_desktop.3d5999e1ac.webp" width="100%" alt="Print Cafe Menu Poster Designer website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/print-cafe-menu-poster-designer">Print Cafe Menu Poster Designer</a></b><br>
+<sub>Printable cafe, bakery &amp; bar menu studio with 5 editorial themes, live dietary tags, A4 PDF print, and PNG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/print-cafe-menu-poster-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/print-cafe-menu-poster-designer/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

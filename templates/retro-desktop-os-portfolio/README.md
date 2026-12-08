@@ -17,9 +17,9 @@ To adapt it, change the brand, name, discipline, city and email, then rewrite th
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Portfolio](../../types/portfolio.md), [Personal Site](../../types/personal.md) |
+| Site type | [Personal Site](../../types/personal.md), [Portfolio](../../types/portfolio.md) |
 | Style | Retro OS, [Pixel Art](../../styles/pixel.md), [Playful](../../styles/playful.md) |
-| Effects | Text Animation, Drag & Physics, Micro-interactions |
+| Effects | Drag & Physics, Text Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6 Astra](../../models/gpt-6-astra.md) in Codex |
@@ -93,27 +93,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance animator: set OWNER_NAME and DISCIPLINE to your own, point CONTACT_EMAIL at your inbox and rewrite the six projects as reel pieces with looping previews.
-- An illustrator: keep the desktop but replace the motion previews with SVG drawing loops, and rewrite the About window and start menu copy around illustration clients.
-- A small motion studio: set BRAND to the studio name, use the Work window as a client list and swap the Scraps bin for a rates or availability window.
-- A creative developer: keep the previews in canvas, add your own easing demos to the Work browser and set CITY and CONTACT_EMAIL for enquiries.
+- A freelance motion designer: set BRAND to your studio name, OWNER_NAME and DISCIPLINE to your own, and rewrite the six project windows with your reel loops.
+- An illustrator's personal site: keep the desktop shell, swap the looping previews for your drawings and set the Work file browser to your portfolio series.
+- A creative developer portfolio: point CONTACT_EMAIL at your inbox, keep the canvas previews and add your own easing-curve and grid loops to the Work window.
+- A small animation studio: set BRAND to the studio, list team projects in the Work browser and use the Showreel window to play all six previews in turn.
 
 ## FAQ
 
-### How do I change the name, discipline and contact email in the Retro Desktop OS Portfolio template?
-The Retro Desktop OS Portfolio template keeps five variables: BRAND, OWNER_NAME, DISCIPLINE, CITY and CONTACT_EMAIL. Set them in the prompt before you build, then rewrite the copy in the single content file so the boot log, About window, project list and start menu match the new person and discipline. The layout, bevels, palette and motion stay as described.
+### What does the Retro Desktop OS Portfolio template actually include?
+The Retro Desktop OS Portfolio template is a single-page portfolio built as a fictional late-90s desktop. It includes a typed boot log, a teal-gray desktop with pixel icons, a taskbar with a live clock, and beveled windows for About, Work, Showreel, Contact and Scraps. The Work window is a file browser with six projects, each opening its own window with a looping preview drawn in CSS, SVG or canvas. Windows can be dragged, focused, minimized and maximized, and the start menu holds a wallpaper switcher and a shut-down item.
 
-### How do the draggable windows and start menu work in this 90s desktop portfolio?
-The Retro Desktop OS Portfolio template presents About, Work, Showreel, Contact and Scraps as beveled cream windows. You drag them by the title bar, clicking a window brings it to the front and dims the others, and windows minimize to the taskbar or maximize on a double-click. The start menu holds About, Work, Showreel, Contact, a wallpaper switcher and a shut-down item that ends on a goodbye screen.
+### Can I use the Retro Desktop OS Portfolio template for a client project?
+The Retro Desktop OS Portfolio template is a Pro template, so commercial and client work needs Pro. Pro shows the brief, stack and variables publicly and gives members the full prompt and the source code of the demos. Every DESIGN.md is free for personal, non-commercial use under CC BY-NC 4.0. For a client site, set BRAND, OWNER_NAME, DISCIPLINE, CITY and CONTACT_EMAIL to the client's details and rewrite the content file to match.
 
-### Can I replace the looping project previews with my own animation work?
-Yes. Each of the six projects in the Retro Desktop OS Portfolio template opens in its own window with a preview drawn in CSS, SVG or canvas, so there is no video file to swap. Replace one preview component with your own loop, then rewrite the matching project entry in the content file. The showreel window plays all six previews in turn, so your new loop joins it automatically.
+### How do I change the projects and looping previews in the Retro Desktop OS Portfolio?
+All copy, the six projects, the boot log lines, the scraps and the dialog text live in one content file, so you rewrite the project list there. Each preview is its own small component that takes a playing prop, and canvas previews use a frame loop that stops when playing is false. To swap a preview, replace one component with your own CSS, SVG or canvas loop. The build stays small because no preview is a video file.
 
-### Who is the Retro Desktop OS Portfolio template suited for?
-The Retro Desktop OS Portfolio template suits motion designers, animators, illustrators and creative developers who want a personal site visitors play with before they read it. Studios, agencies and art directors hiring a freelancer are the audience the copy addresses. The muted teal and cream palette with one tangerine accent keeps it readable, and the demo builds show motion designer and illustrator versions.
+### Which AI coding tools built the Retro Desktop OS Portfolio demos?
+The Retro Desktop OS Portfolio demos were built by Claude Opus 5.5 in Cursor, Gemini 4 Carbon in Cursor, GPT-6 Astra in Codex, GLM-5.4 in ZCode, MiniMax M4 in MiniMax Code and Kimi K3.1 Pro in Kimi Code. Each demo started from the same published prompt. The page lists every live demo with its model and tool, and the comparison pages cover how the models differ.
 
 ### What should I change first in the Retro Desktop OS Portfolio template?
-Start with the five variables in the Retro Desktop OS Portfolio template: BRAND, OWNER_NAME, DISCIPLINE, CITY and CONTACT_EMAIL. Then rewrite the boot log lines, About copy, the six projects and the Scraps dialog in the content file so the tone stays playful and deadpan. After that, swap any preview loop you want to replace and check the accordion layout on a phone.
+Start with the five variables: BRAND sets the shell name in the boot log, start menu banner and desktop watermark, while OWNER_NAME, DISCIPLINE, CITY and CONTACT_EMAIL drive the About copy and the Contact window. Then rewrite the six projects and their previews in the content file so the Work browser shows your own work. Check the stacked accordion layout on a phone and confirm the reduced-motion path skips the boot.
 
 ### How do I build a retro desktop OS portfolio with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add retro-desktop-os-portfolio, replace [BRAND], [OWNER_NAME], [DISCIPLINE] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -122,7 +122,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add retro-deskto
 The Motion designer portfolio case was built by MiniMax M4 in MiniMax Code; the Motion designer portfolio case was built by GLM-5.4 in ZCode; the Motion designer portfolio case was built by Gemini 4 Carbon in Cursor; the Motion designer portfolio case was built by Kimi K3.1 Pro in Kimi Code; the Motion designer portfolio case was built by Claude Opus 5.5 in Cursor; the Illustrator portfolio case was built by Claude Opus 5.5 in Cursor; the Motion designer portfolio case was built by GPT-6 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Retro Desktop OS Portfolio template use?
-Retro Desktop OS Portfolio is a single-page site built with React, Tailwind CSS and Motion, with text animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Retro Desktop OS Portfolio is a single-page site built with Tailwind CSS, React and Motion, with drag & physics, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Retro Desktop OS Portfolio template free to use?
 Retro Desktop OS Portfolio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

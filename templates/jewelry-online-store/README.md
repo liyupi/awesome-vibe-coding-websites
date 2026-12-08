@@ -2,7 +2,7 @@
 
 > An editorial jewelry shop with filters, personalization, gift wrapping and a complete client-side checkout.
 
-<a href="https://vibefather.ai/templates/jewelry-online-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/jewelry-online-store/a676e73c-e9fe-4cbb-a24e-1594a6219efc/webp.523e6def82.webp" width="100%" alt="Jewelry Online Store — Fine Jewelry Store with Custom Engraving built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/jewelry-online-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/jewelry-online-store/eb53b28b-d292-41b1-8efa-45f53ee344fa/webp.05cd5f2aa8.webp" width="100%" alt="Jewelry Online Store — Fine Jewelry Store with Custom Engraving built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/jewelry-online-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ Jewelry Online Store is a four-page storefront for an independent jeweler sellin
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 4 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/jewelry-online-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,10 +24,17 @@ Jewelry Online Store is a four-page storefront for an independent jeweler sellin
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/jewelry-online-store?case=eb53b28b-d292-41b1-8efa-45f53ee344fa&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/jewelry-online-store/eb53b28b-d292-41b1-8efa-45f53ee344fa/shot_desktop.a0065dae5c.webp" width="100%" alt="Jewelry Online Store — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/jewelry-online-store?case=eb53b28b-d292-41b1-8efa-45f53ee344fa&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/jewelry-online-store?case=a676e73c-e9fe-4cbb-a24e-1594a6219efc&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/jewelry-online-store/a676e73c-e9fe-4cbb-a24e-1594a6219efc/shot_desktop.77a1bb727c.webp" width="100%" alt="Jewelry Online Store — Quiet fine jewelry, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Quiet fine jewelry</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/jewelry-online-store?case=a676e73c-e9fe-4cbb-a24e-1594a6219efc&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/jewelry-online-store?case=2faa4d2f-ef37-45bc-8f7b-f0dc556194c9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/jewelry-online-store/2faa4d2f-ef37-45bc-8f7b-f0dc556194c9/shot_desktop.11c5fd0d78.webp" width="100%" alt="Jewelry Online Store — Warm modern keepsakes, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Warm modern keepsakes</b><br>
@@ -56,36 +63,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent goldsmith: set BRAND and CITY to your studio, rewrite MATERIAL for your metals and stones, and replace the featured pieces with your own small collection.
-- A keepsake and memorial jeweler: keep the engraving and gift message fields, rewrite the collection story around remembrance, and adjust SHIP_FREE for your delivery costs.
-- A bridal designer: set COLLECTION to your wedding range, use the ring-size guide and variant pickers for band widths, and swap related pieces for matching sets.
-- A small design-led retailer: lower SHIP_FREE to your threshold, replace the six studio photographs with your own art direction, and rewrite policies for your returns and care terms.
+- An independent goldsmith: set BRAND and CITY to your studio, rewrite MATERIAL around your metals and stones, and replace the featured pieces with your current collection.
+- A keepsake and memorial jeweler: keep the engraving field and gift message, and rewrite the collection story and care details around personal remembrances.
+- A bridal jewelry designer: set COLLECTION to your wedding line and use the ring-size guide and gift wrapping as the main path for couples and gift buyers.
+- A small design-led retailer: raise SHIP_FREE to match your own threshold and adjust the announcement bar, cart shipping message and checkout review copy to fit.
 
 ## FAQ
 
-### Is there a jewelry store website template I can build with AI?
-Yes. The Jewelry Online Store template on VibeFather is a four-page storefront built from one published prompt: a home page, a collection page with metal and stone filters, a product page with sizing and engraving, and a mock checkout. It is a Pro template, so the brief, stack and variables are public and the full prompt and demo source come with Pro membership.
+### How do I add engraving and gift wrapping to a jewelry website built with AI?
+The Jewelry Online Store template already includes both. On each product page, the engraving field adds a personalization charge and shows a live preview, while the gift options add a gift wrap charge per line plus a gift message. The cart drawer recalculates personalization, gift wrap, quantities, shipping and the order total, and persists selections in localStorage. To adapt them, change the engraving and gift wrap labels and copy in the centralized content file.
 
-### What do I need to change first to make the jewelry template my own brand?
-Start with the five variables: BRAND sets the wordmark, titles and derived email domain; CITY appears in the studio story and footer; COLLECTION names the range; MATERIAL drives the hero, material story and care copy; SHIP_FREE sets the complimentary shipping threshold between 100 and 300. Then rewrite the centralized content file so products, filters, policies and page copy follow your values.
+### Can shoppers filter jewelry by metal and stone in this template?
+Yes. The collection page combines metal and stone filters, sorts by price or name, shows live result counts, and recovers from an empty filter combination. The filters read from the same centralized product data, so adding a piece with its metal and stone values makes it appear in the right filter results. You can rename the filter labels or add values in the content file without touching the layout.
 
-### How does the checkout work if the jewelry store has no backend?
-The Jewelry Online Store checkout moves through three steps, details, delivery and review, then shows a mock confirmation that is explicitly labeled as a mock. It never collects card details, sends an order or takes payment. The cart itself persists in localStorage, so selections survive a page reload, but nothing leaves the browser and no email is transmitted.
+### Does the Jewelry Online Store template take real payments or send orders?
+No. Checkout moves through details, delivery and review before producing an explicitly labeled mock confirmation. The template never collects card details, sends an order or takes payment, and everything runs in the browser with no backend. That makes it a complete static shopping journey for showing a collection, but you would connect a real payment and order system separately if you need to sell.
 
-### Can I use the jewelry template for client work?
-Commercial and client use of the Jewelry Online Store template requires Pro. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, but this is a Pro template, so the full prompt and the demo source code come with Pro membership. Check your plan before handing the site to a paying jeweler.
+### How do I change the brand name, city and collection in the Jewelry Online Store template?
+Set the BRAND, CITY, COLLECTION and MATERIAL variables to your own values, then rewrite the centralized content file so headlines, product notes, policies and page copy match. The derived email domain, localStorage keys and document titles follow the brand name. The default content is an invented gold-and-silver studio, so replace it with your real studio story, materials and shipping threshold.
 
-### How do engraving, gift wrapping and ring sizing work in the cart?
-Each product page offers variant and size controls, an accessible ring-size guide, optional engraving with a live preview, and gift wrapping with a gift message. The cart drawer recalculates engraving, gift wrap per line, quantities, shipping and the order total as you go. Shipping is free above the SHIP_FREE threshold and a flat amount below it.
+### Is there a jewelry store website template I can customize for my own studio?
+The Jewelry Online Store template on VibeFather is a four-page storefront built for independent jewelers and small design-led studios. It includes a campaign home page, a filterable collection, product pages with galleries, ring sizing, engraving and gift options, a persistent cart drawer and a three-step mock checkout. You customize it through the BRAND, CITY, MATERIAL, SHIP_FREE and COLLECTION variables and the centralized content file. Commercial and client use needs Pro.
 
 ### How do I build a jewelry online store with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add jewelry-online-store, replace [BRAND], [CITY], [COLLECTION] and [MATERIAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Jewelry Online Store demo?
-The Quiet fine jewelry case was built by Kimi K3.1 Pro in Kimi Code; the Warm modern keepsakes case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Quiet fine jewelry case was built by Kimi K3.1 Pro in Kimi Code; the Warm modern keepsakes case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Jewelry Online Store template use?
-Jewelry Online Store is a 4-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Jewelry Online Store is a 4-page site built with Tailwind CSS, React and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Jewelry Online Store template free to use?
 Jewelry Online Store is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

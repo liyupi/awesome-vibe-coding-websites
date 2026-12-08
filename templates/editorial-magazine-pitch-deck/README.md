@@ -11,8 +11,8 @@ Editorial Magazine Pitch Deck is a visually expressive 12-slide presentation tem
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Portfolio](../../types/portfolio.md), [Slide Deck](../../types/slides.md) |
-| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md) |
+| Site type | [Slide Deck](../../types/slides.md), [Portfolio](../../types/portfolio.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A fragrance studio pitching a seasonal scent: set STUDIO_NAME and CLIENT_BRAND, swap the concept names for two olfactive directions, and replace the six photographs with your own product still lifes.
-- An independent furniture atelier: rename the Campaign Pillars to collection lines, update the budget tiers to production costs, and use the Lookbook spreads for room-set photography.
-- A brand consultancy running a rebrand pitch: rewrite Cultural Tension for the client's market, and use the Concept A/B comparator to show two identity systems side by side.
-- A creative agency pitching a launch campaign: set SEASON_ISSUE to the launch window, adjust the Media Rollout Timeline to the client's channels, and edit the Deliverables Matrix.
+- A fragrance or object studio: set CLIENT_BRAND and CAMPAIGN_TITLE to your launch, swap the six studio photographs for your product still lifes and rewrite the budget tiers for your media spend.
+- An independent design agency pitching a rebrand: use STUDIO_NAME as the agency, put the prospect in CLIENT_BRAND and rework the Campaign Thesis and Cultural Tension spreads around their market.
+- A furniture or interiors brand: replace the lookbook photography with room sets, set SEASON_ISSUE to your collection name and turn the Media Rollout Timeline into your launch calendar.
+- A creative director presenting two routes: keep the Concept A and Concept B comparator, rename both directions and update the palette, typography and channel lists to match each route.
 
 ## FAQ
 
-### What slides are included in the Editorial Magazine Pitch Deck template?
-The Editorial Magazine Pitch Deck template has 12 slides: an art-magazine cover spread, Campaign Thesis, Cultural Tension, a Visual Moodboard and Typography System, Campaign Pillars, Lookbook Photography Spreads, a Creative Direction Comparator, a Media Rollout Timeline, an Interactive Budget Allocation Breakdown, a Deliverables Matrix and Closing Credits. Six cohesive studio editorial photographs run across asymmetric full-bleed spreads, and no photo repeats within a single view.
+### How do I change the studio name, client brand and campaign title in the Editorial Magazine Pitch Deck?
+The Editorial Magazine Pitch Deck template keeps its copy in one content file, keyed by section. Set STUDIO_NAME to your studio, CLIENT_BRAND to the client, CAMPAIGN_TITLE to the campaign headline, SEASON_ISSUE to your issue folio and TOTAL_BUDGET to the budget figure, then rewrite every headline, paragraph, label and image caption so the deck reads for those values.
 
-### How does the Concept A and Concept B comparator work in this pitch deck?
-The Creative Direction Comparator is a live slide that toggles between Concept A (Monolith Quiet) and Concept B (Kinetic Cobalt). Switching updates the palette, typography and channel recommendations instantly in the browser, so you can show a client two directions in one sitting. Both concept datasets live in the template's content file, so you can rename the concepts and rewrite their palettes, type and channels for your own campaign.
+### What does the Concept A vs Concept B comparator in the Editorial Magazine Pitch Deck actually change?
+The Creative Direction Comparator slide in the Editorial Magazine Pitch Deck toggles live between Concept A, called Monolith Quiet, and Concept B, called Kinetic Cobalt. Switching updates the palette, typography and channel recommendations instantly in the browser, so you can show a client two directions on one spread without building a second deck.
 
-### Can I present the Editorial Magazine Pitch Deck in fullscreen and print it to PDF?
-Yes. The Editorial Magazine Pitch Deck template includes presenter controls: Arrow, Space and touch-swipe navigation, G for a thumbnail overview grid, N for speaker notes with a live pitch timer, and F for fullscreen. A print stylesheet renders the deck as 16:9 landscape pages, so you can save it as a PDF from your browser and send it to a client who missed the meeting.
-
-### How do I change the studio name, client brand and budget in the pitch deck?
-Set STUDIO_NAME, CLIENT_BRAND, CAMPAIGN_TITLE, SEASON_ISSUE and TOTAL_BUDGET in the template's content file, then rewrite every headline, paragraph and label to match. The defaults are Atelier Marceau, Solis Objects, Light Leaves A Signature, Autumn Monograph Vol. 09 and a $360,000 budget. The prompt asks the agent to keep layout, colours, type and motion as described, so the editorial spreads stay intact while the copy becomes yours.
+### How do I present the Editorial Magazine Pitch Deck and save it as a PDF?
+The Editorial Magazine Pitch Deck is presented in the browser with Arrow and Space keys or touch swipe to move between spreads, G for the thumbnail overview grid, N for speaker notes with a live pitch timer and F for fullscreen. A print stylesheet lays the deck out at 16:9 landscape, so the browser print dialog saves a clean PDF.
 
 ### Can I use the Editorial Magazine Pitch Deck for client work?
-Commercial and client use of the Editorial Magazine Pitch Deck template needs Pro. Pro templates show the brief, stack and variables publicly, and the full prompt plus the source code of the demos come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The deck itself is one page built with Vite, React, TypeScript and Tailwind CSS.
+The Editorial Magazine Pitch Deck is a Pro template, so commercial and client use is covered by Pro membership. Pro also shows the full prompt and public brief, stack and variables, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are for personal, non-commercial use only.
+
+### How many slides and photographs are in the Editorial Magazine Pitch Deck?
+The Editorial Magazine Pitch Deck has 12 slides and six cohesive studio editorial photographs. Spreads cover the cover, Campaign Thesis, Cultural Tension, Visual Moodboard and Typography System, Campaign Pillars, Lookbook Photography, the Creative Direction Comparator, Media Rollout Timeline, Budget Allocation Breakdown, Deliverables Matrix and Closing Credits, with no photo repeated in one view.
 
 ### How do I build an editorial magazine pitch deck with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add editorial-magazine-pitch-deck, replace [STUDIO_NAME], [CLIENT_BRAND], [CAMPAIGN_TITLE] and [SEASON_ISSUE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add editorial-ma
 The Architectural furniture launch case was built by GPT-6.2 Sol in Codex; the Luxury scent & object campaign case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Editorial Magazine Pitch Deck template use?
-Editorial Magazine Pitch Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Editorial Magazine Pitch Deck is a single-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Editorial Magazine Pitch Deck template free to use?
 Editorial Magazine Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

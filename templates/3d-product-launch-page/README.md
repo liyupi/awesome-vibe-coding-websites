@@ -2,7 +2,7 @@
 
 > A dark, cinematic launch page where a code-built 3D lamp tilts and changes color as you scroll.
 
-<a href="https://vibefather.ai/templates/3d-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-product-launch-page/0281f5ff-4fa7-444e-812f-7529d7ded48a/webp.d2da02340a.webp" width="100%" alt="3D Product Launch Page — Dark Cinematic 3D Product Launch Page with Scroll-Driven three.js Lamp built by Gemini 4 Carbon and Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/3d-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-product-launch-page/2a03b64f-bf26-4ee8-b8d7-0aeb507e1fcd/webp.c6e491164e.webp" width="100%" alt="3D Product Launch Page — Dark Cinematic 3D Product Launch Page with Scroll-Driven three.js Lamp built by MiniMax M4, GLM-5.4, Gemini 4 Carbon, Kimi K3.1 Pro and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,7 +22,7 @@ To adapt the page, change the brand, product name, product type, price, ship win
 | Effects | Text Animation, Scroll Animation, 3D / WebGL |
 | Stack | Vite 5 + TypeScript + three.js + Vanilla CSS + three + gsap + lenis |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-product-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -30,10 +30,29 @@ To adapt the page, change the brand, product name, product type, price, ship win
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-product-launch-page?case=2a03b64f-bf26-4ee8-b8d7-0aeb507e1fcd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-product-launch-page/2a03b64f-bf26-4ee8-b8d7-0aeb507e1fcd/shot_desktop.17d51ec7e5.webp" width="100%" alt="3D Product Launch Page — Smart desk lamp, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Smart desk lamp</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/3d-product-launch-page?case=2a03b64f-bf26-4ee8-b8d7-0aeb507e1fcd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-product-launch-page?case=6eaf2dc4-6600-40a8-bb53-cafbfd5158c6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-product-launch-page/6eaf2dc4-6600-40a8-bb53-cafbfd5158c6/shot_desktop.13b90273ff.webp" width="100%" alt="3D Product Launch Page — Smart desk lamp, built by GLM-5.4 in ZCode"></a><br>
+<b>Smart desk lamp</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/3d-product-launch-page?case=6eaf2dc4-6600-40a8-bb53-cafbfd5158c6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-product-launch-page?case=0281f5ff-4fa7-444e-812f-7529d7ded48a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-product-launch-page/0281f5ff-4fa7-444e-812f-7529d7ded48a/shot_desktop.991782b253.webp" width="100%" alt="3D Product Launch Page — Indoor grow light, built by Gemini 4 Carbon in Cursor"></a><br>
 <b>Indoor grow light</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Carbon in Cursor · <a href="https://vibefather.ai/templates/3d-product-launch-page?case=0281f5ff-4fa7-444e-812f-7529d7ded48a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-product-launch-page?case=f684461a-f33d-40cc-b490-6d48eaa4ad01&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-product-launch-page/f684461a-f33d-40cc-b490-6d48eaa4ad01/shot_desktop.2eb0c5eb53.webp" width="100%" alt="3D Product Launch Page — Smart desk lamp, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Smart desk lamp</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/3d-product-launch-page?case=f684461a-f33d-40cc-b490-6d48eaa4ad01&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-product-launch-page?case=565fdd79-8b10-42f0-95b2-661affda944f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-product-launch-page/565fdd79-8b10-42f0-95b2-661affda944f/shot_desktop.9274cd092a.webp" width="100%" alt="3D Product Launch Page — Smart desk lamp, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>Smart desk lamp</b><br>
@@ -63,33 +82,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A crowdfunding hardware team: set BRAND and PRODUCT_NAME to your device, put your reservation link behind the preorder block and rewrite the four chapters around your campaign milestones.
-- A studio lighting maker: keep the lamp geometry but widen the head and shift the color stops toward daylight and tungsten, then rewrite the spec sheet with your output and color temperature figures.
-- A plant-care brand selling a grow light: set PRODUCT_TYPE to indoor grow light, retitle the chapters around spectrum and schedule, and point AUDIENCE at home growers.
-- An industrial designer's portfolio: set BRAND to your studio, replace PRICE and SHIP_WINDOW with project details and use the four chapters to walk through your design decisions.
+- A small hardware startup: set BRAND and PRODUCT_NAME to your device, use PRICE and SHIP_WINDOW for the preorder block, and rewrite the four chapters around your product's real use cases.
+- A crowdfunding campaign: point AUDIENCE at your backers, replace the spec sheet rows with campaign figures, and reshape the lamp constants into your reward product.
+- A product designer launching a reading lamp: keep the Focus and Night chapters, swap Warm and Rhythm for your own light modes, and change the color stops to your finishes.
+- A grow-light maker: set PRODUCT_TYPE to indoor grow light, reshape the lamp into a bar fixture, and rewrite the spec sheet around spectrum and coverage.
 
 ## FAQ
 
-### How do I change the lamp into a different product, like a grow light or a reading lamp?
-The 3D Product Launch Page builds its lamp from short, commented constants in the scene code, so you reshape the geometry rather than swap a model file. Change the base, arm and head proportions and the color stops the light moves between, then rewrite the chapter copy in the content file to match. The layout, scroll keyframes and UI accents stay as they are.
+### How do I change the lamp on the 3D Product Launch Page into a different product?
+The lamp on the 3D Product Launch Page is built in three.js from short, commented constants, so you reshape it by editing the geometry values rather than replacing a model file. You can turn the desk lamp into a grow light, a studio key light or a reading lamp, then adjust the color stops to match. The layout and scroll choreography stay as they are.
 
-### Can I use the 3D Product Launch Page for a crowdfunding preorder campaign?
-The 3D Product Launch Page is built for exactly that: a single-page launch site with four feature chapters, a hairline spec sheet and a preorder call to action. Set BRAND, PRODUCT_NAME, PRODUCT_TYPE, PRICE, SHIP_WINDOW and AUDIENCE in the content file, then rewrite the Focus, Warm, Night and Rhythm chapters around your campaign. The preorder block is static UI only, so connect it to your own reservation or mailing list.
+### What can I customize on the Lumen Drift launch page before publishing?
+The 3D Product Launch Page keeps all copy and variables in one content file: BRAND, PRODUCT_NAME, PRODUCT_TYPE, PRICE, SHIP_WINDOW and AUDIENCE. Change those six values, then rewrite the four chapter texts (Focus, Warm, Night, Rhythm), the spec sheet rows and the preorder block to fit your product. The layout, type, colors and scroll motion stay as described.
 
-### What do I need to change first after downloading the 3D Product Launch Page?
-Start in the content file: set BRAND, PRODUCT_NAME, PRODUCT_TYPE, PRICE, SHIP_WINDOW and AUDIENCE, then rewrite every headline, chapter paragraph and spec row to fit your product, keeping the same lengths and tone. After that, adjust the lamp's geometry and color stops if your object differs from a desk lamp. The near-black palette, Space Grotesk headlines and scroll choreography can stay untouched.
+### Can I use the 3D Product Launch Page for a client project or a crowdfunding campaign?
+The 3D Product Launch Page is a Pro template: commercial and client use needs Pro, which also gives you the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are for personal, non-commercial use only. Small hardware teams, crowdfunding campaigns and product designers are the intended audience for the preorder page.
 
-### Does the 3D lamp animation still work for visitors who turn on reduced motion?
-Yes. The 3D Product Launch Page detects reduced motion and skips the scroll animation, jumping straight to each lamp pose instead of interpolating between keyframes. Visitors still see the lamp in its chapter poses and read the same copy, spec sheet and preorder block. The GSAP ScrollTrigger choreography and Lenis inertial scrolling are what get bypassed, not the content.
+### How does the lamp move and change color as I scroll the launch page?
+The 3D Product Launch Page uses a keyframe table where each section has a pose, a camera position and a light color. GSAP ScrollTrigger interpolates between those keyframes as you scroll through the four chapters, and Lenis provides the inertial scrolling. The lamp turns on its base, bends at both hinges and tilts its head, while the light shifts between cool white, amber and violet.
 
-### Can I use the 3D Product Launch Page for a client project?
-Commercial and client use of the 3D Product Launch Page requires Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### What happens to the 3D animation when a visitor has reduced motion turned on?
+With reduced motion enabled, the 3D Product Launch Page skips the scroll animation and jumps to each pose instead. Visitors still see the lamp in the correct position and color for every chapter, along with the copy, spec sheet and preorder block. The live readout in the corner and the UI accents that follow the lamp's light color remain in place.
 
 ### How do I build a 3D product launch page with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-product-launch-page, replace [BRAND], [PRODUCT_NAME], [PRODUCT_TYPE] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Product Launch Page demo?
-The Indoor grow light case was built by Gemini 4 Carbon in Cursor; the Smart desk lamp case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Smart desk lamp case was built by MiniMax M4 in MiniMax Code; the Smart desk lamp case was built by GLM-5.4 in ZCode; the Indoor grow light case was built by Gemini 4 Carbon in Cursor; the Smart desk lamp case was built by Kimi K3.1 Pro in Kimi Code; the Smart desk lamp case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Product Launch Page template use?
 3D Product Launch Page is a single-page site built with GSAP, Three.js and Plain HTML, with text animation, scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

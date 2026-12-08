@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A product designer: set NAME, ROLE and FIELD to your discipline, swap the engineer projects for case studies with before and after outcomes, and keep the leveled skills in plain words.
-- A recent graduate: shorten the experience timeline to internships and coursework, move education and certifications above projects, and set BASE to the city you want to work in.
-- A freelance consultant: set FIELD to your niche, turn the projects into client engagements with results, and use the availability footer to state your current booking window.
-- A career changer: keep the editorial layout, rewrite the summary around transferable work, and group skills by what you can do rather than by tools you have used.
+- A product designer: set ROLE to Product Designer and FIELD to design systems, then swap the backend bullets for shipped flows and measured outcomes in the projects section.
+- A new graduate: keep the timeline short, lead with education and certifications, and rewrite the summary to name the field you are entering and the work you have already done.
+- A freelance consultant: change ROLE to your discipline, use the projects section for client engagements, and point the availability footer at your booking link.
+- A career changer: set FIELD to the domain you are moving into, rewrite each bullet to show transferable results, and use the summary to explain the switch in plain first person.
 
 ## FAQ
 
 ### Is there a free personal CV website template I can build with AI?
-Yes. The Personal Resume Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You get the full brief, the one-page layout with masthead, summary, experience timeline, leveled skills, projects and education, plus a print stylesheet that turns the page into a designed A4 PDF. Commercial or client use needs Pro.
+The Personal Resume Website template on VibeFather is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build your own CV site at no cost. Commercial or client work needs Pro, and Pro members also get the full prompt and the source code of the demos. The template is a single page and runs entirely in the browser.
 
-### How does the Download PDF button work on the Personal Resume Website template?
-The Download PDF button calls the browser's print dialog, and a dedicated print stylesheet does the rest. It sets the page to one A4 sheet with real margins, expands links as full URLs, removes motion, reflows sections and places the portrait in the header. There is no PDF library and no file server — whatever the print dialog previews is the PDF you save.
+### How does the Download PDF button turn my resume into a designed A4 page?
+The Personal Resume Website template's Download PDF button calls the browser's print dialog, and a dedicated print stylesheet takes over from there. It sets one A4 page with real margins, expands links into visible URLs, removes motion and reflows the sections, and places the portrait in the print header. The result is a designed PDF rather than a screenshot, with no PDF library involved.
 
-### What do I need to change to make this resume template my own?
-Set the four variables — NAME, ROLE, FIELD and BASE — then rewrite the copy in the single content file. That covers the masthead, the summary, the experience timeline with two achievement bullets per role, the leveled skill groups, three projects with what, why and why-it-mattered lines, education and certification rows, and the contact links. Replace the placeholder portrait with your own photo.
+### What do I need to change to make this resume template mine?
+Set the four variables in the Personal Resume Website template: NAME, ROLE, FIELD and BASE. Then rewrite the copy in the single content file, covering the summary, the experience bullets, the leveled skills, the three projects, education and certifications. The default content follows an invented staff backend engineer in Berlin, but the layout and tone hold for any profession once the name, role, field and city are yours.
 
-### Can I use this resume website as a personal CV website example for a non-technical profession?
-Yes. The default content follows an invented staff backend engineer in Berlin, but the layout suits any profession. Change NAME, ROLE, FIELD and BASE — for instance a product designer in Lisbon or a marketing manager in Toronto — and rewrite every line in the content file. The experience timeline, leveled skills in plain words and project cards work the same for any field.
+### What does a personal resume website example like this one include?
+The Personal Resume Website template includes a masthead with your name, role, contact links and a Download PDF button, a first-person summary, an experience timeline with year spans and two achievement bullets per role, skills grouped and leveled in plain words, three projects with what and why lines, compact education and certification rows, and a screen-only availability footer. A professional portrait anchors the masthead and is replaced with your own photo.
 
-### How do I build a personal resume website like this with an AI coding agent?
-Paste the Personal Resume Website prompt into an AI coding agent such as Claude Code, Codex, Cursor, Windsurf or Gemini CLI, or run npx vibefather add personal-resume-website. The agent scaffolds a Vite, React and Tailwind CSS site with Motion scroll reveals, a cobalt accent and the print stylesheet. Two live demos were built from this prompt, by GLM-5.3 in ZCode and DeepSeek V4.1 Flash in DeepSeek Harness.
+### How do I swap the placeholder portrait for my own photo?
+Replace the portrait image file in the Personal Resume Website template with your own photograph, keeping the same path so the masthead and the print header both pick it up. The default portrait is an AI-generated placeholder, so a real headshot is the better choice for recruiters. Keep the image dimensions close to the original so the masthead and the A4 print layout stay balanced.
 
 ### How do I build a personal resume website with AI?
 Copy the prompt from this page or run npx vibefather add personal-resume-website, replace [NAME], [ROLE], [FIELD] and [BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add personal-resume-website
 The Product designer resume case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Backend engineer resume case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Personal Resume Website template use?
-Personal Resume Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Personal Resume Website is a single-page site built with Tailwind CSS, React and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Personal Resume Website template for a client or a business?
 The Personal Resume Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

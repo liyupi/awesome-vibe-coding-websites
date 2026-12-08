@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A conservation materials supplier: set BRAND and MILL_EMAIL to your studio, then swap the pigment list for the archival minerals and binders you stock and point the inquiry band at your batch requests.
-- A contemporary oil painter's colour range: use HERO_HEADLINE for your own pigment line, set TUBE_BASE to your tube price and replace the gallery plates with your own tubes, palette and linen photographs.
-- A mineral pigment importer: set MILL_CITY to your sourcing region, rewrite the mulling protocol for your grinding process and use the studio to show drying times for each imported earth.
-- An art school or workshop studio: keep the studio and painter's box drawer, set BRAND to the school, and replace the custom batch inquiry band with a note about your pigment-making courses and studio visits.
+- A conservation supplier: set BRAND and MILL_CITY to your lab, rewrite the pigment list for your archival pigments, and point the custom batch inquiry band at your conservation clients.
+- A solo oil painter selling handmade paints: set TUBE_BASE to your 40ml tube price and use the Painter's Box Drawer to collect saved recipes as a mailing list.
+- A workshop studio: keep the mulling protocol section but replace the stone-mulling stages with your own class schedule and link the hero action to your booking form via MILL_EMAIL.
+- An art-materials school: use the three archival gallery plates to show student work, and change the studio inquiry band into an enrolment form for pigment-making courses.
 
 ## FAQ
 
-### What does the pigment studio on the Artisan Mineral Oil Paint Mill template actually do?
-The Pigment Lightfastness, Opacity & Drying Studio lets a visitor pick a mineral pigment such as Genuine Lapis Ultramarine PB29 or Cinnabar Vermilion PR106, a cold-pressed oil binder, and a film mode of Opaque Impasto, Translucent Glaze or Veil Scumble. It then renders a live SVG optical glaze swatch over toned linen plus an oxidative touch-dry curve in days, with ASTM permanence, pigment-to-oil ratio and particle micron grind.
+### What is the Pigment Lightfastness, Opacity & Drying Studio on this page and how does it work?
+The studio is the signature interactive section of the Artisan Mineral Oil Paint Mill template. A visitor picks a natural mineral pigment such as lapis ultramarine, malachite, cinnabar vermilion, Cyprus raw umber or Roman yellow ochre, then a cold-pressed oil binder and a film mode (opaque impasto, translucent glaze or veil scumble). The page renders a live SVG glaze swatch over toned linen plus an oxidative touch-dry curve in days, with permanence rating, pigment-to-oil ratio, particle grind and tube price.
 
-### How do I set my own pigment mill name, city and tube price in this template?
-Five variables drive the Artisan Mineral Oil Paint Mill template: BRAND for the mill name, MILL_CITY for the workshop cities, HERO_HEADLINE for the opening line, TUBE_BASE for the starting 40ml hand-filled tube price, and MILL_EMAIL for the studio inquiry address. Replace them in the content file, then rewrite the headlines and paragraphs that mention the defaults so the copy matches your own mill.
+### Can painters save the pigment and binder combinations they configure on the site?
+Yes. The Artisan Mineral Oil Paint Mill template includes a Painter's Box Drawer that slides over the page and stores each configured pigment, oil and film mode combination in localStorage, so a visitor's saved recipes survive a page reload in the same browser. The drawer is part of the single landing page and needs no backend, which keeps the site a static build.
 
-### Can I use the Artisan Mineral Oil Paint Mill prompt for a client's art materials studio?
-Commercial and client work with the Artisan Mineral Oil Paint Mill template needs Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. On a Pro template the brief, stack and variables are public and the full prompt plus the demo source code come with Pro membership, so you can adapt the mill site for a client's pigment or conservation supply business.
+### How do I change the mill name, city and tube price in the Artisan Mineral Oil Paint Mill template?
+Edit the five variables in the content file: BRAND for the mill name, MILL_CITY for the workshop cities, HERO_HEADLINE for the top headline, TUBE_BASE for the starting 40ml hand-filled tube price, and MILL_EMAIL for the studio enquiry address. The prompt keeps all copy, image paths and links in one content file keyed by section, so you can swap the text without touching the layout or the pigment studio logic.
 
-### What are the three gallery plates and the mulling protocol in this template?
-The Three-Plate Archival Colourman Gallery shows unlabelled brushed-aluminum tubes with raw mineral ores, an oiled walnut glaze palette with hog-bristle brushes, and raw stretched Belgian portrait linen in the studio. Below it, the Porphyry Mulling & Cold-Pressed Oil Tempering Protocol walks through stone mulling on porphyry slabs with linseed oils, and the page closes with a Custom Batch Milling & Studio Supply Inquiry Band.
+### Who is the Artisan Mineral Oil Paint Mill template designed for?
+The Artisan Mineral Oil Paint Mill template suits fine-art natural pigment mills, museum conservation suppliers, archival art-materials studios and contemporary oil painters who want a scholarly product page rather than a generic shop. Its sections are built around single-mineral chroma, zero-filler stone mulling and archival permanence, with a gallery of tubes and raw ores, a mulling and oil tempering protocol, and a custom batch inquiry band for studio supply.
 
-### How do I change the mineral pigments, oils and drying curves in the studio?
-The five pigments with their Colour-Index codes, hex swatches, opacity values and drying-day curves, the three cold-pressed oils and the three film modes all live in one content file. Edit those entries to match the minerals and binders you actually sell, then check that the SVG glaze swatch and touch-dry curve still read correctly for each new combination on desktop and on a phone.
+### Can I use the Artisan Mineral Oil Paint Mill template for a client's pigment or art-materials business?
+Commercial and client use of the Artisan Mineral Oil Paint Mill template needs Pro. Pro members see the full prompt for this template, along with its brief, stack and variables, and the source code of the live demos comes with Pro. The published DESIGN.md and the prompts of free templates are licensed for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build an artisan mineral oil paint mill with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisan-mineral-oil-paint-mill, replace [BRAND], [MILL_CITY], [HERO_HEADLINE] and [TUBE_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add artisan-mine
 The Porphyry & Lapis — Mineral Oils case was built by GLM-5.4 in ZCode; the Muller & Earth — Fine Pigments case was built by GPT-6.2 Sol in Codex; the Porphyry & Lapis — Mineral Oils case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Artisan Mineral Oil Paint Mill template use?
-Artisan Mineral Oil Paint Mill is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Artisan Mineral Oil Paint Mill is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Artisan Mineral Oil Paint Mill template free to use?
 Artisan Mineral Oil Paint Mill is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

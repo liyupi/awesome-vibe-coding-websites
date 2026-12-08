@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A bespoke wedding stationer: set BRAND to the studio and swap the three mill stocks for your invitation papers, keeping the vermilion seal and edition configurator for save-the-date suites.
-- An architectural monograph publisher: use PRESS_CITY for your studio city and rewrite the archive plates around your case-bound books, with the configurator quoting 100 and 250 copy runs.
-- A luxury hotel commissioning print collateral: set HERO_HEADLINE to your property's line and replace the bindery stitches with menu, folio and guest-book formats for the configurator.
-- A bookbinder taking commissions: set EDITION_BASE to your starting 25-copy price, point PRESS_EMAIL at your inbox and keep the swatch drawer as the inquiry record for each client.
+- A wedding stationer: set BRAND and EDITION_BASE to your studio and invitation pricing, then rewrite the specifier stocks and impression methods for your paper and foil options.
+- An architectural monograph publisher: swap the archive photographs for book spreads and point the commission band at your editorial calendar and PRESS_EMAIL.
+- A luxury hotel group: keep the hero and archive, rewrite the craft process for your in-house print collateral and link the swatch drawer to your brand team's inbox.
+- A bookbinder's portfolio: replace the edition quote with your binding services, keep the three stitches and use the archive section to show finished spines and covers.
 
 ## FAQ
 
-### How does the paper stock and letterpress edition configurator work?
-The Paper Stock & Letterpress Edition Configurator lets a visitor choose one of three mill stocks (600gsm Pure Cotton Rag, 240gsm Translucent Kozo Mulberry or 420gsm Flax Deckle), one of three impression methods (Deep Blind Deboss, Two-Color Carbon & Vermilion or Heated Brass Foil) and one of three bindery stitches, plus an edition run of 25, 100 or 250 copies. A live SVG folio diagram updates sheet texture, deckle edge, bite depth in microns, pH 7.4 archival rating and edition quote, and the selection is saved to a slide-over Swatch & Print Dossier Drawer kept in localStorage.
+### What does the Paper Stock & Letterpress Edition Configurator actually do?
+The Paper Stock & Letterpress Edition Configurator lets a visitor switch between three mill stocks (600gsm Pure Cotton Rag, 240gsm Translucent Kozo Mulberry and 420gsm Flax Deckle), three impression methods (Deep Blind Deboss, Two-Color Carbon & Vermilion and Heated Brass Foil) and three bindery stitches. Each choice updates a live tactile SVG folio diagram, the impression bite in microns, the archival pH rating, press setup hours and the edition quote, which saves to localStorage.
 
-### What do I change first to make this bindery template my own?
-Start with the five variables in the content file: set BRAND to your mill or bindery name, PRESS_CITY to your city, PRESS_EMAIL to your inquiry address, EDITION_BASE to your starting 25-copy edition price and HERO_HEADLINE to a six-to-ten-word tactile line. Then rewrite every headline, label and paragraph for your own paper stocks, impression methods and binding stitches, since the default copy describes the fictional Karta & Platen mill and its three stocks and stitches.
+### How do I change the brand name, press city and starting edition price?
+The Fine-Paper & Letterpress Bindery template keeps its content in one content file, so you edit BRAND, PRESS_CITY, PRESS_EMAIL, EDITION_BASE and HERO_HEADLINE there and the hero, footer, inquiry links and edition quote follow. Because the default copy is written for Karta & Platen in Kyoto & Bologna, rewrite every headline and paragraph for your own mill or bindery at the same length and tone.
 
-### Can I use this letterpress template for a client's print studio website?
-Commercial and client use of the Fine-Paper & Letterpress Bindery template needs a Pro membership, which is also what unlocks the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. The template ships as a single landing page, so a client studio site would be built around that page and its configurator rather than a multi-page site.
+### Can I use this template for a client's stationery or monograph studio?
+Commercial and client work with the Fine-Paper & Letterpress Bindery template needs a Pro membership, which also unlocks the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. A stationery studio site built for a paying client therefore falls under Pro, not the free tier.
 
-### Which sections does the Fine-Paper & Letterpress Bindery template include?
-The template has a raking-light hero with a deckle-edge cotton folio, the interactive Paper Stock & Letterpress Edition Configurator with its Swatch & Print Dossier Drawer, a Three-Plate Press & Bindery Archive (blind-debossed relief macro, cast-iron platen letterpress, exposed kettle-stitch linen spine), a Mill-to-Bindery craft process pairing a brass type case with a timber paper-drying loft, and a Sample Swatch Folio & Monograph Commission band that drives inquiries to PRESS_EMAIL.
+### Which sections and pages come with the bindery template?
+The Fine-Paper & Letterpress Bindery template is a single landing page with five parts: a raking-light hero showing deckle-edge cotton sheets, the interactive Paper Stock & Letterpress Edition Specifier with its slide-over Swatch & Print Dossier Drawer, a Three-Plate Press & Bindery Archive, a Mill-to-Bindery Craft Process pairing the brass type case and paper-drying loft, and a Sample Swatch Folio & Monograph Commission band. There is no separate contact or pricing page.
 
-### How do I turn the edition configurator into real sample and print-run requests?
-Point the commission band and the Swatch & Print Dossier Drawer at your own process: set PRESS_EMAIL to the address that should receive sample folio and print-run inquiries, set EDITION_BASE to your real starting edition price, and edit the three stocks, three impression methods and three stitches in the content file so they match what your press actually offers. Visitors configure an edition, then send the details to that address.
+### How do I add a sample swatch request or commission inquiry form to the bindery site?
+The Fine-Paper & Letterpress Bindery template ships without a form or backend, so the commission band and the Swatch & Print Dossier Drawer currently point to PRESS_EMAIL. To collect requests, replace that mail link with a form that posts to your own form service, and keep the configured stock, impression method, stitch and edition run as hidden fields so the inquiry arrives with the visitor's specifier choices attached.
 
 ### How do I build a Fine-Paper & letterpress bindery with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fine-paper-letterpress-bindery, replace [BRAND], [PRESS_CITY], [HERO_HEADLINE] and [EDITION_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add fine-paper-l
 The Sora Rag Press — Archival Books case was built by MiniMax M4 in MiniMax Code; the Karta & Platen — Paper & Bindery case was built by GLM-5.4 in ZCode; the Karta & Platen — Paper & Bindery case was built by GPT-6.2 Sol in Codex; the Karta & Platen — Paper & Bindery case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Fine-Paper & Letterpress Bindery template use?
-Fine-Paper & Letterpress Bindery is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Fine-Paper & Letterpress Bindery is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Fine-Paper & Letterpress Bindery template free to use?
 Fine-Paper & Letterpress Bindery is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

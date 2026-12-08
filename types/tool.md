@@ -2,7 +2,7 @@
 
 > 
 
-3 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/tool?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+14 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/tool?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -25,6 +25,82 @@
 <b><a href="../templates/pathfinding-algorithms-visualizer">Pathfinding Algorithms Visualizer</a></b><br>
 <sub>Interactive grid, hex, maze, and city-road pathfinding lab comparing BFS, Dijkstra, Greedy Best-First, and A* with live pseudocode.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/pathfinding-algorithms-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/pathfinding-algorithms-visualizer/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-film-color-grading-lut-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/tactile-film-color-grading-lut-lab/8d272402-30cb-4cdf-8503-b98bc4b70abf/shot_desktop.66b5d51709.webp" width="100%" alt="Tactile Film Color Grading LUT Lab website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/tactile-film-color-grading-lut-lab">Tactile Film Color Grading LUT Lab</a></b> <sup>PRO</sup><br>
+<sub>Darkroom cinema color-grading desk with live Canvas RGB scopes, 3-way color wheels, Before/After wipe, and .cube 3D LUT export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-film-color-grading-lut-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/tactile-film-color-grading-lut-lab/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/vinyl-record-sleeve-label-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/vinyl-record-sleeve-label-studio/e1212163-5396-431c-b7f6-0d7a0a6ee8c9/shot_desktop.d5f3f42f13.webp" width="100%" alt="Vinyl Record Sleeve Label Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/vinyl-record-sleeve-label-studio">Vinyl Record Sleeve Label Studio</a></b> <sup>PRO</sup><br>
+<sub>12-inch vinyl LP sleeve, Japanese obi-strip &amp; center label studio with 6 cover archetypes, spinning disc peek, and 2x PNG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/vinyl-record-sleeve-label-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/vinyl-record-sleeve-label-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/euclidean-polymeter-groove-sequencer/bb26a4f5-3e2c-468f-a140-ede0ac02494f/shot_desktop.e80425e897.webp" width="100%" alt="Euclidean Polymeter Groove Sequencer website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/euclidean-polymeter-groove-sequencer">Euclidean Polymeter Groove Sequencer</a></b> <sup>PRO</sup><br>
+<sub>Tactile 6-track Euclidean polymeter drum &amp; acid bass synth with Web Audio engine, concentric SVG polygons, and MIDI export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/euclidean-polymeter-groove-sequencer/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-ambient-soundscape-field-mixer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/tactile-ambient-soundscape-field-mixer/2eedf8ec-afa6-4cca-9515-ee62f08d9662/shot_desktop.6e532f34c5.webp" width="100%" alt="Tactile Ambient Soundscape Field Mixer website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/tactile-ambient-soundscape-field-mixer">Tactile Ambient Soundscape Field Mixer</a></b> <sup>PRO</sup><br>
+<sub>Machined field-recorder Web Audio ambient soundscape mixer with 6 procedural channels, analog VU needles, and sleep timer.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-ambient-soundscape-field-mixer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/tactile-ambient-soundscape-field-mixer/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/fluid-typography-scale-grid-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/fluid-typography-scale-grid-lab/be810512-1aac-4d1a-b6ff-b4b7ec8dd833/shot_desktop.6cce7673bf.webp" width="100%" alt="Fluid Typography Scale &amp; Grid Lab website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/fluid-typography-scale-grid-lab">Fluid Typography Scale &amp; Grid Lab</a></b> <sup>PRO</sup><br>
+<sub>Swiss editorial typography workbench calculating modular ratios, CSS clamp() tokens, line-measure grades, and WCAG contrast.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/fluid-typography-scale-grid-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/fluid-typography-scale-grid-lab/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/studio-acoustic-room-mode-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/studio-acoustic-room-mode-simulator/49d0f47b-ad18-4a63-95c1-49aba2806a9d/shot_desktop.b373120a9a.webp" width="100%" alt="Studio Acoustic Room Mode Simulator website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/studio-acoustic-room-mode-simulator">Studio Acoustic Room Mode Simulator</a></b> <sup>PRO</sup><br>
+<sub>Tactile studio acoustics lab plotting 30-300Hz room modes, 2D standing-wave pressure heatmaps, bass traps, and Web Audio.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/studio-acoustic-room-mode-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/studio-acoustic-room-mode-simulator/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/camera-lens-optical-depth-of-field-lab/0766a1f4-8015-488d-bc9c-7cba4701371a/shot_desktop.392c019e73.webp" width="100%" alt="Camera Lens Optical Depth-of-Field Lab website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/camera-lens-optical-depth-of-field-lab">Camera Lens Optical Depth-of-Field Lab</a></b> <sup>PRO</sup><br>
+<sub>Tactile machined-aluminum optical lens lab with live 9-blade SVG aperture iris, focal raytrace cone, and Canvas bokeh preview.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/camera-lens-optical-depth-of-field-lab/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/swiss-kinetic-typography-poster-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/swiss-kinetic-typography-poster-studio/793f1f67-1837-4075-bb37-d88adfe3ffef/shot_desktop.0bc710c224.webp" width="100%" alt="Swiss Kinetic Typography Poster Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/swiss-kinetic-typography-poster-studio">Swiss Kinetic Typography Poster Studio</a></b> <sup>PRO</sup><br>
+<sub>International Typographic Style kinetic poster studio with 6 Swiss grids, motion scrubber, 2x PNG Canvas &amp; SVG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/swiss-kinetic-typography-poster-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/swiss-kinetic-typography-poster-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/tactile-polyrhythm-metronome-trainer-lab/755b8aea-2dff-4ba5-848e-a2dd4556f7d7/shot_desktop.aac6d4617b.webp" width="100%" alt="Tactile Polyrhythm Metronome Trainer Lab website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/tactile-polyrhythm-metronome-trainer-lab">Tactile Polyrhythm Metronome Trainer Lab</a></b> <sup>PRO</sup><br>
+<sub>Horological Web Audio API polyrhythm trainer with rotating beat rings, rotary aluminum BPM dial, Tap Tempo, and speed ramp.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/tactile-polyrhythm-metronome-trainer-lab/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/bento-milestone-metric-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/bento-milestone-metric-card-studio/3a712062-404a-45b8-8bc2-0c2c8bb2e299/shot_desktop.501a941aa0.webp" width="100%" alt="Bento Milestone Metric Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/bento-milestone-metric-card-studio">Bento Milestone Metric Card Studio</a></b> <sup>PRO</sup><br>
+<sub>Modular founder milestone &amp; MRR bento card designer with 6 editorial themes, aspect ratios, and offline 2x PNG Canvas export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/bento-milestone-metric-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/bento-milestone-metric-card-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/app-store-screenshot-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/app-store-screenshot-mockup-studio/ce153dce-d7ba-4d09-bab0-f1aa8952d59d/shot_desktop.42a23e8e12.webp" width="100%" alt="App Store Screenshot Mockup Studio website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/app-store-screenshot-mockup-studio">App Store Screenshot Mockup Studio</a></b> <sup>PRO</sup><br>
+<sub>Panoramic 5-slide mobile store screenshot studio with cross-slide mesh backdrops, custom screenshot upload, and 2x PNG export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/app-store-screenshot-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/app-store-screenshot-mockup-studio/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

@@ -16,8 +16,8 @@ Below the hero are a scrolling ticker of game titles, a grid of cartridge-shaped
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Landing Page](../../types/landing-page.md), [Browser Game](../../types/game.md) |
-| Style | [Retro](../../styles/retro.md), [Pixel Art](../../styles/pixel.md), [Dark](../../styles/dark.md) |
-| Effects | Text Animation, Marquee, Micro-interactions |
+| Style | [Pixel Art](../../styles/pixel.md), [Retro](../../styles/retro.md), [Dark](../../styles/dark.md) |
+| Effects | Marquee, Text Animation, Micro-interactions |
 | Stack | Vite 5 + vanilla TypeScript + Hand-written vanilla CSS |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -67,27 +67,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A retro arcade bar: set BRAND to the bar's name, rewrite STUDIO_PITCH around cabinets and drinks, and replace the game cards with your machines and weekly tournaments.
-- A game jam team: point HERO_GAME at your jam entry, keep the high-score board, and swap the cartridge grid for the other entries you built that weekend.
-- A pixel artist's portfolio: set BRAND to your handle, change HOME_BASE to your city, and replace the game list with commissioned sprite sets and animation reels.
-- An indie publisher: use STUDIO_PITCH to describe your catalogue, swap the game cards for released titles, and rename NEWSLETTER_NAME to your release announcement list.
+- A retro arcade bar: set BRAND to your venue, HERO_GAME to your house cabinet game and HOME_BASE to your city, then list your machines as cartridge cards.
+- An indie studio launching a game jam: keep the runner, point STUDIO_PITCH at the jam theme and swap the ticker for the jam schedule.
+- A pixel artist's portfolio: set BRAND to your handle, rename HERO_GAME after your best piece and turn the cartridge grid into a gallery of sprites.
+- A small studio's newsletter drive: set NEWSLETTER_NAME to your list, rewrite the studio manifesto and link the newsletter form to your mailing tool.
 
 ## FAQ
 
-### What is included in the Arcade Game Studio Landing Page template?
-The Arcade Game Studio Landing Page template is a single-page site with a CSS-drawn arcade cabinet hero, a playable canvas runner called Lantern Dash, a top-five high-score board with three-letter initials saved in localStorage, a scrolling ticker of game titles, cartridge-shaped game cards, a studio section with stat counters and a short manifesto, a newsletter sign-up, and a footer. All sprites and illustrations are drawn in code, so there are no image files to license.
+### How does the playable runner game in the Arcade Game Studio Landing Page hero work?
+The Arcade Game Studio Landing Page template puts a canvas runner called Lantern Dash inside a CSS-drawn arcade cabinet. A hooded pixel courier with a lantern runs across night rooftops, jumping chimneys and ducking low-flying moths while the speed slowly rises. Players use Space and the arrow keys on desktop, or taps, swipes and two large on-screen buttons on phones. The game has attract, playing, paused and game-over states, plus a score counter.
 
-### How do I change the studio name, hero game and newsletter name in the Arcade Game Studio Landing Page?
-The Arcade Game Studio Landing Page template keeps its settings in one content file. Change BRAND for your studio name, HERO_GAME for the playable runner's title, STUDIO_PITCH for the one-line description that follows the brand, HOME_BASE for your city and NEWSLETTER_NAME for the sign-up. Then swap the games list and the pixel grids to match your own titles and art.
+### How do I save and display high scores on an arcade game studio website?
+The Arcade Game Studio Landing Page template keeps a top-five high-score board next to the cabinet with three-letter initials entry. Scores are saved in localStorage, the board can be reset, and the best score also appears in the ticker below. Every localStorage access is wrapped so private browsing falls back to in-memory state instead of throwing. There is no backend, server code or external API, so scores stay on the visitor's own device.
 
-### Can I use the Arcade Game Studio Landing Page for a retro arcade bar instead of a game studio?
-Yes. The Arcade Game Studio Landing Page template suits indie studios, game jams, retro arcade bars, pixel artists and small teams that want a front page people can play. A bar would set BRAND to its name, rewrite STUDIO_PITCH around drinks and cabinets, change HOME_BASE to its city, and replace the game cards with its machines or events.
+### Can I use the Arcade Game Studio Landing Page template for a retro arcade bar or a game jam?
+Yes. The Arcade Game Studio Landing Page template suits indie studios, game jams, retro arcade bars, pixel artists and any small team that wants its front page to be played as well as read. One live demo is built for a retro arcade bar, alongside two indie game studio versions. You change the brand, the hero game's name, the studio pitch, the home city and the newsletter name in one content file, then swap the game list and pixel grids.
 
-### How does the high-score board work in the Arcade Game Studio Landing Page?
-The Arcade Game Studio Landing Page template stores a top-five high-score board in localStorage, with three-letter initials entry after a run. Visitors can reset the board, and the best score also appears in the ticker below the hero. Every localStorage access is wrapped so private browsing falls back to in-memory state instead of throwing an error.
+### What do I need to change first in the Arcade Game Studio Landing Page template?
+Start in the content file: set BRAND to your studio name, HERO_GAME to your playable game's title, STUDIO_PITCH to your one-line pitch, HOME_BASE to your city and NEWSLETTER_NAME to your newsletter. Then swap the ticker of game titles and the cartridge-shaped game cards, including their code-drawn label art and pixel grids. Layout, colors, type and motion stay as described, so the arcade look holds together while the copy becomes yours.
 
-### Can I use the Arcade Game Studio Landing Page for a client project?
-The Arcade Game Studio Landing Page template is a Pro template. Its brief, stack and variables are public, and Pro members get the full prompt and the source code of the demos for commercial and client work. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### Are there image files to license in the Arcade Game Studio Landing Page template?
+No. Every sprite, icon and illustration in the Arcade Game Studio Landing Page template is drawn in code, so there are no image files to license. The only third-party assets are two Fontsource font packages, Press Start 2P and VT323, both under the OFL-1.1 license and listed in the project's ASSETS.md. The favicon is a 16 by 16 pixel coin drawn as crisp edges.
 
 ### How do I build an arcade game studio landing page with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add arcade-game-studio-landing-page, replace [BRAND], [HERO_GAME], [STUDIO_PITCH] and [HOME_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -96,7 +96,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add arcade-game-
 The Retro arcade bar case was built by Gemini 4 Carbon in Cursor; the Indie game studio case was built by Kimi K3.1 Pro in Kimi Code; the Indie game studio case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Arcade Game Studio Landing Page template use?
-Arcade Game Studio Landing Page is a single-page site built with Plain HTML, with text animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Arcade Game Studio Landing Page is a single-page site built with Plain HTML, with marquee, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Arcade Game Studio Landing Page template free to use?
 Arcade Game Studio Landing Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

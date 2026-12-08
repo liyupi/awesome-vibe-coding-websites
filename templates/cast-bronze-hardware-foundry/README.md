@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A bespoke metal fabricator: set BRAND and FOUNDRY_CITY, swap the three hardware forms for your own pulls and levers, and point FOUNDRY_EMAIL at your trade inbox.
-- A museum fit-out specifier: keep the Living Patina Aging Timeline, set PULL_BASE to your project pricing and rewrite the realized commissions to describe your handrail and door-pull installations.
-- An interior design studio: use the Architect Sample Box band to offer patina samples, set HERO_HEADLINE to your studio's material line and replace the foundry photographs with your own project photography.
-- A small bronze hardware workshop: simplify the Spec Binder to your two or three patinas, set FOUNDRY_CITY to your workshop town and rewrite the four-stage Foundry Protocol around your casting method.
+- A bespoke metal fabricator: set BRAND and FOUNDRY_CITY to your workshop, swap the three hardware forms for your door pulls, levers and railings, and point FOUNDRY_EMAIL at your trade inbox.
+- An architectural hardware showroom: keep the Living Patina Specifier but relabel the four patinas to the finishes you stock, and set PULL_BASE to your showroom trade price.
+- A museum or heritage restoration studio: rewrite the Three-Plate Monograph around your restored bronze commissions and adjust the Foundry Protocol stages to your conservation process.
+- An interior specifier's portfolio: use the Spec Binder Drawer as a project shortlist, replacing the hardware forms with your specified pieces and the door substrates with your project materials.
 
 ## FAQ
 
-### How does the Living Patina Aging Timeline work on the Cast-Bronze Hardware Foundry template?
-The Living Patina Aging Timeline lets a visitor scrub a 0-to-25-year oxidation slider while choosing one of three hardware pieces, four bronze patinas and three door substrates. A live SVG door elevation shifts color across the years and updates cast weight, projection clearance, foundry lead time and trade unit price. The chosen configuration saves to a slide-over Spec Binder Drawer kept in localStorage, so a specifier can return to it later.
+### What does the Living Patina Aging Timeline actually do on the Cast-Bronze Hardware Foundry template?
+The Cast-Bronze Hardware Foundry template includes an interactive specifier where visitors scrub a 0-to-25 Year Living Oxidation Slider. They pick a hardware piece (1200mm Pivot Pull, Weighted Mortise Lever or Fluted Cabinet Bar), a patina (Burnished Silicon Bronze, Oil-Rubbed Umber, Coastal Verdigris or Raw White Bronze) and a door substrate (Honed Travertine, Charred Oak or Pale Plaster). A live SVG door elevation updates the bronze tone, cast weight, projection clearance, foundry lead time and trade unit price, and the selection is saved to localStorage.
 
-### What can I change in the Cast-Bronze Hardware Foundry template without touching the layout?
-The Cast-Bronze Hardware Foundry template keeps its editable copy in one content file, so you can set BRAND, FOUNDRY_CITY, HERO_HEADLINE, PULL_BASE and FOUNDRY_EMAIL and rewrite the headlines, paragraphs, labels and image references to match. The hardware forms, patinas, door substrates, casting stages and realized commissions also live there. Layout, colors, type and motion stay as built, so the page keeps its foundry character while carrying your own foundry name and trade details.
+### How do I set up the template for my own bronze foundry or metal fabricator business?
+Replace the five variables in the Cast-Bronze Hardware Foundry template: BRAND for your foundry name, FOUNDRY_CITY for your location, HERO_HEADLINE for your own headline, PULL_BASE for your starting lever trade price and FOUNDRY_EMAIL for the trade specification address. Then rewrite the copy in every section to match your hardware forms, patinas and commissions, keeping the same length and tone. The hero photograph and the two bench photographs should be swapped for your own cast pieces.
 
-### Can I use the Cast-Bronze Hardware Foundry template for a client project or my own hardware studio?
-The Cast-Bronze Hardware Foundry template is a Pro template, and commercial or client use needs Pro. Pro members see the full prompt, the brief, stack and variables, and get the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. If you are building a page for a working foundry or a paying client, use Pro.
+### Can I use this foundry template for client work or a commercial architecture practice?
+The Cast-Bronze Hardware Foundry template is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt, the source code of the demos and access to the brief, stack and variables. Free templates and every DESIGN.md are licensed for personal, non-commercial use only. If you are building a specifier-facing site for a hardware studio or an architecture practice, Pro is the route.
 
-### Which sections does the Cast-Bronze Hardware Foundry template include for showing a foundry's work?
-The Cast-Bronze Hardware Foundry template opens with a raking-daylight architectural hero and flows into the Living Patina Aging Timeline and Hardware Specifier, a Three-Plate Foundry and Realized Architecture Monograph, a Green-Sand Molding and Hand-Chasing Bench section with a four-stage Foundry Protocol, and an Architect Sample Box and Specification Band. The hero uses a fluted cast-bronze door pull photograph, and the bench section pairs sand-cast levers with bronze cabinet hardware imagery.
+### Which parts of the page should I change first to make it feel like a real foundry?
+Start with BRAND, FOUNDRY_CITY and HERO_HEADLINE so the hero and footer read as your house. Then replace the six foundry photographs with your own cast pulls, levers and handrails, and rewrite the Three-Plate Monograph and the 4-stage Foundry Protocol with your real casting steps. Finally adjust PULL_BASE and the patina keyframes so the specifier shows your actual trade pricing and oxidation colours.
 
-### What should I replace first when adapting the Cast-Bronze Hardware Foundry template to my own foundry?
-Start with BRAND, FOUNDRY_CITY and HERO_HEADLINE so the page introduces your foundry in its own words, then set PULL_BASE to your real starting trade price and FOUNDRY_EMAIL to the address that receives specification requests. Replace the six foundry photographs with your own cast pieces and patina studies, and rewrite the three realized commissions and the four casting stages so they describe your process and your projects rather than the fictional defaults.
+### What is included in the Cast-Bronze Hardware Foundry template besides the homepage?
+The Cast-Bronze Hardware Foundry template is a single landing page built with Vite, React, TypeScript and Tailwind CSS. It includes a raking-daylight hero with a cast-bronze door pull, the Living Patina Aging Timeline and Hardware Specifier with a slide-over Spec Binder Drawer saved in localStorage, a Three-Plate Foundry and Realized Architecture Monograph, a Green-Sand Molding and Hand-Chasing Bench section with a 4-stage Foundry Protocol, and an Architect Sample Box and Specification band.
 
 ### How do I build a Cast-Bronze hardware foundry with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cast-bronze-hardware-foundry, replace [BRAND], [FOUNDRY_CITY], [HERO_HEADLINE] and [PULL_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add cast-bronze-
 The Fonderia Sasso — Silicon Bronze case was built by MiniMax M4 in MiniMax Code; the Fonderie Brume — Cast Bronze case was built by GLM-5.4 in ZCode; the Fonderie Brume — Cast Bronze case was built by GPT-6.2 Sol in Codex; the Fonderie Brume — Cast Bronze case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Cast-Bronze Hardware Foundry template use?
-Cast-Bronze Hardware Foundry is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Cast-Bronze Hardware Foundry is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Cast-Bronze Hardware Foundry template free to use?
 Cast-Bronze Hardware Foundry is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -2,7 +2,7 @@
 
 > Architectural street-furniture B2B showcase with plaza photography, interactive SVG Park Planner, carbon calculator, and spec sheets.
 
-<a href="https://vibefather.ai/templates/outdoor-urban-furniture-manufacturer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/outdoor-urban-furniture-manufacturer/da0b351b-f916-4cdf-bfba-7982e2b99245/webp.c0af319908.webp" width="100%" alt="Outdoor Urban Furniture Manufacturer — Sustainable Street Furniture &amp; Park Planner built by GLM-5.4 and GPT-6.2 Sol"></a>
+<a href="https://vibefather.ai/templates/outdoor-urban-furniture-manufacturer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/outdoor-urban-furniture-manufacturer/da0b351b-f916-4cdf-bfba-7982e2b99245/webp.c0af319908.webp" width="100%" alt="Outdoor Urban Furniture Manufacturer — Sustainable Street Furniture &amp; Park Planner built by GLM-5.4, GPT-6.2 Sol and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/outdoor-urban-furniture-manufacturer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -13,10 +13,10 @@ An editorial B2B civic-architecture flagship in architectural concrete, deep lan
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [Business](../../types/business.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Earthy](../../styles/earthy.md) |
-| Effects | Scroll Animation, Micro-interactions, Custom Svg |
+| Effects | Scroll Animation, Custom Svg, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/outdoor-urban-furniture-manufacturer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -32,6 +32,13 @@ An editorial B2B civic-architecture flagship in architectural concrete, deep lan
 <a href="https://vibefather.ai/templates/outdoor-urban-furniture-manufacturer?case=5906c3bd-a689-43f8-a746-4ecc2dfb0a08&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/outdoor-urban-furniture-manufacturer/5906c3bd-a689-43f8-a746-4ecc2dfb0a08/shot_desktop.632928153c.webp" width="100%" alt="Outdoor Urban Furniture Manufacturer — Nordic architectural site furniture, built by GPT-6.2 Sol in Codex"></a><br>
 <b>Nordic architectural site furniture</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol in Codex · <a href="https://vibefather.ai/templates/outdoor-urban-furniture-manufacturer?case=5906c3bd-a689-43f8-a746-4ecc2dfb0a08&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/outdoor-urban-furniture-manufacturer?case=f7e61aa2-ab25-4b3b-88a4-7febe241cade&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/outdoor-urban-furniture-manufacturer/f7e61aa2-ab25-4b3b-88a4-7febe241cade/shot_desktop.31fe685707.webp" width="100%" alt="Outdoor Urban Furniture Manufacturer — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/outdoor-urban-furniture-manufacturer?case=f7e61aa2-ab25-4b3b-88a4-7febe241cade&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -56,36 +63,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A recycled-timber bench maker: set [BRAND] and [CITY], swap the six modules for your bench range, and keep the Park Planner to show unit counts and CO2 savings.
-- A municipal parks department: use the University Quad preset as a starting layout, replace the case studies with your own plazas, and point the quote drawer at your procurement inbox.
-- A landscape architecture studio: change [HERO_HEADLINE] to your practice line, load the Waterfront Promenade preset in client meetings, and export the spec schedule as a print summary.
-- A bike-rack and wayfinding supplier: keep the Cast-Recycled Bike Arc and Stone Wayfinding Monolith, replace the other modules, and set [SPEC_EMAIL] to your specification desk.
+- A recycled-timber bench workshop: set BRAND to the workshop, swap the six catalog modules for your bench and planter line, and point SPEC_EMAIL at your own specification desk.
+- A municipal parks department: use the Park Planner presets as internal layout sketches for a waterfront promenade, university quad or transit pocket park, then export the spec schedule for procurement.
+- A landscape architecture studio: keep the product modules as a supplier catalog, replace the three civic case studies with your own installations, and attach planner layouts to your quote requests.
+- A sustainable materials supplier: rewrite the Material Sustainability Provenance section around your recycled steel and FSC timber sources, and set WARRANTY_YEARS to your own structural guarantee.
 
 ## FAQ
 
 ### How does the interactive Park Planner work on the Outdoor Urban Furniture Manufacturer template?
-The Park Planner is a top-down SVG plaza blueprint where you pick a product module such as the Architectural Timber Bench or Weathered Copper Canopy Pergola, then click to place it on the grid. A live sidebar totals modules, recycled steel and FSC timber mass, embodied CO2 saved against virgin concrete, and an estimated project budget. You can undo, clear, or load a preset plaza like Waterfront Promenade, University Quad or Transit Pocket Park, then export the spec schedule.
+The Park Planner is a top-down SVG plaza blueprint where you pick a product module — Architectural Timber Bench, Weathered Copper Canopy Pergola, Cast-Recycled Bike Arc, Stone Wayfinding Monolith or Modular Planter Basin — and click to place it on the grid. A live sidebar recalculates total modules, recycled steel and FSC timber mass, embodied CO2 saved against virgin concrete, and an estimated project budget as you place or remove items. Undo, Clear and three preset layouts (Waterfront Promenade, University Quad, Transit Pocket Park) are included.
 
-### Can I download spec sheets and a bill of materials from the Outdoor Urban Furniture Manufacturer template?
-Yes. The Outdoor Urban Furniture Manufacturer template includes downloadable CAD-style spec cards for each of its six products, with dimensional blueprints and wind and load ratings. From the Park Planner you can export a spec schedule as JSON or a print summary, and attach the layout to an architect quote. The quote request drawer is saved in the browser's localStorage so a visitor's draft stays available between visits.
+### What files can a landscape architect export from the Park Planner?
+The Park Planner exports a spec schedule as a JSON file and as a printable summary, and it has an Attach Layout to Architect Quote action that ties the placed modules to the quote request. The site also offers downloadable CAD-style spec cards for the six catalog products, with dimensional blueprints and wind and load ratings. All of this runs in the browser with no backend.
 
-### What should I change first when adapting the Outdoor Urban Furniture Manufacturer template to my own brand?
-Start with the five variables: set BRAND to your manufacturer name, CITY to your foundry and studio location, HERO_HEADLINE to your own architectural line, WARRANTY_YEARS to your structural guarantee, and SPEC_EMAIL to your specification desk address. Then replace the six product modules, their dimensions and unit prices, the three preset plaza layouts, and the three civic case studies in the content file so the planner and catalog match your real range.
+### How do I adapt the Outdoor Urban Furniture Manufacturer template to my own furniture brand?
+Set BRAND to your manufacturer name, CITY to your foundry or studio location, HERO_HEADLINE to a short architectural headline, WARRANTY_YEARS to your structural guarantee and SPEC_EMAIL to your specification desk address. Then rewrite every headline, paragraph, label and image in the content file so they match your values, keeping the same length, tone and structure. The product modules, preset plaza layouts and case studies live in the same content file and can be swapped for your own catalog.
 
-### Who is the Outdoor Urban Furniture Manufacturer template designed for?
-The Outdoor Urban Furniture Manufacturer template suits landscape architects, municipal urban planners, sustainable site-furniture manufacturers and industrial architecture studios. It is built as a B2B showcase: sunlit public-plaza photography, a filterable six-product catalog, material sustainability provenance, civic installation case studies and an architect quote request drawer. The tone is Nordic-Japanese architectural authority with engineering specs rather than a generic industrial catalog.
+### Can I use the Outdoor Urban Furniture Manufacturer template for a client's municipal project?
+Yes, with Pro. The Outdoor Urban Furniture Manufacturer template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so commercial and client work needs Pro.
 
-### Can I use the Outdoor Urban Furniture Manufacturer template for a client project?
-The Outdoor Urban Furniture Manufacturer template is a Pro template, so commercial and client work needs Pro. Pro members see the full prompt and get the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this one is not in that free group. You can install it with the VibeFather CLI command and then adapt the variables and content for the client.
+### Which AI tools built the demo versions of this street-furniture template?
+Three live demos were built from the same published prompt: a Nordic architectural site furniture version by GPT-6.2 Sol in Codex, a Japanese minimalist civic furniture version by GLM-5.4 in ZCode, and a Gemini 4 Neon version by Gemini 4 Neon in Antigravity. You can open each demo from the page and add the template to a project with npx vibefather add outdoor-urban-furniture-manufacturer.
 
 ### How do I build an outdoor urban furniture manufacturer with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add outdoor-urban-furniture-manufacturer, replace [BRAND], [CITY], [HERO_HEADLINE] and [WARRANTY_YEARS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Outdoor Urban Furniture Manufacturer demo?
-The Japanese minimalist civic furniture case was built by GLM-5.4 in ZCode; the Nordic architectural site furniture case was built by GPT-6.2 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Japanese minimalist civic furniture case was built by GLM-5.4 in ZCode; the Nordic architectural site furniture case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Outdoor Urban Furniture Manufacturer template use?
-Outdoor Urban Furniture Manufacturer is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, micro-interactions and custom svg. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Outdoor Urban Furniture Manufacturer is a single-page site built with Tailwind CSS, React and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Outdoor Urban Furniture Manufacturer template free to use?
 Outdoor Urban Furniture Manufacturer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

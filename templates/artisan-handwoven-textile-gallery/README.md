@@ -11,7 +11,7 @@ A sunlit Mediterranean-Nordic gallery storefront for a fictional contemporary st
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Portfolio](../../types/portfolio.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A contemporary rug gallery: set BRAND to your studio name, swap the Woven Editions for your current collection and point the Swatch Box to your trade mailing list.
-- An interior architect's specification site: keep the Room-Scale Planner, relabel the three floor plans to match your project rooms and use GALLERY_EMAIL for specification requests.
-- A botanical dye workshop: replace the dye provenance cards with your madder, indigo and weld notes, and edit the loom essay to describe your own dyeing process.
-- A wall tapestry artist: filter the catalogue to Wall Tapestries, rewrite HERO_HEADLINE around large-scale textile art and set SWATCH_FEE to your sample deposit.
+- A hand-knotted rug studio: set BRAND and GALLERY_CITY to your workshop, rewrite HERO_HEADLINE around your own weave, and replace the six edition cards with your current collections and dye palettes.
+- An interior designer specifying custom carpets: keep the Room-Scale Rug Planner, relabel the three floor plans to your project rooms, and point GALLERY_EMAIL at your studio inbox for trade inquiries.
+- A botanical dye atelier: keep the Tactile Loom and Botanical Dye essay, swap the four dye provenance cards for your madder, indigo and weld batches, and set SWATCH_FEE to your sample kit deposit.
+- A wall tapestry and textile art gallery: filter the catalogue down to Wall Tapestries and Raw Silk Relief, adjust the loom formats to your hanging sizes, and rewrite the trade showroom band for appointment visits.
 
 ## FAQ
 
-### How does the room-scale rug planner work in the Artisan Handwoven Textile Gallery template?
-The Artisan Handwoven Textile Gallery template includes an interactive SVG floor plan where visitors pick one of three rooms (Living Salon, Dining Hall or Gallery Corridor) and toggle loom formats of 200×300cm, 250×350cm, 300×400cm or a Custom Runner. The rug resizes beneath scaled oak furniture footprints and shows live clearance margins, knot count per m², pile height, weaving weeks and a calculated price.
+### What does the Artisan Handwoven Textile Gallery template include for sizing rugs?
+The Artisan Handwoven Textile Gallery template includes an interactive SVG Room-Scale Rug Planner. You pick one of three floor plans — Living Salon, Dining Hall or Gallery Corridor — then toggle 200×300cm, 250×350cm, 300×400cm or Custom Runner. The top-down plan resizes the rug under scaled oak furniture and shows clearance margin in cm, knot count per m², pile height in mm, estimated loom weaving weeks and the exact price.
 
-### Can I use the Artisan Handwoven Textile Gallery template for a client's rug studio?
-Commercial and client use of the Artisan Handwoven Textile Gallery template requires Pro, which also includes the full prompt and the source code of the demos. Free use covers personal, non-commercial projects, and every DESIGN.md is free under CC BY-NC 4.0. The template shows its brief, stack and variables publicly, so you can review the structure before building for a client.
+### How do I add a swatch box and trade inquiry drawer to my rug gallery site?
+The Artisan Handwoven Textile Gallery template already ships a slide-over Swatch Box and Trade Inquiry Drawer. Each catalogue card has an Add 20×20cm Yarn Swatch action that feeds the drawer, and the drawer is persisted in localStorage so a visitor's selections survive a page reload. Set SWATCH_FEE to your deposit note and GALLERY_EMAIL to the address that should receive trade inquiries.
 
-### How do I order a bespoke yarn swatch box on a site built with this template?
-Visitors add a 20×20cm yarn swatch to a slide-over Swatch Box and Trade Inquiry Drawer, which is saved in the browser with localStorage so the selection survives a page reload. Set SWATCH_FEE to your deposit note, such as the default $35 Credited Deposit, and GALLERY_EMAIL to your trade inbox so inquiries reach the right person.
+### Can I use the Artisan Handwoven Textile Gallery template for a client's rug showroom?
+Yes, with Pro access. The Artisan Handwoven Textile Gallery template is a Pro template: the brief, stack and variables are public, and Pro members get the full prompt plus the source code of the demos, which covers commercial and client work. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### What should I change first in the Artisan Handwoven Textile Gallery template?
-Start with the five variables: BRAND, HERO_HEADLINE, GALLERY_CITY, SWATCH_FEE and GALLERY_EMAIL. Then replace the six photographs in the images folder with your own salon, loom and textile shots, and edit the woven editions catalogue so the fiber ratios, botanical dye chips, rug dimensions and loom lead times match your real collection.
+### How do I change the brand name, city and headline in the handwoven textile gallery template?
+Edit the content file the Artisan Handwoven Textile Gallery template keeps its copy in. Set BRAND to your studio name, GALLERY_CITY to your gallery and weaving cities, HERO_HEADLINE to a six to ten word display line, SWATCH_FEE to your swatch kit deposit and GALLERY_EMAIL to your trade address. Then rewrite every headline, paragraph, label and image reference to match those values, keeping the same length, tone and structure.
 
-### Which AI coding tools can build the Artisan Handwoven Textile Gallery template?
-The live demos of the Artisan Handwoven Textile Gallery template were built with Codex using GPT-6.2 Sol, MiniMax Code using MiniMax M4, Kimi Code using Kimi K3.1 Pro and ZCode using GLM-5.4. You can also run the published prompt in Claude Code, Cursor, Windsurf or Gemini CLI, then install the template with the npx vibefather add command.
+### Which AI coding tools built the live demos of the Artisan Handwoven Textile Gallery?
+The live demos of the Artisan Handwoven Textile Gallery were built by GPT-6.2 Sol in Codex, MiniMax M4 in MiniMax Code, Kimi K3.1 Pro in Kimi Code and GLM-5.4 in ZCode. Each demo was generated from the same published prompt, so you can open them side by side and see how different agents handled the SVG rug planner, the catalogue filters and the swatch drawer.
 
 ### How do I build an artisan handwoven textile gallery with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisan-handwoven-textile-gallery, replace [BRAND], [GALLERY_CITY], [HERO_HEADLINE] and [SWATCH_FEE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add artisan-hand
 The Kors & Väv — Nordic Textiles case was built by MiniMax M4 in MiniMax Code; the Kors & Väv — Nordic Textiles case was built by GLM-5.4 in ZCode; the Trama & Terra — Handwoven Rugs case was built by GPT-6.2 Sol in Codex; the Kors & Väv — Nordic Textiles case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Artisan Handwoven Textile Gallery template use?
-Artisan Handwoven Textile Gallery is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Artisan Handwoven Textile Gallery is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Artisan Handwoven Textile Gallery template free to use?
 Artisan Handwoven Textile Gallery is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

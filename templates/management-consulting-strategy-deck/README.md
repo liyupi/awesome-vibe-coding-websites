@@ -2,7 +2,7 @@
 
 > 12-slide boardroom strategy deck with interactive EBITDA waterfall bridge, MECE issue tree and 16:9 PDF print.
 
-<a href="https://vibefather.ai/templates/management-consulting-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/management-consulting-strategy-deck/323e866d-a5d8-4e61-b680-f34a62fb1a3a/webp.34b1ce0ee1.webp" width="100%" alt="Management Consulting Strategy Deck — 12-Slide Consulting Strategy Deck Web PPT built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/management-consulting-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/management-consulting-strategy-deck/89c9f7bf-42e5-466c-9fe9-b57a6a0c3f51/webp.e43745307f.webp" width="100%" alt="Management Consulting Strategy Deck — 12-Slide Consulting Strategy Deck Web PPT built by MiniMax M4 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/management-consulting-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -12,17 +12,22 @@ Management Consulting Strategy Deck is a browser-native 12-slide executive prese
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/management-consulting-strategy-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/management-consulting-strategy-deck?case=89c9f7bf-42e5-466c-9fe9-b57a6a0c3f51&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/management-consulting-strategy-deck/89c9f7bf-42e5-466c-9fe9-b57a6a0c3f51/shot_desktop.c5879dd3f8.webp" width="100%" alt="Management Consulting Strategy Deck — Healthcare network expansion, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Healthcare network expansion</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/management-consulting-strategy-deck?case=89c9f7bf-42e5-466c-9fe9-b57a6a0c3f51&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/management-consulting-strategy-deck?case=323e866d-a5d8-4e61-b680-f34a62fb1a3a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/management-consulting-strategy-deck/323e866d-a5d8-4e61-b680-f34a62fb1a3a/shot_desktop.5ac96e4de8.webp" width="100%" alt="Management Consulting Strategy Deck — Retail supply-chain turnaround, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Retail supply-chain turnaround</b><br>
@@ -51,36 +56,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique strategy consultancy: set [BRAND] to your firm and [CLIENT_NAME] to the prospect, then rewrite the issue tree for your sector focus.
-- A retail operator preparing a turnaround: set [INDUSTRY_SECTOR] to your category and rebuild the EBITDA bridge scenarios around your own margin lines.
-- A founder pitching a growth plan to the board: set [ENGAGEMENT_TITLE] to your plan and replace the roadmap milestones with your own funding and expansion stages.
-- A corporate strategy lead running an annual review: keep the pyramid structure and swap the regional benchmarks and decision frameworks for your business units.
+- A boutique strategy consultancy: set BRAND to your firm, CLIENT_NAME to the prospect, and rewrite the engagement title for your sector focus before the first meeting.
+- A private equity operating partner: set TARGET_UPLIFT to the portfolio company's margin goal and swap the regional benchmarks for the fund's own diligence figures.
+- A corporate turnaround lead: keep the EBITDA waterfall but change the Conservative, Base Case and Optimistic assumptions to match the internal recovery plan.
+- A startup founder pitching a growth plan: replace the retail supply-chain content with your market entry story and use the issue tree slide to frame the decision.
 
 ## FAQ
 
-### What is included in the Management Consulting Strategy Deck template?
-The Management Consulting Strategy Deck template is a 12-slide executive presentation built around the pyramid principle, with a bold action title on every slide, custom SVG charts, structured decision frameworks and no filler paragraphs. It includes an interactive EBITDA margin waterfall bridge with Conservative, Base Case and Optimistic scenarios, keyboard and swipe navigation, a G-key slide overview grid, an N-key speaker notes drawer with a live stopwatch, an F-key fullscreen toggle and a print stylesheet that exports one 16:9 slide per landscape page to PDF.
+### How does the interactive EBITDA waterfall bridge work in the Management Consulting Strategy Deck?
+The financial turnaround slide embeds a live EBITDA margin waterfall bridge. Presenters toggle between Conservative, Base Case and Optimistic scenarios during executive Q&A, and every bridge bar, total callout and sensitivity note recalculates on screen. All scenario values live in the typed content module, so you can adjust the assumptions behind each case before you present.
 
-### How do I change the client name, financial figures and milestones in the strategy deck?
-Every client name, financial figure, regional benchmark and roadmap milestone in the Management Consulting Strategy Deck lives in one typed content module. Set [BRAND] to your consulting firm, [CLIENT_NAME] to the client organization, [ENGAGEMENT_TITLE] to the deck title, [INDUSTRY_SECTOR] to the sector and [TARGET_UPLIFT] to the headline financial target, then rewrite every headline, paragraph and label for those values at the same length, tone and structure. Layout, colors, type and motion stay as designed.
+### Can I export the Management Consulting Strategy Deck to PDF for a board meeting?
+Yes. The Management Consulting Strategy Deck includes a dedicated print stylesheet that exports exactly one clean 16:9 landscape slide per page, straight to PDF. Chrome, toolbars and speaker notes are hidden in print, so the exported file reads like a finished boardroom deck. Open the print dialog and save as PDF to share it with clients or board members.
 
-### Can I present the Management Consulting Strategy Deck live and switch EBITDA scenarios during Q&A?
-Yes. The Management Consulting Strategy Deck is built for live presenting in the browser. The financial turnaround slide embeds an interactive EBITDA margin waterfall bridge where you toggle between Conservative, Base Case and Optimistic scenarios during executive Q&A and every bridge bar, total callout and sensitivity note recalculates on screen. Arrow keys, spacebar, click and touch-swipe move between slides, G opens the thumbnail overview grid, N opens speaker notes with a live stopwatch and F toggles fullscreen.
+### What presenter controls does the Management Consulting Strategy Deck include?
+The Management Consulting Strategy Deck supports arrow-key, spacebar, click and touch-swipe navigation, plus a bottom progress track. Press G for a thumbnail overview grid to jump to any slide, N for a speaker notes drawer with a live presentation stopwatch, and F for fullscreen. These controls work in the browser without any slide software installed.
 
-### How do I export the Management Consulting Strategy Deck to PDF for a board pack?
-The Management Consulting Strategy Deck ships with a dedicated print stylesheet that exports exactly one clean 16:9 slide per landscape page straight to PDF. Print from the browser and all presentation chrome, toolbars and the speaker notes drawer are hidden, so the board pack contains only the 12 slides at full landscape size. Check the print preview once after you swap in your client name and figures to confirm no slide content is cut at the page edge.
+### How do I tailor the Management Consulting Strategy Deck to a specific client?
+Every client name, financial figure, regional benchmark and roadmap milestone lives in one typed content module driven by five variables: BRAND, CLIENT_NAME, TARGET_UPLIFT, INDUSTRY_SECTOR and ENGAGEMENT_TITLE. Swap those values and rewrite each headline and label for the new client, keeping the same length and tone, and the deck becomes a tailored strategy review.
 
-### Can I use the Management Consulting Strategy Deck for client work at my consulting firm?
-Commercial and client use of the Management Consulting Strategy Deck needs Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the source code of the demos, which is what you need to tailor the deck for a paying client. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### Is the Management Consulting Strategy Deck available for client work?
+The Management Consulting Strategy Deck is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt, the brief, stack and variables, and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
 ### How do I build a management consulting strategy deck with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add management-consulting-strategy-deck, replace [BRAND], [CLIENT_NAME], [ENGAGEMENT_TITLE] and [INDUSTRY_SECTOR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add management-consulting-strategy-deck, replace [BRAND], [CLIENT_NAME], [ENGAGEMENT_TITLE] and [INDUSTRY_SECTOR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Management Consulting Strategy Deck demo?
-The Retail supply-chain turnaround case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The Healthcare network expansion case was built by MiniMax M4 in MiniMax Code; the Retail supply-chain turnaround case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Management Consulting Strategy Deck template use?
-Management Consulting Strategy Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Management Consulting Strategy Deck is a single-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Management Consulting Strategy Deck template free to use?
 Management Consulting Strategy Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

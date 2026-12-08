@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A conference organizer: set EVENT_TITLE and VENUE_LINE to your summit, then use the Neon Hackathon Badge style and the vertical lanyard layout for speaker passes.
-- A wedding planner: switch to Editorial Wedding Invite, set ATTENDEE_NAME to each guest and PASS_TIER to their table, then export a 2x PNG per invite.
-- A gallery or museum: use Minimal Gallery Pass with the cobalt accent, put the exhibition name in EVENT_TITLE and the opening time in the schedule field.
-- An indie venue or record shop: pick Vinyl Concert Stub, set the venue line to your address and randomize the serial for each show night.
+- An indie conference organizer: set [EVENT_TITLE] and [VENUE_LINE] to your summit, use the Horizontal Stub orientation and the Minimal Gallery Pass style for speaker and all-access tiers.
+- A wedding planner: choose the Editorial Wedding Invite style, set [ATTENDEE_NAME] per guest and [PASS_TIER] to their table, then print the sheet for letterpress-style place cards.
+- A hackathon community lead: switch to the Neon Hackathon Badge and Vertical Badge orientation, put team roles in [PASS_TIER] and gate codes in the seat line.
+- A gallery or museum: use the Minimal Gallery Pass with the cobalt accent, set [STUDIO_NAME] to the institution and [EVENT_TITLE] to the opening, and print private-view invites.
 
 ## FAQ
 
-### What art styles and ticket formats does the Event Ticket Digital Invite Studio template include?
-The Event Ticket Digital Invite Studio template ships with five art styles: Minimal Gallery Pass (the default warm cream stock), Holographic Tech Pass, Editorial Wedding Invite, Vinyl Concert Stub and Neon Hackathon Badge. You can switch between a horizontal ticket stub and a vertical lanyard badge, and the live stage shows the pass with perforated tear notches, a foil seal, a barcode strip and a generated QR code.
+### What can I actually make with the Event Ticket Digital Invite Studio template?
+The Event Ticket Digital Invite Studio template generates conference VIP passes, architectural gallery passes, concert stubs, hackathon badges and editorial wedding invitations in the browser. You edit the event title, attendee name, pass tier, seat or gate, schedule and venue in the left rail, and the centered ticket stage updates as you type. Five art styles cover the range, from Minimal Gallery Pass to Holographic Tech Pass, so one prompt covers several kinds of events.
 
-### How does the QR code on the event pass get generated?
-The Event Ticket Digital Invite Studio template draws the QR code itself: a deterministic 21x21 SVG matrix built from the ticket serial and attendee string, with proper corner finder squares. It updates live as you type in the editor and needs no external API, which is also why the 2x PNG export never breaks on cross-origin image errors. Change the serial or attendee name and the pattern changes with it.
+### How does the live SVG QR code on the ticket work without an external service?
+The Event Ticket Digital Invite Studio template draws a deterministic 21x21 SVG QR matrix from the ticket serial and attendee string inside the page itself, with no external API calls. The matrix regenerates on every keystroke and keeps the three corner finder squares. Because nothing is fetched from another domain, the Canvas PNG export stays untainted and the downloaded card keeps the same QR pattern you see on the ticket.
 
-### How do I export a pass as a PNG or print a sheet of tickets?
-Click Download PNG (2x) in the top toolbar and the Event Ticket Digital Invite Studio template redraws the exact active ticket on an offscreen HTML5 Canvas at double resolution, then downloads it with a confirmation toast. Print Sheet instead outputs a clean cut-out sheet through the print stylesheet, so you can print multiple passes and trim them along the perforation.
+### Can I export a ticket as a PNG or print a sheet of passes to cut out?
+Yes. The Event Ticket Digital Invite Studio template has a Download PNG (2x) button that redraws the active ticket style on an offscreen HTML5 Canvas at 2x resolution, including the perforated notches, pattern, typography and QR code, then downloads it. A Print Sheet button outputs a clean cut-out sheet through print styles, so you can print multiple passes and trim them along the perforation.
 
-### What can I change in the editor of the Event Ticket Digital Invite Studio template?
-The left editor rail holds three groups: five art style cards, six accent foil color swatches, and event details covering event title, attendee name, pass tier, seat or gate, schedule and venue line. The template's variables PASS_TIER, VENUE_LINE, EVENT_TITLE, STUDIO_NAME and ATTENDEE_NAME set the starting values, so you can bake in your own event before handing the site to hosts.
+### How do I change the ticket art style and foil accent color?
+The Event Ticket Digital Invite Studio template lists five art style cards in the left editor rail, and choosing one morphs the ticket instantly. Below them, six accent foil swatch circles recolor the foil seal and serial. The default style is Minimal Gallery Pass with warm cream stock and vermilion foil. On mobile, the Style and Accent tabs in the bottom bar open the same controls below the ticket preview.
 
-### Is the Event Ticket Digital Invite Studio free, and can I run it for a paid event?
-The Event Ticket Digital Invite Studio template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0; commercial and client use, including paid events, needs Pro, which also gives you the source code of the demos. You can install it with the VibeFather command line and run it on any static host.
+### Can I flip the ticket over to show entry instructions or a venue map?
+The Event Ticket Digital Invite Studio template includes a Flip Front / Back control under the ticket stage. The back of the pass shows a small venue entry map drawn as SVG and guest check-in instructions, so the same digital invite carries practical arrival details. A separate 3D Tilt On/Off toggle turns the pointer-following tilt and specular sheen off, and the ticket displays flat when the viewer prefers reduced motion.
 
 ### How do I build an event ticket digital invite studio with AI?
 Copy the prompt from this page or run npx vibefather add event-ticket-digital-invite-studio, replace [STUDIO_NAME], [EVENT_TITLE], [ATTENDEE_NAME] and [PASS_TIER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add event-ticket-digital-in
 The Botanical gallery opening invite case was built by GPT-6.2 Sol in Codex; the Design summit VIP pass generator case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Event Ticket Digital Invite Studio template use?
-Event Ticket Digital Invite Studio is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Event Ticket Digital Invite Studio is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Event Ticket Digital Invite Studio template for a client or a business?
 The Event Ticket Digital Invite Studio prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

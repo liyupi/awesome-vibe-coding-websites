@@ -19,7 +19,7 @@ The template suits developer tools, prompt libraries, UI kit stores, component c
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Aurora](../../styles/aurora.md), [Dark](../../styles/dark.md) |
-| Effects | Scroll Animation, Marquee |
+| Effects | Marquee, Scroll Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor |
@@ -69,27 +69,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A prompt library for indie makers: set BRAND to your library, point BRAND_SLUG at your CLI, and swap the demo wall cards for your own prompt categories.
-- A UI kit or icon store: keep the browse-by-type list and hover thumbnails, but replace the counts and type names with your actual product categories.
-- A developer tool launching a beta: use the Pro early-access block, set SPOTS_TOTAL and SPOTS_CLAIMED, and route CONTACT_EMAIL to your signup inbox.
-- A component catalog for a design team: rewrite the trending grid around your components and edit the CLI, MCP and Skill snippets to match your install steps.
+- A prompt marketplace for indie makers: set BRAND to your library name, rewrite the trending grid around your top prompts and link each copy button to your own snippet.
+- A UI kit store: swap the twelve mini-site recipes for your component categories and use the browse-by-type counts to show how many kits sit in each group.
+- A developer tool launch: set BRAND_SLUG to your package name, edit the CLI, MCP and Skill tabs, and use the spots meter for early-access signups.
+- An icon and illustration library: replace the hero cards with your own style samples, rename the type filters and point the early-access mailto at your list.
 
 ## FAQ
 
-### Is there a free AI website prompt library template I can build with an AI coding agent?
-The Template Library Landing Page is a free template on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can paste the prompt into Claude Code, Codex, Cursor or Lovable and build the page yourself. Commercial or client use needs Pro, which also includes the demo source code.
+### Is there a free AI website prompt library template I can build with?
+The Template Library Landing Page template is free to use. Its published prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and study the page yourself. Commercial or client work needs Pro, which also gives you the full prompt and the source code of the demos.
 
-### What can I change first in the Template Library Landing Page template?
-Start with the five variables: set BRAND to your product name, BRAND_SLUG to your CLI or package slug, CONTACT_EMAIL for the early-access mailto button, and SPOTS_TOTAL and SPOTS_CLAIMED for the spots meter. Then swap the twelve mini-site recipes in the scrolling demo wall for your own categories and rewrite the FAQ.
+### How do I make a landing page that shows off a prompt library?
+The Template Library Landing Page template answers this with a wall of browser-frame cards that scroll sideways in four rows, then a trending grid with type filters and copy-prompt buttons, then a browse-by-type list with mono counts. Swap the twelve mini-site recipes for your own categories, and the copy in the content file for your own product.
 
-### How does the auto-scrolling wall of browser demos work in the Template Library Landing Page?
-The hero holds four rows of browser-frame cards that scroll sideways, with rows alternating direction and each row pausing when you hover it. Every card is a small invented website drawn in CSS and SVG, with no screenshots or bitmaps, so the whole build stays sharp at any size. With reduced motion on, the marquees stop and the first card set sits static.
+### What can I change on the Template Library Landing Page template without breaking the layout?
+Set BRAND for the wordmark, title and footer, BRAND_SLUG for the CLI snippets, CONTACT_EMAIL for the early-access mailto button, and SPOTS_TOTAL and SPOTS_CLAIMED for the spots meter. The template keeps its copy in one content file, so you can rewrite the FAQ, trending items and type list without touching the components.
 
-### What sections does the Template Library Landing Page template include?
-The page runs a hero with the demo wall, a Pick / Copy / Ship explainer, a trending grid with type filters and copy-prompt buttons, a browse-by-type list with counts and hover thumbnails, a tabbed code panel with CLI, MCP and Skill snippets, a Pro early-access block with a spots meter and mailto button, an FAQ accordion and a dense footer.
+### How does the auto-scrolling hero wall work, and can I pause it?
+Each row of the hero wall is a flex track holding its card list twice, so it translates by half its width and loops without a jump. Rows alternate direction and run at different durations. Hovering a row pauses it, and visitors who prefer reduced motion get a static first set they can scroll sideways.
 
-### How do I use the Template Library Landing Page for a UI kit or icon store instead of website templates?
-Set BRAND and BRAND_SLUG to your store, then replace the twelve mini-site recipes in the demo wall with your own product categories, such as icon sets, illustration packs or dashboard kits. Rewrite the trending grid and browse-by-type counts to match your catalog, and update the FAQ for how buyers get your files.
+### Can I use the Template Library Landing Page template to sell UI kits or components?
+The Template Library Landing Page template suits any product with many visual examples: UI kit stores, component catalogs, developer tools and prompt libraries. Replace the invented mini-sites with your own categories, point the trending grid at your real items and rewrite the FAQ around your licensing and delivery.
 
 ### How do I build a template library landing page with AI?
 Copy the prompt from this page or run npx vibefather add template-library-landing-page, replace [BRAND], [BRAND_SLUG], [CONTACT_EMAIL] and [SPOTS_TOTAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -98,7 +98,7 @@ Copy the prompt from this page or run npx vibefather add template-library-landin
 The Website template library case was built by MiniMax M4 in MiniMax Code; the Website template library case was built by Claude Opus 5.5 in Cursor; the Icon and illustration library case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Template Library Landing Page template use?
-Template Library Landing Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and marquee. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Template Library Landing Page is a single-page site built with Tailwind CSS, React and Motion, with marquee and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Template Library Landing Page template for a client or a business?
 The Template Library Landing Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

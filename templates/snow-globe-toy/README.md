@@ -2,7 +2,7 @@
 
 > Shake a miniature world, watch the snow settle, and leave a message on its brass base.
 
-<a href="https://vibefather.ai/templates/snow-globe-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/snow-globe-toy/36e48929-b683-4720-90d8-71800c61ef66/webp.7086a7a446.webp" width="100%" alt="Snow Globe Toy — Interactive 3D Snow Globe with Physics built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/snow-globe-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/snow-globe-toy/ae86ef32-2773-49e0-85c1-d5c1909cf217/webp.67e8d5832f.webp" width="100%" alt="Snow Globe Toy — Interactive 3D Snow Globe with Physics built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/snow-globe-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,7 +22,7 @@ This template suits creators, designers, educators, and developers who want a sm
 | Effects | Generative / Canvas, Drag & Physics, 3D / WebGL |
 | Stack | Vite 5 + React 18 + TypeScript + Vanilla CSS + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
 | Access | Free for personal and non-commercial use (CC BY-NC 4.0) |
 
 ## Live demos
@@ -30,10 +30,17 @@ This template suits creators, designers, educators, and developers who want a sm
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/snow-globe-toy?case=ae86ef32-2773-49e0-85c1-d5c1909cf217&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/snow-globe-toy/ae86ef32-2773-49e0-85c1-d5c1909cf217/shot_desktop.3a09775cee.webp" width="100%" alt="Snow Globe Toy — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/snow-globe-toy?case=ae86ef32-2773-49e0-85c1-d5c1909cf217&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/snow-globe-toy?case=36e48929-b683-4720-90d8-71800c61ef66&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/snow-globe-toy/36e48929-b683-4720-90d8-71800c61ef66/shot_desktop.75d8e41cd3.webp" width="100%" alt="Snow Globe Toy — Fireside winter keepsake, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Fireside winter keepsake</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/snow-globe-toy?case=36e48929-b683-4720-90d8-71800c61ef66&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/snow-globe-toy?case=b58305b1-56c6-4b8a-af11-ababd3bb2cff&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/snow-globe-toy/b58305b1-56c6-4b8a-af11-ababd3bb2cff/shot_desktop.f87c7ca0e9.webp" width="100%" alt="Snow Globe Toy — Storybook snow wishes, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Storybook snow wishes</b><br>
@@ -63,36 +70,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique greeting card shop: set BRAND and COLLECTION_NAME to your winter line, rename SCENE_SET to your three card scenes, and set BASE_MESSAGE to your shop greeting.
-- A museum gift shop: point HEADLINE at your seasonal keepsake, use the lighthouse and city scenes as exhibit themes, and write the plaque message as a collectible edition note.
-- A wedding stationer: set BRAND to the couple, rename SCENE_SET to their three shared places, and use BASE_MESSAGE for their names and date-free greeting.
-- A design studio portfolio: keep the cabin scene, rename SCENE_SET to three project worlds, and write the helper copy for AUDIENCE as a playful studio introduction.
+- A winter gift shop: set BRAND to the store, rename the scenes after your collections, and swap BASE_MESSAGE for a seasonal greeting customers can personalize.
+- A children's book author: use the storybook demo as a model, set SCENE_SET to places from the book, and write the helper copy for young readers and parents.
+- A design studio's holiday card: keep the cabin scene, set COLLECTION_NAME to your studio name, and let visitors leave a short message on the plaque.
+- A classroom demo: set AUDIENCE to students, use the lighthouse and city scenes to talk about procedural geometry, and point HEADLINE at the lesson.
 
 ## FAQ
 
-### How do visitors shake the snow globe on a phone, and does it need motion sensor permission?
-Visitors can drag the globe in quick arcs, press the Shake globe button, or tap Enable tilt to use phone motion. The Snow Globe Toy template only shows the tilt button when DeviceOrientationEvent is available on a touch device, and it requests permission only from that button press. If permission is denied or sensors are missing, dragging and the button still work and a plain status message appears.
+### How do I change the message on the snow globe's brass plaque?
+Type into the short text field and the plaque on the front of the walnut base redraws immediately, in Fraunces over brushed brass. The field is limited to 28 characters, so keep wishes short. The starting text comes from the BASE_MESSAGE variable, which you set in the content file before you build.
 
-### Can I put my own message on the brass plaque at the bottom of the snow globe?
-Yes. Typing into the message field redraws the brass plaque on the front of the base, up to 28 characters. The Snow Globe Toy template also uses BASE_MESSAGE as a variable, so you can set a default message that appears before anyone types. The plaque text is drawn in Fraunces and updates only when the message changes.
+### Can I rename the three scenes in the Snow Globe Toy?
+Yes. The SCENE_SET variable is split on commas into exactly three trimmed names and mapped to the cabin, lighthouse and city worlds in that order. So you could call them the lodge, the beacon and the downtown. The geometry stays the same; only the display names change.
 
-### What are the three scenes inside the snow globe and can I rename them?
-The Snow Globe Toy template includes a warm cabin with fir trees and a fence, a lighthouse on rocks with a lantern room, and an original city of narrow towers. The SCENE_SET variable holds three comma-separated names mapped in that cabin, lighthouse, city order, so you can rename them for a collection without changing the models or reloading the page.
+### Does the snow globe need a motion sensor to work?
+No. Visitors can drag the globe in quick arcs or press Shake globe, and tilt is offered only as an extra button that appears on touch devices that support orientation events. Sensor permission is requested only from that button, never automatically, and denied sensors leave drag and button play intact.
 
-### Does the snow globe work for visitors who prefer reduced motion or have no WebGL?
-The Snow Globe Toy template respects prefers-reduced-motion: snow starts settled, idle drift and glass shimmer are removed, and Shake globe produces one restrained flurry before the flakes rest. If WebGL fails to start, an inline SVG snow globe fallback keeps scene selection, message editing and a CSS flake burst usable, so the page is never blank.
+### What happens if a visitor's browser can't display 3D graphics?
+The Snow Globe Toy template draws an inline SVG snow globe fallback when WebGL fails to start. The fallback keeps scene selection, message editing and a CSS flake burst usable, so the page still does something. Visitors who prefer reduced motion start with settled snow and get a restrained flurry only when they press Shake globe.
 
-### Is the Snow Globe Toy template free, and what do I get with Pro?
-The Snow Globe Toy template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also gives members the full prompt and the source code of the demos. The page shows the brief, stack and variables publicly either way.
+### Is there a free 3D snow globe template I can build with AI?
+The Snow Globe Toy is a free template on VibeFather and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code. You can add it with the command npx vibefather add snow-globe-toy.
 
 ### How do I build a snow globe toy with AI?
 Copy the prompt from this page or run npx vibefather add snow-globe-toy, replace [BRAND], [COLLECTION_NAME], [HEADLINE] and [BASE_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Snow Globe Toy demo?
-The Fireside winter keepsake case was built by Kimi K3.1 Pro in Kimi Code; the Storybook snow wishes case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Fireside winter keepsake case was built by Kimi K3.1 Pro in Kimi Code; the Storybook snow wishes case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Snow Globe Toy template use?
-Snow Globe Toy is a single-page site built with React and Three.js, with generative / canvas, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Snow Globe Toy is a single-page site built with Three.js and React, with generative / canvas, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Snow Globe Toy template for a client or a business?
 The Snow Globe Toy prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

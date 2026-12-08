@@ -12,7 +12,7 @@ Year In Review Data Card Generator is an expressive visual-asset studio that tur
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [Generator](../../types/generator.md) |
-| Style | [Editorial](../../styles/editorial.md), [Brutalist](../../styles/brutalist.md) |
+| Style | [Brutalist](../../styles/brutalist.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo developer publishing an annual portfolio recap: set PERSON_NAME and PERSON_HANDLE to your own, pick Developer Year, and enter projects shipped, focus hours and top skills.
-- An indie founder sharing a company milestone post: choose Founder Year, set HEADLINE_METRIC to your key number, and swap the highlight win for your launch result.
-- A content creator building a Wrapped-style story deck: select Creator Year, edit the five story slides' numbers, and export the 5-Card Story Deck for social sharing.
-- A design studio producing client recap cards: change STUDIO_BRAND and RECAP_TITLE per client, switch art themes to match their brand, and export 2x PNG posters.
+- A solo developer: keep the Developer Year preset, set PERSON_NAME and PERSON_HANDLE to your own, and change HEADLINE_METRIC to your deep-focus hours before exporting.
+- An indie founder: start from the Founder Year preset, rewrite the highlight win for your launch, and swap the top three skills for the roles you actually filled.
+- A content creator: use the Creator Year preset, set RECAP_TITLE to your channel edition, and replace favorite tools with the platforms you published on.
+- A design studio making client recaps: set STUDIO_BRAND to the studio name, use Midnight Telemetry for a quieter look, and export posters per client.
 
 ## FAQ
 
-### How do I export my year in review card as an image?
-The Year In Review Data Card Generator exports a 1080×1440 PNG when you click Export 2x PNG. The poster is drawn natively onto an HTML5 Canvas, with no external assets, so the download is not blocked by CORS and arrives at 2x resolution for a crisp 3:4 share-ready image. The same export is available from the Shareable Summary Poster view.
+### How do I turn my own numbers into a shareable year in review poster with this template?
+The Year In Review Data Card Generator template opens with a live editor panel on the left. Type your own figures into the stat fields, top three skills, favorite tools and signature highlight win, or start from the Developer Year, Founder Year or Creator Year preset and edit from there. Both the 3:4 poster and the 5-card story deck redraw as you type, and your edits persist in the browser.
 
-### What can I customize in the year in review generator before exporting?
-The Year In Review Data Card Generator lets you edit your name, handle, recap title, studio brand and headline focus metric through the five variables PERSON_NAME, RECAP_TITLE, STUDIO_BRAND, PERSON_HANDLE and HEADLINE_METRIC. In the editor panel you can also change projects shipped, deep-focus hours, longest streak, top three skills, favorite tools and a signature highlight win, then switch between the Developer Year, Founder Year and Creator Year presets.
+### What does the Export 2x PNG button actually produce?
+Export 2x PNG draws the full poster, including the selected theme background, typography, 12-month shipping bars, radial focus gauge, skill chips and highlight win, onto an offscreen HTML5 Canvas and downloads a 1080x1440 image. The renderer uses no external assets, so the canvas is never tainted and the download works without a server round trip.
 
-### What art themes does the year in review poster include?
-The Year In Review Data Card Generator ships with four art themes: Risograph Editorial, which is the default warm print look, plus Acid Neo-Brutalist, Midnight Telemetry and Swiss Newsprint. Each theme changes the poster background, texture, typography treatment and data art, so you can match the mood of a developer, founder or creator recap without editing the layout.
+### Which art themes and presets come with the Year In Review Data Card Generator?
+The Year In Review Data Card Generator ships with three one-click presets (Developer Year, Founder Year, Creator Year) and four art themes: Risograph Editorial, which is the default, plus Acid Neo-Brutalist, Midnight Telemetry and Swiss Newsprint. Switching a preset or theme updates the poster and the five-card story deck instantly, so you can compare looks before exporting.
 
-### Can I turn my annual recap into a story deck instead of a single poster?
-Yes. The Year In Review Data Card Generator has a dual-mode preview stage that toggles between the 3:4 Shareable Summary Poster and an interactive 5-Card Story Deck Player. The five story slides are clickable, so you can review each card in sequence and share the deck format instead of one static image. Both views update instantly as you edit numbers in the left panel.
+### Can I use the Year In Review Data Card Generator template for a client recap or a paid personal brand project?
+Commercial and client use of the Year In Review Data Card Generator template requires Pro. Pro templates publish the brief, stack and variables on the page and give Pro members the full prompt plus the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0.
 
-### How do I use the year in review template for a client or commercial project?
-The Year In Review Data Card Generator is a Pro template. Commercial and client use requires Pro, while free templates' prompts and every DESIGN.md are available for personal, non-commercial use under CC BY-NC 4.0. Pro members see the full prompt, the stack and variables, and get the source code of the demos, so a client recap can be rebranded with STUDIO_BRAND, PERSON_NAME and the other variables.
+### How do I rebrand the poster footer and studio name for my own recap?
+Set STUDIO_BRAND to your generator or studio name, PERSON_NAME and PERSON_HANDLE to the person being recapped, RECAP_TITLE to the edition label and HEADLINE_METRIC to the hero focus figure. Those variables live in the content file the prompt asks you to keep, so you can swap the copy without touching layout, colors, type or motion.
 
 ### How do I build a year in review data card generator with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add year-in-review-data-card-generator, replace [STUDIO_BRAND], [PERSON_NAME], [PERSON_HANDLE] and [RECAP_TITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add year-in-revi
 The Indie founder year recap studio case was built by MiniMax M4 in MiniMax Code; the Developer annual milestone poster case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Year In Review Data Card Generator template use?
-Year In Review Data Card Generator is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Year In Review Data Card Generator is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Year In Review Data Card Generator template free to use?
 Year In Review Data Card Generator is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

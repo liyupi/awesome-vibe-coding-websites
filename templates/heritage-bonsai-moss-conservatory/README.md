@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Japanese garden atelier: set the brand and region to your studio, replace the three heritage specimens with your own canopy and Tokoname tray specs, and point the inquiry band at your appointment email.
-- A rare plant and moss gallery: keep the mist-lit hero, swap the four species in the care planner for your own mosses and ferns, and rewrite the substrate options for your growing mixes.
-- A landscape designer's portfolio: use the three-plate gallery for completed courtyard projects, change the specimen price to a consultation fee, and reword the boarding band as a project inquiry.
-- A ceramic studio selling unglazed trays: replace the specimen photographs with your stoneware, keep the botanical plates as styling context, and set the starting price to your smallest tray.
+- A Japanese garden atelier: set the brand and region to your studio, swap the species list for the trees you shape and link the inquiry band to your consultation address.
+- A living-sculpture collector's private gallery: replace the specimen plates with your own trees, keep the Seasonal Planner and use the Dossier Drawer as a viewing shortlist.
+- A botanical conservatory or arboretum: adjust the placement climates to your glasshouse zones and rewrite the boarding inquiry as a seasonal exhibit or workshop booking.
+- A ceramicist selling Tokoname-style trays: keep the clay and moss palette, swap the specimen gallery for your stoneware range and point the starting price at your pots.
 
 ## FAQ
 
-### How does the Seasonal Microclimate & Care Planner work on the Heritage Bonsai & Moss Conservatory template?
-The Heritage Bonsai & Moss Conservatory template includes an interactive planner where visitors pick a tree species (Japanese Black Pine, Hinoki Cypress, Japanese Mountain Maple or Shimpaku Juniper), a placement climate (Temperate Outdoor Courtyard, Bright Alpine Terrace or Sheltered Winter Cold-Frame) and a volcanic substrate (Pure Fired Akadama, Akadama + Pumice Drain Mix or Acidic Kanuma Blend). The planner renders a live SVG four-season chart showing vitality, watering and pruning cadence across spring, summer, autumn and winter, plus daily sun-hour targets and repotting intervals. Visitors save their plan into a slide-over Specimen Dossier Drawer kept in localStorage.
+### How does the Seasonal Microclimate & Care Planner work on the bonsai conservatory template?
+The Seasonal Microclimate & Care Planner is an interactive section where a visitor picks a tree species (Japanese Black Pine, Hinoki Cypress, Japanese Mountain Maple or Shimpaku Juniper), a placement climate and a volcanic substrate. The page draws a live SVG chart of four-season vitality, watering and pruning cadence, with daily sun-hour targets and repotting intervals, and saves each selection into a Specimen Dossier Drawer that persists in localStorage.
 
-### What can I change in the Heritage Bonsai & Moss Conservatory template for my own nursery?
-The Heritage Bonsai & Moss Conservatory template keeps its brand variables in one content file: the conservatory name, the region, the hero headline, the starting specimen price and the appointment email. You can set the brand to your nursery, swap the region for your growing climate, rewrite the hero line for your collection and change the specimen price and inquiry email. The six botanical photographs, the four species with their seasonal care arrays, the three placements, the three substrates and the three curated specimens live in the same content file, so you can replace them without touching the layout.
+### Can I use the Heritage Bonsai & Moss Conservatory template for a client nursery or a real conservatory business?
+Commercial and client use of the Heritage Bonsai & Moss Conservatory template needs a VibeFather Pro membership. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### Can I use the Heritage Bonsai & Moss Conservatory template for a client's botanical garden or nursery site?
-Commercial and client use of the Heritage Bonsai & Moss Conservatory template needs Pro. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. If you are building for a paying nursery, conservatory or Japanese garden atelier, use Pro.
+### What should I change first when turning this bonsai template into my own nursery site?
+Start with the brand variables: set the brand name, conservatory region, hero headline, starting specimen price and appointment email to your values, then rewrite every headline, paragraph, label and image in the content file so they match. After that, replace the six photographs, adjust the species, placements and substrates lists to what you actually cultivate, and point the inquiry band at your own booking address.
 
-### Who is the Heritage Bonsai & Moss Conservatory template designed for?
-The Heritage Bonsai & Moss Conservatory template suits architectural bonsai nurseries, botanical conservatories, Japanese garden ateliers and living-sculpture collectors. Its single landing page combines a mist-lit conservatory hero, a three-plate heritage specimens gallery, a cultivation tools and moss courtyard protocol section, and a private conservatory viewing and winter boarding inquiry band. The tone is tranquil, architectural and horticultural-exact, so it fits businesses selling multi-decade specimens and seasonal stewardship rather than fast retail.
+### How do I add the Heritage Bonsai & Moss Conservatory template to a project with the VibeFather CLI?
+Run npx vibefather add heritage-bonsai-moss-conservatory in your terminal. The command brings the Heritage Bonsai & Moss Conservatory template into your project, where it builds with Vite, React, TypeScript and Tailwind CSS into static files. The demos were built by GLM-5.4 in ZCode, Kimi K3.1 Pro in Kimi Code and GPT-6.2 Sol in Codex, and you can open each one from the live demo links on the page.
 
-### How do I add a winter boarding or private viewing inquiry form to the Heritage Bonsai & Moss Conservatory template?
-The Heritage Bonsai & Moss Conservatory template ends with a Private Conservatory Viewing & Winter Boarding Inquiry Band that points to the conservatory appointment email. Set the email variable to your own address, then rewrite the band's copy for your viewing hours and boarding terms. The template has no backend, so the inquiry band and the Specimen Dossier Drawer collect interest on the page; connect the email link or the saved dossier to your own mailing list or booking process.
+### Does the bonsai conservatory template include a specimen gallery and a way to capture inquiries?
+The Heritage Bonsai & Moss Conservatory template includes a three-plate Heritage Specimens Gallery (a cedar bench evergreen row, a translucent autumn mountain maple and an aged pine nebari with velvet moss macro), a Cultivation Tools & Moss Courtyard Protocol section, and a Private Conservatory Viewing & Winter Boarding Inquiry Band. Visitors can also save planner choices into the Specimen Dossier Drawer before they contact you.
 
 ### How do I build a heritage bonsai & moss conservatory with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add heritage-bonsai-moss-conservatory, replace [BRAND], [CONSERVATORY_REGION], [HERO_HEADLINE] and [SPECIMEN_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add heritage-bon
 The Koke & Hinoki — Bonsai Conservatory case was built by GLM-5.4 in ZCode; the Koke & Hinoki — Bonsai Conservatory case was built by GPT-6.2 Sol in Codex; the Koke & Hinoki — Bonsai Conservatory case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Heritage Bonsai & Moss Conservatory template use?
-Heritage Bonsai & Moss Conservatory is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Heritage Bonsai & Moss Conservatory is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Heritage Bonsai & Moss Conservatory template free to use?
 Heritage Bonsai & Moss Conservatory is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

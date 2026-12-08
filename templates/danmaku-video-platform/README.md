@@ -2,7 +2,7 @@
 
 > A dark, interactive video community with timed comments, a live density map, and a code-drawn player.
 
-<a href="https://vibefather.ai/templates/danmaku-video-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/danmaku-video-platform/535046de-a278-40e9-9659-db8811b188a7/webp.1b1247ee32.webp" width="100%" alt="Danmaku Video Platform — Interactive Danmaku Video Platform built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/danmaku-video-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/danmaku-video-platform/c2ee47f8-b7ea-41b8-a815-5a2fef3d989a/webp.bcb1d70877.webp" width="100%" alt="Danmaku Video Platform — Interactive Danmaku Video Platform built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/danmaku-video-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -18,11 +18,11 @@ Everything runs as a static Vite and React build. User comments, saved films, fo
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [App](../../types/app.md) |
-| Style | [Dark](../../styles/dark.md), [Playful](../../styles/playful.md) |
-| Effects | Generative / Canvas, Page Transitions, Micro-interactions |
+| Style | [Playful](../../styles/playful.md), [Dark](../../styles/dark.md) |
+| Effects | Page Transitions, Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 2 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/danmaku-video-platform?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -30,10 +30,17 @@ Everything runs as a static Vite and React build. User comments, saved films, fo
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/danmaku-video-platform?case=c2ee47f8-b7ea-41b8-a815-5a2fef3d989a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/danmaku-video-platform/c2ee47f8-b7ea-41b8-a815-5a2fef3d989a/shot_desktop.e383c746f0.webp" width="100%" alt="Danmaku Video Platform — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/danmaku-video-platform?case=c2ee47f8-b7ea-41b8-a815-5a2fef3d989a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/danmaku-video-platform?case=535046de-a278-40e9-9659-db8811b188a7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/danmaku-video-platform/535046de-a278-40e9-9659-db8811b188a7/shot_desktop.619c4f8fdf.webp" width="100%" alt="Danmaku Video Platform — Visual culture films, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Visual culture films</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/danmaku-video-platform?case=535046de-a278-40e9-9659-db8811b188a7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/danmaku-video-platform?case=3379484a-220f-4f66-9724-c10cfb8b5a8f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/danmaku-video-platform/3379484a-220f-4f66-9724-c10cfb8b5a8f/shot_desktop.7b240b9eeb.webp" width="100%" alt="Danmaku Video Platform — Travel and food films, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Travel and food films</b><br>
@@ -62,36 +69,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A film society: set BRAND to your collective, point CONTENT_FOCUS at repertory cinema, and rewrite the six film titles and uploader card around your screenings.
-- A design studio portfolio: use AUDIENCE for prospective clients, set FEATURED_VIDEO to a flagship project, and replace related films with case-study reels.
-- A music label: change TAGLINE to your roster line, swap the density map commentary for track reactions, and link the uploader card to your artist pages.
-- A classroom media channel: set AUDIENCE to students, keep the comment filters for discussion moderation, and rewrite the home feed around lecture films.
+- An indie film collective: set BRAND to your label, point FEATURED_VIDEO at your latest short, and rewrite the six thumbnails as your screening programme.
+- A design school channel: set AUDIENCE to students, make CONTENT_FOCUS critique and process films, and use the density map to show where lectures get reactions.
+- A travel publisher: follow the second demo, set CONTENT_FOCUS to food and place, and retitle each film to match the included frames.
+- A creator portfolio: set BRAND to your handle, make FEATURED_VIDEO your showreel, and keep the comment lanes as a live audience reaction reel.
 
 ## FAQ
 
-### How do the timed comments in the Danmaku Video Platform template stay in sync with the video?
-The Danmaku Video Platform template plays a code-drawn Canvas scene instead of a video file, and each comment carries a timestamp. During playback the scene advances with requestAnimationFrame, and comments whose timestamps fall into the current window move across real lanes rather than sitting as a decorative overlay. Seeking the timeline repositions the stream, and the density map updates to show where reactions gather.
+### How do the timed danmaku comments work in the Danmaku Video Platform template?
+The Danmaku Video Platform template places each comment in a real lane beneath the code-drawn Canvas film, timed to a moment in playback. Comments move with transform-only animation while the scene plays, and a density timeline shows where conversation gathers. You can filter the overlay, seek through the timeline, and add your own comment, which appears in the stream and the density map. Everything runs in the browser without a server.
 
-### Can I add a comment to the Danmaku Video Platform and see it appear immediately?
-Yes. The watch view includes a comment composer, and anything you post is injected into the stream and reflected in the density timeline without a server. Locally added comments are kept in localStorage alongside saved films, followed channels and comment preferences, so they survive a reload. If storage is unavailable, the template falls back safely and keeps the session working in memory.
+### Can I change the featured film and catalogue focus to match my own channel?
+Yes. The Danmaku Video Platform template exposes five variables: BRAND, TAGLINE, AUDIENCE, CONTENT_FOCUS and FEATURED_VIDEO. Set FEATURED_VIDEO to your lead film, rewrite CONTENT_FOCUS for your editorial theme, and update the six film titles and descriptions so they match the included imagery. The second live demo shows a travel-and-food publication using the same layout, which shows how far the catalogue can move from the default visual-culture focus.
 
-### What do I change first in the Danmaku Video Platform template to make it my own?
-Start with the five variables: BRAND, TAGLINE, AUDIENCE, CONTENT_FOCUS and FEATURED_VIDEO. The default brand is Rillcast with the tagline Watch together. Think out loud. After that, rewrite the six film titles and descriptions so they match their thumbnails, and update the uploader card and related films. All copy lives in one content file, so the catalogue can be swapped without touching the layout.
+### What happens to comments, saved films and follows when I reload the page?
+Saved video IDs, followed channels, locally added comments and comment preferences persist in localStorage, so they survive a reload in the same browser. Playback time stays in memory and resets on a new visit. The Danmaku Video Platform template includes a safe fallback when storage or clipboard access is unavailable, and no comments or follows are sent to a server.
 
-### Does the Danmaku Video Platform require a backend or an external video service?
-No. The Danmaku Video Platform template is a static Vite and React build with no server code and no external APIs. Playback, comment filters, saving, following, sharing, search, sorting and related-film navigation all respond in the browser. Playback time stays in memory while comments, saved films and follows persist in localStorage, which makes it suitable for prototypes, portfolio projects and client-side product demos.
+### Who is the Danmaku Video Platform template suited for?
+The Danmaku Video Platform template suits creators, community builders and developers who want a convincing client-side social video product rather than a static media gallery. It works for prototypes, portfolio projects and client demos where you need playback, timed comments, saving, following and sharing to respond without a backend. The default audience is curious makers and visual learners, and you can change that with the AUDIENCE variable.
 
-### What does the second Danmaku Video Platform demo show, and can I use it for a different subject?
-The second live demo, built with DeepSeek V4.1 Flash in DeepSeek Harness, applies the same layout and interactions to a travel-and-food publication. That shows the template is editorial rather than tied to one theme. Set CONTENT_FOCUS and AUDIENCE to your subject, rewrite the film titles around the included imagery, and keep the six thumbnails coherent with what each frame shows.
+### Can I use the Danmaku Video Platform template for a client project?
+The Danmaku Video Platform template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Every site built from the template is in English.
 
 ### How do I build a danmaku video platform with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add danmaku-video-platform, replace [BRAND], [TAGLINE], [CONTENT_FOCUS] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Danmaku Video Platform demo?
-The Visual culture films case was built by Kimi K3.1 Pro in Kimi Code; the Travel and food films case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Visual culture films case was built by Kimi K3.1 Pro in Kimi Code; the Travel and food films case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Danmaku Video Platform template use?
-Danmaku Video Platform is a 2-page site built with React and Tailwind CSS, with generative / canvas, page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Danmaku Video Platform is a 2-page site built with Tailwind CSS and React, with page transitions, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Danmaku Video Platform template free to use?
 Danmaku Video Platform is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

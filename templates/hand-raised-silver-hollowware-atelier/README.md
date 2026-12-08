@@ -2,7 +2,7 @@
 
 > Architectural 958 Britannia and 925 sterling silver hollowware atelier with craft plates and live SVG vessel gauge studio.
 
-<a href="https://vibefather.ai/templates/hand-raised-silver-hollowware-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/hand-raised-silver-hollowware-atelier/0e656f6c-5f1b-4171-8651-c0a6881c13d3/webp.95b2c4dce1.webp" width="100%" alt="Hand-Raised Silver Hollowware Atelier — Bespoke Hand-Raised Sterling Silver Hollowware Silversmith Atelier Website built by GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/hand-raised-silver-hollowware-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/hand-raised-silver-hollowware-atelier/0e656f6c-5f1b-4171-8651-c0a6881c13d3/webp.95b2c4dce1.webp" width="100%" alt="Hand-Raised Silver Hollowware Atelier — Bespoke Hand-Raised Sterling Silver Hollowware Silversmith Atelier Website built by GLM-5.4, GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/hand-raised-silver-hollowware-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ A luminous museum-gallery flagship for a fictional contemporary silversmithing a
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/hand-raised-silver-hollowware-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -35,6 +35,11 @@ A luminous museum-gallery flagship for a fictional contemporary silversmithing a
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/hand-raised-silver-hollowware-atelier?case=319ed39b-e355-4d98-be89-e943c325230b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/hand-raised-silver-hollowware-atelier/319ed39b-e355-4d98-be89-e943c325230b/shot_desktop.719c80c570.webp" width="100%" alt="Hand-Raised Silver Hollowware Atelier — Planish &amp; Form — Sterling Studio, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Planish &amp; Form — Sterling Studio</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/hand-raised-silver-hollowware-atelier?case=319ed39b-e355-4d98-be89-e943c325230b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/hand-raised-silver-hollowware-atelier?case=2c84725f-1884-422c-aed6-ea6c70f6fffd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/hand-raised-silver-hollowware-atelier/2c84725f-1884-422c-aed6-ea6c70f6fffd/shot_desktop.b528bbb944.webp" width="100%" alt="Hand-Raised Silver Hollowware Atelier — Stake &amp; Silver — Hollowware Atelier, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Stake &amp; Silver — Hollowware Atelier</b><br>
@@ -63,36 +68,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A contemporary silversmithing atelier: set [BRAND] and [ATELIER_CITY] to your workshop, then swap the three collection plates for your own vessels and keep the cross-section studio.
-- A museum craft gallery: rewrite the commission band as an exhibition enquiry, point [ATELIER_EMAIL] at your curator inbox and use the three plates for current acquisitions.
-- An architectural tableware designer: rename the vessel profiles to your own forms in the studio, adjust the wall-gauge options and set [VESSEL_BASE] to your commission starting point.
-- A precious-metal object collector: use the Collector Commission Drawer as a shortlist for pieces you are considering, with the purity and finish saved between visits.
+- A museum craft gallery: set BRAND to the gallery name, swap the three collection plates for works in your exhibition and point the commission band at your curator contact.
+- An architectural tableware designer: keep the vessel studio, set VESSEL_BASE to your commission threshold and rewrite the raising protocol around your own forming process.
+- A precious-metal object collector: use the Collector Commission Drawer as a wish list, set ATELIER_EMAIL to your dealer and adjust the alloy options to the metals you collect.
+- A contemporary silversmithing school: reframe the three plates as student work and rewrite the raising and annealing protocol as course stages with your enrolment email.
 
 ## FAQ
 
-### What is the Silver Alloy & Vessel Cross-Section Studio on this silversmith template?
-The Silver Alloy & Vessel Cross-Section Studio is the signature interactive section of the Hand-Raised Silver Hollowware Atelier template. Visitors choose a silver purity (958 Britannia, 925 Fine Sterling or Oxidized Patina Sterling), a vessel profile (Fluted Pouring Pitcher, Cylindrical Tea Caddy or Wide Ceremonial Bowl) and a planishing finish. The studio then renders a live SVG architectural vessel cutaway with wall-gauge thickness in millimetres, starting disc diameter, finished silver weight in grams and troy ounces, and raising and annealing courses.
+### How does the Silver Alloy & Vessel Cross-Section Studio work on this silversmithing website?
+The Silver Alloy & Vessel Cross-Section Studio on the Hand-Raised Silver Hollowware Atelier template lets a visitor pick a silver purity (958 Britannia, 925 fine sterling or oxidized patina sterling), a vessel profile (fluted pouring pitcher, cylindrical tea caddy or wide ceremonial bowl) and a planishing finish (mirror burnished, fine faceted satin or raw cross-peen hammered). It renders a live SVG architectural vessel cutaway with wall gauge in millimetres, starting disc diameter, finished weight in grams and troy ounces, and raising and annealing courses.
 
-### How does the Collector Commission Drawer work on the silver hollowware atelier site?
-The Collector Commission Drawer is a slide-over panel in the Hand-Raised Silver Hollowware Atelier template that holds a collector's bespoke vessel quote. When someone finishes a configuration in the Silver Alloy & Vessel Cross-Section Studio, the chosen purity, silhouette, gauge and finish are saved into the drawer. The selection persists in localStorage, so a returning visitor finds their commission still there. The drawer is a front-end record only, with no backend, server code or external APIs.
+### Where do collector commission requests go when someone uses the studio?
+Commission requests on the Hand-Raised Silver Hollowware Atelier template collect in a slide-over Collector Commission Drawer. The drawer saves the selected alloy, vessel profile, wall gauge and finish together with a bespoke quote, and persists in the visitor's browser through localStorage, so a collector can return and refine a configuration before sending it to the atelier's gallery email.
 
-### What sections and pages does the Hand-Raised Silver Hollowware Atelier template include?
-The Hand-Raised Silver Hollowware Atelier template is a single landing page. It opens with a northern-daylight hero showing a satin sterling pouring pitcher and lidded tea caddy on honed volcanic basalt, then moves through the Silver Alloy & Vessel Cross-Section Studio, a three-plate Permanent Collection Gallery, a Steel-Stake Raising & Annealing Protocol with workshop photography, and a Private Gallery & Architectural Tableware Commission Band. The Collector Commission Drawer sits alongside the studio.
+### What sections does the Hand-Raised Silver Hollowware Atelier landing page include?
+The Hand-Raised Silver Hollowware Atelier template is a single landing page with a northern-daylight hero showing a satin sterling pouring pitcher and lidded tea caddy on basalt, the Silver Alloy & Vessel Cross-Section Studio, a three-plate Permanent Collection Gallery (Museum Plinth Vessel Trio, Ceremonial Tea Caddy & Curved Scoop, Satin Planished Facets Macro), a Steel-Stake Raising & Annealing Protocol, and a Private Gallery & Architectural Tableware Commission Band.
 
-### Can I use the Hand-Raised Silver Hollowware Atelier template for a client or a real silversmithing studio?
-Commercial and client use of the Hand-Raised Silver Hollowware Atelier template needs a Pro plan, because the template is a Pro template. Pro members see the full prompt and receive the source code of the demos. The brief, stack and variables are public. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. Before using the template for a real atelier, replace the fictional brand, city, starting commission price and gallery email with your own.
+### Can I use the Hand-Raised Silver Hollowware Atelier template for a real silversmith studio or client site?
+Commercial and client use of the Hand-Raised Silver Hollowware Atelier template requires Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I change the brand, city and commission price in the silver hollowware atelier template?
-The Hand-Raised Silver Hollowware Atelier template keeps its copy, image paths and links in one content file keyed by section, so you swap values there without touching components. Set BRAND to your atelier name, ATELIER_CITY to your workshop cities, HERO_HEADLINE to your own sculptural line, VESSEL_BASE to your starting vessel commission and ATELIER_EMAIL to your gallery address. If your values differ from the defaults, rewrite every headline, paragraph, label and image reference to match, keeping the same length, tone and structure.
+### What should I change first to make this template my own atelier?
+Start with the brand variables: set BRAND to your silversmith atelier name, ATELIER_CITY to your workshop cities, HERO_HEADLINE to your own sculptural line, VESSEL_BASE to your starting commission price and ATELIER_EMAIL to your gallery address. Then rewrite the copy in the content file for the three collection plates, the raising and annealing protocol and the commission band, and replace the six photographs with your own vessels and bench shots.
 
 ### How do I build a Hand-Raised silver hollowware atelier with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hand-raised-silver-hollowware-atelier, replace [BRAND], [ATELIER_CITY], [HERO_HEADLINE] and [VESSEL_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Hand-Raised Silver Hollowware Atelier demo?
-The Stake & Silver — Hollowware Atelier case was built by GLM-5.4 in ZCode; the Stake & Silver — Hollowware Atelier case was built by GPT-6.2 Sol in Codex; the Stake & Silver — Hollowware Atelier case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Stake & Silver — Hollowware Atelier case was built by GLM-5.4 in ZCode; the Stake & Silver — Hollowware Atelier case was built by GPT-6.2 Sol in Codex; the Planish & Form — Sterling Studio case was built by Gemini 4 Neon in Antigravity; the Stake & Silver — Hollowware Atelier case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hand-Raised Silver Hollowware Atelier template use?
-Hand-Raised Silver Hollowware Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hand-Raised Silver Hollowware Atelier is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Hand-Raised Silver Hollowware Atelier template free to use?
 Hand-Raised Silver Hollowware Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

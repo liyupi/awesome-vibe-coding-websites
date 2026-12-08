@@ -58,27 +58,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A ceramic studio: set BRAND to the studio name, replace the bakery product lines with glazes and kiln firings, and point the costs sheet at clay and fuel.
-- A market stall: use PRODUCT for the best-selling item, import a quoted CSV of weekly sales, and export the summary as CSV for the accountant.
-- A coffee roaster: swap the bakery lines for bean blends, flag low-margin bags above a threshold, and chart revenue by roast in the summary tab.
-- A freelance bookkeeper: set WORKBOOK to each client's books, keep the three sheets, and hand over a CSV export at month end.
+- A ceramic studio: set BRAND to your studio, WORKBOOK to your kiln books, and swap the bakery product lines for glazes, clay and firing costs.
+- A market stall: point PRODUCT at your best seller, import a quoted CSV of weekly sales, and flag any row above your break-even threshold.
+- A small coffee roaster: keep the Sales and costs tabs, rename the summary to wholesale margin, and chart revenue by bean on the selected range.
+- A bookkeeper serving clients: duplicate the workbook per client, change BRAND and WORKBOOK each time, and export a CSV copy for the owner.
 
 ## FAQ
 
-### How do I change the bakery name and featured product in the Spreadsheet Web App template?
-The Spreadsheet Web App template uses three variables. Set BRAND to your business name, which appears in the rail as the workbook owner. Set WORKBOOK to your document heading, and PRODUCT to the featured item that opens as the first line in Sales. The copy is written for the defaults, so rewrite any headline or label that mentions the bakery.
+### Can I use the Spreadsheet Web App template for a shop that doesn't sell bakery products?
+Yes. The Spreadsheet Web App template ships with a bakery workbook, but the brief says the same file works for a shop selling other products. Change BRAND to your shop name, set PRODUCT to your featured item, and replace the twelve starting product lines on the Sales sheet with your own. Import a quoted CSV to bring in existing rows, then set the number format for each column.
 
-### Can I use the Spreadsheet Web App template for a shop that does not sell bread?
-Yes. The Spreadsheet Web App template starts with bakery sales, but the three sheets work for any small shop tracking products, costs and margins. Replace BRAND and PRODUCT, bring in a quoted CSV for your own product lines, and choose a number format for each column. The Sales, costs and summary tabs keep your inputs and derived figures together.
+### How do I import my own sales data into the spreadsheet with AI?
+Ask the coding agent to keep the CSV import behind the single adapter module the prompt describes, then paste or upload a quoted CSV into the Sales sheet. The Spreadsheet Web App template keeps imports and browser persistence in that one place, so your existing rows replace the twelve sample product lines without touching the formula bar, chart or summary logic.
 
-### Does the Spreadsheet Web App template save my edits when I close the browser?
-Workbook edits in the Spreadsheet Web App template stay in the browser between visits, so the figures you change are still there when you return on the same device. CSV export gives the owner a portable copy of a sheet for a spreadsheet program or a bookkeeper. The template has no backend, so nothing is stored on a server.
+### Does the spreadsheet keep my edits after I close the browser?
+Workbook edits in the Spreadsheet Web App template stay in the browser between visits, so the numbers you type on the Sales, costs and summary tabs are still there when you return on the same device. For a portable copy, use CSV export to download a sheet. Nothing is stored on a server, so clearing browser data removes the saved workbook.
 
-### Can I make charts from a selected range in the Spreadsheet Web App template?
-Yes. Select a range in the Spreadsheet Web App template and turn it into a line, bar or pie chart. A butter-colored chart above the ribbon shows which products contributed the most revenue. You can also freeze a header before scrolling and flag figures above a threshold, so a total that looks wrong is easy to spot.
+### Can I turn a selected range into a chart in this spreadsheet web app?
+Yes. Select a range in the Spreadsheet Web App template and turn it into a line, bar or pie chart. A butter-colored chart above the ribbon already shows which products contributed the most revenue, and it updates when you change an input. You can also freeze a header, flag figures above a threshold, and see formula errors where they occur.
 
-### What do I need to change first in the Spreadsheet Web App template before showing it to a client?
-Start with the variables in the Spreadsheet Web App template: BRAND for the owner name in the rail, WORKBOOK for the document heading and PRODUCT for the first Sales line. Then replace the twelve sample product lines with the client's own items and check that the costs sheet feeds the summary correctly. Finally, review every headline and label that still mentions the bakery.
+### What should I change first in the Spreadsheet Web App template?
+Start with the three variables: set BRAND to the business name shown in the rail, WORKBOOK to the title above the grid, and PRODUCT to the first item on the Sales sheet. Then rewrite the headlines and labels that mention the bakery, replace the twelve sample product lines with your own, and check that the summary tab still totals revenue and gross margin correctly.
 
 ### How do I build a spreadsheet web app with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add spreadsheet-web-app, replace [BRAND], [WORKBOOK] and [PRODUCT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

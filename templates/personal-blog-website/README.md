@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add personal-blog-website, 
 The Type & cycling notebook case was built by GPT-6.2 Sol in Codex; the Craft & small-software journal case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Personal Blog Website template use?
-Personal Blog Website is a 6-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Personal Blog Website is a 6-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Personal Blog Website template for a client or a business?
 The Personal Blog Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

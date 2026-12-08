@@ -2,7 +2,7 @@
 
 > Studio site with a fanning browser-window hero, before / after case studies, fixed-price packages and a project calculator.
 
-<a href="https://vibefather.ai/templates/web-design-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/web-design-studio-website/a066f537-6476-43c7-9886-a41c551a44c7/webp.60146f2240.webp" width="100%" alt="Web Design Studio Website — Web Design Studio with Price Calculator built by GLM-5.4 and Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/web-design-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/web-design-studio-website/a066f537-6476-43c7-9886-a41c551a44c7/webp.60146f2240.webp" width="100%" alt="Web Design Studio Website — Web Design Studio with Price Calculator built by GLM-5.4, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/web-design-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -13,10 +13,10 @@ A site for a small studio that designs and builds websites, written to sell fixe
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Agency](../../types/agency.md) |
 | Style | [Swiss](../../styles/swiss.md), [Playful](../../styles/playful.md) |
-| Effects | Scroll Animation, Drag & Physics, Micro-interactions |
+| Effects | Drag & Physics, Scroll Animation, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/web-design-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -28,6 +28,13 @@ A site for a small studio that designs and builds websites, written to sell fixe
 <b>Seattle web studio</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/web-design-studio-website?case=a066f537-6476-43c7-9886-a41c551a44c7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/web-design-studio-website?case=e619b162-684c-4dd2-be97-47bc5da7eb2d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/web-design-studio-website/e619b162-684c-4dd2-be97-47bc5da7eb2d/shot_desktop.840362ffc8.webp" width="100%" alt="Web Design Studio Website — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/web-design-studio-website?case=e619b162-684c-4dd2-be97-47bc5da7eb2d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/web-design-studio-website?case=2f592cb2-f670-4ae8-83de-e59831c0f036&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/web-design-studio-website/2f592cb2-f670-4ae8-83de-e59831c0f036/shot_desktop.cb75f9a170.webp" width="100%" alt="Web Design Studio Website — Austin web studio, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Austin web studio</b><br>
@@ -54,36 +61,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance web designer: set BRAND to your name, CITY to where you work, and replace the three packages with your own fixed-price offers for one-page, brochure and shop builds.
-- A branding and web studio: swap the case studies for your own before and after redesigns and keep the measured results marked as sample numbers until you have real ones.
-- A small agency selling starter sites: fill the starter shop with your own templates and link each card to its live demo and price.
-- A studio testing a new city: change CITY and LAUNCH_PRICE in the content file to see how the calculator and packages read before you commit.
+- A freelance web designer: set [BRAND] to your name and [CITY] to your base, keep the Launch package and calculator, and replace the case studies with three client builds.
+- A small development agency: keep the Grow and Custom packages, rewrite the process timeline around your sprints, and swap the starter shop for your own reusable site kits.
+- A branding and web studio: change the case studies to brand-plus-site projects and adjust the calculator inputs so extra languages and a shop reflect your usual scope.
+- A solo designer selling fixed-price sites: set [LAUNCH_PRICE] to your entry package, trim the packages to two, and point the discovery-call form at your own booking link.
 
 ## FAQ
 
-### What does the Web Design Studio Website template include on the page?
-The Web Design Studio Website template is a single page with a hero of browser windows drawn in code that fan out as you scroll, case studies with before and after sliders, three fixed-price packages called Launch, Grow and Custom, a project calculator, a process timeline, a small shop of starter sites, an FAQ and a discovery-call booking form. Everything is drawn in code, so there are no screenshots or photographs to license.
+### How does the project calculator on the Web Design Studio Website template work?
+The Web Design Studio Website template includes a project calculator that takes the number of pages, whether a CMS is needed, whether there is a shop, how many extra languages, and how tight the timeline is, then returns a price range and a number of weeks. The Launch package price you set becomes the starting point, and the inputs are saved in the browser so a visitor can come back to their estimate.
 
-### How does the project calculator work on the Web Design Studio Website template?
-The project calculator on the Web Design Studio Website template turns pages, a CMS, a shop, extra languages and the timeline into a price range and a number of weeks. The formula lives in the estimate module as a pure function, so you can adjust it, and the visitor's inputs persist in their browser under a key built from your studio name, so a returning visitor keeps their estimate.
+### Can I use the Web Design Studio Website template for my own agency and charge clients for the sites I build with it?
+Commercial and client use of the Web Design Studio Website template requires Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and DESIGN.md files are for personal, non-commercial use only. With Pro, you can rebrand the studio site for your own agency and use it in client work.
 
-### Can I use the Web Design Studio Website template for my own studio and clients?
-The Web Design Studio Website template is a Pro template. Pro shows the brief, stack and variables publicly and the full prompt plus the demo source code to Pro members, and commercial or client use needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this studio site is not one of the free ones.
+### What do I need to change first to make the Web Design Studio Website template my own studio site?
+Start in the content file: set the studio name, city and Launch package price, then replace the case studies and the starter sites in the shop with your own work. The browser-window hero, before and after sliders, packages, calculator, process timeline, FAQ and booking form all read from that content, so layout, palette and motion stay as built.
 
-### What should I change first in the Web Design Studio Website template?
-Change the studio name, city and Launch package price first, because the variables BRAND, CITY and LAUNCH_PRICE feed the headlines, the calculator and the prices across the page. Then swap the case studies and their before and after sliders for your own launches, and rewrite the copy in the content file so the packages, timeline and FAQ describe your studio rather than the default one.
+### Is there a free web design agency website template I can build with AI?
+VibeFather has free template prompts you can build with an AI coding agent for personal, non-commercial use. The Web Design Studio Website template is a Pro template, so its full prompt and the demo source code come with Pro. You can see the brief, stack and variables on the page before deciding, and the live demos show what the prompt produces.
 
-### How do I add a discovery-call booking form or change the packages on the Web Design Studio Website template?
-The booking form and the Launch, Grow and Custom packages are typed objects in the content file, so you edit the questions, options and package contents there rather than in the layout. The form has no backend, so connect its submit to your own scheduling or form service. Keep the package names and the calculator's launch price in step so the estimate matches what you quote.
+### How do the before and after case study sliders and sample results work on the Web Design Studio Website template?
+Each case study on the Web Design Studio Website template pairs a dated layout with its redesign in a slider the visitor drags to compare the two. The measured results beside each case study are marked as sample numbers, so replace them with your own figures and swap the case study content for real projects before the site goes live.
 
 ### How do I build a web design studio website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add web-design-studio-website, replace [BRAND], [CITY] and [LAUNCH_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Web Design Studio Website demo?
-The Seattle web studio case was built by GLM-5.4 in ZCode; the Austin web studio case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Seattle web studio case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Austin web studio case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Web Design Studio Website template use?
-Web Design Studio Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Web Design Studio Website is a single-page site built with Tailwind CSS, React and Motion, with drag & physics, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Web Design Studio Website template free to use?
 Web Design Studio Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -3,8 +3,8 @@
     "slug": "minimax-m4",
     "name": "MiniMax M4",
     "vendor": "MiniMax",
-    "sites": 83,
-    "templates": 83,
+    "sites": 149,
+    "templates": 149,
     "tools": [
       "MiniMax Code"
     ],
@@ -14,8 +14,8 @@
     "slug": "glm-5-4",
     "name": "GLM-5.4",
     "vendor": "Zhipu AI",
-    "sites": 100,
-    "templates": 100,
+    "sites": 123,
+    "templates": 123,
     "tools": [
       "ZCode"
     ],
@@ -25,8 +25,8 @@
     "slug": "gpt-6-2-sol",
     "name": "GPT-6.2 Sol",
     "vendor": "OpenAI",
-    "sites": 84,
-    "templates": 84,
+    "sites": 119,
+    "templates": 119,
     "tools": [
       "Codex"
     ],
@@ -70,8 +70,8 @@
     "slug": "gemini-4-neon",
     "name": "Gemini 4 Neon",
     "vendor": "Google",
-    "sites": 69,
-    "templates": 69,
+    "sites": 368,
+    "templates": 368,
     "tools": [
       "Antigravity",
       "Cursor"
@@ -82,8 +82,8 @@
     "slug": "kimi-k3-1-pro",
     "name": "Kimi K3.1 Pro",
     "vendor": "Moonshot AI",
-    "sites": 182,
-    "templates": 182,
+    "sites": 199,
+    "templates": 199,
     "tools": [
       "Kimi Code"
     ],
@@ -104,8 +104,8 @@
     "slug": "claude-opus-5-5",
     "name": "Claude Opus 5.5",
     "vendor": "Anthropic",
-    "sites": 76,
-    "templates": 62,
+    "sites": 80,
+    "templates": 66,
     "tools": [
       "Claude Code",
       "Cursor"

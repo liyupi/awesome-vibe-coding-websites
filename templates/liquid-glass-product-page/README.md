@@ -17,9 +17,9 @@ To adapt it, change the brand, product name, what the product is, the starting p
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
-| Style | [Glass](../../styles/glass.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Scroll Animation, Cursor Effects, Micro-interactions |
+| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Editorial](../../styles/editorial.md), [Glass](../../styles/glass.md), [Minimal](../../styles/minimal.md) |
+| Effects | Cursor Effects, Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6 Astra](../../models/gpt-6-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
@@ -98,27 +98,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A small-batch ceramics studio: set BRAND to your studio and PRODUCT_KIND to glazed stoneware, then replace the six product photos and the twelve spec rows with clay body, glaze and firing details.
-- A crowdfunding campaign for a first hardware batch: keep the preorder panel and live totals, set SHIP_WINDOW to your delivery estimate, and rewrite the FAQ to cover backing terms and refunds.
-- A design studio pitching a concept to a client: set PRODUCT to the working name, swap the room photo for a render, and use the three editions to show finish variants side by side.
-- A cold brew or coffee equipment maker: set PRODUCT_KIND to glass cold brew tower, rewrite the four story chapters around brewing, and point the hotspot labels at the parts of your device.
+- A first-batch hardware founder: set BRAND to your studio, PRODUCT_KIND to your device, PRICE to your base edition and rewrite the four story chapters around your material.
+- A design-led audio brand: keep the room photo and sound chapter, swap the spec sheet rows for your driver and enclosure numbers, and point the preorder deposit at your own checkout.
+- A crowdfunding campaign that wants its own page: use the three editions and live preorder totals instead of a campaign page, and set SHIP_WINDOW to your production timeline.
+- A studio pitching a product concept to a client: keep the invented press quotes and address as placeholders, and swap the six product photos for your concept renders.
 
 ## FAQ
 
-### How do I change the brand, product name and price in the Liquid Glass Product Page?
-The Liquid Glass Product Page template keeps all copy in one content file, so you edit BRAND, PRODUCT, PRODUCT_KIND, PRICE and SHIP_WINDOW there and the nav, loader, hero, editions and preorder panel update together. The default build sells Tide, an invented glass room speaker from a Portland studio at $649. Changing PRICE means recalculating the other two editions and the live preorder total, so rewrite those figures by hand.
+### What is the Liquid Glass Product Page template and what does it include?
+The Liquid Glass Product Page template is a single-page preorder site for a physical product, built as a warm off-white stage where every panel, chip and pricing card is liquid glass. It includes a counting loader, a full-bleed hero with a pointer-following lens, a pinned four-chapter story, a materials grid, a room photo with tappable hotspots, a twelve-row spec sheet beside a self-drawing line drawing, three editions, a preorder panel with live totals and an FAQ. The default build sells Tide, an invented hand-blown glass room speaker.
 
-### What does the glass effect actually do, and does it work in every browser?
-Every panel, chip and pricing card on the Liquid Glass Product Page blurs and slightly bends what sits behind it, with a thin iridescent rim that turns its brightest point toward your cursor. In Chromium browsers the edges refract through an SVG displacement map generated for each panel's exact size. Other browsers show a clean frosted version of the same surface, so the page still reads correctly without the refraction.
+### How do I adapt the Liquid Glass Product Page to sell my own hardware product?
+Change the five variables first: BRAND, PRODUCT, PRODUCT_KIND, PRICE and SHIP_WINDOW. Then swap the six product photos for your own and rewrite the copy in the single content file, keeping the same length and tone. Every chapter, spec row, FAQ answer and image alt text is written for the default glass room speaker, so each one needs rewriting for your product. Layout, glass recipe, type and motion stay as written.
 
-### Can I use the Liquid Glass Product Page for a client project or a real product launch?
-Commercial and client use of the Liquid Glass Product Page needs Pro, which also gives you the full prompt and the source code of the demos. The published brief, stack and variables are visible to everyone, and every DESIGN.md is free for personal, non-commercial use under CC BY-NC 4.0. Hardware founders running a first production batch, design-led device brands and studios pitching a concept to a client all fit the template's structure.
+### Can I use the Liquid Glass Product Page for a client project or a commercial launch?
+Yes, with Pro. The Liquid Glass Product Page template is a Pro template: its brief, stack and variables are shown publicly, and Pro members get the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so commercial and client work needs Pro.
 
-### What sections come with the Liquid Glass Product Page, and what should I swap first?
-The Liquid Glass Product Page runs a counting loader, a full-bleed hero with a pointer-following lens, four pinned story chapters, a materials grid, a room photo with tappable hotspots, a twelve-row spec sheet beside a self-drawing line drawing, three editions, a preorder panel with live totals and an FAQ. Swap the six product photos for your own object first, then rewrite the specs and chapters so they describe what you actually ship.
+### How does the liquid glass effect work, and what happens in browsers that don't support it?
+Each glass surface blurs and slightly bends what sits behind it and carries a thin iridescent rim whose brightest point turns toward your cursor. In Chromium browsers the edges refract through an SVG displacement map generated for each panel's exact size. Other browsers get a clean frosted version of the same surface, so the page still reads correctly without the refraction.
 
-### How do I add a preorder deposit and shipping details to a product page built with AI?
-The Liquid Glass Product Page already includes a preorder panel that collects edition, finish and quantity and shows a live total against a refundable $50 deposit, with the SHIP_WINDOW phrase repeated in the hero chip, editions and panel. Set SHIP_WINDOW to your real window and rewrite the FAQ answers about deposits and delivery. The template has no backend, so connect the reserve action to your own checkout or mailing list.
+### What should I change first in the Liquid Glass Product Page before showing it to anyone?
+Start with the brand, product name and PRODUCT_KIND, because those drive the hero eyebrow, the four story chapters, every spec row and the FAQ. Then set PRICE and SHIP_WINDOW, since the other two editions and the preorder totals are written relative to the base price. After that, replace the six product photos and the press quotes, and read the FAQ as a buyer would before paying a deposit.
 
 ### How do I build a liquid glass product page with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add liquid-glass-product-page, replace [BRAND], [PRODUCT], [PRODUCT_KIND] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -127,7 +127,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add liquid-glass
 The Glass room speaker case was built by MiniMax M4 in MiniMax Code; the Glass room speaker case was built by GLM-5.4 in ZCode; the Glass room speaker case was built by GPT-6.2 Sol in Codex; the Glass room speaker case was built by Gemini 4 Carbon in Cursor; the Cold brew tower case was built by Kimi K3.1 Pro in Kimi Code; the Glass room speaker case was built by Claude Opus 5.5 in Cursor; the Glass room speaker case was built by GPT-6 Astra in Codex; the Cold brew tower case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Liquid Glass Product Page template use?
-Liquid Glass Product Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation, cursor effects and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Liquid Glass Product Page is a single-page site built with Tailwind CSS, React and Motion, with cursor effects, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Liquid Glass Product Page template free to use?
 Liquid Glass Product Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

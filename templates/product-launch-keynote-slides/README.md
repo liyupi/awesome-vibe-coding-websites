@@ -2,7 +2,7 @@
 
 > A 14-slide launch keynote on true black, where the product and key numbers glide from slide to slide.
 
-<a href="https://vibefather.ai/templates/product-launch-keynote-slides?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/product-launch-keynote-slides/5c2491c8-a860-4985-b5b5-31f489c773e3/webp.ab5184fa07.webp" width="100%" alt="Product Launch Keynote Slides — Black Keynote Slides with Morph Transitions built by Claude Opus 5.5 and Claude Sonnet 5.5"></a>
+<a href="https://vibefather.ai/templates/product-launch-keynote-slides?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/product-launch-keynote-slides/59d77659-c3d7-46bb-9b31-40a4ea67c4be/webp.8f7dfc74ff.webp" width="100%" alt="Product Launch Keynote Slides — Black Keynote Slides with Morph Transitions built by Gemini 4 Neon, Claude Opus 5.5 and Claude Sonnet 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/product-launch-keynote-slides?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -19,10 +19,10 @@ To adapt it, change the six variables for brand, product, category, price, ship 
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | Text Animation, Page Transitions, Micro-interactions |
+| Effects | Page Transitions, Text Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + react, + motion + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/product-launch-keynote-slides?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -30,10 +30,17 @@ To adapt it, change the six variables for brand, product, category, price, ship 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/product-launch-keynote-slides?case=59d77659-c3d7-46bb-9b31-40a4ea67c4be&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/product-launch-keynote-slides/59d77659-c3d7-46bb-9b31-40a4ea67c4be/shot_desktop.842654d404.webp" width="100%" alt="Product Launch Keynote Slides — Portable home battery, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Portable home battery</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/product-launch-keynote-slides?case=59d77659-c3d7-46bb-9b31-40a4ea67c4be&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/product-launch-keynote-slides?case=5c2491c8-a860-4985-b5b5-31f489c773e3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/product-launch-keynote-slides/5c2491c8-a860-4985-b5b5-31f489c773e3/shot_desktop.6a045106d7.webp" width="100%" alt="Product Launch Keynote Slides — Portable home battery, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>Portable home battery</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 in Claude Code · <a href="https://vibefather.ai/templates/product-launch-keynote-slides?case=5c2491c8-a860-4985-b5b5-31f489c773e3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/product-launch-keynote-slides?case=c50393d5-08e3-4844-99f6-641d92df7981&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/product-launch-keynote-slides/c50393d5-08e3-4844-99f6-641d92df7981/shot_desktop.23e337081e.webp" width="100%" alt="Product Launch Keynote Slides — Whole-room air purifier, built by Claude Sonnet 5.5 in Claude Code"></a><br>
 <b>Whole-room air purifier</b><br>
@@ -89,10 +96,10 @@ Visitors who ask for reduced motion get plain crossfades and final values. The s
 Copy the full prompt (Pro) from this page or run npx vibefather add product-launch-keynote-slides, replace [BRAND], [PRODUCT], [PRODUCT_CATEGORY] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Product Launch Keynote Slides demo?
-The Portable home battery case was built by Claude Opus 5.5 in Claude Code; the Whole-room air purifier case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Portable home battery case was built by Gemini 4 Neon in Antigravity; the Portable home battery case was built by Claude Opus 5.5 in Claude Code; the Whole-room air purifier case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Product Launch Keynote Slides template use?
-Product Launch Keynote Slides is a single-page site built with React, Tailwind CSS and Motion, with text animation, page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Product Launch Keynote Slides is a single-page site built with Tailwind CSS, React and Motion, with page transitions, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Product Launch Keynote Slides template free to use?
 Product Launch Keynote Slides is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

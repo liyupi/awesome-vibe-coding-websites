@@ -59,27 +59,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A ceramics studio: set BRAND to your studio, CYCLE_NAME to your next collection, and swap the stationery photographs for kiln and glaze shots.
-- A photographer planning a wholesale preview: keep the four-week grid, rename CAMPAIGNS to your client lines, and write captions for buyers rather than first-home readers.
-- A small bakery running a seasonal launch: use the pink, blue and yellow campaigns for three product drops and move tickets as bakes sell out.
-- A solo maker posting workshop stories: set AUDIENCE to people booking classes, then break explanations into text threads and tall video covers.
+- A ceramics studio: set BRAND to your kiln name, swap the stationery shoot for glaze and wheel photos, and rename the three campaigns for a collection drop, studio notes and daily rituals.
+- A wholesale stationery supplier: write AUDIENCE for shop buyers, keep the wholesale preview demo as a starting point, and use the CSV export to hand the schedule to a sales team.
+- A freelance photographer: set CYCLE_NAME to a portfolio cycle, replace the captions with shoot stories, and use the format check to preview square crops and tall video covers before posting.
+- A small coffee roaster: point CAMPAIGNS at a single-origin launch, packing stories and brewing notes, and swap the five product photos for bag shots and roastery scenes.
 
 ## FAQ
 
-### How do I set up the Social Media Content Calendar for my own shop or brand?
-Open the Social Media Content Calendar template, set BRAND to your shop name, CYCLE_NAME to the name of your four-week editorial collection, AUDIENCE to the readers your posts are written for, and CAMPAIGNS to three short campaign names in pink, blue and yellow order. Then replace the five stationery photographs with your own product shoot and rewrite the post titles, captions and hashtag sets for your readers.
+### Can I use the Social Media Content Calendar for client work?
+Commercial and client use of the Social Media Content Calendar requires VibeFather Pro. The Pro tier also gives you the full published prompt and the demo source code, so you can rebrand the planner for a client's shop. The public page shows the brief, stack and variables; free prompts elsewhere are licensed for personal, non-commercial use only.
 
-### Where do my edits go when I move a post to another day or week?
-The Social Media Content Calendar keeps a stable post ID as you move a ticket, so edits follow the post rather than the slot. Drag a ticket to a new day, or choose a new week and daypart in the editor, and the board picks up the change. Edits are saved in your browser's local storage, so your plan is still there when you reopen it, and a CSV export carries the updated captions and schedule.
+### How do I save my edited captions and schedule?
+The Social Media Content Calendar saves your edits in the browser with versioned local storage, so your captions, moves and saved hashtag sets are still there when you reopen the page. A CSV export downloads your edited captions and schedule as a UTF-8 file for a handoff. There is no backend, so the plan lives in that browser rather than on a server.
 
-### Can the calendar check how one photo crops for a square post and a tall video cover?
-Yes. The Social Media Content Calendar lets you check how the same image crops to a square or a tall video cover inside the post editor, next to the caption. A character count follows your edits, and saved hashtag sets keep recurring tags together. A media contact sheet also shows which posts use each photograph, so you can see where one image appears before you publish.
+### What do I change first to make the calendar fit my own shop?
+Start with the four variables: set BRAND to your studio name, name the four-week cycle in CYCLE_NAME, describe your readers in AUDIENCE, and give three short campaign names in pink, blue and yellow order for CAMPAIGNS. Then replace the five stationery photographs with your own product shoot and rewrite the captions for your readers.
 
-### Is there a way to see which posts got the most saves before I schedule more?
-The Social Media Content Calendar includes a sample insights view where you inspect a publishing slot and see which published pieces collected the most saves. Use it to decide which formats and dayparts to repeat in the next cycle, then move drafts onto the board. The insights are sample data, so replace them with your own figures when you adapt the planner.
+### How does the calendar handle different post formats and image crops?
+Open a ticket in the Social Media Content Calendar and the caption sits beside its preview. You can check how the same image crops to a square or a tall video cover, break an explanation into a text thread, or write a longer professional post, with a character count following your edits. Saved hashtag sets keep recurring tags together for reuse.
 
-### Can I export the calendar to a spreadsheet for a client or teammate?
-Yes. The Social Media Content Calendar has a CSV export that includes your edited captions and schedule, built in the browser, so you can hand the plan to a client or teammate without retyping it. The export is a handoff file, not a live sync, so re-export after you move tickets or rewrite captions. It also carries your campaign names through for filtering.
+### Can I move a post to another day when a shoot slips?
+Yes. In the Social Media Content Calendar, choose a new week and daypart in the editor and the ticket moves to that slot, keeping the same post ID so the board picks up the change. The Monday to Sunday grid shows each post within its day, and the media contact sheet shows which posts use each photograph.
 
 ### How do I build a social media content calendar with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add social-media-content-calendar, replace [BRAND], [CYCLE_NAME], [AUDIENCE] and [CAMPAIGNS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

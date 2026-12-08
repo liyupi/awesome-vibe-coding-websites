@@ -82,27 +82,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie hacker shipping a writing assistant: set BRAND to your product, ASSISTANT_NAME to your assistant, and rewrite the seeded conversation around drafting and editing.
-- A support team's internal tool: point WORKSPACE at the team, set AUDIENCE to support agents, and swap the assistant profiles for triage and reply-drafting prompts.
-- A coding bootcamp demo: set PROJECT to a student project, keep the code block and table, and adapt starter prompts to debugging and review questions.
-- A community learning assistant: follow the Antigravity demo, set AUDIENCE to learners, and rewrite profiles and example replies for study help.
+- An internal support assistant: set [BRAND] and [WORKSPACE] to your company, point [PROJECT] at your product, and rewrite the starter prompts around common customer questions.
+- A writing coach for solo creators: set [AUDIENCE] to independent writers, keep the writing profile, and replace the code sample with an editing checklist and a before-and-after table.
+- A developer onboarding helper: keep the development profile, change [PROJECT] to your codebase, and swap the seeded conversation for setup steps and a command reference table.
+- A study companion for a course: set [AUDIENCE] to students, rename [ASSISTANT_NAME], and turn the profiles into subject tutors with prompts for revision and practice questions.
 
 ## FAQ
 
-### How do I connect the AI Chat App Interface template to my own model API?
-The AI Chat App Interface template keeps every reply behind one response adapter, an abortable async generator in the prompt's sendMessage file. Every send, retry, regenerate and edit-and-resend goes through it, so you replace that single function with a call to your model service and the rest of the workspace keeps working. The delivered demo makes no external requests and stores no credentials, so you add your own endpoint and key handling there.
+### How do I connect the AI Chat App Interface to a real model like Claude or GPT?
+The AI Chat App Interface template ships with a single sendMessage adapter that returns local example replies, so nothing leaves the browser by default. To connect a real model, replace the body of that adapter with a call to your own backend or model endpoint, keeping the same abortable async generator signature. Every send, retry, regenerate and edit-and-resend already calls it, so the rest of the workspace keeps working unchanged.
 
-### What can I change with the BRAND, WORKSPACE and ASSISTANT_NAME variables?
-Setting BRAND renames the assistant app and drives the favicon label and browser storage namespace. WORKSPACE sets the team shown in the sidebar, USER_NAME appears in the empty-state greeting, and ASSISTANT_NAME labels the assistant beside replies while profile role labels stay separate. AUDIENCE and PROJECT reshape the sample conversations, starter prompts, code answer, table rows, filenames and attachment text, so change those together to keep the seeded chat coherent.
+### Where are conversations and attachments saved in the AI Chat App Interface?
+The AI Chat App Interface template stores conversation history, attachments, preferences and assistant profiles in the browser, under a namespace derived from the brand name. Nothing is uploaded to a server and there are no credentials in the demo. That means history follows the browser rather than the account, so clearing site data resets the workspace and a different device starts empty until you add real persistence.
 
-### Does the AI Chat App Interface template store conversations and attachments anywhere?
-The AI Chat App Interface template stores conversation history, attachments, preferences and assistant profiles in the browser only. File and image chips open real local previews, and persistent drafts survive a reload. Nothing is uploaded to a remote server and no external model requests are made, which makes the demo safe to open without credentials, but also means history stays on the device and browser you used.
+### Can I change the assistant name, workspace and example project in the AI Chat App Interface?
+Yes. The AI Chat App Interface template exposes six variables: brand, project, audience, user name, workspace and assistant name. Changing them rewrites the app name, sidebar workspace, greeting, assistant label, starter prompts and the seeded conversation, including the code sample, table rows and attachment text. The layout, palette and interactions stay the same, so the demo remains coherent with your own product.
 
-### Which AI coding tools can build this chat interface, and can I see the results first?
-The live demos of the AI Chat App Interface template were built by Codex, Antigravity, MiniMax Code, Kimi Code and ZCode, using GPT-6 Astra, Gemini 4 Neon, MiniMax M4, Kimi K3.1 Pro and GLM-5.4. You can open each demo to compare how the same prompt came out before you start. The prompt, stack and variables are public on the page, and Pro members get the full prompt and the demo source code.
+### What does the AI Chat App Interface template include besides the chat window?
+The AI Chat App Interface template includes searchable, pinnable, renameable and deletable conversations, streaming replies you can stop or regenerate, edit-and-resend that replaces later turns, a model picker that changes the local reply style, and editable assistant profiles for general help, writing and development. Markdown tables and highlighted code stay readable on narrow screens, attachments open local previews, and drafts persist between visits.
 
-### Can I use the AI Chat App Interface template for a client project or a paid product?
-Commercial and client use of the AI Chat App Interface template needs Pro. The published brief, stack and variables are public, and Pro members get the full prompt plus the source code of the demos. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, so a paid product or client build falls under Pro.
+### Can I use the AI Chat App Interface template for a client project?
+The AI Chat App Interface template is a Pro template, so commercial and client work is covered by Pro membership. Pro also gives you the full prompt, the source code of the demos and the publicly listed brief, stack and variables. Free prompts and every DESIGN.md remain available for personal, non-commercial use under CC BY-NC 4.0, which is not enough for client delivery.
 
 ### How do I build an AI chat app interface with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-chat-app-interface, replace [BRAND], [WORKSPACE], [USER_NAME] and [ASSISTANT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -111,7 +111,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ai-chat-app-
 The Product studio assistant case was built by MiniMax M4 in MiniMax Code; the Product studio assistant case was built by GLM-5.4 in ZCode; the Community learning assistant case was built by Gemini 4 Neon in Antigravity; the Product studio assistant case was built by Kimi K3.1 Pro in Kimi Code; the Product studio assistant case was built by GPT-6 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the AI Chat App Interface template use?
-AI Chat App Interface is a single-page site built with React and Tailwind CSS, with text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+AI Chat App Interface is a single-page site built with Tailwind CSS and React, with text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the AI Chat App Interface template free to use?
 AI Chat App Interface is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

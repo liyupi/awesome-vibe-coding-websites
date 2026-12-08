@@ -2,7 +2,7 @@
 
 > A film-style scroll story for a hardware launch: pinned scenes, typed captions, counting specs and preorder.
 
-<a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/4a1b05a9-8953-4ec9-b7c3-ee56ab3ac47d/webp.a1bfe37687.webp" width="100%" alt="Cinematic Scroll Product Story — Cinematic Scroll E-Bike Product Landing Page built by MiniMax M4, GLM-5.4, GPT-6.2 Sol, Claude Opus 5.5, Claude Sonnet 5.5 and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/4a1b05a9-8953-4ec9-b7c3-ee56ab3ac47d/webp.a1bfe37687.webp" width="100%" alt="Cinematic Scroll Product Story — Cinematic Scroll E-Bike Product Landing Page built by MiniMax M4, GLM-5.4, GPT-6.2 Sol, Gemini 4 Neon, Kimi K3.1 Pro, Claude Opus 5.5, Claude Sonnet 5.5 and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -11,12 +11,12 @@ This is a single-page launch site for a physical product that plays like a short
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
-| Effects | Text Animation, Scroll Animation, Parallax |
+| Effects | Text Animation, Parallax, Scroll Animation |
 | Stack | Vite 5 + vanilla TypeScript + Tailwind CSS 3.4 + gsap + lenis + lucide |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -39,6 +39,18 @@ This is a single-page launch site for a physical product that plays like a short
 <a href="https://vibefather.ai/templates/cinematic-scroll-product-story?case=4e29d628-f12a-4572-b634-e4cdf657b604&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/4e29d628-f12a-4572-b634-e4cdf657b604/shot_desktop.2d65618e14.webp" width="100%" alt="Cinematic Scroll Product Story — Electric commuter bike, built by GPT-6.2 Sol in Codex"></a><br>
 <b>Electric commuter bike</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol in Codex · <a href="https://vibefather.ai/templates/cinematic-scroll-product-story?case=4e29d628-f12a-4572-b634-e4cdf657b604&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/cinematic-scroll-product-story?case=7afba004-af15-4348-a953-f66f70605458&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/7afba004-af15-4348-a953-f66f70605458/shot_desktop.280f5def12.webp" width="100%" alt="Cinematic Scroll Product Story — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/cinematic-scroll-product-story?case=7afba004-af15-4348-a953-f66f70605458&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/cinematic-scroll-product-story?case=9480fb1a-e372-47c3-a6d0-014eb15a46ca&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/9480fb1a-e372-47c3-a6d0-014eb15a46ca/shot_desktop.8be2812591.webp" width="100%" alt="Cinematic Scroll Product Story — Electric gravel bike, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Electric gravel bike</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/cinematic-scroll-product-story?case=9480fb1a-e372-47c3-a6d0-014eb15a46ca&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/cinematic-scroll-product-story?case=9110cd62-822e-41e3-92be-28b0a7bf1c40&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/9110cd62-822e-41e3-92be-28b0a7bf1c40/shot_desktop.4b7a5ce4d0.webp" width="100%" alt="Cinematic Scroll Product Story — Electric commuter bike, built by Claude Opus 5.5 in Claude Code"></a><br>
@@ -80,36 +92,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A direct-to-consumer audio brand: set BRAND and PRODUCT to your headphones, swap the six bike photos for studio shots and keep the counting specs for battery life and weight.
-- A kitchen appliance startup: change PRODUCT_TYPE to a countertop machine, replace the ridge and city scenes with kitchen footage and let the reveal turn the product through four angles.
-- A scooter maker: set PRICE and DEPOSIT to your figures, rewrite the range and charge-time captions for your model and keep the sticky preorder panel for color choice.
-- A designer building a launch page for a client: set BRAND, PRODUCT and PRODUCT_TYPE, replace the six images and rewrite the FAQ answers to match the product's real terms.
+- An electric scooter maker: set BRAND and PRODUCT to your model, keep the six-scene structure and swap the bike images for studio shots of the scooter from four angles.
+- An audio gear brand launching headphones: change PRODUCT_TYPE to over-ear headphones, rewrite the range and charge captions as battery and driver specs, and keep the sticky preorder panel.
+- A kitchen appliance startup: use the pinned scenes for dough, heat and finish shots of your machine, set PRICE and DEPOSIT, and rewrite the FAQ answers around shipping and returns.
+- A designer pitching a hardware client: keep the dark cinematic look, set BRAND to the client's name and use the four-color swatches to show the product's actual colorways.
 
 ## FAQ
 
-### How do I change the bike, brand and price in the Cinematic Scroll Product Story template?
-The Cinematic Scroll Product Story template is driven by five variables: BRAND, PRODUCT, PRODUCT_TYPE, PRICE and DEPOSIT. Set BRAND to your maker name, PRODUCT to your model name, PRODUCT_TYPE to the lowercase phrase for what the product is, and PRICE and DEPOSIT to your figures. The prompt rewrites every caption, spec and FAQ answer to match, so the six scenes stay in the same tone while the copy changes.
+### What does the Cinematic Scroll Product Story template include on the page?
+The Cinematic Scroll Product Story template is a single-page launch site with six full-bleed scenes that pin and crossfade as you scroll: a dusk ridge road, a wet city street, a range scene with a route drawn across a contour map, a climb with a dot on an elevation profile, a night scene of streaking lights, and a final reveal that turns the product through four angles. Below that sits a preorder panel with four colors, frame sizes and a refundable deposit, plus an FAQ. Captions type in, specs count up and each scene carries two or three parallax layers.
 
-### Can I use the Cinematic Scroll Product Story for a product other than an electric bike?
-The Cinematic Scroll Product Story pattern carries over to anything you can photograph from several angles, such as scooters, audio gear or kitchen machines. The included bike images suit a bicycle, so for another product you replace the six images with your own and set PRODUCT_TYPE to that product. The pinned scenes, typed captions, counting specs and sticky preorder panel stay as they are.
+### How do I change the bike in the Cinematic Scroll Product Story to a different product?
+Set PRODUCT_TYPE to the lowercase phrase for what you sell, then replace the six images with your own shots from several angles. The prompt rewrites every caption, spec and FAQ answer to match the new product type, and BRAND, PRODUCT, PRICE and DEPOSIT carry through the wordmark, headlines, preorder panel and confirmation. The template keeps the bike images by default, so a scooter, audio gear or kitchen machine needs its own photography first.
 
-### How does the preorder panel work and does it send any data?
-The preorder panel in the Cinematic Scroll Product Story stays in view while the visitor picks one of four colors, which recolor the bike image, and a frame size, then reserves with a refundable DEPOSIT. The choice is remembered in the browser and nothing is sent, so there is no backend or payment step. To take real reservations you would connect the button to your own checkout or mailing list.
+### How does the preorder panel in the Cinematic Scroll Product Story work?
+The preorder panel stays in view while you choose one of four colors, which recolors the product image, pick a frame size and reserve with a refundable deposit. The choice is remembered in the browser and nothing is sent to a server, so the template has no payment step. To take real reservations you connect the reserve button to your own checkout or mailing list after building.
 
-### What sections and effects are included in the Cinematic Scroll Product Story?
-The Cinematic Scroll Product Story is a single page with six full-bleed scenes: a ridge road at dusk, a wet city street, a range scene where a route draws across a contour map, a climb with a dot riding up an elevation profile, a night scene of streaking lights, and a final reveal that turns the bike through four angles before the preorder panel. Each scene pins for about two screens of scrolling, crossfades into the next and carries two or three parallax depth layers.
+### Can I use the Cinematic Scroll Product Story for a client's product launch?
+Commercial and client use of the Cinematic Scroll Product Story needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### Can I use the Cinematic Scroll Product Story template for a client project?
-Commercial and client use of the Cinematic Scroll Product Story needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, while Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. The demos were built with Claude Opus 5.5, Claude Sonnet 5.5, DeepSeek V4.1 Flash, MiniMax M4, GLM-5.4 and GPT-6.2 Sol.
+### What should I change first in the Cinematic Scroll Product Story template?
+Start with the five variables: BRAND, PRODUCT, PRODUCT_TYPE, PRICE and DEPOSIT. The default story follows the Arc 7 bike from Corvel, so a new brand and product name ripple through the wordmark, the huge Scene 01 headline, the four-angle reveal, the preorder panel and the title. Then rewrite the captions and spec numbers to match your product, and check the deposit amount appears correctly in the confirmation and the FAQ.
 
 ### How do I build a cinematic scroll product story with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cinematic-scroll-product-story, replace [BRAND], [PRODUCT], [PRODUCT_TYPE] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Cinematic Scroll Product Story demo?
-The Electric gravel bike case was built by MiniMax M4 in MiniMax Code; the Electric commuter bike case was built by GLM-5.4 in ZCode; the Electric commuter bike case was built by GPT-6.2 Sol in Codex; the Electric commuter bike case was built by Claude Opus 5.5 in Claude Code; the Electric gravel bike case was built by Claude Sonnet 5.5 in Claude Code; the Electric commuter bike case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Electric gravel bike case was built by MiniMax M4 in MiniMax Code; the Electric commuter bike case was built by GLM-5.4 in ZCode; the Electric commuter bike case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Electric gravel bike case was built by Kimi K3.1 Pro in Kimi Code; the Electric commuter bike case was built by Claude Opus 5.5 in Claude Code; the Electric gravel bike case was built by Claude Sonnet 5.5 in Claude Code; the Electric commuter bike case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Cinematic Scroll Product Story template use?
-Cinematic Scroll Product Story is a single-page site built with GSAP, Tailwind CSS and Plain HTML, with text animation, scroll animation and parallax. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Cinematic Scroll Product Story is a single-page site built with GSAP, Tailwind CSS and Plain HTML, with text animation, parallax and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Cinematic Scroll Product Story template free to use?
 Cinematic Scroll Product Story is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

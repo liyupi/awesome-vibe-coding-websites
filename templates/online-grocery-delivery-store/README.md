@@ -2,7 +2,7 @@
 
 > Grocery delivery shop with quantity steppers, delivery slots, recipes that fill the basket and reordering.
 
-<a href="https://vibefather.ai/templates/online-grocery-delivery-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/online-grocery-delivery-store/a49f66c9-5afd-430d-9cbf-c970d1e328f8/webp.d94a0106e8.webp" width="100%" alt="Online Grocery Delivery Store — Grocery Delivery Shop with a Basket built by GLM-5.4 and Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/online-grocery-delivery-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/online-grocery-delivery-store/a49f66c9-5afd-430d-9cbf-c970d1e328f8/webp.d94a0106e8.webp" width="100%" alt="Online Grocery Delivery Store — Grocery Delivery Shop with a Basket built by GLM-5.4, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/online-grocery-delivery-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ An online grocery shop that behaves like one. The home page opens on a banana-ye
 | Effects | Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 4 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/online-grocery-delivery-store?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -28,6 +28,13 @@ An online grocery shop that behaves like one. The home page opens on a banana-ye
 <b>Maplewood grocer delivery</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/online-grocery-delivery-store?case=a49f66c9-5afd-430d-9cbf-c970d1e328f8&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/online-grocery-delivery-store?case=9b8e25f8-e329-41de-b78e-418d81cf9404&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/online-grocery-delivery-store/9b8e25f8-e329-41de-b78e-418d81cf9404/shot_desktop.82d29ac59d.webp" width="100%" alt="Online Grocery Delivery Store — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/online-grocery-delivery-store?case=9b8e25f8-e329-41de-b78e-418d81cf9404&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/online-grocery-delivery-store?case=7b961f40-a4bc-49a8-aad3-14359bbdb63b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/online-grocery-delivery-store/7b961f40-a4bc-49a8-aad3-14359bbdb63b/shot_desktop.5a686e8386.webp" width="100%" alt="Online Grocery Delivery Store — Brookfield farm shop delivery, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Brookfield farm shop delivery</b><br>
@@ -54,36 +61,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A farm shop that delivers: set BRAND to the farm name, CITY to its delivery area and FREE_DELIVERY to its threshold, then replace the seed products with its produce and prices.
-- A local greengrocer: keep the aisle chips but rename them to fruit, vegetables and salad in the content file, and swap the studio product photographs for your own plain-background shots.
-- A meal-kit seller: turn each recipe into a box, list its ingredients from the shop, and point the add-everything button at the basket so customers build a box in one click.
-- A health food store: keep the quantity steppers and delivery slot picker, and edit the seed to stock supplements and pantry staples with the leaf green and tomato palette intact.
+- An independent greengrocer: set BRAND to your shop, CITY to your delivery area and FREE_DELIVERY to your threshold, then replace the seed products with your produce and prices.
+- A farm shop that delivers: keep the aisle chips and quantity steppers, swap the recipe ingredients for your own box contents, and rewrite the delivery slot windows in the seed.
+- A meal-kit seller: use the recipes section as your kit list, point each recipe's ingredients at your products, and change the basket copy to describe a weekly box.
+- A developer building a food-commerce demo: keep the layout and motion, edit the content file for a fictional shop, and use the seed to show a realistic catalogue and past orders.
 
 ## FAQ
 
-### How do I add a wine club signup or subscription box to an online grocery delivery store?
-The Online Grocery Delivery Store template stores its basket, orders and preferences in the browser, so a subscription signup is a new section rather than a checkout change. Add a signup block to the basket page beside the delivery slot picker, label it in the content file, and keep the recurring order as a saved past order that customers can reorder in one click. Real payments and recurring billing need a backend the template does not include.
+### How do I add a wine club signup or a similar recurring add-on to an online grocery shop built with this template?
+The Online Grocery Delivery Store template has no membership or subscription section, so a wine club signup is a new block rather than a setting. Add a form section to the basket or home page, keep its copy in the content file, and store the submitted details in the same browser storage the basket uses. For real signups you need a backend or an email service, since the template stores everything in the browser.
 
-### Can I change the products, prices and aisles in the grocery shop template?
-Yes. The Online Grocery Delivery Store template keeps its 45 products, aisle names, recipes, delivery slots and two past orders in a seed file, and all copy, aisle labels, search suggestions and form labels in a content file. Edit products and prices in the seed, and change the shop name, delivery town and free-delivery threshold through the BRAND, CITY and FREE_DELIVERY variables. Layout, palette and motion stay as described.
+### Can I change the products, prices and delivery slots in this grocery template?
+Yes. The Online Grocery Delivery Store template keeps its 45 products, aisles, recipes, delivery slots and two past orders in one seed file. Edit names, prices, aisle assignment and slot availability there and the shop grid, basket totals and reorder flow follow. Delivery days are computed from the real clock, so slot windows stay current without editing dates.
 
-### How does the free delivery meter work in this grocery template?
-The Online Grocery Delivery Store template shows a free-delivery meter on the basket page that fills as the basket total climbs toward the FREE_DELIVERY threshold, which defaults to $40. Change the threshold by editing the FREE_DELIVERY variable. The meter reads the running basket total, so it updates as customers add products with the quantity steppers or empty a recipe into the basket.
+### How does the free-delivery meter work and where do I set the threshold?
+The Online Grocery Delivery Store template shows a meter on the basket page that fills as the basket total rises toward the free-delivery threshold. Set the threshold with the FREE_DELIVERY variable in the content file, and set the shop name with BRAND and the delivery town with CITY. The meter and the basket total update as quantity steppers change.
 
-### Where are the basket and past orders stored in the grocery delivery template?
-The Online Grocery Delivery Store template keeps the basket, delivery slot, substitution preferences and past orders in the browser's localStorage, under keys built from the shop name, so nothing is sent to a server. Placing a sample order saves it to past orders, and customers can reorder it in one click. Clearing browser storage wipes the basket and order history, and orders do not sync between devices.
+### Can customers reorder a past grocery order in one click with this template?
+Yes. The Online Grocery Delivery Store template saves a sample order to past orders when you complete the basket, and the orders page has a one-click reorder that puts those items back in the basket. Past orders and the basket persist in the browser under keys built from your shop name, so they survive a page reload on the same device.
 
-### Can I use the Online Grocery Delivery Store template for a client's farm shop?
-Commercial and client use of the Online Grocery Delivery Store template needs a Pro membership, which also gives you the full prompt and the source code of the demos. Free prompts and every DESIGN.md are for personal, non-commercial use only. For a client farm shop, set BRAND to their name, CITY to their delivery town and FREE_DELIVERY to their threshold, then rewrite the copy in the content file to match.
+### How do the recipe pages fill the basket in this online grocery template?
+Each recipe in the Online Grocery Delivery Store template lists its ingredients from the shop, shows three short steps, and has one button that adds every ingredient to the basket at once. Recipes are a shortcut around the aisle grid and search. Edit recipe ingredients in the seed so they point at products you actually sell, or the add button will not have matching items.
 
 ### How do I build an online grocery delivery store with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add online-grocery-delivery-store, replace [BRAND], [CITY] and [FREE_DELIVERY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Online Grocery Delivery Store demo?
-The Maplewood grocer delivery case was built by GLM-5.4 in ZCode; the Brookfield farm shop delivery case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Maplewood grocer delivery case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Brookfield farm shop delivery case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Online Grocery Delivery Store template use?
-Online Grocery Delivery Store is a 4-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Online Grocery Delivery Store is a 4-page site built with Tailwind CSS, React and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Online Grocery Delivery Store template free to use?
 Online Grocery Delivery Store is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A meditation or breathwork studio: set BRAND to the studio name and CALM_MESSAGE to a short phrase like one slow breath, then rewrite the invitation to match a class schedule.
-- A furniture or woodcraft maker: set WOOD_FINISH to the timber you actually sell and rewrite the scene caption so the toy doubles as a tactile sample of your material.
-- A game or app launch page: keep the playable sculpture and replace the counters and calm message with your own short call to action and launch wording.
-- A personal portfolio piece: set ROOM_SETTING to a room that reflects your practice and rewrite the identity rail and invitation to introduce your work in one line.
+- A meditation studio: set BRAND to your name, choose a warm WOOD_FINISH, and change CALM_MESSAGE to a short phrase that fits your sessions.
+- A developer's break page: keep the quiet room, set ROOM_SETTING to your workspace, and link the footer to your portfolio.
+- A museum or craft exhibition: use a pale WOOD_FINISH, name the ROOM_SETTING after the gallery, and rewrite the caption as object notes.
+- A personal daily ritual site: set BRAND to your own name and adjust CALM_MESSAGE to record the habit you want to keep.
 
 ## FAQ
 
-### What can I change on the 3D Wooden Fish Tapping Toy template without touching the code?
-The 3D Wooden Fish Tapping Toy template has four variables: BRAND sets the toy identity shown in the identity rail, WOOD_FINISH sets the species and finish of the instrument, ROOM_SETTING sets the abstract architectural room and its light, and CALM_MESSAGE sets the short phrase that floats above each strike. All interface copy lives in one content file, so you can rewrite the invitation, captions and counters in the same place.
+### Is the 3D Wooden Fish Tapping Toy template free to use?
+The 3D Wooden Fish Tapping Toy template is free for personal, non-commercial use. Its published prompt and DESIGN.md are available under CC BY-NC 4.0, so you can build and experiment with it yourself. Commercial or client work, including the source code of the demos, needs a Pro membership on VibeFather.
 
-### Does the 3D Wooden Fish Tapping Toy make sound, and does it start playing on its own?
-The 3D Wooden Fish Tapping Toy synthesizes a resonant wooden note in the browser with native Web Audio, plus a separate ambience layer. Sound starts only after your first interaction, so nothing plays when the page loads. The control dock keeps sound and ambience on separate controls, and both are optional, so a visitor can tap silently. Automatic tapping is also optional and runs at its own slow pace.
+### How do I change the wood finish and room setting in the wooden fish toy?
+Edit the WOOD_FINISH and ROOM_SETTING variables in the content file. WOOD_FINISH changes the instrument grain and color, and ROOM_SETTING changes the atmospheric light and short caption. The two GPT-6.1 Sol demos show an amber walnut temple and a rainlit cedar pavilion, so you can see how the same structure carries a different mood.
 
-### How do visitors interact with the wooden fish beyond clicking it?
-Visitors to the 3D Wooden Fish Tapping Toy can tap the instrument directly with pointer or touch, press the large Strike the wood button, or use the spacebar or Enter on desktop. Pointer input is raycast so only the instrument itself counts, not the empty room around it. A combo counter recognizes strikes less than 1.6 seconds apart, and the daily total is saved locally across visits.
+### Can I add my own message that floats up when someone taps the fish?
+Yes. The CALM_MESSAGE variable controls the short phrase that drifts upward after each strike. The default is "+1 calm". Set it to a short, nonmedical phrase that fits your site, then update the surrounding copy in the same content file so the invitation and caption match the new tone.
 
-### Is there a free interactive toy website template I can build with an AI coding agent?
-Yes. The 3D Wooden Fish Tapping Toy is a free VibeFather template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can hand the published prompt to an AI coding agent such as Codex or Claude Code and get a working static site. Commercial or client use needs Pro, which also includes the demo source code.
+### Does the wooden fish toy work without sound or on a keyboard?
+The 3D Wooden Fish Tapping Toy template starts silent: sound begins only after your first interaction, and ambience is controlled separately in the dock. You can strike with a pointer, touch, the large strike button, or the spacebar. Reduced-motion preferences keep the instrument playable while removing idle drift and particle travel.
 
-### What should I watch out for when running this toy on a phone or with reduced motion turned on?
-The 3D Wooden Fish Tapping Toy stacks the invitation, scene, counters and strike button on narrow screens, keeps the toy in the first viewport, hides the spacebar keycap on touch widths and never scrolls horizontally. If a visitor prefers reduced motion, idle drift, floating messages and particle travel stop, but a short material highlight and immediate counter updates remain, so the toy stays playable.
+### Can I host the 3D Wooden Fish Tapping Toy as a static site?
+Yes. The 3D Wooden Fish Tapping Toy template builds to static files with no backend, accounts, tracking or external APIs, so any static host works. Dependencies and fonts ship locally, textures and sound are generated in the browser, and the daily total is saved in localStorage with a fallback when storage is unavailable.
 
 ### How do I build a 3D wooden fish tapping toy with AI?
 Copy the prompt from this page or run npx vibefather add 3d-wooden-fish-tapping-toy, replace [BRAND], [WOOD_FINISH], [ROOM_SETTING] and [CALM_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

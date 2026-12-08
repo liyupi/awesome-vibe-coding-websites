@@ -13,7 +13,7 @@ Daybloom is a single-page landing site for a mobile app, written around an inven
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Landing Page](../../types/landing-page.md), [App Landing](../../types/app-landing.md) |
 | Style | [Minimal](../../styles/minimal.md), [Playful](../../styles/playful.md) |
-| Effects | Scroll Animation, Marquee, Micro-interactions |
+| Effects | Marquee, Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor |
@@ -75,27 +75,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A plant-care reminder app: set BRAND and APP_PURPOSE to watering and repotting, swap HABIT_EXAMPLES for plants you own, and keep the phone screens and streak calendar as they are.
-- A study timer for students: point AUDIENCE at exam revision, make HABIT_EXAMPLES four study blocks, and rewrite the feature copy around focus sessions and weekly charts.
-- An indie maker launching a fitness app: set PLUS_PRICE for the paid tier, rewrite the six testimonials for early users, and adjust the reminder feed copy to workout nudges.
-- A wellness coach shipping a client app: describe AUDIENCE as coaching clients, swap the habit chips for your program's daily actions, and rewrite the FAQ around joining your program.
+- A plant-care reminder app: set BRAND to your app, APP_PURPOSE to watering and repotting reminders, and swap the four habits for your plant tasks with matching Lucide icons.
+- A study timer for students: set AUDIENCE to exam revision, change HABIT_EXAMPLES to study blocks and flashcards, and rewrite the testimonials around student roles.
+- An indie maker launching a wellness app: keep the pastel palette, set PLUS_PRICE to your plan, and rewrite the FAQ to answer questions about syncing and reminders.
+- A team building a fitness streak app: set APP_PURPOSE to daily movement, change the streak calendar habits to workouts, and adjust the reminder feed copy to match.
 
 ## FAQ
 
-### How do I change the habit tracker landing page into a landing page for my own app?
-The Habit Tracker App Landing Page is built around five variables: BRAND, APP_PURPOSE, AUDIENCE, HABIT_EXAMPLES and PLUS_PRICE. Set BRAND to your app name, rewrite APP_PURPOSE into one line about what your app does, describe AUDIENCE in a few words, pick exactly four HABIT_EXAMPLES with a fitting icon each, and enter your monthly and yearly Plus prices. Then rewrite the headlines, testimonials, FAQ and reminder copy to match.
+### How does the scrolling phone mockup on the Habit Tracker App Landing Page work?
+The Habit Tracker App Landing Page draws its phone entirely in CSS, with a frame, camera pill, status bar and home indicator, and no device artwork. In the features section the phone stays pinned beside the copy and its screen cross-fades between four in-app views as each feature scrolls past. On phones the pinned layout becomes stacked, with a smaller phone above each step.
 
-### What does the phone mockup in the features section actually do?
-The Habit Tracker App Landing Page draws its phone entirely in CSS, with a frame, camera pill, status bar and home indicator and no device artwork. On desktop the phone stays pinned beside the feature copy and its screen cross-fades between four in-app views as each feature scrolls past: today's check-ins, a forgiving streak, a weekly chart and a reminder feed. On mobile the pinned layout becomes stacked, with a smaller phone above each step.
+### Can visitors try the habit tracker before downloading the app?
+Yes. The Habit Tracker App Landing Page includes a working streak calendar below the features. Visitors pick one of three habits, tap days to mark them done, and the current streak, longest streak and completion ring update live, with a small burst of confetti dots at milestones. It shows how the app feels before anyone installs it.
 
-### Is there an interactive streak calendar visitors can try before downloading?
-Yes. The Habit Tracker App Landing Page includes a working streak calendar below the features. Visitors pick one of three habits, tap days to mark them done, and watch the current streak, longest streak and completion ring update, with a small burst of confetti dots at milestones. It runs in the browser with no backend, so it gives people a feel for the app before they install anything.
+### What do I need to change to use this landing page for a different app?
+Change five variables in the Habit Tracker App Landing Page: BRAND for the app name, APP_PURPOSE for the one-line description, AUDIENCE for who it is for, HABIT_EXAMPLES for the four tracked items, and PLUS_PRICE for the paid plan. Rewrite the headlines, testimonials, FAQ and in-phone screens to match, keeping the layout, palette and motion as they are.
 
-### Can I use the Habit Tracker App Landing Page for a client project or a paid product launch?
-Commercial and client use of the Habit Tracker App Landing Page needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this template is a Pro one: its brief, stack and variables are public, the full prompt is available to Pro members, and the demo source code comes with Pro.
+### Does the Habit Tracker App Landing Page include pricing and testimonials sections?
+The Habit Tracker App Landing Page includes Free and Plus pricing with a sliding monthly and yearly switch, six testimonial cards with drawn initial avatars instead of photos or company logos, a habit-chip marquee, a short FAQ and a closing download card. Download buttons are plain pills drawn in code, not store badges, and all artwork is code-drawn or from Lucide.
 
-### What should I change first after adding the Habit Tracker App Landing Page to my project?
-Start with the content file, which holds all copy keyed by section. Replace BRAND and APP_PURPOSE so the nav wordmark, page title and hero subhead fit your app, then set AUDIENCE to shape the testimonials, FAQ and reminder tone. Pick four HABIT_EXAMPLES so the Today screen, marquee chips and streak demo show habits your users would actually track, and finish with PLUS_PRICE.
+### Can I use the Habit Tracker App Landing Page for a client project?
+The Habit Tracker App Landing Page is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a habit tracker app landing page with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add habit-tracker-app-landing-page, replace [BRAND], [APP_PURPOSE], [AUDIENCE] and [HABIT_EXAMPLES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -104,7 +104,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add habit-tracke
 The Habit tracker app case was built by MiniMax M4 in MiniMax Code; the Habit tracker app case was built by Gemini 4 Carbon in Cursor; the Habit tracker app case was built by Kimi K3.1 Pro in Kimi Code; the Habit tracker app case was built by Claude Opus 5.5 in Cursor; the Plant-care reminder app case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Habit Tracker App Landing Page template use?
-Habit Tracker App Landing Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Habit Tracker App Landing Page is a single-page site built with Tailwind CSS, React and Motion, with marquee, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Habit Tracker App Landing Page template free to use?
 Habit Tracker App Landing Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

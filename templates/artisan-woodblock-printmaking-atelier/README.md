@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A contemporary print gallery: set BRAND to the gallery, swap the four woodblock passes for the editions on show, and point the folio inquiry band at the curator's email.
-- An archival paper publisher: keep the kozo washi weights but rename them to your paper stock, and set PRINT_BASE to your wholesale edition price.
-- A single printmaker: set STUDIO_CITY to your own workshop, rewrite the carving protocol stages around your tools, and link the residency inquiry to your studio visits.
-- A design studio selling limited prints: set HERO_HEADLINE to your edition line, replace the pigment library plates with your own photographs, and keep the registration studio as the product preview.
+- A contemporary gallery running a print fair: set BRAND and STUDIO_CITY, swap the three plate editions for the works on show, and point the inquiry band at the curator's address.
+- An archival paper publisher: keep the kozo washi weights but rewrite the pigment library as your paper stock, and set PRINT_BASE to your wholesale edition price.
+- A single printmaker selling direct: use the Print Folio Drawer as a wishlist, replace the residency band with a commission request, and put your own STUDIO_EMAIL in it.
+- A museum shop with an artist residency: keep the residency inquiry band, change HERO_HEADLINE to the residency theme, and list the resident artists in the three plate editions.
 
 ## FAQ
 
-### What does the interactive Multi-Block Color Registration and Edition Studio actually do?
-The studio lets a visitor toggle four carved woodblock passes on and off: the Sumi Key Block, the Prussian Indigo Wave Pass, the Raw Ochre Horizon Pass and the Vermilion Mineral Accent. They also choose a kozo washi weight (42gsm Thin Kozo, 68gsm Museum Hosho or 90gsm Heavy Echizen) and a burnishing pressure (Whisper Bokashi or Crisp Solid). A live layered SVG proof updates with kento corner marks, pigment overlap, edition count and folio price, and the chosen print can be saved to the Print Folio Drawer.
+### What is the Multi-Block Color Registration & Edition Studio on this printmaking site?
+The Multi-Block Color Registration & Edition Studio is the signature interactive section of the Artisan Woodblock Printmaking Atelier template. Visitors toggle four carved woodblock passes (sumi key block, Prussian indigo wave, raw ochre horizon, vermilion mineral accent), choose a kozo washi weight, and pick a bokashi burnishing pressure. A live SVG print proof updates with kento corner marks, pigment overlap and edition price, and each saved proof lands in the Print Folio Drawer.
 
-### How do I change the studio name, city and starting edition price in this template?
-The Artisan Woodblock Printmaking Atelier template keeps its copy in one content file. Set BRAND to your atelier name, STUDIO_CITY to your workshop city, STUDIO_EMAIL to your folio desk address, HERO_HEADLINE to your own short craft line and PRINT_BASE to your starting edition price. Then rewrite every headline, paragraph, label and image reference to match, keeping the same length, tone and structure as the defaults.
+### How do I change the studio name, city and starting print price in this template?
+The Artisan Woodblock Printmaking Atelier template keeps its content in one place, so you edit the brand variables rather than the layout. Set BRAND to your atelier name, STUDIO_CITY to your workshop location, HERO_HEADLINE to a short craft line, PRINT_BASE to your starting edition price and STUDIO_EMAIL to your folio desk address. Then rewrite the headings, paragraphs and image captions to match, keeping the same length and tone.
 
-### Can I use this woodblock printmaking template for a client's gallery or print publisher site?
-The Artisan Woodblock Printmaking Atelier template is a Pro template. Commercial and client work needs Pro, and Pro membership also shows the full prompt and includes the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a gallery or print publisher project built for a paying client falls under Pro.
+### Can I sell limited edition prints from a site built with this template?
+The Artisan Woodblock Printmaking Atelier template is a landing page for lead generation and showcasing work, not a checkout. It ends in a Collector Folio & Artist Residency Inquiry Band, so collectors send an inquiry through STUDIO_EMAIL rather than paying on the page. The Print Folio Drawer saves selected proofs in the visitor's browser with localStorage, which gives you a record of what they picked before they contact you.
 
-### What should I replace first when adapting this atelier template to my own studio?
-Start with the hero: swap the carved cherry woodblock photograph and the HERO_HEADLINE for your own work, then set BRAND, STUDIO_CITY and PRINT_BASE. Next rewrite the four woodblock pass names and the three kozo paper weights in the registration studio so they match the blocks and papers you actually print with. Finally update the pigment library, the carving and burnishing protocol stages, and the folio inquiry band with your real editions and studio email.
+### Which AI coding agents can build the Artisan Woodblock Printmaking Atelier?
+Three live demos of the Artisan Woodblock Printmaking Atelier template were built from the same published prompt by different agents: GLM-5.4 in ZCode, GPT-6.2 Sol in Codex and Kimi K3.1 Pro in Kimi Code. The prompt is written for any AI coding agent that follows a full spec, and the comparison pages on VibeFather show how the same brief comes out across tools.
 
-### How does the Print Folio Drawer keep a collector's saved editions between visits?
-The Print Folio Drawer on the Artisan Woodblock Printmaking Atelier template is a slide-over panel that stores each saved registration proof in the browser's localStorage. A collector can toggle passes, pick a washi weight and pressure, save the proof, and return later to find the same folio entries. Nothing is sent to a server, so inquiries still go through STUDIO_EMAIL and the collector folio band.
+### How do I add a wine club or collector mailing list signup to a woodblock printmaking site?
+The Artisan Woodblock Printmaking Atelier template has no mailing list form, so add one in the Collector Folio & Artist Residency Inquiry Band. Point it at your own mailing list provider and keep the copy in the same quiet, edition-house tone as the rest of the page. You can also add a short line under the Print Folio Drawer inviting visitors to hear about new editions, using STUDIO_EMAIL as the contact.
 
 ### How do I build an artisan woodblock printmaking atelier with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisan-woodblock-printmaking-atelier, replace [BRAND], [STUDIO_CITY], [HERO_HEADLINE] and [PRINT_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add artisan-wood
 The Sakura & Kento — Woodblock Prints case was built by GLM-5.4 in ZCode; the Baren & Kozo — Kyoto Editions case was built by GPT-6.2 Sol in Codex; the Sakura & Kento — Woodblock Prints case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Artisan Woodblock Printmaking Atelier template use?
-Artisan Woodblock Printmaking Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Artisan Woodblock Printmaking Atelier is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Artisan Woodblock Printmaking Atelier template free to use?
 Artisan Woodblock Printmaking Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

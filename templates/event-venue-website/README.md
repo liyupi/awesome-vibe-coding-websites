@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A converted warehouse or loft space: set VENUE and CITY, keep the drawn floor plan, and rewrite the three spaces with your own capacities and load-in notes.
-- A garden estate or barn venue: change STYLE_NOTE to your setting, swap the gallery for your own set and empty room photos, and update CURFEW for outdoor music.
-- A corporate event center: rewrite the packages around meeting-room hourly minimums, relabel the event types, and keep the logistics strip for parking and accessibility.
-- An independent wedding planner with a preferred venue: set VENUE to the venue you represent, trim the packages to your planning tiers, and point the enquiry email domain at your studio.
+- A converted warehouse: set VENUE and CITY, keep the mezzanine line in the Main Hall plan, and rewrite the three spaces for your rooms and real capacity figures.
+- A garden estate: set STYLE_NOTE to your grounds, swap the six gallery photos for lawn and marquee shots, and change the curfew line to your outdoor music cutoff.
+- A corporate conference center: rename the three spaces to meeting rooms, replace the packages with day-delegate rates, and keep the classroom floor plan mode as the default.
+- A pop-up events space: set CURFEW to your licence limit, shorten the packages to hourly hire, and update the logistics strip with your load-in and parking details.
 
 ## FAQ
 
-### What sections and features does the Event Venue Website template include?
-The Event Venue Website template is one page with a hero of the main hall set for dinner, three spaces with capacity tables for banquet, theater and cocktail setups, an interactive floor plan that redraws table layouts per seating mode, a six-photo gallery, three packages with inclusions and hourly minimums, an availability enquiry form, a venue-manager portrait and a logistics strip covering parking, accessibility, load-in and the noise curfew.
+### What does an event venue website template include?
+The Event Venue Website template is a single page with three spaces, each with capacity tables for banquet, theater and cocktail setups, an interactive floor plan that redraws table layouts per seating mode, a six-photo gallery with lightbox, three packages with inclusions and hourly minimums, an availability enquiry form, a venue-manager note and a logistics strip covering parking, accessibility, load-in and the noise curfew.
 
-### How does the interactive seating floor plan work on an event venue site?
-The Event Venue Website template draws each room to scale as an inline plan, then a seating-mode switcher for banquet, classroom and cocktail glides the table blocks into new positions and counts the capacity readout up or down. A legend explains banquet rounds of ten, classroom rows and cocktail clusters, so a visitor can check whether their headcount fits before they enquire.
+### How does the interactive seating floor plan work?
+The Event Venue Website floor plan is drawn inline as an SVG to scale for each space. Switching between banquet, classroom and cocktail modes glides the table blocks to new positions and the capacity readout counts up or down to the new headcount, so a planner can check whether their 120 guests fit before enquiring.
 
-### Is there a free event space website template I can build with AI?
-Yes. The Event Venue Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also gives the full prompt and the demo source code. The brief, stack and variables are public either way, and two live demos show a converted warehouse and a garden estate.
+### What should I change first in the Event Venue Website template?
+Set VENUE, CITY, STYLE_NOTE and CURFEW in the content file, then rewrite the headlines and paragraphs for your own rooms. Replace the capacity numbers, package inclusions and hourly minimums with your real figures, and swap the six gallery photographs for your own spaces. The layout, colors and motion stay as designed.
 
-### What should I change first to turn the Event Venue Website into my own venue?
-Start with the four variables: VENUE sets the wordmark, page title, events email and saved enquiry keys; CITY places you in the title, hero, logistics and footer; STYLE_NOTE is the lowercase phrase the venue is known for; CURFEW is the amplified-music cutoff in the logistics strip. Then rewrite the capacity tables, packages and room copy in the single content file.
+### How do I add a venue enquiry form that actually sends?
+The Event Venue Website enquiry form confirms in the browser only and submits nothing. To receive enquiries, connect the form to your own form handler or mailing list, keeping the date-free window chips, guests stepper and event type fields. The form state already saves to local storage, so visitors keep their selections if they reload.
 
-### How do I adapt an event venue website for weddings versus corporate events?
-The Event Venue Website template already speaks to both: the enquiry form has an event-type field and the three packages carry inclusions and hourly minimums. To lean one way, rewrite the package names and inclusions, adjust the gallery captions toward the setups you want booked, and keep the capacity tables honest so couples and corporate planners can compare rooms at a glance.
+### Where can I see event space website examples built from this template?
+Two live demos of the Event Venue Website template are published: a converted-warehouse venue built with GLM-5.3 in ZCode, and a garden estate venue built with DeepSeek V4.1 Flash in DeepSeek Harness. Both show the capacity tables, floor plan modes, gallery, packages and enquiry form working in a browser.
 
 ### How do I build an event venue website with AI?
 Copy the prompt from this page or run npx vibefather add event-venue-website, replace [VENUE], [CITY], [STYLE_NOTE] and [CURFEW] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add event-venue-website, re
 The Garden estate venue case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Converted-warehouse venue case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Event Venue Website template use?
-Event Venue Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Event Venue Website is a single-page site built with Tailwind CSS, React and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Event Venue Website template for a client or a business?
 The Event Venue Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

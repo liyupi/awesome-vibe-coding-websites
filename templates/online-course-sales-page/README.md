@@ -2,7 +2,7 @@
 
 > Long-form course sales page with the instructor's portrait, curriculum accordion, sample results, payment plans and a plain guarantee.
 
-<a href="https://vibefather.ai/templates/online-course-sales-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/online-course-sales-page/483952a2-5a78-428a-a3bd-a666f748661a/webp.397da3e52a.webp" width="100%" alt="Online Course Sales Page — Course Sales Page with Curriculum built by GLM-5.3"></a>
+<a href="https://vibefather.ai/templates/online-course-sales-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/online-course-sales-page/f57af604-de39-4120-8c91-cab73ccfc4f6/webp.1ca3781298.webp" width="100%" alt="Online Course Sales Page — Course Sales Page with Curriculum built by Gemini 4 Neon and GLM-5.3"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/online-course-sales-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A single-page sales page for an online course: a hero with the promise over a dr
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/online-course-sales-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/online-course-sales-page?case=f57af604-de39-4120-8c91-cab73ccfc4f6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/online-course-sales-page/f57af604-de39-4120-8c91-cab73ccfc4f6/shot_desktop.79d740eeb7.webp" width="100%" alt="Online Course Sales Page — 2D game making course, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>2D game making course</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/online-course-sales-page?case=f57af604-de39-4120-8c91-cab73ccfc4f6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/online-course-sales-page?case=483952a2-5a78-428a-a3bd-a666f748661a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/online-course-sales-page/483952a2-5a78-428a-a3bd-a666f748661a/shot_desktop.0b3e132664.webp" width="100%" alt="Online Course Sales Page — 2D game making course, built by GLM-5.3 in ZCode"></a><br>
 <b>2D game making course</b><br>
@@ -73,13 +78,13 @@ The Online Course Sales Page hero shows a drawn video frame with a poster, a pla
 The Online Course Sales Page labels its outcome strip and three student-result stories as sample figures, and the copy avoids income claims. Before publishing, replace those numbers with real outcomes from your own students, or keep them marked as samples. The curriculum accordion, results, payment plans and eight-question FAQ all read from the content file, so swap the invented tiny-games material for your own modules, lesson run times and answers.
 
 ### How do I build an online course sales page with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add online-course-sales-page, replace [COURSE], [TOPIC], [INSTRUCTOR] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add online-course-sales-page, replace [COURSE], [TOPIC], [INSTRUCTOR] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Online Course Sales Page demo?
-The 2D game making course case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added.
+The 2D game making course case was built by Gemini 4 Neon in Antigravity; the 2D game making course case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Online Course Sales Page template use?
-Online Course Sales Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Online Course Sales Page is a single-page site built with Tailwind CSS, React and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Online Course Sales Page template free to use?
 Online Course Sales Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

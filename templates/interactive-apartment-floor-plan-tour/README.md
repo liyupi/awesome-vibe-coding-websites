@@ -19,7 +19,7 @@ Adapt the invented residence, unit name, setting, material story, and contact de
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Landing Page](../../types/landing-page.md), [Interactive Explainer](../../types/explainer.md) |
+| Site type | [Interactive Explainer](../../types/explainer.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
 | Stack | Vite + TypeScript + Three.js + Vanilla CSS + three |
@@ -84,27 +84,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An interior designer's portfolio: set BRAND and UNIT to your project, replace MATERIAL_STORY with your finishes, and rename PALETTE_NAMES to your two schemes.
-- A fictional residence concept: rewrite SETTING as your invented location, keep the room records, and point CONTACT_NAME at the host who takes viewing requests.
-- A coastal or courtyard home study: follow the second demo's approach, change the room descriptions and windows, and keep the same plan-to-model exploration pattern.
-- A residence team presenting a unit: keep the facts panel and downloadable plan, set UNIT to the suite label, and rewrite the viewing form copy for your host.
+- An interior designer's concept pitch: set BRAND and UNIT to the project, rewrite MATERIAL_STORY for your finishes, and name the two palettes after your schemes.
+- A residence team testing a new building: change SETTING to the fictional location story and update the facts panel area and room counts to match your layout.
+- A spatial portfolio study: keep the invented apartment but replace CONTACT_NAME and the viewing copy with your own studio details and enquiry wording.
+- A coastal courtyard home: follow the second demo, rewrite the room descriptions and material story for outdoor rooms, and keep the same guided camera route.
 
 ## FAQ
 
-### What does the Interactive Apartment Floor Plan Tour template actually show visitors?
-The Interactive Apartment Floor Plan Tour template opens on a dimensioned 2D floor plan that rises into a furnished Three.js apartment. Visitors can switch between the plan and the model, jump to the living room, kitchen, bedroom, study or bathroom from a room index, read each room's dimensions and furnishing notes, play a guided camera route, compare two material palettes and three lighting conditions, download a vector floor plan, and save a local viewing request.
+### What can visitors actually do in the Interactive Apartment Floor Plan Tour?
+Visitors to the Interactive Apartment Floor Plan Tour move between a measured floor plan and a furnished apartment model. The walls rise from the drawing, furniture appears, and the camera settles above each room. A room index opens the living room, kitchen, bedroom, study or bathroom, and each stop shows dimensions, furnishing details and a short description. Two interior palettes and three lighting conditions change the scene live, and a downloadable vector plan matches the same room data.
 
-### How do I adapt the apartment tour to my own residence or interior design project?
-Change the content file rather than the scene code. Set UNIT and BRAND for your residence and unit label, rewrite SETTING for your location story, replace MATERIAL_STORY with your actual finishes, and rename the two options in PALETTE_NAMES. Set CONTACT_NAME to the person hosting viewings. The room records, dimensions, furniture placement and downloadable plan all derive from the same data, so the plan and the model stay in agreement.
+### How do I change the apartment name, setting and materials in this template?
+The Interactive Apartment Floor Plan Tour keeps its residence details in one content file. Set UNIT to your apartment or suite label, BRAND to the residence name, SETTING to a fictional location story, MATERIAL_STORY to your interior finishes, PALETTE_NAMES to two palette names separated by a bar, and CONTACT_NAME to the viewing host. The download filename and viewing form copy follow BRAND and UNIT, so update those values together and rewrite any sentence that mentions the old residence.
 
-### Can I use the apartment floor plan tour for client work?
-Commercial and client use of the Interactive Apartment Floor Plan Tour template needs Pro. Pro templates show the brief, stack and variables publicly, and the full prompt plus the demo source code come with Pro membership. The prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can study the approach before buying.
+### Can I use the Interactive Apartment Floor Plan Tour for a client interior design presentation?
+Commercial and client work with the Interactive Apartment Floor Plan Tour needs a Pro membership. Free prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, while Pro templates show the brief, stack and variables publicly and give Pro members the full prompt and the demo source code. An interior designer presenting a concept to a paying client falls under commercial use, so Pro covers that.
 
-### What should I change first in the Interactive Apartment Floor Plan Tour template?
-Start with the room records in the content file: the room names, rectangles, wall segments, furniture placement and descriptions. Everything else is derived from them, so the plan, the 3D model, the room index and the downloadable SVG all update together. Then set UNIT, BRAND, SETTING, MATERIAL_STORY and PALETTE_NAMES, and finally rewrite the viewing form copy and CONTACT_NAME for your host.
+### How does the viewing request form work without a backend?
+The viewing form in the Interactive Apartment Floor Plan Tour validates locally and states clearly that the saved request stays on the visitor's device. There is no server code and no external API, so nothing is sent anywhere. The saved request is a demo state, not a booking. If you need real enquiries, connect the form to your own mailing list or booking system after generating the site.
 
-### Do visitors need WebGL, and what happens if their browser cannot show the 3D apartment?
-Visitors need WebGL for the furnished Three.js apartment. If WebGL is unavailable, the Interactive Apartment Floor Plan Tour template falls back to the readable inline SVG floor plan, and the unit facts, palette descriptions, floor plan download and viewing form stay usable without console errors. The canvas also carries an accessible description and equivalent HTML room-selection buttons.
+### What happens if a visitor's browser cannot show the 3D apartment?
+The Interactive Apartment Floor Plan Tour falls back to a readable inline SVG plan when WebGL is unavailable. The facts panel, palette descriptions, downloadable plan and viewing form stay usable, and the page does not throw console errors. The canvas also carries an accessible description, and the room index exists as HTML buttons, so keyboard and screen reader visitors can still move through the rooms.
 
 ### How do I build an interactive apartment floor plan tour with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add interactive-apartment-floor-plan-tour, replace [BRAND], [UNIT], [SETTING] and [MATERIAL_STORY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

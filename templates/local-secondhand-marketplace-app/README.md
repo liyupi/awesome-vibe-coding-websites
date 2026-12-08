@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A neighborhood tool library: set BRAND to your library name, swap the listing categories for tools and equipment, and rewrite the pickup notes for loan periods.
-- A campus textbook exchange: set NEIGHBORHOOD to your university area, change the distance slider copy to campus zones, and list textbooks under the Ceramics-style category pills.
-- A vintage furniture dealer: set BRAND to your shop, keep the editorial photos, and use the Sell flow to publish one-off restored pieces with condition notes.
-- A community swap group: set SUPPORT_EMAIL to your group inbox, rewrite the pickup safety tips, and use the Inbox threads to coordinate free giveaways.
+- A neighborhood buy-nothing group: set BRAND and NEIGHBORHOOD, then rewrite the 8 seed listings as free giveaway items and keep the Make-an-Offer drawer for pickup scheduling.
+- A campus textbook and dorm resale app: swap categories for Textbooks, Furniture and Tech, and set MEMBER_NAME to a student profile with saved favorites for wishlisted books.
+- A vintage furniture dealer: keep the editorial photos, set condition badges to Vintage and Mint, and use the Sell flow to publish new stock with pickup windows.
+- A local makers market: replace the ceramics and rug listings with your makers' goods, point SUPPORT_EMAIL at the organizer, and use the Inbox to coordinate vendor handoffs.
 
 ## FAQ
 
-### What is the Local Secondhand Marketplace App template and what does it include?
-The Local Secondhand Marketplace App template is a free mobile-first neighborhood resale PWA built with Vite, React, TypeScript and Tailwind CSS. It ships a Browse feed pre-filled with 8 listings backed by 6 daylight editorial photos, category and condition filters, a 1–15 km distance slider, a Make-an-Offer drawer that opens a simulated buyer-seller chat, a 3-step Sell listing creator, and a Profile with saved favorites and active listings, all persisted in localStorage.
+### What comes pre-loaded in the Local Secondhand Marketplace App template?
+The Local Secondhand Marketplace App template opens with 8 neighborhood listings backed by 6 daylight editorial photographs: an oak armchair, a rangefinder camera, a steel commuter bicycle, stoneware ceramics, a walnut turntable and a woven wool rug. Each listing carries a title, a mono price, a condition badge (Mint, Gently Used or Vintage), a walking distance such as 0.6 km on Oak St, and a favorite heart. The Inbox starts with 2 realistic local pickup conversations.
 
-### Is there a free secondhand marketplace app template I can build with AI?
-Yes. The Local Secondhand Marketplace App template on VibeFather is free: the prompt is free for personal, non-commercial use under CC BY-NC 4.0, and you can add it with npx vibefather add local-secondhand-marketplace-app. Commercial or client work, and the demo source code, need Pro. The template is a single-page PWA with four destinations: Browse, Sell, Inbox and Profile.
+### How does the Make-an-Offer chat work in this marketplace template?
+On the Local Secondhand Marketplace App template, Make an Offer opens a quick price slider and note composer from the item detail panel, then spawns a live thread in Inbox. Quick-reply chips such as Can pick up today? and Is it still available? append your message and trigger a simulated neighbor reply after 650ms. New threads and messages persist in localStorage, so the conversation survives a page reload.
 
-### How do I customize the brand name, neighborhood and member details in this marketplace app?
-The Local Secondhand Marketplace App template exposes five variables: BRAND, TAGLINE, NEIGHBORHOOD, MEMBER_NAME and SUPPORT_EMAIL. Change them in the prompt before you generate the site, or edit the single content file afterwards, and rewrite the default copy that references the old values. The neighborhood name also appears in the pickup radius chip, listing locations and the Listed in toast.
+### Is there a free local secondhand marketplace app template I can build with AI?
+Yes. The Local Secondhand Marketplace App template is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code. You can pull it into a project with the command npx vibefather add local-secondhand-marketplace-app.
 
-### How does the Make-an-Offer chat and the Sell flow work in this template?
-In the Local Secondhand Marketplace App template, Make an Offer opens a quick price slider and note composer, then creates a live thread in Inbox where quick-reply chips such as Can pick up today and Offer -10% trigger a simulated neighbor reply after 650ms. The 3-step Sell flow asks for a photo, title, price, condition and pickup neighborhood, then publishes the new listing straight into Browse with a Listed in toast.
+### What should I change first after generating the Local Secondhand Marketplace App?
+Start with the five variables: set BRAND to your marketplace name, NEIGHBORHOOD to your pickup area, TAGLINE to your local promise, MEMBER_NAME to the demo neighbor, and SUPPORT_EMAIL to your community address. Then rewrite the 8 seed listings and 2 Inbox threads to match real goods and streets near you, and regenerate the 6 photos so the catalog looks like your neighborhood.
 
-### What should I change first to turn this app into a real local marketplace?
-Start with the seed data in the Local Secondhand Marketplace App template: replace the 8 sample listings and fictional neighbors with your own categories and pickup zones, then set BRAND, NEIGHBORHOOD and SUPPORT_EMAIL. The offer chat and seller replies are simulated with no backend, so connecting real messaging, accounts and payments is the main work before launch. Keep the mobile tab bar and 44px touch targets intact.
+### Can the Local Secondhand Marketplace App template take real listings and payments?
+No. The Local Secondhand Marketplace App template is a front-end PWA built with Vite, React, TypeScript and Tailwind CSS, with no backend, no server code and no external APIs. Selling, offers and chat are simulated and stored in the browser via localStorage. To run a real marketplace you would connect your own listing storage, accounts and messaging service behind the existing Browse, Sell, Inbox and Profile screens.
 
 ### How do I build a local secondhand marketplace app with AI?
 Copy the prompt from this page or run npx vibefather add local-secondhand-marketplace-app, replace [BRAND], [NEIGHBORHOOD], [TAGLINE] and [MEMBER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add local-secondhand-market
 The CommonYard — Local Pre-Loved Goods PWA case was built by MiniMax M4 in MiniMax Code; the Stoop & Pine — Neighborhood Secondhand App case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Local Secondhand Marketplace App template use?
-Local Secondhand Marketplace App is a single-page site built with React, Tailwind CSS and Vite, with micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Local Secondhand Marketplace App is a single-page site built with Tailwind CSS, React and Vite, with micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Local Secondhand Marketplace App template for a client or a business?
 The Local Secondhand Marketplace App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

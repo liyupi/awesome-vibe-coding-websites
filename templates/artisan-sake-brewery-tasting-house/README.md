@@ -11,7 +11,7 @@ A serene architectural flagship for a fictional mountain sake kura brewery craft
 | | |
 |---|---|
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
-| Site type | [Landing Page](../../types/landing-page.md), [Restaurant](../../types/restaurant.md) |
+| Site type | [Restaurant](../../types/restaurant.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A mountain shochu distillery: set BRAND and BREWERY_REGION to your stillhouse, swap the five polishing grades for distillation grades and keep the SVG flavor curve for aroma and finish.
-- A craft cider house with a tasting bar: change the Seasonal Bottlings Cellar to your apple releases, set FLIGHT_PRICE per guest and point the drawer at your booking email.
-- A specialty tea atelier: keep the hinoki counter visit band, replace the rice-polishing explorer with steeping grades and serving temperatures, and rewrite the three craft chapters for leaf sourcing.
-- A heritage miso or soy sauce maker: use the three-chapter essay for fermentation vats and spring water, and turn the flight selection into a guided tasting of aged batches.
+- A small-batch whisky distillery: set BRAND and BREWERY_REGION to your estate, relabel the polishing grades as cask ages and swap the sake pairing notes for dram pairings.
+- A craft tea house: keep the explorer and temperature toggle, rename the bottlings to seasonal teas and rewrite the three craft chapters around leaf steaming and spring water.
+- A boutique ryokan with a tasting counter: point KURA_EMAIL at your reservations inbox, set FLIGHT_PRICE per guest and describe the hinoki room in the visit band.
+- A natural wine importer: reuse the cellar cards and flight drawer, replace SMV and acidity with grape and vintage notes and adjust the hero photograph.
 
 ## FAQ
 
-### What is the Seimaibuai Rice-Polishing and Temperature Explorer on the sake brewery site?
-The Seimaibuai Explorer is an interactive section where visitors slide across five polishing grades, from 70% Kioke Junmai to 23% Reserve Shizuku, and switch between Chilled 8°C, Cellar 15°C and Warm Nurukan 42°C. A live SVG flavor curve morphs across floral ginjo aroma, grain umami, crisp mineral acidity, silky dryness and lingering finish, next to a rice kernel cross-section and pairing dish notes.
+### How does the Seimaibuai Rice-Polishing and Temperature Explorer work on the sake brewery template?
+The Artisan Sake Brewery Tasting House template includes an interactive explorer where visitors slide across five polishing grades, from 70% Kioke Junmai to 23% Reserve Shizuku, and switch between Chilled 8°C, Cellar 15°C and Warm Nurukan 42°C. A live SVG flavor curve morphs across floral ginjo aroma, grain umami, crisp mineral acidity, silky dryness and lingering finish, alongside a rice kernel cross-section and pairing notes. All five datasets and three temperature modifiers live in one content file.
 
-### How does the tasting flight reservation drawer work on the Artisan Sake Brewery Tasting House?
-Visitors browse the Seasonal Bottlings Cellar and use Add to Flight Selection on the four small-batch releases. Their choices collect in a slide-over Tasting Reservation Drawer that persists in localStorage, so the selection survives a page refresh. The drawer then points guests to the tasting room email set in KURA_EMAIL to confirm a private hinoki counter visit at the FLIGHT_PRICE per guest.
+### How do I add a tasting flight reservation to a sake brewery website built with AI?
+The Artisan Sake Brewery Tasting House template ships with a slide-over Tasting Reservation Drawer. Visitors add seasonal bottlings from the cellar section, and the drawer keeps the selection in localStorage so it survives a refresh. Set FLIGHT_PRICE to your per-guest price and KURA_EMAIL to the address that should receive bookings. The drawer is front-end only, so connect the submit action to your own booking inbox or form service.
 
-### Can I use the Artisan Sake Brewery Tasting House template for a real brewery or tasting room business?
-The Artisan Sake Brewery Tasting House template suits craft breweries, artisanal beverage tasting rooms and heritage culinary ateliers, but commercial or client use needs VibeFather Pro. Free use covers personal, non-commercial projects only, and every DESIGN.md is free under CC BY-NC 4.0. Pro members get the full prompt and the demo source code, which is built with Vite, React, TypeScript and Tailwind CSS.
+### Can I change the fictional brewery name and region in this sake template?
+Yes. The Artisan Sake Brewery Tasting House template exposes BRAND, BREWERY_REGION, HERO_HEADLINE, FLIGHT_PRICE and KURA_EMAIL as variables. Replace them in the content file and rewrite every headline, paragraph, label and image caption for your own brewery, keeping the same length, tone and structure. The layout, colors, typography and motion stay as described, so the site still reads as a quiet winter kura rather than a generic landing page.
 
-### Which parts of the sake brewery template should I change first for my own brand?
-Start with the five variables: set BRAND to your brewery name, BREWERY_REGION to your mountain region, HERO_HEADLINE to a short poetic craft line, FLIGHT_PRICE to your per-guest tasting price, and KURA_EMAIL to your reservation address. Then rewrite the copy in the content file for the Seasonal Bottlings, the three kura craft chapters and the Private Hinoki Tasting Room Visit band so they match your own brewing story.
+### What photography and sections come with the Artisan Sake Brewery Tasting House template?
+The Artisan Sake Brewery Tasting House template pairs six quiet winter-brewery photographs with a full-bleed hero of a ceramic tokkuri and twin ochoko cups on wet basalt, the Seimaibuai explorer, a Seasonal Bottlings cellar of four small-batch releases with SMV dryness, acidity and alcohol figures, a three-chapter kura craft essay covering cedar kioke vats, steamed heirloom rice and alpine spring water, and a Private Hinoki Tasting Room visit band.
 
-### How do I install the Artisan Sake Brewery Tasting House template with an AI coding agent?
-Run npx vibefather add artisan-sake-brewery-tasting-house in your project, or paste the published prompt into an AI coding agent such as Claude Code, Codex, Cursor or Windsurf. The prompt asks the agent to build the hero, the Seimaibuai Explorer, the Seasonal Bottlings Cellar with its reservation drawer, the three-chapter craft essay and the tasting room band, then store all copy in one content file so you can swap it later.
+### Who is the Artisan Sake Brewery Tasting House template suited to?
+The Artisan Sake Brewery Tasting House template suits craft sake breweries, artisanal beverage tasting rooms, heritage Japanese culinary ateliers and hospitality brand flagships. Its editorial, minimal and luxury styling keeps the focus on winter stillness, brewing discipline and ceramic craft. Four live demos were built from the prompt by GLM-5.4 in ZCode, MiniMax M4 in MiniMax Code, Kimi K3.1 Pro in Kimi Code and GPT-6.2 Sol in Codex, so you can compare how each agent interpreted the brief.
 
 ### How do I build an artisan sake brewery tasting house with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisan-sake-brewery-tasting-house, replace [BRAND], [BREWERY_REGION], [HERO_HEADLINE] and [FLIGHT_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add artisan-sake
 The Sugi & Snow — Alpine Kura case was built by MiniMax M4 in MiniMax Code; the Kura Yukimi — Mountain Sake House case was built by GLM-5.4 in ZCode; the Kura Yukimi — Mountain Sake House case was built by GPT-6.2 Sol in Codex; the Sugi & Snow — Alpine Kura case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Artisan Sake Brewery Tasting House template use?
-Artisan Sake Brewery Tasting House is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Artisan Sake Brewery Tasting House is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Artisan Sake Brewery Tasting House template free to use?
 Artisan Sake Brewery Tasting House is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

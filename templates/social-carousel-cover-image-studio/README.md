@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design educator: set BRAND to your course name, NICHE to design lessons, and rewrite the 5-slide deck as a weekly tip carousel with your AUTHOR_HANDLE on the footer.
-- A startup founder announcing a launch: use the Obsidian Aurora or Warm Gradient theme, set DEFAULT_SERIES to the release name, and build a 16:9 banner plus 4:5 slides.
-- A technical writer sharing notes: pick Editorial Paper or Minimal Mono, set NICHE to your beat, and export 3:4 vertical cards for a reading list series.
-- A freelance social marketer: keep the six themes as client presets, change BRAND per client, and export full carousels as 2x PNGs for handoff.
+- A design educator: set [BRAND] to your course name, [NICHE] to typography and layout, and replace the seeded deck with lesson summary slides.
+- A product marketer: point [DEFAULT_SERIES] at your launch name, set [AUTHOR_HANDLE] to the team handle and build a 16:9 announcement banner set.
+- A freelance consultant: use [BRAND] as your personal studio, [NICHE] as your specialty and export 4:5 portrait cards for weekly insight posts.
+- An indie newsletter writer: set [AUTHOR_HANDLE] to your publication handle and swap the sample slides for issue highlights and quote cards.
 
 ## FAQ
 
-### What can I actually change in the Social Carousel Cover Image Studio before exporting a PNG?
-The Social Carousel Cover Image Studio left inspector lets you switch among 3:4, 4:5 and 16:9 canvases, pick one of six themes (Swiss Grid, Obsidian Aurora, Editorial Paper, Acid Brutalist, Warm Gradient, Minimal Mono), adjust accent hues, and edit slide headlines, body paragraphs, eyebrow badges and author handles. You can add, duplicate, reorder or remove slides in the deck, and the right preview stage renders each edit live with zoom and safe-margin guides.
+### What can I actually make with the Social Carousel Cover Image Studio template?
+The Social Carousel Cover Image Studio template produces social cover cards and multi-slide carousels in the browser. You pick one of three aspect ratios (3:4 vertical cards, 4:5 portrait feeds, 16:9 widescreen banners), choose from six themes such as Swiss Grid, Editorial Paper and Acid Brutalist, then edit slide headlines, body paragraphs, eyebrow badges and author handles. A seeded 5-slide deck shows the intended output, and each slide downloads as a 2x high-DPI PNG.
 
-### How do I export every slide in a carousel as separate images instead of one at a time?
-The Social Carousel Cover Image Studio exports the active slide as a 2x high-DPI PNG with one click, and also runs a sequential export that downloads every slide in the carousel as its own PNG. The export engine draws typography, grids, geometric patterns and badges with bundled fonts and no cross-origin images, so files download cleanly from the browser without a backend.
+### How does the PNG export work without a backend or image upload?
+The Social Carousel Cover Image Studio template draws every slide with pure HTML5 Canvas 2D, including typography, geometric patterns, grid lines, badges, slide index dots and the author footer. Fonts are bundled locally and no cross-origin images are used, so the canvas is never tainted. One click downloads the active slide at 2x resolution, or you can sequentially export every slide in the deck as separate PNG files for immediate upload.
 
-### Can I use the Social Carousel Cover Image Studio for client work or a paid brand account?
-Yes, with Pro. The Social Carousel Cover Image Studio is a Pro template: Pro unlocks the full prompt and the demo source code, and commercial or client use of the templates requires Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so client carousels and branded decks need the Pro license.
+### Can I change the themes, accent colors and brand details to match my own account?
+Yes. The Social Carousel Cover Image Studio template keeps all six theme definitions, default slides and presets in one content module, and the inspector lets you switch themes, adjust accent hues and edit slide copy live. The variables BRAND, NICHE, AUTHOR_HANDLE and DEFAULT_SERIES set the studio name, content focus, stamped author handle and sample series tag. Edits persist to localStorage, and a Reset Deck button restores the seeded deck.
 
-### What should I edit first to make the carousel studio match my own brand?
-Start with the four variables: set BRAND to your studio name, AUTHOR_HANDLE to the handle stamped on slide footers, DEFAULT_SERIES to your series tag and NICHE to your content focus. Then rewrite the pre-seeded 5-slide deck copy for your topic. All default slides, theme palettes and presets live in one content module, so swapping them does not touch the layout.
+### Do I need a design tool or paid suite to use this carousel generator?
+No. The Social Carousel Cover Image Studio template runs entirely in the browser with no backend, no external APIs and no image hosting. It is built for creators, technical writers, marketers and founders who want consistent cover cards and carousels without a separate graphic design suite. The demo was built by Gemini 4 Neon in Antigravity and by MiniMax M4 in MiniMax Code, and you can compare those builds on the page.
 
-### Does the Social Carousel Cover Image Studio save my edits between sessions, and can I reset the deck?
-The Social Carousel Cover Image Studio persists your edits to localStorage, so slide copy, theme and accent choices survive a reload in the same browser. A Reset Deck button restores the pre-seeded 5-slide carousel and default theme palettes. Everything runs in the browser with no backend, no accounts and no external APIs.
+### How do I add the Social Carousel Cover Image Studio template to my own project?
+Run npx vibefather add social-carousel-cover-image-studio to pull the template into your project. The Social Carousel Cover Image Studio template is a Pro template, so commercial and client use requires Pro membership, which also gives you the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a social carousel cover image studio with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add social-carousel-cover-image-studio, replace [BRAND], [AUTHOR_HANDLE], [DEFAULT_SERIES] and [NICHE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add social-carou
 The Product launch announcement deck case was built by MiniMax M4 in MiniMax Code; the Design tips social carousel case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Social Carousel Cover Image Studio template use?
-Social Carousel Cover Image Studio is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Social Carousel Cover Image Studio is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Social Carousel Cover Image Studio template free to use?
 Social Carousel Cover Image Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

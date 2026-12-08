@@ -2,7 +2,7 @@
 
 > A coastal estate agency site with filterable listings, SVG floor plans and a live mortgage calculator.
 
-<a href="https://vibefather.ai/templates/coastal-real-estate-agency-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/coastal-real-estate-agency-website/e88bec2a-1fe1-4cf6-81c0-b22972a1d304/webp.bdb46fb223.webp" width="100%" alt="Coastal Real Estate Agency Website — Coastal Real Estate Website with Listings built by Claude Opus 5.5 and Claude Sonnet 5.5"></a>
+<a href="https://vibefather.ai/templates/coastal-real-estate-agency-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/coastal-real-estate-agency-website/1a56230f-eec5-4647-a29c-00f2547a5c88/webp.5efcde9975.webp" width="100%" alt="Coastal Real Estate Agency Website — Coastal Real Estate Website with Listings built by Gemini 4 Neon, Claude Opus 5.5 and Claude Sonnet 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/coastal-real-estate-agency-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ This is a three-page website for a small estate agency that sells homes in one s
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 3 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/coastal-real-estate-agency-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,10 +24,17 @@ This is a three-page website for a small estate agency that sells homes in one s
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/coastal-real-estate-agency-website?case=1a56230f-eec5-4647-a29c-00f2547a5c88&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/coastal-real-estate-agency-website/1a56230f-eec5-4647-a29c-00f2547a5c88/shot_desktop.d12b50b958.webp" width="100%" alt="Coastal Real Estate Agency Website — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/coastal-real-estate-agency-website?case=1a56230f-eec5-4647-a29c-00f2547a5c88&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/coastal-real-estate-agency-website?case=e88bec2a-1fe1-4cf6-81c0-b22972a1d304&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/coastal-real-estate-agency-website/e88bec2a-1fe1-4cf6-81c0-b22972a1d304/shot_desktop.4ea2b3d139.webp" width="100%" alt="Coastal Real Estate Agency Website — Coastal estate agency, built by Claude Opus 5.5 in Cursor"></a><br>
 <b>Coastal estate agency</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 in Cursor · <a href="https://vibefather.ai/templates/coastal-real-estate-agency-website?case=e88bec2a-1fe1-4cf6-81c0-b22972a1d304&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/coastal-real-estate-agency-website?case=e90efbec-5653-479d-9e99-8708929ea181&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/coastal-real-estate-agency-website/e90efbec-5653-479d-9e99-8708929ea181/shot_desktop.ee03589e7f.webp" width="100%" alt="Coastal Real Estate Agency Website — Lakeside village agency, built by Claude Sonnet 5.5 in Cursor"></a><br>
 <b>Lakeside village agency</b><br>
@@ -81,10 +88,10 @@ Start with the four variables: set BRAND to your agency name, TOWN to the seasid
 Copy the full prompt (Pro) from this page or run npx vibefather add coastal-real-estate-agency-website, replace [BRAND], [TOWN], [REGION] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Coastal Real Estate Agency Website demo?
-The Coastal estate agency case was built by Claude Opus 5.5 in Cursor; the Lakeside village agency case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Coastal estate agency case was built by Claude Opus 5.5 in Cursor; the Lakeside village agency case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Coastal Real Estate Agency Website template use?
-Coastal Real Estate Agency Website is a 3-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Coastal Real Estate Agency Website is a 3-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Coastal Real Estate Agency Website template free to use?
 Coastal Real Estate Agency Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

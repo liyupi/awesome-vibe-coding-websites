@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent brand studio pitching a boutique hotel group: set BRAND and CLIENT_NAME, swap the three case studies for your own rebrands and set INVESTMENT_ANCHOR to your flagship fee.
-- A creative director preparing a credentials deck: replace the case study spotlights with your strongest campaigns and rewrite the team roster cards with your real partners and directors.
-- A design consultancy pitching a restaurant or lifestyle rebrand: change LOCATION to the client's city, update the moodboard photography to their interiors and adjust the four-phase timeline to your process.
-- A startup founder raising a brand engagement: keep the editorial layout, rewrite the investment tiers as scope options and set CONTACT_EMAIL to your studio address for the closing slide.
+- A boutique interior design studio: set BRAND and CLIENT_NAME, then swap the case study before/after notes for your own room transformations and keep the investment tiers.
+- A freelance creative director: set BRAND to your name, trim the team roster cards to collaborators, and rewrite the four-phase timeline around your solo process.
+- A destination resort rebrand pitch: point LOCATION at the property region, replace the six studio photographs with one cohesive shoot of the resort, and adjust INVESTMENT_ANCHOR.
+- A brand consultancy pitching a restaurant group: change CLIENT_NAME, rewrite the moodboard captions for menu and packaging work, and set CONTACT_EMAIL for the closing slide.
 
 ## FAQ
 
-### How do I customize the Creative Agency Pitch Deck for my own studio and client?
-The Creative Agency Pitch Deck template keeps every headline, case study, before/after note, team card, investment tier and speaker note in one content file. Set BRAND to your studio name, CLIENT_NAME to the hospitality group you are pitching, LOCATION to their region and INVESTMENT_ANCHOR to your flagship fee. Then rewrite the headlines and paragraphs to match those values, keeping the same length, tone and structure. The layout, colors, type and motion stay as they are.
+### What slides are included in the Creative Agency Pitch Deck template?
+The Creative Agency Pitch Deck template is a 12-slide presentation covering a cover, full-bleed campaign moodboards, three case study spotlights with before/after art direction toggles, a credentials slide, a four-phase brand strategy and rollout timeline, team roster cards, three investment tiers, and an editorial closing slide. Every slide's copy, case studies and speaker notes sit in one content file.
 
-### What is the interactive before/after art direction toggle on the case study slides?
-The Creative Agency Pitch Deck includes three case study slides where a prospective client can switch live between a dated Before visual direction and the reimagined After editorial art direction. The toggle surfaces the typography, color and conversion shifts inside the presentation itself, so you do not need to leave the deck or open a separate file. Each case study's before and after notes live in the same content file as the rest of the slide copy.
+### How do the before and after art direction toggles work in the case study slides?
+Three case study slides in the Creative Agency Pitch Deck template let a prospective client switch live between a dated Before visual direction and the reimagined After editorial direction. Each toggle surfaces the concrete typography, color and conversion shifts inside the presentation itself, so you show the reasoning behind a rebrand rather than just the finished look.
 
 ### Can I export the Creative Agency Pitch Deck as a PDF leave-behind?
-Yes. The Creative Agency Pitch Deck template includes a print stylesheet set to landscape with no margins, which hides the presenter controls and renders all 12 slides cleanly, one per page. Use your browser's print dialog to save as PDF after building the site. The result is a static leave-behind; the before/after toggles and other interactions only work in the live browser version.
+Yes. The Creative Agency Pitch Deck template includes a landscape print stylesheet that hides the presenter controls and renders all 12 slides cleanly, one per page. Use your browser's print to PDF option to produce a leave-behind for a meeting. The deck also has a thumbnail overview grid and a speaker notes drawer with a meeting timer for live presenting.
 
-### What presenter controls does the Creative Agency Pitch Deck include for a live meeting?
-The Creative Agency Pitch Deck supports arrow-key, spacebar, swipe and click navigation, with a fine progress hairline along the bottom. Press G for a thumbnail overview grid, N for a speaker notes drawer with a meeting timer, and F for fullscreen. The controls stay unobtrusive during the presentation. Speaker notes for each slide are stored alongside the slide copy in the content file, so you can edit them before a client meeting.
+### What do I need to change first in the Creative Agency Pitch Deck template?
+Start with the five variables: set BRAND to your studio name, CLIENT_NAME and LOCATION to the hospitality group you are pitching, CONTACT_EMAIL for the closing slide, and INVESTMENT_ANCHOR to your flagship fee. Then rewrite the case study copy, timeline phases and team roster in the content file so they describe your real work and people.
 
-### Can I use the Creative Agency Pitch Deck for client work?
-Commercial and client use of the Creative Agency Pitch Deck requires Pro, which also unlocks the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, with the full prompt available to Pro members. The deck itself is one page and runs as a static site with no backend.
+### What is a pitch deck template and who is the Creative Agency Pitch Deck for?
+A pitch deck template is a ready-made slide structure you fill with your own content. The Creative Agency Pitch Deck template suits independent brand studios, creative directors and design consultancies pitching flagship hospitality or lifestyle rebrands. It is built for hospitality founders, brand VPs and hotel ownership groups evaluating a rebrand partner, with transparent scope and investment tiers.
 
 ### How do I build a creative agency pitch deck with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add creative-agency-pitch-deck, replace [BRAND], [CLIENT_NAME], [LOCATION] and [INVESTMENT_ANCHOR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add creative-age
 The Boutique desert resort rebrand pitch case was built by GLM-5.4 in ZCode; the Hospitality rebrand studio pitch case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Creative Agency Pitch Deck template use?
-Creative Agency Pitch Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Creative Agency Pitch Deck is a single-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Creative Agency Pitch Deck template free to use?
 Creative Agency Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

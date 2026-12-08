@@ -17,9 +17,9 @@ Brand, positioning, location, audience, specialty, and contact email are variabl
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
+| Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
-| Effects | Scroll Animation, Page Transitions, Micro-interactions |
+| Effects | Page Transitions, Scroll Animation, Micro-interactions |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 4 + motion + lucide-react |
 | Pages | 5 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -75,27 +75,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A wedding film studio: set BRAND and SPECIALTY to weddings, replace the six commercial projects with ceremony and elopement films, and rewrite the brief options for dates and venues.
-- A documentary team: use AUDIENCE for broadcasters and funders, swap commercial services for research, field production and post, and keep the case studies long-form.
-- An event film collective: point LOCATION at your base, change filter labels to conferences, launches and live shows, and adjust sample prices to event coverage.
-- A solo commercial director: set BRAND to your name, keep the reel and selected projects, and simplify the studio page to a short bio and credits.
+- A wedding film studio: set BRAND and SPECIALTY to weddings, swap the six commercial projects for real wedding films, and rewrite the brief options for date, venue, and coverage.
+- A documentary production team: change AUDIENCE to broadcasters and funders, replace sample prices with development timelines, and rewrite case studies around research and shoot logistics.
+- A post-production studio: keep the dark editorial layout, set SPECIALTY to editing and color, and replace the project covers with before-and-after grade stills and finishing credits.
+- An event film collective: use the event film demo as a starting point, set LOCATION to your city, and rewrite the services and brief around conferences, launches, and live coverage.
 
 ## FAQ
 
-### How do I add a wine club signup to a winery website built with AI?
-The Video Production Company Website template is not a winery template, but its project brief flow can be adapted into a mailing list form. Replace the brief fields with name, email and wine preference, keep the local validation and reviewable summary, and point the explicit email link at your wine club address. Nothing transmits on its own, so visitors always confirm before sending.
+### What is the Video Production Company Website template and who is it for?
+The Video Production Company Website template is a five-page portfolio built for studios that want the work to lead and the inquiry process to feel straightforward. It suits commercial directors, small production companies, documentary teams, event filmmakers, and post-production studios. The site moves from a full-screen reel to selected projects, services, a studio page, and a detailed project brief, with a separate work archive and case studies reached through stable file-based links.
 
-### What is included in the Video Production Company Website template?
-The Video Production Company Website template includes five pages: a home page with a full-screen still-frame reel, a work archive with six projects filterable by discipline, individual case studies, a studio page and a project brief page. Six coordinated film stills supply the hero, project covers and case-study imagery, and the brief validates fields, builds a summary and copies it to the clipboard.
+### How do I adapt the Video Production Company Website template for a wedding or event film studio?
+Set the BRAND, TAGLINE, LOCATION, SPECIALTY, AUDIENCE, and CONTACT_EMAIL variables to your studio, then rewrite the commercial-film project examples in the content file as weddings, events, or documentaries. Replace the services, sample prices, process steps, and inquiry options so nothing from the default commercial studio remains. The layout, dark editorial styling, and interaction model stay the same while the six project records carry your own titles, clients, categories, and shoot details.
 
-### Can I use the Video Production Company Website for client work?
-The Video Production Company Website template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt, the brief, stack and variables, and receive the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### How does the project brief form on this video production site work?
+The project brief form on the Video Production Company Website validates required fields, creates a reviewable summary of what the visitor entered, copies that summary to the clipboard, and offers an explicit email link. It never silently submits data, so the visitor decides when to send it. The form works entirely in the browser from static files with no backend, no server code, and no external APIs, and the contact email comes from the CONTACT_EMAIL variable.
 
-### How do I change the video production company website to a wedding or event film studio?
-Set BRAND, TAGLINE, LOCATION, SPECIALTY and AUDIENCE to your studio, then rewrite the project records, services, sample prices, credits and process steps in the content file. Replace the commercial-film examples with weddings, events or documentaries, and swap the six film stills for your own frames. The layout, filters and brief flow stay as they are.
+### Can I use the Video Production Company Website template for client work?
+Commercial and client use of the Video Production Company Website template needs Pro. The template is a Pro template, so its brief, stack, and variables are public while the full prompt is available to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Every site built from the prompt is in English.
 
-### Is there a film production company website template I can build with AI?
-Yes. The Video Production Company Website template on VibeFather is a film production company website template built from one published prompt by AI coding agents. Live demos were made with Kimi K3.1 Pro in Kimi Code, DeepSeek V4.1 Flash in DeepSeek Harness, MiniMax M4 in MiniMax Code and GLM-5.4 in ZCode, so you can compare how each agent handled the same brief before running it yourself.
+### What should I change first in the Video Production Company Website template?
+Start with the BRAND, TAGLINE, LOCATION, SPECIALTY, AUDIENCE, and CONTACT_EMAIL variables, then rewrite the six project records, services, sample prices, process steps, and inquiry options in the content file. The template's default identity is a commercial and branded-documentary studio, so a different focus needs every project, client, and detail replaced. Check the hero reel, the filterable work archive, and the brief form on a phone before publishing.
 
 ### How do I build a video production company website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add video-production-company-website, replace [BRAND], [TAGLINE], [LOCATION] and [SPECIALTY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -104,7 +104,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add video-produc
 The Commercial film studio case was built by MiniMax M4 in MiniMax Code; the Commercial film studio case was built by GLM-5.4 in ZCode; the Commercial film studio case was built by Kimi K3.1 Pro in Kimi Code; the Event film collective case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Video Production Company Website template use?
-Video Production Company Website is a 5-page site built with React, Tailwind CSS and Motion, with scroll animation, page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Video Production Company Website is a 5-page site built with Tailwind CSS, React and Motion, with page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Video Production Company Website template free to use?
 Video Production Company Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

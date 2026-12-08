@@ -70,27 +70,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A satellite startup announcing a first flight: set BRAND and VEHICLE to your own, point LAUNCH_AT at your window, and rewrite the facts panel with your payload mass and range details.
-- A design studio planning a product premiere: keep the countdown and replay, swap the mission timeline beats for your reveal moments, and retitle the watch-party form as an RSVP list.
-- A university rocket club: use RANGE and PAYLOAD for your test site and instrument, replace the berth price with a sponsor note, and name your four team members.
-- An event marketer reusing the page for a second launch: duplicate the content file, change MISSION and LAUNCH_AT, and keep the same pad and ascent so the two pages feel like one series.
+- A satellite startup preparing a first flight: set BRAND and VEHICLE to your company and craft, then rewrite the facts and status lines around your payload and range.
+- A design studio running a product premiere: keep the pad and replay, change MISSION to the product name and LAUNCH_AT to the reveal time.
+- An astronomy club announcing a launch party: point RANGE at your viewing site, list four club contacts in the team section and link the watch-party form to your mailing list.
+- A marketing team testing a waitlist page: reuse the countdown and form for a campaign, swapping PAYLOAD and the facts for your offer and keeping the night-pad look.
 
 ## FAQ
 
-### How do I change the launch date and mission name on the Rocket Launch Countdown Page?
-The Rocket Launch Countdown Page reads six variables: BRAND, RANGE, MISSION, PAYLOAD, VEHICLE and LAUNCH_AT. Set LAUNCH_AT to an ISO-8601 UTC instant and the condensed numerals count to it; MISSION becomes the H1 and document title. Every headline, label and status line is written for the default values, so rewrite those sentences in the content file when your names differ. If a visitor arrives after the deadline, the page shows time since the window and leads with replay.
+### What happens on the Rocket Launch Countdown Page after the launch time passes?
+After the deadline set in LAUNCH_AT, the Rocket Launch Countdown Page switches the numerals to show time since the window opened and leads with the replay instead of the countdown. The ascent replay, mission timeline, scrubber and telemetry all stay available, so the page keeps working as a record of the flight rather than going blank.
 
-### Can visitors actually watch the rocket launch, or is it only a countdown?
-The Rocket Launch Countdown Page plays a compressed ascent on the same 3D model: engine start, liftoff, climb, stage separation, the shell opening and orbit insertion, with the camera following. A scrubber and mission timeline jump to those beats or return the vehicle to the pad. There is no webcast and no account, so the replay is the event itself, driven by one flight clock that also feeds the altitude, velocity and downrange readouts.
+### Can I use the Rocket Launch Countdown Page for a product premiere instead of a real rocket flight?
+Yes. The Rocket Launch Countdown Page is built for a fictional flight, and the brief says it suits a studio, club or product team planning a premiere. Set MISSION to your event name, LAUNCH_AT to your start time and BRAND to your company, then rewrite the status lines and facts around your payload so the console copy matches what you are actually launching.
 
-### How does the watch-party signup form work, and where do emails go?
-The watch-party form on the Rocket Launch Countdown Page checks the email, confirms on the page and can store the address in the browser. Nothing is sent to a server, and the template ships no backend or external APIs. If you need real signups, point the form at your own mailing list or form service and keep the on-page confirmation. The storage key is tied to BRAND, so change that variable with your company name.
+### Does the watch-party form on the Rocket Launch Countdown Page send emails anywhere?
+No. The watch-party form on the Rocket Launch Countdown Page checks the email address, confirms on the page and can store the address in the browser's localStorage. Nothing is sent to a server, there is no backend and no external API. To collect real signups you would connect the form to your own mailing list or form service.
 
-### Can I use the Rocket Launch Countdown Page for a client project or a paid launch?
-Commercial and client use of the Rocket Launch Countdown Page needs Pro. The template is a Pro template, which means the brief, stack and variables are shown publicly and the full prompt plus the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Every site built from the template is in English.
+### How do I change the rocket launch date and mission details in the template?
+The Rocket Launch Countdown Page keeps its copy in one content file and its settings in six variables: BRAND, RANGE, MISSION, PAYLOAD, VEHICLE and LAUNCH_AT. Change LAUNCH_AT to an ISO-8601 UTC instant, then rewrite the headlines, facts, people and status lines so they read correctly with your company and vehicle names. The 3D rocket geometry stays the same whatever you call it.
 
-### What should I change first to make the Rocket Launch Countdown Page fit my own event?
-Start with BRAND, MISSION, VEHICLE, RANGE, PAYLOAD and LAUNCH_AT, then rewrite the copy that names them: the deck, the facts panel with height, mass, berth price, range address and office hours, the four named people, and the status lines. The pad, copper band, cyan readouts and code-built rocket stay as they are. The vehicle is invented geometry, so the mesh does not change with the vehicle name.
+### What can visitors do with the 3D rocket on the Rocket Launch Countdown Page?
+Visitors can drag the canvas to orbit the two-stage rocket and tower on the night pad, and the slow idle spin stops at the first touch. Pressing play runs a compressed ascent on the same model: engine start, liftoff, climb, stage separation, the shell opening and orbit insertion, with a scrubber and mission timeline that jump to the same beats or return the vehicle to the pad.
 
 ### How do I build a rocket launch countdown page with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add rocket-launch-countdown-page, replace [BRAND], [VEHICLE], [MISSION] and [RANGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -99,7 +99,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add rocket-launc
 The Coastal satellite launch case was built by MiniMax M4 in MiniMax Code; the Coastal satellite launch case was built by Grok 4.7 in Grok Build; the Crop imaging launch case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Rocket Launch Countdown Page template use?
-Rocket Launch Countdown Page is a single-page site built with React, Tailwind CSS and Three.js, with drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Rocket Launch Countdown Page is a single-page site built with Tailwind CSS, Three.js and React, with drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Rocket Launch Countdown Page template free to use?
 Rocket Launch Countdown Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -13,7 +13,7 @@ A calm architectural skin-health sanctuary in deep botanical pine, warm alabaste
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [Business](../../types/business.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Earthy](../../styles/earthy.md) |
-| Effects | Scroll Animation, Micro-interactions, Tabs |
+| Effects | Scroll Animation, Tabs, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo aesthetic physician: set BRAND to your practice name, trim the treatment catalog to the procedures you offer and keep the transparent fee ledger to build trust before the first visit.
-- A medical spa: swap the preventive skin check category for injectables and laser treatments, adjust downtime badges and keep the consultation quiz to guide first-time clients.
-- A dermatology group with several locations: set CITY to your main region, list each physician in the specialist profiles and point the booking drawer at your central scheduling inbox.
-- A skin-health clinic launching online: use the quiz and checklist as the main lead capture, rewrite HERO_HEADLINE around your approach and link the booking drawer to your patient concierge email.
+- A solo aesthetic physician: set BRAND to your practice name, swap the specialist profiles for your own credentials, and narrow the treatment catalog to the procedures you personally perform.
+- A medical spa: keep the filterable treatment catalog but relabel the concern pills for your service menu, and set CONSULTATION_FEE to your consultation price.
+- A skin-health clinic in a new city: change CITY and the location eyebrow, replace the sanctuary gallery photos with your interiors, and update the clinic hours caption.
+- A dermatology practice with a membership plan: rewrite the pricing ledger tiers for your membership, then point the booking drawer's confirmation at your front-desk email.
 
 ## FAQ
 
-### What does the Dermatology Aesthetic Clinic Website template include?
-The Dermatology Aesthetic Clinic Website template is a single-page site with an architectural split hero, a treatment catalog of 8 treatments filterable across 5 patient concerns, a 4-step Consultation Prep Quiz, a transparent pricing and membership ledger, specialist profiles, a clinic gallery and a slide-over booking drawer. It uses a deep botanical pine, alabaster, travertine and terracotta palette with Fraunces serif headings and Plus Jakarta Sans body copy.
+### How do I add a treatment menu that patients can filter by skin concern?
+The Dermatology Aesthetic Clinic Website template ships with a concern-filterable treatment catalog of 8 treatments across 6 filter pills, including Barrier & Sensitivity, Tone & Clarity, Texture & Renewal, Preventive Skin Checks and Calm Facials. To adapt it, edit the treatments in the content file, assign each one a concern category, session length, typical downtime and starting fee, then keep the filter pill labels aligned with your own service categories.
 
-### How does the skin consultation quiz work on this clinic template?
-The Consultation Prep Quiz walks patients through four steps: primary skin focus, reactivity profile, preferred recovery window and care rhythm. When finished, it builds a Personal Discussion Checklist with suggested consultation topics, questions to ask the dermatologist and preparation tips. A single button attaches that checklist and opens the booking drawer so the patient can pick an appointment slot.
+### What does the skin consultation quiz actually do and can I change the questions?
+The 4-step Consultation Prep Quiz asks about primary skin focus, reactivity profile, recovery window and care rhythm, then builds a Personal Discussion Checklist with suggested topics and questions to ask the dermatologist. The checklist can be attached to the booking drawer. To change it, rewrite the four steps and their answer options in the content file so they match the concerns your clinic actually treats.
 
-### Can I change the treatments, fees and consultation price in the template?
-Yes. The Dermatology Aesthetic Clinic Website template keeps all copy, variable defaults, the 8 treatments across 5 concern filters, quiz logic, pricing tiers, specialist bios and appointment windows in one content file. You set BRAND, CITY, HERO_HEADLINE, CONSULTATION_FEE and CONTACT_EMAIL, then rewrite every headline, paragraph and label so the wording matches your clinic rather than the default example.
+### How do I set the consultation fee and contact email for my clinic?
+The Dermatology Aesthetic Clinic Website template exposes CONSULTATION_FEE and CONTACT_EMAIL as variables. Set CONSULTATION_FEE to your initial consultation price so the header tag and pricing ledger show it, and set CONTACT_EMAIL to your patient concierge address. Also update BRAND, CITY and HERO_HEADLINE at the same time, then rewrite any sample copy that still references the default clinic name or city.
 
-### Is there a free dermatology clinic website template I can build with AI?
-The Dermatology Aesthetic Clinic Website template is free to build from. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work, including a real clinic site, needs Pro, which also gives you the full prompt and the source code of the live demos built with GLM-5.4 in ZCode and Kimi K3.1 Pro in Kimi Code.
+### Can I book appointments without a backend or booking system?
+The Dermatology Aesthetic Clinic Website template handles booking entirely client-side: the Online Consultation Booking Drawer opens from the header CTA, pre-fills a treatment when a patient selects one, and persists the state in localStorage. There is no backend, server code or external API, so confirmed bookings live in the browser. For real appointment records, connect the drawer's submit action to your own scheduling or intake service.
 
-### How do I add online booking to a skin clinic website built with AI?
-The Dermatology Aesthetic Clinic Website template already ships an instant client-side booking drawer persisted in localStorage, so visitors can request an initial consultation without a backend. To make it live, connect the booking form to your clinic's scheduling system or inbox, set CONTACT_EMAIL to your patient concierge address and adjust the appointment time windows in the content file to match your real hours.
+### How do I replace the sample photography with photos of my own clinic?
+The Dermatology Aesthetic Clinic Website template uses six architectural daylight photographs: a reception sanctuary hero, a treatment suite, an apothecary still-life, an oak consultation lounge and two environmental specialist portraits. Replace the image files in the public images folder with your own clinic photography, keeping the same aspect ratios and calm daylight treatment. The prompt deliberately avoids tight face close-ups and sterile clinical stock, so keep that direction when you swap them.
 
 ### How do I build a dermatology aesthetic clinic website with AI?
 Copy the prompt from this page or run npx vibefather add dermatology-aesthetic-clinic-website, replace [BRAND], [CITY], [HERO_HEADLINE] and [CONSULTATION_FEE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add dermatology-aesthetic-c
 The Portland architectural skin clinic case was built by GLM-5.4 in ZCode; the Zurich modern dermatology sanctuary case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Dermatology Aesthetic Clinic Website template use?
-Dermatology Aesthetic Clinic Website is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, micro-interactions and tabs. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Dermatology Aesthetic Clinic Website is a single-page site built with Tailwind CSS, React and Vite, with scroll animation, tabs and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Dermatology Aesthetic Clinic Website template for a client or a business?
 The Dermatology Aesthetic Clinic Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

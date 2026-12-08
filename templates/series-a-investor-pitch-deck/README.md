@@ -2,7 +2,7 @@
 
 > 12-slide dark-gold Series A pitch deck with interactive ARR & runway slider, cohort curve and 16:9 PDF print.
 
-<a href="https://vibefather.ai/templates/series-a-investor-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/series-a-investor-pitch-deck/b57dab68-8460-4142-9182-c50ec5d918a1/webp.a17a37ba73.webp" width="100%" alt="Series A Investor Pitch Deck — 12-Slide Series A Fundraising Pitch Deck built by Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/series-a-investor-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/series-a-investor-pitch-deck/e94039be-9e4a-418b-8628-30264c823923/webp.d0193509fc.webp" width="100%" alt="Series A Investor Pitch Deck — 12-Slide Series A Fundraising Pitch Deck built by MiniMax M4, Gemini 4 Neon and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/series-a-investor-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,12 +16,24 @@ Series A Investor Pitch Deck is a 12-slide interactive fundraising presentation 
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/series-a-investor-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/series-a-investor-pitch-deck?case=e94039be-9e4a-418b-8628-30264c823923&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/series-a-investor-pitch-deck/e94039be-9e4a-418b-8628-30264c823923/shot_desktop.b7701c4364.webp" width="100%" alt="Series A Investor Pitch Deck — Autonomous robotics fleet platform, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Autonomous robotics fleet platform</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/series-a-investor-pitch-deck?case=e94039be-9e4a-418b-8628-30264c823923&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/series-a-investor-pitch-deck?case=743b4cdc-5e31-43fc-aac8-2c797ad457c0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/series-a-investor-pitch-deck/743b4cdc-5e31-43fc-aac8-2c797ad457c0/shot_desktop.10e3026c2d.webp" width="100%" alt="Series A Investor Pitch Deck — Developer infrastructure startup, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Developer infrastructure startup</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/series-a-investor-pitch-deck?case=743b4cdc-5e31-43fc-aac8-2c797ad457c0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/series-a-investor-pitch-deck?case=b57dab68-8460-4142-9182-c50ec5d918a1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/series-a-investor-pitch-deck/b57dab68-8460-4142-9182-c50ec5d918a1/shot_desktop.d03abe5849.webp" width="100%" alt="Series A Investor Pitch Deck — Developer infrastructure startup, built by Claude Opus 5.5 in Claude Code"></a><br>
@@ -51,36 +63,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A developer tools startup: set the brand to your database or API product, replace the architecture layers on the product slide and enter your own ARR and burn figures in the financial model.
-- An indie hacker raising a first institutional round: keep the dark gold styling, cut the team slide to two founders and set the use-of-funds chart to hiring and go-to-market only.
-- A seed-stage founder preparing for Series A: use the cohort curve and unit economics slides to show retention and payback, then adjust the sliders to rehearse answers to partner questions.
-- A venture studio pitching several portfolio companies: duplicate the content module per company, swap brand, category and raise amount, and keep the same deck structure across every pitch.
+- A seed-stage developer tools founder: set BRAND and CATEGORY, replace the ARR slider defaults with your current run rate, and rewrite the market slide for your category.
+- An autonomous robotics startup raising a first institutional round: swap the product architecture layers for your fleet stack and set RAISE_AMOUNT to your target round.
+- A repeat founder preparing partner meetings: keep the 12-slide structure, rewrite the team bios and use-of-funds chart, and edit speaker notes into your own talking points.
+- A venture-backed operator pitching a new business line: change HQ_CITY and CURRENT_ARR, replace the cohort curve with your retention data, and adjust hiring pace defaults.
 
 ## FAQ
 
+### What slides are included in the Series A Investor Pitch Deck?
+The Series A Investor Pitch Deck template ships 12 slides: a vision hook, market inflection, pain quantification, an interactive product architecture walkthrough, an animated cohort retention curve, a live 3-year ARR and runway projection slider, go-to-market unit economics, a competitive positioning matrix, founding team credentials, use-of-funds allocation and a closing fundraising ask. Every slide's copy, metrics and speaker notes live in one content module.
+
 ### How does the interactive ARR and runway slider work during an investor meeting?
-On Slide 6 of the Series A Investor Pitch Deck, founders drag two sliders for monthly net new ARR growth and hiring pace. Projected 36-month ARR, burn multiple and cash runway recalculate immediately in custom SVG charts, so you can answer a partner's what-if question live instead of promising to follow up.
+On the financial projection slide, founders drag sliders for monthly net new ARR growth and hiring pace, and the projected 36-month ARR, burn multiple and cash runway recalculate immediately in custom SVG charts. The Series A Investor Pitch Deck template keeps the default driver model in its content module, so you can set your own starting assumptions before the meeting and still adjust them live during Q&A.
 
-### How do I export the pitch deck as a PDF for investors?
-The Series A Investor Pitch Deck includes a dedicated landscape print stylesheet set to 16:9 page size with print colors preserved. Press your browser's print command and save as PDF: controls, notes and timers are hidden, and each of the 12 slides lands on exactly one page, giving you a clean leave-behind to email after partner meetings.
+### Can I present the Series A Investor Pitch Deck in front of investors without a browser toolbar showing?
+Yes. The Series A Investor Pitch Deck template supports arrow-key, spacebar, click and swipe navigation, an F-key fullscreen toggle, a G-key thumbnail grid for jumping to any of the 12 slides, and an N-key speaker notes drawer with a live pitch timer. A bottom progress scrubber shows where you are. All of it runs in the browser with no backend or external APIs.
 
-### What should I change first to make the deck my own company's pitch?
-Open the single typed content module and set the variables: brand name, category, headquarters city, current ARR and raise amount. Then rewrite every slide headline, traction figure, cohort table, team bio and speaker note for your business. The layout, obsidian and gold styling, charts and slide controls stay as they are.
+### Can I print the pitch deck to PDF as an investor leave-behind?
+The Series A Investor Pitch Deck template includes a dedicated landscape print stylesheet that exports exactly one 16:9 slide per page to PDF, with background colors preserved and presenter controls and speaker notes hidden. That gives you a clean leave-behind from the same content you presented, rather than a separate file to maintain.
 
-### Can I use the Series A Investor Pitch Deck for client fundraising work?
-Commercial and client use of the Series A Investor Pitch Deck needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, while Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the demo source code.
-
-### What presenter controls come with the Series A Investor Pitch Deck?
-The Series A Investor Pitch Deck supports arrow-key, spacebar, click and swipe navigation, a bottom progress scrubber, a G-key thumbnail grid of all 12 slides for jumping to any slide during questions, an N-key speaker notes drawer with a live pitch timer, and an F-key fullscreen toggle for presenting from a laptop.
+### What do I need to change first to make the pitch deck about my startup?
+Start with the five variables in the content module: BRAND, CATEGORY, HQ_CITY, CURRENT_ARR and RAISE_AMOUNT. Then rewrite the slide copy, cohort tables, financial driver defaults, team bios and speaker notes for your own numbers and story. The Series A Investor Pitch Deck template is built so layout, colors and motion stay as designed while every headline and figure is replaced.
 
 ### How do I build a series a investor pitch deck with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add series-a-investor-pitch-deck, replace [BRAND], [CATEGORY], [RAISE_AMOUNT] and [CURRENT_ARR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add series-a-investor-pitch-deck, replace [BRAND], [CATEGORY], [RAISE_AMOUNT] and [CURRENT_ARR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Series A Investor Pitch Deck demo?
-The Developer infrastructure startup case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added.
+The Autonomous robotics fleet platform case was built by MiniMax M4 in MiniMax Code; the Developer infrastructure startup case was built by Gemini 4 Neon in Antigravity; the Developer infrastructure startup case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Series A Investor Pitch Deck template use?
-Series A Investor Pitch Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Series A Investor Pitch Deck is a single-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Series A Investor Pitch Deck template free to use?
 Series A Investor Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

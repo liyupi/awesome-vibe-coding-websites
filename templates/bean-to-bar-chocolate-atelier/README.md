@@ -11,9 +11,9 @@ A rich sensory direct-to-consumer flagship for a single-origin bean-to-bar craft
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md) |
-| Effects | Scroll Animation, Micro-interactions, Custom Svg |
+| Effects | Scroll Animation, Custom Svg, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A two-person micro-roastery: set BRAND to your atelier name, STUDIO_CITY to your roastery town, and rewrite the five bars for the origins you currently roast.
-- A specialty cacao importer: keep the farm-gate harvest price ledger and swap its rows for the cooperatives and direct-trade premiums you publish each harvest.
-- A luxury food gift shop: raise FLIGHT_PRICE for a premium four-bar box, rewrite the gift card note copy, and lead the hero with your packaging photography.
-- A pastry chef launching a chocolate line: replace the craft process stages with your tempering and molding steps, and point ATELIER_EMAIL to your orders inbox.
+- A micro-lot cacao roaster: set BRAND and STUDIO_CITY to your roastery, replace the five estate bars with your harvest lots, and update the farm-gate ledger rows to your cooperatives.
+- A gourmet gift box shop: raise FLIGHT_PRICE to your box price, rewrite the gift card note field for corporate orders, and keep the flight builder as the main conversion path.
+- A specialty food DTC founder: swap the cacao photography for your product macros, keep the radar chart for flavor comparison, and link ATELIER_EMAIL to your customer support inbox.
+- A pastry chef launching a chocolate line: use HERO_HEADLINE for your origin story, trim the farm-gate ledger to your suppliers, and point the cart drawer checkout at your existing order flow.
 
 ## FAQ
 
-### What does the Bean-to-Bar Chocolate Atelier template include for selling tasting boxes?
-The Bean-to-Bar Chocolate Atelier template includes a Build-a-Tasting-Flight 4-bar box builder where shoppers place any four single-estate bars into visual flight slots, add a gift card note, and send the whole flight to a slide-over cart drawer. The cart keeps quantities and subtotal controls in localStorage, so the basket survives a page reload. A Terroir Flavor-Radar Explorer, macro cacao photography, a craft process spread and a farm-gate price ledger sit around it.
+### What is the Terroir Flavor-Radar Explorer and how does it work on a chocolate site?
+The Terroir Flavor-Radar Explorer is an interactive SVG chart built into the Bean-to-Bar Chocolate Atelier template. Visitors click across five single-estate bars, such as 72% Esmeraldas Floral or 84% Kilombero Smoked Plum, and a five-axis radar morphs smoothly across Floral, Citrus, Nutty, Berry and Roasted Spice. Each view also shows roast time and conch hours, with a direct Add Bar action. You can edit the bar names, axis values and notes in the template's content file.
 
-### How does the interactive SVG flavor radar work on the chocolate template?
-The Terroir Flavor-Radar Explorer lets visitors click across five single-estate bars, and a five-axis SVG radar chart morphs smoothly across Floral, Citrus, Nutty, Berry and Roasted Spice. Each bar shows its roast time and conch hours beside the chart, with a direct Add Bar action. The radar values live in the template's content file, so you can rewrite them for your own origins and tasting notes without touching the layout.
+### How do I add a tasting-flight box builder and cart to a craft chocolate website made with AI?
+The Bean-to-Bar Chocolate Atelier template includes a Build-a-Tasting-Flight 4-Bar Box Builder. Visitors select any four bars into visual flight slots, add a complimentary gift card note, then place the whole flight into a slide-over cart drawer. The cart keeps quantity and subtotal controls and persists in localStorage. To adapt it, set FLIGHT_PRICE to your box price, rewrite the bar list, and point the checkout step at your own order process, since the template has no backend.
 
 ### Can I use the Bean-to-Bar Chocolate Atelier template for a client's chocolate brand?
-Commercial and client use of the Bean-to-Bar Chocolate Atelier template needs Pro, which is the tier this template is published under. Pro gives you the full prompt, the stack and variables shown publicly, and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, which does not cover paid client work.
+Commercial and client use of the Bean-to-Bar Chocolate Atelier template requires Pro membership. The template is a Pro template, so its brief, stack and variables are public, while the full prompt and the demo source code come with Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. Once you have Pro access, you can rebrand the template for a client's single-origin chocolate storefront.
 
-### Which parts of the chocolate atelier site should I change first for my own brand?
-Start with the five brand variables: BRAND for your atelier name, STUDIO_CITY for your roastery city, HERO_HEADLINE for a six-to-ten word sensory headline, FLIGHT_PRICE for the four-bar box price, and ATELIER_EMAIL for customer contact. Then rewrite the five single-origin bars and their radar values, the four stone-grinding craft stages, and the farm-gate ledger rows so the transparency section reflects the cooperatives you actually buy from.
+### Which sections does the Bean-to-Bar Chocolate Atelier include besides the storefront?
+The Bean-to-Bar Chocolate Atelier is a one-page storefront with a tactile editorial hero, a harvest provenance strip, the Terroir Flavor-Radar Explorer, the 4-Bar Tasting-Flight Box Builder with cart drawer, a Craft Process and Melanger macro spread, and a Transparent Farm-Gate Harvest Price Ledger comparing direct-trade premiums paid to partner cooperatives. Six macro cacao photographs and warm Fraunces display typography carry the sensory tone throughout.
 
-### How do I add a wine club style subscription or gift note to a craft chocolate storefront built with AI?
-The Bean-to-Bar Chocolate Atelier template already covers the gift side: the tasting-flight builder includes a complimentary gift card note that travels with the order into the cart drawer. For recurring subscriptions, ask your AI coding agent to add a subscription option beside the flight price and store the chosen cadence in the same localStorage cart. There is no backend, so collect payment details through your own checkout link rather than building a payment flow into the static build.
+### How do I change the brand name, city and headline in the Bean-to-Bar Chocolate Atelier template?
+Set BRAND, STUDIO_CITY, HERO_HEADLINE, FLIGHT_PRICE and ATELIER_EMAIL in the template's content file. The defaults are Cacao & Loom, Portland and Oaxaca, a headline about single-estate cacao stone-ground for seventy-two hours, a flight price and a contact email. The prompt asks you to rewrite every headline, paragraph, label and image for your own values while keeping the layout, colors, type and motion as described.
 
 ### How do I build a Bean-to-Bar chocolate atelier with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bean-to-bar-chocolate-atelier, replace [BRAND], [STUDIO_CITY], [HERO_HEADLINE] and [FLIGHT_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add bean-to-bar-
 The Solera Cacao — Single-Estate Craft Chocolate case was built by MiniMax M4 in MiniMax Code; the Cacao & Loom — Bean-to-Bar Chocolate Store case was built by GLM-5.4 in ZCode; the Cacao & Loom — Bean-to-Bar Chocolate Store case was built by GPT-6.2 Sol in Codex; the Solera Cacao — Single-Estate Craft Chocolate case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Bean-to-Bar Chocolate Atelier template use?
-Bean-to-Bar Chocolate Atelier is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, micro-interactions and custom svg. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Bean-to-Bar Chocolate Atelier is a single-page site built with Tailwind CSS, React and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Bean-to-Bar Chocolate Atelier template free to use?
 Bean-to-Bar Chocolate Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

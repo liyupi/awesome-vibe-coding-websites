@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A bespoke lighting atelier: set BRAND to your workshop, keep the Fluted Atrium Pendant and Modular Daylight Screen, and swap the vessel form for your own signature fixture.
-- A hospitality interior studio: use the Modular Daylight Screen as the lead form, set STUDIO_CITY to your project cities, and point the inquiry band at your specification inbox.
-- A gallery representing glass artists: rename the three forms to the artists' series, adjust COMMISSION_BASE per edition, and rewrite the firing ledger as each artist's process.
-- A material consultant for architects: keep the four optical tints and three finishes as the sample library, and turn the sample kit drawer into a specification request form.
+- A bespoke lighting atelier: set BRAND and STUDIO_CITY to your workshop, then limit the configurator to pendant forms and your own tint names and COMMISSION_BASE.
+- An interior architect's specification page: keep the Modular Daylight Screen and surface finishes, and point the Architect Sample Kit Drawer at your sample request inbox.
+- A gallery representing several glass artists: swap the Hot-Shop Firing Ledger for an exhibition list and rewrite the monograph plates as artist profiles.
+- A hospitality glass commission studio: set COMMISSION_BASE to your project minimum and rewrite the inquiry band for hotel and restaurant architects.
 
 ## FAQ
 
-### How does the Architectural Glass & Fixture Configurator work on this template?
-The Architectural Hand-Blown Glass Studio template lets visitors switch among three architectural forms — Fluted Atrium Pendant, Ribbed Monolith Vessel and Modular Daylight Screen — then choose one of four optical tints and one of three surface finishes. A live refractive SVG elevation redraws with ribbed optics, suspension drop, annealing hours and estimated weight, and the commission quote saves to a slide-over dossier in localStorage.
+### What does the Architectural Hand-Blown Glass Studio template include?
+The Architectural Hand-Blown Glass Studio template is a one-page gallery flagship with a sunlit hero, a three-plate Hot-Shop and Spatial Monograph, an Optical Cane Color Library and Cold-Working Studio section, and a Private Gallery Viewing and Architect Inquiry band. Its centrepiece is an Architectural Glass and Fixture Configurator that switches between the Fluted Atrium Pendant, Ribbed Monolith Vessel and Modular Daylight Screen across four optical tints and three surface finishes, with a live refractive SVG elevation preview.
 
-### Can I use this glass studio template for a real lighting atelier or architect client?
-Commercial and client use of the Architectural Hand-Blown Glass Studio template needs Pro, which includes the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. With Pro, you can set BRAND, STUDIO_CITY, STUDIO_EMAIL, HERO_HEADLINE and COMMISSION_BASE to a real atelier and present the configured dossiers to architects.
+### Can I use the Architectural Hand-Blown Glass Studio template for a client project?
+The Architectural Hand-Blown Glass Studio template is a Pro template, and commercial and client work needs Pro. Pro members see the full prompt, the stack and variables, and get the source code of the demos. The brief, stack and variables are public for anyone to read. Every site the prompt produces is in English, and the prompt and DESIGN.md for free templates are licensed for personal, non-commercial use only.
 
-### What should I change first to make the glass studio template my own?
-Start with the five variables: set BRAND to your studio name, STUDIO_CITY to your hot-shop and gallery cities, STUDIO_EMAIL to your inquiry address, HERO_HEADLINE to a six-to-nine-word architectural line, and COMMISSION_BASE to your starting edition or pendant price. Then rewrite the copy in the content file so the three forms, four tints, three finishes and the Hot-Shop Firing Ledger describe your own glass.
+### How do I turn the Architectural Hand-Blown Glass Studio template into my own glass studio site?
+Set BRAND to your studio name, STUDIO_CITY to your hot-shop and gallery cities, HERO_HEADLINE to a six-to-nine-word architectural line, COMMISSION_BASE to your starting edition price and STUDIO_EMAIL to your gallery inquiry address. Then rewrite every headline, paragraph, label and image reference in the content file for your own forms, tints and finishes, keeping the same length, tone and structure as the default copy.
 
-### What does the Hot-Shop Firing Ledger and the three-plate monograph add?
-The Architectural Hand-Blown Glass Studio template pairs a three-plate Hot-Shop & Spatial Monograph — an atrium fluted pendant installation, a molten furnace gather and a kiln-cast frosted daylight partition — with a Hot-Shop Firing Ledger that walks through four firing-to-annealing stages. Together they show the furnace process behind the gallery pieces, which helps architects and collectors trust the specification detail before they request a sample kit.
+### How does the glass fixture configurator work on the Architectural Hand-Blown Glass Studio template?
+The configurator on the Architectural Hand-Blown Glass Studio template lets a visitor pick one of three architectural forms, one of four optical tints such as Venetian Honey Amber or Seeded Crystal, and one of three surface finishes: Optic Ribbed, Acid-Etched Satin or Cold-Worked Bevel. A refractive SVG elevation redraws ribbed optics, suspension drop height, annealing hours and estimated piece weight, and the commission quote is saved into a slide-over Commission Dossier Drawer persisted in localStorage.
 
-### How do I turn the configurator dossiers into real architect inquiries?
-Point the Private Gallery Viewing & Architect Inquiry band and the Architect Sample Kit Drawer at STUDIO_EMAIL so configured dossiers lead to a real conversation. The Architectural Hand-Blown Glass Studio template saves each commission quote to localStorage, so visitors can return to their chosen form, tint and finish. Replace the fictional atelier address with your own and keep the inquiry copy specific to studio viewings and sample requests.
+### Which AI coding tools can build the Architectural Hand-Blown Glass Studio template?
+The published prompt for the Architectural Hand-Blown Glass Studio template was run through GLM-5.4 in ZCode, MiniMax M4 in MiniMax Code, Kimi K3.1 Pro in Kimi Code and GPT-6.2 Sol in Codex, and each produced a live demo. You can also add the template to a project with the command npx vibefather add architectural-hand-blown-glass-studio and then direct Claude Code, Cursor, Codex, Windsurf, Gemini CLI or GitHub Copilot to adapt the copy and variables.
 
 ### How do I build an architectural Hand-Blown glass studio with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architectural-hand-blown-glass-studio, replace [BRAND], [STUDIO_CITY], [HERO_HEADLINE] and [COMMISSION_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add architectura
 The Soffio Nord — Hot-Shop Gallery case was built by MiniMax M4 in MiniMax Code; the Vetro & Ljus — Architectural Glass case was built by GLM-5.4 in ZCode; the Vetro & Ljus — Architectural Glass case was built by GPT-6.2 Sol in Codex; the Vetro & Ljus — Architectural Glass case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Architectural Hand-Blown Glass Studio template use?
-Architectural Hand-Blown Glass Studio is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Architectural Hand-Blown Glass Studio is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Architectural Hand-Blown Glass Studio template free to use?
 Architectural Hand-Blown Glass Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

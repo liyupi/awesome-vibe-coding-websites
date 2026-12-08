@@ -1,0 +1,97 @@
+# Industrial Hardware Launch Keynote Deck <sup>PRO</sup>
+
+> 16:9 precision hardware launch keynote in obsidian & signal orange with Nano Banana studio photos and live acoustic telemetry.
+
+<a href="https://vibefather.ai/templates/industrial-hardware-launch-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/industrial-hardware-launch-keynote-deck/5ba9f2e5-a13d-4d09-a203-254ff4e10899/webp.e4d4bb9838.webp" width="100%" alt="Industrial Hardware Launch Keynote Deck — Industrial Hardware Launch 16:9 Keynote Deck built by GPT-6.2 Sol and Gemini 4 Neon"></a>
+
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/industrial-hardware-launch-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+
+A precision-engineered 12-slide 16:9 interactive keynote deck crafted for hardware startups, industrial design studios, and acoustic/spatial device launches. Built in a disciplined matte-obsidian, bead-blasted titanium, and signal-orange aesthetic anchored by 4 original studio hardware photographs, featuring an interactive acoustic frequency & battery-endurance simulator slide, CNC tolerance breakdowns, exploded BoM matrices, full keyboard/touch navigation, G thumbnail grid, N speaker notes with live timer, F fullscreen mode, and crisp 1-slide-per-page @media print PDF export.
+
+| | |
+|---|---|
+| Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
+| Site type | [Slide Deck](../../types/slides.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Effects | Micro-interactions |
+| Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
+| Pages | 1 |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/industrial-hardware-launch-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+
+## Live demos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/industrial-hardware-launch-keynote-deck?case=5ba9f2e5-a13d-4d09-a203-254ff4e10899&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/industrial-hardware-launch-keynote-deck/5ba9f2e5-a13d-4d09-a203-254ff4e10899/shot_desktop.6973409407.webp" width="100%" alt="Industrial Hardware Launch Keynote Deck — OptikaLab — Rangefinder Launch, built by GPT-6.2 Sol in Codex"></a><br>
+<b>OptikaLab — Rangefinder Launch</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol in Codex · <a href="https://vibefather.ai/templates/industrial-hardware-launch-keynote-deck?case=5ba9f2e5-a13d-4d09-a203-254ff4e10899&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/industrial-hardware-launch-keynote-deck?case=3ffa2723-c018-48de-a645-055c59b4f856&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/industrial-hardware-launch-keynote-deck/3ffa2723-c018-48de-a645-055c59b4f856/shot_desktop.6b0dafd3c0.webp" width="100%" alt="Industrial Hardware Launch Keynote Deck — Klangwerk — Field-01 Keynote, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Klangwerk — Field-01 Keynote</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/industrial-hardware-launch-keynote-deck?case=3ffa2723-c018-48de-a645-055c59b4f856&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+</table>
+
+## Variables
+
+Replace these in the prompt with your own values; everything else stays as written.
+
+| Variable | What it is | In the demo |
+|---|---|---|
+| `[BRAND]` | Hardware studio name | Klangwerk |
+| `[PRODUCT_NAME]` | Flagship device model | Field-01 Pocket Synth |
+| `[TAGLINE]` | Keynote subtitle | Machined aluminum acoustics for anywhere. |
+| `[CONTACT_EMAIL]` | Press and investor contact | press@klangwerk.example |
+
+## How to use it
+
+1. Get the full prompt on the [template page](https://vibefather.ai/templates/industrial-hardware-launch-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-howto) (VibeFather Pro), or read the public part in [prompt.md](prompt.md).
+2. Replace the `[VARIABLES]` with your own brand, copy and details.
+3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
+
+## Make it yours
+
+- A hardware startup founder: set BRAND and PRODUCT_NAME, then replace the benchmark table with your device's weight, runtime, and latency against named competitors.
+- An industrial design studio: keep the craftsmanship split, swap the CNC chamfer callouts for your own tolerances, and update the material swatch specs to your finishes.
+- An acoustic device maker: retune the telemetry simulator defaults for your gain range and battery, and rewrite the closing slide with your press contact.
+- A pre-order product lead: change the edition lineup to your reward tiers and link the closing pre-order slide to your campaign signup.
+
+## FAQ
+
+### What slides and interactive features are included in the Industrial Hardware Launch Keynote Deck template?
+The Industrial Hardware Launch Keynote Deck template includes 12 focused 16:9 slides: a full-bleed hero reveal, design thesis, unibody craftsmanship split, exploded BoM with clickable callouts, an interactive acoustic and battery telemetry simulator, tactile interface anatomy, studio process, competitive benchmark table, manufacturing readiness, margin stack, edition lineup, and a closing pre-order slide. Navigation includes keyboard, touch swipe, G thumbnail grid, N speaker notes with timer, and F fullscreen.
+
+### How does the interactive acoustic and battery telemetry simulator work in the keynote deck?
+The simulator slide in the Industrial Hardware Launch Keynote Deck template has live sliders for Output Gain dB, Sample Rate at 48 or 96kHz, and Spatial DSP mode. Changing them redraws an SVG frequency response curve and updates Battery Runtime hours, Thermal Headroom, and THD+N specs in real time. It is genuinely interactive, so you can show trade-offs during a live hardware presentation instead of static spec tables.
+
+### Can I export the Industrial Hardware Launch Keynote Deck to PDF for a press kit?
+Yes. The Industrial Hardware Launch Keynote Deck template includes strict print CSS that renders one crisp 16:9 slide per landscape page with all navigation chrome hidden. Use your browser print dialog to save as PDF, then attach it to press emails or investor updates. The deck stays a static Vite build with no backend, so the PDF export runs entirely from the browser.
+
+### How do I customize the Industrial Hardware Launch Keynote Deck for my own hardware product?
+Set BRAND, PRODUCT_NAME, TAGLINE, and CONTACT_EMAIL in the content file, then rewrite every headline and label to match your device. Swap the four studio photographs for your own product shots and update the BoM, tolerance callouts, benchmark table, and edition lineup. The Industrial Hardware Launch Keynote Deck template keeps all copy and image paths in one content file, so you can swap the whole keynote without touching components.
+
+### Which AI coding agents can build the Industrial Hardware Launch Keynote Deck template?
+The live demos of the Industrial Hardware Launch Keynote Deck template were built by Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex. You can also paste the published prompt into Claude Code, Cursor, GitHub Copilot, Windsurf, or Gemini CLI. The prompt specifies Vite, React, TypeScript, Tailwind CSS, lucide-react, and the four studio images, so any agent that follows a detailed brief can produce the deck.
+
+### How do I build an industrial hardware launch keynote deck with AI?
+Copy the full prompt (Pro) from this page or run npx vibefather add industrial-hardware-launch-keynote-deck, replace [BRAND], [PRODUCT_NAME], [TAGLINE] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
+
+### Which AI model built the Industrial Hardware Launch Keynote Deck demo?
+The OptikaLab — Rangefinder Launch case was built by GPT-6.2 Sol in Codex; the Klangwerk — Field-01 Keynote case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
+
+### What tech stack and pages does the Industrial Hardware Launch Keynote Deck template use?
+Industrial Hardware Launch Keynote Deck is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+
+### Is the Industrial Hardware Launch Keynote Deck template free to use?
+Industrial Hardware Launch Keynote Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+
+### Does the Industrial Hardware Launch Keynote Deck template work on mobile?
+Yes. Every Industrial Hardware Launch Keynote Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
+
+---
+
+[← All templates](../../README.md) · [More Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) · [Industrial Hardware Launch Keynote Deck on VibeFather](https://vibefather.ai/templates/industrial-hardware-launch-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

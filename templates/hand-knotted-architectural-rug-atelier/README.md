@@ -2,7 +2,7 @@
 
 > Tibetan highland wool and raw silk architectural rug atelier with craft plates and live SVG acoustic pile studio.
 
-<a href="https://vibefather.ai/templates/hand-knotted-architectural-rug-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/hand-knotted-architectural-rug-atelier/336f6e27-5022-47e9-a432-e84f329f8fee/webp.e589be490a.webp" width="100%" alt="Hand-Knotted Architectural Rug Atelier — Bespoke Hand-Knotted Tibetan Wool Architectural Rug Atelier Website built by GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/hand-knotted-architectural-rug-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/hand-knotted-architectural-rug-atelier/336f6e27-5022-47e9-a432-e84f329f8fee/webp.e589be490a.webp" width="100%" alt="Hand-Knotted Architectural Rug Atelier — Bespoke Hand-Knotted Tibetan Wool Architectural Rug Atelier Website built by GLM-5.4, GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/hand-knotted-architectural-rug-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ A quiet Kinfolk and Cereal architectural textile flagship for a fictional weavin
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/hand-knotted-architectural-rug-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -35,6 +35,11 @@ A quiet Kinfolk and Cereal architectural textile flagship for a fictional weavin
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/hand-knotted-architectural-rug-atelier?case=eebf6d04-a39e-4b88-8fea-83f3bfe867e7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/hand-knotted-architectural-rug-atelier/eebf6d04-a39e-4b88-8fea-83f3bfe867e7/shot_desktop.3c92081837.webp" width="100%" alt="Hand-Knotted Architectural Rug Atelier — Atelier Trame — Woven Relief, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Atelier Trame — Woven Relief</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/hand-knotted-architectural-rug-atelier?case=eebf6d04-a39e-4b88-8fea-83f3bfe867e7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/hand-knotted-architectural-rug-atelier?case=05299197-cdf2-4335-bbf8-ecaeee8f1694&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/hand-knotted-architectural-rug-atelier/05299197-cdf2-4335-bbf8-ecaeee8f1694/shot_desktop.7a2345d52b.webp" width="100%" alt="Hand-Knotted Architectural Rug Atelier — Loom &amp; Basalt — Architectural Rugs, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Loom &amp; Basalt — Architectural Rugs</b><br>
@@ -63,36 +68,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A bespoke rug atelier in another city: set [BRAND] and [STUDIO_CITIES] to your own, and swap the hero photograph for your largest relief wool piece.
-- An interior architecture studio selling custom floor textiles: keep the Loom Studio, rename the editions to your project types and link the inquiry band to your trade inbox.
-- A collectible craft gallery: replace the three architectural editions with your own plate titles and use the Swatch Box Drawer as a visitor shortlist.
-- A textile design school or residency: retune the craft protocol stages to your curriculum and set [RUG_BASE] to a workshop fee instead of an edition price.
+- A bespoke rug atelier: set BRAND to your weaving house, swap the three architectural plates for your own pile relief, dye library and installation photos, and point the inquiry band at your trade inbox.
+- An interior architecture studio: keep the acoustic pile studio, rename the room sizes to your project dimensions, and replace the craft protocol with your material specification stages.
+- A collectible craft gallery: rewrite the editions gallery as your exhibition plates, set RUG_BASE to your starting piece price, and link the swatch box to your collector mailing list.
+- A textile design practice: change the fiber blends to your own yarns, adjust the relief profiles to your weave structures, and use the hero headline for your studio statement.
 
 ## FAQ
 
-### How does the Loom Knot-Density and Acoustic Pile Studio work on the rug atelier site?
-The studio lets a visitor pick knot density at 100, 150 or 200 KPSI, choose a fiber blend such as highland wool or a wool and raw mulberry silk mix, select a relief profile, and set a custom room size. It then renders a live SVG pile-height cross-section and an acoustic absorption NRC curve, along with the total hand-tied knot count, loom weeks and trade price. A visitor saves the result into the Architect Swatch Box Drawer, which persists in the browser's localStorage.
+### How does the Loom Knot-Density and Acoustic Pile Studio work on the Hand-Knotted Architectural Rug Atelier template?
+The Hand-Knotted Architectural Rug Atelier template includes an interactive studio where a visitor selects knot density at 100, 150 or 200 KPSI, a fiber blend of highland wool, wool with raw mulberry silk or undyed raw boucle, a relief profile and a room size. The page renders a live SVG pile-height cross-section and an acoustic absorption curve, then saves the selection into the Architect Swatch Box Drawer, which persists in the browser.
 
-### Can I use the Hand-Knotted Architectural Rug Atelier template for a client project?
-Commercial and client use of the Hand-Knotted Architectural Rug Atelier template needs VibeFather Pro. The template is a Pro one, so its brief, stack and variables are shown publicly while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid commission falls outside that.
+### Can I use the Hand-Knotted Architectural Rug Atelier template for a client's rug or interior studio website?
+The Hand-Knotted Architectural Rug Atelier template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the demo source code, which they can rebrand for an interior architecture studio or rug atelier. The free DESIGN.md and the prompts of free templates cover personal, non-commercial use only.
 
-### What should I change first when adapting the rug atelier template to my own weaving house?
-Start with the brand variables in the content file: set the weaving house name, the studio and loom cities, the hero headline, the starting edition price and the trade specification email. Then rewrite every headline, paragraph, label and image reference for your own house, keeping the same length, tone and structure. The layout, colors, type and motion stay as described, so the quiet architectural feel survives the swap.
+### What should I change first in the Hand-Knotted Architectural Rug Atelier template to make it my own weaving house?
+Start with the variables in the content file: set BRAND to your weaving house name, STUDIO_CITIES to your showroom and workshop cities, HERO_HEADLINE to your own quiet textile line, RUG_BASE to your starting edition price and STUDIO_EMAIL to your trade inbox. Then rewrite the six architectural plates, the four weaving stages and the inquiry band copy to match your own loom practice.
 
-### Does the rug atelier template include a way to capture trade inquiries and swatch requests?
-The Hand-Knotted Architectural Rug Atelier template includes a Trade Specification and Custom Loom Inquiry band that points architects and collectors toward a trade email, and the Architect Swatch Box Drawer lets visitors collect configurations in the browser. The template has no backend, so the inquiry band links to the email address you set rather than submitting to a server. Connect it to your own form service if you want inquiries stored.
+### What sections come with the Hand-Knotted Architectural Rug Atelier landing page?
+The Hand-Knotted Architectural Rug Atelier template is a single landing page built around a brutalist gallery hero, the Loom Knot-Density and Acoustic Pile Studio with its Architect Swatch Box Drawer, a three-plate architectural editions gallery covering pile relief, botanical dye skeins and a salon installation, a four-stage cedar loom and hand-carving craft protocol, and a trade specification and custom loom inquiry band.
 
-### Which AI coding tools can build the Hand-Knotted Architectural Rug Atelier from the prompt?
-The live demos of the Hand-Knotted Architectural Rug Atelier were built by GLM-5.4 in ZCode, Kimi K3.1 Pro in Kimi Code and GPT-6.2 Sol in Codex. The published prompt is written to be run by an AI coding agent such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. VibeFather's model comparison pages show how each agent handled the same brief.
+### How do I add a custom loom inquiry form to the Hand-Knotted Architectural Rug Atelier template?
+The Hand-Knotted Architectural Rug Atelier template ships with a trade specification and custom loom inquiry band that points at the STUDIO_EMAIL variable. Set that variable to your trade address, then connect the band's action to your own form handler or mail service. The Architect Swatch Box Drawer already stores visitor selections in localStorage, so you can reference those choices in your inquiry copy.
 
 ### How do I build a Hand-Knotted architectural rug atelier with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hand-knotted-architectural-rug-atelier, replace [BRAND], [STUDIO_CITIES], [HERO_HEADLINE] and [RUG_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Hand-Knotted Architectural Rug Atelier demo?
-The Loom & Basalt — Architectural Rugs case was built by GLM-5.4 in ZCode; the Loom & Basalt — Architectural Rugs case was built by GPT-6.2 Sol in Codex; the Loom & Basalt — Architectural Rugs case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Loom & Basalt — Architectural Rugs case was built by GLM-5.4 in ZCode; the Loom & Basalt — Architectural Rugs case was built by GPT-6.2 Sol in Codex; the Atelier Trame — Woven Relief case was built by Gemini 4 Neon in Antigravity; the Loom & Basalt — Architectural Rugs case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hand-Knotted Architectural Rug Atelier template use?
-Hand-Knotted Architectural Rug Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hand-Knotted Architectural Rug Atelier is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Hand-Knotted Architectural Rug Atelier template free to use?
 Hand-Knotted Architectural Rug Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

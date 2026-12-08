@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A local board game group: set BRAND to your club, rewrite the six categories for rules, painting and meet-ups, and reseed the threads with your own game nights.
-- A photography society: keep the categories but rename them for gear, shoots and editing, and set FEATURED_THREAD to a welcome post explaining how members post images.
-- A neighbourhood association: set CITY to your area, swap the astronomy threads for street updates and events, and use the report queue for flagged posts.
-- A university society committee: set BRAND to the society name, reseed threads with freshers' questions, and point the events sidebar at your term calendar.
+- A photography club: set [BRAND] to your club, rename the six categories to gear, critique, field trips, editing, events and clubhouse, and reseed the threads with camera talk.
+- A running group: change [CITY] to your town, swap the astronomy categories for routes, race reports, kit, injuries, meet-ups and off-topic, and rewrite the pinned [FEATURED_THREAD] welcome post.
+- A book club: keep the forum structure, replace the seeded threads with monthly reads and reviews, and set the Events category to your meeting schedule with sign-up threads.
+- A local makerspace: use the report queue and pin and lock tools for member moderation, and rename the categories to tools, projects, safety, events and general chat.
 
 ## FAQ
 
-### Is there a free discussion forum website template I can build with AI?
-Yes. The Discussion Forum Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You get six pages, 40 seeded threads, polls, profiles, notifications and moderation tools, built with Vite, React, TypeScript and Tailwind CSS. Commercial or client work needs Pro.
+### Is there a free community forum website template I can build with AI?
+The Discussion Forum Website template on VibeFather is free to use. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build a forum for your own hobby club at no cost. Commercial and client use needs Pro, which also gives you the full prompt and the demo source code.
+
+### What does the Discussion Forum Website template include out of the box?
+The Discussion Forum Website template ships with six categories, forty seeded threads, nested replies with quotes and reactions, working polls, member profiles with trust badges, a notifications page and a Markdown composer with preview. Moderation tools cover pinning, locking and a report queue. The visitor's replies, votes and moderation decisions are stored in the browser.
 
 ### How do I change the club name, city and welcome thread in the forum template?
-Three variables control the identity of the Discussion Forum Website: BRAND sets the community name, CITY sets the town in the header headline, and FEATURED_THREAD sets the title of the pinned welcome thread. They default to Northfield Astronomical Society, Northfield and a start-here thread. Change them before you generate, and rewrite the copy that mentions them.
+The Discussion Forum Website template exposes three variables: BRAND for the community name, CITY for the town, and FEATURED_THREAD for the pinned welcome thread. Edit them in the content file, then rewrite every headline and label that mentions the old club so the copy stays consistent. Layout, palette and motion stay as they are.
 
-### Can I use the Discussion Forum Website template for a hobby club that isn't about astronomy?
-Yes. The Discussion Forum Website template is seeded with 40 astronomy threads, but the categories, threads, members, badges and report reasons all live in one content file, so you can reseed them for any hobby club. Keep the layout, palette and motion as they are, and write threads in the club's own tone so the forum reads as lived-in.
+### Can I reseed the forum threads for a different hobby club?
+Yes. The seeded threads, members, categories, polls and report reasons live in one data file, so you can replace the astronomy content with threads for a photography club, a running group or a book club. Keep the same tone and length, and update the category names, colours and descriptions to match the new subject.
 
-### Does the Discussion Forum Website template save replies and votes between visits?
-The Discussion Forum Website template keeps the visitor's own replies, poll votes, notifications and moderation decisions in the browser using localStorage, under a key built from your community name. There is no backend and no external API, so nothing is shared between visitors or devices. Each person sees the seeded threads plus their own changes.
-
-### What moderation and forum features come with the Discussion Forum Website template?
-The Discussion Forum Website template includes six colour-coded categories, a thread list sorted by latest, top and unanswered, nested replies with quotes and icon reactions, working polls, member profiles with trust badges, a notifications page, and a Markdown composer with a preview tab. Moderation is built in: pin and lock threads, and work a report queue with reasons and actions.
+### What are some good discussion forum examples built with AI?
+VibeFather shows two live demos of the Discussion Forum Website template: an astronomy club forum built by GLM-5.4 in ZCode and a Bayhaven astronomy club forum built by Kimi K3.1 Pro in Kimi Code. Both show the same categories, thread pages, polls and moderation screens, so you can compare how two agents handled the same brief.
 
 ### How do I build a discussion forum website with AI?
 Copy the prompt from this page or run npx vibefather add discussion-forum-website, replace [BRAND], [CITY] and [FEATURED_THREAD] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -83,7 +83,7 @@ Copy the prompt from this page or run npx vibefather add discussion-forum-websit
 The Astronomy club forum case was built by GLM-5.4 in ZCode; the Bayhaven astronomy club forum case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Discussion Forum Website template use?
-Discussion Forum Website is a 6-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Discussion Forum Website is a 6-page site built with Tailwind CSS, React and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Discussion Forum Website template for a client or a business?
 The Discussion Forum Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

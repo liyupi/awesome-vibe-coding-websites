@@ -4,19 +4,19 @@
 
 [See them live on VibeFather →](https://vibefather.ai/models/gpt-6-2-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
-**Compare GPT-6.2 Astra with:** [Gemini 4 Neon](../compare/gemini-4-neon-vs-gpt-6-2-astra.md) <sub>5</sub> · [GLM-5.4](../compare/glm-5-4-vs-gpt-6-2-astra.md) <sub>1</sub> · [Kimi K3.1 Pro](../compare/gpt-6-2-astra-vs-kimi-k3-1-pro.md) <sub>1</sub> · [MiniMax M4](../compare/gpt-6-2-astra-vs-minimax-m4.md) <sub>1</sub>
+**Compare GPT-6.2 Astra with:** [Gemini 4 Neon](../compare/gemini-4-neon-vs-gpt-6-2-astra.md) <sub>5</sub> · [Kimi K3.1 Pro](../compare/gpt-6-2-astra-vs-kimi-k3-1-pro.md) <sub>2</sub> · [GLM-5.4](../compare/glm-5-4-vs-gpt-6-2-astra.md) <sub>1</sub> · [MiniMax M4](../compare/gpt-6-2-astra-vs-minimax-m4.md) <sub>1</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/stock-trading-dashboard?case=c63a370b-d7c4-489c-b2a8-9cb6c824e65f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/stock-trading-dashboard/c63a370b-d7c4-489c-b2a8-9cb6c824e65f/shot_desktop.fab7e3a5c4.webp" width="100%" alt="Stock Trading Dashboard built by GPT-6.2 Astra in Codex"></a><br>
-<b><a href="../templates/stock-trading-dashboard">Stock Trading Dashboard</a></b> <sup>PRO</sup><br>
-<sub>Industrial equities desk · Codex · <a href="https://vibefather.ai/templates/stock-trading-dashboard?case=c63a370b-d7c4-489c-b2a8-9cb6c824e65f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mechanical-keyboard-configurator?case=80b7609f-06d5-4837-903c-072e7f9833ec&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/mechanical-keyboard-configurator/80b7609f-06d5-4837-903c-072e7f9833ec/shot_desktop.3d2beb2841.webp" width="100%" alt="Mechanical Keyboard Configurator built by GPT-6.2 Astra in Codex"></a><br>
 <b><a href="../templates/mechanical-keyboard-configurator">Mechanical Keyboard Configurator</a></b> <sup>PRO</sup><br>
 <sub>Studio keyboard · Codex · <a href="https://vibefather.ai/templates/mechanical-keyboard-configurator?case=80b7609f-06d5-4837-903c-072e7f9833ec&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/stock-trading-dashboard?case=c63a370b-d7c4-489c-b2a8-9cb6c824e65f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/stock-trading-dashboard/c63a370b-d7c4-489c-b2a8-9cb6c824e65f/shot_desktop.fab7e3a5c4.webp" width="100%" alt="Stock Trading Dashboard built by GPT-6.2 Astra in Codex"></a><br>
+<b><a href="../templates/stock-trading-dashboard">Stock Trading Dashboard</a></b> <sup>PRO</sup><br>
+<sub>Industrial equities desk · Codex · <a href="https://vibefather.ai/templates/stock-trading-dashboard?case=c63a370b-d7c4-489c-b2a8-9cb6c824e65f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>

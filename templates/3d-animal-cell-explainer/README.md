@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A high school biology teacher: set BRAND to your school or department, TITLE to your unit name, and trim the quiz to the organelles you cover this term.
-- A science museum kiosk: raise the subtitle to a one-line invitation, keep the Follow a Protein pathway as the guided stop, and leave the labels toggle on.
-- A university cell biology course: use COURSE_TAG for your module code, rewrite the ten organelle captions at degree level, and expand the protein pathway notes.
-- A science publisher or imprint: set BRAND to the imprint, TITLE to the feature headline, and treat the organelle field guide as a serialized explainer chapter.
+- A high school biology teacher: set BRAND to your department, TITLE to your unit name, and rewrite the organelle captions and five quiz questions for your syllabus.
+- A science museum kiosk: keep the cutaway cell, set COURSE_TAG to your exhibit code, and trim the field guide to the organelles your floor signage covers.
+- A university lecturer: use the Follow a Protein pathway as a lecture walkthrough, then point students to the quiz as a pre-lab check.
+- An interactive journalism desk: keep the risograph look, set BRAND to your publication, and rewrite the captions as plain-English explainer copy for a general audience.
 
 ## FAQ
 
-### Is there a free 3D animal cell website template I can build with AI?
-The 3D Animal Cell Explainer is a free VibeFather template: one page, built with Vite, React, TypeScript, Tailwind CSS and Three.js, with the full cutaway cell generated in code and no external model files. The prompt is free for personal, non-commercial use under CC BY-NC 4.0; commercial and client use needs Pro. Two live demos are on the page, built by Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex.
+### How do I change the cell explainer's brand name, headline and course tag?
+The 3D Animal Cell Explainer template keeps its copy in one content file, so you edit four variables: set BRAND to your studio or department name, TITLE to your explainer headline, SUBTITLE to the deck under it, and COURSE_TAG to the small mono catalog label in the header. Rewrite the organelle captions, protein pathway steps and quiz questions in the same file to match your course.
 
-### How do I change the organelle captions, quiz questions and protein journey steps?
-All copy for the 3D Animal Cell Explainer sits in one content file, keyed by section: organelle captions, scale metrics, the five Follow a Protein steps and the quiz questions. Edit the text there and the layout, colors and motion stay as described. If you change BRAND, TITLE, SUBTITLE or COURSE_TAG, rewrite every headline and label to match your values rather than leaving the default classroom wording.
+### Does the 3D cell model need external files or a download before it loads?
+No. The 3D Animal Cell Explainer builds its entire cutaway cell procedurally in Three.js, so there are no external 3D model files or bitmaps to host. The scene renders synchronously on the first frame on warm paper, which keeps the page light and means you can deploy the static build to any host without asset pipelines or model licensing.
 
-### How do the organelle fly-ins and the Follow a Protein pathway work?
-The 3D Animal Cell Explainer lets readers drag to orbit the cutaway cell, then click any of the 10 organelles in the index or scroll into its field note card to fly the camera smoothly to that part. Follow a Protein is a separate guided mode that animates a glowing coral-gold cargo bead along a 3D route from nuclear DNA through rough ER, a transport vesicle, the Golgi stack and a secretory vesicle out through the plasma membrane.
+### Can I edit the organelle captions and the quiz questions for my own biology lesson?
+Yes. All organelle captions, scale metrics, protein journey steps and the five quiz questions live in the template's content file, separate from the 3D scene. You can rewrite the plain-language text for your syllabus, adjust the micrometer and nanometer scale bars, and swap quiz answers without touching the Three.js code that draws the cell.
 
-### What should I change first to use this for my own biology course?
-Set BRAND, TITLE, SUBTITLE and COURSE_TAG first, then rewrite the ten organelle captions and the five protein pathway steps in your own teaching voice. Keep the simplified educational model note unless your version is accurate at true proportions, and review the quiz questions against your syllabus. The risograph colors, ink outlines and camera motion stay as described, so the site still reads as one consistent specimen print.
+### How does the Follow a Protein mode work in the 3D Animal Cell Explainer?
+Follow a Protein is a guided mode that animates a glowing coral-butter cargo bead along a 3D spline through five steps: DNA transcription in the nucleus, ribosome folding on the rough ER, COPII vesicle shuttle, Golgi sugar tagging and sorting, then exocytosis at the plasma membrane. You press Play Pathway or step through 1 to 5 while the camera tracks the cargo.
 
-### Does the 3D cell load on phones and respect reduced motion settings?
-The 3D Animal Cell Explainer stacks to a 360px interactive cell stage at the top on a 390px mobile screen, followed by a horizontal organelle pill strip and single-column field cards. Under prefers-reduced-motion, ambient organelle motion freezes and camera focus snaps without sweeping inertia. The cell is drawn procedurally in Three.js with no external model files or bitmaps, so there is nothing extra to download before it appears.
+### Is the 3D Animal Cell Explainer free, and can I use it in a classroom?
+The 3D Animal Cell Explainer is a free template, and its prompt and DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, which covers classroom teaching. Commercial use, client work or a paid course needs Pro, which also gives you the full prompt and the source code of the demos.
 
 ### How do I build a 3D animal cell explainer with AI?
 Copy the prompt from this page or run npx vibefather add 3d-animal-cell-explainer, replace [BRAND], [TITLE], [SUBTITLE] and [COURSE_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add 3d-animal-cell-explaine
 The Biofield Studio · The Living Cell Cutaway case was built by GPT-6.2 Sol in Codex; the Cellfolio Press · Inside the Animal Cell case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Animal Cell Explainer template use?
-3D Animal Cell Explainer is a single-page site built with React, Three.js and Vite, with 3d model, scroll camera and interactive diagram. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Animal Cell Explainer is a single-page site built with Three.js, React and Vite, with 3d model, scroll camera and interactive diagram. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the 3D Animal Cell Explainer template for a client or a business?
 The 3D Animal Cell Explainer prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -2,7 +2,7 @@
 
 > Parametric Three.js 3D packaging modeling, hinged fold animation, PBR foil customizer, and scaled 2D SVG dieline studio.
 
-<a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-packaging-mockup-studio/78adc0d8-902b-49c0-abac-4103c9c3f815/webp.ddb08433b5.webp" width="100%" alt="3D Packaging Mockup Studio — Parametric Three.js 3D Packaging Box Mockup &amp; Print Dieline Generator Studio built by Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-packaging-mockup-studio/5802625d-53d1-4fb3-b85e-d41434556355/webp.149ceacb91.webp" width="100%" alt="3D Packaging Mockup Studio — Parametric Three.js 3D Packaging Box Mockup &amp; Print Dieline Generator Studio built by GPT-6.2 Sol, Claude Fable 5.2 and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-packaging-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -12,11 +12,11 @@ A commercial-grade Scandinavian industrial-design 3D packaging modeling and prin
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Swiss](../../styles/swiss.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
+| Style | [Luxury](../../styles/luxury.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-packaging-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,9 +24,21 @@ A commercial-grade Scandinavian industrial-design 3D packaging modeling and prin
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?case=5802625d-53d1-4fb3-b85e-d41434556355&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-packaging-mockup-studio/5802625d-53d1-4fb3-b85e-d41434556355/shot_desktop.8cf66a9251.webp" width="100%" alt="3D Packaging Mockup Studio — Diecraft — Specialty Coffee &amp; Hardware, built by GPT-6.2 Sol in Codex"></a><br>
+<b>Diecraft — Specialty Coffee &amp; Hardware</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol in Codex · <a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?case=5802625d-53d1-4fb3-b85e-d41434556355&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?case=78adc0d8-902b-49c0-abac-4103c9c3f815&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-packaging-mockup-studio/78adc0d8-902b-49c0-abac-4103c9c3f815/shot_desktop.d5fe1b1acc.webp" width="100%" alt="3D Packaging Mockup Studio — Foldform — Botanical Serum Packaging, built by Claude Fable 5.2 in Claude Code"></a><br>
 <b>Foldform — Botanical Serum Packaging</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 in Claude Code · <a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?case=78adc0d8-902b-49c0-abac-4103c9c3f815&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?case=bf446d92-7429-4685-bc9b-6acdf7231b7e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-packaging-mockup-studio/bf446d92-7429-4685-bc9b-6acdf7231b7e/shot_desktop.30c0aeada2.webp" width="100%" alt="3D Packaging Mockup Studio — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?case=bf446d92-7429-4685-bc9b-6acdf7231b7e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -51,36 +63,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A skincare brand: set [SAMPLE_BRAND] to your line, choose the Frosted Dropper Bottle, upload your logo and export PNG mockups for product pages.
-- A print shop: keep the Corrugated Mailer and Tuck-End Carton, enter your own unit tiers in the quote sheet, and send clients the downloaded SVG dieline.
-- A coffee roaster: switch to Natural Kraft board, use the Rigid Magnetic Gift Box for holiday sets, and paint the roast name and weight onto the label.
-- A packaging agency: rename [BRAND] to your studio, set [STUDIO_EMAIL] to your engineering desk, and save one spec per client SKU in the drawer.
+- A skincare brand launching a serum: set BRAND and SAMPLE_BRAND to your label, pick the Frosted Dropper Bottle and Carton, and load your logo into the artwork painter.
+- A specialty coffee roaster: choose the Corrugated E-Commerce Mailer, set SAMPLE_PRODUCT to your roast name, and use the Natural Kraft substrate with Blind Deboss for a quiet look.
+- A print shop quoting packaging runs: keep the four structures, set SAMPLE_VOLUME to your client's spec, and save each SKU with its tiered unit quote to the Production Spec Sheet.
+- A packaging agency pitching a gift set: open the Rigid Magnetic Gift Box, scrub the flip lid, and export a PNG hero mockup plus the SVG dieline for the client deck.
 
 ## FAQ
 
-### Can Claude Code build a 3D packaging mockup tool that exports a print dieline?
-Yes. The 3D Packaging Mockup Studio template was built in Claude Code by Claude Fable 5.2, and its 2D Dieline view generates a parametric SVG blueprint with solid cyan cut lines, dashed vermilion crease lines, a 3mm bleed frame, glue-flap hatching and mm dimension callouts. The Export Print Dieline SVG button downloads the same scaled vector file you see in the preview.
+### What can I actually do in the 3D Packaging Mockup Studio template?
+The 3D Packaging Mockup Studio template opens into a WebGL workstation where you pick one of four parametric structures (Tuck-End Retail Carton, Rigid Magnetic Gift Box, Corrugated E-Commerce Mailer, or Frosted Dropper Bottle with carton), set width, depth and height in millimeters, and scrub the hinged fold from flat to folded. You can paint brand artwork onto 3D faces, switch paperboard substrates and metallic foils, and export a PNG mockup or SVG dieline.
 
-### How do I put my own logo and brand name onto the 3D box in this template?
-Use the Live Brand Artwork Painter in the right-hand Parametric Inspector Rail. Set the Brand Title, Product Subtitle and Net Volume, pick one of the four Swiss/editorial label layouts and an accent color, then upload a logo file to repaint the 1024x1024 3D face textures live. The defaults are SOLSTICE LAB, Botanical Barrier Serum and 50 ML · 1.7 FL OZ, all editable.
+### How do I put my own logo and product name on the 3D package?
+Use the Live Brand Artwork Painter in the right-hand inspector rail. Set BRAND to your studio name, SAMPLE_BRAND to the package brand, SAMPLE_PRODUCT to the product line and SAMPLE_VOLUME to the net volume, then choose one of four Swiss label layouts and an accent color. A local logo upload repaints the 1024x1024 face textures live, so the 3D box and the 2D dieline stay in sync.
 
-### What packaging structures and paper materials does the 3D Packaging Mockup Studio include?
-The 3D Packaging Mockup Studio template includes four parametric structures: a Tuck-End Retail Carton with 0%–100% hinged folding, a Rigid Magnetic Gift Box with a flip lid, a Corrugated E-Commerce Mailer, and a Frosted Glass Dropper Bottle with a companion carton. Substrates are Soft-Touch Charcoal, Cotton Rag Ivory, Natural Kraft, Mineral Sage and Cobalt Board, with Brushed Brass, Rose Copper, Silver Chrome or Blind Deboss foil masks.
+### Can the studio give me a print-ready dieline file for my print shop?
+Yes. Switching to 2D Dieline or Split View shows a parametric SVG blueprint with solid cyan cut lines, dashed vermilion crease lines, a 3mm bleed frame, glue-flap hatching and millimeter dimension callouts. The Export Print Dieline SVG button downloads that same vector file, and the Production Spec Sheet stores each saved SKU with its tiered unit quote in localStorage.
 
-### Can I use the 3D Packaging Mockup Studio template for client packaging work?
-Commercial and client use of the 3D Packaging Mockup Studio template needs Pro, which also gives you the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly and the prompt to Pro members.
+### Who is the 3D Packaging Mockup Studio template for?
+The 3D Packaging Mockup Studio template suits packaging designers, D2C skincare, coffee and hardware founders, creative agencies and print shops that need to show a box or bottle before tooling. It also fits SaaS founders building an interactive 3D product tool, because the four structures, PBR substrates, foil masks and tiered quote estimator are already wired together in one page.
 
-### How do I add a print run quote sheet to a packaging mockup site built with AI?
-The 3D Packaging Mockup Studio template already includes a Production Spec & Tiered Unit Quote Sheet with 250, 1,000, 5,000 and 10,000 unit tiers. Save Spec stores the current structure, dimensions, substrate and foil to a drawer kept in localStorage, so the saved SKU count survives a page reload. Change the tier numbers and currency in the content file to match your print shop.
+### Do I need Pro to use this template for client packaging work?
+Yes. The 3D Packaging Mockup Studio template is a Pro template, so commercial and client use needs Pro, which also includes the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The brief, stack and variables for this template are public either way.
 
 ### How do I build a 3D packaging mockup studio with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-packaging-mockup-studio, replace [BRAND], [SAMPLE_BRAND], [SAMPLE_PRODUCT] and [SAMPLE_VOLUME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-packaging-mockup-studio, replace [BRAND], [SAMPLE_BRAND], [SAMPLE_PRODUCT] and [SAMPLE_VOLUME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Packaging Mockup Studio demo?
-The Foldform — Botanical Serum Packaging case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
+The Diecraft — Specialty Coffee & Hardware case was built by GPT-6.2 Sol in Codex; the Foldform — Botanical Serum Packaging case was built by Claude Fable 5.2 in Claude Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Packaging Mockup Studio template use?
-3D Packaging Mockup Studio is a single-page site built with React, Tailwind CSS and Three.js, with drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Packaging Mockup Studio is a single-page site built with Tailwind CSS, Three.js and React, with drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Packaging Mockup Studio template free to use?
 3D Packaging Mockup Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

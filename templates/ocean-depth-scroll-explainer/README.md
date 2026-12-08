@@ -2,7 +2,7 @@
 
 > A scroll-driven dive from the sunlit surface to the abyss, with a live depth gauge and glowing creatures.
 
-<a href="https://vibefather.ai/templates/ocean-depth-scroll-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ocean-depth-scroll-explainer/d9722129-d76c-4c97-8194-fe9508ceece6/webp.af9205b79a.webp" width="100%" alt="Ocean Depth Scroll Explainer — Scroll-Driven Ocean Depth Explainer Page built by Claude Opus 5.5 and Claude Sonnet 5.5"></a>
+<a href="https://vibefather.ai/templates/ocean-depth-scroll-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ocean-depth-scroll-explainer/409f59e6-eb50-42d0-9d90-532c0907eef0/webp.e792103344.webp" width="100%" alt="Ocean Depth Scroll Explainer — Scroll-Driven Ocean Depth Explainer Page built by Gemini 4 Neon, Claude Opus 5.5 and Claude Sonnet 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/ocean-depth-scroll-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -13,10 +13,10 @@ Fathom is a long-scroll explainer in which every pixel of scrolling takes the re
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
 | Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
-| Effects | Scroll Animation, Generative / Canvas, Cursor Effects |
+| Effects | Generative / Canvas, Cursor Effects, Scroll Animation |
 | Stack | Vite 5 + vanilla TypeScript + Plain CSS, custom properties + gsap + lenis |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/ocean-depth-scroll-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,10 +24,17 @@ Fathom is a long-scroll explainer in which every pixel of scrolling takes the re
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/ocean-depth-scroll-explainer?case=409f59e6-eb50-42d0-9d90-532c0907eef0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/ocean-depth-scroll-explainer/409f59e6-eb50-42d0-9d90-532c0907eef0/shot_desktop.5bfe3790f4.webp" width="100%" alt="Ocean Depth Scroll Explainer — Ocean science centre, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Ocean science centre</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/ocean-depth-scroll-explainer?case=409f59e6-eb50-42d0-9d90-532c0907eef0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ocean-depth-scroll-explainer?case=d9722129-d76c-4c97-8194-fe9508ceece6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/ocean-depth-scroll-explainer/d9722129-d76c-4c97-8194-fe9508ceece6/shot_desktop.893040a1f1.webp" width="100%" alt="Ocean Depth Scroll Explainer — Ocean science centre, built by Claude Opus 5.5 in Cursor"></a><br>
 <b>Ocean science centre</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 in Cursor · <a href="https://vibefather.ai/templates/ocean-depth-scroll-explainer?case=d9722129-d76c-4c97-8194-fe9508ceece6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ocean-depth-scroll-explainer?case=f3fd4504-41a5-4d04-a723-ce41dc19f44e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/ocean-depth-scroll-explainer/f3fd4504-41a5-4d04-a723-ce41dc19f44e/shot_desktop.b1e196139d.webp" width="100%" alt="Ocean Depth Scroll Explainer — Trench expedition film, built by Claude Sonnet 5.5 in Cursor"></a><br>
 <b>Trench expedition film</b><br>
@@ -82,10 +89,10 @@ The Ocean Depth Scroll Explainer template is a Pro template, so commercial and c
 Copy the full prompt (Pro) from this page or run npx vibefather add ocean-depth-scroll-explainer, replace [BRAND], [TITLE], [SUBJECT] and [ZONES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Ocean Depth Scroll Explainer demo?
-The Ocean science centre case was built by Claude Opus 5.5 in Cursor; the Trench expedition film case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Ocean science centre case was built by Gemini 4 Neon in Antigravity; the Ocean science centre case was built by Claude Opus 5.5 in Cursor; the Trench expedition film case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Ocean Depth Scroll Explainer template use?
-Ocean Depth Scroll Explainer is a single-page site built with GSAP and Plain HTML, with scroll animation, generative / canvas and cursor effects. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Ocean Depth Scroll Explainer is a single-page site built with GSAP and Plain HTML, with generative / canvas, cursor effects and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Ocean Depth Scroll Explainer template free to use?
 Ocean Depth Scroll Explainer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

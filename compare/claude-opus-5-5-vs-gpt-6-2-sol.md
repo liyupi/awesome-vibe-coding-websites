@@ -1,10 +1,17 @@
 # Claude Opus 5.5 vs GPT-6.2 Sol: same prompt, two websites
 
-> 3 templates built by both Claude Opus 5.5 (Anthropic) and GPT-6.2 Sol (OpenAI) from the identical published prompt. Left: Claude Opus 5.5. Right: GPT-6.2 Sol.
+> 4 templates built by both Claude Opus 5.5 (Anthropic) and GPT-6.2 Sol (OpenAI) from the identical published prompt. Left: Claude Opus 5.5. Right: GPT-6.2 Sol.
 
 [Compare them live on VibeFather →](https://vibefather.ai/compare/claude-opus-5-5-vs-gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare)
 
 <table>
+<tr>
+<td colspan="2"><b><a href="../templates/geothermal-lithium-brine-deck">Geothermal Lithium Brine Deck</a></b> — <sub>Interactive 16:9 direct lithium extraction pitch deck with closed-loop brine schematic, DLE capex calculator, and speaker notes.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/geothermal-lithium-brine-deck/95141e98-ec12-49f6-990e-a7eaf8351e18/shot_desktop.c326af3f67.webp" width="100%" alt="Geothermal Lithium Brine Deck built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Claude Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/geothermal-lithium-brine-deck/0d786bbd-0712-4fa8-a6aa-fde601e651a3/shot_desktop.4014b8002b.webp" width="100%" alt="Geothermal Lithium Brine Deck built by GPT-6.2 Sol"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · Codex</sub></td>
+</tr>
 <tr>
 <td colspan="2"><b><a href="../templates/cinematic-scroll-product-story">Cinematic Scroll Product Story</a></b> — <sub>A film-style scroll story for a hardware launch: pinned scenes, typed captions, counting specs and preorder.</sub></td>
 </tr>

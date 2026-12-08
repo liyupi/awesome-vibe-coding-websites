@@ -81,27 +81,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A science teacher: set TOPIC to the water cycle, list its six stages in KEY_PARTS, name the narrator after your class mascot and print the recap as a handout.
-- A product team: explain how your signup flow works, swap the labels for real steps and point the hand-drawn button at your onboarding page.
-- A recipe publisher: use six cooking stages as KEY_PARTS, pick fitting doodles and rewrite the speech bubbles in a warm, plain-spoken voice.
-- An internal training lead: explain a compliance process to new staff, set AUDIENCE to new hires and keep the cheat sheet as the takeaway summary.
+- A science teacher: set TOPIC to the water cycle, list six KEY_PARTS, and rename NARRATOR_NAME to match a classroom mascot.
+- A developer-relations team: explain how a web request travels, using the six scenes as request, DNS, server, response, render and cache.
+- An edtech product: use the six scenes for onboarding steps, set AUDIENCE to new users and point the hand-drawn button at your signup.
+- A recipe publisher: set TOPIC to a cooking method, map KEY_PARTS to six preparation stages and keep the recap as a printable cheat sheet.
 
 ## FAQ
 
-### How do I change the photosynthesis topic to something else, like how a web page loads?
-Set TOPIC, KEY_PARTS and AUDIENCE in the content file, then rewrite every headline, note, speech bubble, label and recap line to match. KEY_PARTS must be exactly six comma-separated items, one per scene, and each scene needs a glyph picked from the built-in library of twelve doodles. The two demo topics on the page show the same structure explaining a plant and a web request.
+### Can I use the Hand-Drawn Scroll Explainer template for a topic other than photosynthesis?
+Yes. The Hand-Drawn Scroll Explainer template is built so that TOPIC, KEY_PARTS, AUDIENCE, BRAND and NARRATOR_NAME are variables, and the default photosynthesis content is only the starting point. Set TOPIC to your process and list exactly six KEY_PARTS in scene order, then rewrite the headlines, notes, bubbles, labels and recap copy in the single content file to match. The look and motion stay the same.
 
-### Can I use the Hand-Drawn Scroll Explainer for a client project or a paid course?
-Commercial and client use of the Hand-Drawn Scroll Explainer needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this is a Pro template: the brief, stack and variables are public, the full prompt is for Pro members, and the demo source code comes with Pro.
+### How do I change the doodles in each scene of the Hand-Drawn Scroll Explainer?
+Each scene in the Hand-Drawn Scroll Explainer template takes a glyph picked from a built-in library of twelve doodles, plus an optional glyphText array for short text drawn inside the doodle. To swap a scene's drawing, change its glyph key in the scenes array, then adjust the two labels and the speech bubble so they still describe what the new doodle shows. There are no bitmaps to replace.
 
-### What can I change in the Hand-Drawn Scroll Explainer without touching the drawings?
-Everything is drawn in code, so there are no bitmaps to replace. You change the five variables (BRAND, TOPIC, AUDIENCE, KEY_PARTS, NARRATOR_NAME), rewrite the copy in the one content file, and choose a glyph for each of the six scenes from the twelve-doodle library. Each scene also has its own highlighter colour and a narrator pose such as pointing, thinking or cheering.
+### What do I need to change first when adapting the Hand-Drawn Scroll Explainer for my own brand?
+Start with the variables in the content file: BRAND, TOPIC, AUDIENCE, KEY_PARTS and NARRATOR_NAME. The Hand-Drawn Scroll Explainer template writes all copy for the default values, so once those differ you need to rewrite every headline, note, bubble, label and recap line to fit, keeping the same lengths and structure. Then pick a glyph and highlighter colour per scene.
 
-### Can I use the Hand-Drawn Scroll Explainer in Claude Code or Cursor?
-Yes. The Hand-Drawn Scroll Explainer prompt is plain text, so you can paste it into Claude Code, Cursor, Codex, Windsurf, Gemini CLI or GitHub Copilot. The published demos were built in Claude Code with Claude Opus 5.5, in MiniMax Code with MiniMax M4, in Kimi Code with Kimi K3.1 Pro and in ZCode with GLM-5.4, and the model comparison pages show the results.
+### How does the scroll animation work in the Hand-Drawn Scroll Explainer?
+The Hand-Drawn Scroll Explainer template draws each of its six scenes stroke by stroke as the visitor scrolls, using GSAP ScrollTrigger to scrub the stroke offset of every SVG path. Within a scene it draws the main doodle, a highlighter scribble fill, labels with curved arrows and a speech bubble that writes itself letter by letter. A recap then brings all six doodles into one diagram.
 
-### How does the scroll animation work if a visitor prefers reduced motion?
-With reduced motion turned on, the Hand-Drawn Scroll Explainer shows every scene fully drawn and static, with no stroke drawing, no boiling lines and no letter-by-letter speech bubbles. On desktop the dotted progress trail with circled scene numbers runs down the right edge; on mobile it runs along the bottom. A print stylesheet also prints only the recap diagram and cheat sheet on white.
+### What happens on the Hand-Drawn Scroll Explainer when someone prefers reduced motion?
+With reduced motion turned on, the Hand-Drawn Scroll Explainer template shows the whole page fully drawn and static, so nothing depends on scrolling to become readable. The stick-figure narrator keeps its poses and the recap diagram and cheat sheet appear complete. A print stylesheet also hides the top bar, progress trail, intro and the six scenes, printing only the recap and cheat sheet.
 
 ### How do I build a Hand-Drawn scroll explainer with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hand-drawn-scroll-explainer, replace [BRAND], [TOPIC], [AUDIENCE] and [KEY_PARTS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -1,0 +1,76 @@
+# Tactile Lo-Fi Tape Loop Audio Deck <sup>PRO</sup>
+
+> Warm vintage 4-track lo-fi cassette loop machine with spinning SVG reels, Web Audio 4-stem synth, tape speed & flutter knobs, and VU meter.
+
+<a href="https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-lo-fi-tape-loop-audio-deck/c5c61500-6b10-4216-b665-c37fc57214ac/webp.f32f63955b.webp" width="100%" alt="Tactile Lo-Fi Tape Loop Audio Deck — Web Audio 4-Track Lo-Fi Cassette Tape Desk built by MiniMax M4 and Gemini 4 Neon"></a>
+
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+
+A sculptural vintage 4-track cassette and reel-to-reel lo-fi tape loop studio crafted in brushed champagne aluminum, matte walnut side panels, and smoked acrylic glass. Powered 100% by client-side Web Audio API procedural synthesis (zero external audio files), it layers 4 mixable tape stems (Warm Electric Keys, Analog Sub Bass, Dusty Vinyl & Rain, Soft Rim Percussion) through real Tape Speed/Pitch, Wow-Flutter modulation, and Warm Low-Pass Saturation knobs, complete with animated spinning SVG tape spools, swinging analog VU needles, 4 slotted channel faders with Mute/Solo switches, 4 mood tape cartridges, and an unmistakable top-bar Mute switch.
+
+| | |
+|---|---|
+| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Style | [Retro](../../styles/retro.md), [Warm](../../styles/warm.md), [Tactile](../../styles/tactile.md) |
+| Effects | Tactile Sound, Audio, Animated Svg, Local Storage |
+| Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
+| Pages | 1 |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+
+## Live demos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?case=c5c61500-6b10-4216-b665-c37fc57214ac&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/tactile-lo-fi-tape-loop-audio-deck/c5c61500-6b10-4216-b665-c37fc57214ac/shot_desktop.f0f63dba7a.webp" width="100%" alt="Tactile Lo-Fi Tape Loop Audio Deck — VelvetReel — Midnight Study Cassette Lab, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>VelvetReel — Midnight Study Cassette Lab</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?case=c5c61500-6b10-4216-b665-c37fc57214ac&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?case=0875386d-5732-4b97-9ff5-ec544798b0e8&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/tactile-lo-fi-tape-loop-audio-deck/0875386d-5732-4b97-9ff5-ec544798b0e8/shot_desktop.c0955cb61c.webp" width="100%" alt="Tactile Lo-Fi Tape Loop Audio Deck — PortaLoop-4 — 4-Track Analog Tape Desk, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>PortaLoop-4 — 4-Track Analog Tape Desk</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?case=0875386d-5732-4b97-9ff5-ec544798b0e8&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+</table>
+
+## Variables
+
+Replace these in the prompt with your own values; everything else stays as written.
+
+| Variable | What it is | In the demo |
+|---|---|---|
+| `[BRAND]` | Tape machine brand name | PortaLoop-4 |
+| `[CHASSIS_SPEC]` | Silk-screened faceplate serial | MODEL PL-44 · 4-TRACK TAPE SYNTH |
+| `[DEFAULT_TAPE]` | Default loaded tape cartridge | Midnight Rain · 74 BPM |
+| `[TAPE_STOCK]` | Cassette formulation label | TYPE II CHROME · C-90 |
+| `[STUDIO_NOTE]` | Subtitle under brand | 4-Stem Procedural Lo-Fi Cassette Instrument |
+
+## How to use it
+
+1. Get the full prompt on the [template page](https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-howto) (VibeFather Pro), or read the public part in [prompt.md](prompt.md).
+2. Replace the `[VARIABLES]` with your own brand, copy and details.
+3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
+
+## FAQ
+
+### How do I build a tactile Lo-Fi tape loop audio deck with AI?
+Copy the full prompt (Pro) from this page or run npx vibefather add tactile-lo-fi-tape-loop-audio-deck, replace [BRAND], [CHASSIS_SPEC], [DEFAULT_TAPE] and [TAPE_STOCK] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
+
+### Which AI model built the Tactile Lo-Fi Tape Loop Audio Deck demo?
+The VelvetReel — Midnight Study Cassette Lab case was built by MiniMax M4 in MiniMax Code; the PortaLoop-4 — 4-Track Analog Tape Desk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
+
+### What tech stack and pages does the Tactile Lo-Fi Tape Loop Audio Deck template use?
+Tactile Lo-Fi Tape Loop Audio Deck is a single-page site built with Tailwind CSS, React and Vite, with tactile sound, audio, animated svg and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+
+### Is the Tactile Lo-Fi Tape Loop Audio Deck template free to use?
+Tactile Lo-Fi Tape Loop Audio Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+
+### Does the Tactile Lo-Fi Tape Loop Audio Deck template work on mobile?
+Yes. Every Tactile Lo-Fi Tape Loop Audio Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
+
+---
+
+[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Tactile Lo-Fi Tape Loop Audio Deck on VibeFather](https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

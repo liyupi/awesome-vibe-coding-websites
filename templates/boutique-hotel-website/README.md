@@ -19,7 +19,7 @@ To adapt it, change the hotel name, the place, the property description and the 
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
 | Site type | [Hotel](../../types/hotel.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Scroll Animation, Parallax, Micro-interactions |
+| Effects | Parallax, Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react + tailwindcss, |
 | Pages | 3 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6 Astra](../../models/gpt-6-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
@@ -85,27 +85,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A coastal guesthouse: set BRAND to your house name, PLACE to your village, and rewrite room names, rates and the local guide entries for your stretch of coast.
-- An island sauna retreat: use STAY to describe the cabins and sauna, keep the booking widget, and swap the dining menu for your breakfast and smoke-house dishes.
-- A family-run inn: change the room catalogue to your four or five rooms, adjust capacities in the guest stepper, and rewrite the FAQ with your check-in times and parking details.
-- A walkers' base: keep the guide page's SVG map, replace the places with your trailheads and pubs, and set seasonal offers to your quiet-season walking packages.
+- A coastal guesthouse: set BRAND and PLACE to your village, keep three room types, and rewrite the guide entries for your nearest walks and beaches.
+- An island sauna retreat: change STAY to your cabin count, swap the dining menu for sauna sessions, and adjust the room picker capacities.
+- A family-run inn: lower the nightly rates in CURRENCY, trim the offers section, and link the booking confirm step to your reservation system.
+- A walking-tour base: keep the guide page, replace room photography with trail shots, and rewrite the FAQ around luggage, dogs and early breakfasts.
 
 ## FAQ
 
-### How does the booking widget on the Boutique Hotel Website template work?
-The Boutique Hotel Website template includes a client-side booking widget: a two-month date-range calendar showing unavailable nights, a guest stepper that respects each room's capacity, a room picker, and a nightly price breakdown with weekend supplement and local tax. The confirm step produces a reference code. Everything runs in the browser, so you can later connect the confirm step to the reservation system the hotel already uses.
+### How does the booking widget in the Boutique Hotel Website template work?
+The Boutique Hotel Website template includes a client-side booking widget: a two-month date-range calendar that marks unavailable nights, a guest stepper that respects each room's capacity, a room picker, and a nightly price breakdown with weekend supplement and local tax. The confirm step returns a reference code. Everything runs in the browser, so you can later connect the confirm step to the reservation system the property already uses.
 
-### What do I need to change first to adapt the Boutique Hotel Website template to my property?
-Start with the four variables: BRAND for the hotel name, PLACE for the location, STAY for the property description and room count, and CURRENCY for the rate symbol. All copy, room names, rates, menu dishes, guide entries and FAQ answers sit in one content file, so you can rewrite them in a single pass while the layout stays the same. Room counts in the catalogue must add up to the number in STAY.
+### How do I change the hotel name, location and currency in this template?
+Change four variables in the Boutique Hotel Website template: BRAND for the hotel name, PLACE for the location, STAY for the property description and room count, and CURRENCY for the symbol used on every rate and total. All copy, room data, menu items, offers, reviews, FAQ answers and guide places sit in one content file, so you can rewrite them in one pass while the layout stays the same.
+
+### Can I use the Boutique Hotel Website template for a client's guesthouse or small hotel?
+Commercial and client use of the Boutique Hotel Website template needs Pro. Pro members get the full prompt and the source code of the demos, which is what you need to rebrand the site for a guesthouse, inn or small hotel and hand it over. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+
+### What pages and sections come with the Boutique Hotel Website template?
+The Boutique Hotel Website template has three pages: a home page, a rooms page and a local guide. The home page covers the property, dining room and bar with opening hours, seasonal offers, guest reviews, an FAQ and a contact block with a hand-drawn SVG map. The rooms page holds the catalogue and booking widget, and the guide page has an interactive SVG map of the area.
 
 ### Is there a luxury hotel website template I can build with AI?
-The Boutique Hotel Website template on VibeFather gives you a three-page site for a small independent hotel, with a home page, a rooms page and a local guide. It uses warm off-white paper, sea-slate ink and a rust accent, with Cormorant Garamond headings and full-bleed coastal photography. The tone avoids the word luxury, aiming instead for calm, specific and credible.
-
-### Can I use the Boutique Hotel Website template for a client's hotel site?
-Commercial and client use of the Boutique Hotel Website template needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro.
-
-### What sections and pages come with the Boutique Hotel Website template?
-The Boutique Hotel Website template has three pages: a home page, a rooms page and a local guide. The home page covers the property, dining room and bar with opening hours and menu highlights, seasonal offers, guest reviews, an FAQ and a contact block with a hand-drawn SVG map. The guide page includes an interactive SVG map of the surrounding area.
+The Boutique Hotel Website template on VibeFather is a three-page site for a small independent hotel, built from one published prompt. It uses warm off-white paper, deep sea-slate ink and a rust accent, with a Cormorant Garamond display face and coastal photographs. The copy avoids words like luxury and instead gives concrete facts: room sizes, capacities, rates, opening hours and distances.
 
 ### How do I build a boutique hotel website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add boutique-hotel-website, replace [BRAND], [PLACE], [STAY] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -114,7 +114,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add boutique-hot
 The Coastal boutique hotel case was built by MiniMax M4 in MiniMax Code; the Island sauna retreat case was built by GLM-5.4 in ZCode; the Coastal boutique hotel case was built by Gemini 4 Carbon in Cursor; the Coastal boutique hotel case was built by Claude Opus 5.5 in Cursor; the Coastal boutique hotel case was built by GPT-6 Astra in Codex; the Island sauna retreat case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Boutique Hotel Website template use?
-Boutique Hotel Website is a 3-page site built with React, Tailwind CSS and Motion, with scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Boutique Hotel Website is a 3-page site built with Tailwind CSS, React and Motion, with parallax, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Boutique Hotel Website template free to use?
 Boutique Hotel Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -2,7 +2,7 @@
 
 > Home search portal with a code-drawn price map, URL-synced filters, listing pages with a mortgage estimate.
 
-<a href="https://vibefather.ai/templates/property-search-map-portal?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/property-search-map-portal/c64daf5c-c0ed-495c-be2d-6d2d8da85d4f/webp.dfc146b975.webp" width="100%" alt="Property Search Map Portal — Home Search Portal with a Map and Price Pins built by GLM-5.4 and Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/property-search-map-portal?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/property-search-map-portal/c64daf5c-c0ed-495c-be2d-6d2d8da85d4f/webp.dfc146b975.webp" width="100%" alt="Property Search Map Portal — Home Search Portal with a Map and Price Pins built by GLM-5.4, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/property-search-map-portal?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ A home search portal built around the two things people actually do: scan a list
 | Effects | Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 3 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/property-search-map-portal?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -28,6 +28,13 @@ A home search portal built around the two things people actually do: scan a list
 <b>Rivermont home search</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/property-search-map-portal?case=c64daf5c-c0ed-495c-be2d-6d2d8da85d4f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/property-search-map-portal?case=73e9b365-cdc8-4025-a187-8708e5a77df7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/property-search-map-portal/73e9b365-cdc8-4025-a187-8708e5a77df7/shot_desktop.d6b3774727.webp" width="100%" alt="Property Search Map Portal — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/property-search-map-portal?case=73e9b365-cdc8-4025-a187-8708e5a77df7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/property-search-map-portal?case=bd22f23f-9ded-4ac4-aaec-b9bb6fecbe5d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/property-search-map-portal/bd22f23f-9ded-4ac4-aaec-b9bb6fecbe5d/shot_desktop.c303665ec8.webp" width="100%" alt="Property Search Map Portal — Bayport home search portal, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Bayport home search portal</b><br>
@@ -54,36 +61,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent brokerage: set [BRAND] to your firm, [CITY] to your market and [AGENT_NAME] to your lead agent, then load your own listings and keep the tour request form as the lead capture.
-- A property startup building a listings product: keep the URL-synced filters and saved searches, and replace the fictional seed listings with your inventory and neighbourhood labels.
-- A relocation consultant: point [CITY] at your destination, use the school and commute cards to answer the questions clients ask first, and rename the saved homes section for client shortlists.
-- A rental agency: reuse the split list and map, swap price history for rent history, and relabel the mortgage sliders as a monthly budget estimate for prospective tenants.
+- An independent brokerage: set BRAND and CITY to your market, swap the forty seed listings for your own inventory and point the tour form at AGENT_NAME.
+- A rental search startup: keep the split list and map, relabel price pins as monthly rent and replace the mortgage estimate with a deposit and utilities breakdown.
+- A new-build developer: use the six neighbourhoods for your phases, replace price history with release dates and turn school cards into amenity and transport cards.
+- A buyer's agent: keep saved searches and the tour form, set AGENT_NAME to the agent who runs viewings and rewrite the copy for a single-client home search.
 
 ## FAQ
 
-### How do the map and the listing cards work together in the Property Search Map Portal?
-The Property Search Map Portal splits the first screen between scrolling listing cards and a map drawn entirely in code, with coral price pins that cluster when zoomed out. Clicking a pin opens a preview card above it, and hovering a listing card lifts its matching pin. Pan and zoom controls keep the map inside its bounds, so scanning the list and reading the map stay one motion.
+### How does the map on the Property Search Map Portal template work without a map service?
+The Property Search Map Portal draws its map as one inline SVG: sand blocks, white streets, a water band, three park shapes and neighbourhood labels, with coral price pins placed by each listing's coordinates. Pan and zoom move a single group and are clamped so the map cannot be dragged away. Clicking a pin opens a preview card, and hovering a listing card lifts its pin.
 
-### Can I share or bookmark a property search with its filters applied?
-Yes. Filters for price, beds, type, neighbourhood and more are written into the URL in the Property Search Map Portal, so any search can be bookmarked, shared or saved by name and applied again later. Saved homes and saved searches persist in the browser under a key built from your portal name, so a returning visitor finds their shortlist waiting.
+### Can visitors share or bookmark a search on a property portal built with this template?
+Yes. The Property Search Map Portal writes filters for price, beds, type, neighbourhood and sort into the URL, so any search can be bookmarked, shared or saved by name and applied again later. Saved homes and saved searches persist in the browser. The template has no backend, so a shared link carries the filters, not a stored account.
 
-### What does a listing page include besides the photos?
-Each listing page in the Property Search Map Portal has a photo gallery, the property facts, a price history chart, school and commute cards, and a mortgage estimate with sliders for down payment and rate. The page ends with a tour request form offering time slots, and the agent named in your content file is the one the request goes to.
+### What should I change first to make the Property Search Map Portal template my own brokerage site?
+Set BRAND, CITY and AGENT_NAME in the content file, then replace the forty fictional listings and the photographs from the single bright shoot with your own. Copy, filter options, tour slots and form labels all live in typed content and data files, so you can rewrite headlines and labels without touching components. Layout, palette and motion stay as described.
 
-### Do I need a map service or API key to run the price map?
-No. The Property Search Map Portal draws its map as inline SVG: sand blocks, white streets, a water band, three park shapes and neighbourhood labels, with pins positioned by each listing's coordinates. There is no map service, no external API and no backend, so the built site is static files you can host anywhere.
+### Does the Property Search Map Portal template include a mortgage estimate and tour request form?
+The Property Search Map Portal listing page includes a mortgage estimate with sliders for down payment and rate, computed by a pure function in the template. Each listing also has a photo gallery, the facts, a price history chart, school and commute cards, and a save action. A tour request form with time slots, run by the named agent, ends the page.
 
-### How do I put my own listings and city into the Property Search Map Portal?
-Change the portal name, city and agent in the content file, then replace the forty fictional listings and their photographs in the seed data with your own. Keep one shoot of interiors and exteriors with no house numbers or signs so the grid stays even. Layout, palette and motion stay as described, and every headline, label and filter option lives in the content file rather than the components.
+### Can I use the Property Search Map Portal template for a client's real estate website?
+Commercial and client use of the Property Search Map Portal needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a property search map portal with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add property-search-map-portal, replace [BRAND], [CITY] and [AGENT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Property Search Map Portal demo?
-The Rivermont home search case was built by GLM-5.4 in ZCode; the Bayport home search portal case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Rivermont home search case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Bayport home search portal case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Property Search Map Portal template use?
-Property Search Map Portal is a 3-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Property Search Map Portal is a 3-page site built with Tailwind CSS, React and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Property Search Map Portal template free to use?
 Property Search Map Portal is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

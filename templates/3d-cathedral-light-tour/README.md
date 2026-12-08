@@ -2,7 +2,7 @@
 
 > Walk through a procedural Gothic nave and reshape its colored daylight, one architectural stop at a time.
 
-<a href="https://vibefather.ai/templates/3d-cathedral-light-tour?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-cathedral-light-tour/d1b59aae-d0ff-48cc-b4d6-e62e57d5e7e5/webp.c4dc6a75fc.webp" width="100%" alt="3D Cathedral Light Tour — Interactive 3D Gothic Cathedral Light Tour built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/3d-cathedral-light-tour?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-cathedral-light-tour/a8823f9c-6399-48c1-89ab-f800529f6b71/webp.1a548464ee.webp" width="100%" alt="3D Cathedral Light Tour — Interactive 3D Gothic Cathedral Light Tour built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-cathedral-light-tour?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,7 +22,7 @@ Every column, arch, vault rib, glass panel, and light shape is generated in code
 | Effects | Scroll Animation, 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + TypeScript + Vanilla CSS + three + lucide |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
 | Access | Free for personal and non-commercial use (CC BY-NC 4.0) |
 
 ## Live demos
@@ -30,10 +30,17 @@ Every column, arch, vault rib, glass panel, and light shape is generated in code
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-cathedral-light-tour?case=a8823f9c-6399-48c1-89ab-f800529f6b71&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-cathedral-light-tour/a8823f9c-6399-48c1-89ab-f800529f6b71/shot_desktop.66d386f076.webp" width="100%" alt="3D Cathedral Light Tour — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/3d-cathedral-light-tour?case=a8823f9c-6399-48c1-89ab-f800529f6b71&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-cathedral-light-tour?case=d1b59aae-d0ff-48cc-b4d6-e62e57d5e7e5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-cathedral-light-tour/d1b59aae-d0ff-48cc-b4d6-e62e57d5e7e5/shot_desktop.222ec0b0b4.webp" width="100%" alt="3D Cathedral Light Tour — Gothic cathedral light, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Gothic cathedral light</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/3d-cathedral-light-tour?case=d1b59aae-d0ff-48cc-b4d6-e62e57d5e7e5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-cathedral-light-tour?case=841731bf-c0a3-4abc-8ff8-c9731a48ffe1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-cathedral-light-tour/841731bf-c0a3-4abc-8ff8-c9731a48ffe1/shot_desktop.007ede3f1e.webp" width="100%" alt="3D Cathedral Light Tour — Modernist cathedral light, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Modernist cathedral light</b><br>
@@ -62,33 +69,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university architecture course: set BRAND to your department, BUILDING_NAME to a study building, and rewrite the six stop explanations as lecture vocabulary for students.
-- A museum exhibit team: point AUDIENCE at general visitors, set PRIMARY_CTA to Start the exhibit, and use the light presets as a guided daylight demonstration.
-- A heritage or preservation group: keep the Gothic geometry, rename the building to your own case study, and rewrite field notes around window repair and light damage.
-- A portfolio piece for a 3D designer: set BRAND to your studio, swap BUILDING_NAME and ARCHITECTURE for an invented interior, and link PRIMARY_CTA to your contact page.
+- A university architecture course: set BRAND to your department, BUILDING_NAME to a teaching case, and rewrite the six stops as vocabulary lessons for first-year students.
+- A museum exhibit page: point AUDIENCE at general visitors, keep the light presets, and link PRIMARY_CTA to your gallery's architecture display.
+- A lighting design studio: set ARCHITECTURE to your own reference interior and use the floor-projection diagram to explain how window height shapes daylight.
+- A heritage trust or preservation group: use BUILDING_NAME for a study model, keep field notes as glossary entries, and set PRIMARY_CTA to your open-day signup.
 
 ## FAQ
 
 ### What can visitors actually do inside the 3D Cathedral Light Tour?
-Visitors start at eye level in a six-bay nave and follow a scroll route through clustered columns, pointed arches, ribbed vaults, clerestory windows and the apse, with captions explaining each element. They can pause at any stop, look around with constrained first-person controls, drag a time-of-day slider that moves the sun and colored floor projections, or jump to a stop from the field-note rows.
+Visitors start at a threshold view, then move through six scroll-linked stops inside a procedural Gothic nave: clustered columns, pointed arches, ribbed vaults, clerestory windows and the apse, each with a short caption. A time-of-day slider moves the sun and changes stained-glass glow and colored floor projections. Visitors can pause at any stop, look around with first-person controls, or jump to a stop from the field notes.
 
-### How do I change the cathedral and architectural style in the 3D Cathedral Light Tour?
-The 3D Cathedral Light Tour template exposes five variables: BRAND, AUDIENCE, PRIMARY_CTA, ARCHITECTURE and BUILDING_NAME. Set ARCHITECTURE and BUILDING_NAME to your own case, then rewrite the six stop explanations, dimensions and glass details in the single content file so the geometry and copy match. The Modernist cathedral demo shows what a different ARCHITECTURE value looks like.
+### How does the time-of-day slider change the light in the cathedral?
+The time-of-day slider runs from early morning to evening in fifteen-minute steps and drives one shared light model. It moves the sun's elevation and azimuth, changes sun and ambient intensity, brightens the stained glass, and lengthens or shortens the colored floor projections, which stretch up to 32 meters when the sun is low. Warm dawn and dusk tones stay in place while noon stays bright rather than blue.
 
-### Does the 3D Cathedral Light Tour template need photos or downloaded 3D models?
-No. Every column, arch, vault rib, glass panel and light shape in the 3D Cathedral Light Tour is generated in code with Three.js primitives and custom geometry. There are no photographs, AI-generated images, downloaded models, HDRIs or texture maps, and no backend or remote service, so the built site is a set of static files you can host anywhere.
+### Is there a free 3D architecture explainer template I can build with AI?
+The 3D Cathedral Light Tour is a free template on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and study it yourself. Commercial or client work needs Pro, which also unlocks the full prompt and the source code of the demos. The template is a single page built with Vite, TypeScript, Three.js and vanilla CSS.
 
-### What happens on the 3D Cathedral Light Tour when WebGL is not available?
-The 3D Cathedral Light Tour template ships an inline SVG nave illustration as a fallback. It highlights the current stop and shows a simplified colored floor projection driven by the same time input, and the captions, field notes, light presets and navigation stay usable without a canvas. Visitors never see a blank scene or a browser-alert error.
+### Can I change the cathedral to a different building or architectural style?
+Yes. Five variables control the result: BRAND, BUILDING_NAME, ARCHITECTURE, AUDIENCE and PRIMARY_CTA. Change ARCHITECTURE and BUILDING_NAME and the AI agent redesigns the procedural geometry, materials, glass patterns, dimensions and all six stop explanations to match. The live demos include a Modernist cathedral case alongside the default Gothic one, so you can see how far the structure shifts. The tour, lighting controls and field notes stay in place.
 
-### Is the 3D Cathedral Light Tour template free to use for teaching?
-The 3D Cathedral Light Tour is a free template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, which covers classroom and personal study. Commercial or client work, such as a paid museum exhibit, needs Pro, which also gives you the full prompt and the demo source code.
+### What happens if a visitor's browser doesn't support WebGL?
+The 3D Cathedral Light Tour ships an inline SVG illustration of the nave as a fallback when WebGL is unavailable. The current stop stays highlighted, and the simplified floor projection still responds to the same time-of-day input. Captions, field notes, light presets and navigation all keep working without the canvas. Visitors never see a blank scene or a browser alert. Reduced-motion preferences and mobile controls are also handled.
 
 ### How do I build a 3D cathedral light tour with AI?
 Copy the prompt from this page or run npx vibefather add 3d-cathedral-light-tour, replace [BRAND], [BUILDING_NAME], [ARCHITECTURE] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Cathedral Light Tour demo?
-The Gothic cathedral light case was built by Kimi K3.1 Pro in Kimi Code; the Modernist cathedral light case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Gothic cathedral light case was built by Kimi K3.1 Pro in Kimi Code; the Modernist cathedral light case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Cathedral Light Tour template use?
 3D Cathedral Light Tour is a single-page site built with Three.js, with scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

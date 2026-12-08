@@ -66,27 +66,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo course creator: set [PLATFORM_NAME] to your studio name, replace the three seeded courses with your own syllabi, and link the catalog filters to your topics and levels.
-- A corporate training team: set [LEARNER_NAME] to a sample employee, swap course titles for onboarding modules, and keep the quiz explanations as compliance checkpoints.
-- A university educator: use the course detail page for one seminar, rewrite the instructor bio and learning outcomes, and print the certificate as a completion record.
-- A coding bootcamp: replace the animated diagrams with your own lesson flow, set [STREAK_DAYS] to a realistic study streak, and use the dashboard as a daily progress check.
+- A coding bootcamp: set PLATFORM_NAME to your school, rename the three seeded courses to your tracks, and rewrite instructor bios and reviews for your teaching team.
+- A corporate training team: keep the dashboard and quizzes, replace the catalog with onboarding modules and set LEARNER_NAME to a sample employee for the demo.
+- An independent educator: use your own name as PLATFORM_NAME, swap the syllabi for your workshops and point the certificate hours at your real course length.
+- A language school: keep the lesson player and captions, replace the Canvas diagrams with pronunciation and grammar visuals, and rewrite the catalog filters for levels.
 
 ## FAQ
 
-### What does the Online Learning Platform template include for learners?
-The Online Learning Platform template includes a learner dashboard with a study streak, weekly focus tracker, enrolled course progress and a Resume Lesson card, a filterable catalog of three complete fictional courses with syllabi and instructor bios, a course detail page, an interactive lesson player with animated diagrams, captions, notes and quizzes, and a printable completion certificate. The dashboard opens mid-course rather than on an empty catalog.
+### Is there a free online learning platform template I can build with AI?
+The Online Learning Platform template on VibeFather is a Pro template, not a free one. Its brief, stack and variables are public, while the full prompt and the demo source code come with Pro. Free templates on VibeFather, plus every DESIGN.md, are licensed for personal, non-commercial use only; commercial and client work needs Pro.
 
-### How do I add my own courses and lessons to the Online Learning Platform template?
-Edit the content file the prompt asks you to keep, replacing the three seeded courses with your own titles, chapters, learning outcomes, instructor bios and reviews. Set PLATFORM_NAME and LEARNER_NAME, then adjust STREAK_DAYS for the dashboard counter. Ask your AI agent to rewrite every headline, paragraph and image for your new values at the same length and tone so layout and motion stay intact.
+### What does the learner dashboard show when the site first opens?
+The Online Learning Platform opens directly on the learner dashboard, not on an empty catalog. It shows a study streak calendar strip for the week, weekly focus progress, three enrolled courses with completion percentages and illustrated covers, and a Resume Lesson card. The learner name and streak come from LEARNER_NAME and STREAK_DAYS, so the first screen already feels mid-course.
 
-### Can I use the Online Learning Platform template for a client course business?
-Commercial and client use of the Online Learning Platform template needs Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, while Pro templates show the brief, stack and variables publicly and the full prompt plus the demo source code to Pro members. The demo sites were built by Gemini 4 Neon, GPT-6.2 Sol, MiniMax M4 and Kimi K3.1 Pro.
+### How do the lessons work without video files?
+Lessons in the Online Learning Platform use animated HTML5 Canvas diagrams instead of video: live charts for Visual Data Storytelling, packet flows for Systems Design for Product Builders and soundwave interference for Everyday Sound & Acoustics. The player adds play and pause, a timeline scrubber, chapter markers, speed from 1x to 2x, toggleable live captions, per-lesson notes saved in the browser and a quiz with instant explanations.
 
-### Is there a free online learning platform website template I can build with AI?
-The Online Learning Platform template is a Pro template, so its full prompt and demo source code are available to Pro members rather than free. The page shows the brief, stack and variables publicly so you can judge the structure first. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0.
+### Can I use this template for my own course business or client?
+Yes, with Pro. The Online Learning Platform template can be adapted for a course business or a client project once you have Pro, which covers commercial use and includes the source code of the demos. You replace PLATFORM_NAME, LEARNER_NAME and STREAK_DAYS, then rewrite the seeded courses, instructors and reviews to match your own catalog.
 
-### How do the animated lessons, captions and notes work without video files?
-The Online Learning Platform template uses animated HTML5 Canvas diagrams instead of video, with play and pause, a timeline scrubber, chapter markers and playback speed from 1× to 2×. Toggleable live captions sync to the animation, and per-lesson Markdown notes are saved in the browser through localStorage alongside completed lesson IDs and quiz scores, so no backend or external API is needed.
+### How do I change the platform name and learner shown on the certificate?
+Set PLATFORM_NAME and LEARNER_NAME in the content file, and set STREAK_DAYS for the dashboard counter. The certificate page uses the learner name together with a course selector, serial ID and total hours, and a print button. Because all copy sits in one content file keyed by section, you can swap names, course titles and instructor bios without editing components.
 
 ### How do I build an online learning platform with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add online-learning-platform, replace [PLATFORM_NAME], [LEARNER_NAME] and [STREAK_DAYS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -95,7 +95,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add online-learn
 The Brightleaf Academy case was built by MiniMax M4 in MiniMax Code; the Northstar Guild case was built by GPT-6.2 Sol in Codex; the Brightleaf Academy case was built by Gemini 4 Neon in Antigravity; the Brightleaf Academy case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Online Learning Platform template use?
-Online Learning Platform is a 5-page site built with React, Tailwind CSS and Typescript, with interactive canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Online Learning Platform is a 5-page site built with Tailwind CSS, React and Typescript, with interactive canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Online Learning Platform template free to use?
 Online Learning Platform is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

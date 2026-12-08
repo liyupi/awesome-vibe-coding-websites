@@ -11,9 +11,9 @@ A museum-grade haute horlogerie flagship for an independent Swiss mechanical wat
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
-| Effects | Scroll Animation, Micro-interactions, Custom Svg |
+| Effects | Scroll Animation, Custom Svg, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent watchmaker launching a first reference: set BRAND and REFERENCE_NAME, rewrite the hero line, and keep the three dial finishes as your real variants.
-- A precision micro-engineering studio: keep the Caliber Explorer hotspots but rename them to your assemblies and swap the six macro photographs for your own component shots.
-- A collector-focused dealer: use the allocation tranche and inquiry drawer to register interest in each dial and strap combination instead of selling online.
-- A restoration atelier: replace the finishing dossier with case histories and point the craftsmanship gallery at before-and-after movement photography.
+- An independent watchmaker launching a first reference: set BRAND and REFERENCE_NAME, then replace the six macro photographs with your own movement and caseback shots.
+- A micro-engineering studio selling precision components: keep the caliber explorer but relabel the four hotspots to your mechanisms and rewrite the finishing specs in millimeters.
+- A luxury leather strap maker: set BRAND to your workshop, keep the dial and strap configurator, and replace the three dial finishes with your strap leathers and stitching options.
+- A collector club or auction house: point ATELIER_EMAIL at your desk and rewrite the allocation inquiry options to match your consignment or membership tiers.
 
 ## FAQ
 
-### What does the Caliber & Complication Explorer in the Mechanical Watchmaker Atelier template actually do?
-The Caliber & Complication Explorer is an interactive SVG movement diagram with four clickable mechanical hotspots: the Free-Sprung Balance Wheel, Twin Mainspring Barrels, Anglage German-Silver Bridge and Silicon Escape Wheel. Selecting a hotspot reveals its finishing specification and a Play/Pause visual of the 21,600 vph escapement tick, so visitors can study the movement part by part instead of scrolling past a static photograph.
+### What does the Caliber & Complication Explorer actually show on the watchmaker site?
+The Mechanical Watchmaker Atelier template includes a custom SVG movement diagram with four clickable hotspots: the Free-Sprung Balance Wheel, Twin Mainspring Barrels, Anglage German-Silver Bridge and Silicon Escape Wheel. Selecting one reveals finishing specs in millimeters, and a Play/Pause control animates the 21,600 vph escapement tick. It gives collectors a way to study the movement before they ever request an allocation.
 
-### How does the dial and strap configurator work for a watchmaker selling one reference?
-The Dial & Strap Configurator lets a visitor switch between three dial finishes (Obsidian Sector, Frosted Salmon-Gold and Silvered Enamel) and three saddle-stitched leather straps. Each change updates the live specification card and estimated allocation tranche, and the chosen combination is saved in localStorage and pre-filled into the Private Allocation Inquiry drawer. A watchmaker selling a single reference uses it to show the range of variants without building separate pages.
+### How does the dial and strap configurator work for a watch launch?
+The Interactive Reference Dial & Strap Configurator lets a visitor switch between three dial finishes (Obsidian Sector, Frosted Salmon-Gold, Silvered Enamel) and three saddle-stitched leather straps. The live specification card and estimated allocation tranche update with each choice, and the selection is saved in localStorage so the Private Allocation Inquiry modal arrives pre-filled. You only need to edit the option lists in the content file.
 
-### Can I use the Mechanical Watchmaker Atelier template for a client's watch brand?
-Commercial and client use of the Mechanical Watchmaker Atelier template requires Pro. Pro members see the full prompt, the brief, stack and variables publicly, and receive the source code of the demos. The published prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so a watchmaker can study the layout before deciding whether to build a client site from it.
+### Can I use this template for a client's watch brand or a luxury product launch?
+Commercial and client use of the Mechanical Watchmaker Atelier template needs Pro. Pro members see the full prompt, the stack and the variables publicly, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only, so a paying client project requires Pro.
 
-### Which variables do I change first to make this template my own atelier?
-Start with BRAND, REFERENCE_NAME and HERO_HEADLINE, which set the house name, the flagship watch and the poetic hero line. Then set VALLEY_CITY and ATELIER_EMAIL so the atelier location and collector desk address read correctly. The prompt asks you to rewrite every headline, paragraph, label and image for your own values at the same length and tone, keeping layout, colors, type and motion as described.
+### How do I change the brand, watch reference and atelier email in this template?
+Set BRAND, REFERENCE_NAME, HERO_HEADLINE, VALLEY_CITY and ATELIER_EMAIL in the content file, then rewrite every headline, paragraph, label and image to match your values while keeping the same length, tone and structure. The defaults are Vaucher & Fils, Ref. 04 Chronomètre and Val-de-Travers · Switzerland. The Collector Allocation Inquiry drawer sends to ATELIER_EMAIL, so point it at your real collector desk.
 
-### How do I add a collector allocation inquiry to a watchmaker website built with AI?
-The Mechanical Watchmaker Atelier template already includes a Collector Allocation Inquiry drawer reached from the hero and from the Dial & Strap Configurator, which pre-fills the visitor's chosen dial and strap. The site is static with no backend, so the form holds the inquiry and the ATELIER_EMAIL variable gives the collector desk address; connect it to whatever mail handling you use to receive the request.
+### What should I change first to make this watchmaker landing page feel like my atelier?
+Start with the hero: replace HERO_HEADLINE and the macro photograph with your own openworked timepiece, then update the caliber spec bar to your movement's real figures. Next rewrite the four finishing techniques and three horological monographs in the content file, and adjust the six gallery photographs so the finishing dossier matches your hand-beveled anglage work rather than the sample studio shots.
 
 ### How do I build a mechanical watchmaker atelier with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-watchmaker-atelier, replace [BRAND], [REFERENCE_NAME], [HERO_HEADLINE] and [VALLEY_CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-w
 The Atelier Mercier — Calibre M-01 Régulateur case was built by MiniMax M4 in MiniMax Code; the Vaucher & Fils — Ref. 04 Chronomètre case was built by GLM-5.4 in ZCode; the Vaucher & Fils — Ref. 04 Chronomètre case was built by GPT-6.2 Sol in Codex; the Atelier Mercier — Calibre M-01 Régulateur case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Mechanical Watchmaker Atelier template use?
-Mechanical Watchmaker Atelier is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, micro-interactions and custom svg. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mechanical Watchmaker Atelier is a single-page site built with Tailwind CSS, React and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Mechanical Watchmaker Atelier template free to use?
 Mechanical Watchmaker Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

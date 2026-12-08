@@ -17,9 +17,9 @@ To adapt it, change the brand, city, discipline, featured project and contact em
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
+| Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
-| Effects | Text Animation, Scroll Animation, Page Transitions |
+| Effects | Page Transitions, Text Animation, Scroll Animation |
 | Stack | Vite 5 + vanilla TypeScript + Tailwind CSS 3.4 + motion |
 | Pages | 2 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor |
@@ -69,27 +69,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An architecture practice: set BRAND and CITY to your studio, make DISCIPLINE read buildings and interiors, and rewrite the six projects as built work with site and year in the meta.
-- A type foundry: keep the specimen art variant, set DISCIPLINE to typeface design, and turn each project row into a family release with weights and styles in the system notes.
-- An exhibition designer: use the arcs and dots art for installation views, set FEATURED_PROJECT to your latest show, and put venue, dates and commissioning client in the case-study meta.
-- A freelance graphic designer: set BRAND to your name, trim the studio team lines, and use the contact email as the only call to action in the footer and contact section.
+- An architecture practice: set BRAND and CITY to your studio, change DISCIPLINE to buildings and interiors, and rewrite the six projects as built work with sector and year.
+- A type foundry: keep the specimen artwork, set FEATURED_PROJECT to your latest release, and rewrite each case study as a typeface with system notes and figures.
+- A freelance exhibition designer: set BRAND to your own name, narrow DISCIPLINE to exhibitions, and point CONTACT_EMAIL at your inbox for enquiries.
+- A cultural institution's in-house design team: set BRAND to the institution, rewrite the principles band as your design standards, and list campaigns as the six projects.
 
 ## FAQ
 
-### How do I add a case study to the Swiss Design Agency Portfolio template?
-Add an object to the projects array in the template's content file with an id from 01 to 06, a title, discipline, sector, client, role, scope, team, intro, brief paragraphs, four system notes, a quote, three results and four figure captions. The case-study page reads the project number from the URL, so six projects share one detail template.
+### How do I turn the Swiss Design Agency Portfolio into my own studio's site?
+The Swiss Design Agency Portfolio template asks you to set five variables: BRAND, CITY, DISCIPLINE, FEATURED_PROJECT and CONTACT_EMAIL. Your coding agent then rewrites every headline, paragraph, project and figure caption in one content file to match them, keeping the structure and approximate lengths. Start with the brand and discipline, since those drive the six invented projects and the services lists.
 
-### Can I show the 12-column grid while I adapt the Swiss Design Agency Portfolio layout?
-Yes. The Swiss Design Agency Portfolio template has a header toggle and the G key that reveal the 12-column grid as a red tinted overlay with column edges. Every section places children on that grid using column start and span utilities, so the overlay shows exactly where each block sits while you move or resize content.
+### What happens when a visitor clicks a project on the Swiss Design Agency Portfolio?
+Clicking a numbered row on the Swiss Design Agency Portfolio opens the case-study page for that project, and the row's number and title morph into the case-study hero through cross-document View Transitions. Browsers without support get a full-screen red wipe made with Motion instead. The case-study page reads the project from the URL, so six projects share one detail template.
 
-### What do I need to change first in the Swiss Design Agency Portfolio template?
-Change the five variables: BRAND, CITY, DISCIPLINE, FEATURED_PROJECT and CONTACT_EMAIL. The prompt then tells your coding agent to rewrite all copy in the single content file, including the six projects and their case-study text, so headlines, services, footer address and the mailto link match your studio rather than the defaults.
+### Can I see the 12-column grid while I edit the Swiss Design Agency Portfolio?
+Yes. The Swiss Design Agency Portfolio has a header toggle and a G key shortcut that show the 12-column grid as a tinted overlay, which helps when you adapt the layout. Every section places its children on that grid with column start and span utilities rather than arbitrary margins, so the overlay shows exactly where content sits at each breakpoint.
 
-### Does the Swiss Design Agency Portfolio template include photographs?
-No. Every image in the Swiss Design Agency Portfolio template is a geometric SVG composition drawn in code, in six variants such as transit, staves, wheels and specimen. The palette stays at white, near-black ink and one signal red, so the site ships with no photography and no image files to license or replace.
+### Are the images in the Swiss Design Agency Portfolio real photographs?
+No. Every image in the Swiss Design Agency Portfolio is a geometric SVG composition drawn in code, so the template ships with no photographs and no image files to license. The compositions come in named kinds such as transit, staves, wheels, specimen, arcs and dots, each with three variants, and they are used for the project rows and the case-study figures.
 
-### What happens when someone clicks a project on the Swiss Design Agency Portfolio, and what if their browser is old?
-Clicking a project row morphs its number and title into the case-study hero using cross-document View Transitions. Browsers without support get a red full-screen wipe made with Motion. Visitors with reduced-motion settings turned on see neither effect, and the page still loads normally.
+### How does the Swiss Design Agency Portfolio handle visitors who prefer reduced motion?
+The Swiss Design Agency Portfolio turns its motion off when a visitor's system requests reduced motion. That covers the headline line reveals, the rules drawing in from the left, the figure clip reveals and the red wipe between pages. The layout, type and grid stay the same, so the site still reads as a Swiss-style portfolio without any animation.
 
 ### How do I build a swiss design agency portfolio with AI?
 Copy the prompt from this page or run npx vibefather add swiss-design-agency-portfolio, replace [BRAND], [CITY], [DISCIPLINE] and [FEATURED_PROJECT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -98,7 +98,7 @@ Copy the prompt from this page or run npx vibefather add swiss-design-agency-por
 The Graphic design studio case was built by MiniMax M4 in MiniMax Code; the Graphic design studio case was built by Claude Opus 5.5 in Cursor; the Architecture practice case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Swiss Design Agency Portfolio template use?
-Swiss Design Agency Portfolio is a 2-page site built with Tailwind CSS, Plain HTML and Motion, with text animation, scroll animation and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Swiss Design Agency Portfolio is a 2-page site built with Tailwind CSS, Plain HTML and Motion, with page transitions, text animation and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Swiss Design Agency Portfolio template for a client or a business?
 The Swiss Design Agency Portfolio prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -73,27 +73,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university classics department: set BRAND to the department, EDITION to a course exhibit and rewrite the four learning stops for your syllabus.
-- A city archaeology museum: use ACCENT for your signage color and rewrite the state slider labels as your own reconstruction phases.
-- An architecture school: keep the cutaway, set AUDIENCE to first-year students and rewrite the hotspot notes around structure and materials.
-- A heritage tourism site: set BRAND to your destination and rewrite the guided tour notes as an orientation for first-time visitors.
+- A university classics department: set [BRAND] to your faculty, [EDITION] to your course exhibit and rewrite the four hotspot notes for your syllabus.
+- A city archaeology museum: use [BRAND] as the museum name, [AUDIENCE] as general visitors and [ACCENT] to match your gallery signage.
+- An architecture school studio: set [AUDIENCE] to first-year students and adjust the state slider copy to discuss construction sequence rather than ruin.
+- A heritage tourism office: point the further-reading link at your local archaeological site and rewrite the intro for casual visitors.
 
 ## FAQ
 
-### What can visitors actually do in the 3D Colosseum History Explorer?
-Visitors to the 3D Colosseum History Explorer drag to orbit the code-built limestone model, zoom toward the arena and choose features from a list. A state slider moves the building from foundations through rising arches to a weathered ruin, a cutaway removes a front section to show seating and underground routes, and four learning stops explain the arena floor, hypogeum, seating tiers and shade canopy. A guided tour adds pause, previous, next and exit controls.
+### How do I adapt the 3D Colosseum History Explorer for a museum exhibit or a classroom?
+The 3D Colosseum History Explorer template uses four variables: BRAND for the learning studio name, EDITION for the exhibit title, AUDIENCE for the visitors the copy speaks to, and ACCENT for the interface color. Set BRAND to your museum or school, EDITION to your exhibit name and AUDIENCE to your visitors, then rewrite the headlines and hotspot notes in the single content module so the tone matches that audience.
 
-### How do I turn the Colosseum explorer into a museum exhibit for my own collection?
-Set BRAND to your museum or studio name, EDITION to your exhibit title, AUDIENCE to your visitors and ACCENT to your house color. Then rewrite the state explanations, hotspot notes and labels in the single content module so they match your subject and tone. The prompt asks you to keep the architectural structure but rewrite every headline and paragraph for your values, which makes a separate museum edition straightforward.
+### What does the construction-to-weathering state slider actually show?
+The state slider in the 3D Colosseum History Explorer moves the model through physical stages: foundations, rising arches, a completed interpretation and a weathered ruin. The labels describe construction states rather than calendar years, so the exhibit explains how the building changed structurally without dating it. Each state pairs the model with a short explanation, and the cutaway and learning stops stay available at every stage.
 
-### Can I use the 3D Colosseum History Explorer for a client or a paid course?
-The 3D Colosseum History Explorer is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, which is what you need to rebrand it for a client or a paid course. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only.
+### Can I use the 3D Colosseum History Explorer for a client project?
+The 3D Colosseum History Explorer is a Pro template, so commercial and client use is covered by Pro membership. Pro members see the full prompt, the brief, stack and variables, and get the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this one is not in that group.
 
-### Does the Colosseum model need downloaded 3D assets or an outside API?
-No. The 3D Colosseum History Explorer builds the entire amphitheater from original procedural geometry, canvas textures and shaders inside Three.js, so there is no downloaded architectural asset, no backend and no external API. The build outputs static files, which means you can host the exhibit anywhere that serves a static site and the model still loads immediately.
+### Does the 3D Colosseum model need downloaded architectural assets?
+No. The 3D Colosseum History Explorer builds its model entirely from code using Three.js, with original procedural meshes, CanvasTextures and shaders rather than a downloaded architectural asset. That means the site loads a settled limestone model immediately and you can change proportions, materials and labels through the prompt and content module instead of sourcing a new 3D file.
 
-### What should I change first in the 3D Colosseum History Explorer prompt?
-Start with the four variables: BRAND, EDITION, AUDIENCE and ACCENT. Then rewrite the copy in the content module, because the default text is written for the default values and the prompt asks you to match tone and length for your own. Check the learning stop notes and the interpretive labels next, since they carry the educational claim of the exhibit.
+### How do the guided tour and learning stops work in the 3D Colosseum History Explorer?
+The 3D Colosseum History Explorer has four learning stops covering the arena floor, hypogeum, seating tiers and shade canopy. Each stop moves the camera to a useful view and pairs the scene with a short note. Visitors can explore freely by dragging and zooming, or follow a guided tour with pause, previous, next and exit controls. Reduced motion keeps every learning feature available through immediate state changes.
 
 ### How do I build a 3D colosseum history explorer with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-colosseum-history-explorer, replace [BRAND], [EDITION], [AUDIENCE] and [ACCENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

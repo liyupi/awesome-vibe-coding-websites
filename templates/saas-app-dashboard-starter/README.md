@@ -83,27 +83,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A developer tools startup: set [BRAND] to your product, [FOCUS] to API usage and error rates, and rewrite the integration list for your own SDK connections.
-- A subscription analytics team: keep [AUDIENCE] as product teams, set [FOCUS] to expansion revenue, and adjust the account health and expansion value fields to your metrics.
-- A founder building a client portal: set [WORKSPACE] to the client name, [OWNER] to the account lead, and trim the settings sections to profile and invoices.
-- An internal operations tool: point [AUDIENCE] at your ops staff, set [FOCUS] to fulfillment tracking, and replace the seeded account records with your supplier or order list.
+- A developer tools startup: set [BRAND] to your product, [FOCUS] to API usage, and rewrite the account directory rows as customer projects with plan and health columns.
+- A subscription box operator: point [AUDIENCE] at retention teams, rename the account table to subscribers, and drive the overview charts from renewal and churn figures.
+- A freelance product designer: set [OWNER] to yourself, use [WORKSPACE] as a sample client, and show the full flow as a clickable prototype in pitches.
+- An internal ops team: keep [BRAND] but set [FOCUS] to vendor spend, then repurpose the integrations and API key screens for internal tool access.
 
 ## FAQ
 
-### What screens does the SaaS App Dashboard Starter include after someone signs in?
-The SaaS App Dashboard Starter covers the logged-in product: a populated overview with comparison charts and account health, an account directory with search, filters, columns, pagination and a detail drawer, a workspace switcher, notifications, and settings for profile, member roles, pending invitations, demo API keys, plan selection, usage and invoice downloads. Sign-in, sign-up, password reset and a four-step onboarding flow are included too.
+### What screens and features does the SaaS App Dashboard Starter include after login?
+The SaaS App Dashboard Starter covers the logged-in product: a populated overview with comparison charts, an account directory with combined search and filters, selectable columns, pagination and bulk actions, a detailed account drawer, a workspace switcher, and a notifications drawer. Settings handle profile editing, member roles, pending invitations, demo API keys, plan selection, usage and invoice downloads. Sign-in, sign-up, password reset and a four-step onboarding flow complete the 11 pages.
 
-### How do I connect the SaaS App Dashboard Starter to a real backend or payment provider?
-All simulated service calls and persistence live in one local adapter file, including loadState, saveState, signIn, signUp, inviteMember, connectIntegration, createApiKey, changePlan and makeInvoiceDownload. Replace those functions with your own API calls to connect real authentication, billing or email. The interface screens never fetch directly, so the adapter is the only boundary you need to change.
+### How do I connect the SaaS App Dashboard Starter to my real backend, auth or payments?
+All simulated external operations in the SaaS App Dashboard Starter pass through one adapter file, which is the only integration boundary you replace. It groups sign-in, sign-up, password reset, workspace creation, member invites and roles, integration connect and disconnect, API key creation and revocation, plan changes and invoice downloads. Components never fetch or send network requests, so you swap the adapter's local Promises for your own service calls without touching the screens.
 
-### Can I use the SaaS App Dashboard Starter as the base for a client project?
-Commercial and client use of the SaaS App Dashboard Starter needs a Pro membership, which also gives you the full prompt and the demo source code. The published brief, stack and variables are visible publicly. Free prompts and DESIGN.md files across VibeFather are licensed for personal, non-commercial use only.
+### Can I use the SaaS App Dashboard Starter for a client project or commercial product?
+Commercial and client use of the SaaS App Dashboard Starter needs Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public on the page. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. The demo itself calls no real email, payment or authentication service, so treat it as a starting point you adapt for the client.
 
-### How do I change the brand, audience and metrics in the SaaS App Dashboard Starter?
-Set [BRAND], [WORKSPACE], [AUDIENCE], [FOCUS] and [OWNER] in the content file, then rewrite every matching headline, label and sample record so the copy stays coherent. Metric names, chart descriptions, account detail labels and insight copy follow [FOCUS], while onboarding guidance and account examples follow [AUDIENCE]. The second seeded workspace, Fable Quarry Lab, should be rewritten the same way.
+### How do I change the sample data, brand and workspace in the SaaS App Dashboard Starter?
+The SaaS App Dashboard Starter is driven by five variables: BRAND, WORKSPACE, AUDIENCE, FOCUS and OWNER. Change them and rewrite all matching copy and invented records together, because the sample accounts, chart labels, insights and onboarding guidance are written for the defaults. The primary workspace seeds 36 fictional accounts, a second workspace called Fable Quarry Lab holds a distinct set of 12, and state, keys, members and billing never leak between the two.
 
-### Does the SaaS App Dashboard Starter save my changes, and what happens if browser storage is blocked?
-The SaaS App Dashboard Starter persists changes in browser storage after successful mutations, so theme, workspace selection and edits survive a reload. If storage is denied, full or malformed, the app recovers to valid seed state, falls back to an in-memory store and shows a compact Session only indicator. No real passwords or credentials are ever stored.
+### Where is my data stored in the SaaS App Dashboard Starter, and does it survive a refresh?
+The SaaS App Dashboard Starter keeps everything in browser storage and restores changes on later visits, including a saved theme and selected workspace. If storage is denied, full or holds malformed data, it recovers to valid seed state and falls back to an in-memory store, showing a compact Session only indicator. No passwords or real credentials are ever stored, and no data leaves the browser.
 
 ### How do I build a SaaS app dashboard starter with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add saas-app-dashboard-starter, replace [BRAND], [WORKSPACE], [AUDIENCE] and [FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

@@ -67,27 +67,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A walking and hiking tour company: set DESTINATIONS to your three trail regions, rewrite each itinerary day around distances and ascent, and keep the style filter for pace and difficulty.
-- A food and wine tour operator: set BRAND to your company, swap the photography brief for vineyards and markets, and rewrite inclusions to name tastings and meals instead of ferries and passes.
-- A solo guide running small departures: set GROUP_MAX to your real cap, trim the listing to your few tours, and point the booking request form at your own email address.
-- A cycling tour specialist: set DESTINATIONS to your ride regions, rewrite the day accordion around daily mileage and climbs, and use the route map to sketch each stage.
+- A walking and hiking guide: set [BRAND] to your outfit, swap the tours for your treks and rewrite each itinerary day with distance, ascent and lunch stops.
+- A food and wine tour operator: keep the three regions, replace the route maps with vineyard and market stops, and rewrite inclusions around tastings and meals.
+- A solo travel company: set [GROUP_MAX] to your small-group cap, adjust the why-us strip for solo travelers and rewrite the booking note field to ask about room sharing.
+- A regional tourism board: set [DESTINATIONS] to your three areas, turn the tours into themed itineraries and point the booking form at an enquiry inbox.
 
 ## FAQ
 
-### How do I change the destinations and tours in the Travel Agency Tour Packages Website template?
-The Travel Agency Tour Packages Website template reads every tour, day, departure and price from one content file, and the DESTINATIONS variable sets the three regions the operator runs. Change DESTINATIONS to your three regions, then rewrite each tour entry with your own towns, itineraries, prices and departure dates. The region filter, the hero line, the eight tour assignments and the drawn route maps all follow from that file, so nothing else needs editing.
+### How do the tour filters work on the Travel Agency Tour Packages Website template?
+The tour listing on the Travel Agency Tour Packages Website template filters by region, length, price band and travel style, and the filters combine. A live count updates as you narrow the results, and an empty state appears when no tour matches. The bands and the region list come from the content file, so you can rename a style or adjust a price band without touching the components.
 
-### Can the Travel Agency Tour Packages Website take real bookings and payments?
-No. The booking request form on the Travel Agency Tour Packages Website template confirms client-side with a reference built from your brand initials and stores the draft in the browser; nothing is submitted anywhere. To take real bookings, connect the form to your own booking system or email service. The departure select, travelers stepper and note field give you the fields to send, and the reference format is set in the content file.
+### What happens when someone submits a booking request on a tour page?
+The booking request form on the Travel Agency Tour Packages Website template confirms in the browser and shows a reference built from the brand initials. It collects a departure, a traveler count, name, email and a note, and saves the draft per tour in local storage. Nothing is sent anywhere, so you connect the form to your own inbox or booking system before taking real requests.
 
-### How do the filters on the tour listing work in the Travel Agency Tour Packages Website template?
-The Travel Agency Tour Packages Website template's listing page combines region, length, price band and style filters and keeps a live count as they narrow. The bands and style options are defined in the content file, so you can rename them to match your own trip styles. When no tour matches, the results grid shows an empty state instead of a blank page. Opening a tour from the listing carries its slug in the query, and opening the detail page directly shows the first tour rather than an error.
+### How do I change the destinations and group size for my own tour operator?
+Change the DESTINATIONS variable to your three regions and GROUP_MAX to your group cap on the Travel Agency Tour Packages Website template. The region filter, hero line, tour assignments, route maps, summary strips and travelers stepper all read from those values. Keep exactly three regions and a group maximum between 8 and 16, then rewrite the tour copy so itineraries and departures match.
 
-### What should I change first to make the Travel Agency Tour Packages Website template my own tour operator site?
-Start with the four variables: set BRAND to your operator name, FOUNDED to your founding year, GROUP_MAX to your small-group cap and DESTINATIONS to your three regions. Then rewrite the home page promise, the why-us strip and the testimonials in the content file. After that, replace the tour entries and their day-by-day itineraries, and check the drawn route maps still make sense for your geography.
+### Can I use the Travel Agency Tour Packages Website template for client work?
+Commercial and client use of the Travel Agency Tour Packages Website template needs Pro. The Pro template shows the brief, stack and variables publicly and gives Pro members the full prompt and the source code of the demos. The DESIGN.md files and free templates' prompts are licensed for personal, non-commercial use only.
 
-### Can I use the Travel Agency Tour Packages Website template for a client's travel business?
-Commercial and client use of the Travel Agency Tour Packages Website template needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Every site built from the template is in English.
+### Does the tour detail page break if someone opens a tour link directly?
+The tour detail page on the Travel Agency Tour Packages Website template reads the tour slug from the address and shows the matching tour. Opened without a query or with an unknown slug, it shows the first tour rather than an error. The day-by-day itinerary accordion, drawn route map, inclusions and exclusions and booking form all render from the same content file.
 
 ### How do I build a travel agency tour packages website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add travel-agency-tour-packages-website, replace [BRAND], [DESTINATIONS], [FOUNDED] and [GROUP_MAX] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -96,7 +96,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add travel-agenc
 The Nordic and Highland tours case was built by GLM-5.4 in ZCode; the Nordic and Highland tours case was built by Kimi K3.1 Pro in Kimi Code; the Iberian and Moroccan tours case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Nordic and Highland tours case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Travel Agency Tour Packages Website template use?
-Travel Agency Tour Packages Website is a 3-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Travel Agency Tour Packages Website is a 3-page site built with Tailwind CSS, React and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Travel Agency Tour Packages Website template free to use?
 Travel Agency Tour Packages Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

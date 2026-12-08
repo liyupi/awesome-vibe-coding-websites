@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A developer advocate presenting at a language conference: set TALK_TITLE to your talk, swap the event pipeline stages for your runtime's request path and rewrite the code diffs in your language.
-- A platform team running an internal post-mortem review: keep the bottleneck and lessons slides, replace the benchmark toggles with your incident's queue metrics and set HANDLE to your team channel.
-- A database vendor's launch talk: rename BRAND to your engine, relabel the five architecture stages as query planner components and update the throughput chart to your own thread scaling.
-- A university systems course: set SPEAKER_NAME to the lecturer, trim the deck to the architecture and diff slides and use the N-key speaker notes as a teaching script with the timer.
+- A staff engineer at a payments company: set BRAND to your ledger service, swap the pipeline stages for authorization, capture and settlement, and replace the code diffs with your own idempotency fix.
+- A developer advocate running a conference workshop: keep the 12-slide structure, change TALK_TITLE and SPEAKER_ROLE, and rewrite the benchmark toggles to compare your SDK versions.
+- An SRE team presenting a post-incident review: use the root cause and post-mortem slides for your outage timeline, and turn the architecture diagram stages into your own service map.
+- A platform team pitching an internal migration: set BRAND to your new queue, use the before-and-after charts for old versus new latency, and link the Q&A QR card to your design doc.
 
 ## FAQ
 
-### How do I change the talk title, speaker name and system name in this slide deck?
-The Engineering Tech Talk Slide Deck template keeps its talk copy in one TypeScript data file, and the brand, handle, talk title, speaker name and speaker role are exposed as variables. Set BRAND to your system name, TALK_TITLE to your headline, SPEAKER_NAME and SPEAKER_ROLE to your own details and HANDLE to your domain, then rewrite the headlines, paragraphs and labels that reference the old case study so they match your new talk.
+### What slides are included in the Engineering Tech Talk Slide Deck template?
+The Engineering Tech Talk Slide Deck template is a 12-slide deck: a title slide with a telemetry preview card, scale and bottleneck stats, root cause anatomy, an interactive distributed architecture diagram, before-and-after p99 latency and throughput charts, two code diff walkthroughs with line callouts, a toggleable benchmark slide, post-mortem lessons, operational guardrails, and a Q&A slide with a geometric QR card. The deck is built for a 35-minute systems track talk.
 
-### What is included in the Engineering Tech Talk Slide Deck template?
-The Engineering Tech Talk Slide Deck template is a single-page, 12-slide conference deck. It includes a dramatic title slide with a telemetry preview card, bottleneck stat cards, three root-cause panels, an interactive SVG architecture diagram with five clickable stages, before-and-after p99 latency and throughput charts, two syntax-highlighted code diff walkthroughs with line callouts, a toggleable benchmark slide, post-mortem lessons, operational guardrails and a Q&A slide with a code-drawn QR card.
+### How do I customize the talk title, speaker name and system name in this deck?
+Change the BRAND, HANDLE, TALK_TITLE, SPEAKER_NAME and SPEAKER_ROLE variables in the TypeScript data file that holds all talk copy. The default values are FluxPipe, @mchen.systems, Scaling Real-Time Event Pipelines to 1.4M msg/sec, Marcus Chen and Staff Systems Engineer. Replacing those variables updates the cover, closing slides and Q&A slide. You should also rewrite the case-study copy, code snippets and benchmark numbers to match your own system.
 
-### How do the keyboard shortcuts and speaker notes work during a live talk?
-The Engineering Tech Talk Slide Deck template supports keyboard, spacebar and touch-swipe navigation, and its bottom status bar shows Prev/Next, the slide index and a 12-segment progress bar. Press G for a 4x3 thumbnail overview grid, N for a speaker notes drawer with a running talk timer, and F for fullscreen. A high-contrast print stylesheet lets you export the deck as a PDF with one slide per landscape page.
+### How do I use the speaker notes, timer and presentation controls during a live talk?
+The Engineering Tech Talk Slide Deck template includes standard web deck controls: keyboard arrows and spacebar advance slides, touch swipe works on mobile, and a bottom progress bar shows the current slide index. Press G for a thumbnail overview grid, N for the speaker notes drawer with a talk timer, and F for fullscreen. A print stylesheet produces a high-contrast PDF with one slide per landscape page.
 
-### Can I replace the code diffs and benchmark data with my own example?
-Yes. The Engineering Tech Talk Slide Deck template stores its code diff tokens, benchmark datasets, architecture stages and speaker notes in one data file, and it uses hand-rolled syntax highlighting rather than an external CDN script. Replace the mutex and ring-buffer diff lines, the payload toggles and the stage telemetry values with your own system's numbers, then update the matching line callouts so each one still points to the right lines.
+### Can I present the Engineering Tech Talk Slide Deck template directly in a browser at a conference?
+Yes. The Engineering Tech Talk Slide Deck template builds to static files with no backend or external APIs, so it runs from any static host or a local build opened in a browser. The 16:9 stage is centered on desktop with a dark obsidian canvas, and the interactive SVG architecture diagram, code diffs and benchmark toggles are all clickable during the talk. Keep a print PDF as a backup if conference Wi-Fi is unreliable.
 
-### Is the Engineering Tech Talk Slide Deck template free to use?
-The Engineering Tech Talk Slide Deck template is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and commercial or client use needs Pro. The live demos were built by Gemini 4 Neon in Antigravity and GLM-5.4 in ZCode, and you can add the template to a project with the VibeFather CLI command.
+### What should I change first to adapt this deck for my own engineering case study?
+Start with the five variables in the talk data file, then replace the production bottleneck numbers on the stats slide and the three root cause panels with your own incident. Update the five architecture stages in the interactive diagram, the before-and-after latency and throughput charts, and the two code diff walkthroughs so the line callouts point to your real optimizations. The benchmark slide and post-mortem lessons are the last copy to rewrite.
 
 ### How do I build an engineering tech talk slide deck with AI?
 Copy the prompt from this page or run npx vibefather add engineering-tech-talk-slide-deck, replace [BRAND], [TALK_TITLE], [SPEAKER_NAME] and [SPEAKER_ROLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add engineering-tech-talk-s
 The Distributed SQL query engine talk case was built by GLM-5.4 in ZCode; the Real-time event pipeline talk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Engineering Tech Talk Slide Deck template use?
-Engineering Tech Talk Slide Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Engineering Tech Talk Slide Deck is a single-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Engineering Tech Talk Slide Deck template for a client or a business?
 The Engineering Tech Talk Slide Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

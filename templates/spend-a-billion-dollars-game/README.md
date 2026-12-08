@@ -13,7 +13,7 @@ Make unfathomable wealth tangible in a playful browser game. Inherit $100,000,00
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Interactive Toy](../../types/toy.md), [Browser Game](../../types/game.md) |
 | Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md), [Colorful](../../styles/colorful.md) |
-| Effects | Number Counter, Canvas Export, Interactive Scale |
+| Effects | Number Counter, Interactive Scale, Canvas Export |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 2 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A classroom economics lesson: keep the $100B vault but set BRAND to your class name and use the salary converter to discuss median earnings against megaproject costs.
-- A financial literacy workshop: rename BENEFACTOR to a fictional founder and set LEDGER_LABEL to Budget Ledger so the receipt reads like a spending exercise.
-- A birthday or party gift page: set BRAND to the recipient's name and BENEFACTOR to a joke relative, then share the downloaded receipt PNG as the invitation.
-- A student portfolio project: keep the 60-item catalog, swap a few item notes for your own jokes and show the Feel the Scale tab as a data visualization piece.
+- A classroom economics teacher: set BRAND to your course name, BENEFACTOR to a fictional donor, and use the salary converter to discuss median earnings with students.
+- A financial literacy nonprofit: rename LEDGER_LABEL to your program's ledger, keep the 60 sticker items, and point the receipt PNG download to a workshop exercise.
+- A museum or science center kiosk: set BRAND to your exhibit, use BENEFACTOR as the fictional estate donor, and lead visitors to the Feel the Scale tab.
+- A personal gift or party game: set BRAND to the occasion, BENEFACTOR to the guest of honor, and print the Canvas receipt as a keepsake.
 
 ## FAQ
 
-### What do I actually get in the Spend a Billion Dollars game template?
-The Spend a Billion Dollars Game template includes two pages: a Spend tab with 60 code-drawn sticker items priced from $4 to $25B, buy and sell controls, a sticky rolling balance counter and a live itemized receipt, plus a Feel the Scale tab comparing $1M, $1B and $1T with animated bill stacks, isometric cubes and time comparisons. The full prompt and DESIGN.md are free for personal, non-commercial use.
+### What is included in the Spend a Billion Dollars Game template?
+The Spend a Billion Dollars Game template includes two pages: a Spend tab with a sticky animated $100,000,000,000 balance counter, 60 original code-drawn sticker items from $4 to $25B, category filters, search, sort, buy and sell controls, a live itemized receipt, salary converter, milestones and a downloadable Canvas receipt PNG, plus a Feel the Scale tab comparing $1M, $1B and $1T with animated bill stacks and isometric cubes.
 
-### How do I change the aunt and game title to my own fictional benefactor?
-Set three variables before you build: BRAND for the game title (default Aunt Margo's Vault), BENEFACTOR for the fictional relative who leaves the $100B (default Aunt Margo Vance), and LEDGER_LABEL for the receipt header (default Inheritance Ledger). The prompt asks the agent to rewrite every headline, paragraph, label and the medallion portrait for your values, keeping the same tone, layout and colors.
+### Can I change the aunt, the game title and the receipt label?
+Yes. The Spend a Billion Dollars Game template uses three variables: BRAND for the game title, BENEFACTOR for the fictional relative who leaves the fortune, and LEDGER_LABEL for the receipt header. The prompt tells the AI agent to rewrite every headline, paragraph and label for your values while keeping the layout, colors, type and motion unchanged. The default values are Aunt Margo's Vault, Aunt Margo Vance and Inheritance Ledger.
 
-### Is there a free browser game template I can build with AI?
-Yes. The Spend a Billion Dollars Game is one of the free VibeFather templates, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can run the prompt in an AI coding agent and get a working static game with no backend or external APIs. Commercial or client work needs Pro, which also includes the demo source code.
+### Is the Spend a Billion Dollars Game free to use?
+The Spend a Billion Dollars Game is a free template. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, and the source code of the live demos comes with Pro. The page shows the full prompt publicly because the template is free.
 
-### How does the downloadable receipt and salary converter work?
-The live receipt lists every purchased item, quantity, subtotal and grand total, and the Download Receipt PNG button renders a crisp serrated thermal-paper slip with Canvas that you can save or share. The How long to earn this converter compares any purchase against preset salaries (Median Salary $65k, Surgeon $350k, Pro Athlete $5M) or a custom figure and returns years and lifetimes of work.
+### How does the 'Feel the Scale' tab show $1M versus $1B versus $1T?
+The Feel the Scale tab in the Spend a Billion Dollars Game template stacks $100 bills to height, builds proportional isometric cubes and pallets, and adds time comparisons such as 1M seconds at 11.6 days, 1B seconds at 31.7 years and 1T seconds at 31,709 years. It also includes a widget that plots your current receipt total onto the $100B scale.
 
-### Can I host the Spend a Billion Dollars game on my own site or classroom page?
-Yes. The Spend a Billion Dollars Game template builds to static files in dist/ with Vite, so it runs on any static host with no server code. The prompt sets base: './' so the build works from a subfolder, and the game stores the player's cart in localStorage, so progress survives a page reload. Classroom or personal use is fine; client or commercial hosting needs Pro.
+### How do I add my own items and prices to the shopping grid?
+The Spend a Billion Dollars Game template keeps all 60 catalog items, categories, milestones and copy variables in one data file. To add your own, edit the item name, price, one-line note and category there; the sticker artwork is drawn in code, so new items need a matching flat-sticker illustration. Keep prices between the existing range and avoid real brands, real people and calendar dates.
 
 ### How do I build a spend a billion dollars game with AI?
 Copy the prompt from this page or run npx vibefather add spend-a-billion-dollars-game, replace [BRAND], [BENEFACTOR] and [LEDGER_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -83,7 +83,7 @@ Copy the prompt from this page or run npx vibefather add spend-a-billion-dollars
 The Uncle Otto's Windfall ($100B Estate) case was built by GPT-6.2 Sol in Codex; the Aunt Margo's Vault ($100B Inheritance) case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Spend a Billion Dollars Game template use?
-Spend a Billion Dollars Game is a 2-page site built with React, Vite and Canvas, with number counter, canvas export and interactive scale. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Spend a Billion Dollars Game is a 2-page site built with React, Vite and Canvas, with number counter, interactive scale and canvas export. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Spend a Billion Dollars Game template for a client or a business?
 The Spend a Billion Dollars Game prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

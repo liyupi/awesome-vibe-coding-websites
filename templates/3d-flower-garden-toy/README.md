@@ -2,7 +2,7 @@
 
 > Plant a living 3D meadow, tune the wind, and save your garden as a snapshot.
 
-<a href="https://vibefather.ai/templates/3d-flower-garden-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-flower-garden-toy/e399ce80-c391-421e-bfba-9cfb8e44f580/webp.6149d6d643.webp" width="100%" alt="3D Flower Garden Toy — Interactive 3D Flower Garden with Wind built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/3d-flower-garden-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-flower-garden-toy/d0526e1a-69f1-4981-b059-1708f3d15e54/webp.e37d3d932d.webp" width="100%" alt="3D Flower Garden Toy — Interactive 3D Flower Garden with Wind built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-flower-garden-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -20,7 +20,7 @@ This template suits designers, creators, educators, and developers who want a sm
 | Effects | Generative / Canvas, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + TypeScript 5 + Vanilla CSS + three + lucide |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
 | Access | Free for personal and non-commercial use (CC BY-NC 4.0) |
 
 ## Live demos
@@ -28,10 +28,17 @@ This template suits designers, creators, educators, and developers who want a sm
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-flower-garden-toy?case=d0526e1a-69f1-4981-b059-1708f3d15e54&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-flower-garden-toy/d0526e1a-69f1-4981-b059-1708f3d15e54/shot_desktop.67f21ec2aa.webp" width="100%" alt="3D Flower Garden Toy — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/3d-flower-garden-toy?case=d0526e1a-69f1-4981-b059-1708f3d15e54&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-flower-garden-toy?case=e399ce80-c391-421e-bfba-9cfb8e44f580&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-flower-garden-toy/e399ce80-c391-421e-bfba-9cfb8e44f580/shot_desktop.f2752e65f1.webp" width="100%" alt="3D Flower Garden Toy — English country meadow, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>English country meadow</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/3d-flower-garden-toy?case=e399ce80-c391-421e-bfba-9cfb8e44f580&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-flower-garden-toy?case=336c2b24-c257-42e0-83bf-0371a80455cc&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-flower-garden-toy/336c2b24-c257-42e0-83bf-0371a80455cc/shot_desktop.be6303142d.webp" width="100%" alt="3D Flower Garden Toy — Prairie wildflower patch, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Prairie wildflower patch</b><br>
@@ -59,33 +66,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A botanical garden or plant shop: set BRAND and GARDEN_NAME to your venue, rename FLOWER_SET to the species you sell, and use the snapshot as a shareable postcard.
-- A classroom or nature educator: set HEADLINE to a short prompt about planting a meadow, keep all four flower forms, and let students compare clumps and wind settings.
-- A seasonal brand campaign: set BRAND to your campaign name, retitle FLOWER_SET to the blooms of the season, and replace the headline with a calm invitation.
-- A wellness or meditation site: set GARDEN_NAME to a quiet place name, soften the headline, and present the planting toy as a short moment of calm with a PNG keepsake.
+- A botanical garden or plant shop: set BRAND and GARDEN_NAME to your venue, rename FLOWER_SET to the species you sell, and link the snapshot download to your newsletter.
+- A classroom or nature educator: rename FLOWER_SET to the plants in your lesson, set HEADLINE to a short prompt, and use the flower counter to talk about clumps and meadow density.
+- A wellness or meditation brand: keep the calm tone, set HEADLINE to a short breathing cue, and use the wind slider as the one interactive moment of the page.
+- A seasonal campaign page: set GARDEN_NAME to the season, swap FLOWER_SET for its flowers, and change the botanical colors in the content file to match your palette.
 
 ## FAQ
 
-### What can visitors actually do on a website built from the 3D Flower Garden Toy template?
-Visitors pick one of four flower forms, click or tap open grass to plant a six-flower clump, and watch stems rise before petals open. They can drag to orbit the meadow, scroll or pinch to zoom, adjust one shared wind slider, download a PNG snapshot of the garden, and reset to the original seeded arrangement. A flower counter shows how many blooms are planted.
+### What can visitors actually do on the 3D Flower Garden Toy page?
+Visitors pick one of four flower forms, then click or tap open grass to plant a six-flower clump. Stems rise first and petals open a moment later. They can drag to orbit, scroll or pinch to zoom, adjust one shared wind field, download a PNG garden snapshot, and reset to the original seeded meadow. A flower counter and a confirmed reset keep the toy clear without a help wall.
 
-### How do I change the four flower types and their colors in the 3D Flower Garden Toy?
-The 3D Flower Garden Toy template keeps the four flower names and their botanical colors in one centralized content file. Rename the four buttons through FLOWER_SET and adjust their colors there, in order. The four geometry families stay fixed: a radial daisy head, an open cup, a drooping bell cluster and a star head. The renderer and planting logic do not need rewriting.
+### Which parts of the 3D Flower Garden Toy can I change without rewriting the renderer?
+The 3D Flower Garden Toy template centralizes its content, so you change BRAND, GARDEN_NAME, HEADLINE and FLOWER_SET rather than the scene code. FLOWER_SET takes exactly four flower names that map in order to the radial, cup, bell and star geometries. Renaming the four buttons and adjusting their botanical colors in the content file keeps the same interaction model and four geometry families.
 
-### Is the 3D Flower Garden Toy template free to use, and what does Pro add?
-The 3D Flower Garden Toy is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, and Pro members also get the source code of the demos. The live demos, the brief, the stack and the variables are public either way.
+### Is the 3D Flower Garden Toy template free to use?
+The 3D Flower Garden Toy template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also includes the source code of the demos. The finished site is a single static page with local fonts and icons, no backend, no account and no external asset requests.
 
-### Does the 3D Flower Garden Toy need a backend, an account or external assets to run?
-The 3D Flower Garden Toy template builds to a single static page with no backend, no account and no external asset requests. Fonts and icons are local, and all terrain, grass, flowers and interface glyphs are drawn in code. The snapshot button exports only the garden as a PNG on the visitor's device; nothing is uploaded anywhere.
+### Does the 3D Flower Garden Toy work for visitors who use a keyboard or prefer reduced motion?
+The 3D Flower Garden Toy template supports both. The canvas is focusable with a visible planting ring, arrow keys move it over valid ground, Enter or Space plants, and number keys 1 to 4 select flower types. When a visitor prefers reduced motion, flowers render grown immediately, wind freezes at a slight static lean, and interface transitions become short opacity fades.
 
-### How does the 3D Flower Garden Toy handle accessibility and visitors who prefer reduced motion?
-The 3D Flower Garden Toy canvas is keyboard focusable with a visible planting ring: arrow keys move the ring, Enter or Space plants, and number keys 1 to 4 select flower types. When the system prefers reduced motion, flowers render already grown, wind freezes at a slight static lean, and interface transitions become short opacity fades. Planting and snapshot export still work.
+### How does the snapshot button work, and is anything uploaded?
+The snapshot button exports only the 3D garden as a PNG on the visitor's device; nothing is uploaded. The 3D Flower Garden Toy template renders once, captures the canvas, caps the longest side at 2048 pixels, restores the previous render size, and names the file from BRAND. DOM controls and dialogs never appear in the image, and a toast confirms success or failure.
 
 ### How do I build a 3D flower garden toy with AI?
 Copy the prompt from this page or run npx vibefather add 3d-flower-garden-toy, replace [BRAND], [GARDEN_NAME], [HEADLINE] and [FLOWER_SET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Flower Garden Toy demo?
-The English country meadow case was built by Kimi K3.1 Pro in Kimi Code; the Prairie wildflower patch case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the English country meadow case was built by Kimi K3.1 Pro in Kimi Code; the Prairie wildflower patch case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Flower Garden Toy template use?
 3D Flower Garden Toy is a single-page site built with Three.js and Plain HTML, with generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

@@ -61,27 +61,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance designer: set BRAND to your studio name and TAGLINE to a short line about your practice, then link the pond from your portfolio as a calm interstitial page.
-- A study or coworking space: set FOCUS_MINUTES to a shared session length, open on summer at night, and keep the pond on a lobby screen as a quiet background.
-- A meditation or journaling creator: set BRAND to your publication, choose winter as START_SEASON, and point readers to the focus timer as a writing prompt.
-- A generative art hobbyist: raise KOI_COUNT toward 16, swap the fish roster and seasonal dressing in the scene modules, and share season and rain links as small artworks.
+- A meditation or breathwork teacher: set BRAND to your studio name, START_SEASON to spring, and use focus mode as a timed quiet sit with the pond as the backdrop.
+- A developer portfolio: rename the pond after yourself, keep the night-mode default and link the page from your projects list as a live canvas demo.
+- A study app or coworking community: raise KOI_COUNT for a livelier pond, set FOCUS_MINUTES to your session length and share season links for themed sessions.
+- A generative art showcase: swap the fish roster and seasonal dressing in the scene modules and keep the palette fixed so the pond stays recognisably yours.
 
 ## FAQ
 
-### What can visitors actually do on the Koi Pond Web Toy page?
-Visitors tap the water for ripples, press and hold to scatter food and watch the koi school gather, and drag to draw a current the fish follow. They can cross-fade between spring, summer, autumn and winter, toggle night mode for fireflies and lantern reflections, switch on rain, and start a 25-minute focus timer that hides the interface and ends on a soft chime.
+### Is there a free interactive koi pond web toy I can build with AI?
+Yes. The Koi Pond Web Toy template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. It is a single full-screen scene drawn entirely in code, with four seasons, night mode, ripples, feeding, a drag current and a 25-minute focus timer. Commercial or client use needs Pro.
 
-### Is the Koi Pond Web Toy free to use and share?
-The Koi Pond Web Toy prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build the pond and share the result as a personal project. Commercial or client work needs Pro, which also gives you the full prompt and the source code of the demos.
+### What can I change in the Koi Pond Web Toy without touching the scene code?
+The Koi Pond Web Toy template exposes six variables: BRAND, TAGLINE, KOI_COUNT, START_NIGHT, START_SEASON and FOCUS_MINUTES. You can rename the pond from its default Emberfin, set the opening season to spring, summer, autumn or winter, start in night mode, choose between 4 and 16 koi on desktop and set a focus session from 1 to 90 minutes.
 
-### Which settings can I change in the Koi Pond Web Toy template?
-The Koi Pond Web Toy template exposes six variables: BRAND for the pond name, TAGLINE for the line under the title, KOI_COUNT for the number of fish from 4 to 16, START_SEASON for the opening season, START_NIGHT to open in night mode, and FOCUS_MINUTES for the length of a focus session from 1 to 90 minutes. All copy sits in one content file.
+### How do the touch gestures work on the koi pond page?
+Three gestures do three different things in the Koi Pond Web Toy. A tap seeds ripples across the water, a press and hold scatters food pellets so the koi school gathers, and a drag draws a current the fish follow. A separate rain toggle adds drops to the surface, and focus mode hides the interface for a timed session ending on a soft chime.
 
-### Can I link someone straight to a specific season or night mode in the pond?
-Yes. The Koi Pond Web Toy reads three optional query parameters on load: season, night and rain. Setting them overrides the START_SEASON and START_NIGHT variables, so you can share a link that opens on a winter pond at night or a rainy summer afternoon, and the state stays linkable.
+### Can I link to a specific season or night mode of the koi pond?
+Yes. The Koi Pond Web Toy reads three optional query parameters on load: season, night and rain. Setting season to spring, summer, autumn or winter, night to 1 or 0, and rain to 1 or 0 overrides the START_SEASON and START_NIGHT variables, so any state of the pond can be shared as a link.
 
-### How do I adapt the Koi Pond Web Toy for a personal desk page or a small brand?
-Change BRAND and TAGLINE to your own name or studio, pick the season and night state you want the pond to open on, and set FOCUS_MINUTES to the session length you actually work in. The palette and scene stay as designed, and the fish roster and seasonal dressing are contained edits in small TypeScript modules.
+### What should I change first to make the koi pond feel like my own?
+Start with BRAND and TAGLINE in the content file, since they set the large title, the small wordmark and the page title. Then set START_SEASON and START_NIGHT to the mood you want on first load, adjust KOI_COUNT for how busy the pond feels, and set FOCUS_MINUTES to the session length you actually work in.
 
 ### How do I build a koi pond web toy with AI?
 Copy the prompt from this page or run npx vibefather add koi-pond-web-toy, replace [BRAND], [TAGLINE], [START_SEASON] and [START_NIGHT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

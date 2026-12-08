@@ -57,27 +57,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie notes app: set BRAND and PRODUCT to your app, rename the mascot, and rewrite the workshop features and market stall plans around your sync and search.
-- A small game studio: point HEADLINE at your title, use the lighthouse changelog for patch notes and the post office for a playtest signup.
-- A hobby tool for makers: set AUDIENCE to your community, swap the library guides for setup walkthroughs and keep PRIMARY_CTA aimed at the plans.
-- A personal product launch: use the island as a launch thread destination, with the post office collecting emails and the market stall holding early plans.
+- An indie notes app: set BRAND and PRODUCT to your tool, name the mascot after your logo, and rewrite the workshop features and market stall plans around your pricing.
+- A small game studio: keep the island and mascot, set AUDIENCE to your players, and turn the lighthouse changelog into patch notes for each release.
+- A hobby tool for makers: change HEADLINE to your one-line pitch, point PRIMARY_CTA at the market stall, and rewrite the library guides as setup walkthroughs.
+- A personal product launch: set MASCOT_NAME to something that fits your brand and link the post office form to your own mailing list for launch updates.
 
 ## FAQ
 
-### How does the Interactive Mascot World Landing Page turn a landing page into a walkable island?
-The Interactive Mascot World Landing Page draws a storybook island entirely with Canvas 2D: grass, sea, sand and coral roofs, with the headline floating over the water. Visitors click or tap anywhere and the round mascot walks there with squash and stretch, blinking and dust at its feet. Five buildings stand in for the sections: a workshop for features, a market stall for pricing, a lighthouse for the changelog, a library for docs and a post office for the newsletter sign-up. Walking to a door opens that section as a readable panel over the world.
+### What is an interactive mascot world landing page and how does the island work?
+The Interactive Mascot World Landing Page template turns a product site into a small island drawn with Canvas 2D. The mascot walks to wherever a visitor clicks or taps, and five buildings stand in for the sections: a workshop for features, a market stall for pricing, a lighthouse for the changelog, a library for docs and a post office for the newsletter. Walking to a door opens that section as a readable panel.
 
-### What do I need to change to make the Interactive Mascot World Landing Page fit my product?
-Set the six variables: BRAND, PRODUCT, AUDIENCE, HEADLINE, MASCOT_NAME and PRIMARY_CTA. Then rewrite the features, plans, changelog entries, guides and newsletter copy in the single content file so they match your product. The island, the mascot's look and all the motion stay exactly as built, so the page keeps its character whatever you are launching. The hero headline works best at eight words or fewer.
+### Can I make a product landing page where visitors explore instead of scrolling?
+Yes. The Interactive Mascot World Landing Page template makes exploration the first screen: the headline, pitch and main button float over the sea, and visitors walk the mascot to a building to open features, pricing, the changelog, docs or the newsletter sign-up. A compact menu jumps straight to any section, and a classic scrolling page carries the same content for search and screen readers.
+
+### Which parts of the Interactive Mascot World Landing Page should I change first for my own product?
+Start with the variables: BRAND, PRODUCT, AUDIENCE, HEADLINE, MASCOT_NAME and PRIMARY_CTA. Then rewrite the features, plans, changelog entries and guides in the single content file so they match what you are launching. The island, the mascot and the motion stay as they are, so the page keeps its character whatever the product is.
+
+### Does the Interactive Mascot World Landing Page need image files or a game engine?
+No. The Interactive Mascot World Landing Page template draws the whole island with Canvas 2D and has no image files at all. Fonts and icons are self-hosted, the world runs on a plain animation loop with no game or physics library, and the build produces static files you can host anywhere. The mascot, buildings, ferry and day-to-night cycle are all code.
 
 ### Is there a free interactive landing page template I can build with AI?
-Yes. The Interactive Mascot World Landing Page is a free template on VibeFather with two pages: the island landing page and a classic scrolling page with the same content. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the source code of the demos.
-
-### What happens for visitors who don't want to walk around the island?
-The Interactive Mascot World Landing Page keeps a compact menu that jumps straight to any section, and a classic page presents the same content as a normal scrolling site. Arrow keys move the mascot as well as clicking and tapping. Because the panels and the classic page are built from the same content file, features, pricing, changelog and docs can never drift apart between the two views.
-
-### Does the Interactive Mascot World Landing Page need image files or a backend to run?
-No. The island, mascot, ferry, gulls, laundry and smoke are all drawn in code, so there are no image files at all. Fonts and icons are self-hosted, the build produces static files with no backend or external APIs, and the page draws a complete first frame before any animation starts. The island also runs a slow day-to-night cycle that turns the sea indigo and lights the windows.
+The Interactive Mascot World Landing Page is a free template on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also gives access to the full prompt and the source code of the demos. You can add it to a project with the vibefather add command.
 
 ### How do I build an interactive mascot world landing page with AI?
 Copy the prompt from this page or run npx vibefather add interactive-mascot-world-landing-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [MASCOT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

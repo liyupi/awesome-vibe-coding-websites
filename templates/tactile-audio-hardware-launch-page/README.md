@@ -2,7 +2,7 @@
 
 > Industrial pocket synth & field recorder launch page with playable Web Audio hardware deck, draggable detent knobs and LCD waveform.
 
-<a href="https://vibefather.ai/templates/tactile-audio-hardware-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-audio-hardware-launch-page/83977f79-85ed-44b0-9444-b0084d1dc7c6/webp.928d89ce90.webp" width="100%" alt="Tactile Audio Hardware Launch Page — Interactive Tactile Audio Hardware Page built by Kimi K3.1 Pro and Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/tactile-audio-hardware-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-audio-hardware-launch-page/5601c88a-abca-4f98-a878-6590a3e3043d/webp.3a3cfaa0ae.webp" width="100%" alt="Tactile Audio Hardware Launch Page — Interactive Tactile Audio Hardware Page built by Gemini 4 Neon, Kimi K3.1 Pro and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-audio-hardware-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -12,11 +12,11 @@ Tactile Audio Hardware Launch Page is a flagship industrial-minimalist product l
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
-| Style | [Minimal](../../styles/minimal.md), [Brutalist](../../styles/brutalist.md) |
+| Style | [Brutalist](../../styles/brutalist.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/tactile-audio-hardware-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,10 +24,17 @@ Tactile Audio Hardware Launch Page is a flagship industrial-minimalist product l
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-audio-hardware-launch-page?case=5601c88a-abca-4f98-a878-6590a3e3043d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/tactile-audio-hardware-launch-page/5601c88a-abca-4f98-a878-6590a3e3043d/shot_desktop.32f27f8607.webp" width="100%" alt="Tactile Audio Hardware Launch Page — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/tactile-audio-hardware-launch-page?case=5601c88a-abca-4f98-a878-6590a3e3043d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/tactile-audio-hardware-launch-page?case=83977f79-85ed-44b0-9444-b0084d1dc7c6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/tactile-audio-hardware-launch-page/83977f79-85ed-44b0-9444-b0084d1dc7c6/shot_desktop.557bd98970.webp" width="100%" alt="Tactile Audio Hardware Launch Page — Field spatial recorder launch, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Field spatial recorder launch</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/tactile-audio-hardware-launch-page?case=83977f79-85ed-44b0-9444-b0084d1dc7c6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/tactile-audio-hardware-launch-page?case=55a16835-9c80-4473-9b9b-e68d78dc67e1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/tactile-audio-hardware-launch-page/55a16835-9c80-4473-9b9b-e68d78dc67e1/shot_desktop.a9777155b0.webp" width="100%" alt="Tactile Audio Hardware Launch Page — Portable pocket synth launch, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>Portable pocket synth launch</b><br>
@@ -56,36 +63,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A modular synth startup: set BRAND and PRODUCT_MODEL to your module, rewrite the acoustic spec bands and exploded schematic, and relabel the three knobs to your real controls.
-- A field recorder maker: keep the playable deck, swap the 8-key pad sounds for your device's sample library, and set BATCH_LABEL to your shipping window.
-- A studio gear brand: use the colorway switcher for your finish options and point the sticky preorder bar at your own store checkout.
-- A design studio pitching hardware: set PRICE_USD and HERO_TAGLINE for a concept device, then replace the accessories grid with your own add-on modules.
+- A modular synth startup: set BRAND and PRODUCT_MODEL to your module, retune the three encoder labels to your own controls and point the preorder bar at your batch.
+- A field recorder maker: keep the exploded schematic band but rewrite the acoustic specs for your microphone array and swap the accessory grid for windshields and mounts.
+- An industrial design studio pitching a hardware concept: change the colorway names to your client's finish options and replace the sound presets with your product's demo tones.
+- A consumer electronics founder testing a launch page: set PRICE_USD and BATCH_LABEL to your real preorder terms and rewrite the hero tagline around your device.
 
 ## FAQ
 
-### How do the playable knobs, switches and sound pads on the Tactile Audio Hardware Launch Page actually work?
-The Tactile Audio Hardware Launch Page renders a hardware deck in code: three draggable rotary encoders for Filter Cutoff, Tape Grit and Reverb Mix turn with notched detents and play synthesized Web Audio clicks, latching toggle switches clack, and an 8-key strip triggers synth and percussion sounds. A dot-matrix LCD oscilloscope responds to every gesture. Audio starts only on a click, and an always-visible mute toggle stays on screen.
+### What can visitors actually do on the playable hardware deck in the Tactile Audio Hardware Launch Page?
+Visitors drag three machined rotary encoders for Filter Cutoff, Tape Grit and Reverb Mix, with notched rotation and synthesized Web Audio detent clicks. They can flip latching toggle switches, tap an 8-key synth and percussion strip, and watch a monochrome dot-matrix LCD oscilloscope respond to every gesture. Audio starts only on user interaction, and an always-visible mute toggle keeps the page from auto-playing.
 
-### Can I use the Tactile Audio Hardware Launch Page for a real product launch or a client project?
-The Tactile Audio Hardware Launch Page is a Pro template. Commercial and client use requires Pro, and Pro members get the full prompt plus the source code of the live demos. The brief, stack and variables are shown publicly so you can judge the fit first. Free prompts on VibeFather, by contrast, are licensed for personal, non-commercial use only.
+### How do I change the brand, model name and price in the Tactile Audio Hardware Launch Page template?
+The Tactile Audio Hardware Launch Page template centralizes its copy and settings in one content file. Set BRAND to your hardware maker, PRODUCT_MODEL to your model code, PRICE_USD to your launch price, BATCH_LABEL to your shipping batch and HERO_TAGLINE to your one-line product statement. Then rewrite the headlines, spec labels and accessory copy to match, keeping the same length and industrial tone.
 
-### Which parts of the Tactile Audio Hardware Launch Page do I change first to make it my own product?
-Start with the five variables: set BRAND to your hardware maker, PRODUCT_MODEL to your model code, PRICE_USD to your launch price, BATCH_LABEL to your shipping batch, and HERO_TAGLINE to your one-line statement. Then rewrite the acoustic spec bands, the exploded schematic labels, the four Modular Magnetic Accessories cards and the three anodized colorways so they match your actual device.
+### Can I change the anodized finish colors on the hardware chassis?
+The Tactile Audio Hardware Launch Page template includes an interactive Anodized Colorway Switcher with three finishes: Raw Aluminum, Graphite Matte and Field Orange. Selecting a colorway live-skins the hardware chassis so the whole hero updates. The colorways are stored with the rest of the content, so you can rename the finishes or adjust the palette to match your own product line.
 
-### How does the Anodized Colorway Switcher and Preorder Configuration Bar work on this launch page?
-The Anodized Colorway Switcher lets visitors pick Raw Aluminum, Graphite Matte or Field Orange and the hardware chassis re-skins live across the page. The sticky Preorder Configuration Bar keeps the chosen configuration and price in view, with an instant cart summary drawer. To adapt it, edit the colorway names and finishes in the content file and point the preorder action at your own store or mailing list.
+### What sections come below the playable hero on the Tactile Audio Hardware Launch Page?
+Below the hero, the Tactile Audio Hardware Launch Page template includes Precision Acoustic Architecture spec bands with code-drawn exploded schematic diagrams, a Modular Magnetic Accessories grid, the Anodized Colorway Switcher, a Sound Engine Breakdown and a sticky Preorder Configuration Bar with an instant cart summary drawer. It is a single landing page, so all of these sections sit on one scroll.
 
-### Does the Tactile Audio Hardware Launch Page play sound automatically when someone opens it?
-No. The Tactile Audio Hardware Launch Page keeps audio silent until a visitor interacts: the Web Audio context is created on the first click, and every knob, switch and pad sound follows a direct gesture. An always-visible mute toggle lets visitors silence the deck at any point. That makes the page safe to open in an office, a shared space or a client presentation without unexpected noise.
+### Can I use the Tactile Audio Hardware Launch Page for a client hardware launch?
+Commercial and client use of the Tactile Audio Hardware Launch Page template requires Pro. Pro members get the full prompt, the DESIGN.md and the source code of the demos, and Pro templates show the brief, stack and variables publicly. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
 ### How do I build a tactile audio hardware launch page with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tactile-audio-hardware-launch-page, replace [BRAND], [PRODUCT_MODEL], [PRICE_USD] and [HERO_TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Tactile Audio Hardware Launch Page demo?
-The Field spatial recorder launch case was built by Kimi K3.1 Pro in Kimi Code; the Portable pocket synth launch case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Field spatial recorder launch case was built by Kimi K3.1 Pro in Kimi Code; the Portable pocket synth launch case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile Audio Hardware Launch Page template use?
-Tactile Audio Hardware Launch Page is a single-page site built with React, Tailwind CSS and Webgl, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile Audio Hardware Launch Page is a single-page site built with Tailwind CSS, React and Webgl, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Tactile Audio Hardware Launch Page template free to use?
 Tactile Audio Hardware Launch Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

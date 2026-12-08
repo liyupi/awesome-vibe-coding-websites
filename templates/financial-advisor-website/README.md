@@ -2,7 +2,7 @@
 
 > Independent advisor site with a sample retirement calculator, plain-words fee table, credentials and intro-call booking.
 
-<a href="https://vibefather.ai/templates/financial-advisor-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/financial-advisor-website/18f66f24-5cae-4904-a153-f2da8269bff1/webp.f4caf9151e.webp" width="100%" alt="Financial Advisor Website — Financial Advisor with Calculator built by DeepSeek V4.1 Flash and GLM-5.3"></a>
+<a href="https://vibefather.ai/templates/financial-advisor-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/financial-advisor-website/1d37bd2d-1a8c-42fb-bb02-cd3415bef477/webp.0d26e99d29.webp" width="100%" alt="Financial Advisor Website — Financial Advisor with Calculator built by Gemini 4 Neon, DeepSeek V4.1 Flash and GLM-5.3"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/financial-advisor-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ A single-page website for an independent financial advisor: the advisor's plain 
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/financial-advisor-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,10 +24,17 @@ A single-page website for an independent financial advisor: the advisor's plain 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/financial-advisor-website?case=1d37bd2d-1a8c-42fb-bb02-cd3415bef477&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/financial-advisor-website/1d37bd2d-1a8c-42fb-bb02-cd3415bef477/shot_desktop.d3248d9d98.webp" width="100%" alt="Financial Advisor Website — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/financial-advisor-website?case=1d37bd2d-1a8c-42fb-bb02-cd3415bef477&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/financial-advisor-website?case=18f66f24-5cae-4904-a153-f2da8269bff1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/financial-advisor-website/18f66f24-5cae-4904-a153-f2da8269bff1/shot_desktop.479be46f88.webp" width="100%" alt="Financial Advisor Website — Tax-focused advisor, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Tax-focused advisor</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash in DeepSeek Harness · <a href="https://vibefather.ai/templates/financial-advisor-website?case=18f66f24-5cae-4904-a153-f2da8269bff1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/financial-advisor-website?case=9e891b67-b342-4934-9551-2c48b7ddd7e8&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/financial-advisor-website/9e891b67-b342-4934-9551-2c48b7ddd7e8/shot_desktop.cff7d75e06.webp" width="100%" alt="Financial Advisor Website — Fee-only independent advisor, built by GLM-5.3 in ZCode"></a><br>
 <b>Fee-only independent advisor</b><br>
@@ -55,36 +62,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo tax-focused advisor: set FOCUS to tax-aware investing, rewrite the first service card and the fee table rows, and keep the calculator labeled as sample math.
-- A small-business financial consultant: change FOCUS to cash-flow planning for owners, swap the third service card for your offer and adjust HOURLY to your session rate.
-- A newly independent planner in a new city: set ADVISOR and CITY to your own, replace the portrait with your photo and rewrite the credentials strip with your real designations.
-- A retirement planning practice with a mailing list: keep the day chips and booking form but point the confirmation at your own scheduling or list signup instead of a local save.
+- A solo tax-focused advisor: set FOCUS to tax planning, rewrite the first service card around year-end reviews, and keep the fee table rows tied to HOURLY.
+- A small-business financial consultant: set FOCUS to cash-flow planning for owners, swap the three services for forecasting, payroll planning and exit prep, and keep the booking chips.
+- A newly independent planner: set ADVISOR and CITY to your own practice, replace the invented credentials with your real designations, and keep the sample-math calculator note.
+- A retirement coach for pre-retirees: set FOCUS to retirement income, rewrite the hero promise in plain words, and keep the portrait, fee table and intro-call form.
 
 ## FAQ
 
-### What does the Financial Advisor Website template include besides the hero?
-The Financial Advisor Website template is a single page with a retirement savings calculator, a plain-words fee table, three service cards, a credentials strip and an intro-call booking form. The calculator takes age, monthly contribution and expected return and draws an illustrative growth chart. Every figure carries an illustrative, not financial advice note. The booking form confirms in the browser and saves the day, name and email to the visitor's own device.
-
-### How do I change the advisor name, city and hourly rate in this template?
-The Financial Advisor Website template drives the advisor name, city, focus and hourly rate from four variables: ADVISOR, CITY, FOCUS and HOURLY. Set them to your own values and rewrite the copy in the single content file the template uses for every string, rate, service and credential. The fee table's first row follows HOURLY, and the page title and footer follow ADVISOR and CITY.
-
-### Is the retirement calculator on the Financial Advisor Website template real financial advice?
-No. The retirement calculator on the Financial Advisor Website template is sample math only: it projects a balance year by year to age 85 from age, monthly contribution and expected return, and every figure carries an illustrative, not financial advice note. It runs entirely in the browser with nothing submitted anywhere. Keep the disclaimer visible if you adapt the page for a real practice.
-
-### How do I add a wine club signup to a winery website built with AI?
-The Financial Advisor Website template is not a winery site, so it has no wine club form. Its booking form, day chips and client-side confirmation are the closest pattern to reuse: point that form at your mailing list instead of an intro call. For a winery, start from a template built for food and drink and keep the same habit of one clear action per page.
+### What's included in the Financial Advisor Website template?
+The Financial Advisor Website template is a single-page site with a portrait-anchored hero, a retirement savings calculator with age, monthly contribution and expected-return inputs that draws an illustrative growth chart, a plain-words fee table, three service cards for retirement planning, tax-aware investing and small-business owners, a credentials strip, and an intro-call booking form with day chips that confirms in the browser. Every figure carries an illustrative, not financial advice note.
 
 ### Can I use the Financial Advisor Website template for client work?
-Commercial and client use of the Financial Advisor Website template needs Pro. The template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+Yes, with a Pro membership. The Financial Advisor Website template is a Pro template, so its full prompt and the source code of the demos come with Pro, and Pro covers commercial and client use. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0, and every DESIGN.md is free to read.
+
+### How do I change the advisor name, city and hourly rate in the Financial Advisor Website template?
+The Financial Advisor Website template is driven by four variables: ADVISOR, CITY, FOCUS and HOURLY. Set ADVISOR to your name, CITY to your practice location, FOCUS to your specialty in lowercase, and HOURLY to your session rate as digits. The prompt rewrites the title, hero line, email address, fee table and one FAQ from those values, and all copy lives in one content file.
+
+### Is the retirement calculator on the Financial Advisor Website template real financial advice?
+No. The retirement calculator on the Financial Advisor Website template is sample math only. It takes age, monthly contribution and expected return, then projects a year-by-year balance to age 85 with monthly compounding and draws an illustrative chart. Every figure carries an illustrative, not financial advice note, and nothing is submitted anywhere because everything runs in the browser.
+
+### Is there a free financial advisor website template I can build with AI?
+VibeFather's Financial Advisor Website template is a Pro template, not a free one, so its full prompt and demo source code require Pro. You can still read its public brief, stack and variables, view the live demos built by GLM-5.3 in ZCode, DeepSeek V4.1 Flash in DeepSeek Harness and Gemini 4 Neon in Antigravity, and browse the free templates if you want to start without Pro.
 
 ### How do I build a financial advisor website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add financial-advisor-website, replace [ADVISOR], [CITY], [FOCUS] and [HOURLY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Financial Advisor Website demo?
-The Tax-focused advisor case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Fee-only independent advisor case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Tax-focused advisor case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Fee-only independent advisor case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Financial Advisor Website template use?
-Financial Advisor Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Financial Advisor Website is a single-page site built with Tailwind CSS, React and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Financial Advisor Website template free to use?
 Financial Advisor Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

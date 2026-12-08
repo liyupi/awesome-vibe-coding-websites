@@ -2,7 +2,7 @@
 
 > Responsive boutique stay & cabin booking PWA with sunlit architectural photography, interactive coastal map, pricing, and pass.
 
-<a href="https://vibefather.ai/templates/boutique-stay-booking-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/boutique-stay-booking-mobile-app/f4aa6d21-6ff5-4712-a6a8-7cfb7115c894/webp.7d9412bbbf.webp" width="100%" alt="Boutique Stay Booking Mobile App — Responsive Boutique Stay &amp; Cabin Booking PWA built by GLM-5.4 and Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/boutique-stay-booking-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/boutique-stay-booking-mobile-app/f4aa6d21-6ff5-4712-a6a8-7cfb7115c894/webp.7d9412bbbf.webp" width="100%" alt="Boutique Stay Booking Mobile App — Responsive Boutique Stay &amp; Cabin Booking PWA built by GLM-5.4, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/boutique-stay-booking-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -13,10 +13,10 @@ A sunlit, magazine-grade architectural boutique stay and cabin booking PWA with 
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Mobile App](../../types/mobile-app.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md) |
-| Effects | Maps, Micro-interactions, Custom Svg |
+| Effects | Maps, Custom Svg, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/boutique-stay-booking-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -28,6 +28,13 @@ A sunlit, magazine-grade architectural boutique stay and cabin booking PWA with 
 <b>Alpine &amp; Nordic timber retreat app</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/boutique-stay-booking-mobile-app?case=f4aa6d21-6ff5-4712-a6a8-7cfb7115c894&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/boutique-stay-booking-mobile-app?case=76dcf292-779f-4041-baa7-277dee7c5316&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/boutique-stay-booking-mobile-app/76dcf292-779f-4041-baa7-277dee7c5316/shot_desktop.b013c428c7.webp" width="100%" alt="Boutique Stay Booking Mobile App — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/boutique-stay-booking-mobile-app?case=76dcf292-779f-4041-baa7-277dee7c5316&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/boutique-stay-booking-mobile-app?case=e919933c-7f99-4a4f-8e25-cea5ff04f286&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/boutique-stay-booking-mobile-app/e919933c-7f99-4a4f-8e25-cea5ff04f286/shot_desktop.717cd875ff.webp" width="100%" alt="Boutique Stay Booking Mobile App — Coastal architectural boutique stays, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Coastal architectural boutique stays</b><br>
@@ -56,36 +63,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A coastal cabin collective: set BRAND and REGION to your shoreline, swap the six sample stays for your cabins and point the wishlist at your own shortlist of properties.
-- A hot-spring ryokan group: keep the Hot Springs category, rewrite the amenities grid for onsen access and set CURRENCY to your local symbol.
-- A design-loft host launching a mobile-first PWA: keep the four-tab bottom bar, replace the host portraits with your own SVG illustrations and set MEMBER_NAME to a sample guest.
-- A travel founder testing a booking concept: keep the mock reservation and boarding pass flow, change TAGLINE and the stay feed to the destination you want to pitch.
+- A boutique villa collective: set BRAND and REGION to your portfolio, swap the six stays for your properties and link the reserve button to your own booking inbox.
+- A design cabin rental startup: keep the coastal map but redraw the SVG coastline for your mountain region and adjust nightly rates and the cleaning fee.
+- A hot-spring ryokan group: rename the category pills to your room types, replace the host portraits with your innkeepers and set CURRENCY to your local symbol.
+- An independent travel founder's PWA: set MEMBER_NAME to a sample guest, pre-seed a demo boarding pass and use the wishlist persistence to pitch the app to partners.
 
 ## FAQ
 
-### How do I change the brand name, region and currency in the boutique stay booking app?
-The Boutique Stay Booking Mobile App template keeps its copy and defaults in one content file, so you set BRAND, REGION, TAGLINE, CURRENCY and MEMBER_NAME in one place and they flow through the search header, stay listings, nightly rates and boarding pass. When you change REGION, rewrite the headlines and stay descriptions for the new destination at the same length and tone.
+### How does the interactive coastal map work in the Boutique Stay Booking Mobile App template?
+On tablet and desktop the Boutique Stay Booking Mobile App pairs the stay list with a stylized SVG coastal map. Each of the six stays has its own map coordinates, and hovering or clicking a price pin highlights and focuses that stay in the list. The map is drawn in SVG inside the template, so there are no external map APIs to sign up for or pay for.
 
-### Can I use the Boutique Stay Booking Mobile App template for a client's villa rental business?
-Commercial and client work with the Boutique Stay Booking Mobile App template requires Pro, which also gives you the full prompt and the demo source code. Pro templates show the brief, stack and variables publicly. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client build needs Pro either way.
+### How do I change the brand name, region and currency in the Boutique Stay Booking Mobile App?
+Set BRAND, REGION, TAGLINE, CURRENCY and MEMBER_NAME in the content file, then rewrite the headlines and stay copy to match. BRAND defaults to Hearthstay, REGION to Pacific & Aegean Coasts and CURRENCY to $. The prompt asks you to keep the same length and tone when you swap values, so the editorial layout stays intact.
 
-### How does the booking flow work without a backend?
-The Boutique Stay Booking Mobile App template runs entirely in the browser with no backend or external APIs. Guests pick check-in and check-out dates in the dual-date calendar, the app calculates nightly rate plus cleaning and coastal tax, and Instant Reserve saves the confirmed trip to localStorage and shows a digital check-in boarding pass with a door code, check-in window and SVG QR code.
+### Can I use the Boutique Stay Booking Mobile App template for a client's booking site?
+Commercial and client work needs Pro, and the Boutique Stay Booking Mobile App is a Pro template. Pro shows the full prompt and the design brief publicly to members, and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### What is included in the stay detail view of the booking template?
-Opening a stay in the Boutique Stay Booking Mobile App template shows full architectural photography, written highlights, an amenities grid, a custom SVG editorial host portrait, a guest count picker and the dual-date calendar with live pricing. The template ships with six architectural stays, each mapped to its own photograph and a pin on the stylized SVG coastal map.
+### Where do reservations and wishlists get saved in the Boutique Stay Booking Mobile App?
+The Boutique Stay Booking Mobile App saves confirmed trips, wishlist IDs and traveler preferences in the browser's localStorage, so a reservation survives a refresh and produces a digital check-in boarding pass with a door code, check-in window and SVG QR code. There is no backend, so connecting real availability or payments means adding your own booking service.
 
-### How do I add my own stays and photographs to the boutique booking app?
-Replace the six sample stays in the content file with your own properties, and put your photographs in the public images folder, referencing each one in the same place as the default. Each stay needs its own map coordinates so its price pin lines up on the interactive coastal map, and its nightly rate feeds the calendar calculator.
+### How do I add a wine club signup to a winery website built with AI?
+The Boutique Stay Booking Mobile App is built for stays, not wine clubs, but its pattern transfers: the stay detail sheet already holds an amenities grid and a reserve button, so a winery version would replace the stay feed with tasting flights and point the reserve action at a mailing list form. You would rewrite the content file and swap the six stay photographs for vineyard images.
 
 ### How do I build a boutique stay booking mobile app with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add boutique-stay-booking-mobile-app, replace [BRAND], [REGION], [TAGLINE] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Boutique Stay Booking Mobile App demo?
-The Alpine & Nordic timber retreat app case was built by GLM-5.4 in ZCode; the Coastal architectural boutique stays case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Alpine & Nordic timber retreat app case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Coastal architectural boutique stays case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Boutique Stay Booking Mobile App template use?
-Boutique Stay Booking Mobile App is a single-page site built with React, Tailwind CSS and Vite, with maps, micro-interactions and custom svg. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Boutique Stay Booking Mobile App is a single-page site built with Tailwind CSS, React and Vite, with maps, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Boutique Stay Booking Mobile App template free to use?
 Boutique Stay Booking Mobile App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

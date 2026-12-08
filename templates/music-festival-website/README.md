@@ -2,7 +2,7 @@
 
 > A three-page festival site with a sound-reactive hero, filterable line-up, illustrated map and ticket table.
 
-<a href="https://vibefather.ai/templates/music-festival-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/music-festival-website/a9634369-3148-41b7-a74d-e9cae6af01ee/webp.956a733d36.webp" width="100%" alt="Music Festival Website — Music Festival Site with Audio Visualizer built by MiniMax M4, GLM-5.4, Gemini 4 Carbon, Claude Opus 5.5 and Claude Sonnet 5.5"></a>
+<a href="https://vibefather.ai/templates/music-festival-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/music-festival-website/a9634369-3148-41b7-a74d-e9cae6af01ee/webp.956a733d36.webp" width="100%" alt="Music Festival Website — Music Festival Site with Audio Visualizer built by MiniMax M4, GLM-5.4, Gemini 4 Carbon, Kimi K3.1 Pro, Claude Opus 5.5 and Claude Sonnet 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/music-festival-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,11 +16,11 @@ It suits promoters, venues, city weekends and community music events that want a
 |---|---|
 | Category | [Events & Communities](../../README.md#events--communities) |
 | Site type | [Event](../../types/event.md) |
-| Style | [Dark](../../styles/dark.md), [Playful](../../styles/playful.md) |
-| Effects | Scroll Animation, Generative / Canvas, Marquee |
+| Style | [Playful](../../styles/playful.md), [Dark](../../styles/dark.md) |
+| Effects | Generative / Canvas, Marquee, Scroll Animation |
 | Stack | Vite 5 multi-page + vanilla TypeScript + Tailwind CSS 3.4 + tailwindcss@3.4 + gsap@3 + lucide |
 | Pages | 3 |
-| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/music-festival-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -45,12 +45,17 @@ It suits promoters, venues, city weekends and community music events that want a
 <sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Carbon in Cursor · <a href="https://vibefather.ai/templates/music-festival-website?case=7d2fa76f-4f83-4c69-aba1-386bcbe506eb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/music-festival-website?case=2f423bf2-f78a-4f5f-bf05-0049b9bdcafe&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/music-festival-website/2f423bf2-f78a-4f5f-bf05-0049b9bdcafe/shot_desktop.1bea53312d.webp" width="100%" alt="Music Festival Website — Lakeside indie festival, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Lakeside indie festival</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/music-festival-website?case=2f423bf2-f78a-4f5f-bf05-0049b9bdcafe&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/music-festival-website?case=811158fe-3a14-47f4-a6cb-1d81a9ba99c0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/music-festival-website/811158fe-3a14-47f4-a6cb-1d81a9ba99c0/shot_desktop.edcfa6a3a9.webp" width="100%" alt="Music Festival Website — Lakeside indie festival, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>Lakeside indie festival</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 in Claude Code · <a href="https://vibefather.ai/templates/music-festival-website?case=811158fe-3a14-47f4-a6cb-1d81a9ba99c0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/music-festival-website?case=a0e2ad30-e1dd-4963-a051-0f24e9543ff7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/music-festival-website/a0e2ad30-e1dd-4963-a051-0f24e9543ff7/shot_desktop.bbf4782939.webp" width="100%" alt="Music Festival Website — Tropical bass weekend, built by Claude Sonnet 5.5 in Claude Code"></a><br>
 <b>Tropical bass weekend</b><br>
@@ -79,36 +84,39 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A city weekend festival: set BRAND and EVENT_DATES, then rewrite the line-up and schedule labels for your stages and local genres.
-- A venue running its own summer series: set LOCATION to the venue, use the map page for indoor rooms and bars, and price Day Passes from GA_PRICE.
-- A community music event on a tight budget: keep the poster line-up and ticket table, swap the camping zone for a food-truck row, and point the ticket button at your own seller.
-- A promoter testing a new festival concept: invent a brand and acts, set LINEUP_GENRES, and use the price calculator to compare pass tiers before you commit.
+- A city weekend promoter: set BRAND to the event name, EVENT_DATES to the weekend and LOCATION to the district, then rewrite the acts and map zones for your venues.
+- A community music festival: keep the line-up and schedule structure, lower GA_PRICE, and rewrite LINEUP_GENRES so the invented acts match your local bill.
+- A venue running its own summer series: use the map page for rooms and bars instead of stages and camping, and set the ticket table to your pass types.
+- A marketer testing an event concept: swap the festival name and dates, replace the poster photography, and keep the sound-reactive hero and price calculator as they are.
 
 ## FAQ
 
 ### How does the sound-reactive hero on the Music Festival Website template work?
-The Music Festival Website template's hero shows a festival field with a generative sun drawn over it. Nothing plays until a visitor presses play, then an original eight-bar loop generated by a script in the project runs through the Web Audio API, and the sun and its ring of bars follow live frequency data. Pause and mute stay within reach, and the visuals keep moving when muted.
+The Music Festival Website template opens on a festival field photograph with a generative sun drawn over it. Nothing plays until the visitor presses play; then an original eight-bar loop, generated by a script in the project, runs through the Web Audio API and the sun and its ring of bars follow live frequency data. Pause and mute stay within reach, and muting keeps the visuals moving.
 
-### Can I change the festival name, dates and ticket prices in the Music Festival Website template?
-Yes. The Music Festival Website template is built around five variables: BRAND, EVENT_DATES, LOCATION, LINEUP_GENRES and GA_PRICE. Setting GA_PRICE to your 3-Day General pass price sets the currency symbol and derives the Day Pass, Camp Weekend and Golden Hour VIP prices from it. The day tabs and schedule labels are derived from EVENT_DATES, so change the dates in one place.
+### What does the line-up section of the Music Festival Website template include?
+The Music Festival Website template lays the line-up out like a poster, with type size stepping down by billing tier and names reflowing when you filter by day. Hovering an act, or tapping on a phone, shows an artist photo, a small live waveform and a short synthesized snippet. A dense three-day schedule follows on a flat yellow field.
+
+### Can I use the Music Festival Website template for a client's event?
+Commercial and client use of the Music Festival Website template needs Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use only.
+
+### How do I change the festival name, dates and ticket prices in the Music Festival Website template?
+Set BRAND to the festival name, EVENT_DATES to three consecutive days, LOCATION to the site and town, LINEUP_GENRES to the genres on the bill and GA_PRICE to the 3-Day General pass price. The Music Festival Website template derives the day tabs, schedule labels and the other three pass prices from those values, and you rewrite the invented acts, map labels and prices to match.
+
+### What is the illustrated map page in the Music Festival Website template for?
+The Music Festival Website template's map page is an illustrated inline SVG of the grounds with stages, food, camping, water and first aid. Legend filters narrow what is shown, and a detail panel opens on a selected place. It helps visitors work out how the site fits together before they buy a pass, and the labels follow the LOCATION you set.
 
 ### Is there a music festival website template I can build with AI?
-Yes. VibeFather publishes the Music Festival Website template as a full prompt you hand to an AI coding agent. The prompt describes three pages, a sound-reactive hero, a filterable poster-style line-up, an illustrated SVG site map and a ticket table with a price calculator. Demos on the page were built from that prompt in Claude Code, Cursor, ZCode and MiniMax Code.
-
-### What does the illustrated map page in the Music Festival Website template include?
-The map page of the Music Festival Website template is an inline SVG illustration of the grounds with stages, food, camping, water and first aid marked. It has legend filters so visitors can show one kind of place at a time and a detail panel that opens when a spot is selected. Map labels follow the LOCATION variable, so the lake and place names match your site.
-
-### Can I use the Music Festival Website template for a client's event site?
-The Music Festival Website template is a Pro template. Commercial and client work needs Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so a paid client project needs Pro.
+Yes. The Music Festival Website template on VibeFather is a three-page festival site with a sound-reactive hero, filterable line-up, illustrated map and ticket table. You add it with the command npx vibefather add music-festival-website, or start from the published prompt and direct an AI coding agent through the sections in order.
 
 ### How do I build a music festival website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add music-festival-website, replace [BRAND], [EVENT_DATES], [LOCATION] and [LINEUP_GENRES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Music Festival Website demo?
-The Lakeside indie festival case was built by MiniMax M4 in MiniMax Code; the Lakeside indie festival case was built by GLM-5.4 in ZCode; the Lakeside indie festival case was built by Gemini 4 Carbon in Cursor; the Lakeside indie festival case was built by Claude Opus 5.5 in Claude Code; the Tropical bass weekend case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Lakeside indie festival case was built by MiniMax M4 in MiniMax Code; the Lakeside indie festival case was built by GLM-5.4 in ZCode; the Lakeside indie festival case was built by Gemini 4 Carbon in Cursor; the Lakeside indie festival case was built by Kimi K3.1 Pro in Kimi Code; the Lakeside indie festival case was built by Claude Opus 5.5 in Claude Code; the Tropical bass weekend case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Music Festival Website template use?
-Music Festival Website is a 3-page site built with GSAP, Tailwind CSS and Plain HTML, with scroll animation, generative / canvas and marquee. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Music Festival Website is a 3-page site built with GSAP, Tailwind CSS and Plain HTML, with generative / canvas, marquee and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Music Festival Website template free to use?
 Music Festival Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

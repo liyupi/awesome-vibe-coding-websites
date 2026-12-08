@@ -61,27 +61,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A payments startup: set BRAND to your API name, PRODUCT to payment intents, and rewrite the eight endpoint blocks for charges, refunds and webhooks with matching parameter tables.
-- An internal platform team: keep the three-column layout, replace the default endpoints with your service's routes, and add your own key header line in the getting-started block.
-- A developer tools company: use VERSION for your API version path, swap the code samples to your SDK's install command, and update the errors block to list your real status codes.
-- A solo founder shipping a JSON API: set BRAND and PRODUCT, trim the eight endpoint blocks to the routes you have live, and keep the copy buttons so early users can paste a first request.
+- For a payments startup: set BRAND to your API, swap the expenses endpoints for charges, refunds and webhooks, and rewrite the parameter tables to match your schema.
+- For an internal platform team: use PRODUCT to name the service, keep the search and on-this-page rail, and document only the endpoints your other teams call.
+- For a founder launching a developer tool: point VERSION at your first public release and rewrite the getting-started block around the install command and key header.
+- For a data or analytics API: replace the code samples with your query endpoints and use the response examples to show real JSON shapes with status chips.
 
 ## FAQ
 
-### What sections does the API Reference Docs Site template include?
-The API Reference Docs Site template is one page with three columns: a sticky left navigation of endpoint groups with instant search, a center reading column, and a right-hand on-this-page rail. The center column holds a getting-started block with base URL, install command and three quickstart steps, then eight endpoint blocks. Each endpoint block has method chips, paths, descriptions, parameter tables, curl/JavaScript/Python code tabs with copy buttons, and response examples with status chips and collapsible JSON. An errors block and footer close the page.
+### How do I change the brand name, base URL and API key header in the API Reference Docs Site?
+Set the BRAND, PRODUCT and VERSION variables in the content file. The template builds the base URL as api.<brand>.dev/<version>, the npm package as @<brand>/client and the key header as a Bearer token from the brand slug, so every install command, sample request and response URL rewrites itself. Nothing hard-codes the brand name, so you never edit samples by hand.
 
-### How do I change the API name, product and version in the template?
-Set BRAND, PRODUCT and VERSION in the content file to your own values. BRAND drives the wordmark, page title, base URL, npm package, key header and every sample command, so changing it rewrites the commands and URLs together. PRODUCT names what the API serves and rewrites the getting-started copy, group descriptions and endpoint one-liners. VERSION sets the path prefix and version chip. Rewrite the default expenses copy for your domain so the descriptions and parameter tables stay honest.
-
-### Can I use the API Reference Docs Site template for a client project?
-Commercial and client use of the API Reference Docs Site template needs Pro. Pro templates show the brief, stack and variables publicly, and the full prompt plus the source code of the demos come with Pro membership. The free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only. If you are building documentation for a paying client, use a Pro membership before you adapt the template.
+### Can I use the API Reference Docs Site template for my own REST API instead of the expenses example?
+Yes. The default documents an invented expenses API, but the structure fits any REST API: eight endpoint blocks with method chips, paths, parameter tables (name, type, required, default, description), curl, JavaScript and Python tabs, and response examples with status chips. Replace the endpoint entries in the content file with your own routes and the page follows. The three-column layout stays the same.
 
 ### How does the instant search work in the API Reference Docs Site template?
-Search in the API Reference Docs Site template runs entirely in the browser. Typing in the search box filters the left navigation live, dimming non-matching items, and Enter focuses the first match's endpoint block while Escape clears the query. With an active query, non-matching endpoint blocks in the reading column fade and a sticky results bar with a clear action appears above the column. Matching checks endpoint titles, paths, groups, parameter names and descriptions, so no network calls are made.
+Search runs entirely in the browser against endpoint titles, paths, groups, parameter names and descriptions. Typing filters the left navigation live, dims non-matching items and fades non-matching endpoint blocks in the reading column, with a sticky results bar above it. Enter jumps to the first match, Escape clears the query. No network calls, no search service and no index to rebuild.
 
-### What should I change first when adapting the API Reference Docs Site template?
-Start with the three variables, then replace the eight default endpoint blocks with your own endpoints in the content file. Each endpoint needs a method, path, title, description, parameter rows with name, type, required, default and description, samples for curl, JavaScript and Python, and response examples with status codes. Keep the samples matching the parameter tables so a developer can copy one and get a successful call. Then update the errors block and getting-started steps to match your API.
+### Can I use the API Reference Docs Site for client work?
+Commercial and client use of the API Reference Docs Site needs Pro. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so agency or client projects fall under the Pro terms.
+
+### What should I update first after generating the API Reference Docs Site?
+Start with BRAND, PRODUCT and VERSION, then replace the eight endpoint entries with your real routes, parameters and response bodies. Check that the copy buttons return the active tab's text and that the response status chips match your actual codes. Search ranks against titles, paths and parameter names, so give each endpoint a clear title and group before you test it.
 
 ### How do I build an API reference docs site with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add api-reference-docs-site, replace [BRAND], [PRODUCT] and [VERSION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -90,7 +90,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add api-referenc
 The Expenses API reference case was built by Kimi K3.1 Pro in Kimi Code; the Forms API reference case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Expenses API reference case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the API Reference Docs Site template use?
-API Reference Docs Site is a single-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+API Reference Docs Site is a single-page site built with Tailwind CSS, React and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the API Reference Docs Site template free to use?
 API Reference Docs Site is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -10,7 +10,7 @@ A hushed architectural luxury flagship for a Nordic-Japanese thermal bathhouse a
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, Micro-interactions |
@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Nordic bathhouse: set BRAND and LOCATION, then rewrite the Three-Chamber Tour for your basalt hall, cedar sauna and cold plunge courtyard.
-- A luxury wellness resort: replace the soaking pass tiers with your own day passes and private suites, and adjust DAY_PASS_PRICE.
-- A boutique sauna studio: keep the Thermal Circuit Planner but swap the three rituals for your own session lengths and temperatures.
-- A ryokan thermal retreat: rewrite the Material Dossier around your cedar, stone and water sources, and set CONCIERGE_EMAIL to your reservations inbox.
+- A boutique Nordic sauna: set BRAND to your house name, LOCATION to your coastline, and rewrite the three-chamber tour for your own sauna, plunge and lounge rooms.
+- A ryokan thermal retreat: swap the hero photograph for your bathhouse, adjust DAY_PASS_PRICE, and relabel the ritual paces to match your soaking and tea ceremonies.
+- A wellness resort spa: keep the booking drawer but change the pass cards to treatment suites, and point CONCIERGE_EMAIL at your reservations inbox.
+- A hospitality architect's portfolio: replace the material dossier with your built projects and use the circuit planner as an interactive concept study for clients.
 
 ## FAQ
 
-### How do I change the brand name, location and soaking pass price in the Architectural Thermal Spa Retreat template?
-The Architectural Thermal Spa Retreat template keeps its main settings in five variables: BRAND, LOCATION, HERO_HEADLINE, DAY_PASS_PRICE and CONCIERGE_EMAIL. Set BRAND to your bathhouse name, LOCATION to your setting, and DAY_PASS_PRICE to your starting soaking pass figure. The prompt asks you to rewrite every headline, paragraph, label and image for your values, keeping the same length, tone and structure.
+### What is included in the Architectural Thermal Spa Retreat template?
+The Architectural Thermal Spa Retreat template is a single landing page with six architectural photographs, a three-chamber tour of the thermal basalt hall, hinoki sauna and cold plunge courtyard, an interactive Thermal Circuit Planner with a live ritual timer, a soaking pass booking drawer that saves to localStorage, a material dossier and an etiquette FAQ. The stack is Vite, React, TypeScript and Tailwind CSS, with no backend.
 
-### What does the interactive Thermal Circuit Planner actually do?
-The Thermal Circuit Planner lets visitors pick a Ritual Pace — Restorative 60m, Nordic Contrast 90m or Deep Twilight 120m — and then inspect the exact temperature transitions and physiological guidance for that circuit. A calm interactive phase countdown timer runs alongside it, so a visitor can follow the ritual step by step. The three rituals and their phase durations and temperatures live in the content file, ready for your own circuits.
+### How does the Thermal Circuit Planner and booking drawer work for a spa site?
+The Thermal Circuit Planner lets visitors pick a ritual pace such as Restorative 60m, Nordic Contrast 90m or Deep Twilight 120m, then shows the temperature transitions and runs a calm phase countdown timer. The soaking pass cards open a slide-over reservation drawer for date window, guest count, pass selection and botanical tea pairing, saved in localStorage with a booking folio code. No server is involved.
 
-### How does the soaking pass booking work without a backend?
-The Seasonal Soaking Pass and Private Suite cards open a slide-over Reservation Drawer where a guest chooses a date window, guest count from 1 to 4, pass selection and a botanical tea pairing. The selection persists in localStorage and produces an instant booking folio code. There is no server or external API, so reservations are captured on the visitor's device rather than sent to a booking system.
+### Can I use the Architectural Thermal Spa Retreat template for a real bathhouse or hotel client?
+The Architectural Thermal Spa Retreat template is a Pro template. Commercial and client use needs Pro, which also gives you the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. For a real bathhouse or hotel, set the brand, location, headline, pass price and concierge email, then rewrite the sample copy for the venue.
 
-### Can I adapt the Architectural Thermal Spa Retreat template for a boutique sauna or wellness resort?
-Yes. The Architectural Thermal Spa Retreat template suits architectural bathhouses, luxury wellness resorts, boutique Nordic saunas and ryokan thermal retreats. Swap the Three-Chamber Architectural Tour for your own rooms, rewrite the material dossier around your finishes, and replace the soaking pass tiers and botanical add-ons with your own offerings. Keep the whispered, elemental tone and avoid loud spa discount language.
+### What should I change first to turn this template into my own thermal spa or sauna brand?
+Start with the five variables: BRAND, LOCATION, HERO_HEADLINE, DAY_PASS_PRICE and CONCIERGE_EMAIL. Then replace the six architectural photographs with your own basalt, cedar and steam images, and rewrite the three-chamber tour, material dossier, soaking pass tiers and etiquette FAQ in the content file so every temperature, ritual length and price matches your venue.
 
-### What should I change first in the Architectural Thermal Spa Retreat template?
-Start with the five variables, then the hero photograph and headline, since the full-bleed basalt pool image sets the whole mood. Next rewrite the Three-Chamber Architectural Tour and the Architectural Material Dossier for your own spaces and finishes, then update the soaking pass tiers, botanical pairings and Quiet Etiquette FAQ. The concierge email should point to a mailbox you actually monitor.
+### How do I build a luxury wellness spa website with an AI coding agent?
+Use the Architectural Thermal Spa Retreat prompt with an AI coding agent such as Claude Code, Codex or Cursor. It gives the agent a brief, stack, variables and section list for a Nordic-Japanese bathhouse, so the agent produces a working Vite and React landing page with the circuit planner and booking drawer. Four demos on the page were built by GLM-5.4, MiniMax M4, Kimi K3.1 Pro and GPT-6.2 Sol.
 
 ### How do I build an architectural thermal spa retreat with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architectural-thermal-spa-retreat, replace [BRAND], [LOCATION], [HERO_HEADLINE] and [DAY_PASS_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add architectura
 The Sora Onsen — Nordic Basalt Sauna House case was built by MiniMax M4 in MiniMax Code; the Kuro & Cedar — Architectural Thermal Sanctuary case was built by GLM-5.4 in ZCode; the Kuro & Cedar — Architectural Thermal Sanctuary case was built by GPT-6.2 Sol in Codex; the Sora Onsen — Nordic Basalt Sauna House case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Architectural Thermal Spa Retreat template use?
-Architectural Thermal Spa Retreat is a single-page site built with React, Tailwind CSS and Vite, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Architectural Thermal Spa Retreat is a single-page site built with Tailwind CSS, React and Vite, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Architectural Thermal Spa Retreat template free to use?
 Architectural Thermal Spa Retreat is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
@@ -107,4 +107,4 @@ Yes. Every Architectural Thermal Spa Retreat build was tested on a phone-sized s
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Architectural Thermal Spa Retreat on VibeFather](https://vibefather.ai/templates/architectural-thermal-spa-retreat?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All templates](../../README.md) · [More Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) · [Architectural Thermal Spa Retreat on VibeFather](https://vibefather.ai/templates/architectural-thermal-spa-retreat?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

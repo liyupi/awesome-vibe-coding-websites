@@ -2,7 +2,7 @@
 
 > A warm leasing site with live floor-plan filters, clear availability, and simple tour scheduling.
 
-<a href="https://vibefather.ai/templates/apartment-leasing-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/apartment-leasing-website/6c7aa740-d2c6-412d-aa7d-6fee8f186b83/webp.8c956ba2bd.webp" width="100%" alt="Apartment Leasing Website — Apartment Leasing with Floor Plan Filters built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/apartment-leasing-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/apartment-leasing-website/728c0aa1-8dbd-4404-b389-d5a7b94dc9ea/webp.43ec3a4345.webp" width="100%" alt="Apartment Leasing Website — Apartment Leasing with Floor Plan Filters built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/apartment-leasing-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,7 +22,7 @@ Six generated architectural images create one consistent property shoot. Brand, 
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/apartment-leasing-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -30,10 +30,17 @@ Six generated architectural images create one consistent property shoot. Brand, 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/apartment-leasing-website?case=728c0aa1-8dbd-4404-b389-d5a7b94dc9ea&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/apartment-leasing-website/728c0aa1-8dbd-4404-b389-d5a7b94dc9ea/shot_desktop.b0b8401083.webp" width="100%" alt="Apartment Leasing Website — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/apartment-leasing-website?case=728c0aa1-8dbd-4404-b389-d5a7b94dc9ea&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/apartment-leasing-website?case=6c7aa740-d2c6-412d-aa7d-6fee8f186b83&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/apartment-leasing-website/6c7aa740-d2c6-412d-aa7d-6fee8f186b83/shot_desktop.8d9ff17027.webp" width="100%" alt="Apartment Leasing Website — Courtyard apartment residences, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Courtyard apartment residences</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/apartment-leasing-website?case=6c7aa740-d2c6-412d-aa7d-6fee8f186b83&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/apartment-leasing-website?case=a8a78feb-6fe2-4d85-95b5-4663751ba32b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/apartment-leasing-website/a8a78feb-6fe2-4d85-95b5-4663751ba32b/shot_desktop.0610c9d9ba.webp" width="100%" alt="Apartment Leasing Website — Waterfront loft residences, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Waterfront loft residences</b><br>
@@ -63,36 +70,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent landlord with one building: set BRAND and STARTING_RENT, trim the eight units to your actual vacancies, and point LEASING_EMAIL at your inbox.
-- A waterfront loft residence: set PROPERTY_TYPE to loft homes, rewrite the hero and neighborhood copy for the waterfront, and swap the six images for your own shoot.
-- A small property management team: keep all four floor plans, update the availability table with your real move-in dates, and route tour requests to your scheduling tool.
-- A leasing marketer testing a new building: change LOCATION and TOUR_HOURS, draft alternate amenity copy, and compare the courtyard and loft demo variants before launch.
+- An independent landlord with one walk-up: set BRAND and PROPERTY_TYPE to your building, reduce the inventory to your actual units, and keep the tour form pointed at your email.
+- A leasing team for a loft conversion: use the waterfront loft demo as a starting point, rewrite amenities for studio and live-work spaces, and set STARTING_RENT to your lowest loft.
+- A property manager handling several small communities: duplicate the content file per building, change LOCATION and neighborhood copy, and link each page from a shared leasing email.
+- A marketer launching a new residential development: swap the six architectural images for your own shoot, set TOUR_HOURS to your open-house schedule, and filter plans by move-in date.
 
 ## FAQ
 
-### How does the floor-plan finder work on the Apartment Leasing Website template?
-The Apartment Leasing Website template filters four floor plans and eight units by bedrooms, maximum rent and desired move-in date. Visitors narrow the inventory, plan cards show size, price and availability, and each card links to the matching rows in the availability table. Availability is stored as day offsets from the visitor's local date, so the move-in filter and tour calendar stay current without a backend.
+### How do I adapt the Apartment Leasing Website template to my own building?
+Set the six variables first: BRAND, PROPERTY_TYPE, LOCATION, STARTING_RENT, TOUR_HOURS and LEASING_EMAIL. Then rewrite the property copy, inventory, amenities, neighborhood items and contact details in the single content file so the four floor plans and eight units match your real rents and move-in timing. The layout, colors, type and motion stay as designed, so you only replace words, numbers and images.
 
-### Can a renter book a tour through the Apartment Leasing Website without a backend?
-Yes. On the Apartment Leasing Website template a visitor can carry a selected unit into the tour form, choose an in-person or video tour, and see an on-device confirmation. Nothing is sent to a server, so the request is not delivered anywhere by default. To receive real tour requests you would connect the form to your own scheduling or email service, which the template leaves out of scope.
+### How does the floor-plan finder on the Apartment Leasing Website work?
+The floor-plan finder filters four layouts and eight concrete units by bedrooms, maximum rent and desired move-in date. Plan cards show size, price and availability, and each card connects to the matching rows in the availability table. Availability is stored as day offsets from the visitor's local date, so the move-in filter and the tour calendar both stay current without a backend or database.
 
-### What do I need to change first to make the Apartment Leasing Website my own building?
-Start with the variables: set BRAND, PROPERTY_TYPE, LOCATION, STARTING_RENT, TOUR_HOURS and LEASING_EMAIL to your property. Then edit the single content file for property copy, the four floor plans, the eight units, amenities, neighborhood items and contact details. Keep inventory consistent with your starting rent, and replace the six architectural images with your own property shoot so the page reads as one residence.
+### Is there a free apartment rental website template I can build with AI?
+The Apartment Leasing Website is a Pro template on VibeFather, so its full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but commercial or client work needs Pro. The page shows the brief, stack and variables publicly so you can judge the fit before upgrading.
 
-### Is there an apartment rental website template I can use for a loft building or small rental community?
-The Apartment Leasing Website template adapts to lofts, courtyard residences and small rental communities by changing PROPERTY_TYPE and the property copy. The live demos show a courtyard apartment residence built by Kimi K3.1 Pro and a waterfront loft residence built by DeepSeek V4.1 Flash, both from the same prompt. Keep the floor-plan finder and availability table, and rewrite the neighborhood section for your actual area.
+### Can I use the Apartment Leasing Website template for a client's rental property?
+Yes, with Pro. Commercial and client use of the Apartment Leasing Website requires a Pro membership, which unlocks the full prompt and the source code of the demos. You can then change the brand, location, rents, inventory and leasing email for each client and keep the same layout and interactions. Free personal use does not cover paid client projects.
 
-### How do I add a lease agreement example or application step to the Apartment Leasing Website?
-The Apartment Leasing Website template ends at the tour request and does not include a lease agreement or application form. To add one, create a new section in the content file for your lease terms or a link to your application, then place it after the availability table or near the tour form. The template has no backend, so a real application needs an external form or document service you link to.
+### How do tour requests work on the Apartment Leasing Website without a backend?
+Visitors carry a selected unit into the tour form, choose an in-person or video tour, and get an on-device confirmation. The form runs entirely in the browser with no server code or external APIs, so nothing is submitted anywhere. To receive real requests, connect the form to your own mailing list or booking tool, or point visitors to the LEASING_EMAIL address instead.
 
 ### How do I build an apartment leasing website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add apartment-leasing-website, replace [BRAND], [PROPERTY_TYPE], [LOCATION] and [STARTING_RENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Apartment Leasing Website demo?
-The Courtyard apartment residences case was built by Kimi K3.1 Pro in Kimi Code; the Waterfront loft residences case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Courtyard apartment residences case was built by Kimi K3.1 Pro in Kimi Code; the Waterfront loft residences case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Apartment Leasing Website template use?
-Apartment Leasing Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Apartment Leasing Website is a single-page site built with Tailwind CSS, React and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Apartment Leasing Website template free to use?
 Apartment Leasing Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

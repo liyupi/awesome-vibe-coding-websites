@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A coding bootcamp: set BRAND to your school, replace the 12 seeded pens with lesson exercises and use DEFAULT_AUTHOR for instructor attribution on starter sketches.
-- A creative coding portfolio: set BRAND and TAGLINE to your studio, keep the Three.js starter as the landing sketch and link the gallery pens as project case studies.
-- A front-end course site: use EXPORT_PREFIX for student download naming, swap the starter templates for assignment scaffolds and keep the console panel for teaching runtime errors.
-- A design systems team: set BRAND to your library name, seed the gallery with component interaction pens and use URL sharing to send reproducible snippets to reviewers.
+- A coding bootcamp: set BRAND to your school, replace the 12 seeded pens with lesson exercises, and set DEFAULT_AUTHOR to each cohort's handle.
+- A creative coding instructor: keep the Three.js starter, swap the CSS Kinetic Art pen for your workshop sketch, and share exercises through the URL hash.
+- A front-end team lead: set EXPORT_PREFIX to your project slug and use the ZIP export so juniors hand in index.html, style.css and script.js.
+- A portfolio owner: rename BRAND to your studio, put your best canvas and Three.js pens in the gallery, and link the shared URLs from your case studies.
 
 ## FAQ
 
-### What is included in the Online Code Playground template?
-The Online Code Playground template is a dark-mode HTML, CSS and JavaScript sandbox with resizable syntax-highlighted editor panes, HTML tag autocomplete, a sandboxed live iframe preview, a line-numbered console that captures logs and runtime errors, five starter templates including a locally bundled Three.js scene, layout switching, localStorage autosave, URL hash sharing, client-side ZIP export and a gallery of 12 seeded interactive pens across two pages.
+### Is there a free online code playground template I can build with AI?
+The Online Code Playground template on VibeFather is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and you can build it with an AI coding agent using the published prompt or the command npx vibefather add online-code-playground. Commercial or client use requires Pro.
 
-### Can I share a playground project with someone using a link?
-Yes. The Online Code Playground template encodes the HTML, CSS and JavaScript into the URL hash when you press Share URL, then copies the link. Opening that link decodes the project directly from the hash and loads it into the editor, so the person you send it to sees the same code without any account, backend or server involved.
+### How does the live console and preview work in the Online Code Playground template?
+The Online Code Playground template renders your HTML, CSS and JavaScript in a sandboxed iframe and captures console.log, console.warn, console.error, uncaught errors and unhandled promise rejections with exact script line numbers. The line-numbered console panel shows timestamped entries with filter pills and a mint execution status badge that reads out elapsed milliseconds on each run.
 
-### How do I rename the playground and change the default author?
-Set the BRAND variable to your playground name, which appears in the top IDE bar, document titles and exported README. TAGLINE fills the gallery banner and starter metadata, DEFAULT_AUTHOR sets the creator handle on new sketches and gallery attribution, and EXPORT_PREFIX sets the base filename for ZIP downloads. Change all four in the content file before building.
+### Can the Online Code Playground template share code by URL and export a ZIP file?
+The Online Code Playground template encodes the full HTML, CSS and JavaScript into the URL hash behind a Share URL button that copies the link, and decodes shared projects on load. Export .zip builds a real client-side archive containing index.html, style.css and script.js, named with the EXPORT_PREFIX variable, with no server involved.
 
-### Does the Online Code Playground template need a backend or external CDN?
-No. The Online Code Playground template builds to static files with no backend, server code or external APIs. Three.js is bundled locally so sandboxed previews run offline with zero CDN calls, and fonts are bundled through Vite. Autosave uses localStorage, sharing uses the URL hash, and ZIP export runs entirely in the browser, so you can host the built files on any static host.
+### What starter templates and gallery pens come with the Online Code Playground template?
+The Online Code Playground template ships 5 starter templates: Canvas Particle Wave, 3D Three.js Scene, CSS Kinetic Art, Interactive Form and Blank. The gallery holds 12 seeded interactive pens covering Canvas animations, Three.js scenes, CSS art, interactive forms, audio synths and mini-games, each opening straight into the editor and running live.
 
-### Is the Online Code Playground template free to use?
-The Online Code Playground template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client use needs Pro, which also gives Pro members the full prompt and the source code of the demos. The brief, stack and variables are shown publicly on the template page.
+### What should I change first in the Online Code Playground template for my own teaching site?
+Set BRAND, TAGLINE, DEFAULT_AUTHOR and EXPORT_PREFIX in the content file first, since they drive the top command bar, document titles, gallery banner, new sketch attribution and ZIP filenames. Then replace the 12 seeded pens and 5 starter templates in the pens data file with your own exercises so students open into your material.
 
 ### How do I build an online code playground with AI?
 Copy the prompt from this page or run npx vibefather add online-code-playground, replace [BRAND], [TAGLINE], [DEFAULT_AUTHOR] and [EXPORT_PREFIX] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add online-code-playground,
 The LoomLab case was built by GPT-6.2 Sol in Codex; the SparkBench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Online Code Playground template use?
-Online Code Playground is a 2-page site built with React, Tailwind CSS and Three.js, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Online Code Playground is a 2-page site built with Tailwind CSS, Three.js and React, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Online Code Playground template for a client or a business?
 The Online Code Playground prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A prefab CLT cabin builder: set BRAND and STUDIO_REGION to your own, replace the three typologies with your real cabin sizes and link the dossier drawer to your inquiry inbox.
-- A sustainable modular home architect: keep the off-grid estimator, swap the cladding options for your own material specs and rewrite the craft monograph around your built projects.
-- A wilderness retreat developer: point BASE_TURNKEY at your smallest unit, retitle the crane timeline for your site logistics and use the consultation band to collect landowner feasibility requests.
-- An architectural real-estate studio: change HERO_HEADLINE to your region, replace the basswood model image with your own model photography and keep the SVG floor plan as the signature interaction.
+- A prefab timber cabin builder: set BRAND and STUDIO_REGION to your territory, then rewrite the three typologies and cladding options to match your own kit range and pricing.
+- A sustainable modular home architect: keep the configurator but swap the off-grid add-ons for your own energy and sauna packages, and replace the built-works plates with your completed projects.
+- A wilderness retreat developer: use the crane-assembly timeline to show your delivery schedule and point the consultation band at your land-acquisition email.
+- An architecture student or portfolio: set HERO_HEADLINE to a thesis title, reduce BASE_TURNKEY to a study figure and use the basswood model image for your own physical models.
 
 ## FAQ
 
-### How does the cabin configurator on the Nordic Architectural Timber Cabin Studio template work?
-The Nordic Architectural Timber Cabin Studio template includes a Cabin Footprint & Off-Grid Energy Configurator. Visitors switch between the 32m² Solo Studio, 58m² Two-Bay Forest Pavilion and 94m² Courtyard Retreat, choose charred larch, silver cedar or zinc cladding, and toggle solar, a sauna wing or a wood-burning hearth. An SVG floor plan redraws with dimensions, U-value, stored carbon, crane days and a live turnkey estimate saved in localStorage.
+### What does the Cabin Footprint & Off-Grid Energy Configurator actually do?
+The configurator lets a visitor switch between three cabin typologies: the 32m² Solo Studio, the 58m² Two-Bay Forest Pavilion and the 94m² Courtyard Retreat. Choosing a cladding (charred larch, silver cedar or standing-seam zinc) and off-grid add-ons such as roof solar, a cedar sauna wing or a wood-burning hearth redraws an architectural SVG floor plan and updates the U-value, stored CLT carbon tons, crane assembly days and turnkey estimate. Selections persist in the browser through localStorage.
 
-### Can I use this cabin studio template for a real architecture practice and client projects?
-The Nordic Architectural Timber Cabin Studio template is a Pro template. Commercial and client use needs Pro, which also gives you the full prompt and the source code of the demos. The brief, stack and variables are shown publicly so you can judge the fit before subscribing. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### How do I change the starting cabin price and studio details in this template?
+The Nordic Architectural Timber Cabin Studio template keeps its editable values in one content file. Set BASE_TURNKEY to your own 32m² starting figure, BRAND to your studio name, STUDIO_REGION to your cities, HERO_HEADLINE to your own headline and STUDIO_EMAIL to the address that should receive site feasibility inquiries. The default copy is written around the fictional Skog & Spant studio, so rewrite the headlines and paragraphs to match your values while keeping the layout and tone.
 
-### What should I change first to make the cabin studio template my own?
-Start with the five variables: set BRAND to your studio name, STUDIO_REGION to your cities, HERO_HEADLINE to a short architectural line, BASE_TURNKEY to your starting studio price and STUDIO_EMAIL to your inquiry address. Then rewrite the headlines, paragraphs and labels in the content file to match, since the default copy is written for the fictional Skog & Spant studio.
+### Can I use this cabin studio template for a real architecture practice or client project?
+The Nordic Architectural Timber Cabin Studio template is a Pro template. Its brief, stack and variables are shown publicly, while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, but commercial and client work needs Pro. That makes Pro the route for a working architecture practice or a paid client build.
 
-### Which sections and photographs come with the Nordic Architectural Timber Cabin Studio template?
-The Nordic Architectural Timber Cabin Studio template is a single landing page with a twilight hero, the configurator, a Three-Plate Built Works & Craft Monograph covering a Douglas fir hearth, CNC CLT mortise joinery and a fjord sauna deck, a factory prefab to 4-day crane assembly timeline beside a basswood scale model image, and a site feasibility consultation band. Six Nordic twilight and timber-craft photographs ship with it.
+### Which parts of the page should I change first to make it my own studio?
+Start with the five variables: BRAND, STUDIO_REGION, HERO_HEADLINE, BASE_TURNKEY and STUDIO_EMAIL. Then replace the six photographs, including the twilight hero cabin and the basswood scale model, with your own project imagery. Rewrite the three built-works entries and the four crane-assembly stages so they describe your typologies and your construction process, and check that the configurator's cladding and add-on options match what you actually offer.
 
-### How do I set up the consultation inquiry and estimate saving for a cabin studio site?
-The Nordic Architectural Timber Cabin Studio template has no backend or external APIs. Set STUDIO_EMAIL to the address that should receive site inquiries, and the Site Consultation Drawer and feasibility band point there. Configurator choices and the turnkey estimate persist in the visitor's browser through localStorage, so they stay in place on return visits without a server.
+### How does the site turn visitors into site feasibility inquiries?
+The Nordic Architectural Timber Cabin Studio template is built for lead generation. A visitor configures a cabin typology, cladding and off-grid add-ons, and the choices are saved into a slide-over Site Dossier Drawer kept in localStorage. The page closes with a Site Feasibility Consultation Band that points to the studio inquiry email, so a landowner can send the dossier details straight to the studio. The crane-assembly timeline and built-works monograph support that conversion with proof of process.
 
 ### How do I build a nordic architectural timber cabin studio with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add nordic-architectural-timber-cabin-studio, replace [BRAND], [STUDIO_REGION], [HERO_HEADLINE] and [BASE_TURNKEY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add nordic-archi
 The Furu & Fjord — Wilderness Shelters case was built by MiniMax M4 in MiniMax Code; the Skog & Spant — Nordic CLT Cabins case was built by GLM-5.4 in ZCode; the Skog & Spant — Nordic CLT Cabins case was built by GPT-6.2 Sol in Codex; the Furu & Fjord — Wilderness Shelters case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Nordic Architectural Timber Cabin Studio template use?
-Nordic Architectural Timber Cabin Studio is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Nordic Architectural Timber Cabin Studio is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Nordic Architectural Timber Cabin Studio template free to use?
 Nordic Architectural Timber Cabin Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

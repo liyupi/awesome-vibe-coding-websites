@@ -2,7 +2,7 @@
 
 > Nautical roguelike deckbuilder where a lighthouse keeper climbs storm-wrecked floating islands with 60 cards and 20 relics.
 
-<a href="https://vibefather.ai/templates/roguelike-deckbuilder-card-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/roguelike-deckbuilder-card-game/c43e059d-ae22-4a3f-b588-2a44d7daf782/webp.48fdc7334c.webp" width="100%" alt="Roguelike Deckbuilder Card Game — Browser Roguelike Deckbuilder Card Game built by GPT-6.2 Sol and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/roguelike-deckbuilder-card-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/roguelike-deckbuilder-card-game/c43e059d-ae22-4a3f-b588-2a44d7daf782/webp.48fdc7334c.webp" width="100%" alt="Roguelike Deckbuilder Card Game — Browser Roguelike Deckbuilder Card Game built by GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/roguelike-deckbuilder-card-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -13,10 +13,10 @@ A complete browser-playable roguelike deckbuilder set on a storm-wrecked chain o
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Web App](../../types/web-app.md), [Browser Game](../../types/game.md) |
 | Style | [Dark](../../styles/dark.md), Nautical, Tactical |
-| Effects | Card Animations, Interactive Map, Procedural Svg |
+| Effects | Card Animations, Procedural Svg, Interactive Map |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/roguelike-deckbuilder-card-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -32,6 +32,13 @@ A complete browser-playable roguelike deckbuilder set on a storm-wrecked chain o
 <a href="https://vibefather.ai/templates/roguelike-deckbuilder-card-game?case=133a8b7a-808a-4b9e-9881-9d44563c338a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/roguelike-deckbuilder-card-game/133a8b7a-808a-4b9e-9881-9d44563c338a/shot_desktop.4445baf84f.webp" width="100%" alt="Roguelike Deckbuilder Card Game — Lantern Spire · Keeper Mira, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Lantern Spire · Keeper Mira</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/roguelike-deckbuilder-card-game?case=133a8b7a-808a-4b9e-9881-9d44563c338a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/roguelike-deckbuilder-card-game?case=cc1faea2-9f0f-4bea-9bf0-46a36a541886&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/roguelike-deckbuilder-card-game/cc1faea2-9f0f-4bea-9bf0-46a36a541886/shot_desktop.c7422ccd0e.webp" width="100%" alt="Roguelike Deckbuilder Card Game — Lantern Spire · Keeper Mira, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Lantern Spire · Keeper Mira</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/roguelike-deckbuilder-card-game?case=cc1faea2-9f0f-4bea-9bf0-46a36a541886&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -55,36 +62,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie studio shipping a browser card game: set BRAND and STUDIO_NAME to your project, then rewrite the 60-card catalog around your own suits and relics.
-- A tabletop designer prototyping a deckbuilder: keep the energy, block and intent systems, and swap the nautical enemies for your own setting's creatures.
-- A streamer or community host running daily challenges: rename HERO_NAME and WORLD_NAME, then share the seeded Daily Climb so viewers play the same run.
-- A game design teacher demonstrating roguelike systems: use the branching map, tide-flipping bosses and run summary as a working example for students to modify.
+- A tabletop publisher promoting a physical deckbuilder: set BRAND and STUDIO_NAME to the box title, then rename the four suits to match your printed card factions.
+- A solo indie developer prototyping a commercial roguelike: use HERO_NAME and WORLD_NAME for your own protagonist and setting, then rebalance the 60 cards in the catalog before pitching.
+- A streamer building a branded daily challenge: keep the seeded Daily Climb, set BRAND to the channel name, and swap the hero portrait art for your mascot.
+- A game design class studying deckbuilder balance: set STUDIO_NAME to the course, keep the compendium viewer, and have students edit card costs and relic effects to test strategies.
 
 ## FAQ
 
-### What do I get in the Roguelike Deckbuilder Card Game template?
-The Roguelike Deckbuilder Card Game template is a complete browser-playable game on one page. It opens straight into a turn-based battle with energy, block, status effects, enemy intent badges and live damage previews. It includes 60 code-illustrated cards with upgraded versions, 20 relics, three acts on a branching node map, tide-flipping act bosses, a deck viewer, card rewards, a run summary and a seeded Daily Climb saved in localStorage.
+### How do I reskin the Roguelike Deckbuilder Card Game for my own studio and hero?
+The Roguelike Deckbuilder Card Game template is driven by four variables: BRAND sets the game title, HERO_NAME names the lighthouse keeper, WORLD_NAME names the floating archipelago, and STUDIO_NAME carries the studio credit. Change them in one content file and rewrite every headline, label and line of flavor text to match, keeping the same length and tone so the layout and card art stay intact.
 
-### How do I change the game title, hero and world name in this deckbuilder template?
-Set the four variables: BRAND for the game title, HERO_NAME for the lighthouse keeper, WORLD_NAME for the floating island chain and STUDIO_NAME for the studio credit. The prompt asks you to rewrite every headline, paragraph, label and image for your values while keeping the layout, colors, type and motion. Keep the copy in one content file so you can swap it later without touching components.
+### What cards, relics and acts come with the Roguelike Deckbuilder Card Game template?
+The Roguelike Deckbuilder Card Game template ships with 60 original code-illustrated cards across four suits (Lamp, Tide, Hull and Storm), each with base and upgraded (+) versions, plus 20 collectible relics. Runs span three escalating acts on a branching node map with Fights, Elites, Lantern Shops, Rest Anchorages, Storm Events and Tide-Flipping Bosses that invert High and Low Tide rules mid-fight.
 
-### Can I use the Roguelike Deckbuilder Card Game template for a commercial game?
-Commercial and client use of the Roguelike Deckbuilder Card Game template needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### Can I use the Roguelike Deckbuilder Card Game template for a commercial game release?
+Commercial and client use of the Roguelike Deckbuilder Card Game template needs Pro, which is the access level this template sits at. Pro members see the brief, stack and variables publicly and get the full prompt plus the source code of the demos. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only.
 
-### How do I add my own cards and relics to the AI-built deckbuilder?
-The Roguelike Deckbuilder Card Game template keeps its catalog of 60 cards and 20 relics in one game catalog file, each card with base and upgraded stats, a suit (Lamp, Tide, Hull or Storm), rarity, cost and an SVG emblem. To add your own, write new entries in the same shape and draw matching emblems in the nautical art component. The combat engine reads the catalog, so new cards work in battles, rewards and the deck viewer.
+### How does the Roguelike Deckbuilder Card Game save progress between sessions?
+The Roguelike Deckbuilder Card Game template persists each run in localStorage, so a player who closes the tab returns to the same act, deck, relics and node position. It also includes a seeded Daily Climb: the same seed produces the same map and card rewards for every player, which makes daily runs comparable without any backend or external API.
 
-### How does the seeded Daily Climb and run saving work in this card game template?
-The Roguelike Deckbuilder Card Game template uses a deterministic seeded random generator to build the map, rewards and encounters, so the Daily Climb gives every player the same run for that seed. The full run state is saved in localStorage, which means a player can close the tab and pick the run back up later. No backend or external API is involved; the build outputs static files.
+### How do I add or rebalance cards in the Roguelike Deckbuilder Card Game template?
+Cards and relics live in the catalog file, where each entry defines suit, rarity, cost, base stats, upgraded (+) stats and an SVG emblem. To add a card, write a new entry in the same shape and draw its emblem in the art component; the combat engine reads the catalog for damage previews, card rewards and the compendium, so no other wiring is needed.
 
 ### How do I build a roguelike deckbuilder card game with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add roguelike-deckbuilder-card-game, replace [BRAND], [HERO_NAME], [WORLD_NAME] and [STUDIO_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Roguelike Deckbuilder Card Game demo?
-The Beacon Drift · Warden Corvus case was built by GPT-6.2 Sol in Codex; the Lantern Spire · Keeper Mira case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Beacon Drift · Warden Corvus case was built by GPT-6.2 Sol in Codex; the Lantern Spire · Keeper Mira case was built by Gemini 4 Neon in Antigravity; the Lantern Spire · Keeper Mira case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Roguelike Deckbuilder Card Game template use?
-Roguelike Deckbuilder Card Game is a single-page site built with React, Typescript and Vite, with card animations, interactive map and procedural svg. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Roguelike Deckbuilder Card Game is a single-page site built with React, Vite and Typescript, with card animations, procedural svg and interactive map. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Roguelike Deckbuilder Card Game template free to use?
 Roguelike Deckbuilder Card Game is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

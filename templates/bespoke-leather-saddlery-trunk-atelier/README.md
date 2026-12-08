@@ -11,7 +11,7 @@ A tactile heirloom storefront for a fictional European vegetable-tanned bridle l
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Florentine leather workshop: set BRAND and ATELIER_CITY to your bench, then swap the three hides in the patina slider for the leathers you actually tan and sell.
-- A made-to-order travel trunk maker: set TRUNK_PRICE to your starting commission, keep the three-initial monogram preview, and point SALON_EMAIL at the inbox that books fittings.
-- A bridle and saddlery maker selling to riders: rewrite the catalogue pieces around bridles, halters and saddle fittings while keeping the brass or palladium hardware toggle.
-- A leather goods creator with a small studio: use the bench craft essay chapters to explain your stitching and tanning methods, and set the guarantee ledger to your own repair terms.
+- A bespoke saddlery workshop: set BRAND to your yard, ATELIER_CITY to your town, and rewrite the bench craft essay chapters around your own bridle fitting and saddle repair services.
+- A luxury travel trunk maker: point TRUNK_PRICE at your weekend trunk starting figure and swap the catalogue pieces for your own case sizes, hide shades and hardware finishes.
+- A leather goods studio selling to collectors: keep the monogram preview and commission bag, but link the bag to your checkout and set SALON_EMAIL to your private appointment inbox.
+- An heirloom accessories brand: set HERO_HEADLINE to your own stitch-focused line and replace the patina slider hides with the leathers you actually stock.
 
 ## FAQ
 
-### How does the Patina Aging Timeline slider work on the Bespoke Leather Saddlery Trunk Atelier template?
-The Patina Aging Timeline slider lets a visitor scrub continuously from Year 0 Fresh Cut through Year 1 Sunlit Honey, Year 5 Travel Amber and Year 10 Burnished Chestnut across three hides: Natural Vachetta, Cognac Bridle and Deep Havana. As you drag, the swatch gradient, surface sheen and crease notes update beside the rolled leather hides photograph, along with the recommended tallow and beeswax care rhythm.
+### What does the patina aging slider on the Bespoke Leather Saddlery Trunk Atelier template actually do?
+The Vegetable-Tan Patina Aging Timeline Slider lets a visitor scrub from Year 0 Fresh Cut through Year 1 Sunlit Honey, Year 5 Travel Amber and Year 10 Burnished Chestnut. As it moves, the swatch gradient, surface sheen and crease patina notes update beside the rolled leather hides photograph, and the tallow and beeswax care rhythm changes with the age. Three hides are included: Natural Vachetta, Cognac Bridle and Deep Havana.
 
-### Can I preview a monogram on a trunk before someone commissions it?
-Yes. The Curated Saddlery & Trunk Catalogue includes a live three-initial blind-deboss stamp preview. A visitor picks a hide shade, toggles hardware between unlacquered cast brass and brushed palladium, then types three letters to see the debossed monogram on the piece. Adding it moves the selection into the slide-over Atelier Commission Bag, which stays saved in the browser between visits.
+### How does the monogram preview and commission bag work on the leather goods catalogue?
+The Customizable Leather Goods & Travel Trunk Collection gives each visitor a hide shade selector, a hardware toggle between unlacquered cast brass and brushed palladium, and a live three-initial blind-deboss stamp preview. Their choices feed a slide-over Atelier Commission Bag that is saved in localStorage, so a shortlist survives a page reload. To take real orders you would connect the bag to your own checkout or send the selection to your salon inbox.
 
-### What do I need to change first in the Bespoke Leather Saddlery Trunk Atelier template?
-Start with the five variables: set BRAND to your atelier name, ATELIER_CITY to your workshop location, HERO_HEADLINE to your own six-to-ten word craft line, TRUNK_PRICE to your flagship weekend trunk starting price, and SALON_EMAIL to the address that receives bespoke inquiries. Then rewrite the headlines, paragraphs and labels for the patina slider, catalogue and bench essay so they describe your hides and finishes rather than the defaults.
+### Who is the Bespoke Leather Saddlery Trunk Atelier template designed for?
+The Bespoke Leather Saddlery Trunk Atelier template suits bespoke leathercraft ateliers, artisanal saddlery makers, luxury travel trunk workshops and heirloom tactile direct-to-consumer brands. Its goal is to convey generational durability and vegetable-tanned patina romance while turning collectors into custom trunk and leather-goods commissions. The tone is heirloom, tactile and restrained, with an editorial luxury dark style and a single landing page.
 
-### Is this leather template suited to a small saddlery or trunk workshop rather than a large brand?
-The Bespoke Leather Saddlery Trunk Atelier template is built for bespoke leathercraft ateliers, artisanal saddlery makers and small luxury trunk workshops. It is a single landing page that leads with craft photography, a patina timeline and a commission builder rather than a large product grid, so it suits a maker taking a small number of custom orders through a salon email and a saved commission bag.
+### How do I change the brand name, city and flagship trunk price in this template?
+The template is driven by five variables: BRAND, ATELIER_CITY, HERO_HEADLINE, TRUNK_PRICE and SALON_EMAIL. Set BRAND to your atelier name, ATELIER_CITY to your workshop city, HERO_HEADLINE to a six-to-ten word craft headline, TRUNK_PRICE to your weekend trunk starting price and SALON_EMAIL to your inquiry address. Because the default copy is written for Maison Varenne in Lyon and Florence, rewrite every headline, paragraph and label to match your values while keeping the same length and tone.
 
-### What is included in the lifetime restitching guarantee section?
-The template includes a lifetime restitching guarantee ledger as part of the page, alongside the three-chapter bench craft essay covering twin-needle linen saddle stitch, forged pricking irons and awls, and oak-bark pit tanning. The guarantee section states the restitching commitment for commissioned pieces, and its wording lives in the same content file as the rest of the copy so you can align it with how your own workshop handles repairs.
+### What images and craft sections come with the Bespoke Leather Saddlery Trunk Atelier template?
+The Bespoke Leather Saddlery Trunk Atelier template pairs six Leica workshop and product photographs, including a macro bridle-leather trunk corner with a cast-brass clasp and a rolled leather hides plate, with a Three-Chapter Bench Craft Essay covering Twin-Needle Linen Saddle Stitch, Forged Pricking Irons & Awls and Oak-Bark Pit Tanning. A Private Limestone Salon Appointment band closes the page, and a lifetime restitching guarantee ledger sits alongside the collection.
 
 ### How do I build a bespoke leather saddlery trunk atelier with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-leather-saddlery-trunk-atelier, replace [BRAND], [ATELIER_CITY], [HERO_HEADLINE] and [TRUNK_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-leat
 The Selleria Conti — Florentine Leather case was built by MiniMax M4 in MiniMax Code; the Maison Varenne — Bridle Trunks case was built by GLM-5.4 in ZCode; the Maison Varenne — Bridle Trunks case was built by GPT-6.2 Sol in Codex; the Selleria Conti — Florentine Leather case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Bespoke Leather Saddlery Trunk Atelier template use?
-Bespoke Leather Saddlery Trunk Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Bespoke Leather Saddlery Trunk Atelier is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Bespoke Leather Saddlery Trunk Atelier template free to use?
 Bespoke Leather Saddlery Trunk Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

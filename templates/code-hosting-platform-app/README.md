@@ -2,7 +2,7 @@
 
 > A complete developer code-hosting workspace with file browser, split diffs, issues, releases, and insights.
 
-<a href="https://vibefather.ai/templates/code-hosting-platform-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/code-hosting-platform-app/20464864-d9d7-464f-b5d3-6974df1dc7ed/webp.8e70d72298.webp" width="100%" alt="Code Hosting Platform App — Developer Code Hosting Web App with Diffs built by GPT-6.2 Sol and Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/code-hosting-platform-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/code-hosting-platform-app/20464864-d9d7-464f-b5d3-6974df1dc7ed/webp.8e70d72298.webp" width="100%" alt="Code Hosting Platform App — Developer Code Hosting Web App with Diffs built by GPT-6.2 Sol, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/code-hosting-platform-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ Code Hosting Platform App is a self-contained developer workspace modeled around
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 7 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/code-hosting-platform-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -32,6 +32,13 @@ Code Hosting Platform App is a self-contained developer workspace modeled around
 <a href="https://vibefather.ai/templates/code-hosting-platform-app?case=bfdd517b-88c6-4f77-a4e8-8948d675c670&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/code-hosting-platform-app/bfdd517b-88c6-4f77-a4e8-8948d675c670/shot_desktop.6fc77de9e5.webp" width="100%" alt="Code Hosting Platform App — Systems KV storage org, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Systems KV storage org</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/code-hosting-platform-app?case=bfdd517b-88c6-4f77-a4e8-8948d675c670&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/code-hosting-platform-app?case=9e4dc996-8975-4188-a2c1-0a91f7349144&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/code-hosting-platform-app/9e4dc996-8975-4188-a2c1-0a91f7349144/shot_desktop.9e2a78e22c.webp" width="100%" alt="Code Hosting Platform App — Systems KV storage org, built by Kimi K3.1 Pro in Kimi Code"></a><br>
+<b>Systems KV storage org</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/code-hosting-platform-app?case=9e4dc996-8975-4188-a2c1-0a91f7349144&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -56,36 +63,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An internal platform team: set BRAND to your developer portal name and PRIMARY_REPO to the service catalog repo your engineers browse most.
-- An open-source maintainer: point ORG_HANDLE and PRIMARY_REPO at your real project and set the maintainer variables to your own name and handle.
-- A developer-tools startup: use the Insights and Releases views to demo code activity and version history during a funding or sales conversation.
-- A documentation sandbox: seed the file tree with SDK examples in TypeScript, Go and Python so readers can browse runnable code before installing anything.
+- An internal platform team: set BRAND to your tooling portal, ORG_HANDLE to your company slug and PRIMARY_REPO to the service engineers ask about most, then seed real commit messages and issues.
+- An open-source maintainer: point MAINTAINER_NAME and MAINTAINER_HANDLE at yourself, swap the seeded project for your library and keep the stars, watches and releases views as your public project page.
+- A developer-tools startup: use the Code Hosting Platform App as a documentation sandbox, seeding example repositories and pull request diffs that match your product's workflow instead of a fictional project.
+- A technical founder preparing a demo: set the primary repository to a sample project, add a few open issues and releases, and use the insights charts to show activity during a walkthrough.
 
 ## FAQ
 
+### What can a visitor actually do in the Code Hosting Platform App demo?
+Visitors to the Code Hosting Platform App can browse the repository file tree, switch branches, read the syntax-highlighted code viewer and Markdown README, open split or unified pull request diffs, triage issues, follow releases and inspect code activity charts. Stars, watches, forks, new issues, replies, reactions and inline pull request review comments persist in the browser through the storage adapter.
+
 ### How do I adapt the Code Hosting Platform App to my own engineering team or open-source project?
-The Code Hosting Platform App template exposes five variables: BRAND, ORG_HANDLE, PRIMARY_REPO, MAINTAINER_NAME and MAINTAINER_HANDLE. Set BRAND to your platform name, ORG_HANDLE to your organization slug, PRIMARY_REPO to the repository shown on first load, and the maintainer variables to the lead engineer shown on commits and the profile view. The seeded repositories, files, issues, pull requests, commits and releases all key off those values, so the workspace reads as your project after the swap.
+Set BRAND to your platform name, ORG_HANDLE to your organization slug, PRIMARY_REPO to the repository you want open on first load, and MAINTAINER_NAME and MAINTAINER_HANDLE to your lead maintainer. Then rewrite the seeded repositories, files, issues, pull requests, commits and releases so every commit message and file matches your project. Keep the layout, colors, type and motion as described.
 
-### What can visitors actually do in the Code Hosting Platform App without a backend?
-The Code Hosting Platform App persists stars, watches, forks, new issues, issue replies, reaction counters, inline pull request review comments and theme choice in the browser through a dedicated storage adapter. Visitors can browse the file tree, switch branches, open split or unified diffs, triage issues, read releases and inspect code activity charts. Nothing leaves the browser and no server or external API is involved, so the workspace feels inhabited on first load.
+### Can I connect the Code Hosting Platform App to a real backend instead of browser storage?
+Yes. The Code Hosting Platform App keeps all browser persistence inside a single storage adapter, so stars, watches, forks, issues, replies, reactions, inline review comments and theme choice can move to a real API by editing that one module. The template ships as a static single-page app with no backend, so you supply the API and keep the same data shapes.
 
-### Can I connect the Code Hosting Platform App to a real repository or API later?
-Yes. The Code Hosting Platform App template keeps all browser persistence inside a single storage adapter module, so swapping local storage for a real API only edits that one file. Seeded repositories, source files, issues, pull requests, diffs, commits, releases and profile metrics live in one seed data file keyed from the template variables, which gives you a clean place to replace sample data with live responses from your own service.
+### Which AI coding tools built the Code Hosting Platform App live demos?
+The live demos of the Code Hosting Platform App were built by Gemini 4 Neon in Antigravity, GPT-6.2 Sol in Codex and Kimi K3.1 Pro in Kimi Code, each from the same published prompt. The demos show a systems KV storage organization and an audio DSP toolkit organization. You can open each one on the page and compare how the same brief was interpreted.
 
-### Which languages does the code viewer in the Code Hosting Platform App highlight?
-The Code Hosting Platform App ships a lightweight, zero-dependency syntax tokenizer that covers Rust, TypeScript, Go, Python, SQL and Markdown without CDN scripts. JetBrains Mono drives the syntax-highlighted code viewer, clickable line numbers and commit hashes, while Space Grotesk and Inter handle navigation and prose. If your project uses another language, you extend the tokenizer rather than pulling in an external highlighting library.
-
-### How does the search palette and light mode work in the Code Hosting Platform App?
-The Code Hosting Platform App includes a global command palette triggered by '/' or Cmd+K that searches across repositories, files and issues in real time. A high-contrast light mode toggle sits alongside the Midnight Ink dark theme, with Mint for additions and open states, Coral for deletions and closed items, and Amber for highlights. Both the theme choice and the palette are part of the same static single-page app, so no backend is needed to use them.
+### How do I add a new repository, issue or release to the Code Hosting Platform App?
+Add repositories, source files, issues, pull requests, diffs, commits, releases and profile metrics to the seed data, keyed from BRAND, ORG_HANDLE, PRIMARY_REPO, MAINTAINER_NAME and MAINTAINER_HANDLE. The Code Hosting Platform App then shows them across the Repository Code, Issues, Pull Requests, Commits, Releases, Insights and User Profile views, and the global search palette finds them.
 
 ### How do I build a code hosting platform app with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add code-hosting-platform-app, replace [BRAND], [ORG_HANDLE], [PRIMARY_REPO] and [MAINTAINER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Code Hosting Platform App demo?
-The Audio DSP toolkit org case was built by GPT-6.2 Sol in Codex; the Systems KV storage org case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Audio DSP toolkit org case was built by GPT-6.2 Sol in Codex; the Systems KV storage org case was built by Gemini 4 Neon in Antigravity; the Systems KV storage org case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Code Hosting Platform App template use?
-Code Hosting Platform App is a 7-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Code Hosting Platform App is a 7-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Code Hosting Platform App template free to use?
 Code Hosting Platform App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -19,7 +19,7 @@ To adapt the page, change the brand, product name, list of pieces, price and stu
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -72,27 +72,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A candle studio selling one scent in several finishes: set PRODUCT_NAME to your candle, swap glaze swatches for wax colors and redraw the SVG jar with the same speckle method.
-- A small planter maker: set SET_PIECES to pot, saucer and drainage tray, change STUDIO_PLACE to your workshop and rewrite the care accordion for watering and repotting.
-- A tea ware seller: set PRODUCT_KIND to a stoneware tea set, redraw the server and cups as a teapot and bowls, and rewrite the reviews and FAQ for brewing and gifting.
-- A ceramicist selling a single lamp: set PRICE and PRODUCT_NAME, replace the pour-over story strip with your studio story and adjust the scale drawing dimensions to the lamp.
+- A tea studio: set PRODUCT_NAME to your stoneware tea set, list the pot and cups in SET_PIECES, and redraw the SVG pieces as a pot, lid and two cups.
+- A candle maker: set PRODUCT_KIND to hand-poured soy candles, swap the glaze swatches for scent colors, and rewrite the care accordion for wick trimming and burn time.
+- A planter seller: set SET_PIECES to a planter, saucer and drainage plug, change STUDIO_PLACE to your workshop, and rewrite shipping copy for fragile pottery packing.
+- A lamp maker: set PRODUCT_NAME to your ceramic table lamp, draw the base and shade as SVG, and rewrite the scale drawing dimensions to match your lamp height.
 
 ## FAQ
 
-### How does the glaze picker recolor the ceramic product on the page?
-The Ceramics Shop Product Page uses a row of round glaze swatches in the sticky buy panel. Choosing one sets three color values for that glaze on the page body, and every SVG render of the product transitions to the new color over 600ms. That includes the five gallery views, the piece cards and the cart thumbnails, so the whole page changes together.
+### How does the glaze picker recolor the ceramic product on this page?
+The Ceramics Shop Product Page sets the selected glaze's highlight, base and shade colors as CSS variables on the page body. Every code-drawn SVG piece reads those variables, so choosing a swatch fades the whole set to the new glaze over 600 milliseconds. The same colors follow the product into the piece cards and the cart thumbnails, which means one click changes every render at once.
 
-### Is there a free single-product shop template I can build with AI for handmade ceramics?
-Yes. The Ceramics Shop Product Page is a free template on VibeFather built from a published prompt. It shows a two-column hero with a five-view SVG gallery and a sticky buy panel, plus a story strip, what's in the set, a care accordion, shipping and returns, reviews and an FAQ. The prompt and DESIGN.md are free for personal, non-commercial use; commercial and client work needs Pro.
+### Can I sell a different handmade item with this single-product shop template?
+Yes. The Ceramics Shop Product Page template is built for any maker who sells one main item in a few finishes. Change PRODUCT_NAME, PRODUCT_KIND, SET_PIECES, PRICE, BRAND and STUDIO_PLACE, then rewrite the headlines, reviews, care entries and FAQ so they match. The layout suits tea sets, planters, candles or lamps. You redraw the SVG pieces with the same gradient and speckle method so the glaze swatches still recolor them.
 
-### How do I change the product, price and studio name in the ceramics template?
-The Ceramics Shop Product Page template keeps all copy and product data in one content file. Change BRAND, PRODUCT_NAME, PRODUCT_KIND, SET_PIECES, PRICE and STUDIO_PLACE, then rewrite every headline, paragraph, piece name, review, FAQ and care entry so it fits the new maker and product. The default sells The Ridgeline Pour-Over Set by Ollan Ceramics in Fernlow Valley for $148.
+### Is there a free single-product shop page template I can build with AI?
+The Ceramics Shop Product Page is a free template on VibeFather with one page. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also includes the source code of the demos. The page runs as static files with a browser-only cart saved in localStorage, so it needs no backend.
 
-### Can I adapt the ceramics product page for candles, planters or tea sets instead of a pour-over set?
-The layout suits any maker who sells one main item in a few finishes. Set PRODUCT_KIND and SET_PIECES to your item and its parts, then redraw the SVG pieces with the same gradient and speckle method so the glaze swatches still recolor them. The prompt notes tea sets, planters, candles and lamps as fitting uses, and the care, shipping and FAQ copy should be rewritten to match.
+### What do I need to change first to make this product page my own pottery studio?
+Start in the content file: set BRAND to your studio name, PRODUCT_NAME and PRODUCT_KIND to your object, SET_PIECES to the pieces you include, PRICE to your number and STUDIO_PLACE to your location. Keep the price below the free-shipping threshold so the progress bar still has something to show. Then redraw the SVG pieces in your own forms and rewrite the story, care, shipping and review copy to match.
 
-### Where does the cart save data, and does it need a backend to take orders?
-The Ceramics Shop Product Page cart runs entirely in the browser and saves to localStorage, so it survives a reload without a backend. The drawer shows line items, quantity steppers, an add-on, a free-shipping progress bar and a checkout button that only shows a notice. To take real orders you would connect the checkout step to a payment service yourself.
+### How does the cart work if the Ceramics Shop Product Page has no backend?
+The Ceramics Shop Product Page keeps its cart entirely in the browser. A drawer slides in from the right with line items, quantity steppers, a small add-on, a free-shipping progress bar and a checkout button that only shows a notice. The cart is saved in localStorage and restored on reload, so it behaves like a real shop while staying a static site. Connecting a real checkout is your own next step.
 
 ### How do I build a ceramics shop product page with AI?
 Copy the prompt from this page or run npx vibefather add ceramics-shop-product-page, replace [BRAND], [PRODUCT_NAME], [PRODUCT_KIND] and [SET_PIECES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -101,7 +101,7 @@ Copy the prompt from this page or run npx vibefather add ceramics-shop-product-p
 The Ceramic pour-over set case was built by MiniMax M4 in MiniMax Code; the Ceramic pour-over set case was built by Claude Opus 5.5 in Cursor; the Stoneware tea set case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Ceramics Shop Product Page template use?
-Ceramics Shop Product Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Ceramics Shop Product Page is a single-page site built with Tailwind CSS, React and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Ceramics Shop Product Page template for a client or a business?
 The Ceramics Shop Product Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

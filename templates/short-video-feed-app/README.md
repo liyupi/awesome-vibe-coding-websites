@@ -2,7 +2,7 @@
 
 > A cinematic vertical feed with snap navigation, motion stories and tactile social controls.
 
-<a href="https://vibefather.ai/templates/short-video-feed-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/short-video-feed-app/aded2cec-2ac0-4992-92e8-e943c5cb7adf/webp.58c09f0c5c.webp" width="100%" alt="Short Video Feed App — Vertical Video Feed with Snap Navigation built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/short-video-feed-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/short-video-feed-app/a9c40225-6c18-4042-8a10-98b5e1e4d8e7/webp.f2f9ff05c1.webp" width="100%" alt="Short Video Feed App — Vertical Video Feed with Snap Navigation built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/short-video-feed-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,7 +22,7 @@ Change the brand, editorial theme, audience and accent to adapt it for a maker j
 | Effects | Page Transitions, Parallax, Micro-interactions |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 4 + motion + lucide-react |
 | Pages | 3 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/short-video-feed-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -30,10 +30,17 @@ Change the brand, editorial theme, audience and accent to adapt it for a maker j
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/short-video-feed-app?case=a9c40225-6c18-4042-8a10-98b5e1e4d8e7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/short-video-feed-app/a9c40225-6c18-4042-8a10-98b5e1e4d8e7/shot_desktop.0faaa6087d.webp" width="100%" alt="Short Video Feed App — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/short-video-feed-app?case=a9c40225-6c18-4042-8a10-98b5e1e4d8e7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/short-video-feed-app?case=aded2cec-2ac0-4992-92e8-e943c5cb7adf&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/short-video-feed-app/aded2cec-2ac0-4992-92e8-e943c5cb7adf/shot_desktop.577a2fce25.webp" width="100%" alt="Short Video Feed App — Slow craft stories, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Slow craft stories</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/short-video-feed-app?case=aded2cec-2ac0-4992-92e8-e943c5cb7adf&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/short-video-feed-app?case=be87457c-5d83-4789-a783-76a09abba88f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/short-video-feed-app/be87457c-5d83-4789-a783-76a09abba88f/shot_desktop.eadadc481a.webp" width="100%" alt="Short Video Feed App — Weekend maker journal, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Weekend maker journal</b><br>
@@ -87,10 +94,10 @@ The Short Video Feed App moves exactly one story at a time by swipe, mouse wheel
 Copy the full prompt (Pro) from this page or run npx vibefather add short-video-feed-app, replace [BRAND], [FEED_THEME], [AUDIENCE] and [ACCENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Short Video Feed App demo?
-The Slow craft stories case was built by Kimi K3.1 Pro in Kimi Code; the Weekend maker journal case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Slow craft stories case was built by Kimi K3.1 Pro in Kimi Code; the Weekend maker journal case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Short Video Feed App template use?
-Short Video Feed App is a 3-page site built with React, Tailwind CSS and Motion, with page transitions, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Short Video Feed App is a 3-page site built with Tailwind CSS, React and Motion, with page transitions, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Short Video Feed App template free to use?
 Short Video Feed App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

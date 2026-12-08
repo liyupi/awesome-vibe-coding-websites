@@ -13,9 +13,9 @@ It suits hardware founders, small audio or gadget brands and developers who want
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Minimal](../../styles/minimal.md) |
-| Effects | Scroll Animation, Drag & Physics, 3D / WebGL |
+| Effects | Drag & Physics, Scroll Animation, 3D / WebGL |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + react@18 + three@0.169.0 + @react-three/fiber@8.17 |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -77,27 +77,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A studio monitor headphone line: set BRAND and PRODUCT_NAME to your model, keep PRODUCT_TYPE as studio over-ear headphones and rewrite the spec table around flat response and replaceable pads.
-- A gaming headset brand: use PRODUCT_TYPE gaming over-ear headphones, rename the finishes to your colorways and change the cushion options to your ear-pad materials and mic bundle.
-- A travel headphone startup: set AUDIENCE to frequent flyers, adjust BASE_PRICE and rewrite the FAQ around folding, battery life and carrying case options.
-- A small audio repair shop selling refurbished pairs: keep the exploded view to show repairability, change the part notes to your service process and link the engraving field to your refurbishment options.
+- A small studio headphone brand: set BRAND to your label and PRODUCT_NAME to your model, then rewrite the part notes and spec rows for your driver and cup sizes.
+- A gaming headset maker: set PRODUCT_TYPE to gaming over-ear headphones and rewrite the feature strip around mic boom, cushion material and ear-cup finish options.
+- A travel audio startup: keep the engraving field, set AUDIENCE to frequent flyers and rewrite the FAQ around folding, carry case and cushion swaps.
+- A hardware founder testing a launch: set BASE_PRICE and the option deltas to your real numbers, then swap the three reviews for early-tester quotes and the parts diagram for your repair story.
 
 ## FAQ
 
-### How do I change the headphone model name, brand and price in the 3D Product Configurator Page?
-The 3D Product Configurator Page reads five variables: BRAND, PRODUCT_NAME, PRODUCT_TYPE, BASE_PRICE and AUDIENCE. Set BRAND to your audio brand, PRODUCT_NAME to a short model name that becomes the stage headline, PRODUCT_TYPE to a lowercase phrase such as studio over-ear headphones, and BASE_PRICE to a whole dollar amount. The prompt rewrites the specs, option names, part notes, reviews and FAQ to match your values.
+### Can Claude build a 3D product page with a configurator?
+Yes. The 3D Product Configurator Page template is a published prompt that Claude Code and other AI coding agents can follow to build a single-page configurator around a procedural over-ear headphone. Claude Sonnet 5.5 is one of the models that built a live demo from this prompt. You paste the prompt into your agent, set BRAND, PRODUCT_NAME, PRODUCT_TYPE, BASE_PRICE and AUDIENCE, and it writes the page.
 
-### Can the 3D headphone model be changed to a different product?
-No. The 3D Product Configurator Page always draws an over-ear headphone in code, so PRODUCT_TYPE should stay a kind of over-ear headphone such as studio, gaming, travel, DJ or kids. The finishes, cushion materials, engraving plate, exploded view and spec table are all built around headphone parts. For a different product you would need a separate prompt and model.
+### How do I change the headphone model into a different product?
+The 3D Product Configurator Page template keeps the model as an over-ear headphone, so the geometry stays put. You can change BRAND, PRODUCT_NAME, PRODUCT_TYPE and BASE_PRICE, and the prompt rewrites the specs, option names, part notes, reviews and FAQ to match. For a studio, gaming, kids, travel or DJ headphone line, set PRODUCT_TYPE to that kind of over-ear headphone and the copy follows.
 
-### What can a visitor actually customize on the 3D Product Configurator Page?
-Visitors drag the code-built headphone to turn it, then pick one of four two-tone finishes, choose protein leather, velour or knit mesh cushions, and type a short engraving that appears on the outer ear-cup plate in a sans, serif or mono style. Each choice updates the model with a short color and material fade, and the price odometer recalculates in the panel and header.
+### What can visitors customize on the 3D headphone?
+Visitors drag the code-built headphone to turn it, then pick one of four two-tone finishes, choose protein leather, velour or knit mesh cushions, and type a short engraving that appears on the outer ear-cup plate as they type in a sans, serif or mono style. Every choice updates the model with a color and material fade, and the price odometer recalculates in the panel and the header.
 
-### How does the exploded view and add-to-cart drawer work on this configurator?
-Scrolling keeps the studio stage pinned while the headphones come apart into eight numbered parts with thin leader lines, then click back together before features, specs, reviews and an FAQ. Add to cart opens a slide-in drawer with a snapshot of the exact build taken from the 3D canvas, a quantity stepper and a subtotal, all held in local state. Adding an identical configuration increases its quantity instead of adding a new line.
+### How does the exploded view and the Add to cart drawer work?
+Scrolling keeps the 3D stage pinned while the headphones come apart into eight numbered parts with thin leader lines, then click back together before the features, specs, reviews and FAQ. Add to cart opens a slide-in drawer with a snapshot of the exact build taken from the 3D canvas, a quantity stepper and a subtotal, all held in local state. Adding an identical configuration raises the quantity instead of adding a line.
 
-### Does the 3D Product Configurator Page need photos or 3D model files to run?
-No. The 3D Product Configurator Page builds its geometry, lighting and textures procedurally, so there are no photos or 3D files to supply. The backdrop is CSS and the canvas is transparent, with lighting from a Lightformer rig and two lights rather than downloaded environment files. That keeps the page self-contained, and scrolling, drag inertia and idle spin switch off for visitors who prefer reduced motion.
+### Can I use the 3D Product Configurator Page for a client project?
+Commercial and client use of the 3D Product Configurator Page template needs Pro. The Pro template shows the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a 3D product configurator page with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-product-configurator-page, replace [BRAND], [PRODUCT_NAME], [PRODUCT_TYPE] and [BASE_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -106,7 +106,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-product-c
 The Studio monitor headphones case was built by MiniMax M4 in MiniMax Code; the Wireless headphones case was built by GLM-5.4 in ZCode; the Wireless headphones case was built by Kimi K3.1 Pro in Kimi Code; the Studio monitor headphones case was built by Claude Sonnet 5.5 in Claude Code; the Wireless headphones case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Product Configurator Page template use?
-3D Product Configurator Page is a single-page site built with React, GSAP and Three.js, with scroll animation, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Product Configurator Page is a single-page site built with GSAP, Three.js and React, with drag & physics, scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Product Configurator Page template free to use?
 3D Product Configurator Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

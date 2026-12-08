@@ -2,7 +2,7 @@
 
 > An app landing page whose hero is a 60-second explainer film drawn live in code, with a real player.
 
-<a href="https://vibefather.ai/templates/motion-graphics-explainer-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/motion-graphics-explainer-landing-page/e0f3222a-8041-4f18-afe2-159db2f9ff4c/webp.7e21e2a6bf.webp" width="100%" alt="Motion Graphics Explainer Landing Page — App Landing Page with Code-Drawn Explainer built by Claude Fable 5.2 and Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/motion-graphics-explainer-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/motion-graphics-explainer-landing-page/e0f3222a-8041-4f18-afe2-159db2f9ff4c/webp.7e21e2a6bf.webp" width="100%" alt="Motion Graphics Explainer Landing Page — App Landing Page with Code-Drawn Explainer built by Claude Fable 5.2, Gemini 4 Neon and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/motion-graphics-explainer-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ Motion Graphics Explainer Landing Page is a single-page app landing page whose h
 | Effects | Text Animation, Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + gsap + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/motion-graphics-explainer-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -28,6 +28,13 @@ Motion Graphics Explainer Landing Page is a single-page app landing page whose h
 <b>Voice memo to-do app</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 in Claude Code · <a href="https://vibefather.ai/templates/motion-graphics-explainer-landing-page?case=e0f3222a-8041-4f18-afe2-159db2f9ff4c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/motion-graphics-explainer-landing-page?case=ca29db8f-af23-4c0b-95e9-c45db89c41a4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/motion-graphics-explainer-landing-page/ca29db8f-af23-4c0b-95e9-c45db89c41a4/shot_desktop.3ed2d996c5.webp" width="100%" alt="Motion Graphics Explainer Landing Page — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/motion-graphics-explainer-landing-page?case=ca29db8f-af23-4c0b-95e9-c45db89c41a4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/motion-graphics-explainer-landing-page?case=f72a6d28-078a-4e1c-acf7-4bd3ca05519b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/motion-graphics-explainer-landing-page/f72a6d28-078a-4e1c-acf7-4bd3ca05519b/shot_desktop.f2dcbe65ca.webp" width="100%" alt="Motion Graphics Explainer Landing Page — Site punch-list app, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>Site punch-list app</b><br>
@@ -57,36 +64,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance bookkeeping service: set BRAND to your practice, rewrite the five chapters around messy receipts becoming a clean monthly report, and point the early-access form at your enquiry list.
-- A site punch-list app for builders: keep the film's five beats, swap the task cards for snag items and rename the pricing tiers to match your plans.
-- A language-learning tool: use HEADLINE for a two-line promise, retime captions so each chapter shows a phrase becoming a sentence, and link the sign-up to your waitlist.
-- A team-lead productivity app: set AUDIENCE to managers, rewrite the ramble words and transcript for meeting notes, and adjust PRO_PRICE for your middle plan.
+- An indie tool launch: set BRAND and PRODUCT to your app, rewrite the five CHAPTERS to your own story beats, and point the early-access form at your waitlist.
+- A founder's service: change AUDIENCE to your clients, swap the film's task cards for real examples, and set PRO_PRICE to your middle plan.
+- A voice-first product: keep the ramble-to-list story, rename HEADLINE to your two lines, and rewrite captions and soundtrack timing to fit.
+- A team lead's internal pitch: set BRAND to the tool, rewrite the FAQ and beta numbers, and reuse the poster frame as a shareable still.
 
 ## FAQ
 
-### How do I change the explainer film to tell my own product's story?
-The Motion Graphics Explainer Landing Page template keeps every word in one content file, including the film's captions with their start and end times, the five chapter labels, the transcript and the task cards. Change BRAND, PRODUCT, AUDIENCE, HEADLINE and CHAPTERS, then rewrite the film's words and captions to match while keeping the same lengths, counts and timing so the 60-second timeline still fits.
+### How does the explainer film work without a video file?
+The Motion Graphics Explainer Landing Page draws its 60-second film live in the browser from inline SVG plus one small canvas, with no video, image or audio files behind it. Every frame comes from a single master timeline, so the SVG shapes, the canvas waveform, the captions and the soundtrack position all stay in step. Because the timeline is the only source of truth, scrubbing to any moment redraws exactly the frame you would get by playing to it.
 
-### Is there a real video file behind the hero explainer?
-No. The Motion Graphics Explainer Landing Page template draws its 60-second explainer live in the browser from inline SVG and one small canvas, with no video, image or audio files. The soundtrack is synthesized with the Web Audio API only when a visitor presses Play. Because every element is derived from one master timeline, scrubbing to any point redraws the same frame.
+### What can visitors do with the film player on the landing page?
+The player on the Motion Graphics Explainer Landing Page is a real one. Visitors can play and pause, scrub a timeline split into five chapter segments, jump between chapters with the keyboard, toggle captions, mute a soundtrack synthesized in the browser with the Web Audio API, and replay. The audio context is created only on the first press of Play, so nothing loads on arrival.
 
-### Can visitors skip the film and still understand the product?
-Yes. The Motion Graphics Explainer Landing Page template pauses the film on its first frame, which is a finished poster with the headline, shapes and product name, so the first screen reads as a complete still before anyone presses play. Visitors who prefer reduced motion get a five-frame storyboard instead, and the feature sections below reuse scenes from the film as looping illustrations.
+### What does the page look like before anyone presses play?
+Paused on its first frame, the Motion Graphics Explainer Landing Page reads as a finished poster: the headline split into ink and cobalt lines, the product name and the flat shapes all in place. The poster frame is part of the first render rather than something animation sets up, so the first screen looks complete as a still. Visitors who never press play still understand the product from that frame and the sections below.
 
-### What can visitors do with the explainer player controls?
-The Motion Graphics Explainer Landing Page template ships a working player: play and pause, a timeline split into five chapter segments you can scrub, keyboard jumps, captions, a mute toggle for the synthesized soundtrack and replay. Any frame can be reached by scrubbing, and the active chapter and caption follow the master timeline, so seeking to a time draws exactly the same frame as playing to it.
+### How do I change the film's story for my own app?
+The Motion Graphics Explainer Landing Page keeps every string in one content file, including the film's words, captions with start and end times, chapter labels, ramble words, transcript, task cards, pricing and FAQ. Set BRAND, PRODUCT, AUDIENCE, HEADLINE, CHAPTERS and PRO_PRICE, then rewrite the copy inside the film to match while keeping the same lengths, counts and timing. The five chapters map to problem, capture, input to text, sorting and payoff.
 
-### How do I adapt the Motion Graphics Explainer Landing Page for a service instead of an app?
-The Motion Graphics Explainer Landing Page template suits any product or service that is easier to show than to describe. Set BRAND and PRODUCT to your offer, rewrite AUDIENCE for your customers, keep the five chapters in the same order (problem, capture, input to text, sorting, payoff) and replace the task cards, beta numbers, three pricing tiers, FAQ and early-access sign-up with your own copy.
+### What happens for visitors who prefer reduced motion?
+Visitors who prefer reduced motion get a five-frame storyboard instead of the animated film on the Motion Graphics Explainer Landing Page. The feature sections below the hero also reuse scenes from the film as looping illustrations that start only when they scroll into view, so nothing runs off screen. The palette stays flat throughout: tomato, cobalt, cream and ink black, with no gradients, shadows or photos.
 
 ### How do I build a motion graphics explainer landing page with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add motion-graphics-explainer-landing-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [HEADLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Motion Graphics Explainer Landing Page demo?
-The Voice memo to-do app case was built by Claude Fable 5.2 in Claude Code; the Site punch-list app case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Voice memo to-do app case was built by Claude Fable 5.2 in Claude Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Site punch-list app case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Motion Graphics Explainer Landing Page template use?
-Motion Graphics Explainer Landing Page is a single-page site built with React, GSAP and Tailwind CSS, with text animation, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Motion Graphics Explainer Landing Page is a single-page site built with GSAP, Tailwind CSS and React, with text animation, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Motion Graphics Explainer Landing Page template free to use?
 Motion Graphics Explainer Landing Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

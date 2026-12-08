@@ -2,7 +2,7 @@
 
 > Ski resort site with sample conditions, an interactive trail map, lift tickets, lessons and lodging.
 
-<a href="https://vibefather.ai/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ski-resort-website/937241b1-4372-4b55-aaaa-e53b2168f7f3/webp.cd9e4d105f.webp" width="100%" alt="Ski Resort Website — Ski Resort Website with Interactive Trail Map built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ski-resort-website/1c38fc44-3da0-4d1a-93c0-6dd8ffcc4e74/webp.1fe09a6a41.webp" width="100%" alt="Ski Resort Website — Ski Resort Website with Interactive Trail Map built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,7 +22,7 @@ The defaults describe Alderpeak Resort in invented Juniper Valley, Colorado. Fiv
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 4 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/ski-resort-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -30,10 +30,17 @@ The defaults describe Alderpeak Resort in invented Juniper Valley, Colorado. Fiv
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/ski-resort-website?case=1c38fc44-3da0-4d1a-93c0-6dd8ffcc4e74&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/ski-resort-website/1c38fc44-3da0-4d1a-93c0-6dd8ffcc4e74/shot_desktop.fb15454ae4.webp" width="100%" alt="Ski Resort Website — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/ski-resort-website?case=1c38fc44-3da0-4d1a-93c0-6dd8ffcc4e74&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ski-resort-website?case=937241b1-4372-4b55-aaaa-e53b2168f7f3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/ski-resort-website/937241b1-4372-4b55-aaaa-e53b2168f7f3/shot_desktop.a94a2da66f.webp" width="100%" alt="Ski Resort Website — Alpine ski resort, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Alpine ski resort</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/ski-resort-website?case=937241b1-4372-4b55-aaaa-e53b2168f7f3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ski-resort-website?case=072c2498-437b-4e49-8ee6-ff069a7d213f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/ski-resort-website/072c2498-437b-4e49-8ee6-ff069a7d213f/shot_desktop.961be2cedc.webp" width="100%" alt="Ski Resort Website — Family mountain resort, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Family mountain resort</b><br>
@@ -62,36 +69,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique alpine lodge: set BRAND and LOCATION to your property, swap the trail map for local ski touring routes, and replace the lift ticket estimator with room and breakfast rates.
-- A snowboard park and terrain school: keep the trail map filters, change trail ratings to park features, and rewrite the lesson finder around freestyle coaching and equipment rental.
-- A regional tourism board: set AUDIENCE to first-time winter visitors, replace lodging with nearby stays, and use the conditions report to point people to several mountains.
-- A mountain guiding company: keep the conditions bar, replace lift tickets with guided day rates, and turn the lesson request form into a private guide booking enquiry.
+- A family mountain resort: set AUDIENCE to parents and beginners, lower TICKET_PRICE, and rewrite the trail and lesson copy for gentle terrain and ski school.
+- A snowboard-focused hill: keep the conditions bar and trail map but replace the trail names and lift records with park features, and adjust the rental picker to boards and boots.
+- A winter retreat with cabins: lean on the lodging page, set LOCATION to your valley, and swap the stay estimate copy for cabin nights and minimum stays.
+- A resort marketer pitching a rebrand: run the prompt twice with different BRAND and TAGLINE values to compare an editorial alpine look against a quieter family tone.
 
 ## FAQ
 
-### How does the interactive trail map in the Ski Resort Website template work?
-The Ski Resort Website template includes an original interactive SVG trail map with difficulty filters, selectable trails, lift status and route details. Visitors can filter by trail rating, click a trail to see its details, and check which lifts are running. The map is code-drawn rather than an image, so the trail data, ratings and lift status all live in the same typed content file you edit to match your mountain.
+### Can Claude Code build a ski resort website from this prompt?
+Yes. The Ski Resort Website prompt is a plain build brief that Claude Code, Codex, Cursor, Windsurf, GitHub Copilot and Gemini CLI can all follow. It names the four pages, the stack, the five variables, the calculators and the trail map, so the agent builds the whole site rather than a homepage. The live demos on this page were built by Kimi K3.1 Pro in Kimi Code, DeepSeek V4.1 Flash in DeepSeek Harness and Gemini 4 Neon in Antigravity.
 
-### Can the Ski Resort Website template take real lift ticket payments or bookings?
-No. The Ski Resort Website template has no backend, payment flow or real reservation system. The ticket estimator, rental picker, lesson request form and lodging stay estimate all run locally in the browser and are explicitly illustrative. To take real money or bookings you would connect the forms and calculators to your own booking or payment service after adapting the template.
+### How does the interactive trail map work on the ski resort template?
+The Ski Resort Website trail map is an original SVG drawn in code, not a photo. Visitors filter trails by difficulty, select a route to see its details, and read lift status alongside the map. Trail records live in the typed content file, so you replace the sample names, ratings and lift data with your own mountain. No live feed is connected; everything renders locally in the browser.
 
-### What do I change first to turn the Ski Resort Website into my own resort?
-Start with the five variables: BRAND, LOCATION, TAGLINE, AUDIENCE and TICKET_PRICE. The Ski Resort Website template derives every ticket category and multi-day rate from TICKET_PRICE, so setting your adult day ticket updates the whole pricing table. Then replace the trail records, lift statuses, conditions report, lesson options, lodging details and the six photographs in the typed content file.
+### What do I need to change first to make this ski resort site my own?
+Start with the five variables: BRAND for the resort name, LOCATION for the valley and state, TAGLINE for the hero line, AUDIENCE for the visitor phrase, and TICKET_PRICE for the adult day ticket in USD. That price drives every other ticket category and multi-day rate. Then replace the sample trail, lift and lodging data and the six photographs in the content file.
 
-### Is the Ski Resort Website template suitable for a small family mountain or a snowboard-focused area?
-Yes. The Ski Resort Website template suits ski areas, snowboard resorts, winter retreats and mountain hospitality businesses. One of its live demos, built by DeepSeek V4.1 Flash, is a quieter family mountain resort that keeps the same structure. Set AUDIENCE to your visitors, adjust trail ratings and lesson options for your terrain, and rewrite the copy for a family or snowboard-focused tone.
+### Does the ticket estimator and lodging quote actually charge or book anything?
+No. The ticket estimator, rental picker, lesson finder, lesson request and stay estimate all run in the browser with plain calculations and whole-dollar rounding. Conditions, availability and prices are labeled as illustrative, and no payment, reservation or message is sent. The Ski Resort Website is a planning experience you host as static files, so connecting a real booking system would be your own addition.
 
-### Can I use the Ski Resort Website template for a client's resort site?
-Commercial and client use of the Ski Resort Website template requires Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt, and the source code of the demos comes with Pro. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the Ski Resort Website template for a client's resort?
+Commercial and client work needs Pro, which covers the full prompt and the source code of the demos. The free parts are the prompts of free templates and every DESIGN.md, licensed for personal, non-commercial use. Pro templates like this one show the brief, stack and variables publicly and the full prompt to Pro members, so you can build and rebrand for a resort client.
 
 ### How do I build a ski resort website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ski-resort-website, replace [BRAND], [LOCATION], [TAGLINE] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Ski Resort Website demo?
-The Alpine ski resort case was built by Kimi K3.1 Pro in Kimi Code; the Family mountain resort case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Alpine ski resort case was built by Kimi K3.1 Pro in Kimi Code; the Family mountain resort case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Ski Resort Website template use?
-Ski Resort Website is a 4-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Ski Resort Website is a 4-page site built with Tailwind CSS, React and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Ski Resort Website template free to use?
 Ski Resort Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

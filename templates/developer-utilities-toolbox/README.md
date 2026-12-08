@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An internal engineering team: set BRAND to your platform name, TAGLINE to your privacy line, and point SUPPORT_EMAIL at your on-call alias in the footer.
-- A security consultancy: keep the JWT decoder, hash generator and Base64 tools, and rewrite the sample payloads with your DOMAIN_HINT and client-safe examples.
-- A design systems team: lead with the color converter and WCAG contrast checker, then set BRAND and TAGLINE to match your component library.
-- A solo developer's portfolio: use BRAND as your handle, keep the Cmd+K jumper, and replace the sample JSON and regex presets with examples from your own projects.
+- A security team's internal toolkit: set BRAND to your team name and keep the JWT, hash and Base64 tools as the pinned favorites in the sidebar.
+- A design systems group: set BRAND to your library, pin the color converter and WCAG contrast checker, and load your palette as the default sample.
+- A freelance engineer's portfolio tool: set BRAND and SUPPORT_EMAIL to your own, and use the home directory as a public workbench with your recent history cleared.
+- A developer education site: set TAGLINE to your course promise and load teaching samples into the JSON, regex and Markdown utilities for students to edit.
 
 ## FAQ
 
 ### Is there a free developer tools website template I can build with AI?
-The Developer Utilities Toolbox template on VibeFather is free to use for personal, non-commercial projects. Its prompt and DESIGN.md are available under CC BY-NC 4.0, so you can build the 15-tool workbench yourself with an AI coding agent. Commercial or client work requires the Pro plan, which also includes the full prompt and demo source code.
+The Developer Utilities Toolbox is a free template on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and you build the site with an AI coding agent from the published prompt. Commercial or client use needs Pro. The template ships 15 browser-local utilities, including JSON formatting, Base64, JWT decoding, regex testing and hashing.
 
-### How do I customize the Developer Utilities Toolbox for my own brand?
-Set the four variables in the prompt: BRAND for the app name shown in the sidebar and page titles, TAGLINE for the subtitle on the home directory, DOMAIN_HINT for sample JSON, JWT and URL payloads, and SUPPORT_EMAIL for sample contact details. The prompt instructs you to rewrite every headline, label and sample input to match your values while keeping the layout, colors and motion.
+### What are the 15 utilities included in the Developer Utilities Toolbox?
+The Developer Utilities Toolbox includes a JSON formatter and validator, Base64 encoder and decoder, URL encoder and query parser, JWT decoder, live regex highlighter, line-by-line diff viewer, UUID and password generator, color converter with WCAG contrast checker, Unix timestamp converter, cron explainer, Markdown preview, image-to-Data-URI encoder, case converter, lorem ipsum generator and Web Crypto hash generator.
 
-### What tools are included in the Developer Utilities Toolbox?
-The Developer Utilities Toolbox template includes 15 working utilities: JSON formatter and validator, Base64 encoder and decoder, URL parser, JWT decoder, regex highlighter, line-by-line diff viewer, UUID and password generator, color converter with WCAG contrast checker, Unix timestamp converter, cron explainer, Markdown preview, image-to-Data-URI encoder, case converter, lorem ipsum generator and Web Crypto hash generator.
+### How do I change the brand name and sample data in a developer utilities site built with AI?
+Set BRAND, TAGLINE, DOMAIN_HINT and SUPPORT_EMAIL in the template's variables, then rewrite the headings, labels and default sample inputs to match. The template keeps utility metadata and sample payloads in one content area, so you can swap the brand copy without touching the workbench layouts. Keep the same length and tone so the toolbar and sidebar stay balanced.
 
-### Does the Developer Utilities Toolbox send my data anywhere?
-No. Every utility in the Developer Utilities Toolbox template runs entirely in the browser with zero network calls or uploads. JSON, tokens, regex test strings and hashes stay on your machine, which is why the app shell shows a '100% Local · Nothing Uploaded' badge. The prompt specifies no backend, no server code and no external APIs.
+### Can Claude Code or Cursor build a browser-local developer toolbox from a prompt?
+Claude Code, Codex, Cursor and other AI coding agents can build the Developer Utilities Toolbox from its published prompt because the brief specifies the stack, routes and layout. The live demos were built by Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex. You can compare how each model handled the same prompt on the VibeFather benchmark pages.
 
-### Can I run the Developer Utilities Toolbox offline or host it as a static site?
-Yes. The Developer Utilities Toolbox template builds to static files in a dist folder with Vite, so it can be hosted on any static host or opened locally. Because all 15 utilities run client-side with no external APIs, the workbench keeps working offline once the page is loaded, including favorites and history stored in localStorage.
+### Does the Developer Utilities Toolbox upload or store the data I paste into it?
+The Developer Utilities Toolbox runs every operation locally in the browser with no network calls or uploads, so JSON, JWTs and hashes stay on your machine. Favorites, recent tool history and the theme preference are saved in localStorage under keys derived from BRAND. The JWT inspector notes that signature verification requires your own secret offline.
 
 ### How do I build a developer utilities toolbox with AI?
 Copy the prompt from this page or run npx vibefather add developer-utilities-toolbox, replace [BRAND], [TAGLINE], [DOMAIN_HINT] and [SUPPORT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add developer-utilities-too
 The Kestrel Tools case was built by GPT-6.2 Sol in Codex; the BenchKit case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Developer Utilities Toolbox template use?
-Developer Utilities Toolbox is a 16-page site built with React, Tailwind CSS and Vite, with dark mode and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Developer Utilities Toolbox is a 16-page site built with Tailwind CSS, React and Vite, with dark mode and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Developer Utilities Toolbox template for a client or a business?
 The Developer Utilities Toolbox prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

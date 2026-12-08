@@ -2,7 +2,7 @@
 
 > A motion designer portfolio where giant variable type splits, stretches and re-forms as you scroll.
 
-<a href="https://vibefather.ai/templates/kinetic-typography-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/kinetic-typography-portfolio/43aea4b9-161b-43f9-93dd-8f6354dc4a69/webp.8a0366497b.webp" width="100%" alt="Kinetic Typography Portfolio — Motion Designer Portfolio with Kinetic Type built by GLM-5.4, Kimi K3.1 Pro, Claude Opus 5.5, Claude Sonnet 5.5 and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/kinetic-typography-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/kinetic-typography-portfolio/e4ee741a-e7cf-46c2-ba0b-c92e29dedbff/webp.7d63c9449b.webp" width="100%" alt="Kinetic Typography Portfolio — Motion Designer Portfolio with Kinetic Type built by MiniMax M4, GLM-5.4, Kimi K3.1 Pro, Claude Opus 5.5, Claude Sonnet 5.5 and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/kinetic-typography-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -11,12 +11,12 @@ This is a four-page portfolio for a motion designer, type animator or title desi
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Portfolio](../../types/portfolio.md), [Personal Site](../../types/personal.md) |
+| Site type | [Personal Site](../../types/personal.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
-| Effects | Text Animation, Scroll Animation, Cursor Effects |
+| Effects | Cursor Effects, Text Animation, Scroll Animation |
 | Stack | Vite 5 + vanilla TypeScript, multi-page + Tailwind CSS 3.4 + gsap + lenis + lucide |
 | Pages | 4 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/kinetic-typography-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,29 +24,34 @@ This is a four-page portfolio for a motion designer, type animator or title desi
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/kinetic-typography-portfolio?case=e4ee741a-e7cf-46c2-ba0b-c92e29dedbff&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/kinetic-typography-portfolio/e4ee741a-e7cf-46c2-ba0b-c92e29dedbff/shot_desktop.0f631cc091.webp" width="100%" alt="Kinetic Typography Portfolio — Film title designer, built by MiniMax M4 in MiniMax Code"></a><br>
+<b>Film title designer</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/kinetic-typography-portfolio?case=e4ee741a-e7cf-46c2-ba0b-c92e29dedbff&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/kinetic-typography-portfolio?case=43aea4b9-161b-43f9-93dd-8f6354dc4a69&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/kinetic-typography-portfolio/43aea4b9-161b-43f9-93dd-8f6354dc4a69/shot_desktop.dad00e2677.webp" width="100%" alt="Kinetic Typography Portfolio — Motion designer, built by GLM-5.4 in ZCode"></a><br>
 <b>Motion designer</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/kinetic-typography-portfolio?case=43aea4b9-161b-43f9-93dd-8f6354dc4a69&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/kinetic-typography-portfolio?case=4c359d97-d18c-4d69-a8c2-fe40360b6829&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/kinetic-typography-portfolio/4c359d97-d18c-4d69-a8c2-fe40360b6829/shot_desktop.beea921401.webp" width="100%" alt="Kinetic Typography Portfolio — Motion designer, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Motion designer</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/kinetic-typography-portfolio?case=4c359d97-d18c-4d69-a8c2-fe40360b6829&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/kinetic-typography-portfolio?case=9ef4ff22-e500-40af-870d-2ca57afb7a1d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/kinetic-typography-portfolio/9ef4ff22-e500-40af-870d-2ca57afb7a1d/shot_desktop.5e0b75f616.webp" width="100%" alt="Kinetic Typography Portfolio — Motion designer, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>Motion designer</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 in Claude Code · <a href="https://vibefather.ai/templates/kinetic-typography-portfolio?case=9ef4ff22-e500-40af-870d-2ca57afb7a1d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/kinetic-typography-portfolio?case=ea4661ec-3a34-4021-9c13-d929ecec85ea&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/kinetic-typography-portfolio/ea4661ec-3a34-4021-9c13-d929ecec85ea/shot_desktop.8bd8fef2b7.webp" width="100%" alt="Kinetic Typography Portfolio — Film title designer, built by Claude Sonnet 5.5 in Claude Code"></a><br>
 <b>Film title designer</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Sonnet 5.5 in Claude Code · <a href="https://vibefather.ai/templates/kinetic-typography-portfolio?case=ea4661ec-3a34-4021-9c13-d929ecec85ea&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/kinetic-typography-portfolio?case=cffdb087-e2ec-4d4c-81b2-04d9960336fc&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/kinetic-typography-portfolio/cffdb087-e2ec-4d4c-81b2-04d9960336fc/shot_desktop.24e9a78300.webp" width="100%" alt="Kinetic Typography Portfolio — Motion designer, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Motion designer</b><br>
@@ -75,36 +80,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance title designer: set BRAND to your name, DISCIPLINE to film title design and SPECIALTIES to title sequences, then rewrite the project list with your reel credits.
-- A small lettering studio: use a two-word studio name in BRAND, set CITY and AVAILABILITY to your booking window, and list type-led client projects in the single content file.
-- An art director building a personal site: set DISCIPLINE to art direction, keep the giant type index, and swap the case studies for campaign and brand identity work.
-- A festival or broadcaster looking for motion talent: point the booking note at your contact email and rewrite the services and clients to match the work you want commissioned.
+- A freelance title designer: set BRAND to your name, DISCIPLINE to film title design, and rewrite the project list so each case study describes a real title sequence and its credits.
+- A lettering artist: keep the giant type hero, set SPECIALTIES to custom lettering and sign painting, and replace the motion stills with project seeds that suit drawn letterforms.
+- A small type-led studio: use a two-word studio name as BRAND, list your team in the credits grid, and set AVAILABILITY to your real booking note.
+- An art director building a personal site: set CITY and DISCIPLINE to your role, then trim the project list to the three or four campaigns you want producers to open first.
 
 ## FAQ
 
-### How do I change the name and details in the Kinetic Typography Portfolio to my own?
-The Kinetic Typography Portfolio template keeps the designer name, discipline, city, specialties and booking note in one content file. Set BRAND to your name, DISCIPLINE to what you do, CITY to where you work, SPECIALTIES to what you make and AVAILABILITY to your booking note. Then rewrite every headline, project and client so they match the new person, because the giant type is the artwork and the copy has to fit it.
+### How do I change the name and discipline on a kinetic typography portfolio built with AI?
+The Kinetic Typography Portfolio template keeps all copy in one content file, and the name and discipline come from the BRAND and DISCIPLINE values. Set BRAND to your name or studio, about 8 to 14 letters so it reads well as giant type, then set DISCIPLINE to your line of work. The hero lettering, wordmark, page titles and email address all rebuild from those two values.
 
-### Can I use the Kinetic Typography Portfolio for client work or a paid freelance site?
-The Kinetic Typography Portfolio is a Pro template. Commercial and client use needs Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The template itself is built for freelance motion designers, art directors and small type-led studios presenting paid work.
+### What makes the scrolling type animation in this motion designer portfolio work?
+The Kinetic Typography Portfolio animates the Anybody variable font along its width and weight axes. As you scroll the home page, letters split, stretch and re-form, and the display type is driven by GSAP and ScrollTrigger while Lenis smooths the scroll. Hovering a project title moves it through weight and width and shows a small preview still beside the cursor. Under reduced-motion settings all animation stops and the type sits at its resting weights.
 
-### What does the scroll animation actually do in the Kinetic Typography Portfolio?
-In the Kinetic Typography Portfolio, the designer's name fills the first screen in the Anybody variable font, with a studio photograph showing through the letters of the first line. As you scroll, the letters split apart, stretch and squeeze along the width axis, then lock back together. The project index is a stack of very large titles that move through weight and width on hover, with a small preview still that follows the cursor.
+### Can I use the Kinetic Typography Portfolio template for client work?
+Commercial and client use of the Kinetic Typography Portfolio template needs Pro. The template is a Pro template, so the brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro. The free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only.
 
-### How do I add my own projects and case studies to the Kinetic Typography Portfolio?
-The Kinetic Typography Portfolio renders every page from a single project list in its content file. Each project has a slug, title, client, year, category, role, duration, team, tools, summary, brief, approach, outcome, quote, still seed and accent. Add or edit entries there, and the home index, the work page with filters, each case page and the next-project link all rebuild from that list.
+### How do I add my own project case studies to this type-led portfolio?
+The Kinetic Typography Portfolio builds every case study from the projects list in its single content file. Each entry carries a slug, title, client, category, role, duration, team, tools, summary, brief, approach, outcome, a quote and a still seed. The case page generates its header, credits grid, stills and next-project link from that list, so adding or reordering projects is a matter of editing the entries.
 
-### Does the Kinetic Typography Portfolio still work for people who turn off motion?
-Yes. Under reduced-motion settings, all animation in the Kinetic Typography Portfolio stops and the type sits at its resting weights, so the pages stay readable without the scroll and hover effects. The smooth scrolling library is skipped entirely in that mode. The full-screen type transition that plays when you open a project is the main effect, and the site is built so it works without browser view transitions.
+### What should I change first to make the Kinetic Typography Portfolio my own?
+Start with the five variables: BRAND, DISCIPLINE, CITY, SPECIALTIES and AVAILABILITY. Then rewrite the project list and clients in the content file so they fit your work. The template's default copy is written for a motion designer and type animator in Rotterdam, so headlines, services and project descriptions need to match your discipline. Keep the layout, palette and motion as they are.
 
 ### How do I build a kinetic typography portfolio with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add kinetic-typography-portfolio, replace [BRAND], [DISCIPLINE], [CITY] and [SPECIALTIES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Kinetic Typography Portfolio demo?
-The Motion designer case was built by GLM-5.4 in ZCode; the Motion designer case was built by Kimi K3.1 Pro in Kimi Code; the Motion designer case was built by Claude Opus 5.5 in Claude Code; the Film title designer case was built by Claude Sonnet 5.5 in Claude Code; the Motion designer case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Film title designer case was built by MiniMax M4 in MiniMax Code; the Motion designer case was built by GLM-5.4 in ZCode; the Motion designer case was built by Kimi K3.1 Pro in Kimi Code; the Motion designer case was built by Claude Opus 5.5 in Claude Code; the Film title designer case was built by Claude Sonnet 5.5 in Claude Code; the Motion designer case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Kinetic Typography Portfolio template use?
-Kinetic Typography Portfolio is a 4-page site built with GSAP, Tailwind CSS and Plain HTML, with text animation, scroll animation and cursor effects. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Kinetic Typography Portfolio is a 4-page site built with GSAP, Tailwind CSS and Plain HTML, with cursor effects, text animation and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Kinetic Typography Portfolio template free to use?
 Kinetic Typography Portfolio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

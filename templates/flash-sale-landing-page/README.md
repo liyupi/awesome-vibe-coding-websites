@@ -11,7 +11,7 @@ A sale page for a fictional homeware brand, made to be reused for every seasonal
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Brutalist](../../styles/brutalist.md), [Dark](../../styles/dark.md) |
 | Effects | Text Animation, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -82,7 +82,7 @@ Copy the prompt from this page or run npx vibefather add flash-sale-landing-page
 The Cosy home sale case was built by GLM-5.4 in ZCode; the Fresh start homeware sale case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Flash Sale Landing Page template use?
-Flash Sale Landing Page is a single-page site built with React, Tailwind CSS and Motion, with text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Flash Sale Landing Page is a single-page site built with Tailwind CSS, React and Motion, with text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Flash Sale Landing Page template for a client or a business?
 The Flash Sale Landing Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

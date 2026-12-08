@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Normandy coppersmith atelier: set BRAND and ATELIER_TOWN to your workshop, VESSEL_BASE to your saucepan price, and swap the six plates for your own bench and vessel photography.
-- A restaurant outfitter: keep the comparator, relabel the vessel shapes for your commercial sizes, and rewrite the inquiry band around bulk kitchen suite quotes for chefs.
-- A kitchen design house: use the three-plate monograph for your installed copper rail projects and point the re-tinning registry band at your design consultation email.
-- A culinary hardware maker: change the four metallurgy profiles to your own metals and gauges, then update the thermal curve figures and the 232°C tin ceiling to match your lining.
+- A family-run Normandy coppersmith: set BRAND and ATELIER_TOWN to your workshop, then swap the three monograph vessels for your own saucepans and braisers.
+- A restaurant outfitter selling to chefs: keep the comparator, set VESSEL_BASE to your trade price and rewrite the four-stage re-tinning protocol around your service schedule.
+- A fine kitchen design house: use the limestone-and-copper palette, replace the six plates with your installed kitchens and point the inquiry band at ATELIER_EMAIL.
+- A bronze and copper hardware maker: choose Solid Sand-Cast Bronze as the featured handle metal and rewrite the vessel shapes to your own forms and gauges.
 
 ## FAQ
 
-### What does the Copper Gauge & Thermal Response Comparator actually do?
-The comparator lets visitors pick a primary metal (3.0mm hand-hammered copper, 2.0mm bistro copper, tri-ply stainless or enameled cast iron), a vessel shape and a handle metallurgy, then watch a live SVG curve plot heat-up and burner-off cool-down. It also shows wall gauge in mm, dry mass in kg, the pure tin melting ceiling of 232°C and a bespoke price saved to localStorage.
+### Can I use the Hand-Hammered Copper Cookware Atelier template for a client's cookware brand?
+Client and commercial use of the Hand-Hammered Copper Cookware Atelier template needs a Pro membership. The template is a Pro one, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How do I change the copper cookware prices and atelier details in this template?
-The Hand-Hammered Copper Cookware Atelier template keeps its copy in one content file. Set VESSEL_BASE to your starting 20cm saucepan price, BRAND to your atelier name, ATELIER_TOWN to your workshop region, ATELIER_EMAIL to your inquiry address and HERO_HEADLINE to a seven-to-ten-word tactile headline. Then rewrite every headline, label and paragraph that mentions the old values so the tone stays culinary-exact.
+### How do I change the copper gauge and thermal comparator to match my own cookware line?
+The Hand-Hammered Copper Cookware Atelier template keeps four metallurgy profiles with SVG heating and cooling curve arrays in one content file. Replace the 3.0mm Hand-Hammered Copper, 2.0mm Bistro Copper, Tri-Ply Stainless and Enameled Cast Iron entries with your own metals, wall gauges, dry masses and tin melting ceiling. The comparator, the live SVG curve and the Kitchen Suite Drawer then read from your values.
 
-### Can I use this copper cookware template for a client's cookware or kitchenware business?
-Commercial and client use of the Hand-Hammered Copper Cookware Atelier template needs Pro. The prompt, the DESIGN.md and the demos are free for personal, non-commercial use under CC BY-NC 4.0, and Pro members get the full prompt plus the demo source code. A cookware atelier, a restaurant outfitter or a kitchen design house can all be built from it once Pro applies.
+### What does the live thermal response comparator actually show a customer?
+The Copper Gauge & Thermal Response Comparator lets a visitor pick a primary metal, a vessel shape such as the 20cm saucepan, 26cm sauteuse or 32cm oval braiser, and a handle metal, then plots a live SVG heat-up and burner-off cool-down curve. Alongside the curve it shows wall gauge in millimeters, dry mass, the pure tin melting ceiling of 232°C and a bespoke price, saved into a slide-over Kitchen Suite Drawer in localStorage.
 
-### What images and sections do I need to replace to make this atelier template my own?
-The Hand-Hammered Copper Cookware Atelier template uses six generated photographs: a hero of graduated hammered copper saucepans, a coppersmith anvils bench, a hanging copper rail and three monograph plates. Replace them with your own workshop and vessel photography, then update the three-plate monograph, the four-stage coppersmith and re-tinning protocol, and the kitchen suite inquiry band to match your real process.
+### What should I edit first after adding the template to my project?
+Start with the five variables: set BRAND to your atelier name, ATELIER_TOWN to your workshop region, HERO_HEADLINE to a short tactile line, VESSEL_BASE to your starting saucepan price and ATELIER_EMAIL to your inquiry address. Then rewrite the three-vessel monograph and the four-stage coppersmith and re-tinning protocol so the copy matches your own workshop and photographs.
 
-### How do I turn the thermal comparator into a working inquiry for my copper cookware shop?
-The comparator already saves each configured vessel suite to a slide-over Kitchen Suite Drawer in localStorage. Point the Kitchen Suite and Re-Tinning Registry Inquiry Band at your ATELIER_EMAIL so chefs and home cooks can send their saved configuration, and rewrite the band's copy to describe your re-tinning service. The template has no backend, so the inquiry stays an email link rather than a stored order.
+### Which AI coding agents built the Hand-Hammered Copper Cookware Atelier demos?
+Four live demos of the Hand-Hammered Copper Cookware Atelier template were built from the same published prompt by GLM-5.4 in ZCode, MiniMax M4 in MiniMax Code, Kimi K3.1 Pro in Kimi Code and GPT-6.2 Sol in Codex. You can open each demo on the page to see how the same brief and photographs came out, then compare the models on VibeFather before choosing an agent.
 
 ### How do I build a Hand-Hammered copper cookware atelier with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hand-hammered-copper-cookware-atelier, replace [BRAND], [ATELIER_TOWN], [HERO_HEADLINE] and [VESSEL_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add hand-hammere
 The Atelier Étain — Hammered Copper case was built by MiniMax M4 in MiniMax Code; the Cuivre & Marteau — Copper Atelier case was built by GLM-5.4 in ZCode; the Cuivre & Marteau — Copper Atelier case was built by GPT-6.2 Sol in Codex; the Cuivre & Marteau — Copper Atelier case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hand-Hammered Copper Cookware Atelier template use?
-Hand-Hammered Copper Cookware Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hand-Hammered Copper Cookware Atelier is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Hand-Hammered Copper Cookware Atelier template free to use?
 Hand-Hammered Copper Cookware Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

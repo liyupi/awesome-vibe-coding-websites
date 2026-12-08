@@ -2,7 +2,7 @@
 
 > Draggable node-graph AI workflow canvas with curved SVG connectors, live node inspector, animated execution trace and JSON export.
 
-<a href="https://vibefather.ai/templates/visual-ai-agent-workflow-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/visual-ai-agent-workflow-builder/08a081b6-c2f6-4207-9ac2-c79770616bf1/webp.d6bdb81c62.webp" width="100%" alt="Visual AI Agent Workflow Builder — Interactive Node-Graph AI Workflow App built by MiniMax M4 and GPT-6.2 Sol"></a>
+<a href="https://vibefather.ai/templates/visual-ai-agent-workflow-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/visual-ai-agent-workflow-builder/08a081b6-c2f6-4207-9ac2-c79770616bf1/webp.d6bdb81c62.webp" width="100%" alt="Visual AI Agent Workflow Builder — Interactive Node-Graph AI Workflow App built by MiniMax M4, GPT-6.2 Sol and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/visual-ai-agent-workflow-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ Visual AI Agent Workflow Builder is a precision dark-mode studio application for
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/visual-ai-agent-workflow-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -32,6 +32,13 @@ Visual AI Agent Workflow Builder is a precision dark-mode studio application for
 <a href="https://vibefather.ai/templates/visual-ai-agent-workflow-builder?case=d50e5db2-bd17-43fb-8a18-3489504deee0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/visual-ai-agent-workflow-builder/d50e5db2-bd17-43fb-8a18-3489504deee0/shot_desktop.ecadbb72db.webp" width="100%" alt="Visual AI Agent Workflow Builder — Support escalation agent workflow, built by GPT-6.2 Sol in Codex"></a><br>
 <b>Support escalation agent workflow</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol in Codex · <a href="https://vibefather.ai/templates/visual-ai-agent-workflow-builder?case=d50e5db2-bd17-43fb-8a18-3489504deee0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/visual-ai-agent-workflow-builder?case=214ae6c4-a326-4db7-b597-7b6f5d1a6d8d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/visual-ai-agent-workflow-builder/214ae6c4-a326-4db7-b597-7b6f5d1a6d8d/shot_desktop.be6cf08b7f.webp" width="100%" alt="Visual AI Agent Workflow Builder — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/visual-ai-agent-workflow-builder?case=214ae6c4-a326-4db7-b597-7b6f5d1a6d8d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -55,36 +62,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An internal platform team: set BRAND to your tooling suite, DEFAULT_WORKFLOW to your real triage graph, and swap the blueprint prompts for your own runbooks.
-- An automation agency pitching clients: rename the three blueprints to the workflows you sell, and export each graph JSON as a scoping artifact.
-- A developer-tool startup: point PRIMARY_MODEL at your own model name and set WORKSPACE_ENV to your region badge for a product demo.
-- An AI course instructor: keep the Human Approval and Condition Branch nodes, and rewrite the inspector prompts as teaching exercises.
+- For an AI platform team: set BRAND to your product and DEFAULT_WORKFLOW to your own orchestration graph, then rewrite the Inspector fields to match the parameters your runtime exposes.
+- For a support automation consultancy: keep the Customer Escalation Triage blueprint, swap the prompt templates for your triage rules and point the Human Approval node at your review queue.
+- For a developer-tool founder: rename the three blueprints to your product's real use cases and set PRIMARY_MODEL to the model your users select, keeping the Execution Log as a live demo.
+- For a fintech compliance team: build on the Invoice Compliance Auditor graph, adjust branch rules and tool parameters to your audit checks, and export the JSON as an internal reference.
 
 ## FAQ
 
-### What can I actually do on the Visual AI Agent Workflow Builder canvas?
-The Visual AI Agent Workflow Builder loads a populated six-node graph you can drag across a pan and zoom dot-grid canvas. You add typed nodes from the left palette (Trigger, LLM Prompt, Tool Call, Condition Branch, Human Approval, Output), click any node to edit its model profile, temperature, prompt template, tool parameters or branch rule in the Inspector, and press Run Workflow to watch an animated execution trace with signal pulses and a JSON log.
+### What can I actually do inside the Visual AI Agent Workflow Builder demo?
+The Visual AI Agent Workflow Builder boots into a working six-node graph on a pan/zoom dot-grid canvas. You drag nodes, add new typed nodes from the left palette, switch between three blueprints (Customer Escalation Triage, Research Brief Synthesizer, Invoice Compliance Auditor), edit each node in the Inspector, and press Run Workflow to watch an animated execution trace stream JSON payloads, token usage and step latency into the Execution Log.
 
-### How does the simulated workflow run work without a backend?
-The Visual AI Agent Workflow Builder ships with deterministic step execution payloads stored in its content file, so Run Workflow animates each node in sequence, lights up the connected edges and streams structured input and output JSON, token usage and step latency into the Execution Log drawer. No server or external API is called. To wire it to a real agent runtime, replace those stored payloads with responses from your own endpoint.
+### How do I adapt the workflow builder to my own agent pipeline?
+Set BRAND, PRIMARY_MODEL, WORKSPACE_ENV and DEFAULT_WORKFLOW in the content file, then rewrite the three pre-built blueprints so their nodes, prompts, branch rules and step payloads match your pipeline. The canvas, Inspector and Execution Log read from that content, so you can replace the sample graphs with your own agent stages without touching the drag, edge or runner logic.
 
-### Can I save my own agent graph and load it back later?
-Yes. The Visual AI Agent Workflow Builder includes working Import and Export of workflow JSON, and active edits persist in localStorage between visits. Export gives you a JSON file describing nodes, edges and configuration you can keep in version control or share with a teammate, and Import restores it into the canvas. This makes the template usable as a design surface for graphs you later run elsewhere.
+### Can I export a workflow I build and load it back later?
+The Visual AI Agent Workflow Builder supports Import and Export of workflow JSON, and edits persist in localStorage between sessions. Export gives you the node set and connections as structured JSON you can store, share or wire into an agent runtime. Import loads a saved graph back onto the canvas, so you can keep several pipeline versions and switch between them.
 
-### How do I rebrand the workflow builder for my own studio or product?
-Set BRAND to your studio name, DEFAULT_WORKFLOW to the graph that should load on first visit, PRIMARY_MODEL to the model name shown inside LLM nodes and WORKSPACE_ENV to your environment badge. Then rewrite the three pre-built blueprints (Customer Escalation Triage, Research Brief Synthesizer, Invoice Compliance Auditor) and every headline and label in the content file so they match your product.
+### Which AI tool should I use to build a node-graph workflow canvas like this?
+The three live demos of the Visual AI Agent Workflow Builder were built by Codex with GPT-6.2 Sol, MiniMax Code with MiniMax M4, and Antigravity with Gemini 4 Neon. The published prompt specifies Vite, React, TypeScript and Tailwind CSS with no heavy graph library, so any capable coding agent can follow it. The comparison pages show how the same brief came out across models.
 
-### Which AI coding tools can build this node-graph builder, and can I use it for client work?
-The two live demos were built by Codex with GPT-6.2 Sol and by MiniMax Code with MiniMax M4, and the prompt is written to run in agents such as Claude Code, Cursor, Windsurf, Gemini CLI or GitHub Copilot. The Visual AI Agent Workflow Builder is a Pro template, so commercial and client use requires Pro, which also gives you the full prompt and the demo source code.
+### What should I change first in the workflow builder template?
+Start with the four variables: set BRAND to your studio name, DEFAULT_WORKFLOW to the graph you want loaded on first visit, PRIMARY_MODEL to the model shown inside LLM nodes, and WORKSPACE_ENV to your environment label. Then adjust the Inspector fields (temperature slider, prompt template, tool parameters, branch rule) so they reflect the settings your own agents expose.
 
 ### How do I build a visual AI agent workflow builder with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add visual-ai-agent-workflow-builder, replace [BRAND], [DEFAULT_WORKFLOW], [PRIMARY_MODEL] and [WORKSPACE_ENV] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Visual AI Agent Workflow Builder demo?
-The Financial audit agent pipeline case was built by MiniMax M4 in MiniMax Code; the Support escalation agent workflow case was built by GPT-6.2 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Financial audit agent pipeline case was built by MiniMax M4 in MiniMax Code; the Support escalation agent workflow case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Visual AI Agent Workflow Builder template use?
-Visual AI Agent Workflow Builder is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Visual AI Agent Workflow Builder is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Visual AI Agent Workflow Builder template free to use?
 Visual AI Agent Workflow Builder is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

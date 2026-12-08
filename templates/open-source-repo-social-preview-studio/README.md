@@ -1,0 +1,71 @@
+# Open Source Repo Social Preview Studio <sup>PRO</sup>
+
+> Offline 1280x640 Open Graph repository banner studio with 6 dev themes, SVG emblems, live unfurl mockup, and 2x Canvas PNG export.
+
+<a href="https://vibefather.ai/templates/open-source-repo-social-preview-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/open-source-repo-social-preview-studio/2defd421-4f52-4b08-a822-c0532345702d/webp.90539c5459.webp" width="100%" alt="Open Source Repo Social Preview Studio — Offline 2x PNG Open Source Repo Banner Lab built by Gemini 4 Neon"></a>
+
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/open-source-repo-social-preview-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+
+An offline-first Open Graph repository social preview card and release banner designer built for open-source maintainers and developer tool makers. Pair a streamlined live editor (repo owner/name, tagline, CLI install snippet, stars/license/version/language badges, 8 crisp geometric SVG emblems, and 6 signature developer aesthetics) with an exact 2:1 (1280x640) live canvas stage, a social link-unfurl crop preview mode, genuine client-side 2x retina (2560x1280) HTML5 Canvas PNG export, Print-to-PDF support, and localStorage autosave.
+
+| | |
+|---|---|
+| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Site type | [Visual Generator](../../types/visual-asset.md) |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Dark Tech](../../styles/dark-tech.md) |
+| Effects | Png Export, Live Preview, Local Storage |
+| Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
+| Pages | 1 |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/open-source-repo-social-preview-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+
+## Live demos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/open-source-repo-social-preview-studio?case=2defd421-4f52-4b08-a822-c0532345702d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/open-source-repo-social-preview-studio/2defd421-4f52-4b08-a822-c0532345702d/shot_desktop.9f771f3771.webp" width="100%" alt="Open Source Repo Social Preview Studio — RepoCard — Open Graph Banner Maker, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>RepoCard — Open Graph Banner Maker</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/open-source-repo-social-preview-studio?case=2defd421-4f52-4b08-a822-c0532345702d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+</table>
+
+## Variables
+
+Replace these in the prompt with your own values; everything else stays as written.
+
+| Variable | What it is | In the demo |
+|---|---|---|
+| `[BRAND]` | Studio tool name | RepoCard |
+| `[REPO_OWNER]` | Repository org/owner slug | vektor-oss |
+| `[REPO_NAME]` | Repository package name | stream-kv |
+| `[REPO_TAGLINE]` | Concise 1-line project description | Embedded transactional key-value store with zero-allocation snapshots in pure TypeScript. |
+| `[INSTALL_CMD]` | Package install snippet | npm i @vektor/stream-kv |
+
+## How to use it
+
+1. Get the full prompt on the [template page](https://vibefather.ai/templates/open-source-repo-social-preview-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-howto) (VibeFather Pro), or read the public part in [prompt.md](prompt.md).
+2. Replace the `[VARIABLES]` with your own brand, copy and details.
+3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
+
+## FAQ
+
+### How do I build an open source repo social preview studio with AI?
+Copy the full prompt (Pro) from this page or run npx vibefather add open-source-repo-social-preview-studio, replace [BRAND], [REPO_OWNER], [REPO_NAME] and [REPO_TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+
+### Which AI model built the Open Source Repo Social Preview Studio demo?
+The RepoCard — Open Graph Banner Maker case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+
+### What tech stack and pages does the Open Source Repo Social Preview Studio template use?
+Open Source Repo Social Preview Studio is a single-page site built with Tailwind CSS, React and Vite, with png export, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+
+### Is the Open Source Repo Social Preview Studio template free to use?
+Open Source Repo Social Preview Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+
+### Does the Open Source Repo Social Preview Studio template work on mobile?
+Yes. Every Open Source Repo Social Preview Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
+
+---
+
+[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Open Source Repo Social Preview Studio on VibeFather](https://vibefather.ai/templates/open-source-repo-social-preview-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

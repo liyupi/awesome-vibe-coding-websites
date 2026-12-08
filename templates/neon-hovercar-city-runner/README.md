@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo indie developer shipping a jam entry: set BRAND and CITY to your invented world, rename CARGO to your pickups and keep the 1.5 km lane and hit numbers as they are.
-- A studio making a promo mini-game for a nightlife brand: swap VEHICLE and DESTINATION for your product and venue, and rewrite the dispatcher lines as in-world radio chatter.
-- A coding teacher building a Three.js lesson: keep the default Amberwharf run, then have students change DISPATCHER and CARGO and watch how the start card and results sentences follow.
-- A tabletop designer turning a campaign into a browser teaser: set CITY to your setting, CARGO to your relic name and DESTINATION to your final location, leaving the canyon mesh untouched.
+- A delivery-game studio: set BRAND and CITY to your studio and district, rename VEHICLE and CARGO to your courier run, and keep the surge arches as your scoring hook.
+- An indie developer's portfolio piece: use DISPATCHER as your own handle, make DESTINATION your contact pad, and link the results card to your other work.
+- A tabletop or board-game tie-in: set CARGO to your game's tokens, VEHICLE to a faction craft, and DESTINATION to the scenario's extraction point.
+- A music or event promo: set BRAND to the event, CITY to the venue district, and CARGO to ticket drops, then point the berth at your signup page.
 
 ## FAQ
 
-### What do you actually do in Neon Hovercar City Runner, and how long is one run?
-Neon Hovercar City Runner is a one-screen arcade drive up a fixed 1.5 km night canyon. You pilot a hovercar locked to one hover height, bend across the lane, push a faster pace, spend a surge meter to kick through arches, pocket crystals and dodge drones. The frame meter ends the run if it empties. A clean run takes about a minute, then a results card lists haul, crystals, arches, peak pace, frame left and time.
+### How do I reskin the Neon Hovercar City Runner for my own game without redrawing the course?
+The Neon Hovercar City Runner template keeps every visible string in one content file, so you change BRAND, CITY, VEHICLE, CARGO, DESTINATION and DISPATCHER and the start card, pilot notes, signs, results sentences and flank decal rewrite themselves. The course, meshes, amber-and-violet palette and hit numbers stay fixed. The template ships a second set of values that turns the same lane into a salvage shift, which shows how far a reskin can go.
 
-### Can I change the city, car and cargo names without redrawing the course?
-Yes. Six variables control the words: CITY, BRAND, CARGO, VEHICLE, DISPATCHER and DESTINATION. Changing them rewrites the start card, pilot notes, signs, results sentences and flank decal, while the mesh, palette, placements and hit numbers stay fixed. The prompt also asks that no default names remain once you swap values, so the Saltarcade salvage run demo reads as a different shift on the same lane.
+### What do you actually do in a run of the Neon Hovercar City Runner?
+A run of the Neon Hovercar City Runner is a one-screen arcade drive up a wet neon canyon. Hover height is fixed, so you glide and bend across the lane, push a faster pace, and spend the surge meter to kick through arches. Crystals add haul, drones cut your frame on contact, and wall scrapes cost you too. The course is a fixed 1.5 km and ends at a berth, and an empty frame ends the run early.
 
-### What are the controls on desktop and on a phone?
-Desktop uses keys for steering, pace and surge, with the lane, pace, frame, surge, haul and berth distance shown in the corner HUD and a vertical ribbon for the lane ahead. Phones get large on-screen buttons that can be held together. Reduced motion drops bloom, camera bob and camera kick but keeps steering and hazards, and the simulation pauses when the tab is hidden until you resume.
+### Can I use the Neon Hovercar City Runner for a client project or a commercial game?
+Commercial and client use of the Neon Hovercar City Runner needs Pro. The template is a Pro template: its brief, stack and variables are public, and Pro members get the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The game itself is a static build with no server and no downloaded model.
 
-### Do I need a server, a physics engine or a downloaded 3D model to run this game?
-No. Neon Hovercar City Runner builds to minified static files with source maps off, so it can sit on any static host. The hovercar, canyon and arches are code-built meshes in Three.js, and the prompt explicitly rules out a physics engine, a game engine, React and a separate postprocessing package. Fonts are self-hosted and the favicon is drawn in code, so nothing is fetched from a CDN at runtime.
+### How do the controls and accessibility settings work in the Neon Hovercar City Runner?
+The Neon Hovercar City Runner maps keys for desktop and gives phones large buttons that can be held together, so steering and surge work with two thumbs. Pace and frame sit low on the left, surge along the bottom, haul and berth distance up on the right, and a vertical ribbon shows the lane ahead. Reduced motion drops bloom, bob and camera kick while keeping steering and hazards, and phones turn bloom off and tighten the fog.
 
-### Can I use Neon Hovercar City Runner for a client project or a paid game?
-Neon Hovercar City Runner is a Pro template, so commercial and client use needs Pro. The full prompt and the source code of the demos come with Pro, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can add the template to a project with the VibeFather CLI command npx vibefather add neon-hovercar-city-runner.
+### Can I host the Neon Hovercar City Runner as a static site and keep a local best score?
+The Neon Hovercar City Runner builds to minified static files with source maps off, so you can host it on any static host. Fonts are self-hosted and the favicon is code-drawn, so nothing loads from a CDN. The page stores only your best haul integer in localStorage under a key derived from a slug of BRAND, and the simulation pauses when the document is hidden without auto-resuming.
 
 ### How do I build a neon hovercar city runner with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add neon-hovercar-city-runner, replace [BRAND], [CITY], [VEHICLE] and [CARGO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

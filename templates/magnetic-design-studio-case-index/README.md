@@ -2,7 +2,7 @@
 
 > Editorial design studio portfolio with magnetic hover-reveal case index, bespoke photography, tactile filters, and scope estimator.
 
-<a href="https://vibefather.ai/templates/magnetic-design-studio-case-index?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/magnetic-design-studio-case-index/d07d5026-5fd8-4bef-ba0a-1866456b3789/webp.d9cc3238b8.webp" width="100%" alt="Magnetic Design Studio Case Index — Editorial Design Studio Case Index Portfolio built by GLM-5.4 and GPT-6.2 Sol"></a>
+<a href="https://vibefather.ai/templates/magnetic-design-studio-case-index?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/magnetic-design-studio-case-index/d07d5026-5fd8-4bef-ba0a-1866456b3789/webp.d9cc3238b8.webp" width="100%" alt="Magnetic Design Studio Case Index — Editorial Design Studio Case Index Portfolio built by GLM-5.4, GPT-6.2 Sol and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/magnetic-design-studio-case-index?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -11,12 +11,12 @@ A museum-grade creative direction and industrial design studio portfolio anchore
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
-| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Tactile Sound, Micro-interactions, Hover Effects |
+| Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
+| Effects | Tactile Sound, Hover Effects, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/magnetic-design-studio-case-index?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -32,6 +32,13 @@ A museum-grade creative direction and industrial design studio portfolio anchore
 <a href="https://vibefather.ai/templates/magnetic-design-studio-case-index?case=e81368d9-41dd-4dee-b0d5-f122e4767634&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/magnetic-design-studio-case-index/e81368d9-41dd-4dee-b0d5-f122e4767634/shot_desktop.8fa00e0dec.webp" width="100%" alt="Magnetic Design Studio Case Index — Zurich &amp; Kyoto creative studio, built by GPT-6.2 Sol in Codex"></a><br>
 <b>Zurich &amp; Kyoto creative studio</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol in Codex · <a href="https://vibefather.ai/templates/magnetic-design-studio-case-index?case=e81368d9-41dd-4dee-b0d5-f122e4767634&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/magnetic-design-studio-case-index?case=31ec4491-5966-46ee-b9e2-a7a237b72005&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/magnetic-design-studio-case-index/31ec4491-5966-46ee-b9e2-a7a237b72005/shot_desktop.4b12d5e7cb.webp" width="100%" alt="Magnetic Design Studio Case Index — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/magnetic-design-studio-case-index?case=31ec4491-5966-46ee-b9e2-a7a237b72005&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -56,36 +63,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An industrial design consultancy: set BRAND and CITY to your practice, then rewrite the six case studies around product launches, materials and manufacturing outcomes instead of brand identity work.
-- A solo creative director: keep the case index but trim the case studies to your strongest commissions, set AVAILABILITY to your next open slot and point CONTACT_EMAIL at your own inbox.
-- An architecture studio: swap the manifesto pillars for discipline statements about spatial identity, and replace the photography with building and interior shots at the same image paths.
-- A multidisciplinary agency pitching spatial and digital work: adjust the scope estimator tiers to your real project bands so the estimate reads as a credible starting point for inquiries.
+- An industrial design consultancy: set BRAND and CITY to your practice, then replace the six case studies with product and furniture commissions and rewrite the estimator tiers around prototyping and production phases.
+- An architecture studio: keep the editorial layout, swap the case rows for built projects, and change the manifesto pillars to describe your approach to site, material and light.
+- A freelance creative director: set AVAILABILITY to your next open slot and CONTACT_EMAIL to your own inbox, then trim the case index to the projects you want to be commissioned for.
+- A spatial identity studio: use the full-bleed case study drawer for signage and retail work, and rewrite the scope estimator labels to cover concept, fabrication and installation.
 
 ## FAQ
 
-### What is the magnetic hover case index and how does it work?
-The Magnetic Design Studio Case Index template is built around a full-width list of project rows. Hovering a row glides a spring-damped photography preview alongside your cursor, and clicking opens a full editorial case study drawer with high-resolution art-direction imagery, client context, deliverables and outcomes. On touch screens the preview pins as a crisp card instead of following a pointer.
+### What does the magnetic hover-reveal case index actually do?
+The Magnetic Design Studio Case Index template opens with a full-width list of project rows. Hovering a row glides a spring-damped photograph preview alongside the cursor, and on touch screens a pinned preview card appears instead. Clicking any row opens an editorial case study view with full-bleed imagery, client context, deliverables and outcomes, so the index stays scannable while the detail lives one click away.
 
-### Can I use the Magnetic Design Studio Case Index template for client work?
-Yes, with Pro. The Magnetic Design Studio Case Index is a Pro template, so commercial and client use is covered, and Pro members get the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0.
+### How do I adapt the studio name, cities and availability for my own design practice?
+Set BRAND to your studio name, CITY to one or two studio locations, TAGLINE to a six to ten word headline, AVAILABILITY to your current commission window and CONTACT_EMAIL to your inquiry address. All five variables live in one content file alongside the six case studies, manifesto pillars and estimator tiers, so you can rewrite every headline, label and image for your own practice without touching layout or motion.
 
-### How do I change the studio name, city and availability in this portfolio template?
-Set BRAND to your studio name, CITY to one or two studio cities, TAGLINE to a six to ten word display headline, AVAILABILITY to your commission window and CONTACT_EMAIL to your inquiry address. All five variables and the default studio copy live in one content file, so you can swap them without touching the layout, type or motion.
+### Is there a design studio portfolio template with a project scope estimator?
+The Magnetic Design Studio Case Index template includes an interactive Project Scope and Timeline Estimator that persists in localStorage, so a prospective client can shape a brief and return to it later. The estimator uses pricing tiers defined in the content file, which you rewrite for your own services. It sits alongside the case index, manifesto and contact details as one of the template's main sections.
 
-### What is the project scope and timeline estimator on the studio site?
-The Magnetic Design Studio Case Index includes an interactive Project Scope & Timeline Estimator that prospective clients use to shape a commission, with their choices persisted in localStorage so a selection survives a page reload. Pricing tiers for the estimator are kept with the studio copy in the content file, so you replace the defaults with your own scope bands.
+### Can I use this portfolio template for client work?
+The Magnetic Design Studio Case Index template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos. The brief, stack and variables are visible publicly, which lets you judge the fit before upgrading. Every DESIGN.md and the free templates' prompts are licensed for personal, non-commercial use.
 
-### How do I add my own photography and case studies to the Magnetic Design Studio Case Index?
-The template ships with six case studies and six generated photography assets stored in the public images folder. Replace those files with your own project shots at the same paths, then rewrite each case study's client context, deliverables and outcomes in the content file. The hero gallery photograph and the hover previews both draw from those same assets.
+### What should I change first after adding the template to my project?
+Replace the five variables first: BRAND, CITY, TAGLINE, AVAILABILITY and CONTACT_EMAIL. Then swap the six case studies and their photography for your own projects, and rewrite the manifesto pillars and estimator tiers to match how you scope work. The sound toggle is muted by default, so leave it off unless tactile clicks suit your studio's tone.
 
 ### How do I build a magnetic design studio case index with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add magnetic-design-studio-case-index, replace [BRAND], [CITY], [TAGLINE] and [AVAILABILITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Magnetic Design Studio Case Index demo?
-The Copenhagen architectural monograph studio case was built by GLM-5.4 in ZCode; the Zurich & Kyoto creative studio case was built by GPT-6.2 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Copenhagen architectural monograph studio case was built by GLM-5.4 in ZCode; the Zurich & Kyoto creative studio case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Magnetic Design Studio Case Index template use?
-Magnetic Design Studio Case Index is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, micro-interactions and hover effects. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Magnetic Design Studio Case Index is a single-page site built with Tailwind CSS, React and Vite, with tactile sound, hover effects and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Magnetic Design Studio Case Index template free to use?
 Magnetic Design Studio Case Index is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

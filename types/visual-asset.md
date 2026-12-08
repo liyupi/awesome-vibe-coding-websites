@@ -2,15 +2,29 @@
 
 > Browser-based design studios that edit copy and styling live and export crisp PNG images, social carousels, tickets or printable PDFs with zero backend.
 
-2 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/visual-asset?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+34 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/visual-asset?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/3d-packaging-mockup-studio/78adc0d8-902b-49c0-abac-4103c9c3f815/shot_desktop.d5fe1b1acc.webp" width="100%" alt="3D Packaging Mockup Studio website template — live demo built by Claude Fable 5.2"></a><br>
+<a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/3d-packaging-mockup-studio/5802625d-53d1-4fb3-b85e-d41434556355/shot_desktop.8cf66a9251.webp" width="100%" alt="3D Packaging Mockup Studio website template — live demo built by GPT-6.2 Sol, Claude Fable 5.2 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/3d-packaging-mockup-studio">3D Packaging Mockup Studio</a></b> <sup>PRO</sup><br>
 <sub>Parametric Three.js 3D packaging modeling, hinged fold animation, PBR foil customizer, and scaled 2D SVG dieline studio.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/3d-packaging-mockup-studio/prompt.md">Prompt</a></sub>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/3d-packaging-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/3d-packaging-mockup-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/vinyl-record-sleeve-label-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/vinyl-record-sleeve-label-studio/e1212163-5396-431c-b7f6-0d7a0a6ee8c9/shot_desktop.d5f3f42f13.webp" width="100%" alt="Vinyl Record Sleeve Label Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/vinyl-record-sleeve-label-studio">Vinyl Record Sleeve Label Studio</a></b> <sup>PRO</sup><br>
+<sub>12-inch vinyl LP sleeve, Japanese obi-strip &amp; center label studio with 6 cover archetypes, spinning disc peek, and 2x PNG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/vinyl-record-sleeve-label-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/vinyl-record-sleeve-label-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/event-ticket-conference-badge-studio/107bd976-cf32-4dfe-8fdd-27ec1b7fe2ee/shot_desktop.129f17e664.webp" width="100%" alt="Event Ticket Conference Badge Studio website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/event-ticket-conference-badge-studio">Event Ticket Conference Badge Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline physical conference badge &amp; event pass studio with 5 designer foil/grid themes, QR/barcode, and 2x Canvas PNG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/event-ticket-conference-badge-studio/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/social-carousel-cover-image-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/social-carousel-cover-image-studio/72746272-0fe1-461d-a164-566af2a73e33/shot_desktop.bfa0b0f92d.webp" width="100%" alt="Social Carousel Cover Image Studio website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
@@ -19,7 +33,162 @@
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/social-carousel-cover-image-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/social-carousel-cover-image-studio/prompt.md">Prompt</a></sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/benchmark-chart-card-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/benchmark-chart-card-png-studio/92834372-eb81-422f-867e-afed0f4ff2ec/shot_desktop.0a3d8719bc.webp" width="100%" alt="Benchmark Chart Card PNG Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/benchmark-chart-card-png-studio">Benchmark Chart Card PNG Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG and vector SVG studio crafting editorial benchmark bar, grouped comparison, and Pareto frontier chart cards for decks.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/benchmark-chart-card-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/benchmark-chart-card-png-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/api-response-showcase-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/api-response-showcase-card-studio/bd4449c1-2c97-4c0f-be68-d734c8d0da07/shot_desktop.15a229f665.webp" width="100%" alt="API Response Showcase Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/api-response-showcase-card-studio">API Response Showcase Card Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG and vector SVG studio crafting clean HTTP request and syntax-highlighted JSON response cards for docs and launch posts.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/api-response-showcase-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/api-response-showcase-card-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/code-diff-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/code-diff-comparison-card-studio/ebbb236d-1334-4dd8-985d-fa338964ad3e/shot_desktop.764fb40d61.webp" width="100%" alt="Code Diff Comparison Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/code-diff-comparison-card-studio">Code Diff Comparison Card Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG and vector SVG studio crafting syntax-highlighted before-and-after code diff cards for threads, docs, and slides.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/code-diff-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/code-diff-comparison-card-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/product-roadmap-timeline-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/product-roadmap-timeline-card-studio/da65dd21-662f-4a5e-8532-9cbd28b05a8d/shot_desktop.64118a902a.webp" width="100%" alt="Product Roadmap Timeline Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/product-roadmap-timeline-card-studio">Product Roadmap Timeline Card Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG and vector SVG studio crafting clean multi-swimlane product roadmap and milestone cards for decks and updates.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/product-roadmap-timeline-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/product-roadmap-timeline-card-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/pricing-tier-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/pricing-tier-comparison-card-studio/9ae3667a-427b-42c8-8b09-d5468d73dae6/shot_desktop.091b76cfc8.webp" width="100%" alt="Pricing Tier Comparison Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/pricing-tier-comparison-card-studio">Pricing Tier Comparison Card Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG and vector SVG studio crafting clean SaaS pricing tier comparison cards for pitch decks, documentation, and launch posts.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/pricing-tier-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/pricing-tier-comparison-card-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/newsletter-masthead-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/newsletter-masthead-banner-studio/8d659db6-b273-434c-b4a6-df49ab2751f7/shot_desktop.5f33f286b1.webp" width="100%" alt="Newsletter Masthead Banner Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/newsletter-masthead-banner-studio">Newsletter Masthead Banner Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG and vector SVG studio crafting editorial email newsletter mastheads and issue covers with gazette lockups and print themes.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/newsletter-masthead-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/newsletter-masthead-banner-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/system-architecture-diagram-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/system-architecture-diagram-studio/8cd5f6c2-1ac6-443a-bb17-1cd38105c6e5/shot_desktop.4413d01bc4.webp" width="100%" alt="System Architecture Diagram Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/system-architecture-diagram-studio">System Architecture Diagram Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG and vector SVG studio crafting clean SaaS system-architecture diagrams with editable tier nodes, latencies, and Mermaid.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/system-architecture-diagram-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/system-architecture-diagram-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/quote-podcast-cover-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/quote-podcast-cover-png-studio/3d134c06-2c5b-479c-a7b5-941b56fa2be5/shot_desktop.bb0898afa3.webp" width="100%" alt="Quote &amp; Podcast Cover PNG Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/quote-podcast-cover-png-studio">Quote &amp; Podcast Cover PNG Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG and vector SVG studio crafting literary pull-quote cards and podcast episode covers with generative acoustic waveforms.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/quote-podcast-cover-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/quote-podcast-cover-png-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/changelog-release-card-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/changelog-release-card-png-studio/fbe1e9fb-aafc-4c3d-a7e1-57bd71fcb75a/shot_desktop.1486b3b449.webp" width="100%" alt="Changelog Release Card PNG Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/changelog-release-card-png-studio">Changelog Release Card PNG Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG and vector SVG studio for SaaS founders crafting crisp release announcement cards with NEW/IMPROVED/FIXED tags and themes.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/changelog-release-card-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/changelog-release-card-png-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/app-icon-squircle-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/app-icon-squircle-png-studio/2a993048-d592-4022-ac50-39d95a15f78f/shot_desktop.dfcf6d252e.webp" width="100%" alt="App Icon &amp; Squircle PNG Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/app-icon-squircle-png-studio">App Icon &amp; Squircle PNG Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 1024px 2x PNG and vector SVG app icon studio with ceramic/glass/metal lighting, glyph builder, and live Dock &amp; Homescreen view.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/app-icon-squircle-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/app-icon-squircle-png-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/developer-profile-banner-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/developer-profile-banner-png-studio/fad9ea7e-8bc2-4cfa-bab8-f24374593dd3/shot_desktop.3b35e72ef2.webp" width="100%" alt="Developer Profile Banner PNG Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/developer-profile-banner-png-studio">Developer Profile Banner PNG Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG and vector SVG studio crafting clean GitHub README and X developer header banners with stack badges and Swiss themes.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/developer-profile-banner-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/developer-profile-banner-png-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/terminal-cli-command-card-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/terminal-cli-command-card-png-studio/7616bd60-5365-4911-9a23-243cadf162d3/shot_desktop.b6ad6c278b.webp" width="100%" alt="Terminal CLI Command Card PNG Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/terminal-cli-command-card-png-studio">Terminal CLI Command Card PNG Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG/SVG aesthetic terminal window &amp; CLI output demo card studio with 6 color themes and instant Retina download.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/terminal-cli-command-card-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/terminal-cli-command-card-png-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/product-feature-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/product-feature-comparison-card-studio/5278d18a-b914-423e-beff-e4d6b278622b/shot_desktop.b248b3c75b.webp" width="100%" alt="Product Feature Comparison Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/product-feature-comparison-card-studio">Product Feature Comparison Card Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG/SVG side-by-side product feature comparison graphic studio with 5 skins, custom rows, and instant export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/product-feature-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/product-feature-comparison-card-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/opengraph-social-preview-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/opengraph-social-preview-banner-studio/83ef09eb-89fa-43aa-a5e4-25046c705ff8/shot_desktop.3ec8218ec2.webp" width="100%" alt="OpenGraph Social Preview Banner Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/opengraph-social-preview-banner-studio">OpenGraph Social Preview Banner Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 1200x630 OpenGraph &amp; X/LinkedIn social preview card studio with 6 design themes, live unfurl simulator, and 2x PNG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/opengraph-social-preview-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/opengraph-social-preview-banner-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/swiss-kinetic-typography-poster-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/swiss-kinetic-typography-poster-studio/793f1f67-1837-4075-bb37-d88adfe3ffef/shot_desktop.0bc710c224.webp" width="100%" alt="Swiss Kinetic Typography Poster Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/swiss-kinetic-typography-poster-studio">Swiss Kinetic Typography Poster Studio</a></b> <sup>PRO</sup><br>
+<sub>International Typographic Style kinetic poster studio with 6 Swiss grids, motion scrubber, 2x PNG Canvas &amp; SVG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/swiss-kinetic-typography-poster-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/swiss-kinetic-typography-poster-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/bento-milestone-metric-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/bento-milestone-metric-card-studio/3a712062-404a-45b8-8bc2-0c2c8bb2e299/shot_desktop.501a941aa0.webp" width="100%" alt="Bento Milestone Metric Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/bento-milestone-metric-card-studio">Bento Milestone Metric Card Studio</a></b> <sup>PRO</sup><br>
+<sub>Modular founder milestone &amp; MRR bento card designer with 6 editorial themes, aspect ratios, and offline 2x PNG Canvas export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/bento-milestone-metric-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/bento-milestone-metric-card-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/app-store-screenshot-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/app-store-screenshot-mockup-studio/ce153dce-d7ba-4d09-bab0-f1aa8952d59d/shot_desktop.42a23e8e12.webp" width="100%" alt="App Store Screenshot Mockup Studio website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/app-store-screenshot-mockup-studio">App Store Screenshot Mockup Studio</a></b> <sup>PRO</sup><br>
+<sub>Panoramic 5-slide mobile store screenshot studio with cross-slide mesh backdrops, custom screenshot upload, and 2x PNG export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/app-store-screenshot-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/app-store-screenshot-mockup-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/open-source-repo-social-preview-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/open-source-repo-social-preview-studio/2defd421-4f52-4b08-a822-c0532345702d/shot_desktop.9f771f3771.webp" width="100%" alt="Open Source Repo Social Preview Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/open-source-repo-social-preview-studio">Open Source Repo Social Preview Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 1280x640 Open Graph repository banner studio with 6 dev themes, SVG emblems, live unfurl mockup, and 2x Canvas PNG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/open-source-repo-social-preview-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/open-source-repo-social-preview-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/annual-recap-story-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/annual-recap-story-card-studio/7baf8d38-5375-465b-8ea1-92589a014dcb/shot_desktop.dbf70112db.webp" width="100%" alt="Annual Recap Story Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/annual-recap-story-card-studio">Annual Recap Story Card Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 9:16 &amp; 1:1 annual recap card studio with 6 holographic/editorial themes, 5 story cards, and crisp 2x HTML Canvas PNG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/annual-recap-story-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/annual-recap-story-card-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/social-media-carousel-slide-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/social-media-carousel-slide-designer/f2584341-702f-4627-9a86-9c4cbc85d624/shot_desktop.6bef03edec.webp" width="100%" alt="Social Media Carousel Slide Designer website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/social-media-carousel-slide-designer">Social Media Carousel Slide Designer</a></b> <sup>PRO</sup><br>
+<sub>Offline 4:5 &amp; 1:1 social carousel studio with 6 designer themes, live multi-slide editor, and crisp 2x HTML Canvas PNG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/social-media-carousel-slide-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/social-media-carousel-slide-designer/prompt.md">Prompt</a></sub>
+</td>
+</tr>
 </table>
+
+### More
+
+| Template | What it is | Built with | |
+|---|---|---|---|
+| [Certificate Award Diploma Generator](../templates/certificate-award-diploma-generator) | Offline course certificate and diploma studio with 4 editorial themes, gold seal, batch names, and 2x PNG. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/certificate-award-diploma-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/certificate-award-diploma-generator/prompt.md) |
+| [Digital Business Card Vcard Designer](../templates/digital-business-card-vcard-designer) | Offline digital business card studio with live QR code, 3D card flip, .vcf contact download, and 2x PNG. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/digital-business-card-vcard-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/digital-business-card-vcard-designer/prompt.md) |
+| [Feature Release Announcement Card Studio](../templates/feature-release-announcement-card-studio) | Create and export 2x PNG SaaS changelog and launch cards with live code-drawn mockups. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture> GLM-5.4, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/feature-release-announcement-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/feature-release-announcement-card-studio/prompt.md) |
+| [Print Cafe Menu Poster Designer](../templates/print-cafe-menu-poster-designer) | Printable cafe, bakery & bar menu studio with 5 editorial themes, live dietary tags, A4 PDF print, and PNG export. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/print-cafe-menu-poster-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/print-cafe-menu-poster-designer/prompt.md) |
+| [Video Thumbnail Banner Studio](../templates/video-thumbnail-banner-studio) <sup>PRO</sup> | Creator studio for 16:9 thumbnails, 1:1 podcast covers, and OG banners with 6 high-CTR styles and offline PNG export. | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt=""> MiniMax M4, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/video-thumbnail-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/video-thumbnail-banner-studio/prompt.md) |
+| [Brand Moodboard Style Sheet Studio](../templates/brand-moodboard-style-sheet-studio) <sup>PRO</sup> | Interactive client brand direction and moodboard one-sheet studio with WCAG swatches, textures, and PNG/PDF export. | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt=""> MiniMax M4, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/brand-moodboard-style-sheet-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/brand-moodboard-style-sheet-studio/prompt.md) |
+| [Comparison Infographic Chart Studio](../templates/comparison-infographic-chart-studio) <sup>PRO</sup> | Publication-grade social infographic and benchmark chart card studio with 4 layouts and offline 2x PNG/SVG export. | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt=""> MiniMax M4, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/comparison-infographic-chart-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/comparison-infographic-chart-studio/prompt.md) |
+| [Interactive Type Foundry Specimen Site](../templates/interactive-type-foundry-specimen-site) <sup>PRO</sup> | Avant-garde independent Swiss type foundry showcasing 4 self-hosted font families with live type tester and glyph lab. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/interactive-type-foundry-specimen-site?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/interactive-type-foundry-specimen-site/prompt.md) |
+| [Business Proposal One Pager Studio](../templates/business-proposal-one-pager-studio) <sup>PRO</sup> | Split-screen client proposal and executive one-pager studio with 4 themes, pricing math, PNG & A4 PDF export. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/business-proposal-one-pager-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/business-proposal-one-pager-studio/prompt.md) |
+| [Tactile Sound Micro Interaction Lab](../templates/tactile-sound-micro-interaction-lab) <sup>PRO</sup> | Industrial hardware-inspired 16-specimen tactile UI and Web Audio sound-design workbench with live oscilloscope. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/tactile-sound-micro-interaction-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types) · [Prompt](../templates/tactile-sound-micro-interaction-lab/prompt.md) |
 
 ---
 

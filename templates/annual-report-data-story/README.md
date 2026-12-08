@@ -18,7 +18,7 @@ To adapt it, replace the values in one content file: names, figures, chapter cla
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md), Annual Report |
-| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + TypeScript + Tailwind CSS 3.4 + gsap + pdf-lib |
 | Pages | 1 |
@@ -69,27 +69,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A nonprofit reporting to donors: set [BRAND] to your charity, [BUSINESS] to your programs, and swap the revenue mix for where each donation went.
-- An investment fund writing to backers: use [LEADER] for the managing partner's letter and replace the office map with portfolio companies by region.
-- A startup founder publishing numbers in public: set [REPORT_YEAR], keep the four headline figures, and rewrite each chapter claim around growth and runway.
-- A membership organization: point the offices chapter at chapters and member counts, and set the download chapter to your annual review PDF.
+- A donor-funded charity: set the brand and business variables to your cause, swap the revenue mix for program spending, and replace the offices with the regions you serve.
+- A venture fund writing to backers: use the year in numbers for fund performance, rewrite the growth chapter for portfolio milestones, and set the letter to your managing partner.
+- A public company founder publishing results: keep the four headline numbers, change the revenue segments to your product lines, and point the PDF download at your own report.
+- A membership association: turn the offices map into chapter locations with member counts, and use the letter chapter for a note from your board chair.
 
 ## FAQ
 
-### What sections does the Annual Report Data Story template include?
-The Annual Report Data Story template is a single scrolling page in seven chapters: the cover, the year in numbers, growth, revenue mix, global offices, a letter from the chief executive and a PDF download. Each chapter makes one point. Full-screen numbers count up, a sticky line chart steps through years, bars rise in sequence, donut segments sweep open and a dot-grid map pulses over each office.
+### How do I change the numbers in the Annual Report Data Story template?
+Every figure in the Annual Report Data Story template lives in one content file, under keys for the cover, the year in numbers, growth, revenue mix, offices, the letter and the download. Edit the values there and the count-up numbers, line chart, bars, donut and dot-grid map all update from the same source, along with the downloadable PDF. Keep the figures consistent with one another when you rewrite them.
 
-### How do I change the numbers and the company in the annual report?
-The Annual Report Data Story template keeps all copy and every figure in one content file with keys for meta, cover, numbers, growth, quarters, mix, offices, letter, download and footer. Change the values there and the map markers, charts and downloadable PDF all rebuild from that same file. Keep the figures consistent with one another when you rewrite them, since the chapters reference the same totals.
+### Can I use the Annual Report Data Story template for a nonprofit or a fund instead of a company?
+The Annual Report Data Story template suits nonprofits reporting to donors and funds writing to backers, and one live demo already swaps the cold-chain freight company for a clean water charity. Set the brand and business variables to your organization, rewrite the chapter claims and revenue segments for your work, and replace the office list with the places you operate. The layout and motion stay as they are.
 
-### Can I use the Annual Report Data Story template for a client's yearly report?
-Commercial and client use of the Annual Report Data Story template needs Pro, which also gives you the full prompt and the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, with the full prompt available to Pro members.
+### How does the scrolling chart and dot-grid map work in the Annual Report Data Story template?
+The Annual Report Data Story template builds every chart as hand-written SVG with no chart library. A sticky line chart stays in view while short notes step past it and move the highlight from year to year, bars rise in sequence, donut segments sweep open before their labels appear, and the dot-grid office map pulses over each location in sync with a list of cities and headcounts. You can restyle the charts directly.
 
-### How does the downloadable PDF in the annual report get made?
-The Annual Report Data Story template generates its PDF at build time from the same content file, using pdf-lib to write three US Letter pages: a cover with the brand and report year, a page with the four headline numbers and eight quarterly bars, and the letter text. Because the PDF reads the content file, editing your figures updates the download along with the page.
+### Does the Annual Report Data Story template produce a downloadable PDF?
+Yes. The Annual Report Data Story template includes a build step that reads the same content file and writes a three-page US Letter PDF: a cover with the brand and report year, a page with the four headline numbers and the quarterly bars, and the letter. The PDF link sits in the last chapter, so visitors who finish reading can download the report.
 
-### What happens to the charts for visitors who prefer reduced motion?
-Visitors who prefer reduced motion see every number and chart in its final state on the Annual Report Data Story template. The count-ups, drawing charts, pulses and scroll cue all sit inside a reduced-motion media query, and the hidden starting states are only set in JavaScript within that block, so the default HTML and CSS always show the finished figures.
+### What happens to the count-up numbers and charts for visitors who prefer reduced motion?
+Visitors who prefer reduced motion see the Annual Report Data Story template in its final state: every number already counted up and every chart fully drawn. The animations are wrapped so they only run when motion is allowed, and the default markup is always the finished version. That keeps the report readable for everyone without losing the scroll effects for those who want them.
 
 ### How do I build an annual report data story with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add annual-report-data-story, replace [BRAND], [BUSINESS], [REPORT_YEAR] and [LEADER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

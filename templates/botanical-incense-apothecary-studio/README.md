@@ -11,7 +11,7 @@ A poetic Kyoto-meets-Grasse botanical incense, wild hinoki oil, and copper-alemb
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo ceramic and incense maker: set [BRAND] to your studio, keep the Scent Accord composer, and swap the store products for your own small-batch cones and burners.
-- A Grasse hydrosol distillery: point [STUDIO_CITY] at your region, rewrite the copper alembic essay around your still, and price the discovery set with [DISCOVERY_PRICE].
-- A wellness retreat shop: keep the moody smoke hero, replace the botanical notes with your own blends, and link the private consultation band to your booking email.
-- A home-fragrance launch page: use the filterable Botanical Editions Store for a single collection drop and set the Apothecary Bag button to your preorder form.
+- A natural home-fragrance studio: set BRAND and STUDIO_CITY, swap the nine scent notes for your own top, heart and base blends, and point the discovery vial set at your starter kit.
+- A ceramic and bronze burner maker: keep the Scent Accord Pyramid, replace the product list with your burners, and rewrite the distillation essay as a piece on kiln and casting.
+- A wellness retreat shop: set HERO_HEADLINE to a quiet line about your rooms, use the consultation band for booking scent sessions, and link the Apothecary Bag to your mailing list.
+- A small-batch hydrosol distiller: set DISCOVERY_PRICE to your sampler price, replace the wild-harvesting essay with your copper-still ledger, and use the consultation email for wholesale enquiries.
 
 ## FAQ
 
-### How does the Scent Accord Pyramid and Burn-Ritual Composer work on the Botanical Incense & Apothecary Studio template?
-The Botanical Incense & Apothecary Studio template lets a visitor pick one Top note, one Heart note and one Base note from nine wild-harvested botanicals such as Yuzu Peel, Smoked Cedar and Frankincense Resin. As they choose, a concentric SVG Atmospheric Diffusion Ring and three-tier pyramid morph live and show accord poetry, burn time in minutes, optimal room size and extraction yield, with a button to add a custom discovery vial set to the Apothecary Bag.
+### Can I use the Botanical Incense & Apothecary Studio template for a client's storefront?
+Commercial and client use of the Botanical Incense & Apothecary Studio template requires VibeFather Pro, which also gives you the full published prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client build needs Pro. The template shows its brief, stack and variables publicly.
 
-### Can I sell products with the Botanical Incense & Apothecary Studio, or is it only a landing page?
-The Botanical Incense & Apothecary Studio template is an e-commerce storefront. Its Botanical Editions Store filters hand-rolled incense, copper hydrosols, charcoal resin cones and burners, and every product feeds a slide-over Apothecary Bag saved in the browser with localStorage. Checkout is not included: the bag is a front-end cart, so you connect it to your own payment or order flow before taking real orders.
+### How does the Scent Accord Pyramid and Burn-Ritual Composer work in this apothecary template?
+The Botanical Incense & Apothecary Studio template lets a visitor pick one Top note (Yuzu Peel, Hinoki Needle or Green Bergamot), one Heart note (Smoked Cedar, Wild Cypress or Orris Root) and one Base note (Aged Sandalwood, Vetiver Root or Frankincense Resin). A concentric SVG Atmospheric Diffusion Ring and a three-tier pyramid morph live, showing custom accord poetry, burn time in minutes, optimal room size in square metres and extraction yield, with a path to add a custom discovery vial set.
 
-### What should I change first in the Botanical Incense & Apothecary Studio template for my own apothecary brand?
-Start with the five variables in the Botanical Incense & Apothecary Studio template: set BRAND to your studio name, STUDIO_CITY to your distillation cities, HERO_HEADLINE to your own elemental line, DISCOVERY_PRICE to your discovery set price and APOTHECARY_EMAIL to your contact address. Then replace the six botanical and smoke photographs and rewrite the product names, notes and essay copy so the store matches your own ingredients.
+### How do I change the brand name, city and discovery set price in the incense apothecary template?
+Set BRAND to your studio name, STUDIO_CITY to your distillation city, HERO_HEADLINE to a six-to-ten-word elemental line, DISCOVERY_PRICE to your discovery set price and APOTHECARY_EMAIL to your contact address. The Botanical Incense & Apothecary Studio template keeps all copy, image paths and links in one content file, so if your values differ from the defaults you rewrite every headline, paragraph and label to match, keeping the same length, tone and structure.
 
-### Is there a luxury botanical incense website template I can build with AI?
-Yes. The Botanical Incense & Apothecary Studio on VibeFather is a luxury, minimal, editorial template for botanical incense and hydrosol houses. It ships one page with a moody smoke hero, the Scent Accord Pyramid composer, a filterable product store, a three-chapter copper alembic essay and a private consultation band. Its brief, stack and variables are public; the full prompt and the demo source code come with Pro.
+### Does the apothecary bag in this template save products between visits?
+The Botanical Incense & Apothecary Studio template keeps its slide-over Apothecary Bag in localStorage, so items added from the filterable Botanical Editions Store stay in the bag when a visitor returns in the same browser. The store covers Hand-Rolled Incense, Copper Hydrosols, Charcoal Resin Cones and Bronze & Ceramic Burners. There is no backend, so orders are not processed by the template itself.
 
-### Can I use the Botanical Incense & Apothecary Studio template for a client project?
-Commercial and client use of the Botanical Incense & Apothecary Studio template requires Pro. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only. With Pro you get the full prompt for this template and the source code of its demos, so you can adapt the store, composer and essay for a paying client's apothecary or fragrance studio.
+### What should I change first in the Botanical Incense & Apothecary Studio template?
+Start with the five variables: BRAND, STUDIO_CITY, HERO_HEADLINE, DISCOVERY_PRICE and APOTHECARY_EMAIL. Then replace the six botanical and smoke photographs with your own product and studio shots, and rewrite the three-chapter copper alembic and wild-harvesting essay for your own distillation process. The Botanical Incense & Apothecary Studio template keeps the nine scent notes, six products and distillation yield ratios in the same content file, so update those to your real catalogue.
 
 ### How do I build a botanical incense & apothecary studio with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add botanical-incense-apothecary-studio, replace [BRAND], [STUDIO_CITY], [HERO_HEADLINE] and [DISCOVERY_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add botanical-in
 The Brume & Cèdre — Grasse Hydrosols case was built by MiniMax M4 in MiniMax Code; the Kōro & Still — Botanical Incense case was built by GLM-5.4 in ZCode; the Kōro & Still — Botanical Incense case was built by GPT-6.2 Sol in Codex; the Brume & Cèdre — Grasse Hydrosols case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Botanical Incense & Apothecary Studio template use?
-Botanical Incense & Apothecary Studio is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Botanical Incense & Apothecary Studio is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Botanical Incense & Apothecary Studio template free to use?
 Botanical Incense & Apothecary Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

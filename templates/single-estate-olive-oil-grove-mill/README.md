@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A small family mill: set BRAND and ESTATE_REGION to your estate, swap the three cultivars for your own oils, and point ESTATE_EMAIL at your allocation inbox.
-- A specialty pantry producer: keep the sensory radar but rewrite the vessel formats as your retail sizes, and change HERO_HEADLINE to lead with your best-selling oil.
-- A culinary hospitality venue: turn the tasting courtyard section into your own visit and table booking copy, with CRUET_BASE showing your tasting flight price.
-- A regional growers' cooperative: replace the single-estate story with your member groves, and use the harvest press windows to show each member's bottling schedule.
+- A family olive farm: set BRAND and ESTATE_REGION to your hills, swap the three cultivars for your own varieties and point the allocation drawer at your mailing list.
+- A specialty pantry or delicatessen: keep the tasting radar, replace the cruet formats with your own jars and tins, and set CRUET_BASE to your shelf price.
+- A culinary tourism estate: rewrite the tree-to-press chronicle as a tour and tasting schedule, and change the inquiry band to bookings via ESTATE_EMAIL.
+- A chef or restaurant supplier: set the vessel options to bulk tins and case sizes, and rewrite the pairing suggestions for kitchen use.
 
 ## FAQ
 
-### What is the Harvest Cultivar & Polyphenol Sensory Explorer and how does it work?
-The Single-Estate Olive Oil Grove & Mill template includes an interactive explorer where visitors switch between three single-estate cultivars, toggle the harvest press window, and choose a vessel format. As they do, a live SVG six-axis sensory radar redraws peppery finish, green almond, fresh artichoke, cut grass, tomato leaf and bitterness scores, alongside lab acidity and mill press temperature. Chosen bottles save to a slide-over Harvest Box Drawer kept in localStorage.
+### How do I change the olive cultivars and polyphenol scores in the tasting explorer?
+The Single-Estate Olive Oil Grove & Mill template keeps its three cultivars, their six sensory radar values and polyphenol figures in one content file. Open that file and replace Early-October Frantoio, Late-Autumn Picual and Mountain Arbequina with your own grove's varieties, then update the peppery finish, green almond, artichoke, cut grass, tomato leaf and bitterness scores to match your lab results. The radar, acidity and press-temperature readouts redraw themselves.
 
-### How do I change the olive oil prices and product details in this template?
-The Single-Estate Olive Oil Grove & Mill template keeps its copy in one content file, and the starting cruet price is set with the CRUET_BASE variable. Change CRUET_BASE to your own starting price, then rewrite the cultivar names, polyphenol values, harvest windows and vessel formats in the same content file so the sensory radar and allocation drawer match your actual oils.
+### Can I use the Single-Estate Olive Oil Grove & Mill template for a real olive farm or food brand?
+The Single-Estate Olive Oil Grove & Mill template is a Pro template, and Pro covers commercial and client use, so you can publish it for a real estate, mill or specialty pantry. Set BRAND to your farm name, ESTATE_REGION to your hills, ESTATE_EMAIL to your inquiry address, CRUET_BASE to your starting cruet price and HERO_HEADLINE to your own harvest line, then rewrite the copy for your grove.
 
-### Can I use this olive oil website template for a real estate brand or client?
-The Single-Estate Olive Oil Grove & Mill template is a Pro template, so commercial and client use is allowed with Pro. Pro members see the full prompt and get the source code of the demos. Free templates on VibeFather are limited to personal, non-commercial use. You can replace the fictional brand, region and email with a real estate's details before publishing.
+### What does the harvest allocation drawer save, and where?
+The Harvest Box Drawer in the Single-Estate Olive Oil Grove & Mill template records the cultivar, harvest window and vessel format a visitor selects, then keeps that allocation in the browser's localStorage so it survives a page reload. Visitors can open the drawer at any point to review their seasonal allocation before sending an inquiry to the estate email.
 
-### What should I change first when adapting this template to my own olive grove?
-Start with the five variables: BRAND, ESTATE_REGION, HERO_HEADLINE, CRUET_BASE and ESTATE_EMAIL. Then replace the six estate photographs with your own grove, mill and courtyard shots, and update the cultivar data with your real polyphenol readings and harvest windows so the sensory radar and allocation drawer describe oils you actually press.
+### Which AI coding agents have built the Single-Estate Olive Oil Grove & Mill demo?
+Four live demos of the Single-Estate Olive Oil Grove & Mill template were built from the same published prompt, by GLM-5.4 in ZCode, MiniMax M4 in MiniMax Code, Kimi K3.1 Pro in Kimi Code and GPT-6.2 Sol in Codex. You can open each demo from the page and compare how the grove photography, tasting radar and terracotta palette came out before choosing an agent.
 
-### How do I add an olive oil tasting or mill visit inquiry form to this site?
-The Single-Estate Olive Oil Grove & Mill template ends with a Grove Tasting Table & Allocation Inquiry band that points visitors to the ESTATE_EMAIL address. Set ESTATE_EMAIL to your own inbox, and rewrite the band's copy to describe your tasting visits or mill tours. The template is a static single-page site with no backend, so connect the inquiry to your mailing list or booking tool separately.
+### What should I change first when adapting the Single-Estate Olive Oil Grove & Mill template?
+Start with the five variables in the Single-Estate Olive Oil Grove & Mill template: BRAND, ESTATE_REGION, HERO_HEADLINE, CRUET_BASE and ESTATE_EMAIL. Then replace the six estate photographs with your own grove, mill and courtyard shots, and rewrite the three-plate harvest monograph and the four-hour tree-to-press chronicle so they describe your pressing day rather than the fictional estate.
 
 ### How do I build a Single-Estate olive oil grove & mill with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add single-estate-olive-oil-grove-mill, replace [BRAND], [ESTATE_REGION], [HERO_HEADLINE] and [CRUET_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add single-estat
 The Solera Verde — Stone Frantoio case was built by MiniMax M4 in MiniMax Code; the Pietra & Ulivo — Estate Mill case was built by GLM-5.4 in ZCode; the Pietra & Ulivo — Estate Mill case was built by GPT-6.2 Sol in Codex; the Pietra & Ulivo — Estate Mill case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Single-Estate Olive Oil Grove & Mill template use?
-Single-Estate Olive Oil Grove & Mill is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Single-Estate Olive Oil Grove & Mill is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Single-Estate Olive Oil Grove & Mill template free to use?
 Single-Estate Olive Oil Grove & Mill is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

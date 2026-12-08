@@ -12,8 +12,8 @@ A commanding dual-mode online resume and executive brief for a VP of Finance & C
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
-| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Micro-interactions, Print Pdf |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
+| Effects | Print Pdf, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A private equity operating partner: set ROLE_TITLE to your mandate, swap the deal ledger for portfolio exits and value-creation cases, and keep the board seats section for advisory roles.
-- A corporate development director: keep the M&A filter and rebuild the three tenures around acquisition targets sourced, diligence led and integration milestones, with CREDENTIALS set to your designations.
-- A CFO candidate moving to a board portfolio: change LOCATION to your mobility note, replace the experience ledger with fractional and interim mandates, and list audit committee seats first.
-- An executive search consultant: set FULL_NAME to your own name, reframe the impact scoreboard as placements and mandates closed, and use the contact modal for candidate inquiries.
+- A private equity operating partner: set ROLE_TITLE to Operating Partner, swap the deal ledger for portfolio value-creation cases and list board seats under Board & Advisory.
+- A corporate development director: keep the M&A filter, rewrite the six transactions as your acquisitions and integrations, and change the scoreboard to deal count and synergy figures.
+- A CFO candidate in healthcare: replace the three employers with hospital systems, adjust the competencies to reimbursement and payer contracting, and keep the print stylesheet untouched.
+- An executive search consultant: duplicate the page per candidate, set FULL_NAME and EMAIL for each, and use the recruiter inquiry modal to collect mandate requests.
 
 ## FAQ
 
-### What does the print view of the Executive Finance ATS Resume actually output?
-Clicking Print / Save PDF on the Executive Finance ATS Resume switches to a strict single-column stylesheet built for A4 and US Letter. The print view drops the action bar, toggle and modal chrome, renders black ink on white, and keeps a machine-parseable section order with break-inside rules so sections do not split across pages. The web-only EBITDA margin chart is hidden in print.
+### How does the Executive Finance ATS Resume template make the PDF recruiter- and ATS-friendly?
+The Executive Finance ATS Resume template includes a dedicated print stylesheet that turns the page into a strict single-column A4 or US Letter document. The Print / Save PDF button triggers it, hiding the sticky action bar, the Web Brief / ATS Preview toggle, the deal filter pills and the inline SVG chart, and keeping a machine-parseable section order with no broken page splits.
 
-### How do I put my own career history into the Executive Finance ATS Resume template?
-The Executive Finance ATS Resume template keeps every personal field, career milestone, board seat, transaction and credential in one content file. Set FULL_NAME, ROLE_TITLE, LOCATION, EMAIL and CREDENTIALS, then replace the three sample tenures, the six deal records and the two board appointments. The prompt asks you to rewrite headlines and paragraphs to match your own background at the same length and tone.
+### What does the quantified impact scoreboard and deal ledger show on this executive resume?
+The Executive Finance ATS Resume template opens with a four-column scoreboard of sample figures such as $420M+ M&A executed, +640 bps EBITDA expansion, $185M capital raised and a 42-person global finance org. Below the career ledger, a filterable deal section lists six transactions across M&A and integration, capital and treasury, and IPO and ERP readiness, each expanding to show deal value, structure, role and post-close synergies.
 
-### Is the Executive Finance ATS Resume template free to download and use?
-The Executive Finance ATS Resume template is free. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build your own resume site with an AI coding agent at no cost. Commercial or client work needs Pro, which also unlocks the full prompt for Pro templates and the demo source code.
+### Can I swap in my own name, title and credentials without editing the layout?
+Yes. The Executive Finance ATS Resume template centralizes every personal field in one content file, including FULL_NAME, ROLE_TITLE, LOCATION, EMAIL and CREDENTIALS. You replace those values and rewrite the profile summary, experience entries, board seats and deal records for your own background; the Swiss grid, print stylesheet and colors stay as designed. The brief estimates the swap takes about two minutes.
 
-### How does the deal and transformation ledger work for a finance executive?
-The Executive Finance ATS Resume template includes a filterable ledger of six strategic transactions grouped under All, M&A & Integration, Capital & Treasury, and IPO & ERP Readiness. Clicking a row expands deal value, structure, the role played and post-close synergies achieved. In print it becomes a concise Selected Transactions bullet summary, so recruiters and ATS parsers still read it.
+### Is the Executive Finance ATS Resume template free, and can I use it for client work?
+The Executive Finance ATS Resume template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, including building resumes for clients or a recruiting practice, needs Pro, which also gives access to the source code of the demos. The demos were built by Kimi K3.1 Pro in Kimi Code and MiniMax M4 in MiniMax Code.
 
-### Where do recruiter inquiries go when someone uses the contact modal?
-The Contact button on the Executive Finance ATS Resume opens a Recruiter & Board Inquiry modal with fields for name, firm, mandate type and message. Submissions are saved in the browser's localStorage with a receipt shown to the sender. There is no backend or external API, so you check stored inquiries in the browser rather than through email.
+### What should I change first in the Executive Finance ATS Resume template?
+Start with the five variables: FULL_NAME, ROLE_TITLE, LOCATION, EMAIL and CREDENTIALS, then replace the three fictional employers and their quantified bullets with your own tenures. Next, rewrite the six deal records and the two board seats, and update the competencies list with your systems and frameworks. Check the ATS Preview toggle and export a PDF to confirm the single-column flow before sharing.
 
 ### How do I build an executive finance ATS resume with AI?
 Copy the prompt from this page or run npx vibefather add executive-finance-ats-resume, replace [FULL_NAME], [ROLE_TITLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add executive-finance-ats-r
 The David Lindholm — Chief Financial Officer Brief case was built by MiniMax M4 in MiniMax Code; the Catherine Halstead — VP Finance ATS Resume case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Executive Finance ATS Resume template use?
-Executive Finance ATS Resume is a single-page site built with React, Tailwind CSS and Vite, with micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Executive Finance ATS Resume is a single-page site built with Tailwind CSS, React and Vite, with print pdf and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Executive Finance ATS Resume template for a client or a business?
 The Executive Finance ATS Resume prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

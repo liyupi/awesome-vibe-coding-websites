@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An AI product team benchmarking support prompts: set [BRAND] to your tool name, [WORKSPACE_PROJECT] to your triage suite and rename the three model profiles to the providers you actually compare.
-- A prompt engineer teaching rubric design: keep the System and User editors, replace the four rubric criteria with your grading rules and load your own edge cases into the Dataset Test Suite.
-- An indie hacker shipping a prompt tool: set [BRAND] and [WORKSPACE_PROJECT], swap the pre-loaded versions for your own prompt history and wire the mock adapter to your provider API.
-- A consultancy auditing client prompts: use the version diff and JSON export to document changes, and rename the model profiles to the ones each client runs.
+- An internal AI platform team: set the workbench name to your tool, swap the three model profiles for your hosted endpoints and load your own support prompts as the default suite.
+- A prompt engineering course: rename the suite to a classroom exercise, keep the six dataset cases as student tasks and have learners edit the four rubric criteria before grading.
+- A startup shipping a support bot: replace the triage prompts and refund guard rules with your real policy text, then use the dataset tab to check edge cases before launch.
+- A consultant auditing model trade-offs for clients: keep the three fictional profiles as placeholders, load the client's prompts and export the JSON report as the deliverable.
 
 ## FAQ
 
 ### How do I connect the AI Prompt Playground Eval Studio to a real model API instead of the simulated streaming?
-The AI Prompt Playground Eval Studio keeps every simulated streaming token, latency and cost calculation in one isolated mock adapter file. Replace the response generation in that file with calls to your provider endpoints, keep the same return shape for tokens, time-to-first-token and cost, and the editors, rubric scoring and dataset table keep working. All runs, prompt versions and rubric scores persist in localStorage, so you can test against real APIs without touching the interface.
+The AI Prompt Playground Eval Studio keeps all simulated streaming, token counts, latency and cost math in one isolated mock adapter file. Replace the functions in that file with calls to your provider's streaming endpoint and the editor, rubric scoring, dataset table and export controls keep working unchanged. The seeded prompts, versions, dataset rows and rubric criteria live in the content file, so swap those values while you are in there.
 
-### What do the {{variable}} chips in the prompt editor actually do?
-The AI Prompt Playground Eval Studio parses double-brace template variables in the System and User prompt editors and turns them into live editable input chips. Changing a chip value updates the prompt sent to the eval run, so you can test the same workflow against different customer messages, product names or policy text without rewriting the prompt. The parsed chips update as you type, and the versions you snapshot keep their variable values for comparison.
+### What does the eval studio include out of the box before I change anything?
+The AI Prompt Playground Eval Studio loads with a pre-built evaluation suite for support ticket triage and refund guard, three prompt versions, six dataset test cases and four rubric criteria, plus baseline eval results. You get a System and User prompt editor that turns double-brace variables into editable chips, a version diff modal, side-by-side streaming across three fictional model profiles with token, latency and cost badges, pass/fail rubric scoring, a dataset test suite tab and JSON or Markdown report download.
 
-### Can I compare prompt versions and see exactly what changed between them?
-The AI Prompt Playground Eval Studio stores one-click version snapshots of your prompt and opens an inline red-and-green diff modal comparing any two revisions. The pre-loaded suite ships with three prompt versions, so you can see the diff view immediately. After you edit and snapshot your own versions, the diff highlights added and removed lines side by side, which is useful before rerunning the eval to see whether a change helped or hurt the rubric scores.
+### Can I use the AI Prompt Playground Eval Studio for a client project or inside my company?
+Commercial and client use of the AI Prompt Playground Eval Studio requires Pro. The full prompt and the source code of the demos come with Pro membership, so you can rebrand it, wire it to your own provider APIs and ship it as an internal tool or a paid deliverable. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How does the Dataset Test Suite tab grade prompts across many edge cases?
-The AI Prompt Playground Eval Studio loads six realistic dataset test cases into a multi-row table and runs the current prompt across them, showing instant pass-rate bars per row and overall. Each row is an edge-case input, and the pass rate rolls up from the rubric criteria you toggle on the response. You can edit dataset rows, add your own cases and export the results as structured JSON or Markdown from the browser.
+### Where do my prompt versions, rubric scores and dataset edits go when I refresh the page?
+The AI Prompt Playground Eval Studio saves prompt versions, rubric toggles, dataset rows and eval runs in localStorage in your browser, so they survive a refresh on the same machine and browser. Nothing is sent to a server. A Reset Suite button returns the workspace to the seeded suite when you want a clean starting point, and you can download a JSON or Markdown report before resetting.
 
-### Can I export evaluation reports and use this studio for client prompt work?
-The AI Prompt Playground Eval Studio exports structured JSON or Markdown evaluation reports directly from the browser, covering prompt versions, rubric scores and dataset rows. The template itself is a Pro template: the brief, stack and variables are public, and the full prompt and demo source come with Pro. Free templates' prompts and DESIGN.md files are for personal, non-commercial use under CC BY-NC 4.0, while commercial and client work needs Pro.
+### What should I change first to turn the eval studio into my own prompt benchmarking tool?
+Start with the five variables: set the workbench name, rename the default eval suite, and replace the three fictional model profiles with the models you actually compare. Then rewrite the seeded System and User prompts in the content file, swap the six dataset rows for your own edge cases and adjust the four rubric criteria so pass and fail mean something for your task. The layout, dark IDE palette and streaming simulation stay as they are.
 
 ### How do I build an AI prompt playground eval studio with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-prompt-playground-eval-studio, replace [BRAND], [WORKSPACE_PROJECT], [MODEL_A] and [MODEL_B] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ai-prompt-pl
 The Customer support triage eval case was built by MiniMax M4 in MiniMax Code; the Customer support triage eval case was built by GPT-6.2 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the AI Prompt Playground Eval Studio template use?
-AI Prompt Playground Eval Studio is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+AI Prompt Playground Eval Studio is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the AI Prompt Playground Eval Studio template free to use?
 AI Prompt Playground Eval Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

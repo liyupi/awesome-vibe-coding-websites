@@ -13,7 +13,7 @@ A true responsive botanical home-care PWA in deep greenhouse pine, warm terracot
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Web App](../../types/web-app.md), [Mobile App](../../types/mobile-app.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Earthy](../../styles/earthy.md) |
-| Effects | Micro-interactions, Local Storage, Tabs |
+| Effects | Tabs, Micro-interactions, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A plant shop or nursery: set BRAND to your store name, swap the six demo plants for your stock and link the Add Plant modal to a care-guide signup.
-- A boutique plant-care service: set HOME_NAME to a client's home, use rooms for visit routes and rename SEASON_MODE to match the visit cadence.
-- A botanical content creator: keep the Guide tab as your species reference, add your own photographs and write journal entries as weekly care posts.
-- An interior plant styling studio: use the My Plants gallery as a project portfolio, with room pills for each client space and journal notes as install milestones.
+- A plant shop or nursery: set BRAND to your store name and swap the sample plants for the species you stock, keeping the care guide as a reference for customers.
+- A botanical content creator: set OWNER_NAME to your handle and write the Growth Journal entries as a public log of your own plant experiments.
+- An interior plant styling studio: use HOME_NAME for a client project and replace the room filters with the rooms of the home you styled.
+- A community garden or allotment group: set SEASON_MODE to your growing season and group plants by bed or plot instead of apartment rooms.
 
 ## FAQ
 
-### Is there a free houseplant care app template I can build with AI?
-The Houseplant Care Watering App on VibeFather is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and you can run the prompt in an AI coding agent to generate your own version. Commercial or client work needs Pro. The template ships one page with a Today queue, plant collection, care guide and journal.
+### How do I customize the Houseplant Care Watering App for my own plant collection?
+The Houseplant Care Watering App template keeps its content in one content file, so you change BRAND, HOME_NAME, OWNER_NAME and SEASON_MODE there and rewrite the sample plants, rooms and care profiles to match your own collection. The six sunlit plant photographs map one to one to the sample plants, so replace them with photos of your own specimens. The layout, colors and motion stay as described.
 
-### How do I set up the watering schedule and rooms for my own apartment?
-Open the content file and edit the six starter plants, their watering and misting cadences, and the four room names. Set HOME_NAME to your apartment, OWNER_NAME to your first name and SEASON_MODE to Spring Growth or Winter Rest so cadence labels match the season. The Today queue groups tasks by room, so renaming rooms updates the filter chips and the My Plants gallery together.
+### Does the Houseplant Care Watering App save my watering progress after I close the browser?
+The Houseplant Care Watering App template persists every state change in localStorage, so marking a plant watered, adding a plant or writing a Growth Journal note survives a page reload in the same browser. There is no backend, server code or external API, so progress stays on that device and browser only. Clearing browser storage resets it to the seeded demo day.
 
-### Does the Houseplant Care Watering App save my plants and journal notes after I close it?
-Yes. The Houseplant Care Watering App stores every state change in localStorage in the browser, including watered tasks, added plants and Growth Journal entries. There is no backend or account, so data stays on the device and browser you used. Clearing site data or switching browsers starts you from the seeded demo content again.
+### Can I use the Houseplant Care Watering App template for free?
+The Houseplant Care Watering App is a free template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, and Pro also unlocks the full prompt and the source code of the demos. You can add the template to a project with the npx vibefather add houseplant-care-watering-app command.
 
-### What can I change first to make the houseplant app match my plant brand?
-Start with BRAND, HOME_NAME and OWNER_NAME in the content file, then replace the six sunlit plant photographs with your own shots in the same morning-light style. The colors are greenhouse pine, parchment cream, oat linen, terracotta clay and morning dew sage, set in the design tokens. Adjust those and the Fraunces headings if your brand needs a different palette.
+### What does the Today care queue actually track in the Houseplant Care Watering App?
+The Houseplant Care Watering App opens on a Today care queue grouped by room, with overdue tasks in terracotta and today's tasks below. Each card shows the plant photo, nickname and Latin species, room tag and an action badge such as Water 250ml, Mist Leaves or Rotate 90°, and marking a task done advances the SVG care progress ring. Room chips filter the queue and a Water All Due button clears the due items.
 
-### How do I add a new plant or log a growth note in the app?
-Use the Add Plant button to open the bottom-sheet modal on mobile or a centered modal on desktop, then enter the plant name, species, room and care cadence. Open the Journal tab to write a quick growth note. Added plants appear in the My Plants gallery and join the Today queue according to their watering interval, and both are saved in localStorage.
+### How do I change the watering schedule between spring growth and winter rest?
+The Houseplant Care Watering App template includes a SEASON_MODE setting with Spring Growth and Winter Rest options, shown as a toggle in the desktop sidebar. Switching the mode adjusts the cadence labels across the care queue and plant details, so you can present a slower winter watering rhythm without rewriting each plant. Edit the default value in the content file to match your own climate.
 
 ### How do I build a houseplant care watering app with AI?
 Copy the prompt from this page or run npx vibefather add houseplant-care-watering-app, replace [BRAND], [HOME_NAME], [OWNER_NAME] and [SEASON_MODE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add houseplant-care-waterin
 The Nordic wintergarden plant tracker case was built by GPT-6.2 Sol in Codex; the Sunlit apartment houseplant PWA case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Houseplant Care Watering App template use?
-Houseplant Care Watering App is a single-page site built with React, Tailwind CSS and Vite, with micro-interactions, local storage and tabs. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Houseplant Care Watering App is a single-page site built with Tailwind CSS, React and Vite, with tabs, micro-interactions and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Houseplant Care Watering App template for a client or a business?
 The Houseplant Care Watering App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

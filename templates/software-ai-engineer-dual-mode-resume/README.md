@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A new-grad frontend engineer: set BRAND and ROLE_TITLE to your name and target role, shrink YEARS_EXP, and replace the architecture cases with two class or internship projects.
-- An applied AI researcher: keep the AI and LLM Systems filter, rewrite the three architecture cards around your model evaluation work, and list papers under publications.
-- A platform or SRE candidate: point the Infra and Cloud filter at your stack, swap the impact telemetry numbers for uptime and latency figures you can defend, and set LOCATION to your time zone.
-- A freelance contract developer: use the open-source section for client libraries, set EMAIL to your business address, and keep the Print / Save PDF button as the one-page proposal attachment.
+- A backend engineer moving into AI infrastructure: set BRAND and ROLE_TITLE, then swap the three sample roles for your own and reword the architecture cases around inference or storage work you shipped.
+- A new-grad or bootcamp graduate: keep the dark and light theme toggle, replace the impact telemetry numbers with real project outcomes, and trim the timeline to internships, coursework and open-source contributions.
+- An applied AI researcher: use the publications section for papers and talks, set YEARS_EXP and LOCATION, and reframe the skill matrix around model evaluation, retrieval and training tooling.
+- A freelance contractor pitching to hiring managers: set EMAIL and LOCATION, list client engagements in the experience timeline with quantified results, and link the open-source entries to repositories you maintain.
 
 ## FAQ
 
 ### How does the Software AI Engineer Dual Mode Resume template make a printable ATS-friendly PDF?
-The template includes a Print / Save PDF button in the sticky header that calls the browser's print dialog. A dedicated print stylesheet hides the navigation, theme toggle, filter buttons, heatmap tooltips and other interactive chrome, forces black text on white paper and lays out a single-column A4 or US Letter resume with break-inside rules so roles do not split across pages.
+The Software AI Engineer Dual Mode Resume template includes a dedicated print stylesheet that strips the dark surfaces, navigation bars, filter buttons and interactive chrome when you click Print / Save PDF in the sticky header. It renders a high-contrast monochrome A4 or US Letter resume on white with break-inside rules on each role, so the exported file fits one to two pages without awkward page breaks and reads cleanly in applicant tracking systems.
 
-### What can a recruiter click on in the Software AI Engineer Dual Mode Resume?
-Visitors can switch between a slate-dark engineering theme and a paper-light theme, filter the skill matrix by AI and LLM Systems, Backend and Data, Frontend and UI, or Infra and Cloud, hover or tap any square in the 52-week contribution heatmap for a date and commit count, expand three architecture case studies with SVG diagrams, and open a contact drawer or copy the email address.
+### What can recruiters click through on the Software AI Engineer Dual Mode Resume?
+The Software AI Engineer Dual Mode Resume gives visitors a filterable skill matrix with category pills for AI and LLM systems, backend and data, frontend and UI, and infra and cloud, each showing proficiency levels and years used. They can hover a 52-week SVG contribution heatmap for a dated commit readout, expand three architecture case cards for trade-offs and diagrams, switch between dark and light themes, and preview the print sheet in the browser.
 
-### Where do I change the name, role, location, email and years of experience in the Software AI Engineer Dual Mode Resume?
-All candidate details live in one typed content module driven by the BRAND, ROLE_TITLE, LOCATION, EMAIL and YEARS_EXP variables. Replace the sample values there and the header, hero summary, work history, architecture cards, open-source list, publications and education update together. The prompt asks you to rewrite every headline and paragraph that references the defaults so the copy still matches your background.
+### Where do I change the name, role and contact details on this resume template?
+Every personal detail on the Software AI Engineer Dual Mode Resume lives in a single typed content module. Replace the five template variables, BRAND for the candidate name, ROLE_TITLE for the headline role, LOCATION for city and work preference, EMAIL for the contact address and YEARS_EXP for the experience summary, then rewrite the sample bio, roles, impact metrics, projects, open-source entries, publications and education in the same file so nothing on the page still describes the fictional sample engineer.
 
-### Can the Software AI Engineer Dual Mode Resume template show my own projects and GitHub work?
-Yes. The template has three expandable architecture project cards with summary metrics, a custom SVG flow diagram and trade-off notes, plus an open-source section listing libraries with star counts and one-line descriptions. You replace the sample projects, metrics and repositories in the content module with your own, and the cards keep the same expand and collapse behavior.
+### Is the Software AI Engineer Dual Mode Resume template free to use?
+The Software AI Engineer Dual Mode Resume template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and publish your own resume at no cost. Commercial use, including building resumes for clients or using it in paid work, needs Pro, which also unlocks the full prompt and the demo source code.
 
-### Is the Software AI Engineer Dual Mode Resume template free to use for my own job search?
-The Software AI Engineer Dual Mode Resume template is free. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can publish it as your own portfolio while job hunting. Commercial or client work needs Pro, which also gives members the full prompt and the demo source code.
+### Which AI coding tools can build this dual-mode resume?
+The live demos of the Software AI Engineer Dual Mode Resume were built by Gemini 4 Neon in Antigravity and by MiniMax M4 in MiniMax Code, and the prompt is written to work with any capable AI coding agent, including Claude Code, Codex, Cursor, Windsurf, Gemini CLI and GitHub Copilot. You can also pull the template straight into a project with the npx vibefather add software-ai-engineer-dual-mode-resume command.
 
 ### How do I build a software AI engineer dual mode resume with AI?
 Copy the prompt from this page or run npx vibefather add software-ai-engineer-dual-mode-resume, replace [BRAND], [ROLE_TITLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add software-ai-engineer-du
 The Staff frontend & platform engineer case was built by MiniMax M4 in MiniMax Code; the Senior AI systems engineer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Software AI Engineer Dual Mode Resume template use?
-Software AI Engineer Dual Mode Resume is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Software AI Engineer Dual Mode Resume is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Software AI Engineer Dual Mode Resume template for a client or a business?
 The Software AI Engineer Dual Mode Resume prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

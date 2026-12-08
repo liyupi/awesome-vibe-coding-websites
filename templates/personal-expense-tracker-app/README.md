@@ -12,7 +12,7 @@ Built as a genuinely responsive mobile-first web application rather than a stati
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [Mobile App](../../types/mobile-app.md) |
-| Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
+| Style | [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelancer tracking studio cashflow: set BRAND to your studio name, USER_NAME to yours, and swap the seeded salary income for client invoice payments and software subscriptions.
-- A couple managing a shared household budget: set MONTHLY_BUDGET to your combined cap, rename SAVINGS_GOAL to your next trip, and relabel the category chips to rent, groceries and childcare.
-- A student on a tight allowance: lower MONTHLY_BUDGET, set CURRENCY_SYMBOL to your local symbol, and replace the recurring bills with phone plan, transit pass and streaming subscriptions.
-- A small business owner watching expenses: keep the CSV export, rename categories to supplies, travel and software, and use the budget sliders as monthly department limits.
+- A freelancer tracking irregular income: set BRAND to your studio name, USER_NAME to yourself, and swap the salary transaction for client invoice entries with your own category chips.
+- A young professional saving for a trip: set SAVINGS_GOAL to your destination and MONTHLY_BUDGET to your real cap, then edit the recurring bills to match rent, phone and transit.
+- A couple managing shared spending: set USER_NAME to the household name, raise MONTHLY_BUDGET, and relabel the category chips for shared costs like rent, utilities and groceries.
+- A student on a tight budget: set CURRENCY_SYMBOL and MONTHLY_BUDGET to your allowance, trim the six category limits, and remove the bills that do not apply.
 
 ## FAQ
 
 ### Is there a free personal expense tracker app template I can build with AI?
-The Personal Expense Tracker App template on VibeFather is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build your own tracker with an AI coding agent at no cost. Commercial or client work needs a VibeFather Pro license, which also includes the demo source code.
+The Personal Expense Tracker App template on VibeFather is free, and so is its published prompt and DESIGN.md for personal, non-commercial use. You paste the prompt into an AI coding agent and get a working mobile-first finance PWA with a keypad bottom sheet, SVG spending charts, budget sliders and CSV export. Commercial or client use requires a Pro license.
 
-### How do I change the currency and monthly budget in the Personal Expense Tracker App?
-Set the CURRENCY_SYMBOL variable to your symbol and MONTHLY_BUDGET to your spending cap before running the prompt. The app uses CURRENCY_SYMBOL as the prefix on every amount and compares spending against MONTHLY_BUDGET in the summary ring and the overall budget bar. You can also set BRAND, USER_NAME and SAVINGS_GOAL in the same variable block.
+### How do I log an expense in the Personal Expense Tracker App template?
+Tap the emerald plus button in the bottom tab bar on mobile or the Add Transaction button in the desktop sidebar. A bottom sheet or modal opens with an Expense and Income toggle, a large mono amount readout, a touch-friendly numeric keypad, merchant note field, six category chips and a date selector. Saving updates balances, charts and budgets immediately and persists the entry in localStorage.
 
-### Can the Personal Expense Tracker App export my transactions to a spreadsheet?
-Yes. The Settings view has a CSV Export button that downloads the full ledger as a CSV file directly in the browser. The Personal Expense Tracker App stores transactions in localStorage, so the export reflects whatever you have logged, edited or deleted, and a Restore Sample Data button brings back the seeded fictional transactions.
+### What can I change with the BRAND, USER_NAME, MONTHLY_BUDGET, SAVINGS_GOAL and CURRENCY_SYMBOL variables?
+BRAND sets the app name, USER_NAME sets the profile greeting in the header and settings, MONTHLY_BUDGET sets the overall spending cap shown against the utilization bar, SAVINGS_GOAL names the highlighted savings bucket card, and CURRENCY_SYMBOL prefixes every amount across the summary ring, ledger, charts and budgets. Swap the variables before you generate, then rewrite the seeded transactions and category copy to match.
 
-### How do I add a new expense category or recurring bill to the Personal Expense Tracker App?
-The Personal Expense Tracker App seeds six categories (Dining, Groceries, Transit, Housing, Leisure, Health) and four recurring bills in its seed data file, and the prompt keeps all seeded content in one place. To add your own, edit that seed data and the category chips so the new category appears in the add sheet, the donut chart and the budgets view.
+### Can I export my transactions and does the data stay private?
+The Settings view has a CSV Export button that downloads your full ledger as a CSV file through a Blob URL, and a Restore Sample Data button that returns the seeded fictional transactions. All transactions, budget limits, bill paid flags and dark mode preference are stored in localStorage in the browser, with no backend, server code or external API calls, so entries never leave the device.
 
-### What should I change first in the Personal Expense Tracker App template?
-Start with the five variables: BRAND for the app name, USER_NAME for the greeting, CURRENCY_SYMBOL for amounts, MONTHLY_BUDGET for the cap and SAVINGS_GOAL for the savings card. Then replace the seeded fictional transactions and recurring bills with your own or your client's real categories, since every chart, ring and budget bar reads from that seed data.
+### What should I change first to turn the Personal Expense Tracker App into my own finance tracker?
+Set BRAND, USER_NAME, MONTHLY_BUDGET, CURRENCY_SYMBOL and SAVINGS_GOAL first, then replace the 14 seeded transactions, four recurring bills and six category budget limits with your own. Adjust the category chips in the add sheet if you track different spending, and check the SVG donut, seven-day bar chart and budget sliders still read well once your amounts are in place.
 
 ### How do I build a personal expense tracker app with AI?
 Copy the prompt from this page or run npx vibefather add personal-expense-tracker-app, replace [BRAND], [USER_NAME], [MONTHLY_BUDGET] and [CURRENCY_SYMBOL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add personal-expense-tracke
 The Freelance studio cashflow tracker case was built by GLM-5.4 in ZCode; the Personal monthly budget tracker case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Personal Expense Tracker App template use?
-Personal Expense Tracker App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Personal Expense Tracker App is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Personal Expense Tracker App template for a client or a business?
 The Personal Expense Tracker App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

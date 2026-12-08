@@ -11,7 +11,7 @@ A moody tactile flagship for a Japanese-Nordic master bladesmith studio hand-for
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Kyoto knife shop: set BRAND and FORGE_CITY to your store, keep the five blade profiles, and point the Atelier Bag to your order form or mailing list.
-- A custom knife maker taking commissions: swap the Forged Collection cards for your commission tiers and use FORGE_EMAIL as the enquiry address for bespoke builds.
-- A Japanese kitchenware boutique: keep the metallurgy spread and whetstone care guide, and replace the knife photography with your stocked blades and handle woods.
-- A culinary school or craft workshop: reframe the Batch Forging Ledger as class dates and use the Blade Geometry Inspector to teach bevel angles and hardness.
+- A single-bladesmith studio: set BRAND to your name, FORGE_CITY to your workshop town and FLAGSHIP_PRICE to your chef knife, then trim the collection to the knives you actually forge.
+- A Japanese kitchenware boutique: keep the five blade profiles as a buying guide, swap the handle woods for the finishes you stock and point the Atelier Bag at your existing checkout.
+- A custom knife maker taking commissions: rewrite the Forge & Metallurgy spread around your build stages and use FORGE_EMAIL as the commission enquiry route instead of direct checkout.
+- A culinary gift shop: set HERO_HEADLINE around gift sets, keep the whetstone care guide as after-sales content and price the Petty as the entry item in the collection.
 
 ## FAQ
 
-### What does the Blade Geometry & Bevel Cross-Section Inspector actually show on the knife atelier site?
-The Blade Geometry & Bevel Cross-Section Inspector is an interactive SVG diagram that switches across five blade profiles: the 210mm Gyuto, 175mm K-Tip Bunka, 165mm Vegetable Nakiri, 240mm Slicing Sujihiki and 130mm Precision Petty. For each profile it morphs the bevel cross-section and spine-to-edge taper while showing a Rockwell HRC gauge, edge angle in degrees, balance point in millimetres, blade weight in grams and culinary task fit.
+### What is the Blade Geometry & Bevel Cross-Section Inspector and how does it work?
+The Blade Geometry & Bevel Cross-Section Inspector is an interactive SVG diagram on the Hand-Forged Culinary Knife Atelier template. Visitors switch between five blade profiles — 210mm Gyuto, 175mm K-Tip Bunka, 165mm Vegetable Nakiri, 240mm Slicing Sujihiki and 130mm Precision Petty — and the cross-section bevel morphs live alongside a Rockwell HRC gauge, edge angle in degrees, balance point in millimetres, blade weight in grams and culinary task fit.
 
-### How does the Atelier Bag work when a visitor picks a handle wood on a knife card?
-Each of the five knives in the Forged Collection lets a visitor choose an octagonal handle wood: Charred Hinoki, Smoked Walnut or Ancient Bog Oak. Adding a knife opens a slide-over Atelier Bag drawer with live quantity and subtotal, and the bag is persisted in localStorage so the selection survives a page reload. The bag is a front-end selection tool, so you connect it to your own checkout or order email before selling.
+### How does the handle customizer and Atelier Bag work for buyers?
+Each of the five knives in the Forged Collection lets a visitor choose an octagonal handle wood — Charred Hinoki, Smoked Walnut or Ancient Bog Oak — before adding the knife to the slide-over Atelier Bag Drawer. The drawer shows live quantity and subtotal and persists in localStorage, so a returning visitor finds the same bag. To sell for real, connect the drawer to your checkout or send the bag contents to FORGE_EMAIL.
 
-### Can I use this knife atelier template for my own bladesmith business or a client's shop?
-The Hand-Forged Culinary Knife Atelier is a Pro template, so commercial and client use requires Pro membership. Pro also gives you the full prompt and the source code of the demos, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a working bladesmith storefront needs Pro.
+### Can I use this knife atelier template for a client's bladesmith business?
+Commercial and client use of the Hand-Forged Culinary Knife Atelier template needs Pro. Pro members see the full prompt and get the source code of the demos, so you can rebrand and hand over a finished site. The free prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0.
 
-### Which variables do I change first to make the knife atelier my own forge?
-Start with the five variables: BRAND for your atelier name, FORGE_CITY for your forge location, FORGE_EMAIL for customer enquiries, HERO_HEADLINE for the six-to-ten-word forge line and FLAGSHIP_PRICE for the 210mm Gyuto. Then rewrite the copy under each section, since the default text is written for Kurokawa & Nord, and replace the six forge and whetstone photographs with your own blade macro shots.
+### What should I change first to make the knife atelier template my own?
+Start with the five variables in the prompt: BRAND for your atelier name, FORGE_CITY for your forge location, FORGE_EMAIL for enquiries, HERO_HEADLINE for your opening line and FLAGSHIP_PRICE for the 210mm Gyuto. Then rewrite the copy in the content file so the five blade profiles, three handle woods, forge stages and whetstone care steps describe your own knives rather than the defaults.
 
-### Can Claude Code or Cursor build this Damascus knife website from the prompt?
-Yes. The Hand-Forged Culinary Knife Atelier prompt is written for an AI coding agent such as Claude Code, Codex, Cursor, Windsurf, GitHub Copilot or Gemini CLI, and the published demos were built with GPT-6.2 Sol in Codex, MiniMax M4 in MiniMax Code, Kimi K3.1 Pro in Kimi Code and GLM-5.4 in ZCode. You can also add the template to a project with the VibeFather command line, then hand the prompt to your agent.
+### Does the knife atelier template include a care guide and resharpening process?
+Yes. The Hand-Forged Culinary Knife Atelier template includes a three-stage Forge & Metallurgy Spread covering coal-fired forge welding, 67-layer etched steel grain and ceramic whetstone honing, plus a Batch Forging Ledger and a Lifetime Resharpening Mail-In Protocol section. Edit those sections in the content file to match your own heat-treat steps, grit sequence and mail-in address.
 
 ### How do I build a Hand-Forged culinary knife atelier with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hand-forged-culinary-knife-atelier, replace [BRAND], [FORGE_CITY], [HERO_HEADLINE] and [FLAGSHIP_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add hand-forged-
 The Smedja Sato — Hand-Forged Blades case was built by MiniMax M4 in MiniMax Code; the Smedja Sato — Hand-Forged Blades case was built by GLM-5.4 in ZCode; the Kurokawa & Nord — Damascus Knives case was built by GPT-6.2 Sol in Codex; the Smedja Sato — Hand-Forged Blades case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hand-Forged Culinary Knife Atelier template use?
-Hand-Forged Culinary Knife Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hand-Forged Culinary Knife Atelier is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Hand-Forged Culinary Knife Atelier template free to use?
 Hand-Forged Culinary Knife Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

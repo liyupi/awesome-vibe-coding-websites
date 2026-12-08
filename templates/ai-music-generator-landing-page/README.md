@@ -2,7 +2,7 @@
 
 > Holographic music software with original bundled audio, a real spectrum, and an honest local demo workflow.
 
-<a href="https://vibefather.ai/templates/ai-music-generator-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ai-music-generator-landing-page/15acfef5-dfae-4eae-846f-b3f9fd1188b5/webp.e27663c646.webp" width="100%" alt="AI Music Generator Landing Page — Holographic audio app with real playback built by GPT-6.1 Sol and GLM-5.3"></a>
+<a href="https://vibefather.ai/templates/ai-music-generator-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/ai-music-generator-landing-page/7592af98-1fd3-45d3-a23b-890638abeafd/webp.a5a7129e09.webp" width="100%" alt="AI Music Generator Landing Page — Holographic audio app with real playback built by Gemini 4 Neon, GPT-6.1 Sol and GLM-5.3"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/ai-music-generator-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -18,11 +18,11 @@ All text and track metadata live in one editable module. The alternate example c
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [App Landing](../../types/app-landing.md) |
-| Style | [Glass](../../styles/glass.md), [Aurora](../../styles/aurora.md), [Dark](../../styles/dark.md) |
+| Style | [Aurora](../../styles/aurora.md), [Glass](../../styles/glass.md), [Dark](../../styles/dark.md) |
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite + React + TypeScript + Vanilla CSS |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/ai-music-generator-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -30,10 +30,17 @@ All text and track metadata live in one editable module. The alternate example c
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/ai-music-generator-landing-page?case=7592af98-1fd3-45d3-a23b-890638abeafd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/ai-music-generator-landing-page/7592af98-1fd3-45d3-a23b-890638abeafd/shot_desktop.d2d4325e49.webp" width="100%" alt="AI Music Generator Landing Page — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/ai-music-generator-landing-page?case=7592af98-1fd3-45d3-a23b-890638abeafd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ai-music-generator-landing-page?case=15acfef5-dfae-4eae-846f-b3f9fd1188b5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/ai-music-generator-landing-page/15acfef5-dfae-4eae-846f-b3f9fd1188b5/shot_desktop.613ab5367e.webp" width="100%" alt="AI Music Generator Landing Page — Video music sketchpad, built by GPT-6.1 Sol in Codex"></a><br>
 <b>Video music sketchpad</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.1 Sol in Codex · <a href="https://vibefather.ai/templates/ai-music-generator-landing-page?case=15acfef5-dfae-4eae-846f-b3f9fd1188b5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ai-music-generator-landing-page?case=27b55c22-4026-4b7f-83ab-936e62f10375&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/ai-music-generator-landing-page/27b55c22-4026-4b7f-83ab-936e62f10375/shot_desktop.b495bed8d2.webp" width="100%" alt="AI Music Generator Landing Page — Game soundtrack idea desk, built by GLM-5.3 in ZCode"></a><br>
 <b>Game soundtrack idea desk</b><br>
@@ -61,33 +68,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A game studio launching a soundtrack tool: set AUDIENCE to game teams, retitle the four tracks as level, menu and boss themes, and rewrite the use notes for gameplay pacing.
-- A sound library for podcasters: keep the player, swap the genre and mood chips for spoken-word categories, and change the track gallery to sample packs with lengths and moods.
-- A solo composer selling sketch sessions: set BRAND to your studio name, set STARTER_PRICE to your session rate, and rewrite the process section around your brief-to-shortlist workflow.
-- A creative software startup: set PRODUCT to your editor, keep the holographic stage, and rewrite the plan comparison to match your own credit tiers.
+- A sound library for game studios: set AUDIENCE to game teams, retitle the four gallery tracks to level and boss themes, and rewrite the briefs and use notes for interactive audio.
+- A plugin maker launching a synth: set PRODUCT to your instrument, keep the analyzer-driven preview panel, and rewrite the credit plans as licence tiers with your own STARTER_PRICE.
+- A podcast production tool: point BRAND at your service, swap the genre chips for spoken-word moods, and change the track gallery notes to intro, bed and sting use cases.
+- A film scoring studio: keep the dark holographic stage, set AUDIENCE to directors, and replace the download button copy with a request-a-cue confirmation linked to your contact form.
 
 ## FAQ
 
-### How does the audio player on the AI Music Generator Landing Page actually work?
-The AI Music Generator Landing Page ships four original WAV loops that play locally in the browser. A Web Audio analyzer reads the real signal to drive the waveform and frequency display, so the visuals move with the sound. Playback starts only after a visitor presses play, and volume, seeking, pause and track changes all control the same player.
+### Can visitors actually hear music on the AI Music Generator Landing Page template?
+Yes. The AI Music Generator Landing Page template ships four original synthesized demo tracks as local WAV files, and visitors start playback themselves. A real Web Audio analyzer then drives the waveform and frequency display, so the visuals follow the sound rather than a decorative loop. Genre and mood chips switch between documented demo variations, and the page states plainly that it is auditioning bundled examples, not calling a live AI generation service.
 
-### Are the demo tracks on the AI Music Generator Landing Page real AI-generated songs?
-No. The four demo tracks on the AI Music Generator Landing Page are original synthesized compositions created by a build script and saved as local WAV files. The page labels this clearly: it auditions bundled examples rather than calling a generation service. The product itself is a fictional concept, and the interface says so near the player controls.
+### How do I change the demo tracks or the track gallery in the AI Music Generator Landing Page template?
+The AI Music Generator Landing Page template keeps all text and track metadata in one editable content module, so you rewrite titles, briefs, lengths, tempos and use notes there and the gallery follows. The bundled audio comes from a build script that synthesizes original WAV files with Node built-ins, so replacing the tracks means swapping those files or editing the generation spec. No downloads, samples or external music are involved.
 
-### How do I change the brand name, product and audience on the AI Music Generator Landing Page?
-All copy and track metadata on the AI Music Generator Landing Page live in one editable content module. Set BRAND, PRODUCT, AUDIENCE and STARTER_PRICE to your values, then rewrite every related headline, label, track title, brief and confirmation to match. The alternate demo shows this in practice, moving the audience from video creators to game teams.
+### Can I use the AI Music Generator Landing Page template for a client music app launch?
+The AI Music Generator Landing Page template is a Pro template, so client and commercial use is covered by Pro membership, which also includes the full prompt and the demo source code. The bundled audio is original and generated by code, and the template avoids unsupported licensing or commercial-use claims for the fictional product. Before a real launch, replace the fictional product copy and check the audio rights for anything you add yourself.
 
-### Can I use the AI Music Generator Landing Page for a real music tool or sound library launch?
-Yes, with Pro access. The AI Music Generator Landing Page template is a Pro template, so the brief, stack and variables are public while the full prompt and demo source code come with Pro. Commercial and client use requires Pro; the free prompts and DESIGN.md files cover personal, non-commercial use only. The bundled audio is original and stays local in any version.
+### What should I change first in the AI Music Generator Landing Page template to fit my own product?
+Start with the four variables: set BRAND to your product name, PRODUCT to what the tool does, AUDIENCE to who it is for, and STARTER_PRICE to your entry plan figure. The AI Music Generator Landing Page template then needs every related headline, label, alt text and confirmation rewritten to match, because the default copy is written for the Prismtone sketchpad and independent video makers. The alternate example shows the same shift for game teams.
 
-### What should I check first when adapting the AI Music Generator Landing Page for my own product?
-Start with the pricing section and FAQ on the AI Music Generator Landing Page. The credit-based plan comparison includes local arithmetic visitors can inspect, so update STARTER_PRICE and the plan numbers together. Then review the FAQ answers, which deliberately separate the fictional concept from the static demo, and adjust them so they describe your real product honestly.
+### Does the AI Music Generator Landing Page template work without a backend or AI service?
+The AI Music Generator Landing Page template builds to static files with no backend, server code or external APIs. Playback uses one HTML audio element and one Web Audio analyzer per mounted player, and the credit-based pricing comparison does its arithmetic locally so visitors can inspect it without starting a subscription. That makes the page a static demonstration of a product concept rather than a working generation service.
 
 ### How do I build an AI music generator landing page with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-music-generator-landing-page, replace [BRAND], [AUDIENCE], [PRODUCT] and [STARTER_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the AI Music Generator Landing Page demo?
-The Video music sketchpad case was built by GPT-6.1 Sol in Codex; the Game soundtrack idea desk case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Video music sketchpad case was built by GPT-6.1 Sol in Codex; the Game soundtrack idea desk case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the AI Music Generator Landing Page template use?
 AI Music Generator Landing Page is a single-page site built with React, with generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

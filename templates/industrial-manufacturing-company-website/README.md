@@ -75,27 +75,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A precision machine shop: set BRAND and CITY, swap the capability cards for your tolerances and materials, and rewrite the equipment table with your own machine travels and spindles.
-- A metal fabricator: keep the RFQ flow, change the process base days and quantity tiers to your welding and forming lead times, and replace case studies with your fabricated assemblies.
-- An injection molder quoting by drawing: relabel materials and finishes to your resin and tooling options, and adjust the price multipliers so the estimator band reflects your part pricing.
-- A small printing house: reuse the spec-sheet layout, swap equipment rows for presses and finishing lines, and point the careers block at your real shifts and roles.
+- A precision machine shop: set BRAND to your shop, then replace the equipment table rows and tolerance figures with your own machines and capabilities.
+- A sheet-metal fabricator: keep the RFQ and estimator, but swap the process base days and material multipliers for your cutting, bending and finishing rules.
+- An injection molder quoting by drawing: rewrite the capability cards around mold sizes and resins, and change the case studies to molded parts.
+- A small printing house: keep the lead-time estimator, relabel the material selects as paper stocks and finishes, and set quantity tiers to print runs.
 
 ## FAQ
 
-### How does the RFQ lead-time estimator work on the Industrial Manufacturing Company Website template?
-The Industrial Manufacturing Company Website template's RFQ estimator adds working days from three visible rules: a process base (CNC milling 3, CNC turning 2, fabrication 4, finishing only 1), a quantity tier (1 pc adds 0, 10 adds 2, 50 adds 5, 250 adds 9, 1,000 adds 14) and a finish add (as-machined 0, bead blast 2, passivate 3, anodize 4). It also shows a planning price band from base unit price times material multiplier, rounded to whole dollars with a plus or minus 15% range. Every rule used is listed, with a firm-quote disclaimer.
+### What does the RFQ form and lead-time estimator on this template actually calculate?
+The Industrial Manufacturing Company Website template's RFQ flow asks for part details, material, finish and quantity, then shows a lead-time estimate and a planning price band. Working days come from process base days plus a quantity tier plus finish add-days; the price band is a base unit price by quantity times a material multiplier, shown as a ±15% band. Every rule used is listed, with a firm-quote disclaimer.
 
-### What should a machine shop change first after generating this template?
-Set the five variables first: BRAND for the shop name, CITY for the town on the floor, FOUNDER for the owner named in hero and quality copy, PHONE for the quote desk line and EXPERIENCE for the years in the hero and stats. Then replace the invented sample data in the content file: capability cards with your real tolerances and materials, equipment rows with your machine travels and spindles, case studies with your parts, and the estimator rule table with your own base days and unit prices.
+### Can I use this template for a fabrication shop or a molding business instead of a CNC machine shop?
+Yes. The Industrial Manufacturing Company Website template suits machine shops, fabricators, molders and printing houses, in fact any business that quotes by drawing. Set BRAND, CITY, FOUNDER, PHONE and EXPERIENCE to your shop, then rewrite the capability cards, equipment table, case studies and estimator config so the tolerances, machines, materials and price rules match your own work.
 
-### Can I use the Industrial Manufacturing Company Website template for a client's fabrication shop?
-The Industrial Manufacturing Company Website template is a Pro template, so commercial and client work needs Pro. Pro members see the full prompt and get the source code of the demos, which is what you need to rebrand the site for a client's shop. The free rule covers free templates' prompts and every DESIGN.md for personal, non-commercial use only.
+### How do I change the shop name, owner and phone number on the template?
+The Industrial Manufacturing Company Website template exposes five variables: BRAND for the shop name, CITY for the town, FOUNDER for the owner, PHONE for the quote desk line and EXPERIENCE for the years of contract work. Change them in the prompt before you build, or edit the content file afterward, and rewrite the dependent copy so no default shop name remains.
 
-### Is the drawing upload on the RFQ form real, or does it send files anywhere?
-The drawing upload is honestly simulated. Clicking the dashed drop-chip attaches a fixed sample chip reading bracket-rev3.step with a 2.4 MB size and an X to remove it, plus a note that nothing uploads. No file input sends data or FormData anywhere, so the site stays a static build with no backend. For a real shop you would connect the RFQ to your own receiving process.
+### Is the drawing upload on the RFQ form real, and where do submitted quote requests go?
+The drawing upload on the Industrial Manufacturing Company Website template is honestly simulated: clicking the dashed chip attaches a fixed sample file and a note says nothing uploads. The RFQ submission and estimator inputs are saved to browser localStorage under the shop's slug. The template has no backend, so connecting the form to your email or CRM is a change you make after building.
 
-### How do I adapt the estimator to my own shop's prices and lead times?
-The estimator config lives in the template's content file: process base days, quantity tiers in days, finish add-days, material price multipliers and base unit prices by quantity. Change those numbers to match your shop, and rewrite the visible rule table so the listed rules still match the math. Inputs persist to localStorage under the brand slug, so the estimator remembers a visitor's selections between visits.
+### Can I use this manufacturing template for client work or a commercial shop site?
+Commercial and client use of the Industrial Manufacturing Company Website template needs Pro. Pro templates show the brief, stack and variables publicly, with the full prompt and the demo source code available to Pro members. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build an industrial manufacturing company website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add industrial-manufacturing-company-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -104,7 +104,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add industrial-m
 The Fabrication shop, Ridgeway case was built by MiniMax M4 in MiniMax Code; the CNC machine shop, Halbrook case was built by GLM-5.4 in ZCode; the CNC machine shop, Halbrook case was built by GPT-6.2 Sol in Codex; the Fabrication shop, Ridgeway case was built by Kimi K3.1 Pro in Kimi Code; the CNC machine shop, Halbrook case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Industrial Manufacturing Company Website template use?
-Industrial Manufacturing Company Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Industrial Manufacturing Company Website is a single-page site built with Tailwind CSS, React and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Industrial Manufacturing Company Website template free to use?
 Industrial Manufacturing Company Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

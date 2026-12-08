@@ -12,7 +12,7 @@ A two-page site for a crewed yacht charter house, dressed like a chart table: de
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Swiss](../../styles/swiss.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
+| Style | [Luxury](../../styles/luxury.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 2 |
@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A crewed charter house in the Mediterranean: set [BRAND] to your fleet name, [WATERS] to your cruising ground, [PORT] to your base and [WEEK_FROM] to your entry weekly rate.
-- A day-charter catamaran operator: follow the second demo case, cut the itineraries to single-day stops and rewrite the quote form around half-day and sunset charters.
-- A charter broker with no fleet of its own: keep the filterable grid but rewrite each yacht card as a sample vessel and point the quote form at your enquiry inbox.
-- A yacht management studio pitching charter clients: duplicate the content file per client, swap the photography for their sea-light shots and keep the navy, brass and mono spec treatment.
+- A boutique crewed charter broker: set BRAND to your house, WATERS to your cruising ground and PORT to your base, then replace the four yacht cards with your fleet and real sample rates.
+- A day-charter catamaran operator: follow the second demo case, shorten the itineraries to a long weekend, and reword the quote form for half-day and sunset trips.
+- A sailing school or flotilla company: keep the fleet grid and deck plans, rename the cabins filter to course levels, and turn the route map stops into training legs from your home port.
+- A yacht management studio pitching owners: change WEEK_FROM to a management fee note, swap the quote form for an owner enquiry, and keep the deck plan as the visual proof of your spec work.
 
 ## FAQ
 
-### How do I change the yacht fleet, rates and itineraries in the Yacht Charter Website template?
-The Yacht Charter Website template keeps every yacht, rate, itinerary and piece of copy in one content file. Edit the fleet array to set each yacht's name, type, meters, guests, cabins, weekly rate and blurb, then rewrite the itinerary stops and their map positions. The deck plan renders each yacht's own cabin count, so a new yacht only needs its cabin number changed to draw correctly.
+### How do I add a wine club signup to a winery website built with AI?
+The Yacht Charter Website template does not include a wine club signup. Its lead capture is a quote request form with yacht, season, guests and notes that saves locally and states plainly that nothing is sent. To collect members, replace that form's fields and copy in the content file and connect the submit to your own mailing list, keeping the honest note until a real endpoint exists.
 
-### Can I use the Yacht Charter Website template for a client's charter business?
-The Yacht Charter Website template is a Pro template, so commercial and client work requires a Pro membership. Pro members get the full prompt and the source code of the demos, which is what you need to rebrand the site for a charter house. The free prompt and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only.
+### Where do I change the brand name, cruising waters, home port and starting weekly rate?
+The Yacht Charter Website template keeps every user-facing string in one content file, so the brand, waters, port and entry weekly rate are four variables there: BRAND, WATERS, PORT and WEEK_FROM. Both the home page and the yacht detail page read from that file, so changing a value once updates the wordmark, page titles, hero label, itinerary intro, footer and the flagship price line together.
 
-### How does the yacht detail page know which yacht to show?
-The Yacht Charter Website template's detail page reads the yacht id from the address, so a link like yacht.html?id=aletia opens that yacht's photo strip, specification table, deck plan and sample weekly rate. If the id is missing or unknown, the page shows the flagship yacht instead of an empty state, which keeps shared links and direct visits useful.
+### How does the fleet filter work when a guest picks a party size or cabin count?
+The Yacht Charter Website template's fleet grid has three mono filter groups: type (All, Sailing, Motor), guests (All, Up to 8, 9–12) and cabins (All, 4+, 6+). Matching yachts stay on the deck and visibly re-sort with a layout animation, while non-matching cards leave with a small scale fade. Each card shows mono spec lines for meters, guests, cabins and type, and links to its own detail page.
 
-### Is there a boat charter website template I can build with AI?
-Yes. The Yacht Charter Website template on VibeFather is a boat charter website template built from a published prompt by AI coding agents, with three live demos including a day-charter catamaran fleet. You give the prompt to an AI coding agent, replace the brand, waters, port and entry rate, and get a two-page site with a filterable fleet, deck plans and route maps.
+### What is on the yacht detail page besides the photos and price?
+Each yacht detail page in the Yacht Charter Website template opens with a photo strip, a mono specification table, the sample weekly rate and a jump to the quote form. Below that sits a top-down deck plan drawn in SVG: hull, swim platform, cockpit, salon, galley, cabins and bow suite, all labeled with brass leader lines. The cabin count adapts per yacht, and entering the page without an id shows the flagship.
 
-### Where does the quote request form send enquiries?
-The Yacht Charter Website template's quote request collects yacht, season, guests and notes, then saves locally in the browser with a clear note that nothing is sent. There is no backend in the template. To receive real enquiries, connect the form to your own form handling or mailing service, and keep the honest note until that connection exists.
+### Is there a boat charter website template I can build with AI for a day-charter fleet?
+Yes. The Yacht Charter Website template includes a second demo case that turns the same charter house into a day-charter catamaran fleet. The live demos show that variant built by DeepSeek V4.1 Flash in DeepSeek Harness, alongside two crewed charter builds by GLM-5.3 in ZCode and Kimi K3.1 Pro in Kimi Code. You can start from the catamaran version and swap the fleet array, rates and itineraries for your own boats.
 
 ### How do I build a yacht charter website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add yacht-charter-website, replace [BRAND], [WATERS], [PORT] and [WEEK_FROM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add yacht-charte
 The Yacht charter case was built by Kimi K3.1 Pro in Kimi Code; the Day-charter catamaran fleet case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Yacht charter case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Yacht Charter Website template use?
-Yacht Charter Website is a 2-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Yacht Charter Website is a 2-page site built with Tailwind CSS, React and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Yacht Charter Website template free to use?
 Yacht Charter Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

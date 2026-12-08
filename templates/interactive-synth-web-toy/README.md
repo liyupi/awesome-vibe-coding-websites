@@ -18,7 +18,7 @@ To adapt it, change the name, the tagline, the voice names, the starter pattern 
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Interactive Toy](../../types/toy.md) |
-| Style | [Dark](../../styles/dark.md), [Playful](../../styles/playful.md) |
+| Style | [Playful](../../styles/playful.md), [Dark](../../styles/dark.md) |
 | Effects | Drag & Physics, Tactile Sound, Micro-interactions |
 | Stack | Vite 5 + vanilla TypeScript + Plain CSS + lucide |
 | Pages | 1 |
@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A classroom music lab: set BRAND to your school or course, name the voices for the lesson and use the classroom music lab demo as the starting point for showing pitch and rhythm.
-- A developer portfolio piece: set BRAND to your own name, keep the tagline short and link the page from your project list so visitors can play something you built.
-- A late-night pocket synth for a creator: set BRAND to your handle, rewrite PATTERN_NAMES for your own grooves and post the copied link so followers open the exact pattern.
-- A band or label promo toy: set BRAND to the release name, rename the starter patterns after tracks and put the copied link in your posts so fans hear a pattern and remix it.
+- A classroom music lab: set BRAND to your school or course name, rename PATTERN_NAMES to the rhythms you teach first, and point AUDIENCE at students new to pitch and rhythm.
+- A developer portfolio piece: set BRAND and TAGLINE to your own name, keep the three starter patterns as a short demo reel, and link the page from your project list.
+- A creator's post companion: set BRAND to your handle, rename VOICE_NAMES to match your series, and share the URL hash so followers open the exact pattern you posted.
+- A late-night pocket synth: keep the neon chassis, set AUDIENCE to people who have never touched a synth, and rename the starter patterns after places or moods you like.
 
 ## FAQ
 
-### How does the shared link work on the Interactive Synth Web Toy?
-The Interactive Synth Web Toy writes the pattern, tempo, voice and tone into the URL hash every time you edit a pad, load a starter, change voice, change tempo or change tone. Copy the address and whoever opens it hears exactly what you made, with no account and no database. Volume stays out of the link, so each visitor sets their own.
+### How does the link sharing work on the Interactive Synth Web Toy?
+Every edit in the Interactive Synth Web Toy rewrites the URL hash with the pattern, tempo, voice and tone, so a copied link opens exactly what was made. There is no account and no database. Volume stays out of the hash. If the pattern part of a link is not 32 hex characters, the page loads the first starter pattern without showing an error.
 
-### What can I change in the Interactive Synth Web Toy without rewriting the code?
-The Interactive Synth Web Toy exposes five variables: BRAND for the wordmark, page title and footer, TAGLINE for the line beside it, VOICE_NAMES for the three voices in order, PATTERN_NAMES for the three starter patterns and AUDIENCE for the footer sentence. Starter patterns, grid notes and voices all sit in one settings file, so you can retune or reshape them quickly.
+### Do I need to know music theory to make something that sounds good in the Interactive Synth Web Toy?
+No. The Interactive Synth Web Toy keeps every grid note inside one scale, C minor pentatonic, so any combination of lit pads sounds fine. Visitors can press a key with a mouse, a finger or their computer keyboard and hear sound right away. The audience line in the footer is written for people who have never touched a synth, and you can change it with the AUDIENCE variable.
 
-### Do visitors need music theory to play the Interactive Synth Web Toy?
-No. Every grid note in the Interactive Synth Web Toy sits in one scale, C minor pentatonic, so any combination of lit pads sounds fine. The 25-key keyboard, the 16-step grid and the voice strip are all playable with a mouse, a finger or the computer keyboard, and the page loads stopped until the visitor presses something.
+### What can I change in the Interactive Synth Web Toy without touching the layout?
+Five variables cover the visible identity of the Interactive Synth Web Toy: BRAND sets the wordmark, page title and footer, TAGLINE sits beside the wordmark, VOICE_NAMES renames the three voices in order, PATTERN_NAMES renames the three starter patterns, and AUDIENCE finishes the footer sentence. Starter patterns, grid notes and voices live in one settings file, so you can retune or reshape them quickly.
 
 ### Does the Interactive Synth Web Toy need audio files or a server to play sound?
-The Interactive Synth Web Toy synthesizes every sound live with the Web Audio API, so there are no sample files to license or host. The build produces plain static files with no backend, no server code and no external APIs, which means you can publish it on any static host. If a browser has no Web Audio, the scope shows a message and the grid stays editable.
+No. Every sound in the Interactive Synth Web Toy is synthesized live with the Web Audio API, so there are no sample files to license or host, and the finished site is plain static files built with Vite. There is no backend, no server code and no external APIs. If a browser has no Web Audio, the scope shows a message and the grid stays editable.
 
-### What should I change first in the Interactive Synth Web Toy?
-Start with BRAND and TAGLINE in the content file so the wordmark, page title and footer match your name, then rewrite the three VOICE_NAMES and the three PATTERN_NAMES to fit the audience you have in mind. After that, check the starter patterns and grid notes in the settings file and adjust the footer AUDIENCE line to say who the toy is made for.
+### Can I use the Interactive Synth Web Toy as a teaching tool for a music class?
+Yes. The Interactive Synth Web Toy suits teachers who need a quick way to show pitch, rhythm and waveforms to a class, and one of the live demos is a classroom music lab. The wide waveform scope shows the sound as it plays, the 16-step grid makes rhythm visible, and reduced-motion users get a still trace instead of a moving one.
 
 ### How do I build an interactive synth web toy with AI?
 Copy the prompt from this page or run npx vibefather add interactive-synth-web-toy, replace [BRAND], [TAGLINE], [VOICE_NAMES] and [PATTERN_NAMES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

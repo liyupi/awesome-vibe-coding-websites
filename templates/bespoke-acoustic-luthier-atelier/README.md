@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo violin maker: set BRAND to your bench name, keep the Alpine Spruce and Bosnian Maple tonewoods, and replace the archive entries with the instruments you have actually finished.
-- A classical guitar workshop: swap the tonewood datasets for cedar and rosewood tops, and rewrite the bench craft chapters around bracing patterns and French polish.
-- A heritage craft studio renting bench time: keep the Timber Vault ledger and turn the commission drawer into a booking request for workshop visits.
-- A chamber music foundation commissioning instruments: set COMMISSION_BASE to your grant figure and use the listening room section to announce audition appointments.
+- A solo violin maker: set BRAND to your name, ATELIER_CITY to your town, and trim the archive to the violin and viola models you actually build.
+- A classical guitar workshop: keep the tonewood comparator, swap the four sample instruments for your guitar body shapes, and rewrite the craft chapters around bracing and voicing.
+- A heritage craft studio taking commissions: raise COMMISSION_BASE to your real starting fee and point the waitlist drawer at ATELIER_EMAIL so requests reach your inbox.
+- A string instrument dealer with a standing collection: turn the Instrument Archive into available stock, using varnish and body length fields as your listing details.
 
 ## FAQ
 
-### What does the Tonewood Acoustic Resonance Comparator actually show on the luthier site?
-The comparator lets a visitor click across Alpine Spruce, Bosnian Maple, Western Red Cedar and Madagascar Rosewood and watch a five-band SVG harmonic curve morph live across Fundamental Warmth, Overtone Shimmer, Hall Projection, Sustain Decay and Bow or Pluck Attack. Each tonewood also shows density, sound velocity and its ideal instrument pairing, so the panel reads as acoustic science rather than decoration.
+### How do I change the luthier studio name, city and starting commission price in this template?
+The Bespoke Acoustic Luthier Atelier template keeps its content in one content file, so you edit BRAND for the studio name, ATELIER_CITY for the workshop location, ATELIER_EMAIL for the inquiry address and COMMISSION_BASE for the starting commission fee. HERO_HEADLINE sets the display line over the violin scroll photograph. Change these first, then rewrite the surrounding copy to match your own workshop.
 
-### How does the commission waitlist work on the Bespoke Acoustic Luthier Atelier template?
-The Instrument Bench Archive lists violins, classical guitars, cellos and violas with varnish coat specs and body length, and each entry has a Configure Commission button. That opens a slide-over Commission Waitlist Drawer, and the entries persist in the browser through localStorage, so a visitor's shortlist survives a page reload without any backend or account.
+### What does the tonewood resonance comparator actually show, and how do I adapt it to my own woods?
+The Tonewood Acoustic Resonance Comparator is a live SVG chart with five bands — Fundamental Warmth, Overtone Shimmer, Hall Projection, Sustain Decay and Bow/Pluck Attack — that morph as you switch between Alpine spruce, Bosnian maple, Western Red Cedar and Madagascar rosewood, alongside density, sound velocity and ideal instrument pairing. Each wood is a dataset in the content file, so you replace the four entries with the species you actually carve.
 
-### Can I use the Bespoke Acoustic Luthier Atelier template for a client's workshop site?
-Commercial and client work needs a Pro membership, and this is a Pro template. Pro members see the full published prompt, the brief, stack and variables, and get the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### How does the commission waitlist drawer work, and where do the requests go?
+The Custom Commission Waitlist Drawer slides over the page when a visitor selects Configure Commission on an instrument in the archive, and it saves their entry in the browser's localStorage. The template has no backend, so requests stay on the visitor's device. For real inquiries, point the drawer's submit action at your own form service or mailto link using ATELIER_EMAIL so the studio actually receives the request.
 
-### What should I change first when adapting the luthier template to my own studio?
-Start with the five variables: BRAND for your studio name, ATELIER_CITY for the workshop location, ATELIER_EMAIL for inquiries, HERO_HEADLINE for the display line and COMMISSION_BASE for the starting commission figure. Then rewrite the instrument archive, the three bench craft chapters and the Timber Vault ledger rows in the content file so the tonewood datasets and copy match your own bench.
+### Can I use this template for a violin maker or classical guitar workshop and sell commissions through it?
+The Bespoke Acoustic Luthier Atelier template is a Pro template, and Pro covers commercial and client use, with the full prompt and the demo source code included. Its Instrument Archive, commission waitlist and listening room appointment sections suit an independent violin maker or classical guitar workshop taking bespoke orders. Set BRAND, ATELIER_CITY and COMMISSION_BASE, then replace the four sample instruments with your own models and varnish specifications.
 
-### Does the luthier template include a timber inventory or appointment section?
-The template includes an Air-Dried Timber Vault Ledger listing split billets with air-seasoned years and reserve status, written without specific calendar dates, plus a Private Listening Room Appointment section for concert musicians. Both sit alongside the six museum-lit workshop photographs and the three-chapter bench craft spread covering carving and graduating, natural oil varnish and acoustic chamber voicing.
+### What should I change first to make the atelier template feel like my own workshop?
+Start with the five variables: BRAND, ATELIER_CITY, ATELIER_EMAIL, HERO_HEADLINE and COMMISSION_BASE. Then replace the six workshop photographs with your own bench and instrument shots, rewrite the three craft chapters for your methods, and edit the Timber Vault ledger rows so the billets and air-seasoned years match your stock. The archive filters for Violin, Classical Guitar, Cello and Viola stay useful if you build all four.
 
 ### How do I build a bespoke acoustic luthier atelier with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-acoustic-luthier-atelier, replace [BRAND], [ATELIER_CITY], [HERO_HEADLINE] and [COMMISSION_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-acou
 The Atelier Lindholm — Nordic Strings case was built by MiniMax M4 in MiniMax Code; the Bottega Bellini — Bespoke Luthier case was built by GLM-5.4 in ZCode; the Bottega Bellini — Bespoke Luthier case was built by GPT-6.2 Sol in Codex; the Atelier Lindholm — Nordic Strings case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Bespoke Acoustic Luthier Atelier template use?
-Bespoke Acoustic Luthier Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Bespoke Acoustic Luthier Atelier is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Bespoke Acoustic Luthier Atelier template free to use?
 Bespoke Acoustic Luthier Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

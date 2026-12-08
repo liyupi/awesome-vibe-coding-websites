@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A one-person fillet-brazing shop: set BRAND and ATELIER_CITY to your bench, then swap the three commissioned builds for frames you have actually delivered.
-- An alpine touring and randonneur specialist: lean the discipline picker toward All-Road Randonneur and rewrite the enamel livery names to your paint palette.
-- A fitting studio attached to a framebuilder: turn the Fit Studio Reservation band into your appointment form and point STUDIO_EMAIL at your booking inbox.
-- A small-batch steel brand selling stock framesets: set FRAMESET_BASE to your stock price and repurpose the Build Dossier Drawer as an enquiry summary.
+- A titanium gravel framebuilder: set BRAND and ATELIER_CITY, swap the tube sets for your titanium grades, and rewrite the discipline list around bikepacking and all-road builds.
+- A wheelbuilder and fit studio: keep the Fit Studio Reservation band, change the blueprint to wheel and cockpit measurements, and point STUDIO_EMAIL to your booking inbox.
+- A custom randonneur maker: set HERO_HEADLINE to your long-distance speciality, replace the alpine photography with your own brevet routes, and adjust FRAMESET_BASE.
+- A frame painting and enamel atelier: lead with the Enamel Paint Atelier section, set the livery options to your house colours, and use the configurator as a paint deposit tool.
 
 ## FAQ
 
-### What does the interactive Rider Geometry Blueprint and Enamel Configurator actually change on the page?
-The Rider Geometry Blueprint and Enamel Configurator redraws a parametric SVG bicycle frame as you slide rider height from 160 to 196 cm, pick a discipline (All-Road Randonneur, Alpine Gravel or Ultralight Road), choose a tube set (Air-Hardened 853, Double-Butted Spirit or Stainless XCr) and a wet-enamel livery. It shows Stack, Reach, Head-Tube Angle, Fork Trail, frame weight and a build-slot estimate, saved in a Build Dossier Drawer via localStorage.
+### How do I change the brand name, workshop city and frameset price in the Bespoke Steel Bicycle Framebuilder template?
+The Bespoke Steel Bicycle Framebuilder template keeps its content in one content file keyed by section, so you set BRAND to your studio name, ATELIER_CITY to your workshop cities, FRAMESET_BASE to your starting frameset figure and STUDIO_EMAIL to your inquiry address. The prompt asks you to rewrite every headline, paragraph, label and image reference to match your values while keeping the layout, type and motion as described.
 
-### How do I change the brand name, workshop city and starting frameset price in this template?
-The Bespoke Steel Bicycle Framebuilder template keeps its copy in one content file, so you edit the BRAND, ATELIER_CITY, STUDIO_EMAIL, FRAMESET_BASE and HERO_HEADLINE variables there and every section follows. If your values differ from the defaults, rewrite the headlines, paragraphs, labels and image references to match, keeping the same length, tone and structure so the layout holds.
+### What does the interactive Rider Geometry Blueprint and Enamel Configurator actually do?
+The configurator lets a rider slide height from 160 to 196 cm, pick a discipline (All-Road Randonneur, Alpine Gravel or Ultralight Road), choose a tube set (Air-Hardened 853, Double-Butted Spirit or Stainless XCr) and select a wet-enamel livery. A parametric SVG bicycle frame blueprint redraws with the frame triangle proportions, paint colour, tire clearance, Stack, Reach, head-tube angle, fork trail and target frame weight, and the build deposit saves into a slide-over Build Dossier Drawer kept in localStorage.
 
-### Can I use this framebuilder template for a client's custom bike workshop?
-Commercial and client use of the Bespoke Steel Bicycle Framebuilder template needs Pro. The Pro tier shows the brief, stack and variables publicly and gives members the full prompt plus the source code of the demos, so you can rebrand it for a workshop and hand it over. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the Bespoke Steel Bicycle Framebuilder template for a client's bike workshop site?
+Commercial and client use of the Bespoke Steel Bicycle Framebuilder template needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, while Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the source code of the demos. If you are building a paid site for a framebuilder, take the Pro route.
 
-### Which AI coding agents built the live demos of this steel bicycle template?
-Four demos of the Bespoke Steel Bicycle Framebuilder template were built from the same published prompt by GLM-5.4 in ZCode, MiniMax M4 in MiniMax Code, Kimi K3.1 Pro in Kimi Code, and GPT-6.2 Sol in Codex. You can open each one on the page to compare how the geometry configurator and enamel atelier came out before choosing how to run the prompt yourself.
+### Which parts of the Bespoke Steel Bicycle Framebuilder should I edit first for a real framebuilder studio?
+Start with the hero: set BRAND, ATELIER_CITY and HERO_HEADLINE, then replace the six craft and alpine photographs with your own workshop, fillet macro, alignment jig and paint shots. Next rewrite the three commissioned builds and the four torch-to-enamel production stages in the content file, and adjust the discipline, tube set and livery options so the geometry blueprint matches the frames you actually braze.
 
-### How do I add my own workshop photos and fit studio details to this template?
-The Bespoke Steel Bicycle Framebuilder template references six generated photographs from its images folder, including the alpine hero, the enamel paint tubes and the fit atelier showroom. Replace those files with your own workshop, fillet and alignment jig shots, then update the Craft & Built Rigs Showcase captions and the Fit Studio Reservation band with your real appointment details and studio email.
+### Who is the Bespoke Steel Bicycle Framebuilder template designed for?
+The Bespoke Steel Bicycle Framebuilder template suits custom bicycle framebuilders, bespoke cycling workshops, artisanal sports-craft ateliers and hand-built industrial design houses. It is an editorial, minimal, luxury landing page and portfolio aimed at lead generation and showcasing work, with a Monocle-and-cycling-journal tone that pairs steel metallurgy, fit authority and alpine touring atmosphere for riders commissioning one frame at a time.
 
 ### How do I build a bespoke steel bicycle framebuilder with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-steel-bicycle-framebuilder, replace [BRAND], [ATELIER_CITY], [HERO_HEADLINE] and [FRAMESET_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-stee
 The Passo Ferro — Alpine Cycles case was built by MiniMax M4 in MiniMax Code; the Brazed & Pine — Steel Framebuilder case was built by GLM-5.4 in ZCode; the Brazed & Pine — Steel Framebuilder case was built by GPT-6.2 Sol in Codex; the Brazed & Pine — Steel Framebuilder case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Bespoke Steel Bicycle Framebuilder template use?
-Bespoke Steel Bicycle Framebuilder is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Bespoke Steel Bicycle Framebuilder is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Bespoke Steel Bicycle Framebuilder template free to use?
 Bespoke Steel Bicycle Framebuilder is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

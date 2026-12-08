@@ -59,27 +59,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A career coach: set [BRAND] to your practice name, [CANDIDATE] to a sample graduate, and rewrite the summary and skills for campus and early-career clients.
-- An independent designer: keep the forest-green drawing board, set [PROFESSION] to your discipline, and swap the experience entries for installations, fabrication skills and short contracts.
-- A student building a first resume: replace the sample roles with coursework and campus responsibilities, then hide sections you have not filled in yet.
-- A maker applying to studio work: use the Technical layout, move the Projects section ahead of Experience, and add a custom section for workshops you have led.
+- A career coach working with graduates: set CANDIDATE to the student, rewrite the summary around coursework and campus roles, and hide the Projects section until they have one.
+- An independent designer: keep PROFESSION as designer, set CAREER_FOCUS to fabrication and short contracts, and use the Technical layout for compact project entries.
+- A museum or gallery hiring adviser: set BRAND to your organization, swap the sample for a junior role, and export JSON so several candidates share one layout.
+- A student applying for a first internship: set CAREER_FOCUS to your field, move Education above Experience, and add a custom section for volunteer work.
 
 ## FAQ
 
-### How do I stop my resume from spilling onto a second page in the Resume Builder Web App?
-The Resume Builder Web App shows a page indicator that tells you when the visible content crosses a sheet boundary. Remove a bullet, hide an unfinished section through its section actions menu, or switch between the Classic, Sidebar and Technical layouts to change how tightly the material packs. The sheet updates as you type, so you can see the spill before you print.
+### How do I edit the sample resume in the Resume Builder Web App template?
+The Resume Builder Web App template opens on a filled sample for Mira Calder, an exhibit designer. Expand Experience in the left panel and change the role, organization, duration and bullets; the preview sheet updates as you type. Contact, Summary, Education, Skills and Projects work the same way, and Add section creates a custom titled section for anything the default set does not cover.
 
-### Can I save my resume and come back to it later in the Resume Builder Web App?
-Changes in the Resume Builder Web App save in the browser on the current device, shown by the status dot beside the wordmark. To carry the editable sections and layout settings to another session or device, open the File menu and choose Export JSON, then Import JSON when you return. The print action opens a clean copy of the selected paper layout for saving as a PDF.
+### What is the plain-text view in the Resume Builder Web App template for?
+The plain-text view in the Resume Builder Web App template lists every visible section in reading order before you print. It is a check for screen readers and for automated application systems that read a resume as a sequence of text. Hidden sections are left out of the plain-text view, the printed sheet and the JSON export, so what you read is what gets sent.
 
-### What do the Classic, Sidebar and Technical layouts change in the Resume Builder Web App?
-The three layouts in the Resume Builder Web App give the same material different priorities. Classic leaves a generous measure for a narrative application, Sidebar groups supporting details into a narrow column, and Technical packs short roles and projects close together. Each layout works on Letter or A4 paper, and you can move a project ahead of employment or add a custom section for a fellowship.
+### Can I change the paper size and layout of the resume before printing?
+The Resume Builder Web App template offers three layouts and two paper sizes. Classic leaves a generous measure for a narrative application, Sidebar groups supporting details into a narrow column, and Technical packs short roles and projects close together. Each layout works on Letter or A4 paper, and the page indicator tells you when content crosses a sheet boundary. The print action opens a clean copy of the selected layout for saving as a PDF.
 
-### How do I check the reading order of my resume before printing it in the Resume Builder Web App?
-The Resume Builder Web App includes a plain-text view that lists every visible section in sequence, so you can read the document the way a parser or a person scanning quickly would. Hidden sections are omitted from that view and from every document output. Review the plain-text order, then use Print / PDF to open a clean copy of the selected paper layout.
+### Where is my resume saved when I use the Resume Builder Web App template?
+Changes in the Resume Builder Web App template save in the browser on the current device, which the header reports as saved on this device. To carry the work to another session, use Export JSON from the File menu; that copy preserves the editable sections and layout settings, and Import JSON restores them. The template has no backend and no account, so nothing is stored on a server.
 
-### Is the Resume Builder Web App template free to use for my own job search?
-The Resume Builder Web App is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build your own resume workspace from it. Commercial and client use, such as a career coach running it for paying clients, needs Pro, which also includes the source code of the demos.
+### Is the Resume Builder Web App template free, and can a career coach use it with students?
+The Resume Builder Web App template is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. A career coach charging for resume help, or anyone using it for clients, needs Pro. The template suits job seekers, students and advisers: replace the sample with a recent graduate's coursework and campus responsibilities, then print or export the result.
 
 ### How do I build a resume builder web app with AI?
 Copy the prompt from this page or run npx vibefather add resume-builder-web-app, replace [BRAND], [CANDIDATE], [PROFESSION] and [CAREER_FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

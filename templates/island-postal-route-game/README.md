@@ -2,7 +2,7 @@
 
 > Walk a tiny autumn island, earn three elemental stamps, and open the hilltop temple gate.
 
-<a href="https://vibefather.ai/templates/island-postal-route-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/island-postal-route-game/d8a66cd7-bdcf-44ca-954a-24656d4f99fb/webp.419f1d5670.webp" width="100%" alt="Island Postal Route Game — Low-Poly 3D Island Exploration Game built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
+<a href="https://vibefather.ai/templates/island-postal-route-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/island-postal-route-game/f9899063-8b5c-446d-954a-3dec119d91d8/webp.a5ccd3f04a.webp" width="100%" alt="Island Postal Route Game — Low-Poly 3D Island Exploration Game built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/island-postal-route-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -22,7 +22,7 @@ This template suits indie hackers, developers, and designers who need an adaptab
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + TypeScript 5 + Vanilla CSS + three + lucide |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
+| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/island-postal-route-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -30,10 +30,17 @@ This template suits indie hackers, developers, and designers who need an adaptab
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/island-postal-route-game?case=f9899063-8b5c-446d-954a-3dec119d91d8&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/island-postal-route-game/f9899063-8b5c-446d-954a-3dec119d91d8/shot_desktop.537d3c0897.webp" width="100%" alt="Island Postal Route Game — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/island-postal-route-game?case=f9899063-8b5c-446d-954a-3dec119d91d8&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/island-postal-route-game?case=d8a66cd7-bdcf-44ca-954a-24656d4f99fb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/island-postal-route-game/d8a66cd7-bdcf-44ca-954a-24656d4f99fb/shot_desktop.34f4346fc3.webp" width="100%" alt="Island Postal Route Game — Amberwick Autumn Route, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Amberwick Autumn Route</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/island-postal-route-game?case=d8a66cd7-bdcf-44ca-954a-24656d4f99fb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/island-postal-route-game?case=ee41c2ad-638c-422a-af30-e2f1f2c46001&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/island-postal-route-game/ee41c2ad-638c-422a-af30-e2f1f2c46001/shot_desktop.5df97bb1c3.webp" width="100%" alt="Island Postal Route Game — Mossbell Evergreen Route, built by DeepSeek V4.1 Flash in DeepSeek Harness"></a><br>
 <b>Mossbell Evergreen Route</b><br>
@@ -62,33 +69,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A local tourism board: set ISLAND_NAME and SETTING to a real-feeling coastal or forested destination, and rewrite shrine names as landmarks visitors can tick off a route.
-- A children's book launch: set BRAND to the book's postal service, make the courier's stamps match chapters, and rewrite the field-journal copy in the author's voice.
-- A museum family trail: set AUDIENCE to visiting families, rename the three shrines after gallery stops, and use the completion panel to point at the physical exhibition.
-- A studio portfolio piece: set BRAND to your own name, keep the autumn island, and swap the quest log copy to describe the exploration and rendering work you want to show.
+- A nature centre or park trust: set BRAND and ISLAND_NAME to your reserve, rewrite the shrine names as trail landmarks and use the quest log as a visitor trail checklist.
+- A children's book or classroom project: point AUDIENCE at young readers, soften the instructions in the content file and give each stamp a short story line in the journal.
+- A studio portfolio piece: keep the route logic, set SETTING to your own landscape theme and replace the post house copy with a short introduction to your work.
+- A seasonal event page: rename the shrines after event stops, adjust the sign text for opening hours and keep the completion panel as the final thank-you screen.
 
 ## FAQ
 
-### How do I change the island name, postal brand and setting in the Island Postal Route Game?
-The Island Postal Route Game template exposes five variables: BRAND, ISLAND_NAME, SETTING, AUDIENCE and TAGLINE. Set BRAND to your postal service name, ISLAND_NAME to your island, and SETTING to the season and landscape theme. The prompt keeps shrine names, sign text, objectives and instructions in one content file, so you rewrite those alongside the variables rather than editing the game logic.
+### How do I change the island name, postal brand and setting in the Island Postal Route Game template?
+The Island Postal Route Game template keeps its branding in one content file: set BRAND to your postal service name, ISLAND_NAME to your island, SETTING to the landscape theme, AUDIENCE to who plays it and TAGLINE to the line shown under the game name. All shrine names, sign text, objectives, instructions and button labels sit in the same file, so you can rewrite the copy without touching the game logic.
 
-### Can I turn the Island Postal Route Game into a game for my own brand or client?
-Yes, with a Pro licence. The Island Postal Route Game template is a Pro template, so commercial and client work is covered, and Pro members get the full prompt plus the demo source code. Set BRAND to the client's postal service, ISLAND_NAME to their island, and rewrite the field-journal copy, shrine names and sign text to match their tone while keeping the three-stamp route intact.
+### Can I use the Island Postal Route Game template for a client project or a commercial game?
+Yes, with Pro. The Island Postal Route Game template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and source code of the demos comes with Pro, which covers commercial and client use. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### What are the three stamps and how does the temple gate open in the Island Postal Route Game?
-The Island Postal Route Game asks the courier to find wind, river and mountain shrines in any order. Each shrine grants one stamp, and the quest log records it as collected. After the third stamp, the timber temple gate on the hilltop opens, the courier crosses the threshold, and a completion panel offers replay and reset. There are no timers, combat or fail states.
+### What do players actually do in the Island Postal Route Game?
+Players walk an original low-poly courier from a small post house along branching island paths and discover wind, river and mountain shrines in any order. Each shrine adds a stamp to a persistent quest log, and the third stamp opens a hilltop timber temple gate. There is no combat, health bar, countdown or fail state, and collected stamps are saved locally on the device.
 
-### Does the Island Postal Route Game save progress if a player reloads the page?
-The Island Postal Route Game saves collected shrine IDs, completion status and the sound preference locally on the player's device. On reload, collected stamps and an opened gate are restored, but the courier returns to the post house rather than a saved position, because the prompt treats a stored position as unsafe. The storage key is derived from BRAND and ISLAND_NAME.
+### How does the Island Postal Route Game handle keyboard and touch controls?
+Keyboard players move with WASD or arrow keys and use a contextual interaction key for shrines and the gate. Touch players get an analog joystick plus a separate stamp button, and both input methods work at the same time. The game also includes pause, restart and help states, forgiving collision recovery, adaptive quality and reduced-motion behavior, so first-time 3D players can find their way without timers.
 
-### How do keyboard and touch controls work in the Island Postal Route Game?
-Keyboard players in the Island Postal Route Game walk with WASD or the arrow keys and use a contextual interaction key for shrines and the gate. Touch players get an analog joystick for movement and a separate stamp button, and both input methods work at the same time. The prompt also specifies forgiving collisions, signposts and a selected objective to help first-time 3D players find their way.
+### Does the Island Postal Route Game need downloaded models, textures or audio files?
+No. The Island Postal Route Game builds its faceted terrain, copper foliage, winding stream, timber bridge, path signs and hilltop gate from Three.js geometry, and its sound is synthesized in the browser. Fonts, icons, scripts and generated visuals are bundled locally with no remote assets or external APIs, and the build produces static files that can be hosted anywhere.
 
 ### How do I build an island postal route game with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add island-postal-route-game, replace [BRAND], [ISLAND_NAME], [SETTING] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Island Postal Route Game demo?
-The Amberwick Autumn Route case was built by Kimi K3.1 Pro in Kimi Code; the Mossbell Evergreen Route case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Amberwick Autumn Route case was built by Kimi K3.1 Pro in Kimi Code; the Mossbell Evergreen Route case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Island Postal Route Game template use?
 Island Postal Route Game is a single-page site built with Three.js, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

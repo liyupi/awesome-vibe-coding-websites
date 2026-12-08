@@ -11,7 +11,7 @@ A serene contemporary architectural design gallery flagship showcasing limited-e
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Portfolio](../../types/portfolio.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A sculptural lighting studio: set [BRAND] to your studio, replace the six catalogue objects with your own luminaires and link the inquiry form to your studio inbox.
-- A contemporary furniture atelier: keep the catalogue filters but swap Lighting and Ceramic Vessels for seating and tables, and rewrite the curatorial essay as a materials note.
-- An architectural interior curator: use [GALLERY_CITY] for your project cities, change [EXHIBITION_TITLE] to a current installation, and repoint the private viewing modal to your booking process.
-- A ceramic vessel artist: reduce the catalogue to vessel editions, set [DIRECTOR_EMAIL] to your studio address, and adjust the dimmer presets to show glaze under daylight and candlelight.
+- A sculptural lighting studio: set BRAND to your studio, swap the 6 catalogue objects for your own editions, and align the dimmer presets with your lamp colour temperatures.
+- A contemporary furniture atelier: keep the Bronze Furniture category, replace the lighting works with your tables and seating, and rewrite the exhibition essay around your current collection.
+- An independent ceramicist: use the Ceramic Vessels filter as the main catalogue, set GALLERY_CITY to your studio location, and point DIRECTOR_EMAIL at your own sales address.
+- An architectural interior curator: keep the museum-lit hero photography, set EXHIBITION_TITLE to your current project show, and use the Private Viewing Appointment modal for client visits.
 
 ## FAQ
 
-### How do I add a wine club signup to a winery website built with AI?
-The Collectible Lighting Gallery template does not include a wine club signup, but its Private Inquiry form in the Provenance & Private Acquisition drawer saves entries to localStorage. To build a winery site, start from the template's gallery structure, rename the drawer form to a wine club signup, and point the fields at mailing list details. Keep the content in the single content file so the form labels swap cleanly.
+### What is the Daylight-to-Dusk Ambient Illumination dimmer and how does it work?
+The Collectible Lighting Gallery template includes a signature dimmer that moves the exhibition room from 5600K Gallery Daylight down to 2400K Candlelit Twilight. You can slide the colour temperature or tap the Daylight, Golden Hour and Evening presets, and the room backdrop, architectural lighting vignette and luminaire warmth change together in real time. It is built to show how alabaster and bronze read under different light.
 
-### What does the Daylight-to-Dusk Ambient Illumination dimmer actually change on the page?
-The Daylight-to-Dusk Ambient Illumination dimmer in the Collectible Lighting Gallery template slides color temperature from 5600K Gallery Daylight down to 2400K Candlelit Twilight. As you drag or tap the Daylight, Golden Hour and Evening presets, the exhibition room backdrop, architectural lighting vignette and luminaire warmth shift in real time. It is a visual demonstration of how alabaster and bronze read under different light, not a functional light control.
+### How does the Object Catalogue and Private Acquisition drawer work for buyers?
+The Collectible Lighting Gallery template lists 6 numbered works in a filterable catalogue, sorted by Category (Lighting, Bronze Furniture, Ceramic Vessels) and Status (Available or Private Collection). Clicking an object opens a slide-over drawer with edition number, dimensions, material origin and a Private Inquiry form that saves to the browser's localStorage, so enquiries persist without a backend.
 
-### Can I use the Collectible Lighting Gallery template for a client's gallery website?
-The Collectible Lighting Gallery template is a Pro template. Commercial and client use requires Pro, and Pro also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. For a client gallery or studio site, Pro is the correct route.
+### Can I use this gallery template for a client's lighting studio or design gallery?
+Commercial and client work with the Collectible Lighting Gallery template requires a Pro membership, which also gives you the full prompt and the source code of the demos. The prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The brief, stack and variables are visible publicly, so you can judge the fit before subscribing.
 
-### How do I change the gallery name, city and exhibition title in this template?
-The Collectible Lighting Gallery template exposes five variables: BRAND, GALLERY_CITY, HERO_HEADLINE, DIRECTOR_EMAIL and EXHIBITION_TITLE. Set BRAND to your gallery name, GALLERY_CITY to your locations, EXHIBITION_TITLE to the current show, and DIRECTOR_EMAIL to the acquisitions inbox. The copy is written for the defaults, so rewrite every headline, paragraph and label to match your values in the same tone and length.
+### What should I change first after generating the Collectible Lighting Gallery site?
+Start with the variables in the content file: set BRAND to your gallery name, GALLERY_CITY to your locations, EXHIBITION_TITLE to the current show, HERO_HEADLINE to your curatorial line and DIRECTOR_EMAIL to your acquisitions address. Then replace the 6 works, their dimensions, editions and provenance, and rewrite the exhibition essay and viewing appointment slots to match your programme.
 
-### How does the filterable Object Catalogue work for limited-edition works?
-The Object Catalogue in the Collectible Lighting Gallery template lists six numbered collectible works and filters them by Category (Lighting, Bronze Furniture, Ceramic Vessels) and Status (Available, Private Collection). Clicking an object opens a slide-over Provenance & Private Acquisition drawer with edition number, dimensions, material origin and a Private Inquiry form. All six works, their dimensions, editions and provenance live in the content file for easy swapping.
+### How do I host the finished gallery site and keep the inquiry form working?
+The Collectible Lighting Gallery template builds to static files in dist/ with no backend or external APIs, so you can host it on any static host. The Private Inquiry form saves to localStorage in the visitor's browser, which keeps the demo self-contained. For real acquisition enquiries, connect the form to your own email or form service after generating the site.
 
 ### How do I build a collectible lighting gallery with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add collectible-lighting-gallery, replace [BRAND], [EXHIBITION_TITLE], [HERO_HEADLINE] and [GALLERY_CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add collectible-
 The Atelier Nord — Monolithic Stone & Bronze Salon case was built by MiniMax M4 in MiniMax Code; the Galerie Solaire — Collectible Lighting Gallery case was built by GLM-5.4 in ZCode; the Galerie Solaire — Collectible Lighting Gallery case was built by GPT-6.2 Sol in Codex; the Atelier Nord — Monolithic Stone & Bronze Salon case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Collectible Lighting Gallery template use?
-Collectible Lighting Gallery is a single-page site built with React, Tailwind CSS and Vite, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Collectible Lighting Gallery is a single-page site built with Tailwind CSS, React and Vite, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Collectible Lighting Gallery template free to use?
 Collectible Lighting Gallery is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -11,7 +11,7 @@ A portfolio for an illustrator whose work has to be seen rather than described. 
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Portfolio](../../types/portfolio.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md), [Hand-drawn](../../styles/hand-drawn.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A children's book illustrator: set BRAND and CITY to your studio, make HERO_TITLE your latest spread and filter the gallery by Books so editors land on picture-book work first.
-- A packaging and surface designer: keep the Packaging filter, rewrite the project briefs around label and pattern work, and swap the rate guide for packaging usage terms.
-- A muralist with a print sideline: lead with the Murals filter, change the hero caption to a public commission, and price the three print sizes for large-format reproductions.
-- A illustrator opening commissions: rewrite the form options for editorial, book and brand work, and set the budget bands and usage-rights choices to match how you quote.
+- A children's book illustrator: set BRAND and CITY to your studio, make HERO_TITLE your latest book cover, and keep the Books filter as the first gallery view editors see.
+- A surface and packaging designer: set SPECIALTY to packaging and murals, swap the editorial pieces for label work, and adjust the print prices for larger runs.
+- A freelance editorial illustrator: rewrite the commission form options around magazine budgets and deadlines, and use the process lightbox to show art directors your roughs.
+- An illustrator opening a print shop: keep the gallery small, expand the prints page with your signed editions, and set the free-shipping meter to your own threshold.
 
 ## FAQ
 
-### How does the gallery show a client the process behind an illustration?
-The Illustrator Portfolio Website template opens each finished piece in a lightbox with a Process panel beside it. Four tabs walk through Thumbnail, Pencil, Colour rough and Final, and the pencil stage is drawn from the finished artwork in code rather than stored as a separate file. An art director sees the thinking without reading a long case study, and each project page repeats the four stages with the brief, medium, size and client.
+### What is an illustration based portfolio website template and what does it include?
+The Illustrator Portfolio Website template on VibeFather is a five-page portfolio built for an illustrator whose work needs to be seen. It includes a home page with one large gouache painting, a filterable gallery by client type, project pages showing brief, sketches, colour roughs and final, a signed print shop with a cart drawer, a commission form and an about page with a studio photograph.
+
+### How do I add a commission enquiry form with budget and deadline fields to an illustrator portfolio?
+The Illustrator Portfolio Website template already ships a commission form that collects project type, budget, deadline and usage rights, the details an illustrator needs before quoting. Open the content file and edit the commission rates and form options there, then point the Commission buttons and the header pill to that page. Components read from the content file, so labels and choices change without touching layout.
 
 ### Can I sell signed prints from an illustrator portfolio built with AI?
-Yes. The Illustrator Portfolio Website template includes a print shop with three sizes, a cart drawer that remembers itself between visits and a free-shipping meter. Prices live in the content file, so you set them yourself. Because the site is static and runs in the browser, checkout is not built in; the cart collects the order and you take payment and shipping through whatever service you already use.
+Yes. The Illustrator Portfolio Website template includes a prints shop with three sizes, a cart drawer that remembers itself between visits and a free-shipping meter. Set your print prices in the content file and swap the artwork files under the same names. The site is static and runs in the browser, so the cart stores itself locally rather than through a server.
 
-### What should I change first to make this illustrator portfolio my own?
-Start with the four variables: set BRAND to your name, CITY to your studio city, HERO_TITLE to your lead artwork and SPECIALTY to your one-line focus. Then replace the five images under the same file names with your own gouache-and-ink pieces, and adjust the print prices and rate guide in the content file. Layout, colors and motion stay as described.
+### What are some illustrator portfolio website examples I can build with an AI coding agent?
+Two live demos of the Illustrator Portfolio Website template are published on VibeFather: a picture-book illustrator built with GLM-5.4 in ZCode, and a packaging and mural illustrator built with Kimi K3.1 Pro in Kimi Code. Both follow the same brief, palette and sections, so you can see how the gallery, process lightbox and print shop look before you start your own version.
 
-### What does the commission form ask an illustrator's client?
-The commission form on the Illustrator Portfolio Website template collects project type, budget, deadline and usage rights, which is what an illustrator needs before quoting. The options and the rate guide sit in the content file, so you can rewrite them for how you actually work. The form is a static page, so you connect its submit action to your own email or form service.
-
-### Is there a free illustrator portfolio template I can build with AI?
-The Illustrator Portfolio Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also covers the source code of the demos. You can add it with the VibeFather command and hand the published prompt to an AI coding agent such as Claude Code, Codex or Cursor.
+### How do I make the gallery and process lightbox show my own artwork instead of the sample pieces?
+Replace the five sample images in the Illustrator Portfolio Website template with your own files under the same names, then edit the titles, client types and alt text in the content file. Thumbnails, pencil lines and colour roughs are derived from the finished artwork in code through an SVG filter, so each new piece produces its own process stages without extra files.
 
 ### How do I build an illustrator portfolio website with AI?
 Copy the prompt from this page or run npx vibefather add illustrator-portfolio-website, replace [BRAND], [CITY], [HERO_TITLE] and [SPECIALTY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add illustrator-portfolio-w
 The Picture-book illustrator case was built by GLM-5.4 in ZCode; the Packaging and mural illustrator case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Illustrator Portfolio Website template use?
-Illustrator Portfolio Website is a 5-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Illustrator Portfolio Website is a 5-page site built with Tailwind CSS, React and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Illustrator Portfolio Website template for a client or a business?
 The Illustrator Portfolio Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

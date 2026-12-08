@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A traditional clinker boatbuilder: set BRAND to your yard and SKIFF_BASE to your entry hull, then swap the three fleet plates for your own launched skiffs.
-- A coastal rowing club: keep the studio but rewrite the skiff classes around your training shells and point BOATYARD_EMAIL at your membership secretary.
-- A Nordic maritime design studio: replace the riveting protocol copy with your own material notes and use the fleet gallery to show concept hulls and oar studies.
-- A wooden-oar and fittings maker: retitle the gallery plates around spoked oars, thwarts and bronze oarlocks, and set HERO_HEADLINE to your craft rather than hulls.
+- A coastal rowing club: set BRAND and BOATYARD_FJORD to your club and harbour, and rewrite the three fleet plates as member boats and oar racks.
+- A wooden kayak workshop: replace the three skiff classes in the Hull Lines Studio with your hull lengths and swap the planking timbers for your own species.
+- A maritime design studio: keep the naval architecture studio and rebuild the protocol section around your own construction drawings and lofting process.
+- A sailing school or sea-trial operator: point BOATYARD_EMAIL at your booking inbox and turn the inquiry band copy toward trial days and lesson slots.
 
 ## FAQ
 
-### What does the Hull Lines and Hydrodynamic Drag Studio actually do?
-The Hull Lines and Hydrodynamic Drag Studio is the template's signature interactive section. A visitor picks a skiff class (4.8m Solo Fjord Wherry, 5.4m Coastal Touring Skiff or 6.1m Tandem Expedition Shell), a planking timber and a joinery method, and the page draws a live SVG sheerline and midship section plus a hydrodynamic resistance curve across 3–6 knots. Dry hull weight and wetted surface update with the choices, and the configuration is saved into a Build Slot Dossier.
+### What is the Hull Lines and Hydrodynamic Drag Studio on the Hand-Built Wooden Skiff Atelier template?
+The Hull Lines and Hydrodynamic Drag Studio is an interactive configurator on the Hand-Built Wooden Skiff Atelier template where visitors pick a skiff class (4.8m Solo Fjord Wherry, 5.4m Coastal Touring Skiff or 6.1m Tandem Expedition Shell), a planking timber and a joinery method. It plots a live SVG sheerline profile and midship section plus a hydrodynamic resistance curve across 3 to 6 knots, and shows dry hull weight and wetted surface area. Each configuration saves into a Build Slot Dossier stored in the browser.
 
-### How do I turn the boatyard demo into my own workshop site?
-Set the five variables in the content file first: BRAND to your boatyard name, BOATYARD_FJORD to your coast or town, HERO_HEADLINE to your own line about the hulls you build, SKIFF_BASE to your starting price and BOATYARD_EMAIL to your build-slot desk address. Then replace the three fleet plates, the riveting and steam-bending photographs and the copy in each section with your own builds, timbers and fastening methods.
+### Can I use the Hand-Built Wooden Skiff Atelier template for a real boatyard or client project?
+The Hand-Built Wooden Skiff Atelier template is a Pro template, so commercial and client use requires Pro membership. Pro gives you the full prompt, the stack and variables, and the source code of the demos. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only. A boatyard using it for its own commissions or a designer building it for a client both fall under Pro.
 
-### How do I save a hull configuration as a build inquiry?
-The Hand-Built Wooden Skiff Atelier template saves every studio configuration into a Build Slot Dossier persisted in the browser's localStorage and shown in a slide-over drawer. From that drawer a rower can send the bespoke commission quote to your BOATYARD_EMAIL, so the inquiry arrives with the skiff class, timber, joinery, hull weight and wetted surface already recorded.
+### Which parts of the Hand-Built Wooden Skiff Atelier template should I change first for my own boatyard?
+Start with the five variables: BRAND for your boatyard name, BOATYARD_FJORD for your coastal location, HERO_HEADLINE for your own line about the hulls you build, SKIFF_BASE for your starting solo skiff price and BOATYARD_EMAIL for the build slot desk inbox. Then rewrite the three fleet plates, the steam-bending and copper riveting protocol text, and the skiff classes and timbers in the studio so they match the hulls you actually build.
 
-### Can I use the Hand-Built Wooden Skiff Atelier for a client's boatyard?
-Commercial and client work needs a Pro membership. The Hand-Built Wooden Skiff Atelier is a Pro template: its brief, stack and variables are public and the full prompt plus the demo source code come with Pro. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only.
+### How do I turn the Hand-Built Wooden Skiff Atelier template into a site for a wooden kayak or canoe workshop?
+The Hand-Built Wooden Skiff Atelier template is built around rowing skiffs, so a kayak or canoe workshop would rewrite the three skiff classes in the Hull Lines Studio with its own hull lengths and beam figures, swap the planking timbers for the species it uses, and replace the three fleet plates with its own builds. The hero image, the copper riveting protocol and the Build Slot Dossier inquiry band carry over if your construction method is clinker or lapstrake.
 
-### Which AI coding agents built the wooden skiff demos?
-Three live demos of the Hand-Built Wooden Skiff Atelier were built from the same published prompt: two titled Strake & Rove — Wooden Skiffs, one made with GLM-5.4 in ZCode and one with Kimi K3.1 Pro in Kimi Code, and Fjord & Clinker — Nordic Boatyard made with GPT-6.2 Sol in Codex. The page links each demo so you can open them and compare the results before you start.
+### Does the Hand-Built Wooden Skiff Atelier template include a way for visitors to request a build slot?
+The Hand-Built Wooden Skiff Atelier template ends with a Boatyard Build-Slot and Sea-Trial Inquiry Band that points visitors to the build slot desk email set in BOATYARD_EMAIL. The Hull Lines and Hydrodynamic Drag Studio also saves each configuration into a Build Slot Dossier in the browser, so a visitor can return to a chosen hull, timber and joinery combination before getting in touch. There is no backend, so inquiries arrive by email.
 
 ### How do I build a Hand-Built wooden skiff atelier with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hand-built-wooden-skiff-atelier, replace [BRAND], [BOATYARD_FJORD], [HERO_HEADLINE] and [SKIFF_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add hand-built-w
 The Strake & Rove — Wooden Skiffs case was built by GLM-5.4 in ZCode; the Fjord & Clinker — Nordic Boatyard case was built by GPT-6.2 Sol in Codex; the Strake & Rove — Wooden Skiffs case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hand-Built Wooden Skiff Atelier template use?
-Hand-Built Wooden Skiff Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hand-Built Wooden Skiff Atelier is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Hand-Built Wooden Skiff Atelier template free to use?
 Hand-Built Wooden Skiff Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

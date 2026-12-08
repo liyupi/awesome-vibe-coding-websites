@@ -2,7 +2,7 @@
 
 > Editorial early-stage VC flagship with portfolio directory, partner studio portraits, founder essays, and structured pitch intake.
 
-<a href="https://vibefather.ai/templates/venture-capital-angel-fund-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/venture-capital-angel-fund-website/98cffb0c-112c-4062-86fc-98944e4e76a6/webp.9daeec6186.webp" width="100%" alt="Venture Capital Angel Fund Website — Editorial Early-Stage Venture Capital Fund built by MiniMax M4 and Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/venture-capital-angel-fund-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/venture-capital-angel-fund-website/98cffb0c-112c-4062-86fc-98944e4e76a6/webp.9daeec6186.webp" width="100%" alt="Venture Capital Angel Fund Website — Editorial Early-Stage Venture Capital Fund built by MiniMax M4, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/venture-capital-angel-fund-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ A quiet, high-authority editorial website for an early-stage venture capital fun
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/venture-capital-angel-fund-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -28,6 +28,13 @@ A quiet, high-authority editorial website for an early-stage venture capital fun
 <b>Northstar Harbour Ventures — Deep-Tech Fund</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/venture-capital-angel-fund-website?case=98cffb0c-112c-4062-86fc-98944e4e76a6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/venture-capital-angel-fund-website?case=1b756f06-d8ff-49c8-afae-ad56ef971575&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/venture-capital-angel-fund-website/1b756f06-d8ff-49c8-afae-ad56ef971575/shot_desktop.464980c6ca.webp" width="100%" alt="Venture Capital Angel Fund Website — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/venture-capital-angel-fund-website?case=1b756f06-d8ff-49c8-afae-ad56ef971575&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/venture-capital-angel-fund-website?case=a320a9b4-1bcc-4245-b079-8beb2c9afbc7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/venture-capital-angel-fund-website/a320a9b4-1bcc-4245-b079-8beb2c9afbc7/shot_desktop.8cdce6332b.webp" width="100%" alt="Venture Capital Angel Fund Website — Alder &amp; Meridian — Early-Stage Seed Fund, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Alder &amp; Meridian — Early-Stage Seed Fund</b><br>
@@ -56,36 +63,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo GP raising a first fund: set BRAND and FUND_SIZE to your vehicle, cut the partner spread to one portrait, and keep the thesis ledger and pitch form.
-- An angel syndicate: replace the portfolio directory with your syndicate's deals, relabel stages to your check sizes, and point PITCH_EMAIL at the deal inbox.
-- A deep-tech seed fund: rewrite the three pillars for your sectors, swap the founder essays for technical memos, and keep the filterable directory and memo modals.
-- A family office venture arm: set CITIES to your offices, trim the open roles ticker, and use the structured pitch form as a calm intake for founder submissions.
+- A solo GP or angel syndicate: set BRAND to your name, FUND_SIZE to your vehicle, and replace the nine portfolio companies with your own checks and memo notes.
+- A deep-tech seed fund: rewrite the three thesis pillars for your sectors, keep the filterable directory and memo modals, and update PITCH_EMAIL to your intake inbox.
+- An institutional family office: change HERO_HEADLINE to your mandate, swap partner portraits for your investment committee, and keep the essay library for thought leadership.
+- A climate-focused fund: set the Industrial Climate pillar as your lead thesis, replace the portfolio entries with your companies, and link the roles ticker to your portfolio hiring page.
 
 ## FAQ
 
-### What sections are included in the Venture Capital Angel Fund Website template?
-The Venture Capital Angel Fund Website template is one page with an editorial hero, an investment manifesto, fund metrics, a three-pillar thesis ledger, a filterable portfolio directory with investment memo modals, a partner and team spread, a founder essay library, an open portfolio roles ticker and a structured pitch submission form. Portfolio companies can be filtered by sector, stage and status.
+### What sections come with the Venture Capital Angel Fund Website template?
+The Venture Capital Angel Fund Website template is a single-page editorial site with a full-bleed hero photograph of the firm's reading room, an investment manifesto with fund metrics, a three-pillar thesis ledger covering Developer Infrastructure, Industrial Climate and Bio-Computing, a filterable portfolio directory of nine fictional companies, partner profiles with studio portraits, a founder essay library with reading-time badges, an open portfolio roles ticker and a structured pitch submission form.
 
-### How do I turn the Venture Capital Angel Fund Website into my own fund's site?
-Set the five variables in the content file: BRAND for your fund name, FUND_SIZE for the fund vehicle summary, HERO_HEADLINE for the thesis line, CITIES for your office locations and PITCH_EMAIL for the pitch inbox. Then replace the three investment pillars, the nine portfolio companies with their memo details, the partner profiles, the founder essays and the open roles. Keep the layout and typography as described.
+### How does the portfolio directory and investment memo work on the Venture Capital Angel Fund Website?
+The Venture Capital Angel Fund Website template includes a filterable portfolio directory where visitors sort nine fictional companies by Sector, Stage (Pre-Seed, Seed or Series A) and Status (Active or Acquired). Clicking any company opens a slide-over Investment Memo modal showing the lead partner, the initial check thesis and milestones. All company entries and memo details live in the fund's content file, so you can replace them with your own portfolio without touching the layout.
 
-### Does the pitch submission form actually send decks to my inbox?
-No. The Venture Capital Angel Fund Website template has no backend, server code or external APIs. The structured pitch form asks for founder name, email, company, sector, target round, deck URL and a two-sentence insight, then saves the entry in the browser's localStorage and shows an instant confirmation receipt. To receive pitches by email, connect the form to your own form service or point founders to the PITCH_EMAIL address.
+### Can I use the Venture Capital Angel Fund Website template for a client fund or my own firm?
+The Venture Capital Angel Fund Website template is a Pro template. Its brief, stack and variables are public, and Pro members get the full prompt and the source code of the demos. Commercial and client use requires Pro, while free templates' prompts and every DESIGN.md are available for personal, non-commercial use. You can rebuild the site for a client fund once you have Pro access.
 
-### Can I use the Venture Capital Angel Fund Website template for a client fund?
-The Venture Capital Angel Fund Website template is a Pro template. Pro unlocks the full prompt, the brief, stack and variables, and the source code of the demos. Commercial and client work needs Pro; free templates on VibeFather are licensed for personal, non-commercial use only. Every DESIGN.md is free to read under CC BY-NC 4.0.
+### How do I set up the pitch submission form on the Venture Capital Angel Fund Website?
+The Venture Capital Angel Fund Website template includes a structured pitch-deck submission form that collects founder name, email, company, sector, target round, deck URL and a two-sentence insight. Submissions are persisted in localStorage with an instant confirmation receipt, so there is no backend to configure. Set PITCH_EMAIL to your fund's inbox in the content file, and the form's confirmation copy will match your brand.
 
-### How do I add more portfolio companies or change the filter options?
-The portfolio directory in the Venture Capital Angel Fund Website template is driven by a list of nine fictional companies, each with a sector, a stage, a status, a lead partner, an initial check thesis and milestones. Add entries to that list to grow the directory, and use the same sector, stage and status values so the filters keep working. Clicking a company opens its investment memo in a slide-over panel.
+### Which variables do I change first to make the Venture Capital Angel Fund Website my own?
+Start with the five variables in the Venture Capital Angel Fund Website template: BRAND for the fund name, FUND_SIZE for the vehicle summary, HERO_HEADLINE for the investment thesis headline, CITIES for office locations and PITCH_EMAIL for the founder pitch inbox. The default copy is written for Alder & Meridian, so rewrite every headline, paragraph and label to match your fund's tone and thesis while keeping the same length and structure.
 
 ### How do I build a venture capital angel fund website with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add venture-capital-angel-fund-website, replace [BRAND], [FUND_SIZE], [HERO_HEADLINE] and [CITIES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Venture Capital Angel Fund Website demo?
-The Northstar Harbour Ventures — Deep-Tech Fund case was built by MiniMax M4 in MiniMax Code; the Alder & Meridian — Early-Stage Seed Fund case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Northstar Harbour Ventures — Deep-Tech Fund case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Alder & Meridian — Early-Stage Seed Fund case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Venture Capital Angel Fund Website template use?
-Venture Capital Angel Fund Website is a single-page site built with React, Tailwind CSS and Vite, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Venture Capital Angel Fund Website is a single-page site built with Tailwind CSS, React and Vite, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Venture Capital Angel Fund Website template free to use?
 Venture Capital Angel Fund Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

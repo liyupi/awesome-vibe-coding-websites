@@ -2,7 +2,7 @@
 
 > Responsive visual discovery PWA with masonry photo feed, detail sheets, boards and local post composer.
 
-<a href="https://vibefather.ai/templates/visual-discovery-community-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/visual-discovery-community-mobile-app/27d478c9-909b-4bf8-b1cd-a5acda4fad3d/webp.b55626256b.webp" width="100%" alt="Visual Discovery Community Mobile App — Responsive Visual Community Mobile App built by MiniMax M4 and Kimi K3.1 Pro"></a>
+<a href="https://vibefather.ai/templates/visual-discovery-community-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/visual-discovery-community-mobile-app/27d478c9-909b-4bf8-b1cd-a5acda4fad3d/webp.b55626256b.webp" width="100%" alt="Visual Discovery Community Mobile App — Responsive Visual Community Mobile App built by MiniMax M4, Gemini 4 Neon and Kimi K3.1 Pro"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/visual-discovery-community-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ Visual Discovery Community Mobile App is a true three-breakpoint responsive PWA 
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/visual-discovery-community-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -28,6 +28,13 @@ Visual Discovery Community Mobile App is a true three-breakpoint responsive PWA 
 <b>Slow living &amp; home studio club</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/visual-discovery-community-mobile-app?case=27d478c9-909b-4bf8-b1cd-a5acda4fad3d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/visual-discovery-community-mobile-app?case=131791b4-223a-4b6a-a89f-840fb3061d27&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/visual-discovery-community-mobile-app/131791b4-223a-4b6a-a89f-840fb3061d27/shot_desktop.4168f8f264.webp" width="100%" alt="Visual Discovery Community Mobile App — Gemini 4 Neon, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Gemini 4 Neon</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/visual-discovery-community-mobile-app?case=131791b4-223a-4b6a-a89f-840fb3061d27&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/visual-discovery-community-mobile-app?case=cc068d07-3be6-4ad2-b12c-802882048cf9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/visual-discovery-community-mobile-app/cc068d07-3be6-4ad2-b12c-802882048cf9/shot_desktop.74095aea0b.webp" width="100%" alt="Visual Discovery Community Mobile App — Interior &amp; craft community, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Interior &amp; craft community</b><br>
@@ -55,36 +62,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An interior styling studio: set BRAND and COMMUNITY_TOPIC to your rooms and materials, then swap the six photos for project shots and name the Saved boards after client palettes.
-- A ceramics makers' collective: point CITY and MEMBER_COUNT at your guild, rewrite topic tabs for glazes and kiln notes, and replace the seeded notes with member work.
-- A travel curation community: change COMMUNITY_TOPIC to destinations, retitle the topic tabs by region, and rebuild the boards as trip wishlists and city guides.
-- An independent designer's portfolio feed: keep the masonry layout, drop the member count, and publish your own work as notes while boards hold saved references.
+- An interior design studio: set BRAND to your studio name, COMMUNITY_TOPIC to room reveals and material studies, and replace the six editorial photos with your own project shots.
+- A ceramics makers' collective: point CITY at your workshop towns, set MEMBER_COUNT to your maker count, and use the boards to group glaze tests and kiln results.
+- A travel moodboard creator: set COMMUNITY_TOPIC to city walks and cafe rituals, then swap the seeded notes for your own trip photography and creator handles.
+- A fashion curation community: set BRAND and CITY to your label, rewrite the topic tabs around seasonal looks, and link the create-post drawer to your mailing list.
 
 ## FAQ
 
-### How do I change the photos and notes in the Visual Discovery Community Mobile App feed?
-The Visual Discovery Community Mobile App keeps its seeded notes, creators, topic tags, comments and boards in one content module, so you replace the six editorial photographs in the public images folder and rewrite the note entries there. Every card, detail sheet gallery and board then shows your own material. Likes, bookmarks, follows, comments and new posts stay in localStorage, so clear it to reseed after edits.
+### What sections and features does the Visual Discovery Community Mobile App template include?
+The Visual Discovery Community Mobile App template is a single-page PWA with a masonry photo feed that opens on topic tabs and live search. Each card opens a note detail sheet with a multi-slide photo gallery, follow-creator toggle, board picker and threaded comments. Members like and bookmark notes with persisted local counts, organize saves into custom boards, and publish new notes through a create-post drawer. A bottom tab bar on phones and a left navigation rail on desktop hold the four primary tabs.
 
-### Can I use the Visual Discovery Community Mobile App for a fashion or travel community instead of interiors?
-Yes. The Visual Discovery Community Mobile App is built around four variables: BRAND for the app name, COMMUNITY_TOPIC for what members photograph and share, CITY for the featured hubs and MEMBER_COUNT for the community size label. Set those and rewrite the headings, topic tabs, note captions and board names for fashion, travel or craft, keeping the same length and tone.
+### How do I change the community name, topic, city and member count in this template?
+The Visual Discovery Community Mobile App template exposes four variables: BRAND, COMMUNITY_TOPIC, CITY and MEMBER_COUNT. Set BRAND to your community name, COMMUNITY_TOPIC to what members photograph and share, CITY to your featured hubs and MEMBER_COUNT to your size label. All seeded notes, creator handles, topic tags, default comments and boards live in one content module, so you swap the copy there and the feed, detail sheets and boards update together.
 
-### What does the note detail sheet include in the Visual Discovery Community Mobile App?
-Tapping any card in the Visual Discovery Community Mobile App opens a note sheet with a multi-slide photo gallery, a follow-creator toggle, a board picker for saving into collections and live threaded comments. Hearts and bookmarks update persisted local counts. The sheet slides up over the feed on phones and sits alongside the navigation rail on larger screens.
+### Can I use the Visual Discovery Community Mobile App template for a client project or a commercial community?
+Commercial and client use of the Visual Discovery Community Mobile App template needs Pro. Pro templates show the brief, stack and variables publicly, and the full prompt plus the demo source code come with Pro membership. The free prompt and every DESIGN.md are licensed for personal, non-commercial use only. If you are building a paid community app for a brand, check that your Pro access covers the project before you start.
 
-### How do the Explore, Following, Post and Saved tabs work in the Visual Discovery Community Mobile App?
-The Visual Discovery Community Mobile App uses a fixed bottom tab bar with four tabs on phones and a left navigation rail on tablets and desktops. Explore holds the masonry feed with topic tabs and live search, Following shows creators you followed, Saved holds your custom collection boards, and Post opens a create drawer that saves new visual notes to localStorage.
+### How do the saved boards and new posts persist without a backend?
+The Visual Discovery Community Mobile App template stores likes, bookmarks, follows, comments, custom collection boards and newly created posts in the browser's localStorage. There is no backend, server code or external API, so each visitor's saves and posts stay on their own device. For a real community where members see each other's posts, you would connect the content module to your own data source while keeping the same layout and interactions.
 
-### Do I need a backend or database to run the Visual Discovery Community Mobile App?
-No. The Visual Discovery Community Mobile App builds to static files with no server code and no external APIs. Seeded content lives in one module and everything a visitor does, from likes and bookmarks to follows, comments, boards and new posts, is stored in the browser's localStorage. That makes it easy to host anywhere static, but activity stays on each visitor's own device.
+### Which AI coding agents can build the Visual Discovery Community Mobile App template?
+The Visual Discovery Community Mobile App template ships as a published prompt you can hand to an AI coding agent such as Claude Code, Codex, Cursor, Windsurf, GitHub Copilot or Gemini CLI. The three live demos were built by Kimi K3.1 Pro in Kimi Code, MiniMax M4 in MiniMax Code and Gemini 4 Neon in Antigravity, each from the same brief. You can also add the template with the VibeFather CLI command and edit it from there.
 
 ### How do I build a visual discovery community mobile app with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add visual-discovery-community-mobile-app, replace [BRAND], [COMMUNITY_TOPIC], [CITY] and [MEMBER_COUNT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Visual Discovery Community Mobile App demo?
-The Slow living & home studio club case was built by MiniMax M4 in MiniMax Code; the Interior & craft community case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Slow living & home studio club case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Interior & craft community case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Visual Discovery Community Mobile App template use?
-Visual Discovery Community Mobile App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Visual Discovery Community Mobile App is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Visual Discovery Community Mobile App template free to use?
 Visual Discovery Community Mobile App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

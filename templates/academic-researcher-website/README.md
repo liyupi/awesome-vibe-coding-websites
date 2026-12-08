@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A postdoctoral researcher on the job market: set BRAND to your name, trim the lab sections, and lead with selected publications and a clean printable CV.
-- A teaching-focused lecturer: rewrite the hero statement around courses, expand each course page with a weekly syllabus, and keep talks as a short list.
-- A small research group: set LAB_NAME and UNIVERSITY, fill the people page with members and alumni, and list open studentships under positions.
-- A methods researcher: keep the projects section and its code-drawn figures, and replace the three projects with your software, datasets and toolkits.
+- A postdoctoral researcher on the job market: set BRAND to your name, trim the publications to your own, and keep the CV page as the link you send to search committees.
+- A teaching-focused lecturer: set FIELD to your subject, replace the three projects with course materials, and put the week-by-week syllabi on each course page.
+- A small research group with open roles: set LAB_NAME to the group, list the PhD and assistant positions on the People page, and point the hero's Open positions button there.
+- A conference speaker: keep the talks page and slide viewer, replace the invented talks with your own, and link each one to the slides you presented.
 
 ## FAQ
 
-### How do I add my own publications and make the copy-BibTeX button work for them?
-The Academic Researcher Website template keeps every publication in one content file, so you replace the invented entries with your own titles, authors, venues, years and topics. The copy-BibTeX button builds a citation from the same entry data, so once your details are in, the citation follows. Keep the topic, type and year values consistent with the filter pills so the publications page filters correctly.
+### How do I add my own publications and make the BibTeX copy button work?
+The Academic Researcher Website template keeps every publication as a typed object in one content file, with title, authors, venue, year, topic, type and abstract. Replace the twelve sample entries with your own and the filters, the author line and the copy-BibTeX button all read from that data. The BibTeX entry is built from the same fields, so a correct author list and venue are all it needs.
 
-### Can I print the CV page to PDF and send it to a hiring or promotion committee?
-Yes. The Academic Researcher Website template includes a CV page with a print stylesheet that hides the navigation and footer, sets black text on white and removes margins when you print from the browser. The Download CV button on the home page opens that page and triggers print. Replace the sample CV entries in the content file with your own degrees, appointments, grants and service before printing.
+### Is there an academic research group website template I can build with AI?
+Yes. The Academic Researcher Website template on VibeFather is a free academic research group template: a professor's homepage with selected publications, three projects with figures drawn in code, news, teaching with course pages, talks with a slide viewer, lab members and open positions, and a CV page that prints to PDF from the browser. It is seven pages, built with React, Tailwind CSS and Motion, and runs as static files with no backend.
 
-### How do I turn this into a homepage for my own lab with open positions?
-Set the BRAND, FIELD, LAB_NAME and UNIVERSITY variables to your own name, field, lab and institution, then rewrite the hero statement and research interest chips for your work. The people page holds members, alumni and open positions, so list your vacancies there and point the Open positions button at it. Swap the portraits and lab photograph under the same file names and the layout stays as built.
+### What should I change first to turn this into my own professor homepage?
+Set the four variables first: BRAND to your name and title, FIELD to your field in lower case, UNIVERSITY to your institution and LAB_NAME to your lab. Then replace the content file with your publications, courses, talks, members and news, and swap the portrait and lab photographs under the same file names. The layout, navy and burgundy palette and motion stay as they are.
 
-### Are the papers, courses and people in the demo real?
-No. Every publication, course, talk and person in the Academic Researcher Website template is invented, and the portraits are generated fictional people. The PDF button opens an abstract panel that says the paper is a sample and no PDF file exists. Replace the content file with your real publications, courses and people, and swap the photographs under the same file names before publishing.
+### Can students find a supervisor or an open position through this site?
+The Academic Researcher Website template is organised for exactly that: the home page states what the lab works on and lists research interests as chips, the People page shows members, alumni and open positions, and the hero has an Open positions button that goes straight there. A prospective student can reach a paper, a course or a position in two clicks, as the brief intends.
 
-### How do the publication filters and the abstract panel behave when someone clicks a paper?
-The publications page on the Academic Researcher Website template filters by topic, type and year using pills, with a live count of results and rows that fade as they enter and leave. Each row has a BibTeX button that copies the entry and shows a Copied label for two seconds, and a PDF button that slides down an abstract panel under the row. The sample papers have no PDF file, so the panel shows the abstract and a note instead.
+### How does the printable CV work and can I edit the entries?
+The CV page in the Academic Researcher Website template has a print stylesheet that hides the navigation and footer, sets black text on white and removes margins, so the browser's print dialog saves a clean PDF. Every CV entry lives in the content file with the rest of the copy, so you edit education, positions, grants and teaching there rather than on the page itself.
 
 ### How do I build an academic researcher website with AI?
 Copy the prompt from this page or run npx vibefather add academic-researcher-website, replace [BRAND], [FIELD], [UNIVERSITY] and [LAB_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add academic-researcher-web
 The Computational ecology professor case was built by GLM-5.4 in ZCode; the Urban ecology professor case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Academic Researcher Website template use?
-Academic Researcher Website is a 7-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Academic Researcher Website is a 7-page site built with Tailwind CSS, React and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Academic Researcher Website template for a client or a business?
 The Academic Researcher Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

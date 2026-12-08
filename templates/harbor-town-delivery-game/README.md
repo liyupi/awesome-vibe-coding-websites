@@ -67,27 +67,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A local courier brand: set BRAND to your company, TOWN_NAME to your city, and DELIVERY_ITEM to your cargo, then point the depot and doorways at real neighborhoods.
-- A bakery delivery route: use the Fernfall Bakery Route direction, set DELIVERY_ITEM to pastries and rewrite the six destinations as cafes and homes.
-- A tourism game for a coastal town: set SETTING and TOWN_NAME to your resort, rename destinations after landmarks, and shorten ROUND_SECONDS for quick sessions.
-- A classroom coding example: keep the harbor town, set BRAND to your course name, and use ROUND_SECONDS to give students a short, repeatable round.
+- An indie game studio: set BRAND to your studio name, TOWN_NAME to a fictional world, and DELIVERY_ITEM to relics for a playable teaser on your site.
+- A bakery or coffee roaster: use the alpine bakery direction, set DELIVERY_ITEM to pastries, and name six real neighborhood stops as the doorways.
+- A tourism board: set SETTING to your coastal region, rename the town, and use the six deliveries to point players at landmarks instead of addresses.
+- A coding workshop: keep the default town, shorten ROUND_SECONDS for a quick demo, and hand learners the content file to swap the setting themselves.
 
 ## FAQ
 
-### What do I actually change to turn this into my own delivery game?
-The Harbor Town Delivery Game template keeps every name and mission string in one content file. Set BRAND to your delivery company, TOWN_NAME and SETTING to your world, DELIVERY_ITEM to your cargo noun, and ROUND_SECONDS to the shift length, which is clamped between 60 and 600 seconds. The builder then rewrites place names, signs, objectives and scene dressing to match, while the road graph, six-job structure, collision sizes and interface layout stay as designed.
+### What do you actually do in the Harbor Town Delivery Game?
+In the Harbor Town Delivery Game you drive a small van through a low-poly coastal town, pick up parcels at the depot, and reach six glowing doorways before the shift timer runs out. Tram rails, street signs, a route line and a live minimap guide you, while score, pause, restart and results screens give the round a clear finish.
 
-### Can I reskin the harbor town as an alpine bakery or another setting?
-Yes. The Harbor Town Delivery Game template ships with an alpine bakery route as a second content direction, shown in the Fernfall Bakery Route demos. Changing SETTING swaps maritime props and destination names for the new theme without touching the road system or mission logic. You rewrite the proper nouns, signs and objectives to suit the setting, and the six deliveries, scoring and countdown behave the same way in the new world.
+### How do I change the town name, delivery item or round length in the Harbor Town Delivery Game?
+The Harbor Town Delivery Game keeps its content in one file, so you edit BRAND, TOWN_NAME, SETTING, DELIVERY_ITEM and ROUND_SECONDS there and the builder rewrites place names, objectives, signs and scene dressing to match. ROUND_SECONDS is read as an integer and clamped between 60 and 600, so a short demo round or a longer shift both work.
 
-### How does the game control with keyboard and on a phone?
-The Harbor Town Delivery Game template uses keyboard controls on desktop and simultaneous multi-touch buttons on portrait mobile, so you can steer and accelerate at the same time on a phone. Clear action prompts tell the player when to pick up or drop off, and the camera follows the van softly. A reduced-motion setting is included, and the layout is built for both desktop and portrait phone play.
+### Can I use the Harbor Town Delivery Game commercially or for a client project?
+The Harbor Town Delivery Game is a Pro template. Pro members see the full prompt, the public brief, stack and variables, and get the source code of the demos, which covers commercial and client use. Free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only.
 
-### Does the game need a server, accounts or downloaded 3D models?
-No. The Harbor Town Delivery Game template runs entirely in the browser with Three.js and TypeScript and builds to static files, so it needs no backend, accounts, tracking or external APIs. There are no downloaded models or image assets: the low-poly town, van, water and signs are generated in code, and sound is synthesized. Street signs are drawn as canvas textures after fonts load.
+### Does the Harbor Town Delivery Game need a backend, accounts or external assets?
+No. The Harbor Town Delivery Game runs entirely in the browser with Three.js and TypeScript, builds to static files, and needs no backend, accounts, tracking or external APIs. Buildings, water, the van and the interface are drawn in code with no downloaded models or image assets, so you can host the build on any static host.
 
-### What does a finished round of the delivery game include?
-A round of the Harbor Town Delivery Game template starts at the depot, where the player collects cargo, then follows tram rails, street signs, a route line and a live minimap to six glowing doorways before the timer runs out. Score, timer, pause, restart and a results screen close the loop. Collision behavior, scoring, route finding and adaptive rendering quality are fixed in the prompt, so separate builds keep the same playable structure.
+### What can I change first to make the Harbor Town Delivery Game feel like my own?
+Start with BRAND, TOWN_NAME and SETTING to rename the courier company and the town, then set DELIVERY_ITEM to whatever your route carries and ROUND_SECONDS to the shift length you want. The prompt also asks the builder to rewrite destination names, street signs and scene dressing so the alpine bakery direction works without touching the road system.
 
 ### How do I build a harbor town delivery game with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add harbor-town-delivery-game, replace [BRAND], [TOWN_NAME], [SETTING] and [DELIVERY_ITEM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

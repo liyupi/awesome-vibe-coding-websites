@@ -2,7 +2,7 @@
 
 > A calm, science-magazine scrollytelling explainer with a live canvas wave, a phase slider and a quiz.
 
-<a href="https://vibefather.ai/templates/interactive-science-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/interactive-science-explainer/902b156f-02c7-4aeb-9cfd-0ff439221dc0/webp.f4be39a826.webp" width="100%" alt="Interactive Science Explainer — Interactive Science Explainer Scrollytelling Template with Canvas Wave Simulation and Quiz built by MiniMax M4, Kimi K3.1 Pro and Claude Opus 5.5"></a>
+<a href="https://vibefather.ai/templates/interactive-science-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/interactive-science-explainer/902b156f-02c7-4aeb-9cfd-0ff439221dc0/webp.f4be39a826.webp" width="100%" alt="Interactive Science Explainer — Interactive Science Explainer Scrollytelling Template with Canvas Wave Simulation and Quiz built by MiniMax M4, Gemini 4 Neon, Kimi K3.1 Pro and Claude Opus 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/interactive-science-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -19,10 +19,10 @@ To adapt it, change the publication name, the device, the noise source, the read
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Scroll Animation, Drag & Physics, Micro-interactions |
+| Effects | Drag & Physics, Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + vanilla TypeScript + Plain CSS |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
+| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/interactive-science-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -35,17 +35,24 @@ To adapt it, change the publication name, the device, the noise source, the read
 <sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/interactive-science-explainer?case=902b156f-02c7-4aeb-9cfd-0ff439221dc0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/interactive-science-explainer?case=7b8cc3b9-fee6-4676-8d95-3dcadf2a2e66&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/interactive-science-explainer/7b8cc3b9-fee6-4676-8d95-3dcadf2a2e66/shot_desktop.36007e6ed2.webp" width="100%" alt="Interactive Science Explainer — Tidal Optics &amp; Wave Lab, built by Gemini 4 Neon in Antigravity"></a><br>
+<b>Tidal Optics &amp; Wave Lab</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon in Antigravity · <a href="https://vibefather.ai/templates/interactive-science-explainer?case=7b8cc3b9-fee6-4676-8d95-3dcadf2a2e66&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/interactive-science-explainer?case=c4364403-d9b2-46c8-9198-b407b1151482&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/interactive-science-explainer/c4364403-d9b2-46c8-9198-b407b1151482/shot_desktop.47580af3c6.webp" width="100%" alt="Interactive Science Explainer — Noise-cancelling headphones, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>Noise-cancelling headphones</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/interactive-science-explainer?case=c4364403-d9b2-46c8-9198-b407b1151482&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/interactive-science-explainer?case=ba1f1e05-30e6-4ecf-9d7a-c4b6ae82366a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/quietwave/ba1f1e05-30e6-4ecf-9d7a-c4b6ae82366a/shot_desktop.831f245214.webp" width="100%" alt="Interactive Science Explainer — Noise-cancelling headphones, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>Noise-cancelling headphones</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 in Claude Code · <a href="https://vibefather.ai/templates/interactive-science-explainer?case=ba1f1e05-30e6-4ecf-9d7a-c4b6ae82366a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/interactive-science-explainer?case=1ef9a114-6fc0-4ff1-a3ef-f51c59c67d63&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/quietwave/1ef9a114-6fc0-4ff1-a3ef-f51c59c67d63/shot_desktop.43b02e4a7b.webp" width="100%" alt="Interactive Science Explainer — Industrial hearing protection, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>Industrial hearing protection</b><br>
@@ -74,36 +81,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university acoustics lab: set BRAND to your department, DEVICE to the instrument you study and NOISE_SOURCE to the interference you suppress, then rewrite the four chapters around your own measurement.
-- A museum sound exhibit: set READER to gallery visitors, keep the phase lab as the hands-on station and swap the quiz questions for ones about the objects on display.
-- An industrial safety team: set DEVICE to hearing protection and NOISE_SOURCE to machinery noise, then redraw the earcup callouts for your own product and keep the frequency chart.
-- A hardware startup: set BRAND to your company and ISSUE_LABEL to your launch, then rewrite the earcup chapter so the numbered callouts name the parts of your device.
+- A university acoustics lab: set BRAND to your department, DEVICE to your research instrument and NOISE_SOURCE to the interference it removes, then rewrite the four chapters around your method.
+- A hearing-protection manufacturer: set DEVICE to your earmuffs, NOISE_SOURCE to factory machinery and use the earcup cut-away to walk buyers through each part with numbered callouts.
+- A science museum exhibit page: set READER to visiting families, ISSUE_LABEL to the exhibition name and keep the phase slider as the hands-on moment visitors try before their visit.
+- A physics teacher's lesson page: set BRAND to your course, DEVICE to wave interference and swap the quiz questions for your own four checks with instant feedback.
 
 ## FAQ
 
-### How do I change the Interactive Science Explainer to explain a different device and noise source?
-The Interactive Science Explainer template keeps every visible string in one content file, with five variables at the top: BRAND, DEVICE, NOISE_SOURCE, READER and ISSUE_LABEL. Set DEVICE to the product you are explaining and NOISE_SOURCE to the steady sound it cancels, then rewrite the chapter copy so it reads naturally for that pair. Keep the four-part structure, the step count and the four-question quiz.
+### How do I adapt the Interactive Science Explainer to explain a different device or technology?
+The Interactive Science Explainer template keeps every visible string in one content file, with five variables at the top: BRAND, DEVICE, READER, ISSUE_LABEL and NOISE_SOURCE. Set DEVICE to the technology you want to explain and NOISE_SOURCE to the steady sound it cancels, then rewrite the chapter copy so the four parts still read as sense, compute, play and check. Keep the four-chapter structure, the phase lab and the four-question quiz.
 
 ### What sections and interactive figures does the Interactive Science Explainer include?
-The Interactive Science Explainer template is a single page with a hero and four chapters. Chapter one is a sticky Canvas 2D pressure wave that changes state as you scroll. Chapter two is a phase lab where a coral anti-noise wave flattens the summed line at 180 degrees. Chapter three is an inline SVG earcup cut-away with numbered callouts, and chapter four is a frequency bar chart. A four-question quiz with instant feedback closes the page.
+The Interactive Science Explainer template is a single page with a masthead, a hero with a drifting Canvas 2D sound wave, four scrollytelling chapters and a quiz. Chapter one explains a sound wave, chapter two is the phase lab where readers drag a coral anti-noise wave or a 0° to 360° slider, chapter three is an inline SVG earcup cut-away that builds up part by part, and chapter four is an animated SVG bar chart of active versus passive cancellation by frequency.
 
-### Can I use the Interactive Science Explainer for a client project or a paid course?
-Commercial and client use of the Interactive Science Explainer template needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. This is a Pro template, so the brief, stack and variables are public and the full prompt and the demo source code come with Pro membership.
+### How does the phase slider and the live readout work in the Interactive Science Explainer?
+In the Interactive Science Explainer template the reader drags either the coral anti-noise wave or a slider from 0° to 360°, and the summed line flattens at 180°. A live readout shows how loud the result is, so the reader proves the idea to themselves rather than reading a formula. Teal always marks the noise and coral always marks the anti-noise, which keeps the meaning clear as the figure changes.
 
-### Does the Interactive Science Explainer need audio, video or microphone access to work?
-No. The Interactive Science Explainer template draws everything in code: the waves are Canvas 2D, and the earcup cut-away and frequency chart are inline SVG. There is no audio, no microphone access and no photography, so there are no image licenses to track and nothing to load from a third party. That also makes the page quiet to load and easy to host as static files.
+### Can I use the Interactive Science Explainer for a classroom, museum or outreach page?
+The Interactive Science Explainer template suits science writers, teachers, museum and outreach teams, and hardware startups explaining their technology. The calm magazine layout, figure numbers, italic captions and instant-feedback quiz fit a teaching page where one idea should click. Everything is drawn in Canvas 2D or inline SVG, with no photos, audio or microphone access, so there are no image licenses to track.
 
-### How does the phase slider and the quiz work for readers who prefer reduced motion?
-The Interactive Science Explainer template respects the reduced-motion setting. In reduced-motion mode the waves stay still and the scrollytelling steps switch without animation, but every control still works, including the coral wave drag and the 0 to 360 degree phase slider with its live loudness readout. The four-question quiz gives instant feedback either way.
+### Does the Interactive Science Explainer respect reduced-motion settings?
+The Interactive Science Explainer template includes a reduced-motion mode: the waves stay still and the scrollytelling steps switch without animation, while every control still works. The phase slider, the earcup callouts and the quiz remain usable. The template also runs canvas animation only while a figure is on screen, so the page stays quiet when the reader scrolls past.
 
 ### How do I build an interactive science explainer with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add interactive-science-explainer, replace [BRAND], [DEVICE], [NOISE_SOURCE] and [READER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Interactive Science Explainer demo?
-The Noise-cancelling headphones case was built by MiniMax M4 in MiniMax Code; the Noise-cancelling headphones case was built by Kimi K3.1 Pro in Kimi Code; the Noise-cancelling headphones case was built by Claude Opus 5.5 in Claude Code; the Industrial hearing protection case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Noise-cancelling headphones case was built by MiniMax M4 in MiniMax Code; the Tidal Optics & Wave Lab case was built by Gemini 4 Neon in Antigravity; the Noise-cancelling headphones case was built by Kimi K3.1 Pro in Kimi Code; the Noise-cancelling headphones case was built by Claude Opus 5.5 in Claude Code; the Industrial hearing protection case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Interactive Science Explainer template use?
-Interactive Science Explainer is a single-page site built with Plain HTML, with scroll animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interactive Science Explainer is a single-page site built with Plain HTML, with drag & physics, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Interactive Science Explainer template free to use?
 Interactive Science Explainer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
