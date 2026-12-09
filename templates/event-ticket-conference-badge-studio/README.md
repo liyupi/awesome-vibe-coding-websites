@@ -63,7 +63,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add event-ticket
 The LanyardLab — Systems Engineering Conf case was built by MiniMax M4 in MiniMax Code; the PassPress — Summit Badge & Ticket Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Event Ticket Conference Badge Studio template use?
-Event Ticket Conference Badge Studio is a single-page site built with Tailwind CSS, React and Vite, with png export, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Event Ticket Conference Badge Studio is a single-page site built with React, Tailwind CSS and Vite, with png export, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Event Ticket Conference Badge Studio template free to use?
 Event Ticket Conference Badge Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

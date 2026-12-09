@@ -103,7 +103,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add sea-salt-bra
 The Alder Reach salt case was built by MiniMax M4 in MiniMax Code; the Alder Reach salt case was built by Gemini 4 Neon in Antigravity; the Alder Reach salt case was built by GPT-6.1 Sol in Codex; the Bracken Inlet salt case was built by GPT-6.1 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Sea Salt Brand Website template use?
-Sea Salt Brand Website is a single-page site built with Three.js and Plain HTML, with cursor effects, scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Sea Salt Brand Website is a single-page site built with Plain HTML and Three.js, with cursor effects, scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Sea Salt Brand Website template free to use?
 Sea Salt Brand Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

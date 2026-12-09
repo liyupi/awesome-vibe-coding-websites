@@ -104,7 +104,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add industrial-m
 The Fabrication shop, Ridgeway case was built by MiniMax M4 in MiniMax Code; the CNC machine shop, Halbrook case was built by GLM-5.4 in ZCode; the CNC machine shop, Halbrook case was built by GPT-6.2 Sol in Codex; the Fabrication shop, Ridgeway case was built by Kimi K3.1 Pro in Kimi Code; the CNC machine shop, Halbrook case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Industrial Manufacturing Company Website template use?
-Industrial Manufacturing Company Website is a single-page site built with Tailwind CSS, React and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Industrial Manufacturing Company Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Industrial Manufacturing Company Website template free to use?
 Industrial Manufacturing Company Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

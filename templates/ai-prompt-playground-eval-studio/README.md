@@ -12,7 +12,7 @@ AI Prompt Playground Eval Studio is a developer-grade prompt engineering and sid
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
-| Style | [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ai-prompt-pl
 The Customer support triage eval case was built by MiniMax M4 in MiniMax Code; the Customer support triage eval case was built by GPT-6.2 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the AI Prompt Playground Eval Studio template use?
-AI Prompt Playground Eval Studio is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+AI Prompt Playground Eval Studio is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the AI Prompt Playground Eval Studio template free to use?
 AI Prompt Playground Eval Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

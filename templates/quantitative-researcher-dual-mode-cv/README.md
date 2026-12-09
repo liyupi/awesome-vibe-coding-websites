@@ -12,7 +12,7 @@ An institutional Zurich/New York Swiss typographic dual-mode CV crafted for Staf
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Personal Site](../../types/personal.md), [Resume & CV](../../types/resume.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Interactive Chart, Print Ready |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add quantitative
 The Dr. Adrian Lindqvist — Staff Quantitative Researcher CV case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Quantitative Researcher Dual-Mode CV template use?
-Quantitative Researcher Dual-Mode CV is a single-page site built with Tailwind CSS, React and Vite, with interactive chart and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Quantitative Researcher Dual-Mode CV is a single-page site built with React, Tailwind CSS and Vite, with interactive chart and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Quantitative Researcher Dual-Mode CV template free to use?
 Quantitative Researcher Dual-Mode CV is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

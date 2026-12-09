@@ -12,7 +12,7 @@ City Transit & Route Planner App is a crisp Swiss-style urban mobility PWA built
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add city-transit-route-plan
 The Alpine valley rail & tram planner case was built by GLM-5.4 in ZCode; the Coastal metro transit companion case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the City Transit & Route Planner App template use?
-City Transit & Route Planner App is a single-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+City Transit & Route Planner App is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the City Transit & Route Planner App template for a client or a business?
 The City Transit & Route Planner App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

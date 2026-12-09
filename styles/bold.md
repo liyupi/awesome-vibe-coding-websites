@@ -63,24 +63,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/annual-recap-story-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/annual-recap-story-card-studio/7baf8d38-5375-465b-8ea1-92589a014dcb/shot_desktop.dbf70112db.webp" width="100%" alt="Annual Recap Story Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/annual-recap-story-card-studio">Annual Recap Story Card Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 9:16 &amp; 1:1 annual recap card studio with 6 holographic/editorial themes, 5 story cards, and crisp 2x HTML Canvas PNG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/annual-recap-story-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/annual-recap-story-card-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/event-ticket-conference-badge-studio/107bd976-cf32-4dfe-8fdd-27ec1b7fe2ee/shot_desktop.129f17e664.webp" width="100%" alt="Event Ticket Conference Badge Studio website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/event-ticket-conference-badge-studio">Event Ticket Conference Badge Studio</a></b> <sup>PRO</sup><br>
 <sub>Offline physical conference badge &amp; event pass studio with 5 designer foil/grid themes, QR/barcode, and 2x Canvas PNG export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/event-ticket-conference-badge-studio/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/swiss-kinetic-typography-poster-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/swiss-kinetic-typography-poster-studio/793f1f67-1837-4075-bb37-d88adfe3ffef/shot_desktop.0bc710c224.webp" width="100%" alt="Swiss Kinetic Typography Poster Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/swiss-kinetic-typography-poster-studio">Swiss Kinetic Typography Poster Studio</a></b> <sup>PRO</sup><br>
 <sub>International Typographic Style kinetic poster studio with 6 Swiss grids, motion scrubber, 2x PNG Canvas &amp; SVG export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/swiss-kinetic-typography-poster-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/swiss-kinetic-typography-poster-studio/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/annual-recap-story-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/annual-recap-story-card-studio/7baf8d38-5375-465b-8ea1-92589a014dcb/shot_desktop.dbf70112db.webp" width="100%" alt="Annual Recap Story Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/annual-recap-story-card-studio">Annual Recap Story Card Studio</a></b> <sup>PRO</sup><br>
-<sub>Offline 9:16 &amp; 1:1 annual recap card studio with 6 holographic/editorial themes, 5 story cards, and crisp 2x HTML Canvas PNG export.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/annual-recap-story-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/annual-recap-story-card-studio/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/voice-ai-contact-center-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/voice-ai-contact-center-pitch-deck/12c5f5c2-1f9a-4628-b0f4-f5f6b7924f8b/shot_desktop.3b7c0e7e4d.webp" width="100%" alt="Voice AI Contact Center Pitch Deck website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>

@@ -12,7 +12,7 @@ A clean, high-signal Silicon-Valley product-craft 11-slide personal annual revie
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -80,7 +80,7 @@ Copy the prompt from this page or run npx vibefather add annual-performance-prom
 The Hannah Lindqvist — Staff Promotion case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Annual Performance Promotion Deck template use?
-Annual Performance Promotion Deck is a single-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Annual Performance Promotion Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Annual Performance Promotion Deck template for a client or a business?
 The Annual Performance Promotion Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

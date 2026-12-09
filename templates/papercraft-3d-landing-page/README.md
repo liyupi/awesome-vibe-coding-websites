@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add papercraft-3
 The Slow-mail pen-pal app case was built by Claude Fable 5.2 in Claude Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Heirloom seed club case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Papercraft 3D Landing Page template use?
-Papercraft 3D Landing Page is a single-page site built with GSAP, Three.js and Plain HTML, with parallax, scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Papercraft 3D Landing Page is a single-page site built with GSAP, Plain HTML and Three.js, with parallax, scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Papercraft 3D Landing Page template free to use?
 Papercraft 3D Landing Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -10,7 +10,7 @@ A precision daylight Swiss engineering console where backend architects and SREs
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Webapp Saas](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Technical](../../styles/technical.md) |
 | Effects | Simulation, Svg Data Viz, Live Simulation |
@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add rate-limit-a
 The ThrottleLab — API Rate Limit Algorithm Sandbox case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Rate Limit Algorithm Sandbox template use?
-Rate Limit Algorithm Sandbox is a single-page site built with Tailwind CSS, React and Vite, with simulation, svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Rate Limit Algorithm Sandbox is a single-page site built with React, Tailwind CSS and Vite, with simulation, svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Rate Limit Algorithm Sandbox template free to use?
 Rate Limit Algorithm Sandbox is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
@@ -88,4 +88,4 @@ Yes. Every Rate Limit Algorithm Sandbox build was tested on a phone-sized screen
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Rate Limit Algorithm Sandbox on VibeFather](https://vibefather.ai/templates/rate-limit-algorithm-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Rate Limit Algorithm Sandbox on VibeFather](https://vibefather.ai/templates/rate-limit-algorithm-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

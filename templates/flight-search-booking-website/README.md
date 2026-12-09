@@ -12,8 +12,8 @@ A refined boutique airline search and booking experience in midnight aviation na
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Web App](../../types/web-app.md) |
-| Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Custom Svg, Tabs, Micro-interactions |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Effects | Custom Svg, Micro-interactions, Tabs |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add flight-searc
 The Nordic archipelago boutique carrier case was built by GLM-5.4 in ZCode; the European boutique airline booking case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Flight Search Booking Website template use?
-Flight Search Booking Website is a single-page site built with Tailwind CSS, React and Vite, with custom svg, tabs and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Flight Search Booking Website is a single-page site built with React, Tailwind CSS and Vite, with custom svg, micro-interactions and tabs. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Flight Search Booking Website template free to use?
 Flight Search Booking Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

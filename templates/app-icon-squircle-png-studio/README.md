@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add app-icon-squ
 The SquircleCraft — 1024px App Icon & Favicon Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the App Icon & Squircle PNG Studio template use?
-App Icon & Squircle PNG Studio is a single-page site built with Tailwind CSS, React and Vite, with canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+App Icon & Squircle PNG Studio is a single-page site built with React, Tailwind CSS and Vite, with canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the App Icon & Squircle PNG Studio template free to use?
 App Icon & Squircle PNG Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

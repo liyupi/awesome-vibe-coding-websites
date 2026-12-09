@@ -2,7 +2,7 @@
 
 > Conference, launch and meetup pages: schedule, speakers, venue and a countdown to the date.
 
-10 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/event?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+11 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/event?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -73,6 +73,14 @@
 <b><a href="../templates/church-community-website">Church Community Website</a></b><br>
 <sub>Single-page church site with service times, events, a filterable sermon archive, groups, giving and plan-your-visit.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/church-community-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/church-community-website/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-exhibition-booth-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/3d-exhibition-booth-configurator/b357a222-afda-476d-af99-10abbc3493e6/shot_desktop.a8fe69634b.webp" width="100%" alt="3D Exhibition Booth Configurator website template — live demo built by Claude Fable 5.2"></a><br>
+<b><a href="../templates/3d-exhibition-booth-configurator">3D Exhibition Booth Configurator</a></b> <sup>PRO</sup><br>
+<sub>Parametric 3D trade-show booth designer with modular backlit walls, kiosks, sightlines, power/BOM quote and floor spec PNG.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/3d-exhibition-booth-configurator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/3d-exhibition-booth-configurator/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

@@ -16,8 +16,8 @@ Below the hero are a scrolling ticker of game titles, a grid of cartridge-shaped
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Landing Page](../../types/landing-page.md), [Browser Game](../../types/game.md) |
-| Style | [Pixel Art](../../styles/pixel.md), [Retro](../../styles/retro.md), [Dark](../../styles/dark.md) |
-| Effects | Marquee, Text Animation, Micro-interactions |
+| Style | [Pixel Art](../../styles/pixel.md), [Dark](../../styles/dark.md), [Retro](../../styles/retro.md) |
+| Effects | Text Animation, Marquee, Micro-interactions |
 | Stack | Vite 5 + vanilla TypeScript + Hand-written vanilla CSS |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -96,7 +96,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add arcade-game-
 The Retro arcade bar case was built by Gemini 4 Carbon in Cursor; the Indie game studio case was built by Kimi K3.1 Pro in Kimi Code; the Indie game studio case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Arcade Game Studio Landing Page template use?
-Arcade Game Studio Landing Page is a single-page site built with Plain HTML, with marquee, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Arcade Game Studio Landing Page is a single-page site built with Plain HTML, with text animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Arcade Game Studio Landing Page template free to use?
 Arcade Game Studio Landing Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

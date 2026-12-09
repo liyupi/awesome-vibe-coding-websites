@@ -13,6 +13,20 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-film-color-grading-lut-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-film-color-grading-lut-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/mechanical-keyboard-switch-sound-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mechanical-keyboard-switch-sound-lab/41a226f1-9ce1-4345-a8b5-b4434186367a/shot_desktop.5c8862a7ef.webp" width="100%" alt="Mechanical Keyboard Switch Sound Lab website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/mechanical-keyboard-switch-sound-lab">Mechanical Keyboard Switch Sound Lab</a></b> <sup>PRO</sup><br>
+<sub>Interactive 65% mechanical keyboard studio with 5 Web Audio switch acoustic profiles, live WPM sprint, heatmap, and 4 keycap themes.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/mechanical-keyboard-switch-sound-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mechanical-keyboard-switch-sound-lab/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tactile-lo-fi-tape-loop-audio-deck/c5c61500-6b10-4216-b665-c37fc57214ac/shot_desktop.f0f63dba7a.webp" width="100%" alt="Tactile Lo-Fi Tape Loop Audio Deck website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/tactile-lo-fi-tape-loop-audio-deck">Tactile Lo-Fi Tape Loop Audio Deck</a></b> <sup>PRO</sup><br>
+<sub>Warm vintage 4-track lo-fi cassette loop machine with spinning SVG reels, Web Audio 4-stem synth, tape speed &amp; flutter knobs, and VU meter.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-lo-fi-tape-loop-audio-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/euclidean-polymeter-groove-sequencer/bb26a4f5-3e2c-468f-a140-ede0ac02494f/shot_desktop.e80425e897.webp" width="100%" alt="Euclidean Polymeter Groove Sequencer website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/euclidean-polymeter-groove-sequencer">Euclidean Polymeter Groove Sequencer</a></b> <sup>PRO</sup><br>
 <sub>Tactile 6-track Euclidean polymeter drum &amp; acid bass synth with Web Audio engine, concentric SVG polygons, and MIDI export.</sub><br>
@@ -21,10 +35,38 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/box-breathing-calm-pacer-pwa?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/box-breathing-calm-pacer-pwa/bc66076e-043c-44d1-b889-160f91cabfc5/shot_desktop.af13a96b09.webp" width="100%" alt="Box Breathing &amp; Calm Pacer PWA website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/box-breathing-calm-pacer-pwa">Box Breathing &amp; Calm Pacer PWA</a></b> <sup>PRO</sup><br>
+<sub>Zero-bezel daylight eucalyptus mobile breathwork PWA guiding Box, Physiological Sigh, and 4-7-8 cycles with Web Audio singing-bowl cues.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/box-breathing-calm-pacer-pwa?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/box-breathing-calm-pacer-pwa/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/tactile-ambient-soundscape-field-mixer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tactile-ambient-soundscape-field-mixer/2eedf8ec-afa6-4cca-9515-ee62f08d9662/shot_desktop.6e532f34c5.webp" width="100%" alt="Tactile Ambient Soundscape Field Mixer website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/tactile-ambient-soundscape-field-mixer">Tactile Ambient Soundscape Field Mixer</a></b> <sup>PRO</sup><br>
 <sub>Machined field-recorder Web Audio ambient soundscape mixer with 6 procedural channels, analog VU needles, and sleep timer.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-ambient-soundscape-field-mixer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-ambient-soundscape-field-mixer/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/modular-patch-cable-synth-lab/11319fea-9b2d-4cf4-a7a7-2cef504ca816/shot_desktop.4c8f38dc8d.webp" width="100%" alt="Modular Patch Cable Synth Lab website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/modular-patch-cable-synth-lab">Modular Patch Cable Synth Lab</a></b> <sup>PRO</sup><br>
+<sub>Interactive Web Audio Eurorack modular synth where you drag drooping patch cables between VCO, VCF, LFO, sequencer, and oscilloscope.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/modular-patch-cable-synth-lab/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/barbell-strength-overload-lift-tracker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/barbell-strength-overload-lift-tracker/0b7cd332-fdd8-46b9-a810-444792358949/shot_desktop.ff63b246c0.webp" width="100%" alt="Barbell Strength Overload Lift Tracker website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/barbell-strength-overload-lift-tracker">Barbell Strength Overload Lift Tracker</a></b> <sup>PRO</sup><br>
+<sub>Zero-bezel offline gym strength PWA with visual barbell plate loader SVG, 1RM estimator, Web Audio rest timer, and PR log.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/barbell-strength-overload-lift-tracker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/barbell-strength-overload-lift-tracker/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/chladni-acoustic-plate-cymatics-lab/f8295469-fd37-497b-88c2-39ea0d682c45/shot_desktop.993643b698.webp" width="100%" alt="Chladni Acoustic Plate Cymatics Lab website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/chladni-acoustic-plate-cymatics-lab">Chladni Acoustic Plate Cymatics Lab</a></b> <sup>PRO</sup><br>
+<sub>Hypnotic 60fps Canvas physics and Web Audio cymatics lab settling 4,500 quartz sand grains into mathematical Chladni nodal figures.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/chladni-acoustic-plate-cymatics-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/event-ticket-conference-badge-studio/107bd976-cf32-4dfe-8fdd-27ec1b7fe2ee/shot_desktop.129f17e664.webp" width="100%" alt="Event Ticket Conference Badge Studio website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
@@ -55,32 +97,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/mechanical-split-flap-departure-board?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mechanical-split-flap-departure-board/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/modular-patch-cable-synth-lab/11319fea-9b2d-4cf4-a7a7-2cef504ca816/shot_desktop.4c8f38dc8d.webp" width="100%" alt="Modular Patch Cable Synth Lab website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/modular-patch-cable-synth-lab">Modular Patch Cable Synth Lab</a></b> <sup>PRO</sup><br>
-<sub>Interactive Web Audio Eurorack modular synth where you drag drooping patch cables between VCO, VCF, LFO, sequencer, and oscilloscope.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/modular-patch-cable-synth-lab/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/analog-film-exposure-meter-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/analog-film-exposure-meter-app/52b93376-1c0d-4837-b2c5-dda69d85abbd/shot_desktop.f4323cafe5.webp" width="100%" alt="Analog Film Exposure Meter App website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/analog-film-exposure-meter-app">Analog Film Exposure Meter App</a></b> <sup>PRO</sup><br>
 <sub>Zero-bezel mechanical film light meter PWA with coupled ISO, aperture, and shutter dials, reciprocity timer, and 36-frame roll log.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/analog-film-exposure-meter-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/analog-film-exposure-meter-app/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/optical-prism-ray-optics-lab/db99a7f1-56a5-4a1c-b597-1b56da98306c/shot_desktop.a9ed4d7992.webp" width="100%" alt="Optical Prism Ray Optics Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/optical-prism-ray-optics-lab">Optical Prism Ray Optics Lab</a></b> <sup>PRO</sup><br>
 <sub>Interactive darkroom optical bench with real Snell law refraction, Cauchy rainbow dispersion, draggable prisms, and spectrometer.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/optical-prism-ray-optics-lab/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/chladni-acoustic-plate-cymatics-lab/f8295469-fd37-497b-88c2-39ea0d682c45/shot_desktop.993643b698.webp" width="100%" alt="Chladni Acoustic Plate Cymatics Lab website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/chladni-acoustic-plate-cymatics-lab">Chladni Acoustic Plate Cymatics Lab</a></b> <sup>PRO</sup><br>
-<sub>Hypnotic 60fps Canvas physics and Web Audio cymatics lab settling 4,500 quartz sand grains into mathematical Chladni nodal figures.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/chladni-acoustic-plate-cymatics-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/fm-synthesizer-lissajous-scope-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/fm-synthesizer-lissajous-scope-lab/054c9d0c-1633-46be-b050-5c7714568f6c/shot_desktop.ea8b9bb96d.webp" width="100%" alt="FM Synthesizer Lissajous Scope Lab website template — live demo built by Gemini 4 Neon"></a><br>
@@ -97,80 +125,52 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/pendulum-wave-polyrhythm-audio-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/box-breathing-calm-pacer-pwa?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/box-breathing-calm-pacer-pwa/bc66076e-043c-44d1-b889-160f91cabfc5/shot_desktop.af13a96b09.webp" width="100%" alt="Box Breathing &amp; Calm Pacer PWA website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/box-breathing-calm-pacer-pwa">Box Breathing &amp; Calm Pacer PWA</a></b> <sup>PRO</sup><br>
-<sub>Zero-bezel daylight eucalyptus mobile breathwork PWA guiding Box, Physiological Sigh, and 4-7-8 cycles with Web Audio singing-bowl cues.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/box-breathing-calm-pacer-pwa?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/box-breathing-calm-pacer-pwa/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-binaural-spatial-audio-hrtf-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-binaural-spatial-audio-hrtf-stage/b8aa7b0a-c1df-4a6c-be00-aa0bf1313191/shot_desktop.b9470b0199.webp" width="100%" alt="3D Binaural Spatial Audio HRTF Stage website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/3d-binaural-spatial-audio-hrtf-stage">3D Binaural Spatial Audio HRTF Stage</a></b> <sup>PRO</sup><br>
 <sub>Tactile 360-degree Web Audio HRTF binaural soundstage where dragging 4 synthesized acoustic stems around a listener renders live 3D sound.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/3d-binaural-spatial-audio-hrtf-stage?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-binaural-spatial-audio-hrtf-stage/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/caffeine-half-life-sleep-tracker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/caffeine-half-life-sleep-tracker/1d26b2e8-285d-4b05-8228-5df2ab4b16ef/shot_desktop.7bec5d934a.webp" width="100%" alt="Caffeine Half-Life &amp; Sleep Tracker website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/caffeine-half-life-sleep-tracker">Caffeine Half-Life &amp; Sleep Tracker</a></b> <sup>PRO</sup><br>
 <sub>Zero-bezel warm espresso-paper mobile PWA logging daily coffee &amp; matcha doses with live half-life decay curve and sleep cutoff timer.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/caffeine-half-life-sleep-tracker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/caffeine-half-life-sleep-tracker/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/app-icon-squircle-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/app-icon-squircle-png-studio/2a993048-d592-4022-ac50-39d95a15f78f/shot_desktop.dfcf6d252e.webp" width="100%" alt="App Icon &amp; Squircle PNG Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/app-icon-squircle-png-studio">App Icon &amp; Squircle PNG Studio</a></b> <sup>PRO</sup><br>
 <sub>Offline 1024px 2x PNG and vector SVG app icon studio with ceramic/glass/metal lighting, glyph builder, and live Dock &amp; Homescreen view.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/app-icon-squircle-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/app-icon-squircle-png-studio/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/parametric-audio-eq-fft-spectrum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/parametric-audio-eq-fft-spectrum/3729c900-d906-4964-be73-3db46b77700b/shot_desktop.906ab7645c.webp" width="100%" alt="Parametric Audio EQ &amp; FFT Spectrum website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/parametric-audio-eq-fft-spectrum">Parametric Audio EQ &amp; FFT Spectrum</a></b> <sup>PRO</sup><br>
 <sub>Interactive Web Audio 5-band parametric BiquadFilter EQ with draggable bell/shelf nodes, live 60fps FFT spectrum, and synthesized stems.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/parametric-audio-eq-fft-spectrum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/parametric-audio-eq-fft-spectrum/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/spring-physics-bezier-motion-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/spring-physics-bezier-motion-lab/7fac6643-6b16-4051-b315-8734a3eddf78/shot_desktop.5c74273e8f.webp" width="100%" alt="Spring Physics &amp; Bezier Motion Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/spring-physics-bezier-motion-lab">Spring Physics &amp; Bezier Motion Lab</a></b> <sup>PRO</sup><br>
 <sub>Interactive cubic-bezier handle editor and RK4 damped spring physics studio with live Canvas velocity graph and CSS/SwiftUI export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/spring-physics-bezier-motion-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/spring-physics-bezier-motion-lab/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/guitar-chord-voicing-caged-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/guitar-chord-voicing-caged-lab/d03de651-69ad-4b4d-b858-244f446df599/shot_desktop.bfec1129c0.webp" width="100%" alt="Guitar Chord Voicing &amp; CAGED Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/guitar-chord-voicing-caged-lab">Guitar Chord Voicing &amp; CAGED Lab</a></b> <sup>PRO</sup><br>
 <sub>Tactile interactive rosewood fretboard with Web Audio Karplus-Strong nylon/steel guitar strum playback, CAGED zones, and voicing library.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/guitar-chord-voicing-caged-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/guitar-chord-voicing-caged-lab/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/hand-wired-vacuum-tube-amplifier-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/hand-wired-vacuum-tube-amplifier-atelier/8c29da45-460b-4b2f-98f0-1bbf0239311f/shot_desktop.977ba97078.webp" width="100%" alt="Hand-Wired Vacuum Tube Amplifier Atelier website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/hand-wired-vacuum-tube-amplifier-atelier">Hand-Wired Vacuum Tube Amplifier Atelier</a></b> <sup>PRO</sup><br>
 <sub>Real-photo bespoke turret-board tube guitar amp workshop with interactive topology configurator and Web Audio crunch audition.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/hand-wired-vacuum-tube-amplifier-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/hand-wired-vacuum-tube-amplifier-atelier/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/sourdough-hydration-bulk-ferment-timer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/sourdough-hydration-bulk-ferment-timer/edd28c86-cfff-4982-8ae5-481491d8df9e/shot_desktop.df9fbf1f45.webp" width="100%" alt="Sourdough Hydration &amp; Bulk Ferment Timer website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/sourdough-hydration-bulk-ferment-timer">Sourdough Hydration &amp; Bulk Ferment Timer</a></b> <sup>PRO</sup><br>
-<sub>Zero-bezel offline artisan sourdough baker PWA with baker's percentage math, thermal fermentation curve, and Web Audio fold alarms.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/sourdough-hydration-bulk-ferment-timer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/sourdough-hydration-bulk-ferment-timer/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/studio-acoustic-room-mode-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/studio-acoustic-room-mode-simulator/49d0f47b-ad18-4a63-95c1-49aba2806a9d/shot_desktop.b373120a9a.webp" width="100%" alt="Studio Acoustic Room Mode Simulator website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/studio-acoustic-room-mode-simulator">Studio Acoustic Room Mode Simulator</a></b> <sup>PRO</sup><br>
-<sub>Tactile studio acoustics lab plotting 30-300Hz room modes, 2D standing-wave pressure heatmaps, bass traps, and Web Audio.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/studio-acoustic-room-mode-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/studio-acoustic-room-mode-simulator/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/camera-lens-optical-depth-of-field-lab/0766a1f4-8015-488d-bc9c-7cba4701371a/shot_desktop.392c019e73.webp" width="100%" alt="Camera Lens Optical Depth-of-Field Lab website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/camera-lens-optical-depth-of-field-lab">Camera Lens Optical Depth-of-Field Lab</a></b> <sup>PRO</sup><br>
-<sub>Tactile machined-aluminum optical lens lab with live 9-blade SVG aperture iris, focal raytrace cone, and Canvas bokeh preview.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/camera-lens-optical-depth-of-field-lab/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
@@ -179,10 +179,10 @@
 
 | Template | What it is | Built with | |
 |---|---|---|---|
-| [Barbell Strength Overload Lift Tracker](../templates/barbell-strength-overload-lift-tracker) <sup>PRO</sup> | Zero-bezel offline gym strength PWA with visual barbell plate loader SVG, 1RM estimator, Web Audio rest timer, and PR log. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/barbell-strength-overload-lift-tracker?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/barbell-strength-overload-lift-tracker/prompt.md) |
+| [Sourdough Hydration & Bulk Ferment Timer](../templates/sourdough-hydration-bulk-ferment-timer) <sup>PRO</sup> | Zero-bezel offline artisan sourdough baker PWA with baker's percentage math, thermal fermentation curve, and Web Audio fold alarms. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/sourdough-hydration-bulk-ferment-timer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/sourdough-hydration-bulk-ferment-timer/prompt.md) |
+| [Studio Acoustic Room Mode Simulator](../templates/studio-acoustic-room-mode-simulator) <sup>PRO</sup> | Tactile studio acoustics lab plotting 30-300Hz room modes, 2D standing-wave pressure heatmaps, bass traps, and Web Audio. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/studio-acoustic-room-mode-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/studio-acoustic-room-mode-simulator/prompt.md) |
+| [Camera Lens Optical Depth-of-Field Lab](../templates/camera-lens-optical-depth-of-field-lab) <sup>PRO</sup> | Tactile machined-aluminum optical lens lab with live 9-blade SVG aperture iris, focal raytrace cone, and Canvas bokeh preview. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/camera-lens-optical-depth-of-field-lab/prompt.md) |
 | [Tactile Polyrhythm Metronome Trainer Lab](../templates/tactile-polyrhythm-metronome-trainer-lab) <sup>PRO</sup> | Horological Web Audio API polyrhythm trainer with rotating beat rings, rotary aluminum BPM dial, Tap Tempo, and speed ramp. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/tactile-polyrhythm-metronome-trainer-lab/prompt.md) |
-| [Tactile Lo-Fi Tape Loop Audio Deck](../templates/tactile-lo-fi-tape-loop-audio-deck) <sup>PRO</sup> | Warm vintage 4-track lo-fi cassette loop machine with spinning SVG reels, Web Audio 4-stem synth, tape speed & flutter knobs, and VU meter. | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt=""> MiniMax M4, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/tactile-lo-fi-tape-loop-audio-deck/prompt.md) |
-| [Mechanical Keyboard Switch Sound Lab](../templates/mechanical-keyboard-switch-sound-lab) <sup>PRO</sup> | Interactive 65% mechanical keyboard studio with 5 Web Audio switch acoustic profiles, live WPM sprint, heatmap, and 4 keycap themes. | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt=""> MiniMax M4, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/mechanical-keyboard-switch-sound-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/mechanical-keyboard-switch-sound-lab/prompt.md) |
 | [Spatial Audio Synth Patch Bay Lab](../templates/spatial-audio-synth-patch-bay-lab) <sup>PRO</sup> | Web Audio modular Eurorack synthesizer with draggable rotary knobs, clickable SVG patch cables, 3D XY panner, and oscilloscope. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture> GLM-5.4, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/spatial-audio-synth-patch-bay-lab/prompt.md) |
 | [Tactile Pomodoro Focus Timer Desk](../templates/tactile-pomodoro-focus-timer-desk) <sup>PRO</sup> | Industrial tactile deep-work timer with draggable rotary dial, Web Audio clicks & ambient soundscape mixer, and task queue. | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt=""> MiniMax M4, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/tactile-pomodoro-focus-timer-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/tactile-pomodoro-focus-timer-desk/prompt.md) |
 | [Reading List Book Tracker Mobile App](../templates/reading-list-book-tracker-mobile-app) | Zero-bezel mobile-first book tracker PWA with tactile SVG covers, live page logger, goal ring, quote drawer, and localStorage sync. | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt=""> MiniMax M4, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/reading-list-book-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/reading-list-book-tracker-mobile-app/prompt.md) |

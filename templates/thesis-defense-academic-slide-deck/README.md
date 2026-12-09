@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add thesis-defense-academic
 The Neural acoustics seminar defense case was built by GPT-6.2 Sol in Codex; the Urban cooling PhD thesis defense case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Thesis Defense Academic Slide Deck template use?
-Thesis Defense Academic Slide Deck is a single-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Thesis Defense Academic Slide Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Thesis Defense Academic Slide Deck template for a client or a business?
 The Thesis Defense Academic Slide Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

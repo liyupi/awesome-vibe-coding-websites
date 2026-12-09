@@ -12,7 +12,7 @@ A three-pane email client built as a real, working interface rather than a pictu
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
-| Style | [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
@@ -90,7 +90,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add email-inbox-
 The Brand designer's mailbox case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Motion designer's mailbox case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Email Inbox App Interface template use?
-Email Inbox App Interface is a single-page site built with Tailwind CSS, React and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Email Inbox App Interface is a single-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Email Inbox App Interface template free to use?
 Email Inbox App Interface is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

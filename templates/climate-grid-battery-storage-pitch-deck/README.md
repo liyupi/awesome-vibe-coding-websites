@@ -11,8 +11,8 @@ Climate Grid Battery Storage Pitch Deck is a ten-slide 16:9 industrial Nordic cl
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Slide Deck](../../types/slides.md), [Interactive Explainer](../../types/explainer.md) |
-| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
+| Site type | [Interactive Explainer](../../types/explainer.md), [Slide Deck](../../types/slides.md) |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add climate-grid
 The FjordCell Energy — Baltic Storage Fund case was built by MiniMax M4 in MiniMax Code; the NordVolt Grid — 200 MWh BESS Proposal case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Climate Grid Battery Storage Pitch Deck template use?
-Climate Grid Battery Storage Pitch Deck is a single-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Climate Grid Battery Storage Pitch Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Climate Grid Battery Storage Pitch Deck template free to use?
 Climate Grid Battery Storage Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

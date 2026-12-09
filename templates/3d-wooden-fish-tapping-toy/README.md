@@ -97,7 +97,7 @@ Copy the prompt from this page or run npx vibefather add 3d-wooden-fish-tapping-
 The Amber walnut temple case was built by MiniMax M4 in MiniMax Code; the Amber walnut temple case was built by GPT-6.1 Sol in Codex; the Rainlit cedar pavilion case was built by GPT-6.1 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Wooden Fish Tapping Toy template use?
-3D Wooden Fish Tapping Toy is a single-page site built with Three.js and Plain HTML, with generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Wooden Fish Tapping Toy is a single-page site built with Plain HTML and Three.js, with generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the 3D Wooden Fish Tapping Toy template for a client or a business?
 The 3D Wooden Fish Tapping Toy prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

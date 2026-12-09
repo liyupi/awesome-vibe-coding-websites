@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add humanoid-rob
 The Aethel Robotics — M-2 Articulated Lab case was built by MiniMax M4 in MiniMax Code; the Kinetra Labs — K-04 Stride Humanoid Lab case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Humanoid Robotics AI Lab Website template use?
-Humanoid Robotics AI Lab Website is a single-page site built with Tailwind CSS, React and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Humanoid Robotics AI Lab Website is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Humanoid Robotics AI Lab Website template free to use?
 Humanoid Robotics AI Lab Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

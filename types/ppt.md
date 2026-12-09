@@ -13,6 +13,20 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/patagonian-dark-sky-observatory-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/patagonian-dark-sky-observatory-deck/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/nordic-wooden-clinker-boatyard-deck/89c84ca4-7141-4520-a249-4526af3a0d16/shot_desktop.2467e4170a.webp" width="100%" alt="Nordic Wooden Clinker Boatyard Deck website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/nordic-wooden-clinker-boatyard-deck">Nordic Wooden Clinker Boatyard Deck</a></b> <sup>PRO</sup><br>
+<sub>Real-photo 16:9 Nordic clinker oak boatyard heritage deck with interactive lapstrake hull curves and custom commission budgeter.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/nordic-wooden-clinker-boatyard-deck/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/adaptive-reuse-museum-masterplan-deck/0eaed0c6-9b33-42a6-acdf-5fd91c328717/shot_desktop.934cd7585c.webp" width="100%" alt="Adaptive-Reuse Museum Masterplan Deck website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/adaptive-reuse-museum-masterplan-deck">Adaptive-Reuse Museum Masterplan Deck</a></b> <sup>PRO</sup><br>
+<sub>Monolithic travertine 16:9 adaptive-reuse industrial museum competition deck with interactive clerestory lux conservation louver SVG.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/adaptive-reuse-museum-masterplan-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/green-hydrogen-steel-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/green-hydrogen-steel-pitch-deck/d80a2c7f-7edc-48ca-b276-59ca9429a704/shot_desktop.6ebdcb6707.webp" width="100%" alt="Green Hydrogen Steel Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/green-hydrogen-steel-pitch-deck">Green Hydrogen Steel Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Foundry-editorial 16:9 green-hydrogen direct-reduction steelmaking pitch deck with interactive CO2 waterfall SVG and CBAM tariff modeler.</sub><br>
@@ -69,74 +83,60 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/urban-e-cargo-fleet-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/urban-e-cargo-fleet-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/adaptive-reuse-museum-masterplan-deck/0eaed0c6-9b33-42a6-acdf-5fd91c328717/shot_desktop.934cd7585c.webp" width="100%" alt="Adaptive-Reuse Museum Masterplan Deck website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/adaptive-reuse-museum-masterplan-deck">Adaptive-Reuse Museum Masterplan Deck</a></b> <sup>PRO</sup><br>
-<sub>Monolithic travertine 16:9 adaptive-reuse industrial museum competition deck with interactive clerestory lux conservation louver SVG.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/adaptive-reuse-museum-masterplan-deck/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/precision-fermentation-bio-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/precision-fermentation-bio-foundry/e1a88149-606d-42cd-8130-c74870b621e1/shot_desktop.eb2eed3986.webp" width="100%" alt="Precision Fermentation Bio-Foundry website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/precision-fermentation-bio-foundry">Precision Fermentation Bio-Foundry</a></b> <sup>PRO</sup><br>
 <sub>Warm scientific 16:9 precision fermentation bio-foundry pitch deck with interactive bioreactor scale cost-parity SVG and offtake modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/precision-fermentation-bio-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/precision-fermentation-bio-foundry/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/hydrogen-electric-seaplane-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/hydrogen-electric-seaplane-deck/2ef7fced-8f0c-441d-9a23-cb81beee5df5/shot_desktop.a1905d6908.webp" width="100%" alt="Hydrogen Electric Seaplane Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/hydrogen-electric-seaplane-deck">Hydrogen Electric Seaplane Deck</a></b> <sup>PRO</sup><br>
 <sub>Bauhaus-aviation 16:9 hydrogen-electric regional seaplane pitch deck with island-hopping route range SVG and per-seat-mile cost modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/hydrogen-electric-seaplane-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/hydrogen-electric-seaplane-deck/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/dexterous-tactile-robot-hand-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/dexterous-tactile-robot-hand-deck/6131eb5e-0934-4685-b58c-d1f8acb5e564/shot_desktop.d049136626.webp" width="100%" alt="Dexterous Tactile Robot Hand Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/dexterous-tactile-robot-hand-deck">Dexterous Tactile Robot Hand Deck</a></b> <sup>PRO</sup><br>
 <sub>Anodized hardware-monograph 16:9 20-DOF tactile robot hand pitch deck with fingertip pressure heatmap SVG and factory payback modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/dexterous-tactile-robot-hand-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/dexterous-tactile-robot-hand-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/architecture-book-publisher-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/architecture-book-publisher-deck/b08fc295-053b-4aa7-9f55-105514817656/shot_desktop.5a6ee6cf61.webp" width="100%" alt="Architecture Book Publisher Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/architecture-book-publisher-deck">Architecture Book Publisher Deck</a></b> <sup>PRO</sup><br>
 <sub>Museum-linen 16:9 architecture monograph publisher catalog deck with interactive Swiss binding &amp; paper GSM spec SVG and print-run model.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/architecture-book-publisher-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/architecture-book-publisher-deck/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/offshore-kelp-blue-carbon-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/offshore-kelp-blue-carbon-deck/e43100f3-8d75-4383-a290-d4885078ad29/shot_desktop.de92ddec86.webp" width="100%" alt="Offshore Kelp Blue-Carbon Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/offshore-kelp-blue-carbon-deck">Offshore Kelp Blue-Carbon Deck</a></b> <sup>PRO</sup><br>
 <sub>Nautical-chart 16:9 offshore kelp carbon-sink farm pitch deck with bathymetric upwelling depth SVG and blue-carbon credit IRR modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/offshore-kelp-blue-carbon-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/offshore-kelp-blue-carbon-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/urban-cooling-superblock-pitch-deck/2b50c774-833f-469a-9e23-9537ca48f70f/shot_desktop.e4c991237b.webp" width="100%" alt="Urban Cooling Superblock Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/urban-cooling-superblock-pitch-deck">Urban Cooling Superblock Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Scandinavian daylight 16:9 pedestrian superblock masterplan deck with interactive canopy heat-island SVG slider and CAPEX payback model.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/urban-cooling-superblock-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/orbital-microgravity-foundry-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/orbital-microgravity-foundry-deck/135ec57a-6896-4942-a765-086a98096931/shot_desktop.e366e6aa44.webp" width="100%" alt="Orbital Microgravity Foundry Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/orbital-microgravity-foundry-deck">Orbital Microgravity Foundry Deck</a></b> <sup>PRO</sup><br>
 <sub>Aerospace-monograph 16:9 orbital manufacturing pitch deck with ZBLAN crystal purity lab, capsule cutaway SVG, and rideshare yield modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/orbital-microgravity-foundry-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/orbital-microgravity-foundry-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/quantum-error-correction-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/quantum-error-correction-pitch-deck/a112a8a2-4fc8-485d-b811-fda9413e69f9/shot_desktop.0d2f4e5318.webp" width="100%" alt="Quantum Error-Correction Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/quantum-error-correction-pitch-deck">Quantum Error-Correction Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Scientific-monograph 16:9 fault-tolerant quantum processor deck with live Surface-Code Canvas error-threshold lab and cryostat schematic.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/quantum-error-correction-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/quantum-error-correction-pitch-deck/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/nordic-wooden-clinker-boatyard-deck/89c84ca4-7141-4520-a249-4526af3a0d16/shot_desktop.2467e4170a.webp" width="100%" alt="Nordic Wooden Clinker Boatyard Deck website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
-<b><a href="../templates/nordic-wooden-clinker-boatyard-deck">Nordic Wooden Clinker Boatyard Deck</a></b> <sup>PRO</sup><br>
-<sub>Real-photo 16:9 Nordic clinker oak boatyard heritage deck with interactive lapstrake hull curves and custom commission budgeter.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/nordic-wooden-clinker-boatyard-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/nordic-wooden-clinker-boatyard-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

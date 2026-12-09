@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add pet-care-vaccine-tracke
 The KindredPaws — Household Pet Wellness PWA case was built by MiniMax M4 in MiniMax Code; the PawLedger — Multi-Pet Vaccine & Care App case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Pet Care Vaccine Tracker Mobile App template use?
-Pet Care Vaccine Tracker Mobile App is a single-page site built with Tailwind CSS, React and Vite, with custom svg, micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Pet Care Vaccine Tracker Mobile App is a single-page site built with React, Tailwind CSS and Vite, with custom svg, micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Pet Care Vaccine Tracker Mobile App template for a client or a business?
 The Pet Care Vaccine Tracker Mobile App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

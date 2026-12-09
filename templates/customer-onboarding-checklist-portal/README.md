@@ -12,7 +12,7 @@ Customer Onboarding Checklist Portal is a calm, executive-ready B2B mutual actio
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
-| Style | [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -57,7 +57,7 @@ Copy the prompt from this page or run npx vibefather add customer-onboarding-che
 The RelayPath — Enterprise Go-Live Portal case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Customer Onboarding Checklist Portal template use?
-Customer Onboarding Checklist Portal is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Customer Onboarding Checklist Portal is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Customer Onboarding Checklist Portal template for a client or a business?
 The Customer Onboarding Checklist Portal prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

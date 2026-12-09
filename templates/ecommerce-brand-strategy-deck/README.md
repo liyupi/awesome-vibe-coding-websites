@@ -11,9 +11,9 @@ An executive 11-slide 16:9 brand growth & omnichannel strategy deck for a fictio
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Slide Deck](../../types/slides.md), [E-commerce](../../types/ecommerce.md), Presentation |
-| Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Custom Svg, Print Pdf, Micro-interactions |
+| Site type | [E-commerce](../../types/ecommerce.md), [Slide Deck](../../types/slides.md), Presentation |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Effects | Custom Svg, Micro-interactions, Print Pdf |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add ecommerce-brand-strateg
 The Nordic kitchenware omnichannel deck case was built by GPT-6.2 Sol in Codex; the Specialty coffee hardware brand deck case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Ecommerce Brand Strategy Deck template use?
-Ecommerce Brand Strategy Deck is a single-page site built with Tailwind CSS, React and Vite, with custom svg, print pdf and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Ecommerce Brand Strategy Deck is a single-page site built with React, Tailwind CSS and Vite, with custom svg, micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Ecommerce Brand Strategy Deck template for a client or a business?
 The Ecommerce Brand Strategy Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

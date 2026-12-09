@@ -13,7 +13,7 @@ An understated, authoritative executive dual-mode web dossier and 1-page ATS pri
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Personal Site](../../types/personal.md), [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
-| Effects | Interactive Diagram, Print Pdf, Micro-interactions |
+| Effects | Interactive Diagram, Micro-interactions, Print Pdf |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add vp-of-engine
 The Marcus Lindholm — VP of Engineering case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the VP of Engineering Executive Resume template use?
-VP of Engineering Executive Resume is a single-page site built with Tailwind CSS, React and Vite, with interactive diagram, print pdf and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+VP of Engineering Executive Resume is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the VP of Engineering Executive Resume template free to use?
 VP of Engineering Executive Resume is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

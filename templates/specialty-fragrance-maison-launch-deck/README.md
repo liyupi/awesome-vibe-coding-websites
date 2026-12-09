@@ -12,8 +12,8 @@ A 10-slide 16:9 luxury fragrance maison launch and flagship retail expansion pre
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Interactive Diagram, Data Viz, Keyboard Nav |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Effects | Interactive Diagram, Data Viz, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add specialty-fr
 The Atelier Orin — Rare Resin Extrait House case was built by GLM-5.4 in ZCode; the Maison Solis — Botanical Haute Parfumerie case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Specialty Fragrance Maison Launch Deck template use?
-Specialty Fragrance Maison Launch Deck is a single-page site built with Tailwind CSS, React and Vite, with interactive diagram, data viz and keyboard nav. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Specialty Fragrance Maison Launch Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Specialty Fragrance Maison Launch Deck template free to use?
 Specialty Fragrance Maison Launch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

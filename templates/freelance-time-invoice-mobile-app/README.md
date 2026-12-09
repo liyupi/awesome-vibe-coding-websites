@@ -12,7 +12,7 @@ A crisp, responsive mobile-first billable time tracker and instant invoice gener
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Mobile App](../../types/mobile-app.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add freelance-ti
 The LedgerMint — Dev Consultant Timer case was built by MiniMax M4 in MiniMax Code; the Billclock — Solo Design Billing case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Freelance Time Invoice Mobile App template use?
-Freelance Time Invoice Mobile App is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Freelance Time Invoice Mobile App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Freelance Time Invoice Mobile App template free to use?
 Freelance Time Invoice Mobile App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

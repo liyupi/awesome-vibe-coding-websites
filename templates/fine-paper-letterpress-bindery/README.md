@@ -12,7 +12,7 @@ A serene Kinfolk and Cereal flagship for a fictional archival paper mill, vintag
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Landing Page](../../types/landing-page.md), [Portfolio](../../types/portfolio.md) |
-| Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add fine-paper-l
 The Sora Rag Press — Archival Books case was built by MiniMax M4 in MiniMax Code; the Karta & Platen — Paper & Bindery case was built by GLM-5.4 in ZCode; the Karta & Platen — Paper & Bindery case was built by GPT-6.2 Sol in Codex; the Karta & Platen — Paper & Bindery case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Fine-Paper & Letterpress Bindery template use?
-Fine-Paper & Letterpress Bindery is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Fine-Paper & Letterpress Bindery is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Fine-Paper & Letterpress Bindery template free to use?
 Fine-Paper & Letterpress Bindery is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ A one-page, three-column API reference for a fictional JSON API: a sticky left n
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Docs](../../types/docs.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
@@ -90,7 +90,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add api-referenc
 The Expenses API reference case was built by Kimi K3.1 Pro in Kimi Code; the Forms API reference case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Expenses API reference case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the API Reference Docs Site template use?
-API Reference Docs Site is a single-page site built with Tailwind CSS, React and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+API Reference Docs Site is a single-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the API Reference Docs Site template free to use?
 API Reference Docs Site is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

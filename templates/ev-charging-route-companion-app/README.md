@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ev-charging-
 The GridPulse — Alpine Fast-Charge case was built by MiniMax M4 in MiniMax Code; the VoltRoute — Pacific EV Corridor case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the EV Charging Route Companion App template use?
-EV Charging Route Companion App is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+EV Charging Route Companion App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the EV Charging Route Companion App template free to use?
 EV Charging Route Companion App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

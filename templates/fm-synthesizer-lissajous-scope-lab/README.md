@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add fm-synthesiz
 The LissaFM — 2-Op FM Synth & Oscilloscope Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the FM Synthesizer Lissajous Scope Lab template use?
-FM Synthesizer Lissajous Scope Lab is a single-page site built with Tailwind CSS, React and Vite, with tactile sound, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+FM Synthesizer Lissajous Scope Lab is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the FM Synthesizer Lissajous Scope Lab template free to use?
 FM Synthesizer Lissajous Scope Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

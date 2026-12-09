@@ -12,7 +12,7 @@ A luxury real-photo bespoke bridle leather saddlery and heirloom luggage atelier
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Industry](../../types/industry.md) |
-| Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Warm](../../styles/warm.md) |
 | Effects | Interactive Diagram, Micro-interactions, Interactive Configurator |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add hand-stitche
 The Moray Leatherworks — Bespoke Travel Goods case was built by GPT-6.2 Sol in Codex; the Alder & Bridle — Oak-Bark Saddlery Atelier case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hand-Stitched Bridle Leather Atelier template use?
-Hand-Stitched Bridle Leather Atelier is a single-page site built with Tailwind CSS, React and Vite, with interactive diagram, micro-interactions and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hand-Stitched Bridle Leather Atelier is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, micro-interactions and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Hand-Stitched Bridle Leather Atelier template free to use?
 Hand-Stitched Bridle Leather Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

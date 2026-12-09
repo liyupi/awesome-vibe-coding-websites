@@ -12,7 +12,7 @@ Certificate Award Diploma Generator is a publication-grade offline visual-asset 
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Personal Site](../../types/personal.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Swiss](../../styles/swiss.md) |
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -58,7 +58,7 @@ Copy the prompt from this page or run npx vibefather add certificate-award-diplo
 The Meridian Design Academy — Honor Diploma case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Certificate Award Diploma Generator template use?
-Certificate Award Diploma Generator is a single-page site built with Tailwind CSS and React, with generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Certificate Award Diploma Generator is a single-page site built with React and Tailwind CSS, with generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Certificate Award Diploma Generator template for a client or a business?
 The Certificate Award Diploma Generator prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add feature-release-announc
 The VectorPulse — Changelog Graphic Maker case was built by GLM-5.4 in ZCode; the OrbitShip — Release Card Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Feature Release Announcement Card Studio template use?
-Feature Release Announcement Card Studio is a single-page site built with Tailwind CSS and React, with generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Feature Release Announcement Card Studio is a single-page site built with React and Tailwind CSS, with generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Feature Release Announcement Card Studio template for a client or a business?
 The Feature Release Announcement Card Studio prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

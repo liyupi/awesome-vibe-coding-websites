@@ -10,7 +10,7 @@ A crystal-clear daylight Swiss engineering simulator where developers execute re
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Webapp Saas](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Technical](../../styles/technical.md) |
 | Effects | Svg Data Viz, Live Simulation |
@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add git-rebase-m
 The GraphGit — Interactive Commit DAG & Rebase Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Git Rebase Merge Graph Visualizer template use?
-Git Rebase Merge Graph Visualizer is a single-page site built with Tailwind CSS, React and Vite, with svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Git Rebase Merge Graph Visualizer is a single-page site built with React, Tailwind CSS and Vite, with svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Git Rebase Merge Graph Visualizer template free to use?
 Git Rebase Merge Graph Visualizer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
@@ -88,4 +88,4 @@ Yes. Every Git Rebase Merge Graph Visualizer build was tested on a phone-sized s
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [Git Rebase Merge Graph Visualizer on VibeFather](https://vibefather.ai/templates/git-rebase-merge-graph-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Git Rebase Merge Graph Visualizer on VibeFather](https://vibefather.ai/templates/git-rebase-merge-graph-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

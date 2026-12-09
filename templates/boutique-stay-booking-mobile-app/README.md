@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add boutique-sta
 The Alpine & Nordic timber retreat app case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Coastal architectural boutique stays case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Boutique Stay Booking Mobile App template use?
-Boutique Stay Booking Mobile App is a single-page site built with Tailwind CSS, React and Vite, with maps, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Boutique Stay Booking Mobile App is a single-page site built with React, Tailwind CSS and Vite, with maps, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Boutique Stay Booking Mobile App template free to use?
 Boutique Stay Booking Mobile App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

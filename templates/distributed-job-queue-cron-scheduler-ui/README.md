@@ -58,7 +58,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add distributed-
 The QueuePulse — Worker & Cron Control Plane case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Distributed Job Queue Cron Scheduler UI template use?
-Distributed Job Queue Cron Scheduler UI is a single-page site built with Tailwind CSS, React and Vite, with data viz, interactive parser and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Distributed Job Queue Cron Scheduler UI is a single-page site built with React, Tailwind CSS and Vite, with data viz, interactive parser and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Distributed Job Queue Cron Scheduler UI template free to use?
 Distributed Job Queue Cron Scheduler UI is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

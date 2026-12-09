@@ -80,7 +80,7 @@ Copy the prompt from this page or run npx vibefather add event-sponsorship-prosp
 The SYNTAX // SUMMIT — Prospectus case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Event Sponsorship Prospectus Deck template use?
-Event Sponsorship Prospectus Deck is a single-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Event Sponsorship Prospectus Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Event Sponsorship Prospectus Deck template for a client or a business?
 The Event Sponsorship Prospectus Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

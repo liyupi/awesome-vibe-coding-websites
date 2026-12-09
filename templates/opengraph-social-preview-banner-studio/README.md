@@ -12,7 +12,7 @@ A razor-sharp daylight Swiss offline creative studio for crafting pixel-accurate
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Live Preview, Export Png |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add opengraph-so
 The CardForge OG — Social Preview Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the OpenGraph Social Preview Banner Studio template use?
-OpenGraph Social Preview Banner Studio is a single-page site built with Tailwind CSS, React, Vite and Canvas, with live preview and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+OpenGraph Social Preview Banner Studio is a single-page site built with React, Tailwind CSS, Vite and Canvas, with live preview and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the OpenGraph Social Preview Banner Studio template free to use?
 OpenGraph Social Preview Banner Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

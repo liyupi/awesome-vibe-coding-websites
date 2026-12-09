@@ -11,7 +11,7 @@ A single-page slide deck that runs a conference talk in the browser: seven slide
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [App](../../types/app.md), [Slide Deck](../../types/slide-deck.md) |
+| Site type | [Slide Deck](../../types/slides.md), [App](../../types/app.md) |
 | Style | [Dark](../../styles/dark.md), Typography |
 | Effects | Keyboard, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -82,7 +82,7 @@ Copy the prompt from this page or run npx vibefather add conference-talk-slide-d
 The Design talk deck case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Technical conference talk case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Conference Talk Slide Deck template use?
-Conference Talk Slide Deck is a single-page site built with Tailwind CSS, React and Motion, with keyboard and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Conference Talk Slide Deck is a single-page site built with React, Tailwind CSS and Motion, with keyboard and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Conference Talk Slide Deck template for a client or a business?
 The Conference Talk Slide Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

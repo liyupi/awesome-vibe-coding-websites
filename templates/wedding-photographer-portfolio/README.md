@@ -103,7 +103,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add wedding-phot
 The Hudson Valley wedding photographer case was built by GLM-5.4 in ZCode; the Hudson Valley wedding photographer case was built by Gemini 4 Neon in Antigravity; the Hudson Valley wedding photographer case was built by Kimi K3.1 Pro in Kimi Code; the Pacific Northwest photographer case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Hudson Valley wedding photographer case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Wedding Photographer Portfolio template use?
-Wedding Photographer Portfolio is a 4-page site built with Tailwind CSS, React and Motion, with page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Wedding Photographer Portfolio is a 4-page site built with React, Tailwind CSS and Motion, with page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Wedding Photographer Portfolio template free to use?
 Wedding Photographer Portfolio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

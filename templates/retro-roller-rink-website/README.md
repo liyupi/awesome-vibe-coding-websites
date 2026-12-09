@@ -18,7 +18,7 @@ A single content module holds the venue information and sample data. Fonts and p
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Retro](../../styles/retro.md), [Playful](../../styles/playful.md) |
+| Style | [Playful](../../styles/playful.md), [Retro](../../styles/retro.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite + React + TypeScript + Vanilla CSS |
 | Pages | 1 |

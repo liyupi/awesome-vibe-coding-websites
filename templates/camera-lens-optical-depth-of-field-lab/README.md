@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add camera-lens-
 The OptikLab M-50 — Optical Depth-of-Field Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Camera Lens Optical Depth-of-Field Lab template use?
-Camera Lens Optical Depth-of-Field Lab is a single-page site built with Tailwind CSS, React, Vite and Canvas, with interactive diagram and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Camera Lens Optical Depth-of-Field Lab is a single-page site built with React, Tailwind CSS, Vite and Canvas, with interactive diagram and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Camera Lens Optical Depth-of-Field Lab template free to use?
 Camera Lens Optical Depth-of-Field Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

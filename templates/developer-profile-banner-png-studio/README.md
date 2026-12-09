@@ -12,7 +12,7 @@ A zero-clutter offline visual-asset studio engineered for software developers, o
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Clean](../../styles/clean.md) |
 | Effects | Canvas Export, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add developer-pr
 The HeaderForge — Developer Profile Banner PNG Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Developer Profile Banner PNG Studio template use?
-Developer Profile Banner PNG Studio is a single-page site built with Tailwind CSS, React and Vite, with canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Developer Profile Banner PNG Studio is a single-page site built with React, Tailwind CSS and Vite, with canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Developer Profile Banner PNG Studio template free to use?
 Developer Profile Banner PNG Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ A hushed architectural luxury flagship for a Nordic-Japanese thermal bathhouse a
 |---|---|
 | Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add architectura
 The Sora Onsen — Nordic Basalt Sauna House case was built by MiniMax M4 in MiniMax Code; the Kuro & Cedar — Architectural Thermal Sanctuary case was built by GLM-5.4 in ZCode; the Kuro & Cedar — Architectural Thermal Sanctuary case was built by GPT-6.2 Sol in Codex; the Sora Onsen — Nordic Basalt Sauna House case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Architectural Thermal Spa Retreat template use?
-Architectural Thermal Spa Retreat is a single-page site built with Tailwind CSS, React and Vite, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Architectural Thermal Spa Retreat is a single-page site built with React, Tailwind CSS and Vite, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Architectural Thermal Spa Retreat template free to use?
 Architectural Thermal Spa Retreat is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

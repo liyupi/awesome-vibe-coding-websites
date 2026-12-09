@@ -12,7 +12,7 @@ Semiconductor Chip Company Website is an industrial-precision hardware engineeri
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -63,7 +63,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add semiconducto
 The LithoCore Systems — Photonics AI Chips case was built by MiniMax M4 in MiniMax Code; the Aethel Silicon — AI Accelerator Foundry case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Semiconductor Chip Company Website template use?
-Semiconductor Chip Company Website is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Semiconductor Chip Company Website is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Semiconductor Chip Company Website template free to use?
 Semiconductor Chip Company Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ Designed as a true three-breakpoint responsive neighborhood food delivery PWA wi
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Mobile App](../../types/mobile-app.md) |
-| Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
+| Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add food-deliver
 The Harbor district takeout marketplace case was built by GLM-5.4 in ZCode; the Neighborhood kitchen food delivery case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Food Delivery Mobile App template use?
-Food Delivery Mobile App is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Food Delivery Mobile App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Food Delivery Mobile App template free to use?
 Food Delivery Mobile App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

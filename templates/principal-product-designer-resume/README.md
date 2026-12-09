@@ -58,7 +58,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add principal-pr
 The Hannah Lindholm — Principal Product Designer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Principal Product Designer Resume template use?
-Principal Product Designer Resume is a single-page site built with Tailwind CSS, React and Vite, with print pdf, drawer and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Principal Product Designer Resume is a single-page site built with React, Tailwind CSS and Vite, with print pdf, drawer and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Principal Product Designer Resume template free to use?
 Principal Product Designer Resume is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

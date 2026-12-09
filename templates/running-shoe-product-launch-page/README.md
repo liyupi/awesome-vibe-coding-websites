@@ -18,7 +18,7 @@ A visible countdown is explicitly a browser-only demonstration. It starts from a
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Brutalist](../../styles/brutalist.md), [Playful](../../styles/playful.md) |
+| Style | [Playful](../../styles/playful.md), [Brutalist](../../styles/brutalist.md) |
 | Effects | Drag & Physics, Scroll Animation, 3D / WebGL |
 | Stack | Vite + React + TypeScript + Vanilla CSS + three |
 | Pages | 1 |

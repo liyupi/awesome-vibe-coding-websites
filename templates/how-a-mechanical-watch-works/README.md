@@ -11,7 +11,7 @@ An archival editorial long-read demystifying how a battery-free mechanical watch
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Blog](../../types/blog.md), [Interactive Explainer](../../types/explainer.md) |
+| Site type | [Interactive Explainer](../../types/explainer.md), [Blog](../../types/blog.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + three + lucide-react |
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add how-a-mechanical-watch-
 The Horology Atlas (Caliber M-12) case was built by GPT-6.2 Sol in Codex; the Caliber Monograph (Caliber V-08) case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the How a Mechanical Watch Works template use?
-How a Mechanical Watch Works is a single-page site built with Tailwind CSS, Three.js and React, with scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+How a Mechanical Watch Works is a single-page site built with React, Three.js and Tailwind CSS, with scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the How a Mechanical Watch Works template for a client or a business?
 The How a Mechanical Watch Works prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

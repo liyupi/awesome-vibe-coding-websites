@@ -10,9 +10,9 @@ A daylight Swiss precision developer console for backend engineers and DBAs to d
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Webapp](../../types/webapp.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Data Viz, Code Editor |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add sql-query-pl
 The PlanLens DB — SQL EXPLAIN & Index Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the SQL Query Plan Index Optimizer Studio template use?
-SQL Query Plan Index Optimizer Studio is a single-page site built with Tailwind CSS, React and Vite, with interactive diagram, data viz and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+SQL Query Plan Index Optimizer Studio is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the SQL Query Plan Index Optimizer Studio template free to use?
 SQL Query Plan Index Optimizer Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
@@ -89,4 +89,4 @@ Yes. Every SQL Query Plan Index Optimizer Studio build was tested on a phone-siz
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [SQL Query Plan Index Optimizer Studio on VibeFather](https://vibefather.ai/templates/sql-query-plan-index-optimizer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [SQL Query Plan Index Optimizer Studio on VibeFather](https://vibefather.ai/templates/sql-query-plan-index-optimizer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

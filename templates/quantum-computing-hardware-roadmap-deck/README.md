@@ -11,8 +11,8 @@ Quantum Computing Hardware Roadmap Deck is a ten-slide 16:9 deep physics-editori
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Slide Deck](../../types/slides.md), [Interactive Explainer](../../types/explainer.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Site type | [Interactive Explainer](../../types/explainer.md), [Slide Deck](../../types/slides.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add quantum-comp
 The HelixQ Labs — Superconducting Roadmap case was built by MiniMax M4 in MiniMax Code; the CryoLattice — Fault-Tolerant QPU Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Quantum Computing Hardware Roadmap Deck template use?
-Quantum Computing Hardware Roadmap Deck is a single-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Quantum Computing Hardware Roadmap Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Quantum Computing Hardware Roadmap Deck template free to use?
 Quantum Computing Hardware Roadmap Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

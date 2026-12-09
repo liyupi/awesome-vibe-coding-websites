@@ -11,7 +11,7 @@ An 11-slide warm documentary annual impact and donor fundraising presentation de
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Slide Deck](../../types/slides.md), [Landing Page](../../types/landing-page.md), [Slide Deck](../../types/slide-deck.md) |
+| Site type | [Slide Deck](../../types/slides.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), Organic |
 | Effects | Custom Svg, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add nonprofit-impact-fundra
 The Kelpwatch Alliance — Blue Carbon Impact Deck case was built by MiniMax M4 in MiniMax Code; the Tideward Collective — Coastal Restoration Deck case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Nonprofit Impact Fundraising Deck template use?
-Nonprofit Impact Fundraising Deck is a single-page site built with Tailwind CSS, React and Vite, with custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Nonprofit Impact Fundraising Deck is a single-page site built with React, Tailwind CSS and Vite, with custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Nonprofit Impact Fundraising Deck template for a client or a business?
 The Nonprofit Impact Fundraising Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

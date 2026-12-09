@@ -18,7 +18,7 @@ Developers and indie hackers can ship it as static files and rename it from one 
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Browser Game](../../types/game.md) |
-| Style | [Glass](../../styles/glass.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Glass](../../styles/glass.md) |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + TypeScript 5 + Vanilla CSS + three + lucide |
 | Pages | 1 |

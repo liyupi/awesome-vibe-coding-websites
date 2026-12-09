@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add workout-gym-
 The Kettlebell & bodyweight tracker case was built by GLM-5.4 in ZCode; the Push pull legs strength logger case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Workout & Gym Logger App template use?
-Workout & Gym Logger App is a single-page site built with Tailwind CSS and React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Workout & Gym Logger App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Workout & Gym Logger App template free to use?
 Workout & Gym Logger App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

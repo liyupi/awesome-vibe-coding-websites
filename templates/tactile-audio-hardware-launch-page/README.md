@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add tactile-audi
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Field spatial recorder launch case was built by Kimi K3.1 Pro in Kimi Code; the Portable pocket synth launch case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile Audio Hardware Launch Page template use?
-Tactile Audio Hardware Launch Page is a single-page site built with Tailwind CSS, React and Webgl, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile Audio Hardware Launch Page is a single-page site built with React, Tailwind CSS and Webgl, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Tactile Audio Hardware Launch Page template free to use?
 Tactile Audio Hardware Launch Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

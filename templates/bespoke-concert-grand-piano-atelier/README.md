@@ -12,7 +12,7 @@ A refined Vienna and Hamburg concert-loft flagship for a fictional piano worksho
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
-| Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-conc
 The Klang & Fichte — Concert Grands case was built by GLM-5.4 in ZCode; the Werkstatt Resonanz — Alpine Pianos case was built by GPT-6.2 Sol in Codex; the Klang & Fichte — Concert Grands case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Bespoke Concert Grand Piano Atelier template use?
-Bespoke Concert Grand Piano Atelier is a single-page site built with Tailwind CSS and React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Bespoke Concert Grand Piano Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Bespoke Concert Grand Piano Atelier template free to use?
 Bespoke Concert Grand Piano Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

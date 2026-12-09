@@ -12,7 +12,7 @@ A museum-grade dark-forge editorial craft showcase for a master culinary knife b
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Industry](../../types/industry.md) |
-| Style | [Luxury](../../styles/luxury.md), [Editorial](../../styles/editorial.md), [Dark Tech](../../styles/dark-tech.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Dark Tech](../../styles/dark-tech.md) |
 | Effects | Data Viz, Interactive Configurator, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add handcrafted-
 The Anvil & Grain — Bespoke Chef Knives case was built by GLM-5.4 in ZCode; the Kurogane Forge — Hand-Forged Culinary Blades case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Handcrafted Kitchen Knife Forge template use?
-Handcrafted Kitchen Knife Forge is a single-page site built with Tailwind CSS, React and Vite, with data viz, interactive configurator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Handcrafted Kitchen Knife Forge is a single-page site built with React, Tailwind CSS and Vite, with data viz, interactive configurator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Handcrafted Kitchen Knife Forge template free to use?
 Handcrafted Kitchen Knife Forge is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

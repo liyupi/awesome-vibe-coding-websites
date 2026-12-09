@@ -10,9 +10,9 @@ A daylight Swiss precision infrastructure workbench for backend and platform eng
 
 | | |
 |---|---|
-| Category | [More Landing Pages](../../README.md#more-landing-pages) |
+| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Webapp](../../types/webapp.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Data Viz, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add api-rate-lim
 The QuotaLab — API Rate-Limit Burst Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the API Rate-Limit Policy & Burst Simulator template use?
-API Rate-Limit Policy & Burst Simulator is a single-page site built with Tailwind CSS, React and Vite, with interactive diagram, data viz and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+API Rate-Limit Policy & Burst Simulator is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the API Rate-Limit Policy & Burst Simulator template free to use?
 API Rate-Limit Policy & Burst Simulator is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
@@ -89,4 +89,4 @@ Yes. Every API Rate-Limit Policy & Burst Simulator build was tested on a phone-s
 
 ---
 
-[← All templates](../../README.md) · [More More Landing Pages](../../README.md#more-landing-pages) · [API Rate-Limit Policy & Burst Simulator on VibeFather](https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)
+[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [API Rate-Limit Policy & Burst Simulator on VibeFather](https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

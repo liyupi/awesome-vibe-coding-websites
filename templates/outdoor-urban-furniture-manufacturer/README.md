@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add outdoor-urba
 The Japanese minimalist civic furniture case was built by GLM-5.4 in ZCode; the Nordic architectural site furniture case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Outdoor Urban Furniture Manufacturer template use?
-Outdoor Urban Furniture Manufacturer is a single-page site built with Tailwind CSS, React and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Outdoor Urban Furniture Manufacturer is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Outdoor Urban Furniture Manufacturer template free to use?
 Outdoor Urban Furniture Manufacturer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

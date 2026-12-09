@@ -12,7 +12,7 @@ A portfolio for a landscape and editorial photographer who does not shoot weddin
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Portfolio](../../types/portfolio.md) |
-| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 6 |
@@ -83,7 +83,7 @@ Copy the prompt from this page or run npx vibefather add landscape-photographer-
 The Landscape photographer case was built by GLM-5.4 in ZCode; the Desert and night-sky photographer case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Landscape Photographer Portfolio template use?
-Landscape Photographer Portfolio is a 6-page site built with Tailwind CSS, React and Motion, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Landscape Photographer Portfolio is a 6-page site built with React, Tailwind CSS and Motion, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Landscape Photographer Portfolio template for a client or a business?
 The Landscape Photographer Portfolio prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

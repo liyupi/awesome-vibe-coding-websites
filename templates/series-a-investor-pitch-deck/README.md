@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add series-a-inv
 The Autonomous robotics fleet platform case was built by MiniMax M4 in MiniMax Code; the Developer infrastructure startup case was built by Gemini 4 Neon in Antigravity; the Developer infrastructure startup case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Series A Investor Pitch Deck template use?
-Series A Investor Pitch Deck is a single-page site built with Tailwind CSS and React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Series A Investor Pitch Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Series A Investor Pitch Deck template free to use?
 Series A Investor Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

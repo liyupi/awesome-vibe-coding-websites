@@ -63,7 +63,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add tactile-lo-f
 The VelvetReel — Midnight Study Cassette Lab case was built by MiniMax M4 in MiniMax Code; the PortaLoop-4 — 4-Track Analog Tape Desk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile Lo-Fi Tape Loop Audio Deck template use?
-Tactile Lo-Fi Tape Loop Audio Deck is a single-page site built with Tailwind CSS, React and Vite, with tactile sound, audio, animated svg and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile Lo-Fi Tape Loop Audio Deck is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, audio, animated svg and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Tactile Lo-Fi Tape Loop Audio Deck template free to use?
 Tactile Lo-Fi Tape Loop Audio Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

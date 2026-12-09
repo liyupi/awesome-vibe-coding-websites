@@ -13,7 +13,7 @@ A 10-slide 16:9 aerospace-editorial electric vertical takeoff and landing (eVTOL
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
 | Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Modern](../../styles/modern.md) |
-| Effects | Interactive Diagram, Data Viz, Keyboard Nav |
+| Effects | Interactive Diagram, Data Viz, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add commercial-e
 The AeroVert VX-4 — Electric Air Taxi Series C case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Commercial eVTOL Air Taxi Pitch Deck template use?
-Commercial eVTOL Air Taxi Pitch Deck is a single-page site built with Tailwind CSS, React and Vite, with interactive diagram, data viz and keyboard nav. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Commercial eVTOL Air Taxi Pitch Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Commercial eVTOL Air Taxi Pitch Deck template free to use?
 Commercial eVTOL Air Taxi Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

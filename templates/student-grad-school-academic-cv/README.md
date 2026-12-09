@@ -13,7 +13,7 @@ A refined dual-mode academic CV and concise 1-page industry internship resume fo
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
-| Effects | Print Pdf, Micro-interactions |
+| Effects | Micro-interactions, Print Pdf |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add student-grad-school-aca
 The Lucas Lindner — Robotics & Vision PhD CV case was built by MiniMax M4 in MiniMax Code; the Maya Subramanian — CS Grad Academic CV case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Student Grad School Academic CV template use?
-Student Grad School Academic CV is a single-page site built with Tailwind CSS, React and Vite, with print pdf and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Student Grad School Academic CV is a single-page site built with React, Tailwind CSS and Vite, with micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Student Grad School Academic CV template for a client or a business?
 The Student Grad School Academic CV prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

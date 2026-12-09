@@ -11,8 +11,8 @@ An 11-slide Swiss-grid project wrap-up, impact review, and promotion case-study 
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [SaaS](../../types/saas.md), [Slide Deck](../../types/slides.md), [Portfolio](../../types/portfolio.md), [Slide Deck](../../types/slide-deck.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Technical](../../styles/technical.md) |
+| Site type | [SaaS](../../types/saas.md), [Slide Deck](../../types/slides.md), [Portfolio](../../types/portfolio.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Technical](../../styles/technical.md) |
 | Effects | Custom Svg, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -80,7 +80,7 @@ Copy the prompt from this page or run npx vibefather add project-post-launch-cas
 The Realtime Search Index — Engineering Launch Review case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Project Post Launch Case Study Deck template use?
-Project Post Launch Case Study Deck is a single-page site built with Tailwind CSS, React and Vite, with custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Project Post Launch Case Study Deck is a single-page site built with React, Tailwind CSS and Vite, with custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Project Post Launch Case Study Deck template for a client or a business?
 The Project Post Launch Case Study Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

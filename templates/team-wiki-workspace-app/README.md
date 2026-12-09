@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add team-wiki-wo
 The Robotics lab engineering wiki case was built by GPT-6.2 Sol in Codex; the Design studio product wiki case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Team Wiki Workspace App template use?
-Team Wiki Workspace App is a single-page site built with Tailwind CSS and React, with drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Team Wiki Workspace App is a single-page site built with React and Tailwind CSS, with drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Team Wiki Workspace App template free to use?
 Team Wiki Workspace App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

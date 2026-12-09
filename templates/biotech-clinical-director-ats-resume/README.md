@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add biotech-clin
 The Dr. Clara Lindholm, MD PhD — Clinical Development Director case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Biotech Clinical Director ATS Resume template use?
-Biotech Clinical Director ATS Resume is a single-page site built with Tailwind CSS, React and Vite, with dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Biotech Clinical Director ATS Resume is a single-page site built with React, Tailwind CSS and Vite, with dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Biotech Clinical Director ATS Resume template free to use?
 Biotech Clinical Director ATS Resume is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
