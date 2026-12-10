@@ -11,7 +11,7 @@ A tactile studio mastering workstation built entirely on the native Web Audio AP
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
 | Effects | Tactile Sound, Micro-interactions, Canvas Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ Set the [BRAND] variable to your studio name, [BRAND_SLUG] to your lowercase dom
 ### Does the Parametric Audio EQ & FFT Spectrum template need external audio files or a backend to work?
 No. The Parametric Audio EQ & FFT Spectrum template synthesizes all audition stems directly in the browser with the native Web Audio API, so there are zero external audio files, no backend and no server code. It builds to static files with Vite, which means you can host the EQ lab on any static host and it runs entirely client-side.
 
-### How do I build a parametric audio EQ & FFT spectrum with AI?
+### How do I build a parametric audio EQ & FFT spectrum website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add parametric-audio-eq-fft-spectrum, replace [BRAND], [BRAND_SLUG], [DEFAULT_STEM] and [CURVE_PRESET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Parametric Audio EQ & FFT Spectrum demo?
+### Which AI model built the Parametric Audio EQ & FFT Spectrum website template demo?
 The SpectraEQ — 5-Band Parametric Audio & FFT Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Parametric Audio EQ & FFT Spectrum template use?
-Parametric Audio EQ & FFT Spectrum is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Parametric Audio EQ & FFT Spectrum website template use?
+Parametric Audio EQ & FFT Spectrum is a single-page website template tailored for music tool and interactive demo, built with Tailwind CSS, React and Vite and tactile sound, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Parametric Audio EQ & FFT Spectrum template free to use?
-Parametric Audio EQ & FFT Spectrum is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Parametric Audio EQ & FFT Spectrum website template free to use?
+Parametric Audio EQ & FFT Spectrum is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Parametric Audio EQ & FFT Spectrum template work on mobile?
+### Does the Parametric Audio EQ & FFT Spectrum website template work on mobile?
 Yes. Every Parametric Audio EQ & FFT Spectrum build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

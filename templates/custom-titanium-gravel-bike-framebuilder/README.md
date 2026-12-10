@@ -78,19 +78,19 @@ The Custom Titanium Gravel Bike Framebuilder template is a Pro template, so comm
 ### What should I change first to make this titanium bike template my own brand?
 Start with the five variables: set BRAND to your framebuilder name, BRAND_SLUG for the builder studio email handle, CITY to your workshop region, TUBE_SPEC to your alloy and weld proof, and QUEUE_BADGE to your current jig slot and queue length. Then rewrite the headlines and paragraphs in the content file to match, and swap the four studio and alpine photographs for your own frames and workshop.
 
-### How do I build a custom titanium gravel bike framebuilder with AI?
+### How do I build a custom titanium gravel bike framebuilder website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add custom-titanium-gravel-bike-framebuilder, replace [BRAND], [BRAND_SLUG], [CITY] and [TUBE_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Custom Titanium Gravel Bike Framebuilder demo?
+### Which AI model built the Custom Titanium Gravel Bike Framebuilder website template demo?
 The Kestrel Metalworks — Bespoke Titanium Gravel case was built by GPT-6.2 Sol in Codex; the Valkyrie Ti Cycles — Custom 3Al-2.5V Frames case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Custom Titanium Gravel Bike Framebuilder template use?
-Custom Titanium Gravel Bike Framebuilder is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, micro-interactions and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Custom Titanium Gravel Bike Framebuilder website template use?
+Custom Titanium Gravel Bike Framebuilder is a single-page website template tailored for showcase and luxury craft, built with Tailwind CSS, React and Vite and interactive diagram, micro-interactions and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Custom Titanium Gravel Bike Framebuilder template free to use?
-Custom Titanium Gravel Bike Framebuilder is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Custom Titanium Gravel Bike Framebuilder website template free to use?
+Custom Titanium Gravel Bike Framebuilder is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Custom Titanium Gravel Bike Framebuilder template work on mobile?
+### Does the Custom Titanium Gravel Bike Framebuilder website template work on mobile?
 Yes. Every Custom Titanium Gravel Bike Framebuilder build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

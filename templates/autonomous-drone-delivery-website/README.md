@@ -13,7 +13,7 @@ A precision aviation logistics flagship in deep cockpit slate, glacier white, ra
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [Business](../../types/business.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Technical](../../styles/technical.md) |
-| Effects | Scroll Animation, Custom Svg, Micro-interactions |
+| Effects | Scroll Animation, Custom SVG, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -85,17 +85,17 @@ The Autonomous Drone Delivery Website template is a single landing page. Beyond 
 ### How do I run the Autonomous Drone Delivery Website template locally after downloading it?
 Pro members can add the Autonomous Drone Delivery Website template with npx vibefather add autonomous-drone-delivery-website, then install dependencies and start the Vite dev server. The build produces static files in dist/ with no backend and no external APIs, so you can host it anywhere that serves static files. All copy, hub and clinic data, telemetry specs and case studies live in one content file for easy swapping.
 
-### How do I build an autonomous drone delivery website with AI?
+### How do I build an autonomous drone delivery website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add autonomous-drone-delivery-website, replace [BRAND], [AIRFRAME_NAME], [HERO_HEADLINE] and [CRUISE_RANGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Autonomous Drone Delivery Website demo?
+### Which AI model built the Autonomous Drone Delivery Website template demo?
 The Alpine medical VTOL drone logistics case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Archipelago island clinic drone network case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Autonomous Drone Delivery Website template use?
-Autonomous Drone Delivery Website is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Autonomous Drone Delivery Website is a single-page website template tailored for promote brand and generate leads, built with Tailwind CSS, React and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Autonomous Drone Delivery Website template free to use?
-Autonomous Drone Delivery Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Autonomous Drone Delivery Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Autonomous Drone Delivery Website template work on mobile?
 Yes. Every Autonomous Drone Delivery Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

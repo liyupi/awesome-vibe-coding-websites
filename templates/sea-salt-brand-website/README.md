@@ -17,9 +17,9 @@ This is suited to a small food maker that needs both atmosphere and understandab
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Cursor Effects, Scroll Animation, 3D / WebGL |
+| Effects | Scroll Animation, Cursor Effects, 3D / WebGL |
 | Stack | Vite + TypeScript + Vanilla CSS + three |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex |
@@ -96,17 +96,17 @@ The Sea Salt Brand Website is a single page with a water opening, a three-part h
 ### Can I use the Sea Salt Brand Website for a client project?
 The Sea Salt Brand Website is a Pro template. Its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Commercial and client use requires Pro; the free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only. You can preview the live demos built by GPT-6.1 Sol and MiniMax M4 before deciding.
 
-### How do I build a sea salt brand website with AI?
+### How do I build a sea salt brand website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add sea-salt-brand-website, replace [BRAND], [COAST], [FOUNDERS] and [COLLECTION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Sea Salt Brand Website demo?
+### Which AI model built the Sea Salt Brand Website template demo?
 The Alder Reach salt case was built by MiniMax M4 in MiniMax Code; the Alder Reach salt case was built by Gemini 4 Neon in Antigravity; the Alder Reach salt case was built by GPT-6.1 Sol in Codex; the Bracken Inlet salt case was built by GPT-6.1 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Sea Salt Brand Website template use?
-Sea Salt Brand Website is a single-page site built with Plain HTML and Three.js, with cursor effects, scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Sea Salt Brand Website is a single-page website template tailored for bookings & reservations and selling online, built with Three.js and Plain HTML and scroll animation, cursor effects and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Sea Salt Brand Website template free to use?
-Sea Salt Brand Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Sea Salt Brand Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Sea Salt Brand Website template work on mobile?
 Yes. Every Sea Salt Brand Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

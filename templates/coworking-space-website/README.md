@@ -77,17 +77,17 @@ The Coworking Space Website template is one page with a hero showing desks-from 
 ### Can visitors actually book a tour or RSVP through the site?
 No booking reaches a server. The Coworking Space Website template keeps the tour form, day selection and event RSVPs in browser storage, so a visitor picks a day and gets a client-side confirmation, and an RSVP toggles to Going with a count that updates. Nothing is submitted anywhere, so connect the form and RSVP actions to your own scheduling or mailing tool before you take real tours.
 
-### How do I build a coworking space website with AI?
+### How do I build a coworking space website template with AI?
 Copy the prompt from this page or run npx vibefather add coworking-space-website, replace [SPACE], [CITY], [DESKS] and [VIBE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Coworking Space Website demo?
+### Which AI model built the Coworking Space Website template demo?
 The Riverside studio coworking case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Forty-desk coworking space case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Coworking Space Website template use?
-Coworking Space Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Coworking Space Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Coworking Space Website template for a client or a business?
-The Coworking Space Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Coworking Space Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Coworking Space Website template work on mobile?
 Yes. Every Coworking Space Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

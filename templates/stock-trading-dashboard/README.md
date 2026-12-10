@@ -16,7 +16,7 @@ The order ticket connects to the same synthetic market as the chart. Market orde
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [Web App](../../types/web-app.md) |
-| Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
+| Style | [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite + React + TypeScript + Vanilla CSS |
 | Pages | 1 |
@@ -100,17 +100,17 @@ The Stock Trading Dashboard template persists a versioned account and feed snaps
 ### Which AI coding tools built the Stock Trading Dashboard demos, and can I use a different model?
 The Stock Trading Dashboard template has five live demos: GPT-6.2 Astra in Codex, Gemini 4 Neon in Antigravity, MiniMax M4 in MiniMax Code, Kimi K3.1 Pro in Kimi Code and GLM-5.4 in ZCode. The published prompt is written to be handed to any AI coding agent, including Claude Code, Cursor, GitHub Copilot and Windsurf, so you can run it in whichever tool you already use. Comparison pages on VibeFather show how the same prompts came out across models.
 
-### How do I build a stock trading dashboard with AI?
+### How do I build a stock trading dashboard template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add stock-trading-dashboard, replace [BRAND], [PRIMARY_ISSUER], [PRIMARY_SYMBOL] and [OPENING_CASH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Stock Trading Dashboard demo?
+### Which AI model built the Stock Trading Dashboard template demo?
 The Industrial equities desk case was built by MiniMax M4 in MiniMax Code; the Industrial equities desk case was built by GLM-5.4 in ZCode; the Industrial equities desk case was built by GPT-6.2 Astra in Codex; the Maritime equities desk case was built by Gemini 4 Neon in Antigravity; the Industrial equities desk case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Stock Trading Dashboard template use?
-Stock Trading Dashboard is a single-page site built with React, with generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Stock Trading Dashboard is a single-page website template tailored for teaching & explaining and data & metrics, built with React and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Stock Trading Dashboard template free to use?
-Stock Trading Dashboard is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Stock Trading Dashboard is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Stock Trading Dashboard template work on mobile?
 Yes. Every Stock Trading Dashboard build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/fintech-cross-border-payments-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/fintech-cross-border-payments-deck/17059bb0-735d-43a8-a8ce-22c71de1e41f/webp.11b7b721fc.webp" width="100%" alt="Fintech Cross Border Payments Deck — Interactive 16:9 Cross-Border Fintech Deck built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/fintech-cross-border-payments-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/fintech-cross-border-payments-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A 10-slide 16:9 Series B investor presentation built for B2B cross-border payment rails and institutional FX treasury platforms. Styled in an unmistakable Swiss treasury palette contrasting Deep Forest Treasury anchor frames against Crisp Ledger data slides accented in Mint Settlement and Bullion Gold, it ships with an interactive Global FX Corridor & Settlement Speed Simulator, a clickable Multi-Rail Liquidity & Compliance Architecture schematic, and a live Enterprise TPV & Net Take-Rate Unit Economics Calculator, alongside complete keyboard controls, speaker notes timer, overview grid, fullscreen mode, and single-slide-per-page PDF export.
 
@@ -56,17 +56,17 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a fintech cross border payments deck with AI?
+### How do I build a fintech cross border payments deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fintech-cross-border-payments-deck, replace [BRAND], [BRAND_SLUG], [RAIL_NAME] and [ROUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Fintech Cross Border Payments Deck demo?
+### Which AI model built the Fintech Cross Border Payments Deck template demo?
 The ClearCorridor — LATAM-APAC Treasury Mesh case was built by MiniMax M4 in MiniMax Code; the MeridianRail — Institutional FX Settlement case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Fintech Cross Border Payments Deck template use?
-Fintech Cross Border Payments Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Fintech Cross Border Payments Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Fintech Cross Border Payments Deck template free to use?
-Fintech Cross Border Payments Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Fintech Cross Border Payments Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Fintech Cross Border Payments Deck template work on mobile?
 Yes. Every Fintech Cross Border Payments Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

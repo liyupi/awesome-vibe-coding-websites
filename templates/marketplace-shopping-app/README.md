@@ -96,17 +96,17 @@ Yes. The Marketplace Shopping App template is a multi-store marketplace built fr
 ### How do variant stock and cart quantities behave in the Marketplace Shopping App template?
 Color and size selections in the Marketplace Shopping App template resolve to one SKU with its own stock level. Quantity controls stop at the available stock, so a shopper cannot add more than is listed, and the same check runs on saved cart contents at load. Checkout is an explicit simulation against sample data, not a real payment flow.
 
-### How do I build a marketplace shopping app with AI?
+### How do I build a marketplace shopping app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add marketplace-shopping-app, replace [BRAND], [TAGLINE], [AUDIENCE] and [FEATURED_COLLECTION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Marketplace Shopping App demo?
+### Which AI model built the Marketplace Shopping App template demo?
 The Outdoor and travel case was built by MiniMax M4 in MiniMax Code; the Home and lifestyle case was built by GLM-5.4 in ZCode; the Home and lifestyle case was built by Kimi K3.1 Pro in Kimi Code; the Outdoor and travel case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Marketplace Shopping App template use?
-Marketplace Shopping App is a 3-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Marketplace Shopping App is a 3-page website template tailored for selling online, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Marketplace Shopping App template free to use?
-Marketplace Shopping App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Marketplace Shopping App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Marketplace Shopping App template work on mobile?
 Yes. Every Marketplace Shopping App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -92,17 +92,17 @@ Commercial and client use of the Product Launch Keynote Slides template needs Pr
 ### What happens to the animations if someone prefers reduced motion?
 Visitors who ask for reduced motion get plain crossfades and final values. The shared product image, product name, stat card and price stop morphing between slides, the slide change becomes a short opacity crossfade, the counting numbers show their final value immediately, and the build lines appear with opacity only. The slow image drift also stops, so the deck stays readable without motion.
 
-### How do I build a product launch keynote slides with AI?
+### How do I build a product launch keynote slides template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add product-launch-keynote-slides, replace [BRAND], [PRODUCT], [PRODUCT_CATEGORY] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Product Launch Keynote Slides demo?
+### Which AI model built the Product Launch Keynote Slides template demo?
 The Portable home battery case was built by Gemini 4 Neon in Antigravity; the Portable home battery case was built by Claude Opus 5.5 in Claude Code; the Whole-room air purifier case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Product Launch Keynote Slides template use?
-Product Launch Keynote Slides is a single-page site built with React, Tailwind CSS and Motion, with page transitions, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Product Launch Keynote Slides is a single-page website template tailored for product launches, built with Tailwind CSS, React and Motion and page transitions, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Product Launch Keynote Slides template free to use?
-Product Launch Keynote Slides is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Product Launch Keynote Slides is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Product Launch Keynote Slides template work on mobile?
 Yes. Every Product Launch Keynote Slides build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

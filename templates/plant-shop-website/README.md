@@ -77,17 +77,17 @@ Yes. The Plant Shop Website template suits any small shop selling living things,
 ### Where is the plant wishlist saved, and does it need an account?
 The wishlist in the Plant Shop Website template is saved to the browser's local storage under a key built from the shop name, so no account or backend is involved. Visitors see a live count in the header and a heart that pops once when a plant is saved. The template states this honestly on the page, so shoppers know the list lives on that device.
 
-### How do I build a plant shop website with AI?
+### How do I build a plant shop website template with AI?
 Copy the prompt from this page or run npx vibefather add plant-shop-website, replace [BRAND], [CITY], [DELIVERY_RADIUS] and [SIGNER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Plant Shop Website demo?
+### Which AI model built the Plant Shop Website template demo?
 The Candle studio shop case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Sunny corner plant shop case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Plant Shop Website template use?
-Plant Shop Website is a 2-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Plant Shop Website is a 2-page website template tailored for selling online, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Plant Shop Website template for a client or a business?
-The Plant Shop Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Plant Shop Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Plant Shop Website template work on mobile?
 Yes. Every Plant Shop Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

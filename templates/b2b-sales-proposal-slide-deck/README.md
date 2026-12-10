@@ -78,17 +78,17 @@ The B2B Sales Proposal Slide Deck includes presenter tooling: arrow keys, spaceb
 ### What should I change first in the B2B Sales Proposal Slide Deck before sending it to a buyer?
 Start with the five variables, then the executive dossier on slide one: target scope, proposed investment and projected year-one net value set the frame for everything after. Next replace the four bottleneck cards and the cost-breakdown chart with figures from your own scoping, and adjust the ROI slider defaults. Finally, update the 90-day timeline, pricing tiers and mutual action plan so the closing slides match your real commercial terms.
 
-### How do I build a B2B sales proposal slide deck with AI?
+### How do I build a B2B sales proposal slide deck template with AI?
 Copy the prompt from this page or run npx vibefather add b2b-sales-proposal-slide-deck, replace [BRAND], [PROSPECT], [PRODUCT_CATEGORY] and [ACV_RANGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the B2B Sales Proposal Slide Deck demo?
+### Which AI model built the B2B Sales Proposal Slide Deck template demo?
 The Cloud security enterprise proposal case was built by GLM-5.4 in ZCode; the Workflow automation sales pitch case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the B2B Sales Proposal Slide Deck template use?
-B2B Sales Proposal Slide Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+B2B Sales Proposal Slide Deck is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the B2B Sales Proposal Slide Deck template for a client or a business?
-The B2B Sales Proposal Slide Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The B2B Sales Proposal Slide Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the B2B Sales Proposal Slide Deck template work on mobile?
 Yes. Every B2B Sales Proposal Slide Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

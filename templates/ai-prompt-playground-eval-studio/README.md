@@ -11,8 +11,8 @@ AI Prompt Playground Eval Studio is a developer-grade prompt engineering and sid
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
-| Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
+| Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
+| Style | [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -78,19 +78,19 @@ The AI Prompt Playground Eval Studio saves prompt versions, rubric toggles, data
 ### What should I change first to turn the eval studio into my own prompt benchmarking tool?
 Start with the five variables: set the workbench name, rename the default eval suite, and replace the three fictional model profiles with the models you actually compare. Then rewrite the seeded System and User prompts in the content file, swap the six dataset rows for your own edge cases and adjust the four rubric criteria so pass and fail mean something for your task. The layout, dark IDE palette and streaming simulation stay as they are.
 
-### How do I build an AI prompt playground eval studio with AI?
+### How do I build an AI prompt playground eval studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-prompt-playground-eval-studio, replace [BRAND], [WORKSPACE_PROJECT], [MODEL_A] and [MODEL_B] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the AI Prompt Playground Eval Studio demo?
+### Which AI model built the AI Prompt Playground Eval Studio website template demo?
 The Customer support triage eval case was built by MiniMax M4 in MiniMax Code; the Customer support triage eval case was built by GPT-6.2 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the AI Prompt Playground Eval Studio template use?
-AI Prompt Playground Eval Studio is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the AI Prompt Playground Eval Studio website template use?
+AI Prompt Playground Eval Studio is a single-page website template tailored for teaching & explaining and data & metrics, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the AI Prompt Playground Eval Studio template free to use?
-AI Prompt Playground Eval Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the AI Prompt Playground Eval Studio website template free to use?
+AI Prompt Playground Eval Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the AI Prompt Playground Eval Studio template work on mobile?
+### Does the AI Prompt Playground Eval Studio website template work on mobile?
 Yes. Every AI Prompt Playground Eval Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

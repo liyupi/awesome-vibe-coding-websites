@@ -11,7 +11,7 @@ A sale page for a fictional homeware brand, made to be reused for every seasonal
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Brutalist](../../styles/brutalist.md), [Dark](../../styles/dark.md) |
 | Effects | Text Animation, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -75,19 +75,19 @@ The Flash Sale Landing Page reveals a coupon with one click, flips it over and l
 ### What do I need to change first after adding the Flash Sale Landing Page?
 Set BRAND and SALE_NAME in the content file first, then replace the sample products, prices, stock bars, tier examples, recipients, FAQ and coupon code with your own. The product photographs come from one shoot in plum, rust and gold tones, so swap in your own images from a single shoot to keep the look consistent. The mono note under the deal grid reminds visitors that stock, discounts and the countdown are sample content.
 
-### How do I build a flash sale landing page with AI?
+### How do I build a flash sale landing page website template with AI?
 Copy the prompt from this page or run npx vibefather add flash-sale-landing-page, replace [BRAND] and [SALE_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Flash Sale Landing Page demo?
+### Which AI model built the Flash Sale Landing Page website template demo?
 The Cosy home sale case was built by GLM-5.4 in ZCode; the Fresh start homeware sale case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Flash Sale Landing Page template use?
-Flash Sale Landing Page is a single-page site built with React, Tailwind CSS and Motion, with text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Flash Sale Landing Page website template use?
+Flash Sale Landing Page is a single-page website template tailored for product launches and selling online, built with Tailwind CSS, React and Motion and text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Flash Sale Landing Page template for a client or a business?
-The Flash Sale Landing Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Flash Sale Landing Page website template for a client or a business?
+The Flash Sale Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Flash Sale Landing Page template work on mobile?
+### Does the Flash Sale Landing Page website template work on mobile?
 Yes. Every Flash Sale Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

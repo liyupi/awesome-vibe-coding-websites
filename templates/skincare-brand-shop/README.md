@@ -72,17 +72,17 @@ Each product in the Skincare Brand Shop template opens a detail view with the fu
 ### Is the Skincare Brand Shop template free, and can I use it for a cosmetics business?
 The Skincare Brand Shop template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client use, including a real cosmetics or personal-care business, needs Pro, which also gives you the full prompt and the demo source code. The Pro page shows the brief, stack and variables publicly.
 
-### How do I build a skincare brand shop with AI?
+### How do I build a skincare brand shop template with AI?
 Copy the prompt from this page or run npx vibefather add skincare-brand-shop, replace [BRAND], [CITY], [SKIN_FOCUS] and [HERO_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Skincare Brand Shop demo?
+### Which AI model built the Skincare Brand Shop template demo?
 The Minimal skincare line case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Skincare Brand Shop template use?
-Skincare Brand Shop is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Skincare Brand Shop is a single-page website template tailored for selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Skincare Brand Shop template for a client or a business?
-The Skincare Brand Shop prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Skincare Brand Shop template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Skincare Brand Shop template work on mobile?
 Yes. Every Skincare Brand Shop build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

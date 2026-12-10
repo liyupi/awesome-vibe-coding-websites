@@ -77,19 +77,19 @@ The Online Code Playground template ships 5 starter templates: Canvas Particle W
 ### What should I change first in the Online Code Playground template for my own teaching site?
 Set BRAND, TAGLINE, DEFAULT_AUTHOR and EXPORT_PREFIX in the content file first, since they drive the top command bar, document titles, gallery banner, new sketch attribution and ZIP filenames. Then replace the 12 seeded pens and 5 starter templates in the pens data file with your own exercises so students open into your material.
 
-### How do I build an online code playground with AI?
+### How do I build an online code playground website template with AI?
 Copy the prompt from this page or run npx vibefather add online-code-playground, replace [BRAND], [TAGLINE], [DEFAULT_AUTHOR] and [EXPORT_PREFIX] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Online Code Playground demo?
+### Which AI model built the Online Code Playground website template demo?
 The LoomLab case was built by GPT-6.2 Sol in Codex; the SparkBench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Online Code Playground template use?
-Online Code Playground is a 2-page site built with React, Three.js and Tailwind CSS, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Online Code Playground website template use?
+Online Code Playground is a 2-page website template tailored for productivity and developer tools, built with Three.js, Tailwind CSS and React and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Online Code Playground template for a client or a business?
-The Online Code Playground prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Online Code Playground website template for a client or a business?
+The Online Code Playground website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Online Code Playground template work on mobile?
+### Does the Online Code Playground website template work on mobile?
 Yes. Every Online Code Playground build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

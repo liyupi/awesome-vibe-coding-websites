@@ -83,17 +83,17 @@ Yes. The template's alternate demo is a writing and study-skills practice, built
 ### Where can I see private tutor website examples built from this prompt?
 Two live demos of the Private Tutor Website template are published on the page: a math and physics tutor built by Kimi K3.1 Pro with Kimi Code, and a writing and study tutor built by DeepSeek V4.1 Flash with DeepSeek Harness. Each demo shows the full single-page experience, including subject tabs, the four process steps, sample progress, packages and the availability calendar.
 
-### How do I build a private tutor website with AI?
+### How do I build a private tutor website template with AI?
 Copy the prompt from this page or run npx vibefather add private-tutor-website, replace [BRAND], [TUTOR_NAME], [SUBJECTS] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Private Tutor Website demo?
+### Which AI model built the Private Tutor Website template demo?
 The Math and physics tutor case was built by Kimi K3.1 Pro in Kimi Code; the Writing and study tutor case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Private Tutor Website template use?
-Private Tutor Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Private Tutor Website is a single-page website template tailored for teaching & explaining and bookings & reservations, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Private Tutor Website template for a client or a business?
-The Private Tutor Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Private Tutor Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Private Tutor Website template work on mobile?
 Yes. Every Private Tutor Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

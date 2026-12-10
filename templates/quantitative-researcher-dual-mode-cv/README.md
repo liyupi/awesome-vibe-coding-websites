@@ -73,19 +73,19 @@ Commercial and client use of the Quantitative Researcher Dual-Mode CV requires P
 ### How do the BibTeX citation copy and the research impact chart work on the CV?
 Each peer-reviewed working paper on the Quantitative Researcher Dual-Mode CV has a 1-click BibTeX copy action that puts a formatted citation on the clipboard. The research impact section renders an SVG chart of anonymized risk-adjusted Sharpe and drawdown figures, which stays visible in editorial mode and is removed in ATS and print mode so the printed CV remains a clean single column.
 
-### How do I build a quantitative researcher Dual-Mode CV with AI?
+### How do I build a quantitative researcher Dual-Mode CV website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add quantitative-researcher-dual-mode-cv, replace [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION_LINE] and [EMAIL_HANDLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Quantitative Researcher Dual-Mode CV demo?
+### Which AI model built the Quantitative Researcher Dual-Mode CV website template demo?
 The Dr. Adrian Lindqvist — Staff Quantitative Researcher CV case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Quantitative Researcher Dual-Mode CV template use?
-Quantitative Researcher Dual-Mode CV is a single-page site built with React, Tailwind CSS and Vite, with interactive chart and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Quantitative Researcher Dual-Mode CV website template use?
+Quantitative Researcher Dual-Mode CV is a single-page website template tailored for job search and fintech, built with Tailwind CSS, React and Vite and interactive chart and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Quantitative Researcher Dual-Mode CV template free to use?
-Quantitative Researcher Dual-Mode CV is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Quantitative Researcher Dual-Mode CV website template free to use?
+Quantitative Researcher Dual-Mode CV is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Quantitative Researcher Dual-Mode CV template work on mobile?
+### Does the Quantitative Researcher Dual-Mode CV website template work on mobile?
 Yes. Every Quantitative Researcher Dual-Mode CV build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

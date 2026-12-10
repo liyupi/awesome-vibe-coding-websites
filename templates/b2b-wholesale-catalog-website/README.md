@@ -13,7 +13,7 @@ A tactile B2B hospitality wholesale trade platform for a fictional artisanal sto
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Web App](../../types/web-app.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Earthy](../../styles/earthy.md) |
-| Effects | Micro-interactions, Print Pdf, Tabs |
+| Effects | Micro-interactions, Print PDF, Tabs |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -85,17 +85,17 @@ The B2B Wholesale Catalog Website template includes a dedicated Print Line Sheet
 ### How do I adapt the B2B Wholesale Catalog Website template to my own ceramics or tableware brand?
 Set BRAND, STUDIO_REGION, HERO_HEADLINE, LEAD_TIME and TRADE_EMAIL to your workshop, then rewrite the collection copy, glaze swatches and the six SKUs with your own dimensions, case packs, MOQs and tier prices. Replace the studio photographs with your own product shots and update the sample trade partner details. All copy and product data live in one content file, so the components stay untouched.
 
-### How do I build a B2B wholesale catalog website with AI?
+### How do I build a B2B wholesale catalog website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add b2b-wholesale-catalog-website, replace [BRAND], [STUDIO_REGION], [HERO_HEADLINE] and [LEAD_TIME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the B2B Wholesale Catalog Website demo?
+### Which AI model built the B2B Wholesale Catalog Website template demo?
 The Artisanal stoneware hospitality wholesale case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Nordic porcelain restaurant supply case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the B2B Wholesale Catalog Website template use?
-B2B Wholesale Catalog Website is a single-page site built with React, Tailwind CSS and Vite, with micro-interactions, print pdf and tabs. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+B2B Wholesale Catalog Website is a single-page website template tailored for promote brand and sell products, built with Tailwind CSS, React and Vite and micro-interactions, print pdf and tabs. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the B2B Wholesale Catalog Website template free to use?
-B2B Wholesale Catalog Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+B2B Wholesale Catalog Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the B2B Wholesale Catalog Website template work on mobile?
 Yes. Every B2B Wholesale Catalog Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

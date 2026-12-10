@@ -82,17 +82,17 @@ The Senior Living Community Website template is a free template. Its prompt and 
 ### What should I check on a phone before publishing a senior living site built from this template?
 On the Senior Living Community Website template, check that the sticky header shows brand, Text size, and Menu on mobile, that the Text size button does not cause horizontal overflow or clipped labels, and that the care comparison, dining tabs, floor-plan switcher, and gallery lightbox remain keyboard- and touch-operable. Confirm the tour request form controls stay at least 52px high and that the aria-live confirmation is announced.
 
-### How do I build a senior living community website with AI?
+### How do I build a senior living community website template with AI?
 Copy the prompt from this page or run npx vibefather add senior-living-community-website, replace [BRAND], [LOCATION], [COMMUNITY_TYPE] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Senior Living Community Website demo?
+### Which AI model built the Senior Living Community Website template demo?
 The Full-service senior living case was built by Kimi K3.1 Pro in Kimi Code; the Memory care community case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Senior Living Community Website template use?
-Senior Living Community Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Senior Living Community Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Senior Living Community Website template for a client or a business?
-The Senior Living Community Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Senior Living Community Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Senior Living Community Website template work on mobile?
 Yes. Every Senior Living Community Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

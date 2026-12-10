@@ -73,17 +73,17 @@ The Reading Log & Book Highlights App is a Pro template, so its full prompt and 
 ### What should I change first when customizing the Reading Log & Book Highlights App template?
 Start with the variables in the content file: [BRAND] for the app name, [BRAND_SLUG] for the Markdown export filename, [READER_NAME] for the greeting, [DAILY_GOAL] for the reading ring target and [STREAK_LABEL] for the header badge. Then review the default bookshelf entries and sample quotes so the Reading, Finished and Want to Read tabs reflect your own library.
 
-### How do I build a reading log & book highlights app with AI?
+### How do I build a reading log & book highlights app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add reading-log-book-highlights-app, replace [BRAND], [BRAND_SLUG], [DAILY_GOAL] and [READER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Reading Log & Book Highlights App demo?
+### Which AI model built the Reading Log & Book Highlights App template demo?
 The FolioMark — Personal Reading & Highlights PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Reading Log & Book Highlights App template use?
-Reading Log & Book Highlights App is a single-page site built with React, Tailwind CSS and Vite, with micro-interactions, local storage and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Reading Log & Book Highlights App is a single-page website template tailored for productivity and habit tracker, built with Tailwind CSS, React and Vite and micro-interactions, local storage and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Reading Log & Book Highlights App template free to use?
-Reading Log & Book Highlights App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Reading Log & Book Highlights App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Reading Log & Book Highlights App template work on mobile?
 Yes. Every Reading Log & Book Highlights App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

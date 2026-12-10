@@ -84,19 +84,19 @@ The Virtual Pet Companion template includes two playable mini-games on one respo
 ### Is the Virtual Pet Companion template free to use for a personal project?
 The Virtual Pet Companion template is a free template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and demo source code. The template builds to static files with local fonts and assets, so it can be hosted anywhere that serves static sites.
 
-### How do I build a virtual pet companion with AI?
+### How do I build a virtual pet companion website template with AI?
 Copy the prompt from this page or run npx vibefather add virtual-pet-companion, replace [BRAND], [PET_NAME], [PET_KIND] and [HABITAT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Virtual Pet Companion demo?
+### Which AI model built the Virtual Pet Companion website template demo?
 The Moss bunny companion case was built by Kimi K3.1 Pro in Kimi Code; the Star cat companion case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Virtual Pet Companion template use?
-Virtual Pet Companion is a 3-page site built with React and Tailwind CSS, with generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Virtual Pet Companion website template use?
+Virtual Pet Companion is a 3-page website template tailored for fun & play, built with Tailwind CSS and React and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Virtual Pet Companion template for a client or a business?
-The Virtual Pet Companion prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Virtual Pet Companion website template for a client or a business?
+The Virtual Pet Companion website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Virtual Pet Companion template work on mobile?
+### Does the Virtual Pet Companion website template work on mobile?
 Yes. Every Virtual Pet Companion build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

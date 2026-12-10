@@ -17,9 +17,9 @@ A visible countdown is explicitly a browser-only demonstration. It starts from a
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Playful](../../styles/playful.md), [Brutalist](../../styles/brutalist.md) |
-| Effects | Drag & Physics, Scroll Animation, 3D / WebGL |
+| Effects | Scroll Animation, Drag & Physics, 3D / WebGL |
 | Stack | Vite + React + TypeScript + Vanilla CSS + three |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -90,19 +90,19 @@ The Running Shoe Product Launch Page is driven by four variables: BRAND, PRODUCT
 ### Can I use the Running Shoe Product Launch Page for client work or a commercial product?
 The Running Shoe Product Launch Page is a Pro template. Its brief, stack and variables are public, and Pro members get the full prompt and the source code of the demos. Commercial and client use requires Pro, while free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The page itself is a single-page launch site built with Vite, React, TypeScript, Vanilla CSS and three.
 
-### How do I build a running shoe product launch page with AI?
+### How do I build a running shoe product launch page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add running-shoe-product-launch-page, replace [BRAND], [PRODUCT], [WEIGHT_G] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Running Shoe Product Launch Page demo?
+### Which AI model built the Running Shoe Product Launch Page website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Everyday road runner case was built by GPT-6.1 Sol in Codex; the City training shoe case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Running Shoe Product Launch Page template use?
-Running Shoe Product Launch Page is a single-page site built with React, with drag & physics, scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Running Shoe Product Launch Page website template use?
+Running Shoe Product Launch Page is a single-page website template tailored for product launches and selling online, built with React and scroll animation, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Running Shoe Product Launch Page template free to use?
-Running Shoe Product Launch Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Running Shoe Product Launch Page website template free to use?
+Running Shoe Product Launch Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Running Shoe Product Launch Page template work on mobile?
+### Does the Running Shoe Product Launch Page website template work on mobile?
 Yes. Every Running Shoe Product Launch Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

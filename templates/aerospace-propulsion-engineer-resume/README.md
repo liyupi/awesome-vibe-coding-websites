@@ -73,17 +73,17 @@ The Hot-Fire Test Campaign Matrix is a filterable ledger of propulsion test camp
 ### Can I use this propulsion resume template for client work or commercial job boards?
 Commercial and client use of the Aerospace Propulsion Engineer Resume template requires Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, with the full prompt reserved for Pro members.
 
-### How do I build an aerospace propulsion engineer resume with AI?
+### How do I build an aerospace propulsion engineer resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add aerospace-propulsion-engineer-resume, replace [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Aerospace Propulsion Engineer Resume demo?
+### Which AI model built the Aerospace Propulsion Engineer Resume template demo?
 The Elena Marchetti, MS — Lead Liquid Propulsion Engineer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Aerospace Propulsion Engineer Resume template use?
-Aerospace Propulsion Engineer Resume is a single-page site built with React, Tailwind CSS and Vite, with dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Aerospace Propulsion Engineer Resume is a single-page website template tailored for job search and aerospace, built with Tailwind CSS, React and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Aerospace Propulsion Engineer Resume template free to use?
-Aerospace Propulsion Engineer Resume is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Aerospace Propulsion Engineer Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Aerospace Propulsion Engineer Resume template work on mobile?
 Yes. Every Aerospace Propulsion Engineer Resume build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

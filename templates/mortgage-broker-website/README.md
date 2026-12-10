@@ -78,17 +78,17 @@ Start with the five variables: set BRAND to your brokerage, BROKER to the named 
 ### Does the application form on the Mortgage Broker Website template send data anywhere?
 No. The three-step application starter on the Mortgage Broker Website template validates locally and saves a draft in the visitor's browser, and it states on the page that nothing is sent. It never asks for sensitive identity or banking data. There is no backend, no external API and no analytics, so connecting the form to a real intake system is work you add yourself after the build.
 
-### How do I build a mortgage broker website with AI?
+### How do I build a mortgage broker website template with AI?
 Copy the prompt from this page or run npx vibefather add mortgage-broker-website, replace [BRAND], [BROKER], [LOCATION] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Mortgage Broker Website demo?
+### Which AI model built the Mortgage Broker Website template demo?
 The First-time buyer mortgage case was built by Kimi K3.1 Pro in Kimi Code; the Self-employed buyer mortgage case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Mortgage Broker Website template use?
-Mortgage Broker Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mortgage Broker Website is a single-page website template tailored for data & metrics and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Mortgage Broker Website template for a client or a business?
-The Mortgage Broker Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Mortgage Broker Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Mortgage Broker Website template work on mobile?
 Yes. Every Mortgage Broker Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

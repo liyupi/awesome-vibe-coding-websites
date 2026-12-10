@@ -17,7 +17,7 @@ To adapt it, change the school, lesson title, course label, instructor and audie
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Interactive Explainer](../../types/explainer.md), [Slide Deck](../../types/slides.md) |
+| Site type | [Slide Deck](../../types/slides.md), [Interactive Explainer](../../types/explainer.md) |
 | Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
 | Effects | Page Transitions, Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + codemirror + @codemirror/view + @codemirror/state |
@@ -91,17 +91,17 @@ Set the school, lesson title, course label, instructor and audience at the top o
 ### Can learners draw on the slides and link to a specific slide?
 The Interactive Lesson Slides template includes drawing tools in the control bar below the stage, with pen marks that stay in the learner's browser. Every slide has its own URL, and the copy-link button puts that address on the clipboard so you can send one slide rather than the whole deck. On phones the outline becomes a drawer and the code panes stack, so the same links work on a smaller screen.
 
-### How do I build an interactive lesson slides with AI?
+### How do I build an interactive lesson slides template with AI?
 Copy the prompt from this page or run npx vibefather add interactive-lesson-slides, replace [BRAND], [LESSON_TITLE], [COURSE_LABEL] and [INSTRUCTOR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Interactive Lesson Slides demo?
+### Which AI model built the Interactive Lesson Slides template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Sorting lesson for beginners case was built by Claude Opus 5.5 in Claude Code; the Statistics session for teens case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Interactive Lesson Slides template use?
-Interactive Lesson Slides is a single-page site built with React and Tailwind CSS, with page transitions, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interactive Lesson Slides is a single-page website template tailored for teaching & explaining and education, built with Tailwind CSS and React and page transitions, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Interactive Lesson Slides template for a client or a business?
-The Interactive Lesson Slides prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Interactive Lesson Slides template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Interactive Lesson Slides template work on mobile?
 Yes. Every Interactive Lesson Slides build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -85,17 +85,17 @@ No. Every transaction and delivery event in the Food Delivery App template is si
 ### What can I change first to make the food delivery app example fit my restaurant group?
 Start with the restaurant and menu records in the content file: replace the invented kitchens, cuisines, ratings, fees and dishes with your own, then set BRAND, ACCENT and DELIVERY_AREA to match. The sample basket and tracking order are prefilled so every screen is inspectable on direct load, and both can be cleared or replayed. Keep the demo disclosures visible while it stays a prototype.
 
-### How do I build a food delivery app with AI?
+### How do I build a food delivery app template with AI?
 Copy the prompt from this page or run npx vibefather add food-delivery-app, replace [BRAND], [OCCASION], [AUDIENCE] and [DELIVERY_AREA] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Food Delivery App demo?
+### Which AI model built the Food Delivery App template demo?
 The Weeknight dinner delivery case was built by Kimi K3.1 Pro in Kimi Code; the Weekend lunch delivery case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Food Delivery App template use?
-Food Delivery App is a 4-page site built with React, Tailwind CSS and Motion, with page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Food Delivery App is a 4-page website template tailored for selling online, built with Tailwind CSS, React and Motion and page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Food Delivery App template for a client or a business?
-The Food Delivery App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Food Delivery App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Food Delivery App template work on mobile?
 Yes. Every Food Delivery App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

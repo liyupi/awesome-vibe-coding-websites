@@ -11,7 +11,7 @@ A breathtaking museum-grade interactive **Brass & Matte-Enamel Mechanical Pinwhe
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Warm](../../styles/warm.md), [Tactile](../../styles/tactile.md) |
 | Effects | Tactile Sound |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -71,19 +71,19 @@ Commercial and client use of the Mechanical Pinwheel Calculator Lab template req
 ### How does the sound work, and can visitors turn it off?
 The Mechanical Pinwheel Calculator Lab template synthesizes its audio with the Web Audio API: metallic gear-tooth ratchet bursts on each crank turn, detent clicks when levers slide or the carriage shifts, and a resonant brass bell when the register overflows or underflows. Sound unlocks on the first click and a mute toggle lets visitors silence the machine, with speed controls alongside.
 
-### How do I build a mechanical pinwheel calculator lab with AI?
+### How do I build a mechanical pinwheel calculator lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-pinwheel-calculator-lab, replace [BRAND], [MODEL_CODE] and [DEFAULT_FINISH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Mechanical Pinwheel Calculator Lab demo?
+### Which AI model built the Mechanical Pinwheel Calculator Lab website template demo?
 The Arithmo — Brass Mechanical Pinwheel Calculator case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Mechanical Pinwheel Calculator Lab template use?
-Mechanical Pinwheel Calculator Lab is a single-page site built with React, Tailwind CSS and Vite, with tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Mechanical Pinwheel Calculator Lab website template use?
+Mechanical Pinwheel Calculator Lab is a single-page website template tailored for interactive lab and interactive demo, built with Tailwind CSS, React and Vite and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Mechanical Pinwheel Calculator Lab template free to use?
-Mechanical Pinwheel Calculator Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Mechanical Pinwheel Calculator Lab website template free to use?
+Mechanical Pinwheel Calculator Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Mechanical Pinwheel Calculator Lab template work on mobile?
+### Does the Mechanical Pinwheel Calculator Lab website template work on mobile?
 Yes. Every Mechanical Pinwheel Calculator Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

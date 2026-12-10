@@ -85,19 +85,19 @@ The Paper Lantern Festival Page draws its whole scene with Canvas 2D, SVG and CS
 ### How do I adapt the Paper Lantern Festival Page for a community project or memorial gathering?
 Start from the alternate case in the template, which turns the same ritual into a harbor gathering about friendship, courage and homecomings. Set BRAND and FESTIVAL_NAME to your project, give RIVER_NAME a fitting fictional waterway, point HEADLINE and AUDIENCE at your participants, and choose WISH_THEMES that match the tone you want visitors to write in.
 
-### How do I build a paper lantern festival page with AI?
+### How do I build a paper lantern festival page website template with AI?
 Copy the prompt from this page or run npx vibefather add paper-lantern-festival-page, replace [BRAND], [FESTIVAL_NAME], [HEADLINE] and [RIVER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Paper Lantern Festival Page demo?
+### Which AI model built the Paper Lantern Festival Page website template demo?
 The Stillwater wish festival case was built by Kimi K3.1 Pro in Kimi Code; the Harbor of Small Tomorrows case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Paper Lantern Festival Page template use?
-Paper Lantern Festival Page is a single-page site built with React, with generative / canvas, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Paper Lantern Festival Page website template use?
+Paper Lantern Festival Page is a single-page website template tailored for fun & play and creative, built with React and generative / canvas, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Paper Lantern Festival Page template for a client or a business?
-The Paper Lantern Festival Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Paper Lantern Festival Page website template for a client or a business?
+The Paper Lantern Festival Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Paper Lantern Festival Page template work on mobile?
+### Does the Paper Lantern Festival Page website template work on mobile?
 Yes. Every Paper Lantern Festival Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

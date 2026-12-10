@@ -11,8 +11,8 @@ Quantum Computing Hardware Roadmap Deck is a ten-slide 16:9 deep physics-editori
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Interactive Explainer](../../types/explainer.md), [Slide Deck](../../types/slides.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md) |
+| Site type | [Slide Deck](../../types/slides.md), [Interactive Explainer](../../types/explainer.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -77,17 +77,17 @@ The Quantum Computing Hardware Roadmap Deck ships with a landscape @media print 
 ### Can I use the Quantum Computing Hardware Roadmap Deck for client work or a paid pitch?
 Commercial and client use of the Quantum Computing Hardware Roadmap Deck needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. This template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro.
 
-### How do I build a quantum computing hardware roadmap deck with AI?
+### How do I build a quantum computing hardware roadmap deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add quantum-computing-hardware-roadmap-deck, replace [BRAND], [PROCESSOR_NAME], [CHIEF_PHYSICIST] and [GATE_FIDELITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Quantum Computing Hardware Roadmap Deck demo?
+### Which AI model built the Quantum Computing Hardware Roadmap Deck template demo?
 The HelixQ Labs — Superconducting Roadmap case was built by MiniMax M4 in MiniMax Code; the CryoLattice — Fault-Tolerant QPU Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Quantum Computing Hardware Roadmap Deck template use?
-Quantum Computing Hardware Roadmap Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Quantum Computing Hardware Roadmap Deck is a single-page website template tailored for fundraising & pitches and product launches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Quantum Computing Hardware Roadmap Deck template free to use?
-Quantum Computing Hardware Roadmap Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Quantum Computing Hardware Roadmap Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Quantum Computing Hardware Roadmap Deck template work on mobile?
 Yes. Every Quantum Computing Hardware Roadmap Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

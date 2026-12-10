@@ -11,7 +11,7 @@ A crisp Swiss industrial-mobility 16:9 interactive web presentation deck built f
 | | |
 |---|---|
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,17 +73,17 @@ The Urban E-Cargo Fleet Pitch Deck template is written for urban mobility ventur
 ### Can I use the Urban E-Cargo Fleet Pitch Deck for a client or my own startup?
 The Urban E-Cargo Fleet Pitch Deck template is a Pro template. Pro members see the full prompt and get the source code of the demos, which covers commercial and client use. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only. You can install the template with the VibeFather command and edit the brand, fleet specification, raise badge and unit edge variables.
 
-### How do I build an urban E-Cargo fleet pitch deck with AI?
+### How do I build an urban E-Cargo fleet pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add urban-e-cargo-fleet-pitch-deck, replace [BRAND], [BRAND_SLUG], [FLEET_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Urban E-Cargo Fleet Pitch Deck demo?
+### Which AI model built the Urban E-Cargo Fleet Pitch Deck template demo?
 The KargoQuad — Swappable Urban E-Cargo Fleets case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Urban E-Cargo Fleet Pitch Deck template use?
-Urban E-Cargo Fleet Pitch Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Urban E-Cargo Fleet Pitch Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Urban E-Cargo Fleet Pitch Deck template free to use?
-Urban E-Cargo Fleet Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Urban E-Cargo Fleet Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Urban E-Cargo Fleet Pitch Deck template work on mobile?
 Yes. Every Urban E-Cargo Fleet Pitch Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

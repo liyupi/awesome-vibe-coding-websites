@@ -78,17 +78,17 @@ The Landscaping and Lawn Care Website is a single page with a header and garden 
 ### How do I turn the gallery and seasonal calendar on the Landscaping and Lawn Care Website into my own project photos and schedule?
 The gallery on the Landscaping and Lawn Care Website is a data-driven grid with category chips for All, Design & build, Lawn programs, Hardscape & paths, Lighting and Irrigation, so you replace the gallery items in the content file with your own photos, categories and locations. The seasonal calendar is a twelve-cell grid where each cell holds a month name, one crew task and one garden note, so you edit those entries to match what your crew actually does each month.
 
-### How do I build a landscaping and lawn care website with AI?
+### How do I build a landscaping and lawn care website template with AI?
 Copy the prompt from this page or run npx vibefather add landscaping-and-lawn-care-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Landscaping and Lawn Care Website demo?
+### Which AI model built the Landscaping and Lawn Care Website template demo?
 The Estate gardens, Fairview Hills case was built by Kimi K3.1 Pro in Kimi Code; the Neighborhood lawn care, Willow Bend case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Landscaping and Lawn Care Website template use?
-Landscaping and Lawn Care Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Landscaping and Lawn Care Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Landscaping and Lawn Care Website template for a client or a business?
-The Landscaping and Lawn Care Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Landscaping and Lawn Care Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Landscaping and Lawn Care Website template work on mobile?
 Yes. Every Landscaping and Lawn Care Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

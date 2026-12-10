@@ -11,7 +11,7 @@ An austere aerospace-engineering 16:9 interactive web presentation deck built fo
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,17 +73,17 @@ The live Apogee Forge demo of the Orbital Microgravity Foundry Deck was built wi
 ### How does the ZBLAN crystal purity simulator work in the deck?
 Slide 04 of the Orbital Microgravity Foundry Deck holds an interactive SVG that toggles between 1g Earth Gravity, which shows thermal convection bubbles and crystallization scatter, and 10⁻⁶g LEO Microgravity, which shows defect-free crystal alignment with 10x lower dB/km optical loss. It is a presentation aid for explaining why microgravity improves fluoride fiber purity, not a physics engine.
 
-### How do I build an orbital microgravity foundry deck with AI?
+### How do I build an orbital microgravity foundry deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add orbital-microgravity-foundry-deck, replace [BRAND], [BRAND_SLUG], [ORBIT_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Orbital Microgravity Foundry Deck demo?
+### Which AI model built the Orbital Microgravity Foundry Deck template demo?
 The Apogee Forge — Orbital Microgravity Foundry case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Orbital Microgravity Foundry Deck template use?
-Orbital Microgravity Foundry Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Orbital Microgravity Foundry Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Orbital Microgravity Foundry Deck template free to use?
-Orbital Microgravity Foundry Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Orbital Microgravity Foundry Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Orbital Microgravity Foundry Deck template work on mobile?
 Yes. Every Orbital Microgravity Foundry Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

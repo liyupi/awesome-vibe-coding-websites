@@ -27,10 +27,10 @@
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/mechanical-keyboard-switch-sound-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/mechanical-keyboard-switch-sound-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/euclidean-polymeter-groove-sequencer/bb26a4f5-3e2c-468f-a140-ede0ac02494f/shot_desktop.e80425e897.webp" width="100%" alt="Euclidean Polymeter Groove Sequencer website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/euclidean-polymeter-groove-sequencer">Euclidean Polymeter Groove Sequencer</a></b> <sup>PRO</sup><br>
-<sub>Tactile 6-track Euclidean polymeter drum &amp; acid bass synth with Web Audio engine, concentric SVG polygons, and MIDI export.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/euclidean-polymeter-groove-sequencer/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/enterprise-data-lakehouse-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/enterprise-data-lakehouse-pitch-deck/2022799e-f969-4a7a-b694-998a0912045d/shot_desktop.14ddad422e.webp" width="100%" alt="Enterprise Data Lakehouse Pitch Deck website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/enterprise-data-lakehouse-pitch-deck">Enterprise Data Lakehouse Pitch Deck</a></b> <sup>PRO</sup><br>
+<sub>Interactive 16:9 dark-steel data lakehouse investor deck with a 500TB query latency simulator, decoupled architecture, and TCO model.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/enterprise-data-lakehouse-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/enterprise-data-lakehouse-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -41,10 +41,10 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/low-earth-optical-satellite-mesh-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/low-earth-optical-satellite-mesh-deck/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/enterprise-data-lakehouse-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/enterprise-data-lakehouse-pitch-deck/2022799e-f969-4a7a-b694-998a0912045d/shot_desktop.14ddad422e.webp" width="100%" alt="Enterprise Data Lakehouse Pitch Deck website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
-<b><a href="../templates/enterprise-data-lakehouse-pitch-deck">Enterprise Data Lakehouse Pitch Deck</a></b> <sup>PRO</sup><br>
-<sub>Interactive 16:9 dark-steel data lakehouse investor deck with a 500TB query latency simulator, decoupled architecture, and TCO model.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/enterprise-data-lakehouse-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/enterprise-data-lakehouse-pitch-deck/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/euclidean-polymeter-groove-sequencer/bb26a4f5-3e2c-468f-a140-ede0ac02494f/shot_desktop.e80425e897.webp" width="100%" alt="Euclidean Polymeter Groove Sequencer website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/euclidean-polymeter-groove-sequencer">Euclidean Polymeter Groove Sequencer</a></b> <sup>PRO</sup><br>
+<sub>Tactile 6-track Euclidean polymeter drum &amp; acid bass synth with Web Audio engine, concentric SVG polygons, and MIDI export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/euclidean-polymeter-groove-sequencer/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -55,52 +55,52 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-ambient-soundscape-field-mixer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-ambient-soundscape-field-mixer/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/spatial-audio-synth-patch-bay-lab/60c104d9-8549-4cc9-b734-b6862206e7c6/shot_desktop.6805468248.webp" width="100%" alt="Spatial Audio Synth Patch Bay Lab website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/spatial-audio-synth-patch-bay-lab">Spatial Audio Synth Patch Bay Lab</a></b> <sup>PRO</sup><br>
+<sub>Web Audio modular Eurorack synthesizer with draggable rotary knobs, clickable SVG patch cables, 3D XY panner, and oscilloscope.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/spatial-audio-synth-patch-bay-lab/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/clean-energy-microgrid-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/clean-energy-microgrid-dashboard/b3e5ba94-c844-4c8b-a248-b8d4f5212884/shot_desktop.93c70d00bf.webp" width="100%" alt="Clean Energy Microgrid Dashboard website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/clean-energy-microgrid-dashboard">Clean Energy Microgrid Dashboard</a></b> <sup>PRO</sup><br>
 <sub>Industrial SCADA solar, battery &amp; EV microgrid operations console with live animated SVG power flow, island mode, and breaker controls.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/clean-energy-microgrid-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/clean-energy-microgrid-dashboard/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/studio-acoustic-room-mode-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/studio-acoustic-room-mode-simulator/49d0f47b-ad18-4a63-95c1-49aba2806a9d/shot_desktop.b373120a9a.webp" width="100%" alt="Studio Acoustic Room Mode Simulator website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/studio-acoustic-room-mode-simulator">Studio Acoustic Room Mode Simulator</a></b> <sup>PRO</sup><br>
 <sub>Tactile studio acoustics lab plotting 30-300Hz room modes, 2D standing-wave pressure heatmaps, bass traps, and Web Audio.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/studio-acoustic-room-mode-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/studio-acoustic-room-mode-simulator/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/camera-lens-optical-depth-of-field-lab/0766a1f4-8015-488d-bc9c-7cba4701371a/shot_desktop.392c019e73.webp" width="100%" alt="Camera Lens Optical Depth-of-Field Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/camera-lens-optical-depth-of-field-lab">Camera Lens Optical Depth-of-Field Lab</a></b> <sup>PRO</sup><br>
 <sub>Tactile machined-aluminum optical lens lab with live 9-blade SVG aperture iris, focal raytrace cone, and Canvas bokeh preview.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/camera-lens-optical-depth-of-field-lab/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/custom-titanium-gravel-bike-framebuilder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/custom-titanium-gravel-bike-framebuilder/a8c8de52-4ea0-45d7-9b7d-513721e26576/shot_desktop.067f616669.webp" width="100%" alt="Custom Titanium Gravel Bike Framebuilder website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/custom-titanium-gravel-bike-framebuilder">Custom Titanium Gravel Bike Framebuilder</a></b> <sup>PRO</sup><br>
 <sub>Real-photo bespoke TIG-welded titanium gravel framebuilder with live Stack/Reach geometry CAD SVG and build configurator.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/custom-titanium-gravel-bike-framebuilder?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/custom-titanium-gravel-bike-framebuilder/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/geothermal-baseload-power-plant-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/geothermal-baseload-power-plant-deck/c90a5425-ac9a-4da9-a0af-ca37f43b2933/shot_desktop.b064363c39.webp" width="100%" alt="Geothermal Baseload Power Plant Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/geothermal-baseload-power-plant-deck">Geothermal Baseload Power Plant Deck</a></b> <sup>PRO</sup><br>
 <sub>16:9 enhanced geothermal energy pitch deck with interactive well-depth thermal explorer and data-center PPA LCOE simulator.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/geothermal-baseload-power-plant-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/geothermal-baseload-power-plant-deck/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tactile-polyrhythm-metronome-trainer-lab/755b8aea-2dff-4ba5-848e-a2dd4556f7d7/shot_desktop.aac6d4617b.webp" width="100%" alt="Tactile Polyrhythm Metronome Trainer Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/tactile-polyrhythm-metronome-trainer-lab">Tactile Polyrhythm Metronome Trainer Lab</a></b> <sup>PRO</sup><br>
 <sub>Horological Web Audio API polyrhythm trainer with rotating beat rings, rotary aluminum BPM dial, Tap Tempo, and speed ramp.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-polyrhythm-metronome-trainer-lab/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/spatial-audio-synth-patch-bay-lab/60c104d9-8549-4cc9-b734-b6862206e7c6/shot_desktop.6805468248.webp" width="100%" alt="Spatial Audio Synth Patch Bay Lab website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/spatial-audio-synth-patch-bay-lab">Spatial Audio Synth Patch Bay Lab</a></b> <sup>PRO</sup><br>
-<sub>Web Audio modular Eurorack synthesizer with draggable rotary knobs, clickable SVG patch cables, 3D XY panner, and oscilloscope.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/spatial-audio-synth-patch-bay-lab/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

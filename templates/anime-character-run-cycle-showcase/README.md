@@ -85,19 +85,19 @@ The Anime Character Run Cycle Showcase template is free. Its prompt and the DESI
 ### What happens if my browser cannot start WebGL on the run cycle stage?
 The Anime Character Run Cycle Showcase template falls back to a code-drawn four-pose figure instead of a blank page. Pause, the 0.35x speed, the phase scrubber and the hair and uniform color pickers keep working on that fallback. The orbit controls and the three camera presets need WebGL, so on a machine without it you get the poses and the teaching notes rather than the moving lane.
 
-### How do I build an anime character run cycle showcase with AI?
+### How do I build an anime character run cycle showcase website template with AI?
 Copy the prompt from this page or run npx vibefather add anime-character-run-cycle-showcase, replace [BRAND], [CHARACTER], [ROLE] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Anime Character Run Cycle Showcase demo?
+### Which AI model built the Anime Character Run Cycle Showcase website template demo?
 The Sprinter timing studio case was built by Grok 4.7 in Grok Build; the Courier night class case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Anime Character Run Cycle Showcase template use?
-Anime Character Run Cycle Showcase is a 2-page site built with Plain HTML and Three.js, with drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Anime Character Run Cycle Showcase website template use?
+Anime Character Run Cycle Showcase is a 2-page website template tailored for teaching & explaining and fun & play, built with Three.js and Plain HTML and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Anime Character Run Cycle Showcase template for a client or a business?
-The Anime Character Run Cycle Showcase prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Anime Character Run Cycle Showcase website template for a client or a business?
+The Anime Character Run Cycle Showcase website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Anime Character Run Cycle Showcase template work on mobile?
+### Does the Anime Character Run Cycle Showcase website template work on mobile?
 Yes. Every Anime Character Run Cycle Showcase build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

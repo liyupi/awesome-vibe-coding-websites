@@ -73,17 +73,17 @@ Rewrite the six variables: CANDIDATE_NAME, ROLE_TITLE, LOCATION, EMAIL, SPECIALT
 ### How do I get the Staff Compiler Engineer ATS Resume template into a project?
 Run npx vibefather add staff-compiler-engineer-ats-resume to pull the Staff Compiler Engineer ATS Resume template into your project. It builds on Vite, React, TypeScript and Tailwind CSS with lucide-react and bundled fonts, and npm run build produces static files in dist with no backend or external APIs. The demo on this page was built by Gemini 4 Neon in Antigravity, and you can direct any AI coding agent you use to follow the published prompt.
 
-### How do I build a staff compiler engineer ATS resume with AI?
+### How do I build a staff compiler engineer ATS resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add staff-compiler-engineer-ats-resume, replace [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Staff Compiler Engineer ATS Resume demo?
+### Which AI model built the Staff Compiler Engineer ATS Resume template demo?
 The Tomasz Kowalski — Staff Compiler & Runtime Architect case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Staff Compiler Engineer ATS Resume template use?
-Staff Compiler Engineer ATS Resume is a single-page site built with React, Tailwind CSS and Vite, with dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Staff Compiler Engineer ATS Resume is a single-page website template tailored for job search and devtools, built with Tailwind CSS, React and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Staff Compiler Engineer ATS Resume template free to use?
-Staff Compiler Engineer ATS Resume is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Staff Compiler Engineer ATS Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Staff Compiler Engineer ATS Resume template work on mobile?
 Yes. Every Staff Compiler Engineer ATS Resume build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

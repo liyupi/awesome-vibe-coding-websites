@@ -12,8 +12,8 @@ An architectural-monograph 12-slide 16:9 interactive web presentation for a fict
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md), [Real Estate](../../types/real-estate.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
-| Effects | Custom Svg, Micro-interactions |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
+| Effects | Custom SVG, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -85,17 +85,17 @@ Start with the five variables: BRAND for your sponsor firm, PROJECT for the prop
 ### Are the return figures in the Real Estate Investment Offering Deck real or illustrative?
 The figures in the Real Estate Investment Offering Deck template are illustrative sample figures, not investment projections or performance claims. The default deck shows a Target Net IRR of 18.4%, an Equity Multiple of 2.15x and a 42-Month Horizon, all clearly marked as illustrative. Replace them with your own numbers and keep the illustrative labeling so investors understand the model is a demonstration.
 
-### How do I build a real estate investment offering deck with AI?
+### How do I build a real estate investment offering deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add real-estate-investment-offering-deck, replace [BRAND], [PROJECT], [DISTRICT] and [OFFERING_SIZE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Real Estate Investment Offering Deck demo?
+### Which AI model built the Real Estate Investment Offering Deck template demo?
 The Riverside heritage warehouse conversion case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Harbor North urban redevelopment case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Real Estate Investment Offering Deck template use?
-Real Estate Investment Offering Deck is a single-page site built with React, Tailwind CSS and Vite, with custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Real Estate Investment Offering Deck is a single-page website template tailored for data & metrics and pitch deck, built with Tailwind CSS, React and Vite and custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Real Estate Investment Offering Deck template free to use?
-Real Estate Investment Offering Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Real Estate Investment Offering Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Real Estate Investment Offering Deck template work on mobile?
 Yes. Every Real Estate Investment Offering Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -77,17 +77,17 @@ Start with the four variables in the Draw Battle Simulator Game template: BRAND 
 ### Is the Draw Battle Simulator Game template free to use?
 The Draw Battle Simulator Game template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and play with it yourself. Commercial or client use needs Pro, and Pro is also what gives you the full source code of the demos. You can run npx vibefather add draw-battle-simulator-game to pull the template into a project.
 
-### How do I build a draw battle simulator game with AI?
+### How do I build a draw battle simulator game template with AI?
 Copy the prompt from this page or run npx vibefather add draw-battle-simulator-game, replace [BRAND], [RED_TEAM], [BLUE_TEAM] and [MAP_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Draw Battle Simulator Game demo?
+### Which AI model built the Draw Battle Simulator Game template demo?
 The Banner Sketch (Scarlet vs Azure) case was built by GPT-6.2 Sol in Codex; the Meadow Clash (Crimson vs Cobalt) case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Draw Battle Simulator Game template use?
-Draw Battle Simulator Game is a single-page site built with React, Vite and Canvas, with canvas simulation, flocking and confetti. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Draw Battle Simulator Game is a single-page website template tailored for play game and entertainment, built with React, Vite and Canvas and canvas simulation, flocking and confetti. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Draw Battle Simulator Game template for a client or a business?
-The Draw Battle Simulator Game prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Draw Battle Simulator Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Draw Battle Simulator Game template work on mobile?
 Yes. Every Draw Battle Simulator Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

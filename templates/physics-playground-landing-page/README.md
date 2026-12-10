@@ -11,7 +11,7 @@ This is a one-page landing site for a design tool where the first screen is some
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
 | Style | [Playful](../../styles/playful.md), [Brutalist](../../styles/brutalist.md) |
 | Effects | Marquee, Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + vanilla TypeScript + Tailwind CSS 3.4 + lucide |
@@ -84,19 +84,19 @@ Start with the Physics Playground Landing Page template's four variables: set BR
 ### What should I check on the page before publishing a site built from this template?
 Check that the hero still reads clearly once the letters settle, that the six feature cards and three pricing plans match your offer, and that the sign-up panel stores submissions locally as the template intends. Test dragging and throwing on a touchscreen, confirm the Enable tilt button appears only where the browser asks for permission, and make sure the FAQ answers are yours rather than placeholder copy.
 
-### How do I build a physics playground landing page with AI?
+### How do I build a physics playground landing page website template with AI?
 Copy the prompt from this page or run npx vibefather add physics-playground-landing-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [HERO_WORD] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Physics Playground Landing Page demo?
+### Which AI model built the Physics Playground Landing Page website template demo?
 The Collaborative design canvas case was built by Claude Opus 5.5 in Claude Code; the Beat-making app case was built by Claude Sonnet 5.5 in Cursor; the Collaborative design canvas case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Physics Playground Landing Page template use?
-Physics Playground Landing Page is a single-page site built with Plain HTML and Tailwind CSS, with marquee, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Physics Playground Landing Page website template use?
+Physics Playground Landing Page is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS and Plain HTML and marquee, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Physics Playground Landing Page template for a client or a business?
-The Physics Playground Landing Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Physics Playground Landing Page website template for a client or a business?
+The Physics Playground Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Physics Playground Landing Page template work on mobile?
+### Does the Physics Playground Landing Page website template work on mobile?
 Yes. Every Physics Playground Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

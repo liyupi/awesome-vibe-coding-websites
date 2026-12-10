@@ -11,8 +11,8 @@ A serene architectural flagship for a fictional mountain sake kura brewery craft
 | | |
 |---|---|
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
-| Site type | [Restaurant](../../types/restaurant.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Restaurant](../../types/restaurant.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -90,19 +90,19 @@ The Artisan Sake Brewery Tasting House template pairs six quiet winter-brewery p
 ### Who is the Artisan Sake Brewery Tasting House template suited to?
 The Artisan Sake Brewery Tasting House template suits craft sake breweries, artisanal beverage tasting rooms, heritage Japanese culinary ateliers and hospitality brand flagships. Its editorial, minimal and luxury styling keeps the focus on winter stillness, brewing discipline and ceramic craft. Four live demos were built from the prompt by GLM-5.4 in ZCode, MiniMax M4 in MiniMax Code, Kimi K3.1 Pro in Kimi Code and GPT-6.2 Sol in Codex, so you can compare how each agent interpreted the brief.
 
-### How do I build an artisan sake brewery tasting house with AI?
+### How do I build an artisan sake brewery tasting house website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisan-sake-brewery-tasting-house, replace [BRAND], [BREWERY_REGION], [HERO_HEADLINE] and [FLIGHT_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Artisan Sake Brewery Tasting House demo?
+### Which AI model built the Artisan Sake Brewery Tasting House website template demo?
 The Sugi & Snow — Alpine Kura case was built by MiniMax M4 in MiniMax Code; the Kura Yukimi — Mountain Sake House case was built by GLM-5.4 in ZCode; the Kura Yukimi — Mountain Sake House case was built by GPT-6.2 Sol in Codex; the Sugi & Snow — Alpine Kura case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Artisan Sake Brewery Tasting House template use?
-Artisan Sake Brewery Tasting House is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Artisan Sake Brewery Tasting House website template use?
+Artisan Sake Brewery Tasting House is a single-page website template tailored for bookings & reservations and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Artisan Sake Brewery Tasting House template free to use?
-Artisan Sake Brewery Tasting House is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Artisan Sake Brewery Tasting House website template free to use?
+Artisan Sake Brewery Tasting House is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Artisan Sake Brewery Tasting House template work on mobile?
+### Does the Artisan Sake Brewery Tasting House website template work on mobile?
 Yes. Every Artisan Sake Brewery Tasting House build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -85,19 +85,19 @@ Start with BRAND, ACCENT and CURRENCY so the wordmark, buttons and price formatt
 ### Can I host the Live Shopping Stream Page on static hosting, and does it keep the cart after a reload?
 The Live Shopping Stream Page builds to static files in a dist folder, so any static host serves it without server code. Cart lines, the claimed coupon, user chat messages and the coupon deadline persist in localStorage under a key derived from BRAND, and stored quantities are checked against current stock when the page loads.
 
-### How do I build a live shopping stream page with AI?
+### How do I build a live shopping stream page website template with AI?
 Copy the prompt from this page or run npx vibefather add live-shopping-stream-page, replace [BRAND], [SHOW_TITLE], [AUDIENCE] and [HOST_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Live Shopping Stream Page demo?
+### Which AI model built the Live Shopping Stream Page website template demo?
 The Cozy home edit case was built by Kimi K3.1 Pro in Kimi Code; the Calm workspace edit case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Live Shopping Stream Page template use?
-Live Shopping Stream Page is a single-page site built with React, Tailwind CSS and Motion, with parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Live Shopping Stream Page website template use?
+Live Shopping Stream Page is a single-page website template tailored for fun & play and selling online, built with Tailwind CSS, React and Motion and parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Live Shopping Stream Page template for a client or a business?
-The Live Shopping Stream Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Live Shopping Stream Page website template for a client or a business?
+The Live Shopping Stream Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Live Shopping Stream Page template work on mobile?
+### Does the Live Shopping Stream Page website template work on mobile?
 Yes. Every Live Shopping Stream Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

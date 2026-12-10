@@ -84,19 +84,19 @@ The Nutritionist Website with Plate Builder template includes a booking sample w
 ### Can I swap the plate builder for a different interactive tool on the Nutritionist Website with Plate Builder?
 Yes. The Nutritionist Website with Plate Builder template is built so the plate ring can be replaced with another simple visual tool while the structure holds: hero, services, a three-step how-coaching-works explanation, package pricing, a three-recipe preview, client quotes, an about block and a booking sample. This makes the layout useful for any coach-with-packages practice, such as cooking teachers, meal-prep studios or wellness practitioners.
 
-### How do I build a nutritionist website with plate builder with AI?
+### How do I build a nutritionist website with plate builder website template with AI?
 Copy the prompt from this page or run npx vibefather add nutritionist-website-with-plate-builder, replace [BRAND], [PRACTITIONER], [CITY] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Nutritionist Website with Plate Builder demo?
+### Which AI model built the Nutritionist Website with Plate Builder website template demo?
 The Kids cooking club case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Nutrition coach June Calloway case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Nutritionist Website with Plate Builder template use?
-Nutritionist Website with Plate Builder is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Nutritionist Website with Plate Builder website template use?
+Nutritionist Website with Plate Builder is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Nutritionist Website with Plate Builder template for a client or a business?
-The Nutritionist Website with Plate Builder prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Nutritionist Website with Plate Builder website template for a client or a business?
+The Nutritionist Website with Plate Builder website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Nutritionist Website with Plate Builder template work on mobile?
+### Does the Nutritionist Website with Plate Builder website template work on mobile?
 Yes. Every Nutritionist Website with Plate Builder build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

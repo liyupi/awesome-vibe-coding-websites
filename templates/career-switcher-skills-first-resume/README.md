@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/career-switcher-skills-first-resume/6b141bd6-0720-47a9-b111-0dcabb83c875/webp.a9d22d6f26.webp" width="100%" alt="Career Switcher Skills First Resume — Skills-First Dual-Mode Career Pivot Resume built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A purpose-built dual-mode online resume and ATS-compliant A4/Letter PDF CV designed for professionals making a deliberate career transition (such as Architecture or Education into Product Management or UX Design). Instead of burying target readiness under an unrelated chronological timeline, the interactive view leads with a clickable Transferable Competency Bridge Mapper and expandable Hands-On Capstone Proofs, while a single click switches into strict high-contrast ATS Print Mode with clean @media print pagination and one-click Markdown export.
 
@@ -13,7 +13,7 @@ A purpose-built dual-mode online resume and ATS-compliant A4/Letter PDF CV desig
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Resume & CV](../../types/resume.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
-| Effects | Print Pdf, Interactive Filter, Dual Mode |
+| Effects | Print PDF, Interactive Filter, Dual Mode |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -56,17 +56,17 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a career switcher skills first resume with AI?
+### How do I build a career switcher skills first resume template with AI?
 Copy the prompt from this page or run npx vibefather add career-switcher-skills-first-resume, replace [BRAND], [PIVOT_HEADLINE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Career Switcher Skills First Resume demo?
+### Which AI model built the Career Switcher Skills First Resume template demo?
 The Marcus Chen — High School Physics to Data Analyst case was built by MiniMax M4 in MiniMax Code; the Elena Vance — Architect to Product Manager case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Career Switcher Skills First Resume template use?
-Career Switcher Skills First Resume is a single-page site built with React, Tailwind CSS and Vite, with print pdf, interactive filter and dual mode. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Career Switcher Skills First Resume is a single-page website template tailored for career pivot and job search, built with Tailwind CSS, React and Vite and print pdf, interactive filter and dual mode. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Career Switcher Skills First Resume template for a client or a business?
-The Career Switcher Skills First Resume prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Career Switcher Skills First Resume template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Career Switcher Skills First Resume template work on mobile?
 Yes. Every Career Switcher Skills First Resume build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

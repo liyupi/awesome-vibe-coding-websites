@@ -11,8 +11,8 @@ A single-page site for an EV charging network, drawn entirely in code — no pho
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
+| Style | [Minimal](../../styles/minimal.md), [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
@@ -77,17 +77,17 @@ Yes. A second live demo of the EV Charging Network Website template turns the sa
 ### What should I change first in the EV Charging Network Website template?
 Start with the content file: set BRAND, CITY, RATE and STATIONS, then replace the fourteen sample stations with your own names, speeds and states so the map filters show real options. Next, rewrite the pricing tariff table and fleet cards for your product, and point the host-a-charger form at your own intake process. The host form saves to local storage only and says so, so connect it before launch.
 
-### How do I build an EV charging network website with AI?
+### How do I build an EV charging network website template with AI?
 Copy the prompt from this page or run npx vibefather add ev-charging-network-website, replace [BRAND], [CITY], [RATE] and [STATIONS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the EV Charging Network Website demo?
+### Which AI model built the EV Charging Network Website template demo?
 The E-bike share network case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the EV charging network case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the EV Charging Network Website template use?
-EV Charging Network Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+EV Charging Network Website is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the EV Charging Network Website template for a client or a business?
-The EV Charging Network Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The EV Charging Network Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the EV Charging Network Website template work on mobile?
 Yes. Every EV Charging Network Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

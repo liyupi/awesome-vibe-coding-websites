@@ -84,17 +84,17 @@ Five variables carry the naming: BRAND is the game title, OPERATOR the range ope
 ### Can I reuse the Sci-Fi Arena Wave Survival Game as a static demo or student project?
 The Sci-Fi Arena Wave Survival Game builds to static files with no backend, server code or external APIs, so a developer or student can host it anywhere and reuse the lamps, bars and wave loop as a demo. The prompt and DESIGN.md are free for personal, non-commercial use; commercial or client work needs Pro, which also brings the source code.
 
-### How do I build a Sci-Fi arena wave survival game with AI?
+### How do I build a Sci-Fi arena wave survival game template with AI?
 Copy the prompt from this page or run npx vibefather add sci-fi-arena-wave-survival-game, replace [BRAND], [OPERATOR], [ARENA] and [WEAPON] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Sci-Fi Arena Wave Survival Game demo?
+### Which AI model built the Sci-Fi Arena Wave Survival Game template demo?
 The Sodium yard range case was built by Grok 4.7 in Grok Build; the Brick kiln range case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Sci-Fi Arena Wave Survival Game template use?
-Sci-Fi Arena Wave Survival Game is a single-page site built with Three.js and Tailwind CSS, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Sci-Fi Arena Wave Survival Game is a single-page website template tailored for fun & play, built with Three.js and Tailwind CSS and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Sci-Fi Arena Wave Survival Game template for a client or a business?
-The Sci-Fi Arena Wave Survival Game prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Sci-Fi Arena Wave Survival Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Sci-Fi Arena Wave Survival Game template work on mobile?
 Yes. Every Sci-Fi Arena Wave Survival Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -90,19 +90,19 @@ The final step of the How Large Language Models Work template hands the reader a
 ### What can I use the How Large Language Models Work template for commercially?
 The How Large Language Models Work template is a Pro template: the brief, stack and variables are public, the full prompt is visible to Pro members, and the demo source code comes with Pro. Commercial and client use, such as a paid course or a company explainer page, requires Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use.
 
-### How do I build a how large language models work with AI?
+### How do I build a how large language models work website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add how-large-language-models-work, replace [BRAND], [TOPIC], [EXAMPLE_SENTENCE] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the How Large Language Models Work demo?
+### Which AI model built the How Large Language Models Work website template demo?
 The Next-word prediction case was built by Claude Opus 5.5 in Claude Code; the Code completion case was built by Claude Sonnet 5.5 in Claude Code; the Next-word prediction case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the How Large Language Models Work template use?
-How Large Language Models Work is a single-page site built with GSAP, React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the How Large Language Models Work website template use?
+How Large Language Models Work is a single-page website template tailored for teaching & explaining and ai, built with GSAP, Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the How Large Language Models Work template free to use?
-How Large Language Models Work is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the How Large Language Models Work website template free to use?
+How Large Language Models Work is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the How Large Language Models Work template work on mobile?
+### Does the How Large Language Models Work website template work on mobile?
 Yes. Every How Large Language Models Work build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

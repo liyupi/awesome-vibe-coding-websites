@@ -83,17 +83,17 @@ The Retro Roller Rink Website template lists three packages: Little Wheels at $1
 ### Can I use the Retro Roller Rink Website photos for my own venue?
 The five warm editorial photographs in the Retro Roller Rink Website template are AI-generated placeholders for one fictional 1970s rink, not a real address. Replace them with your own venue photography in the same burnt orange, mustard and avocado palette and keep the arch-cropped hero as rink architecture rather than a face, so the layout and lighting treatment stay consistent.
 
-### How do I build a retro roller rink website with AI?
+### How do I build a retro roller rink website template with AI?
 Copy the prompt from this page or run npx vibefather add retro-roller-rink-website, replace [BRAND], [CITY], [ADDRESS] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Retro Roller Rink Website demo?
+### Which AI model built the Retro Roller Rink Website template demo?
 The Neighborhood roller rink case was built by GPT-6.1 Sol in Codex; the Community skate hall case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Retro Roller Rink Website template use?
-Retro Roller Rink Website is a single-page site built with React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Retro Roller Rink Website is a single-page website template tailored for bookings & reservations and lead generation, built with React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Retro Roller Rink Website template for a client or a business?
-The Retro Roller Rink Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Retro Roller Rink Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Retro Roller Rink Website template work on mobile?
 Yes. Every Retro Roller Rink Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -13,7 +13,7 @@ A serene, ultra-tactile zero-bezel daylight mobile PWA crafted for gongfu and we
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
 | Style | [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md), [Daylight](../../styles/daylight.md) |
-| Effects | Tactile Sound, Offline Pwa |
+| Effects | Tactile Sound, Offline PWA |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -71,17 +71,17 @@ The Gongfu Tea Brewing Timer App ships with an 8-cultivar loose-leaf library and
 ### Can I use the Gongfu Tea Brewing Timer App for a tea shop or client project?
 The Gongfu Tea Brewing Timer App is a Pro template. Pro membership shows the full prompt to members, includes the source code of the demos, and covers commercial and client use. Free prompts and DESIGN.md files are for personal, non-commercial use under CC BY-NC 4.0. A tea shop could rebrand the app, swap in its own cultivars and link the journal to its own tasting program.
 
-### How do I build a gongfu tea brewing timer app with AI?
+### How do I build a gongfu tea brewing timer app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add gongfu-tea-brewing-timer-app, replace [BRAND], [DEFAULT_TEA] and [DEFAULT_VESSEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Gongfu Tea Brewing Timer App demo?
+### Which AI model built the Gongfu Tea Brewing Timer App template demo?
 The GaiwanNote — Gongfu Tea Steep Timer PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Gongfu Tea Brewing Timer App template use?
-Gongfu Tea Brewing Timer App is a single-page site built with React, Tailwind CSS and Vite, with tactile sound and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Gongfu Tea Brewing Timer App is a single-page website template tailored for utility and food drink, built with Tailwind CSS, React and Vite and tactile sound and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Gongfu Tea Brewing Timer App template free to use?
-Gongfu Tea Brewing Timer App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Gongfu Tea Brewing Timer App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Gongfu Tea Brewing Timer App template work on mobile?
 Yes. Every Gongfu Tea Brewing Timer App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

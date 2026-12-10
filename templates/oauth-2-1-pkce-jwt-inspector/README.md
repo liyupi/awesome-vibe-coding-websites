@@ -11,7 +11,7 @@ A daylight Swiss security engineering console running 100% locally in the browse
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [SaaS](../../types/saas.md), [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ The OAuth 2.1 PKCE & JWT Inspector exports copy-ready TypeScript Web Crypto veri
 ### Can I use the OAuth 2.1 PKCE & JWT Inspector for client work or an internal security tool?
 Commercial and client use of the OAuth 2.1 PKCE & JWT Inspector needs a Pro plan, and the template is a Pro template. Pro members see the full prompt, the stack and the source code of the demo, so a team can rebrand the workbench for an internal security portal or a client-facing token debugger. Free prompts and DESIGN.md files are for personal, non-commercial use only.
 
-### How do I build an OAuth 2.1 PKCE & JWT inspector with AI?
+### How do I build an OAuth 2.1 PKCE & JWT inspector website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add oauth-2-1-pkce-jwt-inspector, replace [BRAND], [BRAND_SLUG], [PRIVACY_BADGE] and [ISSUER_SAMPLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the OAuth 2.1 PKCE & JWT Inspector demo?
+### Which AI model built the OAuth 2.1 PKCE & JWT Inspector website template demo?
 The TokenLens — OAuth 2.1 PKCE & JWT Security Workbench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the OAuth 2.1 PKCE & JWT Inspector template use?
-OAuth 2.1 PKCE & JWT Inspector is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the OAuth 2.1 PKCE & JWT Inspector website template use?
+OAuth 2.1 PKCE & JWT Inspector is a single-page website template tailored for security and developer tools, built with Tailwind CSS, React and Vite and interactive diagram and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the OAuth 2.1 PKCE & JWT Inspector template free to use?
-OAuth 2.1 PKCE & JWT Inspector is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the OAuth 2.1 PKCE & JWT Inspector website template free to use?
+OAuth 2.1 PKCE & JWT Inspector is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the OAuth 2.1 PKCE & JWT Inspector template work on mobile?
+### Does the OAuth 2.1 PKCE & JWT Inspector website template work on mobile?
 Yes. Every OAuth 2.1 PKCE & JWT Inspector build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

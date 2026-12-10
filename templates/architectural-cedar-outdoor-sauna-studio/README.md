@@ -12,7 +12,7 @@ A serene luxury architectural craft website for a bespoke Nordic-Japanese outdoo
 |---|---|
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
 | Site type | [Industry](../../types/industry.md) |
-| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Japanese](../../styles/japanese.md) |
+| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Japanese](../../styles/japanese.md) |
 | Effects | Tactile Sound, Interactive Diagram, Interactive Configurator |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -78,19 +78,19 @@ The Architectural Cedar Outdoor Sauna Studio template ships with four hosted rea
 ### What is the hot-cold contrast session timer in the Architectural Cedar Outdoor Sauna Studio template?
 The Architectural Cedar Outdoor Sauna Studio template includes an interactive Hot-Cold Contrast Session Timer that guides visitors through alternating sauna and cold-plunge rounds. It plays a copper singing-bowl transition chime synthesized with the Web Audio API, so the ritual feels calm and tactile without needing any audio files, external APIs or backend. It sits alongside the Site Allocation Sheet saved in localStorage.
 
-### How do I build an architectural cedar outdoor sauna studio with AI?
+### How do I build an architectural cedar outdoor sauna studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architectural-cedar-outdoor-sauna-studio, replace [BRAND], [BRAND_SLUG], [CITY] and [TIMBER_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Architectural Cedar Outdoor Sauna Studio demo?
+### Which AI model built the Architectural Cedar Outdoor Sauna Studio website template demo?
 The Sora Timber Baths — Nordic-Hinoki Cabins case was built by GPT-6.2 Sol in Codex; the Kumo & Cedar — Architectural Garden Saunas case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Architectural Cedar Outdoor Sauna Studio template use?
-Architectural Cedar Outdoor Sauna Studio is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, interactive diagram and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Architectural Cedar Outdoor Sauna Studio website template use?
+Architectural Cedar Outdoor Sauna Studio is a single-page website template tailored for showcase and luxury craft, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Architectural Cedar Outdoor Sauna Studio template free to use?
-Architectural Cedar Outdoor Sauna Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Architectural Cedar Outdoor Sauna Studio website template free to use?
+Architectural Cedar Outdoor Sauna Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Architectural Cedar Outdoor Sauna Studio template work on mobile?
+### Does the Architectural Cedar Outdoor Sauna Studio website template work on mobile?
 Yes. Every Architectural Cedar Outdoor Sauna Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

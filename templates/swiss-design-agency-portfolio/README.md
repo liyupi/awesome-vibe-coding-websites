@@ -17,9 +17,9 @@ To adapt it, change the brand, city, discipline, featured project and contact em
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
-| Effects | Page Transitions, Text Animation, Scroll Animation |
+| Effects | Page Transitions, Scroll Animation, Text Animation |
 | Stack | Vite 5 + vanilla TypeScript + Tailwind CSS 3.4 + motion |
 | Pages | 2 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor |
@@ -91,19 +91,19 @@ No. Every image in the Swiss Design Agency Portfolio is a geometric SVG composit
 ### How does the Swiss Design Agency Portfolio handle visitors who prefer reduced motion?
 The Swiss Design Agency Portfolio turns its motion off when a visitor's system requests reduced motion. That covers the headline line reveals, the rules drawing in from the left, the figure clip reveals and the red wipe between pages. The layout, type and grid stay the same, so the site still reads as a Swiss-style portfolio without any animation.
 
-### How do I build a swiss design agency portfolio with AI?
+### How do I build a swiss design agency portfolio website template with AI?
 Copy the prompt from this page or run npx vibefather add swiss-design-agency-portfolio, replace [BRAND], [CITY], [DISCIPLINE] and [FEATURED_PROJECT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Swiss Design Agency Portfolio demo?
+### Which AI model built the Swiss Design Agency Portfolio website template demo?
 The Graphic design studio case was built by MiniMax M4 in MiniMax Code; the Graphic design studio case was built by Claude Opus 5.5 in Cursor; the Architecture practice case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Swiss Design Agency Portfolio template use?
-Swiss Design Agency Portfolio is a 2-page site built with Plain HTML, Tailwind CSS and Motion, with page transitions, text animation and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Swiss Design Agency Portfolio website template use?
+Swiss Design Agency Portfolio is a 2-page website template tailored for lead generation and showcasing work, built with Tailwind CSS, Plain HTML and Motion and page transitions, scroll animation and text animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Swiss Design Agency Portfolio template for a client or a business?
-The Swiss Design Agency Portfolio prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Swiss Design Agency Portfolio website template for a client or a business?
+The Swiss Design Agency Portfolio website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Swiss Design Agency Portfolio template work on mobile?
+### Does the Swiss Design Agency Portfolio website template work on mobile?
 Yes. Every Swiss Design Agency Portfolio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

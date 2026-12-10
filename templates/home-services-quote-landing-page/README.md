@@ -72,19 +72,19 @@ The Home Services Quote Landing Page prompt and its DESIGN.md are free for perso
 ### What should I change first when adapting the Home Services Quote Landing Page to my own company?
 Start with the four variables: set the brand name, the trade, the city and the 24/7 phone number. Then rewrite the hero promise, the six flat-rate service prices and the homeowner reviews in the content file, because those are the claims a real customer checks. The ZIP list and neighborhood names are invented, so replace them with your actual service area before publishing.
 
-### How do I build a home services quote landing page with AI?
+### How do I build a home services quote landing page website template with AI?
 Copy the prompt from this page or run npx vibefather add home-services-quote-landing-page, replace [BRAND], [TRADE], [CITY] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Home Services Quote Landing Page demo?
+### Which AI model built the Home Services Quote Landing Page website template demo?
 The Plumbing crew in Columbus case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Home Services Quote Landing Page template use?
-Home Services Quote Landing Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Home Services Quote Landing Page website template use?
+Home Services Quote Landing Page is a single-page website template tailored for lead generation and home services, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Home Services Quote Landing Page template for a client or a business?
-The Home Services Quote Landing Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Home Services Quote Landing Page website template for a client or a business?
+The Home Services Quote Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Home Services Quote Landing Page template work on mobile?
+### Does the Home Services Quote Landing Page website template work on mobile?
 Yes. Every Home Services Quote Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

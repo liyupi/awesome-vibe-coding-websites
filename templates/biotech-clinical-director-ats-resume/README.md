@@ -73,17 +73,17 @@ The Biotech Clinical Director ATS Resume template is driven by a small set of va
 ### Which AI coding agents can build the Biotech Clinical Director ATS Resume site?
 The Biotech Clinical Director ATS Resume demo was built by Gemini 4 Neon in Antigravity. The published prompt is written for an AI coding agent and works with tools such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI. You can also add the template to a project with the command npx vibefather add biotech-clinical-director-ats-resume.
 
-### How do I build a biotech clinical director ATS resume with AI?
+### How do I build a biotech clinical director ATS resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add biotech-clinical-director-ats-resume, replace [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Biotech Clinical Director ATS Resume demo?
+### Which AI model built the Biotech Clinical Director ATS Resume template demo?
 The Dr. Clara Lindholm, MD PhD — Clinical Development Director case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Biotech Clinical Director ATS Resume template use?
-Biotech Clinical Director ATS Resume is a single-page site built with React, Tailwind CSS and Vite, with dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Biotech Clinical Director ATS Resume is a single-page website template tailored for job search and executive bio, built with Tailwind CSS, React and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Biotech Clinical Director ATS Resume template free to use?
-Biotech Clinical Director ATS Resume is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Biotech Clinical Director ATS Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Biotech Clinical Director ATS Resume template work on mobile?
 Yes. Every Biotech Clinical Director ATS Resume build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

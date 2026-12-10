@@ -12,7 +12,7 @@ A two-page site for a crewed yacht charter house, dressed like a chart table: de
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Swiss](../../styles/swiss.md) |
+| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 2 |
@@ -84,17 +84,17 @@ Each yacht detail page in the Yacht Charter Website template opens with a photo 
 ### Is there a boat charter website template I can build with AI for a day-charter fleet?
 Yes. The Yacht Charter Website template includes a second demo case that turns the same charter house into a day-charter catamaran fleet. The live demos show that variant built by DeepSeek V4.1 Flash in DeepSeek Harness, alongside two crewed charter builds by GLM-5.3 in ZCode and Kimi K3.1 Pro in Kimi Code. You can start from the catamaran version and swap the fleet array, rates and itineraries for your own boats.
 
-### How do I build a yacht charter website with AI?
+### How do I build a yacht charter website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add yacht-charter-website, replace [BRAND], [WATERS], [PORT] and [WEEK_FROM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Yacht Charter Website demo?
+### Which AI model built the Yacht Charter Website template demo?
 The Yacht charter case was built by Kimi K3.1 Pro in Kimi Code; the Day-charter catamaran fleet case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Yacht charter case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Yacht Charter Website template use?
-Yacht Charter Website is a 2-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Yacht Charter Website is a 2-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Yacht Charter Website template free to use?
-Yacht Charter Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Yacht Charter Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Yacht Charter Website template work on mobile?
 Yes. Every Yacht Charter Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

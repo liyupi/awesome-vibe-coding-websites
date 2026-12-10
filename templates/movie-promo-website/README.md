@@ -77,17 +77,17 @@ The score player synthesizes three atmospheric cues, Platform Rain, Carriage Fou
 ### Can I use the Movie Promo Website template for a festival screening or a press campaign?
 The Movie Promo Website template suits filmgoers, festival curators, press editors and studios, and its one-click Press Kit download generates a clean production dossier as a text file. For a festival or press campaign you would update the International Release Schedule to opening waves and formats, and rewrite the synopsis and director's note. Free use is personal and non-commercial; commercial or client work needs Pro.
 
-### How do I build a movie promo website with AI?
+### How do I build a movie promo website template with AI?
 Copy the prompt from this page or run npx vibefather add movie-promo-website, replace [FILM_TITLE], [DIRECTOR_NAME], [STUDIO_NAME] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Movie Promo Website demo?
+### Which AI model built the Movie Promo Website template demo?
 The SLEEPER CAR NINE case was built by GPT-6.2 Sol in Codex; the THE NIGHT MERIDIAN case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Movie Promo Website template use?
-Movie Promo Website is a single-page site built with React, Tailwind CSS and Typescript, with parallax, micro-interactions and audio. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Movie Promo Website is a single-page website template tailored for entertainment and showcase, built with Tailwind CSS, React and Typescript and parallax, micro-interactions and audio. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Movie Promo Website template for a client or a business?
-The Movie Promo Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Movie Promo Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Movie Promo Website template work on mobile?
 Yes. Every Movie Promo Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -91,17 +91,17 @@ No. The ticket estimator, rental picker, lesson finder, lesson request and stay 
 ### Can I use the Ski Resort Website template for a client's resort?
 Commercial and client work needs Pro, which covers the full prompt and the source code of the demos. The free parts are the prompts of free templates and every DESIGN.md, licensed for personal, non-commercial use. Pro templates like this one show the brief, stack and variables publicly and the full prompt to Pro members, so you can build and rebrand for a resort client.
 
-### How do I build a ski resort website with AI?
+### How do I build a ski resort website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ski-resort-website, replace [BRAND], [LOCATION], [TAGLINE] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Ski Resort Website demo?
+### Which AI model built the Ski Resort Website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Alpine ski resort case was built by Kimi K3.1 Pro in Kimi Code; the Family mountain resort case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Ski Resort Website template use?
-Ski Resort Website is a 4-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Ski Resort Website is a 4-page website template tailored for bookings & reservations and selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Ski Resort Website template free to use?
-Ski Resort Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Ski Resort Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Ski Resort Website template work on mobile?
 Yes. Every Ski Resort Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

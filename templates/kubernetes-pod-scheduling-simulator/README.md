@@ -11,9 +11,9 @@ A crystal-clear daylight Swiss infrastructure simulation console where SREs, pla
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Technical](../../styles/technical.md) |
-| Effects | Simulation, Svg Data Viz, Live Simulation |
+| Effects | Simulation, SVG Data Viz, Live Simulation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -71,19 +71,19 @@ The Kubernetes Pod Scheduling Simulator generates a Deployment YAML that stays s
 ### Can I use the Kubernetes Pod Scheduling Simulator for client work or internal training?
 Commercial and client use of the Kubernetes Pod Scheduling Simulator needs a Pro plan, which also gives you the full prompt and the demo source code. Free templates on VibeFather are for personal, non-commercial use, and every DESIGN.md is free under CC BY-NC 4.0. Platform teams often use the simulator as a teaching aid in onboarding sessions, since the scenarios and decision stream make scheduling rules concrete.
 
-### How do I build a kubernetes pod scheduling simulator with AI?
+### How do I build a kubernetes pod scheduling simulator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add kubernetes-pod-scheduling-simulator, replace [BRAND], [CLUSTER_NAME] and [DEFAULT_NAMESPACE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Kubernetes Pod Scheduling Simulator demo?
+### Which AI model built the Kubernetes Pod Scheduling Simulator website template demo?
 The KubePack — Cluster Pod Scheduling Simulator case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Kubernetes Pod Scheduling Simulator template use?
-Kubernetes Pod Scheduling Simulator is a single-page site built with React, Tailwind CSS and Vite, with simulation, svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Kubernetes Pod Scheduling Simulator website template use?
+Kubernetes Pod Scheduling Simulator is a single-page website template tailored for devtools and developer tools, built with Tailwind CSS, React and Vite and simulation, svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Kubernetes Pod Scheduling Simulator template free to use?
-Kubernetes Pod Scheduling Simulator is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Kubernetes Pod Scheduling Simulator website template free to use?
+Kubernetes Pod Scheduling Simulator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Kubernetes Pod Scheduling Simulator template work on mobile?
+### Does the Kubernetes Pod Scheduling Simulator website template work on mobile?
 Yes. Every Kubernetes Pod Scheduling Simulator build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

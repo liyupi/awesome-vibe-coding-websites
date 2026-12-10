@@ -76,19 +76,19 @@ The two live demos of the Falling Sand Physics Toy were built by Gemini 4 Neon i
 ### How does the temperature heatmap and scene sharing work in the Falling Sand Physics Toy?
 The Falling Sand Physics Toy template includes a Thermal View toggle that recolours the canvas with a live heat ramp, so molten lava and fire glow hot while ice and water read cold. The Share button copies a compact URL hash that encodes the current scene, so anyone opening the link sees the same arrangement of grains. Three starter scenes come built in: Volcano, Hourglass and Rain Garden, and you can switch between them from the light instrument bar at any time.
 
-### How do I build a falling sand physics toy with AI?
+### How do I build a falling sand physics toy website template with AI?
 Copy the prompt from this page or run npx vibefather add falling-sand-physics-toy, replace [BRAND], [TAGLINE] and [DEFAULT_SCENE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Falling Sand Physics Toy demo?
+### Which AI model built the Falling Sand Physics Toy website template demo?
 The DuneCraft (Rain Garden) case was built by GPT-6.2 Sol in Codex; the GrainLab (Volcano Caldera) case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Falling Sand Physics Toy template use?
-Falling Sand Physics Toy is a single-page site built with React and Tailwind CSS, with generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Falling Sand Physics Toy website template use?
+Falling Sand Physics Toy is a single-page website template tailored for teaching & explaining and fun & play, built with Tailwind CSS and React and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Falling Sand Physics Toy template for a client or a business?
-The Falling Sand Physics Toy prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Falling Sand Physics Toy website template for a client or a business?
+The Falling Sand Physics Toy website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Falling Sand Physics Toy template work on mobile?
+### Does the Falling Sand Physics Toy website template work on mobile?
 Yes. Every Falling Sand Physics Toy build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

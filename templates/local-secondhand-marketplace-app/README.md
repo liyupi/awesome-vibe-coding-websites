@@ -13,7 +13,7 @@ A warm, responsive mobile-first neighborhood secondhand goods marketplace PWA (v
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Mobile App](../../types/mobile-app.md), Marketplace |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
-| Effects | Micro-interactions, Mobile Pwa |
+| Effects | Micro-interactions, Mobile PWA |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -78,17 +78,17 @@ Start with the five variables: set BRAND to your marketplace name, NEIGHBORHOOD 
 ### Can the Local Secondhand Marketplace App template take real listings and payments?
 No. The Local Secondhand Marketplace App template is a front-end PWA built with Vite, React, TypeScript and Tailwind CSS, with no backend, no server code and no external APIs. Selling, offers and chat are simulated and stored in the browser via localStorage. To run a real marketplace you would connect your own listing storage, accounts and messaging service behind the existing Browse, Sell, Inbox and Profile screens.
 
-### How do I build a local secondhand marketplace app with AI?
+### How do I build a local secondhand marketplace app template with AI?
 Copy the prompt from this page or run npx vibefather add local-secondhand-marketplace-app, replace [BRAND], [NEIGHBORHOOD], [TAGLINE] and [MEMBER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Local Secondhand Marketplace App demo?
+### Which AI model built the Local Secondhand Marketplace App template demo?
 The CommonYard — Local Pre-Loved Goods PWA case was built by MiniMax M4 in MiniMax Code; the Stoop & Pine — Neighborhood Secondhand App case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Local Secondhand Marketplace App template use?
-Local Secondhand Marketplace App is a single-page site built with React, Tailwind CSS and Vite, with micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Local Secondhand Marketplace App is a single-page website template tailored for sell products and build community, built with Tailwind CSS, React and Vite and micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Local Secondhand Marketplace App template for a client or a business?
-The Local Secondhand Marketplace App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Local Secondhand Marketplace App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Local Secondhand Marketplace App template work on mobile?
 Yes. Every Local Secondhand Marketplace App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

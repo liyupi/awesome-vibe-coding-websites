@@ -11,7 +11,7 @@ A daylight Swiss precision developer workbench for inspecting, filtering, and st
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Webapp](../../types/webapp.md) |
+| Site type | [WebApp](../../types/webapp.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Data Viz, Live Preview, Code Editor |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -72,19 +72,19 @@ The WebSocket Event Stream Debugger template exports the current Frame Ledger as
 ### Can I use the WebSocket Event Stream Debugger template for client work?
 Commercial and client use of the WebSocket Event Stream Debugger template needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I build a WebSocket event stream debugger with AI?
+### How do I build a WebSocket event stream debugger website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add websocket-event-stream-debugger, replace [BRAND], [ENDPOINT], [PROTOCOL_TAG] and [DEFAULT_SCENARIO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the WebSocket Event Stream Debugger demo?
+### Which AI model built the WebSocket Event Stream Debugger website template demo?
 The SocketLens — Live WS & SSE Stream Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the WebSocket Event Stream Debugger template use?
-WebSocket Event Stream Debugger is a single-page site built with React, Tailwind CSS and Vite, with data viz, live preview and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the WebSocket Event Stream Debugger website template use?
+WebSocket Event Stream Debugger is a single-page website template tailored for devtools and analytics, built with Tailwind CSS, React and Vite and data viz, live preview and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the WebSocket Event Stream Debugger template free to use?
-WebSocket Event Stream Debugger is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the WebSocket Event Stream Debugger website template free to use?
+WebSocket Event Stream Debugger is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the WebSocket Event Stream Debugger template work on mobile?
+### Does the WebSocket Event Stream Debugger website template work on mobile?
 Yes. Every WebSocket Event Stream Debugger build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -17,7 +17,7 @@ Adapt the brand, city, positioning, pizza style, and address through five variab
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Restaurant](../../types/restaurant.md) |
+| Site type | [Restaurant](../../types/restaurant.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -84,17 +84,17 @@ Start with the five variables: BRAND, CITY, TAGLINE, PIZZA_STYLE and ADDRESS. Th
 ### Does the Pizza Ordering Website template save the cart if a customer refreshes the page?
 Yes. The Pizza Ordering Website template persists the cart and the current custom pizza in the browser's local storage under a key derived from the brand name, and it validates stored data before rendering it. The cart drawer supports quantity changes, item removal, subtotal and fee calculations, so a returning visitor keeps their selections. The cart state resets per brand because the key follows the BRAND value.
 
-### How do I build a pizza ordering website with AI?
+### How do I build a pizza ordering website template with AI?
 Copy the prompt from this page or run npx vibefather add pizza-ordering-website, replace [BRAND], [CITY], [TAGLINE] and [PIZZA_STYLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Pizza Ordering Website demo?
+### Which AI model built the Pizza Ordering Website template demo?
 The Neighborhood pizzeria case was built by Kimi K3.1 Pro in Kimi Code; the Late-night pizza shop case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Pizza Ordering Website template use?
-Pizza Ordering Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Pizza Ordering Website is a single-page website template tailored for selling online and food drink, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Pizza Ordering Website template for a client or a business?
-The Pizza Ordering Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Pizza Ordering Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Pizza Ordering Website template work on mobile?
 Yes. Every Pizza Ordering Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

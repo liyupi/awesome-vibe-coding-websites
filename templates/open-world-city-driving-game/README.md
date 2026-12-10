@@ -96,17 +96,17 @@ Yes, with Pro. Commercial and client use of VibeFather templates requires Pro me
 ### How do I host the Open World City Driving Game and does it need a backend?
 The Open World City Driving Game template builds to static files with Vite and needs no server, account or downloaded city model, so any static host works. Best porch points, best lap seconds and the mute setting persist in the browser's localStorage under a key built from the brand name. The game runs in the browser on a desk or a phone, with keyboard controls on desktop and an on-screen stick plus gas, brake and action buttons on mobile.
 
-### How do I build an open world city driving game with AI?
+### How do I build an open world city driving game template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add open-world-city-driving-game, replace [BRAND], [DISTRICT], [ERRAND] and [RACE_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Open World City Driving Game demo?
+### Which AI model built the Open World City Driving Game template demo?
 The Night flower market case was built by MiniMax M4 in MiniMax Code; the Reed Wharf Car Club case was built by Kimi K3.1 Pro in Kimi Code; the Reed Wharf Car Club case was built by Grok 4.7 in Grok Build; the Night flower market case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Open World City Driving Game template use?
-Open World City Driving Game is a single-page site built with Plain HTML and Three.js, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Open World City Driving Game is a single-page website template tailored for fun & play, built with Three.js and Plain HTML and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Open World City Driving Game template free to use?
-Open World City Driving Game is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Open World City Driving Game is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Open World City Driving Game template work on mobile?
 Yes. Every Open World City Driving Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

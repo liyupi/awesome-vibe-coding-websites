@@ -114,19 +114,19 @@ The Solar System 3D Explainer needs no image files and no backend. Planet surfac
 ### Can I adapt the Solar System 3D Explainer for a science publisher or a classroom on tablets?
 The Solar System 3D Explainer suits science publishers, classrooms and planetarium microsites. Set BRAND and AUDIENCE, choose five to eight bodies for a good tour length, and keep the calm, exact tone. Touch controls, a bottom sheet on phones, a capped pixel ratio and a reduced-motion path that swaps flights for cuts are part of the spec, so tablets and phones stay usable.
 
-### How do I build a solar system 3D explainer with AI?
+### How do I build a solar system 3D explainer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add solar-system-3d-explainer, replace [BRAND], [SYSTEM], [CENTER_BODY] and [BODIES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Solar System 3D Explainer demo?
+### Which AI model built the Solar System 3D Explainer website template demo?
 The The Solar System case was built by MiniMax M4 in MiniMax Code; the The Solar System case was built by GLM-5.4 in ZCode; the The Solar System case was built by Gemini 4 Carbon in Cursor; the A red dwarf's seven planets case was built by Kimi K3.1 Pro in Kimi Code; the The Solar System case was built by Claude Opus 5.5 in Claude Code; the The Solar System case was built by GPT-6 Astra in Codex; the A red dwarf's seven planets case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Solar System 3D Explainer template use?
-Solar System 3D Explainer is a single-page site built with GSAP, Three.js and Tailwind CSS, with scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Solar System 3D Explainer website template use?
+Solar System 3D Explainer is a single-page website template tailored for teaching & explaining and fun & play, built with GSAP, Three.js and Tailwind CSS and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Solar System 3D Explainer template free to use?
-Solar System 3D Explainer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Solar System 3D Explainer website template free to use?
+Solar System 3D Explainer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Solar System 3D Explainer template work on mobile?
+### Does the Solar System 3D Explainer website template work on mobile?
 Yes. Every Solar System 3D Explainer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

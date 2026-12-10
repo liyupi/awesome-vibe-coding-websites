@@ -20,18 +20,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-flower-garden-toy/d0526e1a-69f1-4981-b059-1708f3d15e54/shot_desktop.67f21ec2aa.webp" width="100%" alt="3D Flower Garden Toy built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/indie-game-launch-page">Indie Game Launch Page</a></b> — <sub>A painterly indie game launch page with parallax scenes, a world map teaser and a wishlist close.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/indie-game-launch-page/5c344e2d-eb13-4bdf-9f0b-90cbad3452af/shot_desktop.3c82495d6e.webp" width="100%" alt="Indie Game Launch Page built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/indie-game-launch-page/13eb1e23-085f-4e42-96f8-cf503f51565e/shot_desktop.d88f82d90a.webp" width="100%" alt="Indie Game Launch Page built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/interactive-3d-globe-travel-journal">Interactive 3D Globe Travel Journal</a></b> — <sub>A travel writer's journal where routes arc across a dotted 3D globe as readers scroll from stop to stop.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-3d-globe-travel-journal/153af059-3fb3-4f8d-886c-c32838a89e77/shot_desktop.40a8fab5fb.webp" width="100%" alt="Interactive 3D Globe Travel Journal built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-3d-globe-travel-journal/c5b90e59-5a0a-4b38-886d-23c777e79931/shot_desktop.405ca089f9.webp" width="100%" alt="Interactive 3D Globe Travel Journal built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/indie-game-launch-page">Indie Game Launch Page</a></b> — <sub>A painterly indie game launch page with parallax scenes, a world map teaser and a wishlist close.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/indie-game-launch-page/5c344e2d-eb13-4bdf-9f0b-90cbad3452af/shot_desktop.3c82495d6e.webp" width="100%" alt="Indie Game Launch Page built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/indie-game-launch-page/13eb1e23-085f-4e42-96f8-cf503f51565e/shot_desktop.d88f82d90a.webp" width="100%" alt="Indie Game Launch Page built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/luxury-watch-brand-website">Luxury Watch Brand Website</a></b> — <sub>A quiet-luxury watch brand site with a craft scroll story and a dial-and-strap configurator.</sub></td>
@@ -104,18 +104,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/short-video-feed-app/a9c40225-6c18-4042-8a10-98b5e1e4d8e7/shot_desktop.0faaa6087d.webp" width="100%" alt="Short Video Feed App built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/ux-designer-case-study-portfolio">UX Designer Case Study Portfolio</a></b> — <sub>A process-led UX portfolio with long-form case studies, code-drawn artifacts, and clear project outcomes.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ux-designer-case-study-portfolio/67bc1f66-55d1-4a22-a92e-4ecbf10d48da/shot_desktop.63a51b0a12.webp" width="100%" alt="UX Designer Case Study Portfolio built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ux-designer-case-study-portfolio/7f9033be-c460-4697-a408-120cfa226aca/shot_desktop.dabbcb5d7f.webp" width="100%" alt="UX Designer Case Study Portfolio built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/ski-resort-website">Ski Resort Website</a></b> — <sub>Ski resort site with sample conditions, an interactive trail map, lift tickets, lessons and lodging.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ski-resort-website/072c2498-437b-4e49-8ee6-ff069a7d213f/shot_desktop.961be2cedc.webp" width="100%" alt="Ski Resort Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ski-resort-website/1c38fc44-3da0-4d1a-93c0-6dd8ffcc4e74/shot_desktop.fb15454ae4.webp" width="100%" alt="Ski Resort Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/ux-designer-case-study-portfolio">UX Designer Case Study Portfolio</a></b> — <sub>A process-led UX portfolio with long-form case studies, code-drawn artifacts, and clear project outcomes.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ux-designer-case-study-portfolio/67bc1f66-55d1-4a22-a92e-4ecbf10d48da/shot_desktop.63a51b0a12.webp" width="100%" alt="UX Designer Case Study Portfolio built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ux-designer-case-study-portfolio/7f9033be-c460-4697-a408-120cfa226aca/shot_desktop.dabbcb5d7f.webp" width="100%" alt="UX Designer Case Study Portfolio built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/smart-home-product-landing-page">Smart Home Product Landing Page</a></b> — <sub>A warm, code-drawn smart home landing page with a clickable cutaway house showing devices and automations.</sub></td>
@@ -132,18 +132,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/island-postal-route-game/f9899063-8b5c-446d-954a-3dec119d91d8/shot_desktop.537d3c0897.webp" width="100%" alt="Island Postal Route Game built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/danmaku-video-platform">Danmaku Video Platform</a></b> — <sub>A dark, interactive video community with timed comments, a live density map, and a code-drawn player.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/danmaku-video-platform/3379484a-220f-4f66-9724-c10cfb8b5a8f/shot_desktop.7b240b9eeb.webp" width="100%" alt="Danmaku Video Platform built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/danmaku-video-platform/c2ee47f8-b7ea-41b8-a815-5a2fef3d989a/shot_desktop.e383c746f0.webp" width="100%" alt="Danmaku Video Platform built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/jewelry-online-store">Jewelry Online Store</a></b> — <sub>An editorial jewelry shop with filters, personalization, gift wrapping and a complete client-side checkout.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/jewelry-online-store/2faa4d2f-ef37-45bc-8f7b-f0dc556194c9/shot_desktop.11c5fd0d78.webp" width="100%" alt="Jewelry Online Store built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/jewelry-online-store/eb53b28b-d292-41b1-8efa-45f53ee344fa/shot_desktop.a0065dae5c.webp" width="100%" alt="Jewelry Online Store built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/danmaku-video-platform">Danmaku Video Platform</a></b> — <sub>A dark, interactive video community with timed comments, a live density map, and a code-drawn player.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/danmaku-video-platform/3379484a-220f-4f66-9724-c10cfb8b5a8f/shot_desktop.7b240b9eeb.webp" width="100%" alt="Danmaku Video Platform built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/danmaku-video-platform/c2ee47f8-b7ea-41b8-a815-5a2fef3d989a/shot_desktop.e383c746f0.webp" width="100%" alt="Danmaku Video Platform built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/architecture-firm-portfolio">Architecture Firm Portfolio</a></b> — <sub>Architecture practice site with studio photographs, a filterable project index, project pages with drawn SVG plans, awards and contact.</sub></td>
@@ -167,18 +167,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/jet-engine-interactive-explainer/423386ce-5e88-4a76-808f-830a7685a6af/shot_desktop.b8eb46f115.webp" width="100%" alt="Jet Engine Interactive Explainer built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/car-rental-booking-website">Car Rental Booking Website</a></b> — <sub>A polished rental flow with live vehicle filtering, flexible protection options, and transparent pricing.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/car-rental-booking-website/32649a83-3ecf-42d4-8410-1964aec1e57b/shot_desktop.519a55de0a.webp" width="100%" alt="Car Rental Booking Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/car-rental-booking-website/afd8e368-7857-4997-99ee-6504208f64e7/shot_desktop.6d574cdaa0.webp" width="100%" alt="Car Rental Booking Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/wedding-photographer-portfolio">Wedding Photographer Portfolio</a></b> — <sub>Cinematic four-page photographer portfolio with story galleries, a couple-in-silhouette frame, a lightbox, packages and inquiry.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/wedding-photographer-portfolio/a55228cd-eb70-4ae1-a667-c2bcb8706bfd/shot_desktop.9c16c7361d.webp" width="100%" alt="Wedding Photographer Portfolio built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/wedding-photographer-portfolio/7cd6433d-9c68-49fd-8414-1396b8bad8c8/shot_desktop.110a76afc7.webp" width="100%" alt="Wedding Photographer Portfolio built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/car-rental-booking-website">Car Rental Booking Website</a></b> — <sub>A polished rental flow with live vehicle filtering, flexible protection options, and transparent pricing.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/car-rental-booking-website/32649a83-3ecf-42d4-8410-1964aec1e57b/shot_desktop.519a55de0a.webp" width="100%" alt="Car Rental Booking Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/car-rental-booking-website/afd8e368-7857-4997-99ee-6504208f64e7/shot_desktop.6d574cdaa0.webp" width="100%" alt="Car Rental Booking Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/financial-advisor-website">Financial Advisor Website</a></b> — <sub>Independent advisor site with a sample retirement calculator, plain-words fee table, credentials and intro-call booking.</sub></td>

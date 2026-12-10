@@ -11,7 +11,7 @@ An irresistible, studio-grade brushed-aluminum 3U Eurorack modular synthesizer f
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
 | Effects | Tactile Sound, Audio |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -71,19 +71,19 @@ No. The Modular Patch Cable Synth Lab template builds to static files with Vite 
 ### Can I use the Modular Patch Cable Synth Lab template for a commercial music project?
 Commercial and client use of the Modular Patch Cable Synth Lab template needs Pro. Pro members see the full prompt and get the source code of the demos; the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The demo was built by Gemini 4 Neon in Antigravity.
 
-### How do I build a modular patch cable synth lab with AI?
+### How do I build a modular patch cable synth lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add modular-patch-cable-synth-lab, replace [BRAND], [DEFAULT_PATCH] and [DEFAULT_BPM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Modular Patch Cable Synth Lab demo?
+### Which AI model built the Modular Patch Cable Synth Lab website template demo?
 The PatchSkiff — Interactive Eurorack Modular Synth case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Modular Patch Cable Synth Lab template use?
-Modular Patch Cable Synth Lab is a single-page site built with React, Tailwind CSS and Vite, with tactile sound and audio. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Modular Patch Cable Synth Lab website template use?
+Modular Patch Cable Synth Lab is a single-page website template tailored for interactive lab and interactive demo, built with Tailwind CSS, React and Vite and tactile sound and audio. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Modular Patch Cable Synth Lab template free to use?
-Modular Patch Cable Synth Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Modular Patch Cable Synth Lab website template free to use?
+Modular Patch Cable Synth Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Modular Patch Cable Synth Lab template work on mobile?
+### Does the Modular Patch Cable Synth Lab website template work on mobile?
 Yes. Every Modular Patch Cable Synth Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

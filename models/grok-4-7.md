@@ -33,18 +33,6 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/rocket-launch-countdown-page?case=fa814c6f-3008-470a-a981-fa281b5da08f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/rocket-launch-countdown-page/fa814c6f-3008-470a-a981-fa281b5da08f/shot_desktop.7fb326ae9f.webp" width="100%" alt="Rocket Launch Countdown Page built by Grok 4.7 in Grok Build"></a><br>
-<b><a href="../templates/rocket-launch-countdown-page">Rocket Launch Countdown Page</a></b> <sup>PRO</sup><br>
-<sub>Crop imaging launch · Grok Build · <a href="https://vibefather.ai/templates/rocket-launch-countdown-page?case=fa814c6f-3008-470a-a981-fa281b5da08f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/rocket-launch-countdown-page?case=4e7310b0-872d-4c1b-a07a-b2e0679d7e6d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/rocket-launch-countdown-page/4e7310b0-872d-4c1b-a07a-b2e0679d7e6d/shot_desktop.1bcce69d0a.webp" width="100%" alt="Rocket Launch Countdown Page built by Grok 4.7 in Grok Build"></a><br>
-<b><a href="../templates/rocket-launch-countdown-page">Rocket Launch Countdown Page</a></b> <sup>PRO</sup><br>
-<sub>Coastal satellite launch · Grok Build · <a href="https://vibefather.ai/templates/rocket-launch-countdown-page?case=4e7310b0-872d-4c1b-a07a-b2e0679d7e6d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/anime-character-run-cycle-showcase?case=94179681-321f-4191-b061-8158e590aa80&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/anime-character-run-cycle-showcase/94179681-321f-4191-b061-8158e590aa80/shot_desktop.4baf368ea2.webp" width="100%" alt="Anime Character Run Cycle Showcase built by Grok 4.7 in Grok Build"></a><br>
 <b><a href="../templates/anime-character-run-cycle-showcase">Anime Character Run Cycle Showcase</a></b><br>
 <sub>Courier night class · Grok Build · <a href="https://vibefather.ai/templates/anime-character-run-cycle-showcase?case=94179681-321f-4191-b061-8158e590aa80&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
@@ -53,6 +41,18 @@
 <a href="https://vibefather.ai/templates/anime-character-run-cycle-showcase?case=86bdf988-a1d2-4948-9876-e05d189ef61d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/anime-character-run-cycle-showcase/86bdf988-a1d2-4948-9876-e05d189ef61d/shot_desktop.badaff9ae8.webp" width="100%" alt="Anime Character Run Cycle Showcase built by Grok 4.7 in Grok Build"></a><br>
 <b><a href="../templates/anime-character-run-cycle-showcase">Anime Character Run Cycle Showcase</a></b><br>
 <sub>Sprinter timing studio · Grok Build · <a href="https://vibefather.ai/templates/anime-character-run-cycle-showcase?case=86bdf988-a1d2-4948-9876-e05d189ef61d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/rocket-launch-countdown-page?case=fa814c6f-3008-470a-a981-fa281b5da08f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/rocket-launch-countdown-page/fa814c6f-3008-470a-a981-fa281b5da08f/shot_desktop.7fb326ae9f.webp" width="100%" alt="Rocket Launch Countdown Page built by Grok 4.7 in Grok Build"></a><br>
+<b><a href="../templates/rocket-launch-countdown-page">Rocket Launch Countdown Page</a></b> <sup>PRO</sup><br>
+<sub>Crop imaging launch · Grok Build · <a href="https://vibefather.ai/templates/rocket-launch-countdown-page?case=fa814c6f-3008-470a-a981-fa281b5da08f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/rocket-launch-countdown-page?case=4e7310b0-872d-4c1b-a07a-b2e0679d7e6d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/rocket-launch-countdown-page/4e7310b0-872d-4c1b-a07a-b2e0679d7e6d/shot_desktop.1bcce69d0a.webp" width="100%" alt="Rocket Launch Countdown Page built by Grok 4.7 in Grok Build"></a><br>
+<b><a href="../templates/rocket-launch-countdown-page">Rocket Launch Countdown Page</a></b> <sup>PRO</sup><br>
+<sub>Coastal satellite launch · Grok Build · <a href="https://vibefather.ai/templates/rocket-launch-countdown-page?case=4e7310b0-872d-4c1b-a07a-b2e0679d7e6d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>

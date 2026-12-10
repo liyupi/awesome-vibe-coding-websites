@@ -15,8 +15,8 @@ To adapt it, change the brand, the one-line product, the audience and the list o
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Glass](../../styles/glass.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
+| Style | [Glass](../../styles/glass.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + gsap + lenis + lucide-react |
 | Pages | 1 |
@@ -105,19 +105,19 @@ The live demos of the AI Agent Startup Landing Page template were built with Cla
 ### How do I add a wine club signup to a winery website built with AI?
 The AI Agent Startup Landing Page template is built for AI agent products, not wineries, so a wine club signup is not part of its sections. To build a winery site with AI, start from a hospitality or landing page template instead, then direct your agent to add a signup form section and connect it to your mailing list.
 
-### How do I build an AI agent startup landing page with AI?
+### How do I build an AI agent startup landing page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-agent-startup-landing-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [AGENT_ROLES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the AI Agent Startup Landing Page demo?
+### Which AI model built the AI Agent Startup Landing Page website template demo?
 The Support ops agents case was built by MiniMax M4 in MiniMax Code; the Helios Agentic Systems case was built by Gemini 4 Neon in Antigravity; the Support ops agents case was built by Kimi K3.1 Pro in Kimi Code; the Support ops agents case was built by Claude Opus 5.5 in Claude Code; the Finance close agents case was built by Claude Sonnet 5.5 in Claude Code; the Support ops agents case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the AI Agent Startup Landing Page template use?
-AI Agent Startup Landing Page is a single-page site built with GSAP, React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the AI Agent Startup Landing Page website template use?
+AI Agent Startup Landing Page is a single-page website template tailored for lead generation and product launches, built with GSAP, Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the AI Agent Startup Landing Page template free to use?
-AI Agent Startup Landing Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the AI Agent Startup Landing Page website template free to use?
+AI Agent Startup Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the AI Agent Startup Landing Page template work on mobile?
+### Does the AI Agent Startup Landing Page website template work on mobile?
 Yes. Every AI Agent Startup Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

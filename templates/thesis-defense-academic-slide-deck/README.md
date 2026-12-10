@@ -11,7 +11,7 @@ Thesis Defense Academic Slide Deck is a high-clarity interactive presentation te
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Slide Deck](../../types/slides.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Slide Deck](../../types/slides.md) |
 | Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -78,17 +78,17 @@ Pressing N in the Thesis Defense Academic Slide Deck opens the speaker notes pan
 ### Is the Thesis Defense Academic Slide Deck free to use for my own defense?
 The Thesis Defense Academic Slide Deck is a free template, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, which covers presenting your own thesis defense. Commercial or client work needs Pro, and Pro members also get the full prompt and the source code of the demos. The deck is built with Vite, React, TypeScript and Tailwind CSS and runs as static files with no backend.
 
-### How do I build a thesis defense academic slide deck with AI?
+### How do I build a thesis defense academic slide deck template with AI?
 Copy the prompt from this page or run npx vibefather add thesis-defense-academic-slide-deck, replace [CANDIDATE], [INSTITUTION], [THESIS_TITLE] and [DEPARTMENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Thesis Defense Academic Slide Deck demo?
+### Which AI model built the Thesis Defense Academic Slide Deck template demo?
 The Neural acoustics seminar defense case was built by GPT-6.2 Sol in Codex; the Urban cooling PhD thesis defense case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Thesis Defense Academic Slide Deck template use?
-Thesis Defense Academic Slide Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Thesis Defense Academic Slide Deck is a single-page website template tailored for teaching & explaining and data & metrics, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Thesis Defense Academic Slide Deck template for a client or a business?
-The Thesis Defense Academic Slide Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Thesis Defense Academic Slide Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Thesis Defense Academic Slide Deck template work on mobile?
 Yes. Every Thesis Defense Academic Slide Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

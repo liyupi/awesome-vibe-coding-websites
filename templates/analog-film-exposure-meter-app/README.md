@@ -13,7 +13,7 @@ A tactile, zero-bezel precision mobile PWA engineered for 35mm and medium-format
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
-| Effects | Interactive Dials, Offline Pwa |
+| Effects | Interactive Dials, Offline PWA |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -71,17 +71,17 @@ The Analog Film Exposure Meter App has a 36-frame film roll log stored offline i
 ### What do I need to change first to make this light meter app my own?
 Change the brand name, the default film stock and the default roll title in the template's content file, then rewrite the headlines and labels to match. The dial ranges, Sunny-16 presets, ND filter and exposure compensation options stay as described, so most of the work is naming and copy.
 
-### How do I build an analog film exposure meter app with AI?
+### How do I build an analog film exposure meter app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add analog-film-exposure-meter-app, replace [BRAND], [DEFAULT_STOCK] and [DEFAULT_ROLL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Analog Film Exposure Meter App demo?
+### Which AI model built the Analog Film Exposure Meter App template demo?
 The LuxDial — Mechanical Film Exposure Meter PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Analog Film Exposure Meter App template use?
-Analog Film Exposure Meter App is a single-page site built with React, Tailwind CSS and Vite, with interactive dials and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Analog Film Exposure Meter App is a single-page website template tailored for utility and photography, built with Tailwind CSS, React and Vite and interactive dials and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Analog Film Exposure Meter App template free to use?
-Analog Film Exposure Meter App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Analog Film Exposure Meter App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Analog Film Exposure Meter App template work on mobile?
 Yes. Every Analog Film Exposure Meter App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

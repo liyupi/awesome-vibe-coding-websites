@@ -18,7 +18,7 @@ Four variables control the brand, tagline, passage pack, and ghost name. Replaci
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Browser Game](../../types/game.md) |
-| Style | [Playful](../../styles/playful.md), [Dark](../../styles/dark.md), [Retro](../../styles/retro.md) |
+| Style | [Playful](../../styles/playful.md), [Retro](../../styles/retro.md), [Dark](../../styles/dark.md) |
 | Effects | Generative / Canvas, Text Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Vanilla CSS + lucide-react |
 | Pages | 1 |
@@ -83,17 +83,17 @@ The Typing Speed Race Game opens an inline results panel that calculates the fin
 ### How does the ghost car move in the Typing Speed Race Game?
 The ghost car in the Typing Speed Race Game is calculated from active elapsed time at a fixed target pace for the chosen difficulty, so it never reacts to how fast the player types. The cyan player car moves strictly from typing progress, and the interface always explains that the ghost is a target pace rather than another person. Paused and hidden-tab time is excluded from scoring.
 
-### How do I build a typing speed race game with AI?
+### How do I build a typing speed race game template with AI?
 Copy the prompt from this page or run npx vibefather add typing-speed-race-game, replace [BRAND], [TAGLINE], [PASSAGE_PACK] and [GHOST_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Typing Speed Race Game demo?
+### Which AI model built the Typing Speed Race Game template demo?
 The Night drive case was built by Kimi K3.1 Pro in Kimi Code; the Coastal morning case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Typing Speed Race Game template use?
-Typing Speed Race Game is a single-page site built with React, with generative / canvas, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Typing Speed Race Game is a single-page website template tailored for teaching & explaining and fun & play, built with React and generative / canvas, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Typing Speed Race Game template for a client or a business?
-The Typing Speed Race Game prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Typing Speed Race Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Typing Speed Race Game template work on mobile?
 Yes. Every Typing Speed Race Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

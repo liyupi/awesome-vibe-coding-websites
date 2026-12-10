@@ -11,7 +11,7 @@ A mesmerizing acoustic-physics gallery instrument simulating a vibrating Chladni
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
 | Effects | Tactile Sound, Canvas Export, Canvas Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ The Chladni Acoustic Plate Cymatics Lab exposes Mode Indices (n, m) from 1 to 12
 ### Can I use the Chladni Acoustic Plate Cymatics Lab for teaching or client work?
 The Chladni Acoustic Plate Cymatics Lab is a Pro template, so commercial and client use requires Pro membership, which also gives you the full prompt and the demo source code. For personal, non-commercial use, the published brief and every DESIGN.md are free under CC BY-NC 4.0. The single-page lab runs as static files, so it can be shared in a classroom or embedded in a science presentation once you hold Pro.
 
-### How do I build a chladni acoustic plate cymatics lab with AI?
+### How do I build a chladni acoustic plate cymatics lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add chladni-acoustic-plate-cymatics-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_MODE] and [ENGINE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Chladni Acoustic Plate Cymatics Lab demo?
+### Which AI model built the Chladni Acoustic Plate Cymatics Lab website template demo?
 The NodalPlate — Chladni Acoustic Cymatics Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Chladni Acoustic Plate Cymatics Lab template use?
-Chladni Acoustic Plate Cymatics Lab is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, canvas export and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Chladni Acoustic Plate Cymatics Lab website template use?
+Chladni Acoustic Plate Cymatics Lab is a single-page website template tailored for interactive demo and education, built with Tailwind CSS, React and Vite and tactile sound, canvas export and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Chladni Acoustic Plate Cymatics Lab template free to use?
-Chladni Acoustic Plate Cymatics Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Chladni Acoustic Plate Cymatics Lab website template free to use?
+Chladni Acoustic Plate Cymatics Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Chladni Acoustic Plate Cymatics Lab template work on mobile?
+### Does the Chladni Acoustic Plate Cymatics Lab website template work on mobile?
 Yes. Every Chladni Acoustic Plate Cymatics Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

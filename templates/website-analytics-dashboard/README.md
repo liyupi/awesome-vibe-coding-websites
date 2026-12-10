@@ -80,17 +80,17 @@ Set the three variables: BRAND is the analytics workspace name, PUBLICATION is t
 ### What does the Website Analytics Dashboard template include for campaigns and funnels?
 The Website Analytics Dashboard template has a campaign report that groups traffic by UTM campaign, source and medium with visits, pageviews and goal conversions, and clicking a row filters every report. A goal editor seeds two working goals, including newsletter signup, and lets you add, rename and delete goals with event or path conditions. A funnel builder seeds a three-step reading funnel and counts sessions that reached each step in order, showing drop-off and conversion under stacked filters.
 
-### How do I build a website analytics dashboard with AI?
+### How do I build a website analytics dashboard template with AI?
 Copy the prompt from this page or run npx vibefather add website-analytics-dashboard, replace [BRAND], [PUBLICATION] and [DOMAIN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Website Analytics Dashboard demo?
+### Which AI model built the Website Analytics Dashboard template demo?
 The Fieldwork publication case was built by GPT-6.2 Astra in Codex; the Timber journal case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Website Analytics Dashboard template use?
-Website Analytics Dashboard is a 4-page site built with React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Website Analytics Dashboard is a 4-page website template tailored for data & metrics, built with React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Website Analytics Dashboard template for a client or a business?
-The Website Analytics Dashboard prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Website Analytics Dashboard template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Website Analytics Dashboard template work on mobile?
 Yes. Every Website Analytics Dashboard build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

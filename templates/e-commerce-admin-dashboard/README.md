@@ -11,7 +11,7 @@ A single-page admin app for one small online store: a collapsible sidebar over f
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [E-commerce](../../types/ecommerce.md), [App](../../types/app.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Dashboard](../../types/dashboard.md), [App](../../types/app.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -82,17 +82,17 @@ The E-commerce Admin Dashboard template keeps invented sample data in the browse
 ### Can I connect the E-commerce Admin Dashboard to my real store data?
 Not as shipped: the E-commerce Admin Dashboard template has no backend, no server code and no external APIs, so all figures are invented sample content. To run it against real orders you would replace the seeded dataset in the content and seed files with your own data source and keep the same shape for products, orders and the revenue series. The views, table, drawer and editor can stay as they are.
 
-### How do I build an e-commerce admin dashboard with AI?
+### How do I build an e-commerce admin dashboard template with AI?
 Copy the prompt from this page or run npx vibefather add e-commerce-admin-dashboard, replace [SHOP] and [NICHE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the E-commerce Admin Dashboard demo?
+### Which AI model built the E-commerce Admin Dashboard template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Candle studio admin case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Outdoor gear store admin case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the E-commerce Admin Dashboard template use?
-E-commerce Admin Dashboard is a single-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+E-commerce Admin Dashboard is a single-page website template tailored for showcasing work and internal tools, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the E-commerce Admin Dashboard template for a client or a business?
-The E-commerce Admin Dashboard prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The E-commerce Admin Dashboard template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the E-commerce Admin Dashboard template work on mobile?
 Yes. Every E-commerce Admin Dashboard build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

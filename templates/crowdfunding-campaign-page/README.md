@@ -13,7 +13,7 @@ A crowdfunding campaign page for a board game, built like a warm game-night tabl
 | Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Playful](../../styles/playful.md), [Retro](../../styles/retro.md) |
-| Effects | Text Animation, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Text Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -77,19 +77,19 @@ Yes. The Crowdfunding Campaign Page template was built for a board game, but the
 ### What should I edit first on the Crowdfunding Campaign Page template?
 Start with the content file: set GAME, STUDIO, GOAL and DAYS, then rewrite the three reward tiers, the stretch-goal thresholds, the story chapters, the team list, the FAQ and the sample updates. Replace the six tabletop photographs in the images folder with your own product shots. Check the mobile menu and the pledge note on a phone before you publish.
 
-### How do I build a crowdfunding campaign page with AI?
+### How do I build a crowdfunding campaign page website template with AI?
 Copy the prompt from this page or run npx vibefather add crowdfunding-campaign-page, replace [GAME], [STUDIO], [GOAL] and [DAYS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Crowdfunding Campaign Page demo?
+### Which AI model built the Crowdfunding Campaign Page website template demo?
 The Tarot deck campaign case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Board game campaign case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Crowdfunding Campaign Page template use?
-Crowdfunding Campaign Page is a single-page site built with React, Tailwind CSS and Motion, with text animation, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Crowdfunding Campaign Page website template use?
+Crowdfunding Campaign Page is a single-page website template tailored for fundraising & pitches and product launches, built with Tailwind CSS, React and Motion and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Crowdfunding Campaign Page template for a client or a business?
-The Crowdfunding Campaign Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Crowdfunding Campaign Page website template for a client or a business?
+The Crowdfunding Campaign Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Crowdfunding Campaign Page template work on mobile?
+### Does the Crowdfunding Campaign Page website template work on mobile?
 Yes. Every Crowdfunding Campaign Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

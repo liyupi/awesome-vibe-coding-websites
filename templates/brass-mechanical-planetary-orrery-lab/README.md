@@ -11,7 +11,7 @@ A mesmerizing horological museum centerpiece rendered on a precision HiDPI HTML5
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
 | Effects | Tactile Sound, Canvas Physics |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -71,19 +71,19 @@ The Brass Mechanical Planetary Orrery Lab template suits astronomy lovers, horol
 ### What do I need to change first in the Brass Mechanical Planetary Orrery Lab template?
 Start with the content file the prompt asks you to keep, which holds the copy keyed by section. Set BRAND to your instrument name, choose DEFAULT_MODE and DEFAULT_PAIR, then rewrite the headlines and paragraphs so they describe your observatory rather than the default Astrolabe. After that, check the canvas on a high-density screen and on a phone, and decide whether the Web Audio escapement ticks should start enabled or wait for a toggle.
 
-### How do I build a brass mechanical planetary orrery lab with AI?
+### How do I build a brass mechanical planetary orrery lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add brass-mechanical-planetary-orrery-lab, replace [BRAND], [DEFAULT_MODE] and [DEFAULT_PAIR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Brass Mechanical Planetary Orrery Lab demo?
+### Which AI model built the Brass Mechanical Planetary Orrery Lab website template demo?
 The Astrolabe — Brass Mechanical Planetary Orrery case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Brass Mechanical Planetary Orrery Lab template use?
-Brass Mechanical Planetary Orrery Lab is a single-page site built with React, Tailwind CSS and Vite, with tactile sound and canvas physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Brass Mechanical Planetary Orrery Lab website template use?
+Brass Mechanical Planetary Orrery Lab is a single-page website template tailored for interactive demo and astronomy, built with Tailwind CSS, React and Vite and tactile sound and canvas physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Brass Mechanical Planetary Orrery Lab template free to use?
-Brass Mechanical Planetary Orrery Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Brass Mechanical Planetary Orrery Lab website template free to use?
+Brass Mechanical Planetary Orrery Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Brass Mechanical Planetary Orrery Lab template work on mobile?
+### Does the Brass Mechanical Planetary Orrery Lab website template work on mobile?
 Yes. Every Brass Mechanical Planetary Orrery Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -18,7 +18,7 @@ Everything is drawn from original Three.js primitives, instanced blade geometry,
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
-| Style | [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + React 19 + TypeScript + Vanilla CSS + three + lucide-react |
 | Pages | 1 |
@@ -91,19 +91,19 @@ The Jet Engine Interactive Explainer template includes an original inline SVG lo
 ### What does the throttle lab and knowledge check add to the Jet Engine Interactive Explainer?
 The throttle lab in the Jet Engine Interactive Explainer brings rotation, airflow, and explanatory readouts into one synchronized control. At throttle 0 all rotors and particles stop; at throttle 1 the fan, low-pressure compressor, and low-pressure turbine turn at 4.8 radians per second while the high-pressure compressor and turbine turn at 12.5 radians per second, labeled as a visual teaching ratio rather than measured RPM. A short knowledge check and four stage guides turn the page into a usable lesson.
 
-### How do I build a jet engine interactive explainer with AI?
+### How do I build a jet engine interactive explainer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add jet-engine-interactive-explainer, replace [BRAND], [ENGINE], [AUDIENCE] and [PRIMARY_CTA] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Jet Engine Interactive Explainer demo?
+### Which AI model built the Jet Engine Interactive Explainer website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the High-bypass turbofan case was built by Kimi K3.1 Pro in Kimi Code; the Turboprop engine case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Jet Engine Interactive Explainer template use?
-Jet Engine Interactive Explainer is a single-page site built with React and Three.js, with scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Jet Engine Interactive Explainer website template use?
+Jet Engine Interactive Explainer is a single-page website template tailored for teaching & explaining and education, built with Three.js and React and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Jet Engine Interactive Explainer template free to use?
-Jet Engine Interactive Explainer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Jet Engine Interactive Explainer website template free to use?
+Jet Engine Interactive Explainer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Jet Engine Interactive Explainer template work on mobile?
+### Does the Jet Engine Interactive Explainer website template work on mobile?
 Yes. Every Jet Engine Interactive Explainer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

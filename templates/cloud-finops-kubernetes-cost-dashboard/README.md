@@ -4,14 +4,14 @@
 
 <a href="https://vibefather.ai/templates/cloud-finops-kubernetes-cost-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/cloud-finops-kubernetes-cost-dashboard/2ebcd8f7-be25-4945-842d-56ccc8561869/webp.982f066707.webp" width="100%" alt="Cloud FinOps Kubernetes Cost Dashboard — Interactive Kubernetes FinOps Cost Console built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cloud-finops-kubernetes-cost-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cloud-finops-kubernetes-cost-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A crisp B2B DevOps FinOps and Kubernetes cluster cost optimization console built for platform engineering and cloud finance teams. Styled in an authoritative light financial-cloud palette of Alabaster Ledger, Deep FinOps Indigo, Savings Emerald, Idle Waste Coral, and Compute Cobalt, it pairs an interactive SVG Cluster & Namespace Cost-vs-Waste Treemap with a real-time Node Right-Sizing & Spot/Reserved Commitment Simulator, a 30-day actual-vs-optimized burn-rate curve, and an actionable Waste Elimination Queue with one-click 'Simulate Apply' state persisted in localStorage.
 
 | | |
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
-| Site type | [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
 | Effects | Data Viz, Interactive Treemap, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -56,17 +56,17 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a cloud FinOps kubernetes cost dashboard with AI?
+### How do I build a cloud FinOps kubernetes cost dashboard template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cloud-finops-kubernetes-cost-dashboard, replace [BRAND], [CLUSTER_NAME], [ORG_NAME] and [MONTHLY_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Cloud FinOps Kubernetes Cost Dashboard demo?
+### Which AI model built the Cloud FinOps Kubernetes Cost Dashboard template demo?
 The SpendMesh — Multi-Region K8s Cloud Ops case was built by GPT-6.2 Sol in Codex; the KubeLedger — Cluster FinOps Optimizer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Cloud FinOps Kubernetes Cost Dashboard template use?
-Cloud FinOps Kubernetes Cost Dashboard is a single-page site built with React, Tailwind CSS and Vite, with data viz, interactive treemap and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Cloud FinOps Kubernetes Cost Dashboard is a single-page website template tailored for finops and cloud cost, built with Tailwind CSS, React and Vite and data viz, interactive treemap and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Cloud FinOps Kubernetes Cost Dashboard template free to use?
-Cloud FinOps Kubernetes Cost Dashboard is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Cloud FinOps Kubernetes Cost Dashboard is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Cloud FinOps Kubernetes Cost Dashboard template work on mobile?
 Yes. Every Cloud FinOps Kubernetes Cost Dashboard build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

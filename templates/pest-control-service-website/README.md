@@ -78,17 +78,17 @@ The quiz outcomes live in the content file, where each of the seven pests has a 
 ### Is the Pest Control Service Website template honest about pet and child safety?
 Yes. The template has a dedicated safety section that names drying times, tamper-resistant bait stations and product classes in plain language, and the founder is introduced as an entomologist. The safety cards are sample copy, so replace the drying times and product details with the ones your own treatments use before publishing the site.
 
-### How do I build a pest control service website with AI?
+### How do I build a pest control service website template with AI?
 Copy the prompt from this page or run npx vibefather add pest-control-service-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Pest Control Service Website demo?
+### Which AI model built the Pest Control Service Website template demo?
 The Pest control, Milton Falls case was built by Kimi K3.1 Pro in Kimi Code; the Pest control, Briarfield case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Pest Control Service Website template use?
-Pest Control Service Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Pest Control Service Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Pest Control Service Website template for a client or a business?
-The Pest Control Service Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Pest Control Service Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Pest Control Service Website template work on mobile?
 Yes. Every Pest Control Service Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

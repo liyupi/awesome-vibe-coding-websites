@@ -18,7 +18,7 @@ All terrain, stones, grasses, water, textures, and audio are generated locally w
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Interactive Toy](../../types/toy.md) |
-| Style | [Minimal](../../styles/minimal.md), [Glass](../../styles/glass.md) |
+| Style | [Glass](../../styles/glass.md), [Minimal](../../styles/minimal.md) |
 | Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + TypeScript 5 + Vanilla CSS + GLSL shaders + three + lucide |
 | Pages | 1 |
@@ -85,19 +85,19 @@ The Interactive 3D Stream Diorama template is designed for creative developers, 
 ### What should I edit first after installing the Interactive 3D Stream Diorama?
 Start with the six variables in the content file: set BRAND to your project name, SCENE_NAME and SCENE_TYPE to your landscape, REGION to an invented place, TAGLINE to your invitation and AUDIENCE_LINE to who the scene is for. Then rewrite the field notes and vegetation labels so they describe your scene. Keep the fixed seed if you want the same composition on every load, and check the lighting presets and touch gestures on a phone.
 
-### How do I build an interactive 3D stream diorama with AI?
+### How do I build an interactive 3D stream diorama website template with AI?
 Copy the prompt from this page or run npx vibefather add interactive-3d-stream-diorama, replace [BRAND], [SCENE_NAME], [SCENE_TYPE] and [REGION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Interactive 3D Stream Diorama demo?
+### Which AI model built the Interactive 3D Stream Diorama website template demo?
 The Woodland stream study case was built by Kimi K3.1 Pro in Kimi Code; the Highland brook study case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Interactive 3D Stream Diorama template use?
-Interactive 3D Stream Diorama is a single-page site built with Plain HTML and Three.js, with drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Interactive 3D Stream Diorama website template use?
+Interactive 3D Stream Diorama is a single-page website template tailored for fun & play and showcasing work, built with Three.js and Plain HTML and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Interactive 3D Stream Diorama template for a client or a business?
-The Interactive 3D Stream Diorama prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Interactive 3D Stream Diorama website template for a client or a business?
+The Interactive 3D Stream Diorama website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Interactive 3D Stream Diorama template work on mobile?
+### Does the Interactive 3D Stream Diorama website template work on mobile?
 Yes. Every Interactive 3D Stream Diorama build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

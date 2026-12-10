@@ -18,7 +18,7 @@ This template suits creators, designers, educators, and developers who want a sm
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Interactive Toy](../../types/toy.md) |
-| Style | [Playful](../../styles/playful.md), [Minimal](../../styles/minimal.md), [Glass](../../styles/glass.md) |
+| Style | [Playful](../../styles/playful.md), [Glass](../../styles/glass.md), [Minimal](../../styles/minimal.md) |
 | Effects | Generative / Canvas, Drag & Physics, 3D / WebGL |
 | Stack | Vite 5 + React 18 + TypeScript + Vanilla CSS + three + lucide-react |
 | Pages | 1 |
@@ -92,19 +92,19 @@ The Snow Globe Toy template draws an inline SVG snow globe fallback when WebGL f
 ### Is there a free 3D snow globe template I can build with AI?
 The Snow Globe Toy is a free template on VibeFather and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code. You can add it with the command npx vibefather add snow-globe-toy.
 
-### How do I build a snow globe toy with AI?
+### How do I build a snow globe toy website template with AI?
 Copy the prompt from this page or run npx vibefather add snow-globe-toy, replace [BRAND], [COLLECTION_NAME], [HEADLINE] and [BASE_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Snow Globe Toy demo?
+### Which AI model built the Snow Globe Toy website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Fireside winter keepsake case was built by Kimi K3.1 Pro in Kimi Code; the Storybook snow wishes case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Snow Globe Toy template use?
-Snow Globe Toy is a single-page site built with React and Three.js, with generative / canvas, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Snow Globe Toy website template use?
+Snow Globe Toy is a single-page website template tailored for fun & play and creative, built with Three.js and React and generative / canvas, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Snow Globe Toy template for a client or a business?
-The Snow Globe Toy prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Snow Globe Toy website template for a client or a business?
+The Snow Globe Toy website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Snow Globe Toy template work on mobile?
+### Does the Snow Globe Toy website template work on mobile?
 Yes. Every Snow Globe Toy build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

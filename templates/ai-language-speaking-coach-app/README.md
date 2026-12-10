@@ -72,17 +72,17 @@ Commercial and client use of the AI Language Speaking Coach App template needs a
 ### How do I turn the AI Language Speaking Coach App template into my own branded coaching product?
 Start by setting the brand name, default target language, learner level and opening scenario in the variables, then rewrite the copy for your audience. Replace the six roleplay packs and the phrasebook phrases with situations your learners actually face, and adjust the streak goal and skill meters to your program. The layout, warm palette and mobile bottom tab bar stay as described, so the work is mostly content and scenario writing.
 
-### How do I build an AI language speaking coach app with AI?
+### How do I build an AI language speaking coach app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-language-speaking-coach-app, replace [BRAND], [TARGET_LANGUAGE], [LEARNER_LEVEL] and [DEFAULT_SCENARIO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the AI Language Speaking Coach App demo?
+### Which AI model built the AI Language Speaking Coach App template demo?
 The Parla — Spanish Speaking Coach case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the AI Language Speaking Coach App template use?
-AI Language Speaking Coach App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+AI Language Speaking Coach App is a single-page website template tailored for ai assistant and education, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the AI Language Speaking Coach App template free to use?
-AI Language Speaking Coach App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+AI Language Speaking Coach App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the AI Language Speaking Coach App template work on mobile?
 Yes. Every AI Language Speaking Coach App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -78,19 +78,19 @@ No. The Nonprofit Donation Page template validates the volunteer form in the bro
 ### Can I see donation page examples built from this prompt before I start?
 Yes. VibeFather shows two live demos of the Nonprofit Donation Page template, both built with Claude Opus 5.5 in Cursor: one for a river clean-up campaign and one for street tree planting. They show how the same structure reads with different causes. The prompt, stack and variables are public, and the full prompt plus demo source comes with Pro.
 
-### How do I build a nonprofit donation page with AI?
+### How do I build a nonprofit donation page website template with AI?
 Copy the prompt from this page or run npx vibefather add nonprofit-donation-page, replace [BRAND], [CAUSE], [PLACE] and [GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Nonprofit Donation Page demo?
+### Which AI model built the Nonprofit Donation Page website template demo?
 The River clean-up campaign case was built by Claude Opus 5.5 in Cursor; the Street tree planting case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Nonprofit Donation Page template use?
-Nonprofit Donation Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Nonprofit Donation Page website template use?
+Nonprofit Donation Page is a single-page website template tailored for fundraising & pitches, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Nonprofit Donation Page template for a client or a business?
-The Nonprofit Donation Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Nonprofit Donation Page website template for a client or a business?
+The Nonprofit Donation Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Nonprofit Donation Page template work on mobile?
+### Does the Nonprofit Donation Page website template work on mobile?
 Yes. Every Nonprofit Donation Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

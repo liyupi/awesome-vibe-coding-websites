@@ -75,17 +75,17 @@ Code slides in the Conference Talk Slide Deck template show large mono type on a
 ### Can I share a link to one specific slide in the Conference Talk Slide Deck?
 Yes. Every slide in the Conference Talk Slide Deck template is deep-linkable with a hash address such as #/3, and the deck keeps the browser address in sync as you navigate. Send that link and the visitor lands on the slide you meant, with the counter and thin progress bar still visible so they can move forward or back.
 
-### How do I build a conference talk slide deck with AI?
+### How do I build a conference talk slide deck template with AI?
 Copy the prompt from this page or run npx vibefather add conference-talk-slide-deck, replace [SPEAKER] and [TALK] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Conference Talk Slide Deck demo?
+### Which AI model built the Conference Talk Slide Deck template demo?
 The Design talk deck case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Technical conference talk case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Conference Talk Slide Deck template use?
-Conference Talk Slide Deck is a single-page site built with React, Tailwind CSS and Motion, with keyboard and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Conference Talk Slide Deck is a single-page website template tailored for showcasing work and present ideas, built with Tailwind CSS, React and Motion and keyboard and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Conference Talk Slide Deck template for a client or a business?
-The Conference Talk Slide Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Conference Talk Slide Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Conference Talk Slide Deck template work on mobile?
 Yes. Every Conference Talk Slide Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

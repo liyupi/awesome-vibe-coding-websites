@@ -13,7 +13,7 @@ A single-page site for a surf school with a sun-bleached, film-grain identity. T
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Retro](../../styles/retro.md) |
-| Effects | Parallax, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -77,17 +77,17 @@ Yes. The Surf School Website template is built for surf, kite, SUP and other bea
 ### What should I change first in the Surf School Website template?
 Start with the content file: set [BRAND], [BEACH], [PRICE_LESSON] and [CLASS_SIZE], then replace the sample forecast rows, the three lesson levels, the camp rows and the coach cards with your own. After that, swap the six photographs in the images folder for your own film-style shots and check the hero headline still reads well over your photo.
 
-### How do I build a surf school website with AI?
+### How do I build a surf school website template with AI?
 Copy the prompt from this page or run npx vibefather add surf-school-website, replace [BRAND], [BEACH], [PRICE_LESSON] and [CLASS_SIZE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Surf School Website demo?
+### Which AI model built the Surf School Website template demo?
 The Kiteboarding school case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Surf school case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Surf School Website template use?
-Surf School Website is a single-page site built with React, Tailwind CSS and Motion, with parallax, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Surf School Website is a single-page website template tailored for teaching & explaining and bookings & reservations, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Surf School Website template for a client or a business?
-The Surf School Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Surf School Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Surf School Website template work on mobile?
 Yes. Every Surf School Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

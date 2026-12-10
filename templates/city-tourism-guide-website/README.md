@@ -13,7 +13,7 @@ City Tourism Guide Website is a magazine-bright destination guide for a fictiona
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
-| Effects | Marquee, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Marquee, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -77,17 +77,17 @@ The City Tourism Guide Website defines its palette as tokens: Paper, Cream, Ink,
 ### What should I change first after generating the City Tourism Guide Website, and what should I watch out for?
 Start with the four variables and the content file, since every headline, stop, neighborhood, itinerary and event is written for the default coastal city. Replace the six photos with your own warm-grade street, market, lighthouse, harbor, cove and plaza shots, and keep events as season labels rather than dates so the guide stays evergreen. Check the shortlist drawer and mobile menu after your edits.
 
-### How do I build a city tourism guide website with AI?
+### How do I build a city tourism guide website template with AI?
 Copy the prompt from this page or run npx vibefather add city-tourism-guide-website, replace [BRAND], [KNOWN_FOR], [AUDIENCE] and [SIGNATURE_EVENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the City Tourism Guide Website demo?
+### Which AI model built the City Tourism Guide Website template demo?
 The Surf-town city guide case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Coastal city guide case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the City Tourism Guide Website template use?
-City Tourism Guide Website is a single-page site built with React, Tailwind CSS and Motion, with marquee, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+City Tourism Guide Website is a single-page website template tailored for trip planning, built with Tailwind CSS, React and Motion and scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the City Tourism Guide Website template for a client or a business?
-The City Tourism Guide Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The City Tourism Guide Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the City Tourism Guide Website template work on mobile?
 Yes. Every City Tourism Guide Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

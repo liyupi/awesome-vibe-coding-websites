@@ -11,7 +11,7 @@ A serene maritime-heritage 16:9 interactive web presentation deck for a Nordic t
 | | |
 |---|---|
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md) |
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -78,17 +78,17 @@ The Nordic Wooden Clinker Boatyard Deck template includes an interactive Orthogr
 ### What should I change first in the Nordic Wooden Clinker Boatyard Deck template?
 Start with the five variables: set BRAND and BRAND_SLUG to your yard, FJORD_SITE to your slipway, CRAFT_SPEC to your timber and rivet spec, and BUILD_SLOT to your build capacity. Then replace the 4 fjord photographs with your own boatyard images and rewrite the commission budgeter defaults so the cost and timber seasoning figures reflect your real builds.
 
-### How do I build a nordic wooden clinker boatyard deck with AI?
+### How do I build a nordic wooden clinker boatyard deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add nordic-wooden-clinker-boatyard-deck, replace [BRAND], [BRAND_SLUG], [FJORD_SITE] and [CRAFT_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Nordic Wooden Clinker Boatyard Deck demo?
+### Which AI model built the Nordic Wooden Clinker Boatyard Deck template demo?
 The Nordkiel Yards — Bespoke Nordic Timber Launches case was built by GPT-6.2 Sol in Codex; the Skjold & Fjord — Clinker Boatyard Heritage case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Nordic Wooden Clinker Boatyard Deck template use?
-Nordic Wooden Clinker Boatyard Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Nordic Wooden Clinker Boatyard Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Nordic Wooden Clinker Boatyard Deck template free to use?
-Nordic Wooden Clinker Boatyard Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Nordic Wooden Clinker Boatyard Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Nordic Wooden Clinker Boatyard Deck template work on mobile?
 Yes. Every Nordic Wooden Clinker Boatyard Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

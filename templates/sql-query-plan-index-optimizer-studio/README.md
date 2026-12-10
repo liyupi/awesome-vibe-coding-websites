@@ -11,7 +11,7 @@ A daylight Swiss precision developer console for backend engineers and DBAs to d
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Webapp](../../types/webapp.md) |
+| Site type | [WebApp](../../types/webapp.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Data Viz, Code Editor |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -72,19 +72,19 @@ The SQL Query Plan Index Optimizer Studio has one-click export for Copy Safe CRE
 ### What should I change first to make this SQL workbench my own tool?
 Set the brand variable to your workbench name, the workspace variable to your cluster and engine badge, and the schema tag to your workload label such as HIGH-THROUGHPUT OLTP. Then choose which slow-query scenario loads first with the default query variable. All copy sits in one content file, so headlines, labels and the footer link can be swapped without touching components.
 
-### How do I build a SQL query plan index optimizer studio with AI?
+### How do I build a SQL query plan index optimizer studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add sql-query-plan-index-optimizer-studio, replace [BRAND], [WORKSPACE], [SCHEMA_TAG] and [DEFAULT_QUERY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the SQL Query Plan Index Optimizer Studio demo?
+### Which AI model built the SQL Query Plan Index Optimizer Studio website template demo?
 The PlanLens DB — SQL EXPLAIN & Index Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the SQL Query Plan Index Optimizer Studio template use?
-SQL Query Plan Index Optimizer Studio is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the SQL Query Plan Index Optimizer Studio website template use?
+SQL Query Plan Index Optimizer Studio is a single-page website template tailored for devtools and analytics, built with Tailwind CSS, React and Vite and interactive diagram, data viz and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the SQL Query Plan Index Optimizer Studio template free to use?
-SQL Query Plan Index Optimizer Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the SQL Query Plan Index Optimizer Studio website template free to use?
+SQL Query Plan Index Optimizer Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the SQL Query Plan Index Optimizer Studio template work on mobile?
+### Does the SQL Query Plan Index Optimizer Studio website template work on mobile?
 Yes. Every SQL Query Plan Index Optimizer Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

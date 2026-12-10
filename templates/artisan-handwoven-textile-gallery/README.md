@@ -11,8 +11,8 @@ A sunlit Mediterranean-Nordic gallery storefront for a fictional contemporary st
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Portfolio](../../types/portfolio.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [E-commerce](../../types/ecommerce.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -90,19 +90,19 @@ Edit the content file the Artisan Handwoven Textile Gallery template keeps its c
 ### Which AI coding tools built the live demos of the Artisan Handwoven Textile Gallery?
 The live demos of the Artisan Handwoven Textile Gallery were built by GPT-6.2 Sol in Codex, MiniMax M4 in MiniMax Code, Kimi K3.1 Pro in Kimi Code and GLM-5.4 in ZCode. Each demo was generated from the same published prompt, so you can open them side by side and see how different agents handled the SVG rug planner, the catalogue filters and the swatch drawer.
 
-### How do I build an artisan handwoven textile gallery with AI?
+### How do I build an artisan handwoven textile gallery website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisan-handwoven-textile-gallery, replace [BRAND], [GALLERY_CITY], [HERO_HEADLINE] and [SWATCH_FEE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Artisan Handwoven Textile Gallery demo?
+### Which AI model built the Artisan Handwoven Textile Gallery website template demo?
 The Kors & Väv — Nordic Textiles case was built by MiniMax M4 in MiniMax Code; the Kors & Väv — Nordic Textiles case was built by GLM-5.4 in ZCode; the Trama & Terra — Handwoven Rugs case was built by GPT-6.2 Sol in Codex; the Kors & Väv — Nordic Textiles case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Artisan Handwoven Textile Gallery template use?
-Artisan Handwoven Textile Gallery is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Artisan Handwoven Textile Gallery website template use?
+Artisan Handwoven Textile Gallery is a single-page website template tailored for showcasing work and selling online, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Artisan Handwoven Textile Gallery template free to use?
-Artisan Handwoven Textile Gallery is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Artisan Handwoven Textile Gallery website template free to use?
+Artisan Handwoven Textile Gallery is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Artisan Handwoven Textile Gallery template work on mobile?
+### Does the Artisan Handwoven Textile Gallery website template work on mobile?
 Yes. Every Artisan Handwoven Textile Gallery build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

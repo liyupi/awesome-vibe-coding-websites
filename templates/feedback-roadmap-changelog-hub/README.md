@@ -11,7 +11,7 @@ Feedback Roadmap Changelog Hub is a clean, high-trust public product portal temp
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md), [Community](../../types/community.md) |
+| Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md), [Community](../../types/community.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -76,19 +76,19 @@ Yes. The Feedback Roadmap Changelog Hub template is free, and its prompt is free
 ### How do I change the status labels, categories or seeded feature requests?
 The Feedback Roadmap Changelog Hub template keeps all copy in one content file keyed by section. Edit the seeded feature requests to match your product's real backlog, adjust the category filter pills (All, API, Workflows, UI & UX, Billing, Integrations) and change the status labels Planned, In Progress, Shipped and Under Review. The roadmap columns and changelog feed then display your content without touching the layout.
 
-### How do I build a feedback roadmap changelog hub with AI?
+### How do I build a feedback roadmap changelog hub website template with AI?
 Copy the prompt from this page or run npx vibefather add feedback-roadmap-changelog-hub, replace [BRAND], [HUB_SUBTITLE] and [LATEST_VERSION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Feedback Roadmap Changelog Hub demo?
+### Which AI model built the Feedback Roadmap Changelog Hub website template demo?
 The Design tool roadmap & changelog case was built by MiniMax M4 in MiniMax Code; the Developer SaaS product feedback hub case was built by GPT-6.2 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Feedback Roadmap Changelog Hub template use?
-Feedback Roadmap Changelog Hub is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Feedback Roadmap Changelog Hub website template use?
+Feedback Roadmap Changelog Hub is a single-page website template tailored for productivity, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Feedback Roadmap Changelog Hub template for a client or a business?
-The Feedback Roadmap Changelog Hub prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Feedback Roadmap Changelog Hub website template for a client or a business?
+The Feedback Roadmap Changelog Hub website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Feedback Roadmap Changelog Hub template work on mobile?
+### Does the Feedback Roadmap Changelog Hub website template work on mobile?
 Yes. Every Feedback Roadmap Changelog Hub build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

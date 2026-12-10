@@ -17,7 +17,7 @@ To adapt it, change the brand, intro line, city and audience variables and the d
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
 | Style | [Aurora](../../styles/aurora.md), [Cinematic](../../styles/cinematic.md) |
 | Effects | Page Transitions, Generative / Canvas, 3D / WebGL |
 | Stack | Vite 5 + TypeScript + three.js + Vanilla CSS + three + lucide |
@@ -84,19 +84,19 @@ The 3D Portal Worlds Journey generates an ambient soundscape for each world, and
 ### Can I use the 3D Portal Worlds Journey as a personal page instead of a studio site?
 The 3D Portal Worlds Journey is framed as an ambient-visuals studio homepage, but the brief says it suits anyone who wants a showpiece rather than a brochure, including motion designers, musicians, sleep and focus apps and a developer's personal page. Set the brand, tagline, city and venues variables, then rewrite the drawer offers and client list to match.
 
-### How do I build a 3D portal worlds journey with AI?
+### How do I build a 3D portal worlds journey website template with AI?
 Copy the prompt from this page or run npx vibefather add 3d-portal-worlds-journey, replace [BRAND], [TAGLINE], [VENUES] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the 3D Portal Worlds Journey demo?
+### Which AI model built the 3D Portal Worlds Journey website template demo?
 The Ambient visuals studio case was built by Claude Fable 5.2 in Claude Code; the Sleep scenes app case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the 3D Portal Worlds Journey template use?
-3D Portal Worlds Journey is a single-page site built with Plain HTML and Three.js, with page transitions, generative / canvas and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Portal Worlds Journey website template use?
+3D Portal Worlds Journey is a single-page website template tailored for fun & play and showcasing work, built with Three.js and Plain HTML and page transitions, generative / canvas and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the 3D Portal Worlds Journey template for a client or a business?
-The 3D Portal Worlds Journey prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the 3D Portal Worlds Journey website template for a client or a business?
+The 3D Portal Worlds Journey website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the 3D Portal Worlds Journey template work on mobile?
+### Does the 3D Portal Worlds Journey website template work on mobile?
 Yes. Every 3D Portal Worlds Journey build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

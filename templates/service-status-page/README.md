@@ -83,19 +83,19 @@ Yes. The Service Status Page is a free single-page template on VibeFather with a
 ### What should I edit first to make the status page fit my own product?
 Start with the content file: replace the six component names and descriptions with your real services, then rewrite the four incident entries so the timeline language matches how your team writes updates. Change the four variables next, and check that the uptime percentages and daily bars still tell one consistent story. Leave the layout, record counts and interaction model as they are, since the page is designed around six components and four incidents.
 
-### How do I build a service status page with AI?
+### How do I build a service status page website template with AI?
 Copy the prompt from this page or run npx vibefather add service-status-page, replace [BRAND], [SERVICE], [AUDIENCE] and [SUPPORT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Service Status Page demo?
+### Which AI model built the Service Status Page website template demo?
 The Cloud application platform case was built by Kimi K3.1 Pro in Kimi Code; the Online learning platform case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Service Status Page template use?
-Service Status Page is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Service Status Page website template use?
+Service Status Page is a single-page website template tailored for data & metrics and developer tools, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Service Status Page template for a client or a business?
-The Service Status Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Service Status Page website template for a client or a business?
+The Service Status Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Service Status Page template work on mobile?
+### Does the Service Status Page website template work on mobile?
 Yes. Every Service Status Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

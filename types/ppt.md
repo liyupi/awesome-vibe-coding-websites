@@ -1,4 +1,4 @@
-# Ppt Website Templates
+# PPT Website Templates
 
 > 
 
@@ -21,44 +21,44 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/silicon-photonics-optical-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/silicon-photonics-optical-pitch-deck/a9e5c3b3-9e1b-49c5-acbf-f0db3ac52ac1/shot_desktop.00595cd23a.webp" width="100%" alt="Silicon Photonics Optical Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/silicon-photonics-optical-pitch-deck">Silicon Photonics Optical Pitch Deck</a></b> <sup>PRO</sup><br>
+<sub>Interactive 16:9 co-packaged silicon photonics pitch deck with SVG waveguide die schematic, pJ-per-bit cluster calculator, and notes.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/silicon-photonics-optical-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/silicon-photonics-optical-pitch-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/adaptive-reuse-museum-masterplan-deck/0eaed0c6-9b33-42a6-acdf-5fd91c328717/shot_desktop.934cd7585c.webp" width="100%" alt="Adaptive-Reuse Museum Masterplan Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/adaptive-reuse-museum-masterplan-deck">Adaptive-Reuse Museum Masterplan Deck</a></b> <sup>PRO</sup><br>
 <sub>Monolithic travertine 16:9 adaptive-reuse industrial museum competition deck with interactive clerestory lux conservation louver SVG.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/adaptive-reuse-museum-masterplan-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/green-hydrogen-steel-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/green-hydrogen-steel-pitch-deck/d80a2c7f-7edc-48ca-b276-59ca9429a704/shot_desktop.6ebdcb6707.webp" width="100%" alt="Green Hydrogen Steel Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/green-hydrogen-steel-pitch-deck">Green Hydrogen Steel Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Foundry-editorial 16:9 green-hydrogen direct-reduction steelmaking pitch deck with interactive CO2 waterfall SVG and CBAM tariff modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/green-hydrogen-steel-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/green-hydrogen-steel-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/geothermal-lithium-brine-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/geothermal-lithium-brine-deck/0d786bbd-0712-4fa8-a6aa-fde601e651a3/shot_desktop.4014b8002b.webp" width="100%" alt="Geothermal Lithium Brine Deck website template — live demo built by GPT-6.2 Sol and Claude Opus 5.5"></a><br>
 <b><a href="../templates/geothermal-lithium-brine-deck">Geothermal Lithium Brine Deck</a></b> <sup>PRO</sup><br>
 <sub>Interactive 16:9 direct lithium extraction pitch deck with closed-loop brine schematic, DLE capex calculator, and speaker notes.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/geothermal-lithium-brine-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/geothermal-lithium-brine-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/precision-agrivoltaic-solar-farm-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/precision-agrivoltaic-solar-farm-deck/f8d1be55-6c27-4390-b9d5-a8de2fe81e00/shot_desktop.f07953fbfb.webp" width="100%" alt="Precision Agrivoltaic Solar Farm Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/precision-agrivoltaic-solar-farm-deck">Precision Agrivoltaic Solar Farm Deck</a></b> <sup>PRO</sup><br>
 <sub>Interactive 16:9 elevated bifacial solar and specialty crop agrivoltaics pitch deck with SVG canopy microclimate lab and yield modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/precision-agrivoltaic-solar-farm-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/precision-agrivoltaic-solar-farm-deck/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/thermal-battery-industrial-heat-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/thermal-battery-industrial-heat-deck/fbc253cb-8a67-4e94-8eb6-03f3131c5a1c/shot_desktop.37bfae896a.webp" width="100%" alt="Thermal Battery Industrial Heat Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/thermal-battery-industrial-heat-deck">Thermal Battery Industrial Heat Deck</a></b> <sup>PRO</sup><br>
 <sub>Interactive 16:9 refractory brick thermal energy storage pitch deck with SVG kiln cutaway, LCOH $/MMBtu calculator, and speaker notes.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/thermal-battery-industrial-heat-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/thermal-battery-industrial-heat-deck/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/silicon-photonics-optical-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/silicon-photonics-optical-pitch-deck/a9e5c3b3-9e1b-49c5-acbf-f0db3ac52ac1/shot_desktop.00595cd23a.webp" width="100%" alt="Silicon Photonics Optical Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/silicon-photonics-optical-pitch-deck">Silicon Photonics Optical Pitch Deck</a></b> <sup>PRO</sup><br>
-<sub>Interactive 16:9 co-packaged silicon photonics pitch deck with SVG waveguide die schematic, pJ-per-bit cluster calculator, and notes.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/silicon-photonics-optical-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/silicon-photonics-optical-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

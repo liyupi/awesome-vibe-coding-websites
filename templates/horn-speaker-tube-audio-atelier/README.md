@@ -12,7 +12,7 @@ A hushed Monocle and Architectural Digest flagship for a fictional Japanese-Dani
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -90,19 +90,19 @@ Start with BRAND, STUDIO_CITY, HERO_HEADLINE, SYSTEM_BASE and STUDIO_EMAIL. BRAN
 ### How do I add a private audition booking form to the Horn Speaker & Tube Audio Atelier template?
 Point the Private Listening Audition Band at your own booking flow. Set STUDIO_EMAIL to the inbox that should receive audition requests, then replace the band's call to action with a short form asking for room area, horn architecture and tube topology so the enquiry arrives with the same choices the configurator collects. Keep the Listening Dossier Drawer so visitors can review their saved pairing before sending.
 
-### How do I build a horn speaker & tube audio atelier with AI?
+### How do I build a horn speaker & tube audio atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add horn-speaker-tube-audio-atelier, replace [BRAND], [STUDIO_CITY], [HERO_HEADLINE] and [SYSTEM_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Horn Speaker & Tube Audio Atelier demo?
+### Which AI model built the Horn Speaker & Tube Audio Atelier website template demo?
 The Sora Triode — Birch Horns case was built by MiniMax M4 in MiniMax Code; the Klang & Kissa — Horn Audio case was built by GLM-5.4 in ZCode; the Klang & Kissa — Horn Audio case was built by GPT-6.2 Sol in Codex; the Klang & Kissa — Horn Audio case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Horn Speaker & Tube Audio Atelier template use?
-Horn Speaker & Tube Audio Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Horn Speaker & Tube Audio Atelier website template use?
+Horn Speaker & Tube Audio Atelier is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Horn Speaker & Tube Audio Atelier template free to use?
-Horn Speaker & Tube Audio Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Horn Speaker & Tube Audio Atelier website template free to use?
+Horn Speaker & Tube Audio Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Horn Speaker & Tube Audio Atelier template work on mobile?
+### Does the Horn Speaker & Tube Audio Atelier website template work on mobile?
 Yes. Every Horn Speaker & Tube Audio Atelier build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

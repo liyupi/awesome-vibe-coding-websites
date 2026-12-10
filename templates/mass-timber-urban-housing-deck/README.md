@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/mass-timber-urban-housing-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/mass-timber-urban-housing-deck/43ec14aa-8618-4a60-99f0-da859cacccbe/webp.4dcae738d5.webp" width="100%" alt="Mass-Timber Urban Housing Deck — 16:9 Mass-Timber Urban Housing Pitch Deck built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/mass-timber-urban-housing-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/mass-timber-urban-housing-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A 10-slide 16:9 warm architectural real-estate and climate-tech development deck crafted in Warm Clay Limestone, Cedar Terracotta, Structural Timber Brown, and Botanical Moss. Engineered for sustainable urban developers, mass-timber architects, and climate-infrastructure investors, it features a live Cross-Laminated Timber (CLT) vs Reinforced Concrete Embodied Carbon & Build-Speed Simulator (adjust building height from 6 to 18 stories and unit count to calculate Net CO2 Sequestered tonnes, Schedule Months Saved, Crane Labor Reduction, and Levered IRR Uplift), an interactive clickable 15-Minute Mixed-Use Block Floorplan SVG (Ground Retail, Modular Timber Flats, Solar Courtyard, Mobility Hub), a Prefab Timber Supply Chain diagram, Pro-Forma Yield Waterfall, full keyboard navigation, speaker notes timer, overview grid, fullscreen mode, and single-slide-per-page print PDF export.
 
@@ -51,17 +51,17 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a Mass-Timber urban housing deck with AI?
+### How do I build a Mass-Timber urban housing deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mass-timber-urban-housing-deck, replace [BRAND], [BRAND_SLUG], [PROJECT_TAG] and [CARBON_METRIC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Mass-Timber Urban Housing Deck demo?
+### Which AI model built the Mass-Timber Urban Housing Deck template demo?
 The Sylva Urban — Mass-Timber Housing Fund case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Mass-Timber Urban Housing Deck template use?
-Mass-Timber Urban Housing Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mass-Timber Urban Housing Deck is a single-page website template tailored for pitch deck, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Mass-Timber Urban Housing Deck template free to use?
-Mass-Timber Urban Housing Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Mass-Timber Urban Housing Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Mass-Timber Urban Housing Deck template work on mobile?
 Yes. Every Mass-Timber Urban Housing Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

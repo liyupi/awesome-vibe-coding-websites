@@ -13,7 +13,7 @@ A sunlit, magazine-grade architectural boutique stay and cabin booking PWA with 
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Mobile App](../../types/mobile-app.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md) |
-| Effects | Maps, Custom Svg, Micro-interactions |
+| Effects | Maps, Custom SVG, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -85,17 +85,17 @@ The Boutique Stay Booking Mobile App saves confirmed trips, wishlist IDs and tra
 ### How do I add a wine club signup to a winery website built with AI?
 The Boutique Stay Booking Mobile App is built for stays, not wine clubs, but its pattern transfers: the stay detail sheet already holds an amenities grid and a reserve button, so a winery version would replace the stay feed with tasting flights and point the reserve action at a mailing list form. You would rewrite the content file and swap the six stay photographs for vineyard images.
 
-### How do I build a boutique stay booking mobile app with AI?
+### How do I build a boutique stay booking mobile app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add boutique-stay-booking-mobile-app, replace [BRAND], [REGION], [TAGLINE] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Boutique Stay Booking Mobile App demo?
+### Which AI model built the Boutique Stay Booking Mobile App template demo?
 The Alpine & Nordic timber retreat app case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Coastal architectural boutique stays case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Boutique Stay Booking Mobile App template use?
-Boutique Stay Booking Mobile App is a single-page site built with React, Tailwind CSS and Vite, with maps, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Boutique Stay Booking Mobile App is a single-page website template tailored for bookings & reservations and sell products, built with Tailwind CSS, React and Vite and maps, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Boutique Stay Booking Mobile App template free to use?
-Boutique Stay Booking Mobile App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Boutique Stay Booking Mobile App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Boutique Stay Booking Mobile App template work on mobile?
 Yes. Every Boutique Stay Booking Mobile App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

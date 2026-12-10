@@ -11,7 +11,7 @@ A tactile Swiss drafting-table motion engineering laboratory built for frontend 
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [SaaS](../../types/saas.md), [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Swiss](../../styles/swiss.md), [Tactile](../../styles/tactile.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Micro-interactions, Canvas Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ Set BRAND to your tool or team name, BRAND_SLUG to your lowercase domain handle,
 ### Is the Spring Physics & Bezier Motion Lab usable for client work?
 The Spring Physics & Bezier Motion Lab is a Pro template. Commercial and client use needs Pro, which also gives you the full prompt and the source code of the demo. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so check which tier fits before you hand a build to a client.
 
-### How do I build a spring physics & bezier motion lab with AI?
+### How do I build a spring physics & bezier motion lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add spring-physics-bezier-motion-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_PRESET] and [ENGINE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Spring Physics & Bezier Motion Lab demo?
+### Which AI model built the Spring Physics & Bezier Motion Lab website template demo?
 The KinetixLab — Spring & Cubic-Bezier Motion Workbench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Spring Physics & Bezier Motion Lab template use?
-Spring Physics & Bezier Motion Lab is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Spring Physics & Bezier Motion Lab website template use?
+Spring Physics & Bezier Motion Lab is a single-page website template tailored for interactive demo and design tool, built with Tailwind CSS, React and Vite and interactive diagram, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Spring Physics & Bezier Motion Lab template free to use?
-Spring Physics & Bezier Motion Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Spring Physics & Bezier Motion Lab website template free to use?
+Spring Physics & Bezier Motion Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Spring Physics & Bezier Motion Lab template work on mobile?
+### Does the Spring Physics & Bezier Motion Lab website template work on mobile?
 Yes. Every Spring Physics & Bezier Motion Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

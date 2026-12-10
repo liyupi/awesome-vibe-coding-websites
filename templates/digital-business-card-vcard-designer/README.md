@@ -12,7 +12,7 @@ Digital Business Card Vcard Designer is an offline visual-asset workstation buil
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Personal Site](../../types/personal.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Swiss](../../styles/swiss.md) |
+| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -73,19 +73,19 @@ The Digital Business Card Vcard Designer is a free template. Its prompt and DESI
 ### How do I export the front and back of the card as high-resolution images?
 The Digital Business Card Vcard Designer renders both faces to 2x high-DPI PNG images through HTML5 Canvas 2D, offline and without tainting the canvas. Use Export Front 2x PNG and Export Back 2x PNG under the card stage, or the Export 2x PNG button in the top action bar. The fonts are self-hosted, so the exported images keep the same typography as the live card.
 
-### How do I build a digital business card vcard designer with AI?
+### How do I build a digital business card vcard designer website template with AI?
 Copy the prompt from this page or run npx vibefather add digital-business-card-vcard-designer, replace [PERSON_NAME], [ROLE_TITLE], [STUDIO_NAME] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Digital Business Card Vcard Designer demo?
+### Which AI model built the Digital Business Card Vcard Designer website template demo?
 The Maren Lind — Industrial Design Partner case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Digital Business Card Vcard Designer template use?
-Digital Business Card Vcard Designer is a single-page site built with React and Tailwind CSS, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Digital Business Card Vcard Designer website template use?
+Digital Business Card Vcard Designer is a single-page website template tailored for personal branding and lead generation, built with Tailwind CSS and React and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Digital Business Card Vcard Designer template for a client or a business?
-The Digital Business Card Vcard Designer prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Digital Business Card Vcard Designer website template for a client or a business?
+The Digital Business Card Vcard Designer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Digital Business Card Vcard Designer template work on mobile?
+### Does the Digital Business Card Vcard Designer website template work on mobile?
 Yes. Every Digital Business Card Vcard Designer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

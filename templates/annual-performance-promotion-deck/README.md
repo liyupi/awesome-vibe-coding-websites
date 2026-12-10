@@ -73,17 +73,17 @@ The Annual Performance Promotion Deck is a free template. Its prompt and DESIGN.
 ### How do the presenter shortcuts work during a live promotion review?
 The Annual Performance Promotion Deck is built for presenting without menus. Arrow keys, Space, Home and End move between slides, G opens an overview grid of all 11 slides, N shows speaker notes with a live review timer, and F toggles fullscreen; Esc closes any overlay. On a phone or tablet you can swipe between slides, and a cobalt progress strip with a 01 / 11 counter shows where you are.
 
-### How do I build an annual performance promotion deck with AI?
+### How do I build an annual performance promotion deck template with AI?
 Copy the prompt from this page or run npx vibefather add annual-performance-promotion-deck, replace [CANDIDATE_NAME], [CURRENT_ROLE], [TARGET_LEVEL] and [COMPANY_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Annual Performance Promotion Deck demo?
+### Which AI model built the Annual Performance Promotion Deck template demo?
 The Hannah Lindqvist — Staff Promotion case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Annual Performance Promotion Deck template use?
-Annual Performance Promotion Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Annual Performance Promotion Deck is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Annual Performance Promotion Deck template for a client or a business?
-The Annual Performance Promotion Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Annual Performance Promotion Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Annual Performance Promotion Deck template work on mobile?
 Yes. Every Annual Performance Promotion Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

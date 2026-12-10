@@ -13,7 +13,7 @@ A refined dual-mode academic CV and concise 1-page industry internship resume fo
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
-| Effects | Micro-interactions, Print Pdf |
+| Effects | Micro-interactions, Print PDF |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -78,19 +78,19 @@ Replace the five variables in the Student Grad School Academic CV prompt: FULL_N
 ### How do I copy a BibTeX entry for one of the papers?
 Each publication in the Student Grad School Academic CV template has a View BibTeX drawer and a one-click Copy BibTeX button. Open the drawer to read the entry, or press Copy BibTeX and the button shows a Copied confirmation so you can paste the citation into your reference manager or LaTeX file. The papers are fictional samples, so replace them with your own entries and BibTeX strings.
 
-### How do I build a student grad school academic CV with AI?
+### How do I build a student grad school academic CV website template with AI?
 Copy the prompt from this page or run npx vibefather add student-grad-school-academic-cv, replace [FULL_NAME], [DEGREE_TRACK], [RESEARCH_FOCUS] and [GPA_SUMMARY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Student Grad School Academic CV demo?
+### Which AI model built the Student Grad School Academic CV website template demo?
 The Lucas Lindner — Robotics & Vision PhD CV case was built by MiniMax M4 in MiniMax Code; the Maya Subramanian — CS Grad Academic CV case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Student Grad School Academic CV template use?
-Student Grad School Academic CV is a single-page site built with React, Tailwind CSS and Vite, with micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Student Grad School Academic CV website template use?
+Student Grad School Academic CV is a single-page website template tailored for academic cv and job search, built with Tailwind CSS, React and Vite and micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Student Grad School Academic CV template for a client or a business?
-The Student Grad School Academic CV prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Student Grad School Academic CV website template for a client or a business?
+The Student Grad School Academic CV website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Student Grad School Academic CV template work on mobile?
+### Does the Student Grad School Academic CV website template work on mobile?
 Yes. Every Student Grad School Academic CV build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

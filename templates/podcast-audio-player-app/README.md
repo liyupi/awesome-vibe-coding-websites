@@ -78,17 +78,17 @@ The Podcast & Audio Player App template lets listeners reorder episodes in the U
 ### How do I install the Podcast & Audio Player App template and run it locally?
 Run npx vibefather add podcast-audio-player-app to pull the Podcast & Audio Player App template into your project, then follow the setup notes: the build outputs static files with no backend or external APIs, fonts and the six cover artworks are bundled locally, and the Web Audio engine resumes the audio context on click. The demos were built by Gemini 4 Neon in Antigravity and GLM-5.4 in ZCode, so either agent can carry the edits.
 
-### How do I build a podcast & audio player app with AI?
+### How do I build a podcast & audio player app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add podcast-audio-player-app, replace [BRAND], [LISTENER_NAME], [FEATURED_SHOW] and [DEFAULT_SPEED] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Podcast & Audio Player App demo?
+### Which AI model built the Podcast & Audio Player App template demo?
 The Nocturne soundscapes & audio essays case was built by GLM-5.4 in ZCode; the Indie design & tech podcast network case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Podcast & Audio Player App template use?
-Podcast & Audio Player App is a single-page site built with React and Tailwind CSS, with page transitions, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Podcast & Audio Player App is a single-page website template tailored for fun & play and showcasing work, built with Tailwind CSS and React and page transitions, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Podcast & Audio Player App template free to use?
-Podcast & Audio Player App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Podcast & Audio Player App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Podcast & Audio Player App template work on mobile?
 Yes. Every Podcast & Audio Player App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

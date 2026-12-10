@@ -73,17 +73,17 @@ Start with the five variables: candidate name, role title, location, email and s
 ### Can I use the Principal Game Engine Engineer Resume template for client work or a recruiting agency?
 The template is a Pro template on VibeFather. Pro membership covers commercial and client use, shows the full prompt, and includes the demo source code. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only, so building candidate dossiers for other people requires Pro.
 
-### How do I build a principal game engine engineer resume with AI?
+### How do I build a principal game engine engineer resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add principal-game-engine-engineer-resume, replace [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Principal Game Engine Engineer Resume demo?
+### Which AI model built the Principal Game Engine Engineer Resume template demo?
 The Soren Lindqvist — Principal Rendering & Engine Architect case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Principal Game Engine Engineer Resume template use?
-Principal Game Engine Engineer Resume is a single-page site built with React, Tailwind CSS and Vite, with dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Principal Game Engine Engineer Resume is a single-page website template tailored for job search and gaming, built with Tailwind CSS, React and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Principal Game Engine Engineer Resume template free to use?
-Principal Game Engine Engineer Resume is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Principal Game Engine Engineer Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Principal Game Engine Engineer Resume template work on mobile?
 Yes. Every Principal Game Engine Engineer Resume build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

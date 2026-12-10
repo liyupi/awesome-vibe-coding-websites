@@ -72,19 +72,19 @@ The Pricing Tier Comparison Card Studio template ships with 6 curated industry p
 ### Can I use the Pricing Tier Comparison Card Studio template for client work?
 The Pricing Tier Comparison Card Studio template is a Pro template. Pro membership covers commercial and client use and includes the source code of the demos. The full prompt is visible to Pro members, while the brief, stack and variables are shown publicly. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only.
 
-### How do I build a pricing tier comparison card studio with AI?
+### How do I build a pricing tier comparison card studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add pricing-tier-comparison-card-studio, replace [BRAND], [BRAND_SLUG], [SAMPLE_HEADING] and [SAMPLE_SUBTITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Pricing Tier Comparison Card Studio demo?
+### Which AI model built the Pricing Tier Comparison Card Studio website template demo?
 The TierCraft — SaaS Pricing Card PNG Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Pricing Tier Comparison Card Studio template use?
-Pricing Tier Comparison Card Studio is a single-page site built with React, Tailwind CSS and Vite, with canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Pricing Tier Comparison Card Studio website template use?
+Pricing Tier Comparison Card Studio is a single-page website template tailored for marketing and design tool, built with Tailwind CSS, React and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Pricing Tier Comparison Card Studio template free to use?
-Pricing Tier Comparison Card Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Pricing Tier Comparison Card Studio website template free to use?
+Pricing Tier Comparison Card Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Pricing Tier Comparison Card Studio template work on mobile?
+### Does the Pricing Tier Comparison Card Studio website template work on mobile?
 Yes. Every Pricing Tier Comparison Card Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

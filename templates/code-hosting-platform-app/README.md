@@ -11,8 +11,8 @@ Code Hosting Platform App is a self-contained developer workspace modeled around
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
+| Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
+| Style | [Minimal](../../styles/minimal.md), [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 7 |
@@ -85,17 +85,17 @@ The live demos of the Code Hosting Platform App were built by Gemini 4 Neon in A
 ### How do I add a new repository, issue or release to the Code Hosting Platform App?
 Add repositories, source files, issues, pull requests, diffs, commits, releases and profile metrics to the seed data, keyed from BRAND, ORG_HANDLE, PRIMARY_REPO, MAINTAINER_NAME and MAINTAINER_HANDLE. The Code Hosting Platform App then shows them across the Repository Code, Issues, Pull Requests, Commits, Releases, Insights and User Profile views, and the global search palette finds them.
 
-### How do I build a code hosting platform app with AI?
+### How do I build a code hosting platform app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add code-hosting-platform-app, replace [BRAND], [ORG_HANDLE], [PRIMARY_REPO] and [MAINTAINER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Code Hosting Platform App demo?
+### Which AI model built the Code Hosting Platform App template demo?
 The Audio DSP toolkit org case was built by GPT-6.2 Sol in Codex; the Systems KV storage org case was built by Gemini 4 Neon in Antigravity; the Systems KV storage org case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Code Hosting Platform App template use?
-Code Hosting Platform App is a 7-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Code Hosting Platform App is a 7-page website template tailored for data & metrics and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Code Hosting Platform App template free to use?
-Code Hosting Platform App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Code Hosting Platform App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Code Hosting Platform App template work on mobile?
 Yes. Every Code Hosting Platform App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

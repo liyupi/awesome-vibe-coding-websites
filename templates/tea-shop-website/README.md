@@ -77,17 +77,17 @@ The Tea Shop Website template is free and ships two pages, six bundled photograp
 ### How do customers save teas to their shelf on the Tea Shop Website template?
 The Tea Shop Website template gives each visitor a local shelf: a Bookmark button on every tea page adds that tea to a list stored in the browser under a key built from your brand name. The header shows the live count as customers browse, and the shelf needs no account, backend or payment setup, so it works on the static build as shipped.
 
-### How do I build a tea shop website with AI?
+### How do I build a tea shop website template with AI?
 Copy the prompt from this page or run npx vibefather add tea-shop-website, replace [BRAND], [CITY], [SPECIALTY] and [SUB_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Tea Shop Website demo?
+### Which AI model built the Tea Shop Website template demo?
 The Craft coffee roaster case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Loose-leaf tea shop case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tea Shop Website template use?
-Tea Shop Website is a 2-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tea Shop Website is a 2-page website template tailored for selling online, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Tea Shop Website template for a client or a business?
-The Tea Shop Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Tea Shop Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Tea Shop Website template work on mobile?
 Yes. Every Tea Shop Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

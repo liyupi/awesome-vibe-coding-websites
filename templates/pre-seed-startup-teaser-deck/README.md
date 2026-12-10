@@ -77,17 +77,17 @@ Yes. The Pre Seed Startup Teaser Deck template includes a print stylesheet that 
 ### Which AI coding tools can build the Pre Seed Startup Teaser Deck?
 The Pre Seed Startup Teaser Deck template is published as a prompt you paste into an AI coding agent such as Claude Code, Codex, Cursor, Windsurf, GitHub Copilot or Gemini CLI. The live demos on the page were built by Gemini 4 Neon in Antigravity and MiniMax M4 in MiniMax Code. Compare the demos, then pick the tool you already use to generate and edit the deck.
 
-### How do I build a pre seed startup teaser deck with AI?
+### How do I build a pre seed startup teaser deck template with AI?
 Copy the prompt from this page or run npx vibefather add pre-seed-startup-teaser-deck, replace [BRAND], [ONE_LINE_HOOK], [RAISE_AMOUNT] and [FOUNDER_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Pre Seed Startup Teaser Deck demo?
+### Which AI model built the Pre Seed Startup Teaser Deck template demo?
 The VoltLedger — Grid Storage Teaser case was built by MiniMax M4 in MiniMax Code; the RelayMesh — Logistics Pre-Seed case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Pre Seed Startup Teaser Deck template use?
-Pre Seed Startup Teaser Deck is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Pre Seed Startup Teaser Deck is a single-page website template tailored for fundraising & pitches and product launches, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Pre Seed Startup Teaser Deck template for a client or a business?
-The Pre Seed Startup Teaser Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Pre Seed Startup Teaser Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Pre Seed Startup Teaser Deck template work on mobile?
 Yes. Every Pre Seed Startup Teaser Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

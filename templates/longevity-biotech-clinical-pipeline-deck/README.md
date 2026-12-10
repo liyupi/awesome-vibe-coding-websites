@@ -73,17 +73,17 @@ The Epigenetic and Biomarker Cohort Trajectory Explorer lets you toggle Placebo,
 ### Does the Longevity Biotech Clinical Pipeline Deck support keyboard navigation, speaker notes and PDF export?
 The Longevity Biotech Clinical Pipeline Deck includes full keyboard navigation, speaker notes with a timer, an overview grid, fullscreen mode and single-slide-per-page print PDF export. A dedicated print stylesheet outputs all 10 slides at exact 16:9 landscape with page breaks, so you can hand investors a clean PDF of the clinical story.
 
-### How do I build a longevity biotech clinical pipeline deck with AI?
+### How do I build a longevity biotech clinical pipeline deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add longevity-biotech-clinical-pipeline-deck, replace [BRAND], [BRAND_SLUG], [LEAD_ASSET] and [ROUND_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Longevity Biotech Clinical Pipeline Deck demo?
+### Which AI model built the Longevity Biotech Clinical Pipeline Deck template demo?
 The Virex Bio — Cellular Longevity Series B case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Longevity Biotech Clinical Pipeline Deck template use?
-Longevity Biotech Clinical Pipeline Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Longevity Biotech Clinical Pipeline Deck is a single-page website template tailored for pitch deck and biotech, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Longevity Biotech Clinical Pipeline Deck template free to use?
-Longevity Biotech Clinical Pipeline Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Longevity Biotech Clinical Pipeline Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Longevity Biotech Clinical Pipeline Deck template work on mobile?
 Yes. Every Longevity Biotech Clinical Pipeline Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

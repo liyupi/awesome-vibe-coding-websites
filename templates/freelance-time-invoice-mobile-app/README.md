@@ -77,17 +77,17 @@ On screens under 768px the Freelance Time Invoice Mobile App template shows a st
 ### What can I do with the Reports tab in the Freelance Time Invoice Mobile App template?
 The Reports tab of the Freelance Time Invoice Mobile App template shows a monthly billable revenue and utilization bar chart drawn as an SVG, a client revenue split breakdown and an effective hourly rate summary. These read from the same projects and logged sessions as the Timer and Invoices tabs, so logging a session or converting unbilled hours updates the numbers you see in Reports.
 
-### How do I build a freelance time invoice mobile app with AI?
+### How do I build a freelance time invoice mobile app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add freelance-time-invoice-mobile-app, replace [BRAND], [FREELANCER_NAME], [DEFAULT_RATE] and [STUDIO_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Freelance Time Invoice Mobile App demo?
+### Which AI model built the Freelance Time Invoice Mobile App template demo?
 The LedgerMint — Dev Consultant Timer case was built by MiniMax M4 in MiniMax Code; the Billclock — Solo Design Billing case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Freelance Time Invoice Mobile App template use?
-Freelance Time Invoice Mobile App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Freelance Time Invoice Mobile App is a single-page website template tailored for productivity and invoicing, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Freelance Time Invoice Mobile App template free to use?
-Freelance Time Invoice Mobile App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Freelance Time Invoice Mobile App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Freelance Time Invoice Mobile App template work on mobile?
 Yes. Every Freelance Time Invoice Mobile App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

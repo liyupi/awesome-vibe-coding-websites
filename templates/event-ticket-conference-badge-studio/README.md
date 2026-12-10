@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/event-ticket-conference-badge-studio/107bd976-cf32-4dfe-8fdd-27ec1b7fe2ee/webp.6acbaf3ef0.webp" width="100%" alt="Event Ticket Conference Badge Studio — Offline 2x PNG Conference Badge Pass Studio built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 An offline-first visual asset creation studio crafted for tech conferences, design summits, hackathons, and workshops designing tactile physical event badges and VIP passes. Pair a focused live pass editor (attendee info, role tiers, workshop tracks, Front/Back flip, and 5 unmistakable designer badge aesthetics from Swiss Grid to Holographic Midnight Foil) with deterministic procedural QR and barcode rendering, genuine offline high-DPI 2x HTML5 Canvas PNG export, Print-to-PDF multi-badge output, and localStorage autosave.
 
@@ -13,7 +13,7 @@ An offline-first visual asset creation studio crafted for tech conferences, desi
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
 | Style | [Editorial](../../styles/editorial.md), [Bold](../../styles/bold.md), [Tactile](../../styles/tactile.md) |
-| Effects | Png Export, Live Preview, Local Storage |
+| Effects | PNG Export, Live Preview, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -56,19 +56,19 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build an event ticket conference badge studio with AI?
+### How do I build an event ticket conference badge studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add event-ticket-conference-badge-studio, replace [BRAND], [EVENT_NAME], [ATTENDEE_NAME] and [ATTENDEE_ORG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Event Ticket Conference Badge Studio demo?
+### Which AI model built the Event Ticket Conference Badge Studio website template demo?
 The LanyardLab — Systems Engineering Conf case was built by MiniMax M4 in MiniMax Code; the PassPress — Summit Badge & Ticket Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Event Ticket Conference Badge Studio template use?
-Event Ticket Conference Badge Studio is a single-page site built with React, Tailwind CSS and Vite, with png export, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Event Ticket Conference Badge Studio website template use?
+Event Ticket Conference Badge Studio is a single-page website template tailored for events and conference badge, built with Tailwind CSS, React and Vite and png export, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Event Ticket Conference Badge Studio template free to use?
-Event Ticket Conference Badge Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Event Ticket Conference Badge Studio website template free to use?
+Event Ticket Conference Badge Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Event Ticket Conference Badge Studio template work on mobile?
+### Does the Event Ticket Conference Badge Studio website template work on mobile?
 Yes. Every Event Ticket Conference Badge Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

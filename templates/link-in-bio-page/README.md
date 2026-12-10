@@ -77,19 +77,19 @@ Email signups on the Link in Bio Page template save only in the visitor's browse
 ### What does a good link in bio page example include for a creator?
 A good link in bio page puts the newest video, the shop and the newsletter within thumb reach. The Link in Bio Page template shows that shape: a ringed avatar and bio, four tall link buttons with verb-led titles, a video card with a drawn play badge, two product minis with prices, generic social glyphs and an email capture. Every tap target is at least 52px tall and the whole page fits one 420px column.
 
-### How do I build a link in bio page with AI?
+### How do I build a link in bio page website template with AI?
 Copy the prompt from this page or run npx vibefather add link-in-bio-page, replace [CREATOR], [TAGLINE], [NICHE] and [SHOP_HINT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Link in Bio Page demo?
+### Which AI model built the Link in Bio Page website template demo?
 The Baking creator link page case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Ceramics creator link page case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Link in Bio Page template use?
-Link in Bio Page is a single-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Link in Bio Page website template use?
+Link in Bio Page is a single-page website template tailored for personal branding, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Link in Bio Page template for a client or a business?
-The Link in Bio Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Link in Bio Page website template for a client or a business?
+The Link in Bio Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Link in Bio Page template work on mobile?
+### Does the Link in Bio Page website template work on mobile?
 Yes. Every Link in Bio Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

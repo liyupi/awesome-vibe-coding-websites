@@ -77,19 +77,19 @@ The Online Course Sales Page hero shows a drawn video frame with a poster, a pla
 ### How honest are the sample results and outcome figures, and what should I change before publishing?
 The Online Course Sales Page labels its outcome strip and three student-result stories as sample figures, and the copy avoids income claims. Before publishing, replace those numbers with real outcomes from your own students, or keep them marked as samples. The curriculum accordion, results, payment plans and eight-question FAQ all read from the content file, so swap the invented tiny-games material for your own modules, lesson run times and answers.
 
-### How do I build an online course sales page with AI?
+### How do I build an online course sales page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add online-course-sales-page, replace [COURSE], [TOPIC], [INSTRUCTOR] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Online Course Sales Page demo?
+### Which AI model built the Online Course Sales Page website template demo?
 The 2D game making course case was built by Gemini 4 Neon in Antigravity; the 2D game making course case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Online Course Sales Page template use?
-Online Course Sales Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Online Course Sales Page website template use?
+Online Course Sales Page is a single-page website template tailored for selling online and education, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Online Course Sales Page template free to use?
-Online Course Sales Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Online Course Sales Page website template free to use?
+Online Course Sales Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Online Course Sales Page template work on mobile?
+### Does the Online Course Sales Page website template work on mobile?
 Yes. Every Online Course Sales Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

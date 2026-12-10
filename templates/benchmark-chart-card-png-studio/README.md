@@ -13,7 +13,7 @@ A publication-grade offline data-visualization studio built for researchers, eng
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
-| Effects | Canvas Export, Data Viz, Svg Data Viz |
+| Effects | Canvas Export, Data Viz, SVG Data Viz |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -72,19 +72,19 @@ The Benchmark Chart Card PNG Studio template loads six curated synthetic benchma
 ### How do I rename the studio and change the default chart headline for my own publication?
 The Benchmark Chart Card PNG Studio template uses variables for its brand name, lowercase filename prefix, default headline and default subtitle. Set BRAND to your studio name, BRAND_SLUG to the prefix used in exported .png and .svg filenames, and SAMPLE_TITLE and SAMPLE_SUBTITLE to your own chart wording, then rewrite the surrounding copy to match.
 
-### How do I build a benchmark chart card PNG studio with AI?
+### How do I build a benchmark chart card PNG studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add benchmark-chart-card-png-studio, replace [BRAND], [BRAND_SLUG], [SAMPLE_TITLE] and [SAMPLE_SUBTITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Benchmark Chart Card PNG Studio demo?
+### Which AI model built the Benchmark Chart Card PNG Studio website template demo?
 The ChartPress — Editorial Benchmark Card PNG Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Benchmark Chart Card PNG Studio template use?
-Benchmark Chart Card PNG Studio is a single-page site built with React, Tailwind CSS and Vite, with canvas export, data viz and svg data viz. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Benchmark Chart Card PNG Studio website template use?
+Benchmark Chart Card PNG Studio is a single-page website template tailored for analytics and design tool, built with Tailwind CSS, React and Vite and canvas export, data viz and svg data viz. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Benchmark Chart Card PNG Studio template free to use?
-Benchmark Chart Card PNG Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Benchmark Chart Card PNG Studio website template free to use?
+Benchmark Chart Card PNG Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Benchmark Chart Card PNG Studio template work on mobile?
+### Does the Benchmark Chart Card PNG Studio website template work on mobile?
 Yes. Every Benchmark Chart Card PNG Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -12,8 +12,8 @@ A portfolio for a motion designer where the work itself moves. The first screen 
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md) |
-| Style | [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md) |
-| Effects | Text Animation, Marquee, Micro-interactions |
+| Style | [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
+| Effects | Marquee, Text Animation, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 2 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -84,19 +84,19 @@ The Motion Designer Portfolio template is a Pro template, so building from its f
 ### How does the frame-by-frame case page and the easing curve section work?
 Each case page on the Motion Designer Portfolio plays a three-second title animation in a player you can scrub, with a frame counter, timecode, single-frame step buttons and a storyboard strip of eight frames that seek the player when clicked. Three easing curves are plotted beside it, each with a play button that sends a square along a track so timing can be felt rather than described. Every animation rests on a still frame when a visitor prefers reduced motion.
 
-### How do I build a motion designer portfolio with AI?
+### How do I build a motion designer portfolio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add motion-designer-portfolio, replace [BRAND], [CITY], [HERO_PROJECT] and [DAY_RATE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Motion Designer Portfolio demo?
+### Which AI model built the Motion Designer Portfolio website template demo?
 The Rotterdam motion designer case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Oslo motion designer, UI focus case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Motion Designer Portfolio template use?
-Motion Designer Portfolio is a 2-page site built with React, Tailwind CSS and Motion, with text animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Motion Designer Portfolio website template use?
+Motion Designer Portfolio is a 2-page website template tailored for personal branding and showcasing work, built with Tailwind CSS, React and Motion and marquee, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Motion Designer Portfolio template free to use?
-Motion Designer Portfolio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Motion Designer Portfolio website template free to use?
+Motion Designer Portfolio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Motion Designer Portfolio template work on mobile?
+### Does the Motion Designer Portfolio website template work on mobile?
 Yes. Every Motion Designer Portfolio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

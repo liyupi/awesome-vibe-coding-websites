@@ -84,17 +84,17 @@ Yes, with Pro. The Coastal Real Estate Agency Website template is a Pro template
 ### What should I change first in the Coastal Real Estate Agency Website template to make it my own?
 Start with the four variables: set BRAND to your agency name, TOWN to the seaside town you cover, REGION to your coast and CURRENCY to your symbol. Then edit the content file that holds every listing, price, agent and line of copy, including the photos, SVG floor plans and map coordinates. The look and layout stay as designed.
 
-### How do I build a coastal real estate agency website with AI?
+### How do I build a coastal real estate agency website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add coastal-real-estate-agency-website, replace [BRAND], [TOWN], [REGION] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Coastal Real Estate Agency Website demo?
+### Which AI model built the Coastal Real Estate Agency Website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Coastal estate agency case was built by Claude Opus 5.5 in Cursor; the Lakeside village agency case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Coastal Real Estate Agency Website template use?
-Coastal Real Estate Agency Website is a 3-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Coastal Real Estate Agency Website is a 3-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Coastal Real Estate Agency Website template free to use?
-Coastal Real Estate Agency Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Coastal Real Estate Agency Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Coastal Real Estate Agency Website template work on mobile?
 Yes. Every Coastal Real Estate Agency Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

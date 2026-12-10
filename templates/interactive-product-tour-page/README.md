@@ -15,7 +15,7 @@ The default content follows Nookline, a client approval workspace for creative s
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 4 + motion + lucide-react |
@@ -88,19 +88,19 @@ The Interactive Product Tour Page demos were built by Kimi K3.1 Pro in Kimi Code
 ### How does the guided tour work for visitors using touch or keyboard?
 The Interactive Product Tour Page template supports mouse, touch, and keyboard interaction across all nine steps. Visitors can move through the three chapter tabs manually or turn on optional autoplay, and each chapter ends with a recap and a conversion prompt. On mobile, the guidance moves below the interface so the demo stays readable instead of shrinking into a tiny desktop mockup.
 
-### How do I build an interactive product tour page with AI?
+### How do I build an interactive product tour page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add interactive-product-tour-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [PRIMARY_CTA] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Interactive Product Tour Page demo?
+### Which AI model built the Interactive Product Tour Page website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Creative client approvals case was built by Kimi K3.1 Pro in Kimi Code; the Residential property care case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Interactive Product Tour Page template use?
-Interactive Product Tour Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Interactive Product Tour Page website template use?
+Interactive Product Tour Page is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Interactive Product Tour Page template free to use?
-Interactive Product Tour Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Interactive Product Tour Page website template free to use?
+Interactive Product Tour Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Interactive Product Tour Page template work on mobile?
+### Does the Interactive Product Tour Page website template work on mobile?
 Yes. Every Interactive Product Tour Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

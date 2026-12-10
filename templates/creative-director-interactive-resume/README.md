@@ -85,17 +85,17 @@ The Creative Director Interactive Resume is a Pro template. Pro gives you the fu
 ### What should I change first after generating the Creative Director Interactive Resume?
 Start with the five variables, then replace the four timeline chapters and their Campaign Impact Drawers with your own roles, specimens and metrics. Update the six awards in the International Awards Index and the three craft domains in the Leadership & Craft Matrix. Check the Executive Inquiry modal links to your real contact, and run the ATS Print Preview to confirm the PDF fits one or two A4 pages.
 
-### How do I build a creative director interactive resume with AI?
+### How do I build a creative director interactive resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add creative-director-interactive-resume, replace [PERSON_NAME], [ROLE_TITLE], [LOCATION] and [YEARS_EXP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Creative Director Interactive Resume demo?
+### Which AI model built the Creative Director Interactive Resume template demo?
 The Editorial design VP resume case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Swiss brand creative director CV case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Creative Director Interactive Resume template use?
-Creative Director Interactive Resume is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Creative Director Interactive Resume is a single-page website template tailored for showcase and job search, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Creative Director Interactive Resume template free to use?
-Creative Director Interactive Resume is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Creative Director Interactive Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Creative Director Interactive Resume template work on mobile?
 Yes. Every Creative Director Interactive Resume build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

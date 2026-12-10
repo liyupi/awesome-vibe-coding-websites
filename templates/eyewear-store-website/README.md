@@ -77,17 +77,17 @@ Four variables in the Eyewear Store Website template rewrite the site: BRAND set
 ### What happens when someone opens a product page without choosing a frame?
 The Eyewear Store Website template's product page reads the frame from the address query and, if the slug is missing or unknown, shows the first frame in the catalog instead of an empty or not-found state. On that page, colorway swatches and lens options crossfade the backdrop and roll the price as the shopper chooses, so no selection ever leaves the page blank.
 
-### How do I build an eyewear store website with AI?
+### How do I build an eyewear store website template with AI?
 Copy the prompt from this page or run npx vibefather add eyewear-store-website, replace [BRAND], [CITY], [ACCENT] and [EXAM_FEE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Eyewear Store Website demo?
+### Which AI model built the Eyewear Store Website template demo?
 The Coastal sunglasses shop case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Boutique optical shop case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Eyewear Store Website template use?
-Eyewear Store Website is a 2-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Eyewear Store Website is a 2-page website template tailored for selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Eyewear Store Website template for a client or a business?
-The Eyewear Store Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Eyewear Store Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Eyewear Store Website template work on mobile?
 Yes. Every Eyewear Store Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

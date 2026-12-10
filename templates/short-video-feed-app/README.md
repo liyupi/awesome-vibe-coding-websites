@@ -90,17 +90,17 @@ Commercial and client use of the Short Video Feed App requires Pro. The template
 ### How do visitors move between stories in the Short Video Feed App?
 The Short Video Feed App moves exactly one story at a time by swipe, mouse wheel or arrow key, and a compact action rail sits alongside the feed. A following view and creator profile reuse the same content model, and the profile grid returns visitors to any selected story. Mobile turns the portrait stage into a full-bleed, thumb-friendly feed.
 
-### How do I build a short video feed app with AI?
+### How do I build a short video feed app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add short-video-feed-app, replace [BRAND], [FEED_THEME], [AUDIENCE] and [ACCENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Short Video Feed App demo?
+### Which AI model built the Short Video Feed App template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Slow craft stories case was built by Kimi K3.1 Pro in Kimi Code; the Weekend maker journal case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Short Video Feed App template use?
-Short Video Feed App is a 3-page site built with React, Tailwind CSS and Motion, with page transitions, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Short Video Feed App is a 3-page website template tailored for fun & play and showcasing work, built with Tailwind CSS, React and Motion and page transitions, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Short Video Feed App template free to use?
-Short Video Feed App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Short Video Feed App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Short Video Feed App template work on mobile?
 Yes. Every Short Video Feed App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

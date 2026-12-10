@@ -11,7 +11,7 @@ A tactile Japanese-Italian handcrafted cellulose-acetate optical eyewear atelier
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -85,19 +85,19 @@ The Bespoke Acetate Eyewear Atelier template works for independent opticians and
 ### Can I use the Bespoke Acetate Eyewear Atelier template for a client's eyewear brand?
 Commercial and client work with the Bespoke Acetate Eyewear Atelier template requires Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so an agency building for an eyewear brand should work from a Pro template.
 
-### How do I build a bespoke acetate eyewear atelier with AI?
+### How do I build a bespoke acetate eyewear atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-acetate-eyewear-atelier, replace [BRAND], [ATELIER_CITY], [HERO_HEADLINE] and [FRAME_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Bespoke Acetate Eyewear Atelier demo?
+### Which AI model built the Bespoke Acetate Eyewear Atelier website template demo?
 The Sabae & Bridge — Optical Atelier case was built by MiniMax M4 in MiniMax Code; the Miter & Horn — Acetate Eyewear case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Bespoke Acetate Eyewear Atelier template use?
-Bespoke Acetate Eyewear Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Bespoke Acetate Eyewear Atelier website template use?
+Bespoke Acetate Eyewear Atelier is a single-page website template tailored for showcasing work and selling online, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Bespoke Acetate Eyewear Atelier template free to use?
-Bespoke Acetate Eyewear Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Bespoke Acetate Eyewear Atelier website template free to use?
+Bespoke Acetate Eyewear Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Bespoke Acetate Eyewear Atelier template work on mobile?
+### Does the Bespoke Acetate Eyewear Atelier website template work on mobile?
 Yes. Every Bespoke Acetate Eyewear Atelier build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

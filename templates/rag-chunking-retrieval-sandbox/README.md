@@ -11,7 +11,7 @@ A daylight Swiss AI engineering workbench built for LLM application developers d
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Live Preview, Interactive Chart |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ The RAG Chunking & Retrieval Sandbox saves experiment snapshots to localStorage,
 ### How do I adapt the RAG sandbox to my own document corpus and query?
 Set the brand name, the preloaded corpus title and the default query in the prompt variables, then replace the three sample corpora with your own text. The RAG Chunking & Retrieval Sandbox ships with Distributed Systems Architecture, Clinical Trial Protocol and B2B SaaS Billing Policy samples you can overwrite, and the engine badge can name your scoring setup. Keep the copy in one content file so the swap does not touch components.
 
-### How do I build a RAG chunking & retrieval sandbox with AI?
+### How do I build a RAG chunking & retrieval sandbox website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add rag-chunking-retrieval-sandbox, replace [BRAND], [BRAND_SLUG], [DOC_CORPUS] and [DEFAULT_QUERY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the RAG Chunking & Retrieval Sandbox demo?
+### Which AI model built the RAG Chunking & Retrieval Sandbox website template demo?
 The ChunkLab — RAG Chunking & Vector Retrieval Sandbox case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the RAG Chunking & Retrieval Sandbox template use?
-RAG Chunking & Retrieval Sandbox is a single-page site built with React, Tailwind CSS and Vite, with live preview and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the RAG Chunking & Retrieval Sandbox website template use?
+RAG Chunking & Retrieval Sandbox is a single-page website template tailored for ai tool and ai, built with Tailwind CSS, React and Vite and live preview and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the RAG Chunking & Retrieval Sandbox template free to use?
-RAG Chunking & Retrieval Sandbox is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the RAG Chunking & Retrieval Sandbox website template free to use?
+RAG Chunking & Retrieval Sandbox is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the RAG Chunking & Retrieval Sandbox template work on mobile?
+### Does the RAG Chunking & Retrieval Sandbox website template work on mobile?
 Yes. Every RAG Chunking & Retrieval Sandbox build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

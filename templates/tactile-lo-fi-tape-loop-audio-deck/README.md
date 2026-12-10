@@ -4,16 +4,16 @@
 
 <a href="https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-lo-fi-tape-loop-audio-deck/c5c61500-6b10-4216-b665-c37fc57214ac/webp.f32f63955b.webp" width="100%" alt="Tactile Lo-Fi Tape Loop Audio Deck — Web Audio 4-Track Lo-Fi Cassette Tape Desk built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A sculptural vintage 4-track cassette and reel-to-reel lo-fi tape loop studio crafted in brushed champagne aluminum, matte walnut side panels, and smoked acrylic glass. Powered 100% by client-side Web Audio API procedural synthesis (zero external audio files), it layers 4 mixable tape stems (Warm Electric Keys, Analog Sub Bass, Dusty Vinyl & Rain, Soft Rim Percussion) through real Tape Speed/Pitch, Wow-Flutter modulation, and Warm Low-Pass Saturation knobs, complete with animated spinning SVG tape spools, swinging analog VU needles, 4 slotted channel faders with Mute/Solo switches, 4 mood tape cartridges, and an unmistakable top-bar Mute switch.
 
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Retro](../../styles/retro.md), [Warm](../../styles/warm.md), [Tactile](../../styles/tactile.md) |
-| Effects | Tactile Sound, Audio, Animated Svg, Local Storage |
+| Effects | Tactile Sound, Audio, Animated SVG, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -56,17 +56,17 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a tactile Lo-Fi tape loop audio deck with AI?
+### How do I build a tactile Lo-Fi tape loop audio deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tactile-lo-fi-tape-loop-audio-deck, replace [BRAND], [CHASSIS_SPEC], [DEFAULT_TAPE] and [TAPE_STOCK] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Tactile Lo-Fi Tape Loop Audio Deck demo?
+### Which AI model built the Tactile Lo-Fi Tape Loop Audio Deck template demo?
 The VelvetReel — Midnight Study Cassette Lab case was built by MiniMax M4 in MiniMax Code; the PortaLoop-4 — 4-Track Analog Tape Desk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile Lo-Fi Tape Loop Audio Deck template use?
-Tactile Lo-Fi Tape Loop Audio Deck is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, audio, animated svg and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile Lo-Fi Tape Loop Audio Deck is a single-page website template tailored for music synth and ambient focus, built with Tailwind CSS, React and Vite and tactile sound, audio, animated svg and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Tactile Lo-Fi Tape Loop Audio Deck template free to use?
-Tactile Lo-Fi Tape Loop Audio Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Tactile Lo-Fi Tape Loop Audio Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Tactile Lo-Fi Tape Loop Audio Deck template work on mobile?
 Yes. Every Tactile Lo-Fi Tape Loop Audio Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -12,7 +12,7 @@ This template builds a showtimes website for an independent cinema, drawn entire
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Dark](../../styles/dark.md), [Retro](../../styles/retro.md) |
+| Style | [Retro](../../styles/retro.md), [Dark](../../styles/dark.md) |
 | Effects | Marquee, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 2 |
@@ -77,17 +77,17 @@ The Movie Theater Showtimes Website template is built with no photography anywhe
 ### What should I change first when adapting the Movie Theater Showtimes Website for a repertory house or community theater?
 Start with BRAND, CITY, TICKET_PRICE and DISCOUNT_DAY, then rewrite the marquee subline, the doors line and the membership tiers so they match your venue. Replace the six invented films and their weekday showtime pattern next, since the ticker, poster grid and film detail page all read from that content. The visit block carries an invented address and opening hours, so update those before publishing.
 
-### How do I build a movie theater showtimes website with AI?
+### How do I build a movie theater showtimes website template with AI?
 Copy the prompt from this page or run npx vibefather add movie-theater-showtimes-website, replace [BRAND], [CITY], [TICKET_PRICE] and [DISCOUNT_DAY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Movie Theater Showtimes Website demo?
+### Which AI model built the Movie Theater Showtimes Website template demo?
 The Repertory playhouse case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the The Ruby Lantern case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Movie Theater Showtimes Website template use?
-Movie Theater Showtimes Website is a 2-page site built with React, Tailwind CSS and Motion, with marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Movie Theater Showtimes Website is a 2-page website template tailored for bookings & reservations and creative, built with Tailwind CSS, React and Motion and marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Movie Theater Showtimes Website template for a client or a business?
-The Movie Theater Showtimes Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Movie Theater Showtimes Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Movie Theater Showtimes Website template work on mobile?
 Yes. Every Movie Theater Showtimes Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

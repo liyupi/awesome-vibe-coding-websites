@@ -11,9 +11,9 @@ A razor-sharp daylight Swiss security engineering console where SREs, backend ar
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Technical](../../styles/technical.md) |
-| Effects | Svg Data Viz, Live Simulation |
+| Effects | SVG Data Viz, Live Simulation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -71,19 +71,19 @@ The TLS Handshake Certificate Inspector template is a Pro template. Its brief, s
 ### How do I add my own certificate scenario to the TLS inspector?
 Ask your AI coding agent to extend the TLS engine with another scenario in the same shape as the existing five: the handshake flights, the three certificate nodes, the negotiated cipher, the SAN entries, the OCSP status and the posture scorecard result. Keep certificate validity labels relative, such as valid with days remaining or expired days ago, because the template never renders calendar years. Then point the openssl s_client command generation at the new host so the copied command matches the scenario.
 
-### How do I build a TLS handshake certificate inspector with AI?
+### How do I build a TLS handshake certificate inspector website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tls-handshake-certificate-inspector, replace [BRAND], [DEFAULT_HOST] and [DEFAULT_CIPHER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the TLS Handshake Certificate Inspector demo?
+### Which AI model built the TLS Handshake Certificate Inspector website template demo?
 The CipherTrace — TLS 1.3 Handshake & X.509 Inspector case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the TLS Handshake Certificate Inspector template use?
-TLS Handshake Certificate Inspector is a single-page site built with React, Tailwind CSS and Vite, with svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the TLS Handshake Certificate Inspector website template use?
+TLS Handshake Certificate Inspector is a single-page website template tailored for security and developer tools, built with Tailwind CSS, React and Vite and svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the TLS Handshake Certificate Inspector template free to use?
-TLS Handshake Certificate Inspector is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the TLS Handshake Certificate Inspector website template free to use?
+TLS Handshake Certificate Inspector is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the TLS Handshake Certificate Inspector template work on mobile?
+### Does the TLS Handshake Certificate Inspector website template work on mobile?
 Yes. Every TLS Handshake Certificate Inspector build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

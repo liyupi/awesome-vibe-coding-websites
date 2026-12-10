@@ -12,7 +12,7 @@ A luminous modernist architectural monograph flagship for a fictional stained-gl
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -78,19 +78,19 @@ The Architectural Daylight & Lead-Came Facade Studio on the Architectural Staine
 ### Which AI coding agents can build the Architectural Stained Glass Atelier template?
 The Architectural Stained Glass Atelier template was built from one published prompt by GLM-5.4 in ZCode and by Gemini 4 Neon in Antigravity, and both live demos are linked from the page. The prompt is written to be run by an AI coding agent such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. You can also add the template to a project with the command npx vibefather add architectural-stained-glass-atelier, then edit the variables and content.
 
-### How do I build an architectural stained glass atelier with AI?
+### How do I build an architectural stained glass atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architectural-stained-glass-atelier, replace [BRAND], [STUDIO_CITY], [HERO_HEADLINE] and [PANEL_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Architectural Stained Glass Atelier demo?
+### Which AI model built the Architectural Stained Glass Atelier website template demo?
 The Came & Prism — Stained Glass case was built by GLM-5.4 in ZCode; the Lead & Aperture — Glass Atelier case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Architectural Stained Glass Atelier template use?
-Architectural Stained Glass Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Architectural Stained Glass Atelier website template use?
+Architectural Stained Glass Atelier is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Architectural Stained Glass Atelier template free to use?
-Architectural Stained Glass Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Architectural Stained Glass Atelier website template free to use?
+Architectural Stained Glass Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Architectural Stained Glass Atelier template work on mobile?
+### Does the Architectural Stained Glass Atelier website template work on mobile?
 Yes. Every Architectural Stained Glass Atelier build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

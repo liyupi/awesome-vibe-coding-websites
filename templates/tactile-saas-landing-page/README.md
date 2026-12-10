@@ -11,7 +11,7 @@ Tactile SaaS Landing Page is a Bencho-inspired marketing site built for AI produ
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Drag & Physics, Tactile Sound, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -85,19 +85,19 @@ Start with the content module: set BRAND, BRAND_SLUG, PRODUCT_CATEGORY, AUDIENCE
 ### How do I turn the waitlist form into a real signup for my product?
 The Tactile SaaS Landing Page ships a local waitlist form with no backend, so the fields and confirmation copy live in the content module and the submit handler is a stub. Connect it to your email tool or form endpoint, keep the same field labels and success message, and leave the FAQ accordion and pricing slider untouched so the conversion flow stays as designed.
 
-### How do I build a tactile SaaS landing page with AI?
+### How do I build a tactile SaaS landing page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tactile-saas-landing-page, replace [BRAND], [BRAND_SLUG], [PRODUCT_CATEGORY] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Tactile SaaS Landing Page demo?
+### Which AI model built the Tactile SaaS Landing Page website template demo?
 The Collaborative audio mastering tool case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the AI design workflow tool case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Tactile SaaS Landing Page template use?
-Tactile SaaS Landing Page is a single-page site built with React, Tailwind CSS and Motion, with drag & physics, tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Tactile SaaS Landing Page website template use?
+Tactile SaaS Landing Page is a single-page website template tailored for waitlists & signups and product launches, built with Tailwind CSS, React and Motion and drag & physics, tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Tactile SaaS Landing Page template free to use?
-Tactile SaaS Landing Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Tactile SaaS Landing Page website template free to use?
+Tactile SaaS Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Tactile SaaS Landing Page template work on mobile?
+### Does the Tactile SaaS Landing Page website template work on mobile?
 Yes. Every Tactile SaaS Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

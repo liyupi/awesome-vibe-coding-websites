@@ -13,7 +13,7 @@ A real-time Three.js studio cinematography and photography lighting sandbox buil
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Interactive Explainer](../../types/explainer.md), [Interactive Toy](../../types/toy.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | 3D / WebGL, Tactile Sound, Micro-interactions |
+| Effects | Tactile Sound, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
@@ -72,19 +72,19 @@ The 3D Studio Lighting Simulator suits photographers, directors of photography, 
 ### How do I rebrand the simulator for my own studio?
 Set the brand variables in the content file: BRAND for your studio software name, STUDIO_NAME for the stage badge in the top telemetry bar, DEFAULT_SUBJECT for the subject loaded on the plinth, and CITY for the credit on the exported lighting plot. The copy is written for the LumenRig defaults, so rewrite every headline, label and paragraph to match your values while keeping the same length and tone.
 
-### How do I build a 3D studio lighting simulator with AI?
+### How do I build a 3D studio lighting simulator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-studio-lighting-simulator, replace [BRAND], [STUDIO_NAME], [DEFAULT_SUBJECT] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the 3D Studio Lighting Simulator demo?
+### Which AI model built the 3D Studio Lighting Simulator website template demo?
 The LumenRig — Stage 04 Studio case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the 3D Studio Lighting Simulator template use?
-3D Studio Lighting Simulator is a single-page site built with React, Three.js and Tailwind CSS, with 3d / webgl, tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Studio Lighting Simulator website template use?
+3D Studio Lighting Simulator is a single-page website template tailored for teaching & explaining and showcasing work, built with Three.js, Tailwind CSS and React and tactile sound, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the 3D Studio Lighting Simulator template free to use?
-3D Studio Lighting Simulator is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the 3D Studio Lighting Simulator website template free to use?
+3D Studio Lighting Simulator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the 3D Studio Lighting Simulator template work on mobile?
+### Does the 3D Studio Lighting Simulator website template work on mobile?
 Yes. Every 3D Studio Lighting Simulator build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

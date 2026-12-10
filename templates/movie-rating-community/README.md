@@ -18,7 +18,7 @@ This template suits creators, community builders, and developers prototyping a r
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Retro](../../styles/retro.md) |
+| Style | [Editorial](../../styles/editorial.md), [Retro](../../styles/retro.md), [Minimal](../../styles/minimal.md) |
 | Effects | Page Transitions, Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Vanilla CSS + hand-built SVG + lucide-react |
 | Pages | 6 |
@@ -85,19 +85,19 @@ Yes. The Movie Rating Community template suits any catalog-and-review product, a
 ### What should I edit first after generating the Movie Rating Community template?
 Start with the six variables: BRAND, TAGLINE, AUDIENCE, PROFILE_NAME, FEATURED_FILM and RANKED_LIST_NAME. The Movie Rating Community template keeps all visible copy in one content file, so swap the invented film records, review text and chart labels there next, then check the home feed, film pages, review feed, rankings, library and profile at desktop and phone widths.
 
-### How do I build a movie rating community with AI?
+### How do I build a movie rating community website template with AI?
 Copy the prompt from this page or run npx vibefather add movie-rating-community, replace [BRAND], [TAGLINE], [AUDIENCE] and [FEATURED_FILM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Movie Rating Community demo?
+### Which AI model built the Movie Rating Community website template demo?
 The Fiction film club case was built by Kimi K3.1 Pro in Kimi Code; the Independent film circle case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Movie Rating Community template use?
-Movie Rating Community is a 6-page site built with React, with page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Movie Rating Community website template use?
+Movie Rating Community is a 6-page website template tailored for data & metrics and fun & play, built with React and page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Movie Rating Community template for a client or a business?
-The Movie Rating Community prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Movie Rating Community website template for a client or a business?
+The Movie Rating Community website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Movie Rating Community template work on mobile?
+### Does the Movie Rating Community website template work on mobile?
 Yes. Every Movie Rating Community build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -83,17 +83,17 @@ The Digital Download Shop template ships with Nooktone Supply, an invented selle
 ### What should I change first in the Digital Download Shop template?
 Start with the four variables: set BRAND to your shop name, PRODUCT_FOCUS to the three kinds of downloads you sell, AUDIENCE to who you serve, and BRAND_LINE to your short point of view. Then rewrite the hero headline and supporting sentence, replace the six product records and preview configurations, and update the bundle contents and FAQs to match your catalog.
 
-### How do I build a digital download shop with AI?
+### How do I build a digital download shop template with AI?
 Copy the prompt from this page or run npx vibefather add digital-download-shop, replace [BRAND], [PRODUCT_FOCUS], [AUDIENCE] and [BRAND_LINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Digital Download Shop demo?
+### Which AI model built the Digital Download Shop template demo?
 The Design resource shop case was built by Kimi K3.1 Pro in Kimi Code; the Audio resource shop case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Digital Download Shop template use?
-Digital Download Shop is a 3-page site built with React and Tailwind CSS, with page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Digital Download Shop is a 3-page website template tailored for selling online and creative, built with Tailwind CSS and React and page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Digital Download Shop template for a client or a business?
-The Digital Download Shop prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Digital Download Shop template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Digital Download Shop template work on mobile?
 Yes. Every Digital Download Shop build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

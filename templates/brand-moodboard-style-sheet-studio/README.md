@@ -78,19 +78,19 @@ The Brand Moodboard Style Sheet Studio includes an optional local image uploader
 ### What should I change first to rebrand the studio for my own design practice?
 Set BRAND to your studio name, STUDIO_EMAIL to your desk address and the three starter direction labels to the pitches you actually sell. Then edit CLIENT_BRAND, CLIENT_TAGLINE and DIRECTION_LABEL so the default board reads as a real example. The font pairings, texture chips and voice sliders stay as described, so only the copy and defaults need rewriting.
 
-### How do I build a brand moodboard style sheet studio with AI?
+### How do I build a brand moodboard style sheet studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add brand-moodboard-style-sheet-studio, replace [BRAND], [CLIENT_BRAND], [CLIENT_TAGLINE] and [DIRECTION_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Brand Moodboard Style Sheet Studio demo?
+### Which AI model built the Brand Moodboard Style Sheet Studio website template demo?
 The TactileBoard — Editorial Luxury case was built by MiniMax M4 in MiniMax Code; the FormaSheet — Swiss Industrial Kit case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Brand Moodboard Style Sheet Studio template use?
-Brand Moodboard Style Sheet Studio is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Brand Moodboard Style Sheet Studio website template use?
+Brand Moodboard Style Sheet Studio is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Brand Moodboard Style Sheet Studio template free to use?
-Brand Moodboard Style Sheet Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Brand Moodboard Style Sheet Studio website template free to use?
+Brand Moodboard Style Sheet Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Brand Moodboard Style Sheet Studio template work on mobile?
+### Does the Brand Moodboard Style Sheet Studio website template work on mobile?
 Yes. Every Brand Moodboard Style Sheet Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

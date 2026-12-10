@@ -83,17 +83,17 @@ The Product Review Blog template retunes to a food review blog by changing four 
 ### Where do the scores, products, and review text live in the Product Review Blog template?
 All copy and data in the Product Review Blog template sit in one content file: publication strings, the six product records with their sub-scores, overall scores, review paragraphs, pros, cons, and verdicts, plus guide steps, scoring weights, FAQ, and newsletter copy. Overall scores are stored as exact numbers rather than recomputed, so you edit them directly when you swap in your own products.
 
-### How do I build a product review blog with AI?
+### How do I build a product review blog template with AI?
 Copy the prompt from this page or run npx vibefather add product-review-blog, replace [BRAND], [CATEGORY], [AUDIENCE] and [MOTTO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Product Review Blog demo?
+### Which AI model built the Product Review Blog template demo?
 The Standing desk review site case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Pour-over reviews (Morning Filter) case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Product Review Blog template use?
-Product Review Blog is a 2-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Product Review Blog is a 2-page website template tailored for lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Product Review Blog template for a client or a business?
-The Product Review Blog prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Product Review Blog template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Product Review Blog template work on mobile?
 Yes. Every Product Review Blog build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

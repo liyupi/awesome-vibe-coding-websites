@@ -11,7 +11,7 @@ A surgical anodized-hardware 16:9 interactive web presentation deck crafted for 
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,17 +73,17 @@ The Factory Shift Payback, MTBF Uptime and CapEx ROI Modeler in the Dexterous Ta
 ### Is the Dexterous Tactile Robot Hand Deck good for a client pitch or a fundraise?
 The Dexterous Tactile Robot Hand Deck template is a Pro template, so commercial and client use requires Pro, which also gives you the full prompt and the demo source code. Its Swiss hardware-monograph styling, Newton-level telemetry and payback math suit deep-tech robotics funds, assembly VPs and logistics automation leads. Free templates and every DESIGN.md stay under non-commercial licensing.
 
-### How do I build a dexterous tactile robot hand deck with AI?
+### How do I build a dexterous tactile robot hand deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add dexterous-tactile-robot-hand-deck, replace [BRAND], [BRAND_SLUG], [HARDWARE_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Dexterous Tactile Robot Hand Deck demo?
+### Which AI model built the Dexterous Tactile Robot Hand Deck template demo?
 The KinetiGrip — 20-DOF Dexterous Tactile Hand case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Dexterous Tactile Robot Hand Deck template use?
-Dexterous Tactile Robot Hand Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Dexterous Tactile Robot Hand Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Dexterous Tactile Robot Hand Deck template free to use?
-Dexterous Tactile Robot Hand Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Dexterous Tactile Robot Hand Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Dexterous Tactile Robot Hand Deck template work on mobile?
 Yes. Every Dexterous Tactile Robot Hand Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

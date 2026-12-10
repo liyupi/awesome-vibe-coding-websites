@@ -11,9 +11,9 @@ An industrial-strength 16:9 interactive climate-tech investor pitch deck crafted
 | | |
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md), [Technical](../../styles/technical.md) |
-| Effects | Svg Data Viz, Interactive Slides |
+| Effects | SVG Data Viz, Interactive Slides |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -73,17 +73,17 @@ The Thermal Battery Industrial Heat Deck uses five variables: brand, peak temper
 ### Which keyboard shortcuts does the Thermal Battery Industrial Heat Deck support during a live pitch?
 The Thermal Battery Industrial Heat Deck navigates with the left and right arrow keys and Space to advance. Press G for a 9-slide grid overview, N for the speaker notes drawer, and F for fullscreen. The progress ticks along the deck are clickable, so you can jump straight to the kiln cutaway or the LCOH calculator when an investor asks a question mid-presentation.
 
-### How do I build a thermal battery industrial heat deck with AI?
+### How do I build a thermal battery industrial heat deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add thermal-battery-industrial-heat-deck, replace [BRAND], [PEAK_TEMP], [ROUND_TRIP] and [UNIT_MWH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Thermal Battery Industrial Heat Deck demo?
+### Which AI model built the Thermal Battery Industrial Heat Deck template demo?
 The KilnVault — Industrial Thermal Brick Battery Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Thermal Battery Industrial Heat Deck template use?
-Thermal Battery Industrial Heat Deck is a single-page site built with React, Tailwind CSS and Vite, with svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Thermal Battery Industrial Heat Deck is a single-page website template tailored for pitch deck and climate tech, built with Tailwind CSS, React and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Thermal Battery Industrial Heat Deck template free to use?
-Thermal Battery Industrial Heat Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Thermal Battery Industrial Heat Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Thermal Battery Industrial Heat Deck template work on mobile?
 Yes. Every Thermal Battery Industrial Heat Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

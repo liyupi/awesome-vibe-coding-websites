@@ -83,19 +83,19 @@ The Industrial Designer Portfolio template builds its turntable in code with thr
 ### What should I change first in the Industrial Designer Portfolio template?
 Start with the content file: set BRAND and CITY, choose FEATURED_PRODUCT, then replace the project copy, process steps, swatches, awards, press and CV text. Swap your own renders in under the same file names so the studio shoot stays consistent. Check the 3D turntable and the CV download on a phone before publishing.
 
-### How do I build an industrial designer portfolio with AI?
+### How do I build an industrial designer portfolio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add industrial-designer-portfolio, replace [BRAND], [CITY] and [FEATURED_PRODUCT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Industrial Designer Portfolio demo?
+### Which AI model built the Industrial Designer Portfolio website template demo?
 The Copenhagen industrial designer case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Eindhoven product designer case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Industrial Designer Portfolio template use?
-Industrial Designer Portfolio is a 2-page site built with React, Three.js and Tailwind CSS, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Industrial Designer Portfolio website template use?
+Industrial Designer Portfolio is a 2-page website template tailored for personal branding and showcasing work, built with Three.js, Tailwind CSS and React and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Industrial Designer Portfolio template free to use?
-Industrial Designer Portfolio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Industrial Designer Portfolio website template free to use?
+Industrial Designer Portfolio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Industrial Designer Portfolio template work on mobile?
+### Does the Industrial Designer Portfolio website template work on mobile?
 Yes. Every Industrial Designer Portfolio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

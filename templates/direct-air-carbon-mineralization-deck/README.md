@@ -73,17 +73,17 @@ The Direct Air Carbon Mineralization Deck template draws a FOAK-to-NOAK Carbon R
 ### Can I export the Direct Air Carbon Mineralization Deck to PDF for an investor pack?
 The Direct Air Carbon Mineralization Deck template includes a dedicated print stylesheet that hides the interactive controls, modals and speaker notes, and prints all 10 slides at exact 16:9 landscape aspect ratio with a page break after each slide. Use your browser's print dialog and choose save as PDF to produce a single-slide-per-page investor pack. The deck runs as static files with no backend, so you can also host it on any static host.
 
-### How do I build a direct air carbon mineralization deck with AI?
+### How do I build a direct air carbon mineralization deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add direct-air-carbon-mineralization-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [CDR_THESIS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Direct Air Carbon Mineralization Deck demo?
+### Which AI model built the Direct Air Carbon Mineralization Deck template demo?
 The LithoLock Carbon — Permanent Basalt CDR case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Direct Air Carbon Mineralization Deck template use?
-Direct Air Carbon Mineralization Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Direct Air Carbon Mineralization Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Direct Air Carbon Mineralization Deck template free to use?
-Direct Air Carbon Mineralization Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Direct Air Carbon Mineralization Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Direct Air Carbon Mineralization Deck template work on mobile?
 Yes. Every Direct Air Carbon Mineralization Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

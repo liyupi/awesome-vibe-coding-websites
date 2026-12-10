@@ -78,17 +78,17 @@ The Private K-12 School Website template uses five variables: BRAND for the scho
 ### What should I change first to adapt this template for a charter network or small academy?
 Start with the three divisions and their six-stop timelines, since a charter network or academy may group grades differently, then re-point the tuition and aid estimator tables to your own base tuition, income bands and size adjustments. After that, set the five variables, replace the athletics and arts grids and the news feed with real programs and events, and update the tour booking options to your campus visit schedule.
 
-### How do I build a private K-12 school website with AI?
+### How do I build a private K-12 school website template with AI?
 Copy the prompt from this page or run npx vibefather add private-k-12-school-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Private K-12 School Website demo?
+### Which AI model built the Private K-12 School Website template demo?
 The K-12 school, Kestrel Falls case was built by Kimi K3.1 Pro in Kimi Code; the K-12 school, Windmere case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Private K-12 School Website template use?
-Private K-12 School Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Private K-12 School Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Private K-12 School Website template for a client or a business?
-The Private K-12 School Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Private K-12 School Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Private K-12 School Website template work on mobile?
 Yes. Every Private K-12 School Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

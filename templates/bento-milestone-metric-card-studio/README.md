@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/bento-milestone-metric-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/bento-milestone-metric-card-studio/3a712062-404a-45b8-8bc2-0c2c8bb2e299/webp.7741fbc344.webp" width="100%" alt="Bento Milestone Metric Card Studio — Modular Startup Milestone Bento Card Studio built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bento-milestone-metric-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bento-milestone-metric-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A modular startup milestone and founder growth bento card designer crafted for indie hackers, SaaS teams, and creators sharing revenue, user, and launch breakthroughs on social feeds and newsletters. Features 5 customizable bento tiles (Hero Revenue/User Milestone + Delta Pill, Smooth Sparkline Growth Curve, Circular Goal Progress Ring, Highlight Customer Quote, and Milestone Badge / Channel Mix), 6 distinct high-craft themes (Cobalt Bento, Warm Paper Swiss, Dark Emerald Glass, Tangerine Pop, Obsidian Mono, Mint Cream), one-click milestone presets ($10K MRR, 100K Users, 10K Repo Stars, 99.99% Uptime, Profitable Bootstrap), aspect ratio toggles (16:9 Feed, 1:1 Square, 4:5 Portrait), subtle grid/grain texture sliders, and genuine offline 2x high-resolution HTML5 Canvas PNG export.
 
@@ -13,7 +13,7 @@ A modular startup milestone and founder growth bento card designer crafted for i
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Visual Generator](../../types/visual-asset.md), [Tool](../../types/tool.md) |
 | Style | [Editorial](../../styles/editorial.md), [Bento Grid](../../styles/bento.md), [Colorful](../../styles/colorful.md) |
-| Effects | Export Png, Interactive Controls |
+| Effects | Export PNG, Interactive Controls |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -51,19 +51,19 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a bento milestone metric card studio with AI?
+### How do I build a bento milestone metric card studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bento-milestone-metric-card-studio, replace [BRAND], [BRAND_SLUG], [DEFAULT_METRIC] and [DEFAULT_PRODUCT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Bento Milestone Metric Card Studio demo?
+### Which AI model built the Bento Milestone Metric Card Studio website template demo?
 The BentoProof — Founder Milestone Card Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Bento Milestone Metric Card Studio template use?
-Bento Milestone Metric Card Studio is a single-page site built with React, Tailwind CSS, Vite and Canvas, with export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Bento Milestone Metric Card Studio website template use?
+Bento Milestone Metric Card Studio is a single-page website template tailored for social media and marketing assets, built with Tailwind CSS, React, Vite and Canvas and export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Bento Milestone Metric Card Studio template free to use?
-Bento Milestone Metric Card Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Bento Milestone Metric Card Studio website template free to use?
+Bento Milestone Metric Card Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Bento Milestone Metric Card Studio template work on mobile?
+### Does the Bento Milestone Metric Card Studio website template work on mobile?
 Yes. Every Bento Milestone Metric Card Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

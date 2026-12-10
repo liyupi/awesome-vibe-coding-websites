@@ -17,8 +17,8 @@ Warm limestone colors, high-contrast serif headlines, and precise spacing create
 | | |
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
-| Site type | [Real Estate](../../types/real-estate.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Real Estate](../../types/real-estate.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
@@ -85,19 +85,19 @@ The Single Property Listing Page draws an original SVG floor plan where visitors
 ### Can I swap the generated photos for my own property images?
 Yes. The Single Property Listing Page template ships with locally stored generated photography of one invented courtyard home, and you can replace those local assets with your own properly licensed images of the real property. Keep the five property photographs for the hero, gallery and room details, and use the portrait only in the agent contact section, never in the hero.
 
-### How do I build a single property listing page with AI?
+### How do I build a single property listing page website template with AI?
 Copy the prompt from this page or run npx vibefather add single-property-listing-page, replace [BRAND], [PROPERTY_NAME], [PROPERTY_LOCATION] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Single Property Listing Page demo?
+### Which AI model built the Single Property Listing Page website template demo?
 The Modern courtyard home case was built by Kimi K3.1 Pro in Kimi Code; the Coastal contemporary home case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Single Property Listing Page template use?
-Single Property Listing Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Single Property Listing Page website template use?
+Single Property Listing Page is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Single Property Listing Page template for a client or a business?
-The Single Property Listing Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Single Property Listing Page website template for a client or a business?
+The Single Property Listing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Single Property Listing Page template work on mobile?
+### Does the Single Property Listing Page website template work on mobile?
 Yes. Every Single Property Listing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

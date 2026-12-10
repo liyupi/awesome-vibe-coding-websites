@@ -17,9 +17,9 @@ Everything visual — sleeves, vinyl, stamps, grain, the misregistered type — 
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Brutalist](../../styles/brutalist.md), [Retro](../../styles/retro.md) |
-| Effects | Generative / Canvas, Marquee, Micro-interactions |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Style | [Retro](../../styles/retro.md), [Brutalist](../../styles/brutalist.md) |
+| Effects | Marquee, Generative / Canvas, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 3 |
 | Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -83,17 +83,17 @@ The Indie Record Label Website template builds a five-artist roster as poster ca
 ### Is the Indie Record Label Website template free to use, and what do I get with Pro?
 The Indie Record Label Website template is a free template. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also gives you the full prompt and the source code of the demos. The brief, stack and variables are shown publicly on the template page.
 
-### How do I build an indie record label website with AI?
+### How do I build an indie record label website template with AI?
 Copy the prompt from this page or run npx vibefather add indie-record-label-website, replace [BRAND], [GENRE], [CITY] and [PRESS_LINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Indie Record Label Website demo?
+### Which AI model built the Indie Record Label Website template demo?
 The Modern jazz label case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Static Bloom Records case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Indie Record Label Website template use?
-Indie Record Label Website is a 3-page site built with React, Tailwind CSS and Motion, with generative / canvas, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Indie Record Label Website is a 3-page website template tailored for showcasing work and selling online, built with Tailwind CSS, React and Motion and marquee, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Indie Record Label Website template for a client or a business?
-The Indie Record Label Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Indie Record Label Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Indie Record Label Website template work on mobile?
 Yes. Every Indie Record Label Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

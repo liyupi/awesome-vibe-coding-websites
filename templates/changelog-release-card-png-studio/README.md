@@ -73,19 +73,19 @@ The Changelog Release Card PNG Studio includes a 1-click Copy Markdown Changelog
 ### Can I save several release cards and come back to them later?
 The Changelog Release Card PNG Studio saves drafts in localStorage in your browser. You can keep multiple release cards, reopen a saved draft and continue editing the product name, version pill, headline, metric and tagged items. Drafts stay on that device and browser, so export the PNG or SVG when you want a copy you can share elsewhere.
 
-### How do I build a changelog release card PNG studio with AI?
+### How do I build a changelog release card PNG studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add changelog-release-card-png-studio, replace [BRAND], [BRAND_SLUG], [SAMPLE_PRODUCT] and [SAMPLE_VERSION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Changelog Release Card PNG Studio demo?
+### Which AI model built the Changelog Release Card PNG Studio website template demo?
 The ShipCard — SaaS Changelog & Release PNG Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Changelog Release Card PNG Studio template use?
-Changelog Release Card PNG Studio is a single-page site built with React, Tailwind CSS and Vite, with canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Changelog Release Card PNG Studio website template use?
+Changelog Release Card PNG Studio is a single-page website template tailored for product launches and design tool, built with Tailwind CSS, React and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Changelog Release Card PNG Studio template free to use?
-Changelog Release Card PNG Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Changelog Release Card PNG Studio website template free to use?
+Changelog Release Card PNG Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Changelog Release Card PNG Studio template work on mobile?
+### Does the Changelog Release Card PNG Studio website template work on mobile?
 Yes. Every Changelog Release Card PNG Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

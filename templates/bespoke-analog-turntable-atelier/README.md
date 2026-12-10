@@ -12,7 +12,7 @@ An architectural industrial-luxury engineering monograph for a fictional bespoke
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -78,19 +78,19 @@ Two live demos of the Bespoke Analog Turntable Atelier template are published on
 ### What should I change first in the Bespoke Analog Turntable Atelier template to make it feel like my own?
 Start with the BRAND and HERO_HEADLINE variables, then replace the six generated photographs with your own deck, bearing and stylus macro shots. Update DECK_BASE to your starting build price and WORKSHOP_EMAIL to your listening room address. After that, rewrite the three reference plate captions and the four machining stages so they describe your plinth materials and bearing protocol rather than the default slate and phosphor-bronze story.
 
-### How do I build a bespoke analog turntable atelier with AI?
+### How do I build a bespoke analog turntable atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-analog-turntable-atelier, replace [BRAND], [WORKSHOP_CITY], [HERO_HEADLINE] and [DECK_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Bespoke Analog Turntable Atelier demo?
+### Which AI model built the Bespoke Analog Turntable Atelier website template demo?
 The Plinth & Gimbal — Analog Decks case was built by GLM-5.4 in ZCode; the Null & Spindle — Turntable Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Bespoke Analog Turntable Atelier template use?
-Bespoke Analog Turntable Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Bespoke Analog Turntable Atelier website template use?
+Bespoke Analog Turntable Atelier is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Bespoke Analog Turntable Atelier template free to use?
-Bespoke Analog Turntable Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Bespoke Analog Turntable Atelier website template free to use?
+Bespoke Analog Turntable Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Bespoke Analog Turntable Atelier template work on mobile?
+### Does the Bespoke Analog Turntable Atelier website template work on mobile?
 Yes. Every Bespoke Analog Turntable Atelier build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

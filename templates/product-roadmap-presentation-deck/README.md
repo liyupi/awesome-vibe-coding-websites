@@ -78,17 +78,17 @@ Commercial and client use of the Product Roadmap Presentation Deck needs Pro, wh
 ### Which AI coding agents built the Product Roadmap Presentation Deck demos, and can I rebuild them?
 Two live demos were built from the same prompt: a collaborative workspace roadmap by Gemini 4 Neon in Antigravity, and a design prototyping platform roadmap by GLM-5.4 in ZCode. You can run the prompt in Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. The deck is a static Vite, React, TypeScript and Tailwind CSS build with no backend, so you can host the output anywhere that serves static files.
 
-### How do I build a product roadmap presentation deck with AI?
+### How do I build a product roadmap presentation deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add product-roadmap-presentation-deck, replace [BRAND], [PRODUCT_AREA], [HORIZON_LABEL] and [BETA_COHORT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Product Roadmap Presentation Deck demo?
+### Which AI model built the Product Roadmap Presentation Deck template demo?
 The Design prototyping platform roadmap case was built by GLM-5.4 in ZCode; the Collaborative workspace roadmap case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Product Roadmap Presentation Deck template use?
-Product Roadmap Presentation Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Product Roadmap Presentation Deck is a single-page website template tailored for data & metrics and product launches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Product Roadmap Presentation Deck template free to use?
-Product Roadmap Presentation Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Product Roadmap Presentation Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Product Roadmap Presentation Deck template work on mobile?
 Yes. Every Product Roadmap Presentation Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

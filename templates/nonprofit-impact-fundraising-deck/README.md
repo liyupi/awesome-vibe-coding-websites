@@ -11,9 +11,9 @@ An 11-slide warm documentary annual impact and donor fundraising presentation de
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Slide Deck](../../types/slides.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Slide Deck](../../types/slides.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), Organic |
-| Effects | Custom Svg, Micro-interactions |
+| Effects | Custom SVG, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -78,17 +78,17 @@ The Nonprofit Impact Fundraising Deck template exposes ORG_NAME, REGION, DECK_TI
 ### Is the Nonprofit Impact Fundraising Deck template free to use?
 The Nonprofit Impact Fundraising Deck template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the demo source code require Pro, which shows the full prompt to Pro members. The live demos were built by Kimi K3.1 Pro in Kimi Code and MiniMax M4 in MiniMax Code, and you can compare those models on the comparison pages.
 
-### How do I build a nonprofit impact fundraising deck with AI?
+### How do I build a nonprofit impact fundraising deck template with AI?
 Copy the prompt from this page or run npx vibefather add nonprofit-impact-fundraising-deck, replace [ORG_NAME], [REGION], [DECK_TITLE] and [CAMPAIGN_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Nonprofit Impact Fundraising Deck demo?
+### Which AI model built the Nonprofit Impact Fundraising Deck template demo?
 The Kelpwatch Alliance — Blue Carbon Impact Deck case was built by MiniMax M4 in MiniMax Code; the Tideward Collective — Coastal Restoration Deck case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Nonprofit Impact Fundraising Deck template use?
-Nonprofit Impact Fundraising Deck is a single-page site built with React, Tailwind CSS and Vite, with custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Nonprofit Impact Fundraising Deck is a single-page website template tailored for pitch deck and raise funds, built with Tailwind CSS, React and Vite and custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Nonprofit Impact Fundraising Deck template for a client or a business?
-The Nonprofit Impact Fundraising Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Nonprofit Impact Fundraising Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Nonprofit Impact Fundraising Deck template work on mobile?
 Yes. Every Nonprofit Impact Fundraising Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

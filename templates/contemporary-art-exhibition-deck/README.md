@@ -77,17 +77,17 @@ Set BRAND to your museum or foundation, EXHIBITION_TITLE to your exhibition, VEN
 ### Does the Contemporary Art Exhibition Deck export to a PDF for printing?
 Yes. The Contemporary Art Exhibition Deck includes a dedicated print stylesheet that outputs exactly one clean 16:9 slide per page, with the navigation controls hidden. Use your browser's print dialog to save the deck as a PDF for board packets, patron mailings or gallery handouts.
 
-### How do I build a contemporary art exhibition deck with AI?
+### How do I build a contemporary art exhibition deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add contemporary-art-exhibition-deck, replace [BRAND], [EXHIBITION_TITLE], [VENUE_CITY] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Contemporary Art Exhibition Deck demo?
+### Which AI model built the Contemporary Art Exhibition Deck template demo?
 The Kunsthalle Nord — Light & Stone case was built by GPT-6.2 Sol in Codex; the Fondazione Vela — Spatial Biennial case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Contemporary Art Exhibition Deck template use?
-Contemporary Art Exhibition Deck is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Contemporary Art Exhibition Deck is a single-page website template tailored for pitch deck and sponsorship, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Contemporary Art Exhibition Deck template free to use?
-Contemporary Art Exhibition Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Contemporary Art Exhibition Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Contemporary Art Exhibition Deck template work on mobile?
 Yes. Every Contemporary Art Exhibition Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

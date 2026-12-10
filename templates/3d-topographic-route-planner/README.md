@@ -11,7 +11,7 @@ A sunlit Swiss-cartography Three.js 3D topographic terrain and outdoor route pla
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Dashboard](../../types/dashboard.md), [Interactive Explainer](../../types/explainer.md) |
+| Site type | [Interactive Explainer](../../types/explainer.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
 | Effects | Generative / Canvas, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
@@ -72,19 +72,19 @@ The 3D Topographic Route Planner displays live distance, ascent, descent, steepe
 ### Can I use the 3D Topographic Route Planner for a client project or outdoor gear brand?
 The 3D Topographic Route Planner is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demos. The brief, stack and variables are public, so you can review the structure before deciding, and the generated site is plain static files you can host anywhere.
 
-### How do I build a 3D topographic route planner with AI?
+### How do I build a 3D topographic route planner website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-topographic-route-planner, replace [BRAND], [ROUTE_NAME], [REGION_TITLE] and [BASE_ELEVATION_M] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the 3D Topographic Route Planner demo?
+### Which AI model built the 3D Topographic Route Planner website template demo?
 The CairnTopo — Valora Alpine Traverse case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the 3D Topographic Route Planner template use?
-3D Topographic Route Planner is a single-page site built with React, Three.js and Tailwind CSS, with generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Topographic Route Planner website template use?
+3D Topographic Route Planner is a single-page website template tailored for teaching & explaining and data & metrics, built with Three.js, Tailwind CSS and React and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the 3D Topographic Route Planner template free to use?
-3D Topographic Route Planner is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the 3D Topographic Route Planner website template free to use?
+3D Topographic Route Planner is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the 3D Topographic Route Planner template work on mobile?
+### Does the 3D Topographic Route Planner website template work on mobile?
 Yes. Every 3D Topographic Route Planner build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

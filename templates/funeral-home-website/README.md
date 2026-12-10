@@ -78,17 +78,17 @@ The five-step pre-planning checklist saves each checkbox in the browser under a 
 ### What should I change first in the Funeral Home Website template?
 Start with the five variables so the home name, town, director, phone and years are yours, then replace the three sample price packages and the note beneath them with your own itemized figures. Next, swap the invented obituaries and tributes for real ones, and check the grief resources and contact block read in your home's voice. The chapel and garden photos can be replaced with your own building and grounds.
 
-### How do I build a funeral home website with AI?
+### How do I build a funeral home website template with AI?
 Copy the prompt from this page or run npx vibefather add funeral-home-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Funeral Home Website demo?
+### Which AI model built the Funeral Home Website template demo?
 The Memorial chapel, Elmgate case was built by Kimi K3.1 Pro in Kimi Code; the Funeral home, Ashton Mill case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Funeral Home Website template use?
-Funeral Home Website is a single-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Funeral Home Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Funeral Home Website template for a client or a business?
-The Funeral Home Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Funeral Home Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Funeral Home Website template work on mobile?
 Yes. Every Funeral Home Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

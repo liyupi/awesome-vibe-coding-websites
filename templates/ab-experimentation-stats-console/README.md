@@ -11,7 +11,7 @@ A crisp daylight Swiss product experimentation and Bayesian/Frequentist A/B test
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md), [Webapp](../../types/webapp.md) |
+| Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md), [WebApp](../../types/webapp.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Data Viz, Simulation, Interactive Table |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ Set [BRAND] and [BRAND_SLUG] in the content file to your console name and export
 ### Can the experiment reports be exported and read offline?
 The AB Experimentation Stats Console template generates real offline CSV and JSON experiment report downloads in the browser, prefixed by [BRAND_SLUG]. There is no backend, so exported files are produced client-side and can be opened in a spreadsheet or scripted against without connecting to any external service.
 
-### How do I build an AB experimentation stats console with AI?
+### How do I build an AB experimentation stats console website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ab-experimentation-stats-console, replace [BRAND], [BRAND_SLUG], [ACTIVE_EXP] and [TRAFFIC_PILL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the AB Experimentation Stats Console demo?
+### Which AI model built the AB Experimentation Stats Console website template demo?
 The SigLab — Bayesian Experimentation Console case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the AB Experimentation Stats Console template use?
-AB Experimentation Stats Console is a single-page site built with React, Tailwind CSS and Vite, with data viz, simulation and interactive table. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the AB Experimentation Stats Console website template use?
+AB Experimentation Stats Console is a single-page website template tailored for analytics and developer tools, built with Tailwind CSS, React and Vite and data viz, simulation and interactive table. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the AB Experimentation Stats Console template free to use?
-AB Experimentation Stats Console is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the AB Experimentation Stats Console website template free to use?
+AB Experimentation Stats Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the AB Experimentation Stats Console template work on mobile?
+### Does the AB Experimentation Stats Console website template work on mobile?
 Yes. Every AB Experimentation Stats Console build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

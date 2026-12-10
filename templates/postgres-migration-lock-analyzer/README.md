@@ -11,7 +11,7 @@ A daylight Swiss database reliability console built for backend engineers, DBAs,
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [SaaS](../../types/saas.md), [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Live Calculator |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ Commercial and client use of the Postgres Migration Lock Analyzer template needs
 ### How do I rebrand the analyzer for my own database team or internal platform?
 Set the template variables in the content file: BRAND for the app name, BRAND_SLUG for the exported SQL filename, DB_TARGET for the cluster profile label, DEFAULT_MIGRATION for the preloaded SQL filename and GUARD_POLICY for the safety policy badge. Then rewrite every headline, paragraph and label to match those values while keeping the layout, colors and type as described.
 
-### How do I build a postgres migration lock analyzer with AI?
+### How do I build a postgres migration lock analyzer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add postgres-migration-lock-analyzer, replace [BRAND], [BRAND_SLUG], [DB_TARGET] and [DEFAULT_MIGRATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Postgres Migration Lock Analyzer demo?
+### Which AI model built the Postgres Migration Lock Analyzer website template demo?
 The LockGuard — Postgres Zero-Downtime Migration Analyzer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Postgres Migration Lock Analyzer template use?
-Postgres Migration Lock Analyzer is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Postgres Migration Lock Analyzer website template use?
+Postgres Migration Lock Analyzer is a single-page website template tailored for database and developer tools, built with Tailwind CSS, React and Vite and interactive diagram and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Postgres Migration Lock Analyzer template free to use?
-Postgres Migration Lock Analyzer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Postgres Migration Lock Analyzer website template free to use?
+Postgres Migration Lock Analyzer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Postgres Migration Lock Analyzer template work on mobile?
+### Does the Postgres Migration Lock Analyzer website template work on mobile?
 Yes. Every Postgres Migration Lock Analyzer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

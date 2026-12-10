@@ -4,15 +4,15 @@
 
 <a href="https://vibefather.ai/templates/cybersecurity-incident-postmortem-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/cybersecurity-incident-postmortem-deck/7b841111-a215-404f-af5d-abcfc2243d88/webp.bbd7d1ef98.webp" width="100%" alt="Cybersecurity Incident Postmortem Deck — 16:9 Dark Security Incident Postmortem Deck built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cybersecurity-incident-postmortem-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/cybersecurity-incident-postmortem-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 Cybersecurity Incident Postmortem Deck is a ten-slide 16:9 dark security-engineering and SRE executive briefing template engineered for CISOs, staff reliability engineers, incident commanders, and cloud platform teams presenting a blameless SEV-1 postmortem and zero-trust hardening plan to leadership or customers. Styled in disciplined obsidian-terminal surfaces, razor-sharp hairline coordinate rules, and semantic amber, crimson, and emerald severity indicators, the deck turns dry incident timelines into an interactive boardroom briefing. Presenters navigate effortlessly with keyboard arrows, Spacebar, touch swipe, a toggleable 10-slide Overview Grid, and collapsible Speaker Notes. Dedicated interactive slides bring technical clarity without clutter: a clickable SVG Blast-Radius & Service Topology Explorer steps chronologically from T+00m edge token anomaly through T+14m containment to T+47m full restoration while highlighting affected microservices live; an interactive MTTD/MTTR Recovery Impact Simulator compares baseline vs automated-circuit-breaker response curves; and a filterable Zero-Trust Hardening Action Matrix tracks owner, SLA window, and verification state across engineering squads. A clean landscape @media print stylesheet exports all ten slides to PDF directly from the browser. Built with Vite, React, TypeScript, Tailwind CSS, and self-hosted Space Grotesk, Inter, and JetBrains Mono fonts.
 
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Interactive Explainer](../../types/explainer.md), [Slide Deck](../../types/slides.md) |
-| Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md), [Swiss](../../styles/swiss.md) |
+| Site type | [Slide Deck](../../types/slides.md), [Interactive Explainer](../../types/explainer.md) |
+| Style | [Swiss](../../styles/swiss.md), [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,17 +55,17 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a cybersecurity incident postmortem deck with AI?
+### How do I build a cybersecurity incident postmortem deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cybersecurity-incident-postmortem-deck, replace [BRAND], [INCIDENT_ID], [COMMANDER] and [DURATION_HEADLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Cybersecurity Incident Postmortem Deck demo?
+### Which AI model built the Cybersecurity Incident Postmortem Deck template demo?
 The INC-7718 — Payment Webhook Resilience Review case was built by MiniMax M4 in MiniMax Code; the INC-4092 — Edge Auth SEV-1 Postmortem case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Cybersecurity Incident Postmortem Deck template use?
-Cybersecurity Incident Postmortem Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Cybersecurity Incident Postmortem Deck is a single-page website template tailored for teaching & explaining and data & metrics, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Cybersecurity Incident Postmortem Deck template free to use?
-Cybersecurity Incident Postmortem Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Cybersecurity Incident Postmortem Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Cybersecurity Incident Postmortem Deck template work on mobile?
 Yes. Every Cybersecurity Incident Postmortem Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

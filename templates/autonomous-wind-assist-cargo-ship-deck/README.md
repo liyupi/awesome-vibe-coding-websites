@@ -73,17 +73,17 @@ The live Fleet Charter Fuel and EU ETS Carbon-Penalty IRR Simulator is an intera
 ### How do I export the Autonomous Wind-Assist Cargo Ship Deck as a PDF for a meeting?
 The Autonomous Wind-Assist Cargo Ship Deck template includes a dedicated print stylesheet that hides the interactive HUD, modals and speaker notes, and prints all 10 slides at exact 16:9 landscape aspect ratio with a page break after each slide. Build the site with npm run build, open the static output in a browser and use the browser's print-to-PDF option to get a single-slide-per-page deck for sending to investors.
 
-### How do I build an autonomous Wind-Assist cargo ship deck with AI?
+### How do I build an autonomous Wind-Assist cargo ship deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add autonomous-wind-assist-cargo-ship-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [VESSEL_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Autonomous Wind-Assist Cargo Ship Deck demo?
+### Which AI model built the Autonomous Wind-Assist Cargo Ship Deck template demo?
 The Borealis Sail — Rigid-Wing Ocean Freight case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Autonomous Wind-Assist Cargo Ship Deck template use?
-Autonomous Wind-Assist Cargo Ship Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Autonomous Wind-Assist Cargo Ship Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Autonomous Wind-Assist Cargo Ship Deck template free to use?
-Autonomous Wind-Assist Cargo Ship Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Autonomous Wind-Assist Cargo Ship Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Autonomous Wind-Assist Cargo Ship Deck template work on mobile?
 Yes. Every Autonomous Wind-Assist Cargo Ship Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

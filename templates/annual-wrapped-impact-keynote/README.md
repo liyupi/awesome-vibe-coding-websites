@@ -73,19 +73,19 @@ The Annual Wrapped Impact Keynote template suits founders, product leaders, mark
 ### What do I need to run the Annual Wrapped Impact Keynote template, and can I use it for client work?
 The Annual Wrapped Impact Keynote template is a Pro template built with Vite, React, TypeScript and Tailwind CSS, and it builds to static files with no backend or external APIs. The brief, stack and variables are public, and Pro members get the full prompt and the demo source code. Commercial and client use requires Pro; free prompts and DESIGN.md files are for personal, non-commercial use.
 
-### How do I build an annual wrapped impact keynote with AI?
+### How do I build an annual wrapped impact keynote website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add annual-wrapped-impact-keynote, replace [BRAND], [EDITION_LABEL], [HEADLINE_METRIC] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Annual Wrapped Impact Keynote demo?
+### Which AI model built the Annual Wrapped Impact Keynote website template demo?
 The Kestrel Studio — Annual Edition IV case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Annual Wrapped Impact Keynote template use?
-Annual Wrapped Impact Keynote is a single-page site built with React and Tailwind CSS, with generative / canvas, text animation and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Annual Wrapped Impact Keynote website template use?
+Annual Wrapped Impact Keynote is a single-page website template tailored for data & metrics and showcasing work, built with Tailwind CSS and React and generative / canvas, text animation and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Annual Wrapped Impact Keynote template free to use?
-Annual Wrapped Impact Keynote is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Annual Wrapped Impact Keynote website template free to use?
+Annual Wrapped Impact Keynote is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Annual Wrapped Impact Keynote template work on mobile?
+### Does the Annual Wrapped Impact Keynote website template work on mobile?
 Yes. Every Annual Wrapped Impact Keynote build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

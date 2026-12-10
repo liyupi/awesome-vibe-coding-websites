@@ -77,17 +77,17 @@ The Church Community Website template ships with eight sermons that filter by se
 ### How do I add a wine club signup or mailing list to a church website built with AI?
 The Church Community Website template has no wine club, but it does have a giving section and a say-hello form you can repurpose for a mailing list. Rewrite the giving copy in the content file, point the form at your email provider, and keep the welcome note and plan-your-visit steps so newcomers still see times and what to expect.
 
-### How do I build a church community website with AI?
+### How do I build a church community website template with AI?
 Copy the prompt from this page or run npx vibefather add church-community-website, replace [CHURCH], [CITY], [PASTOR] and [VIBE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Church Community Website demo?
+### Which AI model built the Church Community Website template demo?
 The City center church case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Neighborhood community church case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Church Community Website template use?
-Church Community Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Church Community Website is a single-page website template tailored for personal branding and bookings & reservations, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Church Community Website template for a client or a business?
-The Church Community Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Church Community Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Church Community Website template work on mobile?
 Yes. Every Church Community Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -11,7 +11,7 @@ Physics Gesture Task Workspace is a joyful, tactile personal task and deep-focus
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
+| Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -84,19 +84,19 @@ Yes, with Pro. The Physics Gesture Task Workspace is a Pro template, so commerci
 ### How do I change the sample tasks and keep my own tasks saved in the browser?
 The Physics Gesture Task Workspace is pre-seeded with eight fictional sprint tasks in its content file, split across Today, Upcoming and Someday. Replace those entries with your own tasks, then the workspace persists additions, reorders, completions, theme and sound mute state in localStorage automatically, so nothing needs a database or server.
 
-### How do I build a physics gesture task workspace with AI?
+### How do I build a physics gesture task workspace website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add physics-gesture-task-workspace, replace [BRAND], [WORKSPACE_OWNER], [FOCUS_SPRINT] and [DAILY_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Physics Gesture Task Workspace demo?
+### Which AI model built the Physics Gesture Task Workspace website template demo?
 The Indie maker launch task studio case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Product designer sprint workspace case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Physics Gesture Task Workspace template use?
-Physics Gesture Task Workspace is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Physics Gesture Task Workspace website template use?
+Physics Gesture Task Workspace is a single-page website template tailored for personal branding and productivity, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Physics Gesture Task Workspace template free to use?
-Physics Gesture Task Workspace is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Physics Gesture Task Workspace website template free to use?
+Physics Gesture Task Workspace is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Physics Gesture Task Workspace template work on mobile?
+### Does the Physics Gesture Task Workspace website template work on mobile?
 Yes. Every Physics Gesture Task Workspace build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

@@ -77,17 +77,17 @@ Set the four variables in the content file before you build: BRAND for the works
 ### Can a career coach use this template to manage several clients' job searches?
 A career coach can use the Job Search Tracker Resume Tailor App as a per-client workspace by changing CANDIDATE_NAME, TARGET_ROLE and CANDIDATE_EMAIL, then seeding the Kanban with that client's applications and their master resume bullets. Because data lives in localStorage, each browser profile holds one client's pipeline, so keep a separate browser profile or device per client and print the tailored CV after each tailoring session.
 
-### How do I build a job search tracker resume tailor app with AI?
+### How do I build a job search tracker resume tailor app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add job-search-tracker-resume-tailor-app, replace [BRAND], [CANDIDATE_NAME], [TARGET_ROLE] and [CANDIDATE_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Job Search Tracker Resume Tailor App demo?
+### Which AI model built the Job Search Tracker Resume Tailor App template demo?
 The OfferTrack — Staff PM Career Hub case was built by MiniMax M4 in MiniMax Code; the RolePilot — Product Eng Job Hunt case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Job Search Tracker Resume Tailor App template use?
-Job Search Tracker Resume Tailor App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Job Search Tracker Resume Tailor App is a single-page website template tailored for productivity and job search, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Job Search Tracker Resume Tailor App template free to use?
-Job Search Tracker Resume Tailor App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Job Search Tracker Resume Tailor App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Job Search Tracker Resume Tailor App template work on mobile?
 Yes. Every Job Search Tracker Resume Tailor App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -12,7 +12,7 @@ A 10-slide 16:9 luxury fragrance maison launch and flagship retail expansion pre
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Interactive Diagram, Data Viz, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -78,17 +78,17 @@ The Specialty Fragrance Maison Launch Deck includes a print stylesheet that hide
 ### Which AI coding tools built the live demos of the Specialty Fragrance Maison Launch Deck?
 Two live demos of the Specialty Fragrance Maison Launch Deck were built from the same prompt: Maison Solis — Botanical Haute Parfumerie by Gemini 4 Neon in Antigravity, and Atelier Orin — Rare Resin Extrait House by GLM-5.4 in ZCode. You can open both and compare how each agent handled the deck before choosing a tool for your own build.
 
-### How do I build a specialty fragrance maison launch deck with AI?
+### How do I build a specialty fragrance maison launch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add specialty-fragrance-maison-launch-deck, replace [BRAND], [BRAND_SLUG], [ORIGIN_CITY] and [ROUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Specialty Fragrance Maison Launch Deck demo?
+### Which AI model built the Specialty Fragrance Maison Launch Deck template demo?
 The Atelier Orin — Rare Resin Extrait House case was built by GLM-5.4 in ZCode; the Maison Solis — Botanical Haute Parfumerie case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Specialty Fragrance Maison Launch Deck template use?
-Specialty Fragrance Maison Launch Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Specialty Fragrance Maison Launch Deck is a single-page website template tailored for pitch deck and brand launch, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Specialty Fragrance Maison Launch Deck template free to use?
-Specialty Fragrance Maison Launch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Specialty Fragrance Maison Launch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Specialty Fragrance Maison Launch Deck template work on mobile?
 Yes. Every Specialty Fragrance Maison Launch Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

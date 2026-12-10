@@ -12,7 +12,7 @@ Crafted for staff engineers, systems architects, and developer advocates deliver
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md), [Docs](../../types/docs.md) |
-| Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
+| Style | [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -78,17 +78,17 @@ Yes. The Engineering Tech Talk Slide Deck template builds to static files with n
 ### What should I change first to adapt this deck for my own engineering case study?
 Start with the five variables in the talk data file, then replace the production bottleneck numbers on the stats slide and the three root cause panels with your own incident. Update the five architecture stages in the interactive diagram, the before-and-after latency and throughput charts, and the two code diff walkthroughs so the line callouts point to your real optimizations. The benchmark slide and post-mortem lessons are the last copy to rewrite.
 
-### How do I build an engineering tech talk slide deck with AI?
+### How do I build an engineering tech talk slide deck template with AI?
 Copy the prompt from this page or run npx vibefather add engineering-tech-talk-slide-deck, replace [BRAND], [TALK_TITLE], [SPEAKER_NAME] and [SPEAKER_ROLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Engineering Tech Talk Slide Deck demo?
+### Which AI model built the Engineering Tech Talk Slide Deck template demo?
 The Distributed SQL query engine talk case was built by GLM-5.4 in ZCode; the Real-time event pipeline talk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Engineering Tech Talk Slide Deck template use?
-Engineering Tech Talk Slide Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Engineering Tech Talk Slide Deck is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Engineering Tech Talk Slide Deck template for a client or a business?
-The Engineering Tech Talk Slide Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Engineering Tech Talk Slide Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Engineering Tech Talk Slide Deck template work on mobile?
 Yes. Every Engineering Tech Talk Slide Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

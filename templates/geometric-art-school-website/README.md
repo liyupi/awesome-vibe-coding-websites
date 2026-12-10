@@ -83,17 +83,17 @@ No. The application flow in the Geometric Art School Website template checks the
 ### Is the Geometric Art School Website template free, and can I edit the prompt?
 The Geometric Art School Website template is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also gives Pro members the full prompt and the demo source code. You can edit the prompt freely before handing it to an AI coding agent, and the template page shows the brief, stack and variables publicly.
 
-### How do I build a geometric art school website with AI?
+### How do I build a geometric art school website template with AI?
 Copy the prompt from this page or run npx vibefather add geometric-art-school-website, replace [BRAND], [CITY], [FOCUS] and [ADDRESS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Geometric Art School Website demo?
+### Which AI model built the Geometric Art School Website template demo?
 The Independent design school case was built by GPT-6.1 Sol in Codex; the Creative practice institute case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Geometric Art School Website template use?
-Geometric Art School Website is a single-page site built with React, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Geometric Art School Website is a single-page website template tailored for teaching & explaining and lead generation, built with React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Geometric Art School Website template for a client or a business?
-The Geometric Art School Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Geometric Art School Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Geometric Art School Website template work on mobile?
 Yes. Every Geometric Art School Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

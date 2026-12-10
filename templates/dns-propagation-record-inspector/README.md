@@ -11,9 +11,9 @@ A razor-sharp daylight Swiss infrastructure diagnostic workbench where SREs, bac
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Technical](../../styles/technical.md) |
-| Effects | Svg Data Viz, Live Simulation |
+| Effects | SVG Data Viz, Live Simulation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -71,19 +71,19 @@ The DNS Propagation Record Inspector ships with four diagnostic scenarios: Zero-
 ### Does the DNS inspector export records I can paste into a real zone file or terminal?
 The DNS Propagation Record Inspector exports copyable BIND zone files and dig +trace commands built from whatever records you have edited in the workbench. Nothing is sent to a server: the parser, validator and propagation simulator run entirely in the browser on static files, so the exported records are yours to paste into your DNS provider or hand to a teammate for review.
 
-### How do I build a DNS propagation record inspector with AI?
+### How do I build a DNS propagation record inspector website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add dns-propagation-record-inspector, replace [BRAND], [DEFAULT_DOMAIN] and [DEFAULT_NS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the DNS Propagation Record Inspector demo?
+### Which AI model built the DNS Propagation Record Inspector website template demo?
 The ZoneTrace — DNS Propagation & Record Inspector case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the DNS Propagation Record Inspector template use?
-DNS Propagation Record Inspector is a single-page site built with React, Tailwind CSS and Vite, with svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the DNS Propagation Record Inspector website template use?
+DNS Propagation Record Inspector is a single-page website template tailored for devtools and diagnostics, built with Tailwind CSS, React and Vite and svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the DNS Propagation Record Inspector template free to use?
-DNS Propagation Record Inspector is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the DNS Propagation Record Inspector website template free to use?
+DNS Propagation Record Inspector is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the DNS Propagation Record Inspector template work on mobile?
+### Does the DNS Propagation Record Inspector website template work on mobile?
 Yes. Every DNS Propagation Record Inspector build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

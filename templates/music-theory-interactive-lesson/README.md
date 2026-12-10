@@ -13,7 +13,7 @@ This template is a single-page music lesson that teaches intervals and chords by
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
 | Style | [Playful](../../styles/playful.md), [Dark](../../styles/dark.md) |
-| Effects | Drag & Physics, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
@@ -78,19 +78,19 @@ Start with BRAND, LESSON_TOPIC, AUDIENCE and START_KEY, then INSTRUCTOR_NAME. BR
 ### Can I remove the instructor section and course details if I only want a free lesson?
 Yes. The Music Theory Interactive Lesson template puts the instructor section and course details at the end as a closing band, and the brief notes they can be cut if you only want the free lesson. The piano, circle of fifths, chord builder and ear-training quiz work without them, and the page still ends on the quiz results card.
 
-### How do I build a music theory interactive lesson with AI?
+### How do I build a music theory interactive lesson website template with AI?
 Copy the prompt from this page or run npx vibefather add music-theory-interactive-lesson, replace [BRAND], [LESSON_TOPIC], [AUDIENCE] and [START_KEY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Music Theory Interactive Lesson demo?
+### Which AI model built the Music Theory Interactive Lesson website template demo?
 The Intervals and chords case was built by Claude Opus 5.5 in Claude Code; the Seventh chords for beatmakers case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Music Theory Interactive Lesson template use?
-Music Theory Interactive Lesson is a single-page site built with React, Tailwind CSS and Motion, with drag & physics, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Music Theory Interactive Lesson website template use?
+Music Theory Interactive Lesson is a single-page website template tailored for teaching & explaining and fun & play, built with Tailwind CSS, React and Motion and scroll animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Music Theory Interactive Lesson template for a client or a business?
-The Music Theory Interactive Lesson prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Music Theory Interactive Lesson website template for a client or a business?
+The Music Theory Interactive Lesson website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Music Theory Interactive Lesson template work on mobile?
+### Does the Music Theory Interactive Lesson website template work on mobile?
 Yes. Every Music Theory Interactive Lesson build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

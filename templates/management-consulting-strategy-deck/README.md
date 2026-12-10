@@ -78,17 +78,17 @@ Every client name, financial figure, regional benchmark and roadmap milestone li
 ### Is the Management Consulting Strategy Deck available for client work?
 The Management Consulting Strategy Deck is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt, the brief, stack and variables, and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How do I build a management consulting strategy deck with AI?
+### How do I build a management consulting strategy deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add management-consulting-strategy-deck, replace [BRAND], [CLIENT_NAME], [ENGAGEMENT_TITLE] and [INDUSTRY_SECTOR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Management Consulting Strategy Deck demo?
+### Which AI model built the Management Consulting Strategy Deck template demo?
 The Healthcare network expansion case was built by MiniMax M4 in MiniMax Code; the Retail supply-chain turnaround case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Management Consulting Strategy Deck template use?
-Management Consulting Strategy Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Management Consulting Strategy Deck is a single-page website template tailored for data & metrics and fundraising & pitches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Management Consulting Strategy Deck template free to use?
-Management Consulting Strategy Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Management Consulting Strategy Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Management Consulting Strategy Deck template work on mobile?
 Yes. Every Management Consulting Strategy Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

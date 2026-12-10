@@ -11,8 +11,8 @@ Artisanal Coastal Vineyard Estate Deck is a ten-slide 16:9 interactive widescree
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Slide Deck](../../types/slides.md), [Portfolio](../../types/portfolio.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Slide Deck](../../types/slides.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -78,17 +78,17 @@ Presenters step through the Artisanal Coastal Vineyard Estate Deck with keyboard
 ### Can I use the Artisanal Coastal Vineyard Estate Deck for a client vineyard or a paid pitch?
 Commercial and client use of the Artisanal Coastal Vineyard Estate Deck requires a Pro membership. The template is a Pro template: its brief, stack and variables are public, and Pro members get the full prompt plus the source code of the demos. Free templates on VibeFather allow personal, non-commercial use only, so a paid estate prospectus or a deck built for a client needs Pro.
 
-### How do I build an artisanal coastal vineyard estate deck with AI?
+### How do I build an artisanal coastal vineyard estate deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisanal-coastal-vineyard-estate-deck, replace [BRAND], [ESTATE_REGION], [WINEMAKER] and [CASE_ALLOCATION_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Artisanal Coastal Vineyard Estate Deck demo?
+### Which AI model built the Artisanal Coastal Vineyard Estate Deck template demo?
 The Domaine Mareia — Limestone Cellar Pitch case was built by MiniMax M4 in MiniMax Code; the Tenuta Calce — Coastal Estate Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Artisanal Coastal Vineyard Estate Deck template use?
-Artisanal Coastal Vineyard Estate Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Artisanal Coastal Vineyard Estate Deck is a single-page website template tailored for fundraising & pitches and bookings & reservations, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Artisanal Coastal Vineyard Estate Deck template free to use?
-Artisanal Coastal Vineyard Estate Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Artisanal Coastal Vineyard Estate Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Artisanal Coastal Vineyard Estate Deck template work on mobile?
 Yes. Every Artisanal Coastal Vineyard Estate Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

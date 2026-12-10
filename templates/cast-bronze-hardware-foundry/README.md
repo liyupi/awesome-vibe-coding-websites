@@ -12,7 +12,7 @@ A monumental Architectural Digest flagship for a fictional sand-cast architectur
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -90,19 +90,19 @@ Start with BRAND, FOUNDRY_CITY and HERO_HEADLINE so the hero and footer read as 
 ### What is included in the Cast-Bronze Hardware Foundry template besides the homepage?
 The Cast-Bronze Hardware Foundry template is a single landing page built with Vite, React, TypeScript and Tailwind CSS. It includes a raking-daylight hero with a cast-bronze door pull, the Living Patina Aging Timeline and Hardware Specifier with a slide-over Spec Binder Drawer saved in localStorage, a Three-Plate Foundry and Realized Architecture Monograph, a Green-Sand Molding and Hand-Chasing Bench section with a 4-stage Foundry Protocol, and an Architect Sample Box and Specification band.
 
-### How do I build a Cast-Bronze hardware foundry with AI?
+### How do I build a Cast-Bronze hardware foundry website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cast-bronze-hardware-foundry, replace [BRAND], [FOUNDRY_CITY], [HERO_HEADLINE] and [PULL_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Cast-Bronze Hardware Foundry demo?
+### Which AI model built the Cast-Bronze Hardware Foundry website template demo?
 The Fonderia Sasso — Silicon Bronze case was built by MiniMax M4 in MiniMax Code; the Fonderie Brume — Cast Bronze case was built by GLM-5.4 in ZCode; the Fonderie Brume — Cast Bronze case was built by GPT-6.2 Sol in Codex; the Fonderie Brume — Cast Bronze case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Cast-Bronze Hardware Foundry template use?
-Cast-Bronze Hardware Foundry is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Cast-Bronze Hardware Foundry website template use?
+Cast-Bronze Hardware Foundry is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Cast-Bronze Hardware Foundry template free to use?
-Cast-Bronze Hardware Foundry is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Cast-Bronze Hardware Foundry website template free to use?
+Cast-Bronze Hardware Foundry is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Cast-Bronze Hardware Foundry template work on mobile?
+### Does the Cast-Bronze Hardware Foundry website template work on mobile?
 Yes. Every Cast-Bronze Hardware Foundry build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

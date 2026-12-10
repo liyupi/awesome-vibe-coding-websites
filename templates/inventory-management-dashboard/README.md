@@ -11,8 +11,8 @@ Inventory Management Dashboard is an operational supply-chain and warehouse cont
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md), [Swiss](../../styles/swiss.md) |
+| Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -73,17 +73,17 @@ The Inventory Management Dashboard runs statically with localStorage persistence
 ### What should I change first to adapt this dashboard to my own company?
 Start with the prompt variables: set [BRAND] to your operations name, [PRIMARY_HUB] and [SECONDARY_HUB] to your real fulfillment centers, [PRODUCT_CATEGORY] to the goods you track and [CURRENCY_SYMBOL] to your valuation currency. Then rewrite the default CrateLine Ops copy in the content file so headlines, labels and sample SKUs match your business, and keep the layout, colors and motion as described.
 
-### How do I build an inventory management dashboard with AI?
+### How do I build an inventory management dashboard template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add inventory-management-dashboard, replace [BRAND], [PRIMARY_HUB], [SECONDARY_HUB] and [PRODUCT_CATEGORY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Inventory Management Dashboard demo?
+### Which AI model built the Inventory Management Dashboard template demo?
 The CrateLine Ops — Hardware Fulfillment case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Inventory Management Dashboard template use?
-Inventory Management Dashboard is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Inventory Management Dashboard is a single-page website template tailored for data & metrics and selling online, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Inventory Management Dashboard template free to use?
-Inventory Management Dashboard is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Inventory Management Dashboard is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Inventory Management Dashboard template work on mobile?
 Yes. Every Inventory Management Dashboard build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

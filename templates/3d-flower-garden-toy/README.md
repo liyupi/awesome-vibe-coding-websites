@@ -88,19 +88,19 @@ The 3D Flower Garden Toy template supports both. The canvas is focusable with a 
 ### How does the snapshot button work, and is anything uploaded?
 The snapshot button exports only the 3D garden as a PNG on the visitor's device; nothing is uploaded. The 3D Flower Garden Toy template renders once, captures the canvas, caps the longest side at 2048 pixels, restores the previous render size, and names the file from BRAND. DOM controls and dialogs never appear in the image, and a toast confirms success or failure.
 
-### How do I build a 3D flower garden toy with AI?
+### How do I build a 3D flower garden toy website template with AI?
 Copy the prompt from this page or run npx vibefather add 3d-flower-garden-toy, replace [BRAND], [GARDEN_NAME], [HEADLINE] and [FLOWER_SET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the 3D Flower Garden Toy demo?
+### Which AI model built the 3D Flower Garden Toy website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the English country meadow case was built by Kimi K3.1 Pro in Kimi Code; the Prairie wildflower patch case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the 3D Flower Garden Toy template use?
-3D Flower Garden Toy is a single-page site built with Plain HTML and Three.js, with generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Flower Garden Toy website template use?
+3D Flower Garden Toy is a single-page website template tailored for fun & play and creative, built with Three.js and Plain HTML and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the 3D Flower Garden Toy template for a client or a business?
-The 3D Flower Garden Toy prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the 3D Flower Garden Toy website template for a client or a business?
+The 3D Flower Garden Toy website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the 3D Flower Garden Toy template work on mobile?
+### Does the 3D Flower Garden Toy website template work on mobile?
 Yes. Every 3D Flower Garden Toy build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

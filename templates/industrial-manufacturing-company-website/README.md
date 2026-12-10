@@ -97,17 +97,17 @@ The drawing upload on the Industrial Manufacturing Company Website template is h
 ### Can I use this manufacturing template for client work or a commercial shop site?
 Commercial and client use of the Industrial Manufacturing Company Website template needs Pro. Pro templates show the brief, stack and variables publicly, with the full prompt and the demo source code available to Pro members. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I build an industrial manufacturing company website with AI?
+### How do I build an industrial manufacturing company website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add industrial-manufacturing-company-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Industrial Manufacturing Company Website demo?
+### Which AI model built the Industrial Manufacturing Company Website template demo?
 The Fabrication shop, Ridgeway case was built by MiniMax M4 in MiniMax Code; the CNC machine shop, Halbrook case was built by GLM-5.4 in ZCode; the CNC machine shop, Halbrook case was built by GPT-6.2 Sol in Codex; the Fabrication shop, Ridgeway case was built by Kimi K3.1 Pro in Kimi Code; the CNC machine shop, Halbrook case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Industrial Manufacturing Company Website template use?
-Industrial Manufacturing Company Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Industrial Manufacturing Company Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Industrial Manufacturing Company Website template free to use?
-Industrial Manufacturing Company Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Industrial Manufacturing Company Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Industrial Manufacturing Company Website template work on mobile?
 Yes. Every Industrial Manufacturing Company Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

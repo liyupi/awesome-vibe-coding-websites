@@ -77,17 +77,17 @@ The Salon Fitness Membership Booking App is a free template on VibeFather for Pi
 ### What should I change first in the Salon Fitness Membership Booking App template?
 Start with the content file: set BRAND, STUDIO_LOCATION, MEMBER_NAME and PASS_PLAN, then rewrite the class schedule, the four fictional instructors and the past visit history for your own studio. Replace the six studio interior photographs with your own rooms, and adjust the modality filter pills (Reformer, Mat Mobility, Strength, Infrared Recovery, 1-on-1 Private) so they match the sessions you actually run.
 
-### How do I build a salon fitness membership booking app with AI?
+### How do I build a salon fitness membership booking app template with AI?
 Copy the prompt from this page or run npx vibefather add salon-fitness-membership-booking-app, replace [BRAND], [STUDIO_LOCATION], [MEMBER_NAME] and [PASS_PLAN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Salon Fitness Membership Booking App demo?
+### Which AI model built the Salon Fitness Membership Booking App template demo?
 The Architectural salon & spa booking app case was built by MiniMax M4 in MiniMax Code; the Boutique Pilates & recovery studio PWA case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Salon Fitness Membership Booking App template use?
-Salon Fitness Membership Booking App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Salon Fitness Membership Booking App is a single-page website template tailored for bookings & reservations and membership, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Salon Fitness Membership Booking App template for a client or a business?
-The Salon Fitness Membership Booking App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Salon Fitness Membership Booking App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Salon Fitness Membership Booking App template work on mobile?
 Yes. Every Salon Fitness Membership Booking App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

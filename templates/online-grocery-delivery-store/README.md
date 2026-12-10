@@ -83,17 +83,17 @@ Yes. The Online Grocery Delivery Store template saves a sample order to past ord
 ### How do the recipe pages fill the basket in this online grocery template?
 Each recipe in the Online Grocery Delivery Store template lists its ingredients from the shop, shows three short steps, and has one button that adds every ingredient to the basket at once. Recipes are a shortcut around the aisle grid and search. Edit recipe ingredients in the seed so they point at products you actually sell, or the add button will not have matching items.
 
-### How do I build an online grocery delivery store with AI?
+### How do I build an online grocery delivery store template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add online-grocery-delivery-store, replace [BRAND], [CITY] and [FREE_DELIVERY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Online Grocery Delivery Store demo?
+### Which AI model built the Online Grocery Delivery Store template demo?
 The Maplewood grocer delivery case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Brookfield farm shop delivery case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Online Grocery Delivery Store template use?
-Online Grocery Delivery Store is a 4-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Online Grocery Delivery Store is a 4-page website template tailored for selling online and health, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Online Grocery Delivery Store template free to use?
-Online Grocery Delivery Store is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Online Grocery Delivery Store is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Online Grocery Delivery Store template work on mobile?
 Yes. Every Online Grocery Delivery Store build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

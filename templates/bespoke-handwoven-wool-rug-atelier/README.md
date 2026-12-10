@@ -4,15 +4,15 @@
 
 <a href="https://vibefather.ai/templates/bespoke-handwoven-wool-rug-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/bespoke-handwoven-wool-rug-atelier/8f00dc5b-5408-49ba-940b-7cc3629e06b8/webp.730b8a0f9f.webp" width="100%" alt="Bespoke Handwoven Wool Rug Atelier — Architectural Handwoven Wool Rug Atelier built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bespoke-handwoven-wool-rug-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/bespoke-handwoven-wool-rug-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 Bespoke Handwoven Wool Rug Atelier is a tactile architectural textile and made-to-order home flagship built for hand-loom rug makers, interior architecture showrooms, and natural-dye weaving studios. Anchored by four sunlit travertine and oak photographs—an unrolled sculpted high-low wool rug in a plaster gallery, an upright oak hand-loom weaving terracotta and slate knots, six botanical-dyed wool skeins beside brass shears, and a golden-hour travertine living sanctuary—the site radiates quiet Kinfolk craft while delivering genuine spatial utility. Architects and homeowners customize exact dimensions and proportions inside the interactive Room Dimension & Furniture Scale Rug Configurator: switch between Living Sofa, Eight-Seat Dining, and King Bedroom overhead SVG room templates, drag custom width and length controls from 180x270cm up to 360x480cm to verify leg clearance live, toggle pile construction (Flatweave Kilim, Sculpted High-Low Relief, Plush Hand-Knotted), and mix botanical dye colorways (Undyed Ivory, Ochre Weld, Dried Sage, Clay Madder, Walnut Bark, Woad Indigo). Live square-meter pricing, total hand-tied knot count, and weaving lead time update instantaneously before adding to the persistent localStorage Loom Commission Drawer or requesting a complimentary 6-skein Yarn Swatch Box. Built with Vite, React, TypeScript, Tailwind CSS, and self-hosted Cormorant Garamond, Plus Jakarta Sans, and IBM Plex Mono fonts, the site runs statically anywhere.
 
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -56,19 +56,19 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a bespoke handwoven wool rug atelier with AI?
+### How do I build a bespoke handwoven wool rug atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-handwoven-wool-rug-atelier, replace [BRAND], [CITY], [MASTER_WEAVER] and [SIGNATURE_COLLECTION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Bespoke Handwoven Wool Rug Atelier demo?
+### Which AI model built the Bespoke Handwoven Wool Rug Atelier website template demo?
 The Soraia Weave — Botanical Textile Studio case was built by MiniMax M4 in MiniMax Code; the Loom & Chalk — Handwoven Wool Rugs case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Bespoke Handwoven Wool Rug Atelier template use?
-Bespoke Handwoven Wool Rug Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Bespoke Handwoven Wool Rug Atelier website template use?
+Bespoke Handwoven Wool Rug Atelier is a single-page website template tailored for showcasing work and selling online, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Bespoke Handwoven Wool Rug Atelier template free to use?
-Bespoke Handwoven Wool Rug Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Bespoke Handwoven Wool Rug Atelier website template free to use?
+Bespoke Handwoven Wool Rug Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Bespoke Handwoven Wool Rug Atelier template work on mobile?
+### Does the Bespoke Handwoven Wool Rug Atelier website template work on mobile?
 Yes. Every Bespoke Handwoven Wool Rug Atelier build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

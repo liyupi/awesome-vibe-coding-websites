@@ -91,17 +91,17 @@ Keyboard players move with WASD or arrow keys and use a contextual interaction k
 ### Does the Island Postal Route Game need downloaded models, textures or audio files?
 No. The Island Postal Route Game builds its faceted terrain, copper foliage, winding stream, timber bridge, path signs and hilltop gate from Three.js geometry, and its sound is synthesized in the browser. Fonts, icons, scripts and generated visuals are bundled locally with no remote assets or external APIs, and the build produces static files that can be hosted anywhere.
 
-### How do I build an island postal route game with AI?
+### How do I build an island postal route game template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add island-postal-route-game, replace [BRAND], [ISLAND_NAME], [SETTING] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Island Postal Route Game demo?
+### Which AI model built the Island Postal Route Game template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Amberwick Autumn Route case was built by Kimi K3.1 Pro in Kimi Code; the Mossbell Evergreen Route case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Island Postal Route Game template use?
-Island Postal Route Game is a single-page site built with Three.js, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Island Postal Route Game is a single-page website template tailored for fun & play and creative, built with Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Island Postal Route Game template free to use?
-Island Postal Route Game is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Island Postal Route Game is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Island Postal Route Game template work on mobile?
 Yes. Every Island Postal Route Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

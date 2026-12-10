@@ -92,17 +92,17 @@ Desktop play uses the keyboard. On narrow screens the Dusk Track Racing Game add
 ### Can I run the Dusk Track Racing Game as a static site without a backend?
 The Dusk Track Racing Game builds to static files with Vite, with no backend, server code or external APIs. The race, the rivals, the minimap and the ghost all run in the browser, and lap times stay in local storage. You can host the built files on any static host and the game plays the same way.
 
-### How do I build a dusk track racing game with AI?
+### How do I build a dusk track racing game template with AI?
 Copy the prompt from this page or run npx vibefather add dusk-track-racing-game, replace [BRAND], [PLACE], [TRACK] and [CAR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Dusk Track Racing Game demo?
+### Which AI model built the Dusk Track Racing Game template demo?
 The Wickpenny dusk heat case was built by MiniMax M4 in MiniMax Code; the Wickpenny dusk heat case was built by Grok 4.7 in Grok Build; the Bramble wick heat case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Dusk Track Racing Game template use?
-Dusk Track Racing Game is a single-page site built with Three.js, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Dusk Track Racing Game is a single-page website template tailored for fun & play, built with Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Dusk Track Racing Game template for a client or a business?
-The Dusk Track Racing Game prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Dusk Track Racing Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Dusk Track Racing Game template work on mobile?
 Yes. Every Dusk Track Racing Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

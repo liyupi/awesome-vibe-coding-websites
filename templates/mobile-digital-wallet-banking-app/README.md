@@ -84,17 +84,17 @@ The Mobile Digital Wallet Banking App template runs entirely client-side with no
 ### What should I change first in the Mobile Digital Wallet Banking App template?
 Start with the four variables: BRAND, ACCOUNT_HOLDER, PRIMARY_BALANCE and CARD_TIER. Then replace the five fictional transfer contacts and the ten sample transactions in the content file with your own demo data. Review the copy for the Wallet, Cards, Transfer and Insights tabs so it matches your brand. Keep the layout, colors and motion as described, and check the bottom bar and card deck on a real phone.
 
-### How do I build a mobile digital wallet banking app with AI?
+### How do I build a mobile digital wallet banking app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mobile-digital-wallet-banking-app, replace [BRAND], [ACCOUNT_HOLDER], [PRIMARY_BALANCE] and [CARD_TIER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Mobile Digital Wallet Banking App demo?
+### Which AI model built the Mobile Digital Wallet Banking App template demo?
 The Personal neobank & card wallet case was built by MiniMax M4 in MiniMax Code; the Personal neobank & card wallet case was built by GPT-6.2 Sol in Codex; the Multi-currency travel wallet PWA case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Mobile Digital Wallet Banking App template use?
-Mobile Digital Wallet Banking App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mobile Digital Wallet Banking App is a single-page website template tailored for data & metrics and finance, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Mobile Digital Wallet Banking App template free to use?
-Mobile Digital Wallet Banking App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Mobile Digital Wallet Banking App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Mobile Digital Wallet Banking App template work on mobile?
 Yes. Every Mobile Digital Wallet Banking App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

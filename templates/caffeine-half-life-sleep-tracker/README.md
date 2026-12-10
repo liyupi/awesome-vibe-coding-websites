@@ -73,19 +73,19 @@ The Caffeine Half-Life & Sleep Tracker template stores all drinks, your personal
 ### How do I change the bedtime target and daily caffeine limit?
 The Caffeine Half-Life & Sleep Tracker template exposes three variables in the prompt: BEDTIME_DEFAULT for the sleep target and milligram threshold badge, shown by default as 22:30 Bedtime with a 50 mg target, HALF_LIFE_DEFAULT for the metabolism label, and DAILY_CAP for the progress bar ceiling, defaulting to 320 mg Daily Limit. Set your own values and rewrite the matching headlines, labels and paragraphs before generating.
 
-### How do I build a caffeine Half-Life & sleep tracker with AI?
+### How do I build a caffeine Half-Life & sleep tracker website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add caffeine-half-life-sleep-tracker, replace [BRAND], [BRAND_SLUG], [BEDTIME_DEFAULT] and [HALF_LIFE_DEFAULT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Caffeine Half-Life & Sleep Tracker demo?
+### Which AI model built the Caffeine Half-Life & Sleep Tracker website template demo?
 The HalfCup — Caffeine Half-Life & Sleep Cutoff PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Caffeine Half-Life & Sleep Tracker template use?
-Caffeine Half-Life & Sleep Tracker is a single-page site built with React, Tailwind CSS and Vite, with micro-interactions, local storage and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Caffeine Half-Life & Sleep Tracker website template use?
+Caffeine Half-Life & Sleep Tracker is a single-page website template tailored for habit tracker and health, built with Tailwind CSS, React and Vite and micro-interactions, local storage and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Caffeine Half-Life & Sleep Tracker template free to use?
-Caffeine Half-Life & Sleep Tracker is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Caffeine Half-Life & Sleep Tracker website template free to use?
+Caffeine Half-Life & Sleep Tracker is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Caffeine Half-Life & Sleep Tracker template work on mobile?
+### Does the Caffeine Half-Life & Sleep Tracker website template work on mobile?
 Yes. Every Caffeine Half-Life & Sleep Tracker build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

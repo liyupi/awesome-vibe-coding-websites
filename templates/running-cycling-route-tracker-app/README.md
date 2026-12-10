@@ -77,17 +77,17 @@ Set BRAND to the club or coaching name and ATHLETE_NAME to the coach or featured
 ### Do I need a backend or a real GPS service to run this route tracker app?
 No. The Running Cycling Route Tracker App template runs entirely in the browser with no backend, server code or external APIs. The live recorder is simulated, the route maps are stylized SVG paths and workouts, gear and weekly load are stored in localStorage. To connect real GPS or a user account you would add that yourself, but the template as shipped is a static build that deploys anywhere.
 
-### How do I build a running cycling route tracker app with AI?
+### How do I build a running cycling route tracker app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add running-cycling-route-tracker-app, replace [BRAND], [ATHLETE_NAME], [HOME_TRAILS] and [WEEKLY_GOAL_KM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Running Cycling Route Tracker App demo?
+### Which AI model built the Running Cycling Route Tracker App template demo?
 The CadencePeak — Alpine Gravel Tracker case was built by MiniMax M4 in MiniMax Code; the Strideline — Trail Run & Ride PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Running Cycling Route Tracker App template use?
-Running Cycling Route Tracker App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Running Cycling Route Tracker App is a single-page website template tailored for data & metrics and fitness, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Running Cycling Route Tracker App template free to use?
-Running Cycling Route Tracker App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Running Cycling Route Tracker App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Running Cycling Route Tracker App template work on mobile?
 Yes. Every Running Cycling Route Tracker App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

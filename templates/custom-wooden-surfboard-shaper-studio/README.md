@@ -78,19 +78,19 @@ The Custom Wooden Surfboard Shaper Studio template ships with a Custom Shaping B
 ### Which AI coding tools can build the Custom Wooden Surfboard Shaper Studio template?
 The two live demos of the Custom Wooden Surfboard Shaper Studio template were built by Gemini 4 Neon in Antigravity and by GLM-5.4 in ZCode. The published prompt is plain text, so you can also paste it into Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. VibeFather has comparison pages for these tools if you want to see how each one handles a build.
 
-### How do I build a custom wooden surfboard shaper studio with AI?
+### How do I build a custom wooden surfboard shaper studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add custom-wooden-surfboard-shaper-studio, replace [BRAND], [COAST_LOCATION], [HEAD_SHAPER] and [TIMBER_SOURCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Custom Wooden Surfboard Shaper Studio demo?
+### Which AI model built the Custom Wooden Surfboard Shaper Studio website template demo?
 The Tidewood Craft — Coastal Cedar Surfboards case was built by GLM-5.4 in ZCode; the Saltgrain Boards — Hollow Timber Shapers case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Custom Wooden Surfboard Shaper Studio template use?
-Custom Wooden Surfboard Shaper Studio is a single-page site built with React, Tailwind CSS and Vite, with calculator, interactive configurator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Custom Wooden Surfboard Shaper Studio website template use?
+Custom Wooden Surfboard Shaper Studio is a single-page website template tailored for commission and craft atelier, built with Tailwind CSS, React and Vite and calculator, interactive configurator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Custom Wooden Surfboard Shaper Studio template free to use?
-Custom Wooden Surfboard Shaper Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Custom Wooden Surfboard Shaper Studio website template free to use?
+Custom Wooden Surfboard Shaper Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Custom Wooden Surfboard Shaper Studio template work on mobile?
+### Does the Custom Wooden Surfboard Shaper Studio website template work on mobile?
 Yes. Every Custom Wooden Surfboard Shaper Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

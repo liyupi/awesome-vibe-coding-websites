@@ -85,19 +85,19 @@ The Parametric Lamp Designer page ships with three presets that give distinct st
 ### Which AI coding agents can build the Parametric Lamp Designer from its prompt?
 The Parametric Lamp Designer demos were built by Kimi K3.1 Pro in Kimi Code and by DeepSeek V4.1 Flash in DeepSeek Harness, and the published prompt is written to run in an AI coding agent such as Claude Code, Codex, Cursor, Windsurf or Gemini CLI. The prompt specifies the Vite, React, TypeScript and Three.js stack, the colour system and the exact sections, so the agent has a fixed target rather than a blank chat.
 
-### How do I build a parametric lamp designer with AI?
+### How do I build a parametric lamp designer website template with AI?
 Copy the prompt from this page or run npx vibefather add parametric-lamp-designer, replace [BRAND], [PRODUCT_NAME], [AUDIENCE] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Parametric Lamp Designer demo?
+### Which AI model built the Parametric Lamp Designer website template demo?
 The Strata lamp study case was built by Kimi K3.1 Pro in Kimi Code; the Orbit lamp study case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Parametric Lamp Designer template use?
-Parametric Lamp Designer is a single-page site built with React and Three.js, with generative / canvas, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Parametric Lamp Designer website template use?
+Parametric Lamp Designer is a single-page website template tailored for fun & play and creative, built with Three.js and React and generative / canvas, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Parametric Lamp Designer template for a client or a business?
-The Parametric Lamp Designer prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Parametric Lamp Designer website template for a client or a business?
+The Parametric Lamp Designer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Parametric Lamp Designer template work on mobile?
+### Does the Parametric Lamp Designer website template work on mobile?
 Yes. Every Parametric Lamp Designer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

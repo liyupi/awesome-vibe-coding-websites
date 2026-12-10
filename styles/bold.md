@@ -69,6 +69,20 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/annual-recap-story-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/annual-recap-story-card-studio/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/video-thumbnail-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/video-thumbnail-banner-studio/4aea15af-ac6d-4357-ae18-08f2df586a3a/shot_desktop.09b40dfa54.webp" width="100%" alt="Video Thumbnail Banner Studio website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/video-thumbnail-banner-studio">Video Thumbnail Banner Studio</a></b> <sup>PRO</sup><br>
+<sub>Creator studio for 16:9 thumbnails, 1:1 podcast covers, and OG banners with 6 high-CTR styles and offline PNG export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/video-thumbnail-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/video-thumbnail-banner-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/running-cycling-route-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/running-cycling-route-tracker-app/7a4910df-54ac-4da6-8d89-2e8a8ca850cc/shot_desktop.aa2a181a78.webp" width="100%" alt="Running Cycling Route Tracker App website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/running-cycling-route-tracker-app">Running Cycling Route Tracker App</a></b> <sup>PRO</sup><br>
+<sub>Mobile-first running &amp; cycling PWA with simulated live GPS map recorder, elevation profile, PR badges, and gear tracker.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/running-cycling-route-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/running-cycling-route-tracker-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/event-ticket-conference-badge-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/event-ticket-conference-badge-studio/107bd976-cf32-4dfe-8fdd-27ec1b7fe2ee/shot_desktop.129f17e664.webp" width="100%" alt="Event Ticket Conference Badge Studio website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/event-ticket-conference-badge-studio">Event Ticket Conference Badge Studio</a></b> <sup>PRO</sup><br>
 <sub>Offline physical conference badge &amp; event pass studio with 5 designer foil/grid themes, QR/barcode, and 2x Canvas PNG export.</sub><br>
@@ -109,20 +123,6 @@
 <b><a href="../templates/feature-release-announcement-card-studio">Feature Release Announcement Card Studio</a></b><br>
 <sub>Create and export 2x PNG SaaS changelog and launch cards with live code-drawn mockups.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/feature-release-announcement-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/feature-release-announcement-card-studio/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/running-cycling-route-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/running-cycling-route-tracker-app/7a4910df-54ac-4da6-8d89-2e8a8ca850cc/shot_desktop.aa2a181a78.webp" width="100%" alt="Running Cycling Route Tracker App website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/running-cycling-route-tracker-app">Running Cycling Route Tracker App</a></b> <sup>PRO</sup><br>
-<sub>Mobile-first running &amp; cycling PWA with simulated live GPS map recorder, elevation profile, PR badges, and gear tracker.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/running-cycling-route-tracker-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/running-cycling-route-tracker-app/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/video-thumbnail-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/video-thumbnail-banner-studio/4aea15af-ac6d-4357-ae18-08f2df586a3a/shot_desktop.09b40dfa54.webp" width="100%" alt="Video Thumbnail Banner Studio website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/video-thumbnail-banner-studio">Video Thumbnail Banner Studio</a></b> <sup>PRO</sup><br>
-<sub>Creator studio for 16:9 thumbnails, 1:1 podcast covers, and OG banners with 6 high-CTR styles and offline PNG export.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/video-thumbnail-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/video-thumbnail-banner-studio/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

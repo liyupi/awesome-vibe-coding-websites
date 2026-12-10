@@ -77,17 +77,17 @@ The Houseplant Care Watering App opens on a Today care queue grouped by room, wi
 ### How do I change the watering schedule between spring growth and winter rest?
 The Houseplant Care Watering App template includes a SEASON_MODE setting with Spring Growth and Winter Rest options, shown as a toggle in the desktop sidebar. Switching the mode adjusts the cadence labels across the care queue and plant details, so you can present a slower winter watering rhythm without rewriting each plant. Edit the default value in the content file to match your own climate.
 
-### How do I build a houseplant care watering app with AI?
+### How do I build a houseplant care watering app template with AI?
 Copy the prompt from this page or run npx vibefather add houseplant-care-watering-app, replace [BRAND], [HOME_NAME], [OWNER_NAME] and [SEASON_MODE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Houseplant Care Watering App demo?
+### Which AI model built the Houseplant Care Watering App template demo?
 The Nordic wintergarden plant tracker case was built by GPT-6.2 Sol in Codex; the Sunlit apartment houseplant PWA case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Houseplant Care Watering App template use?
-Houseplant Care Watering App is a single-page site built with React, Tailwind CSS and Vite, with micro-interactions, tabs and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Houseplant Care Watering App is a single-page website template tailored for organize life and track habits, built with Tailwind CSS, React and Vite and micro-interactions, tabs and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Houseplant Care Watering App template for a client or a business?
-The Houseplant Care Watering App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Houseplant Care Watering App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Houseplant Care Watering App template work on mobile?
 Yes. Every Houseplant Care Watering App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

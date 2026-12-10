@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/certification-exam-mock-test-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/certification-exam-mock-test-app/dde0ea10-3f19-47bf-b398-7b4138dfd2fe/webp.15679a5c5a.webp" width="100%" alt="Certification Exam Mock Test App — Mobile-First Timed Certification Mock Exam PWA built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/certification-exam-mock-test-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/certification-exam-mock-test-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 Certification Exam Mock Test App is a focused, distraction-free zero-bezel mobile-first study and timed exam simulation PWA built for technical certification candidates, edtech startups, and cohort training platforms. Rendering edge-to-edge on mobile and centered cleanly at 440px on desktop without artificial phone frames, the app ships with twenty original high-rigor Cloud & Distributed Systems Architect certification questions spanning four weighted exam domains: Security & IAM, Distributed Networking, High-Availability Storage, and Cost & Observability. Learners switch seamlessly between Study Mode—which reveals color-coded correctness and thorough technical rationales immediately after answering—and Timed Exam Mode, complete with a live countdown clock, Flag-for-Review bookmark toggle, and a slide-up Question Navigator Grid displaying Answered, Flagged, and Unseen tiles. Submitting an attempt computes a diagnostic Pass/Fail Readiness Report against a 72% passing threshold, renders crisp inline SVG Domain Mastery breakdown bars, lets candidates launch a targeted Retry Missed Questions Only drill, and saves full attempt history cleanly in localStorage. Built with Vite, React, TypeScript, Tailwind CSS, and self-hosted Space Grotesk, Inter, and JetBrains Mono fonts.
 
@@ -55,17 +55,17 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a certification exam mock test app with AI?
+### How do I build a certification exam mock test app template with AI?
 Copy the prompt from this page or run npx vibefather add certification-exam-mock-test-app, replace [BRAND], [EXAM_TRACK], [PASS_THRESHOLD] and [TIMED_DURATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Certification Exam Mock Test App demo?
+### Which AI model built the Certification Exam Mock Test App template demo?
 The DrillCraft — Systems Security Exam Prep case was built by MiniMax M4 in MiniMax Code; the CertPulse — Cloud Architect Mock Exam case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Certification Exam Mock Test App template use?
-Certification Exam Mock Test App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Certification Exam Mock Test App is a single-page website template tailored for teaching & explaining and data & metrics, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Certification Exam Mock Test App template for a client or a business?
-The Certification Exam Mock Test App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Certification Exam Mock Test App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Certification Exam Mock Test App template work on mobile?
 Yes. Every Certification Exam Mock Test App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

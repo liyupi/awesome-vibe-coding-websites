@@ -78,17 +78,17 @@ The Software AI Engineer Dual Mode Resume template is free. Its prompt and DESIG
 ### Which AI coding tools can build this dual-mode resume?
 The live demos of the Software AI Engineer Dual Mode Resume were built by Gemini 4 Neon in Antigravity and by MiniMax M4 in MiniMax Code, and the prompt is written to work with any capable AI coding agent, including Claude Code, Codex, Cursor, Windsurf, Gemini CLI and GitHub Copilot. You can also pull the template straight into a project with the npx vibefather add software-ai-engineer-dual-mode-resume command.
 
-### How do I build a software AI engineer dual mode resume with AI?
+### How do I build a software AI engineer dual mode resume template with AI?
 Copy the prompt from this page or run npx vibefather add software-ai-engineer-dual-mode-resume, replace [BRAND], [ROLE_TITLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Software AI Engineer Dual Mode Resume demo?
+### Which AI model built the Software AI Engineer Dual Mode Resume template demo?
 The Staff frontend & platform engineer case was built by MiniMax M4 in MiniMax Code; the Senior AI systems engineer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Software AI Engineer Dual Mode Resume template use?
-Software AI Engineer Dual Mode Resume is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Software AI Engineer Dual Mode Resume is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Software AI Engineer Dual Mode Resume template for a client or a business?
-The Software AI Engineer Dual Mode Resume prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Software AI Engineer Dual Mode Resume template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Software AI Engineer Dual Mode Resume template work on mobile?
 Yes. Every Software AI Engineer Dual Mode Resume build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

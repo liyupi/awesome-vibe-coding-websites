@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/principal-product-designer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/principal-product-designer-resume/d8466171-dd38-46ea-9604-744fd501dcb9/webp.2ae69bfa26.webp" width="100%" alt="Principal Product Designer Resume — Dual-Mode ATS Principal Designer Resume built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/principal-product-designer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/principal-product-designer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A refined dual-mode interactive portfolio resume and strict 1-page ATS-friendly print CV tailored for Principal and Staff Product Designers. Dressed in Warm Cream Paper, Editorial Charcoal, Terracotta Craft Accent, and Systems Cobalt, it lets hiring managers and founders toggle effortlessly between Visual Editorial Mode (clickable case-study impact metrics drawer with problem-to-outcome narratives, interactive Design-System Token Mini-Inspector showcasing typography scale & WCAG contrast ratios, and visual career timeline rail) and Clean ATS Print Mode (single-column monochrome parseable layout backed by a strict 1-page @media print stylesheet), plus one-click copy contact and instant Print / Save PDF.
 
@@ -13,7 +13,7 @@ A refined dual-mode interactive portfolio resume and strict 1-page ATS-friendly 
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md) |
-| Effects | Print Pdf, Drawer, Interactive Controls |
+| Effects | Print PDF, Drawer, Interactive Controls |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -51,17 +51,17 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a principal product designer resume with AI?
+### How do I build a principal product designer resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add principal-product-designer-resume, replace [FULL_NAME], [ROLE_TITLE], [LOCATION_TAG] and [EMAIL_HANDLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Principal Product Designer Resume demo?
+### Which AI model built the Principal Product Designer Resume template demo?
 The Hannah Lindholm — Principal Product Designer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Principal Product Designer Resume template use?
-Principal Product Designer Resume is a single-page site built with React, Tailwind CSS and Vite, with print pdf, drawer and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Principal Product Designer Resume is a single-page website template tailored for job search and design, built with Tailwind CSS, React and Vite and print pdf, drawer and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Principal Product Designer Resume template free to use?
-Principal Product Designer Resume is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Principal Product Designer Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Principal Product Designer Resume template work on mobile?
 Yes. Every Principal Product Designer Resume build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

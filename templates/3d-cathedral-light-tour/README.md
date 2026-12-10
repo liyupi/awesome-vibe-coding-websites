@@ -91,19 +91,19 @@ Yes. Five variables control the result: BRAND, BUILDING_NAME, ARCHITECTURE, AUDI
 ### What happens if a visitor's browser doesn't support WebGL?
 The 3D Cathedral Light Tour ships an inline SVG illustration of the nave as a fallback when WebGL is unavailable. The current stop stays highlighted, and the simplified floor projection still responds to the same time-of-day input. Captions, field notes, light presets and navigation all keep working without the canvas. Visitors never see a blank scene or a browser alert. Reduced-motion preferences and mobile controls are also handled.
 
-### How do I build a 3D cathedral light tour with AI?
+### How do I build a 3D cathedral light tour website template with AI?
 Copy the prompt from this page or run npx vibefather add 3d-cathedral-light-tour, replace [BRAND], [BUILDING_NAME], [ARCHITECTURE] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the 3D Cathedral Light Tour demo?
+### Which AI model built the 3D Cathedral Light Tour website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Gothic cathedral light case was built by Kimi K3.1 Pro in Kimi Code; the Modernist cathedral light case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the 3D Cathedral Light Tour template use?
-3D Cathedral Light Tour is a single-page site built with Three.js, with scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Cathedral Light Tour website template use?
+3D Cathedral Light Tour is a single-page website template tailored for teaching & explaining and fun & play, built with Three.js and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the 3D Cathedral Light Tour template for a client or a business?
-The 3D Cathedral Light Tour prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the 3D Cathedral Light Tour website template for a client or a business?
+The 3D Cathedral Light Tour website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the 3D Cathedral Light Tour template work on mobile?
+### Does the 3D Cathedral Light Tour website template work on mobile?
 Yes. Every 3D Cathedral Light Tour build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

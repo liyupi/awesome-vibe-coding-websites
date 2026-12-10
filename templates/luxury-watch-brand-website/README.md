@@ -12,8 +12,8 @@ A two-page site for an independent luxury watch brand, in black, steel and one c
 |---|---|
 | Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
-| Effects | Parallax, Scroll Animation, Micro-interactions |
+| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 2 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -108,17 +108,17 @@ No. The boutique appointment form, with its select of invented cities, saves to 
 ### What is the scroll story in the Luxury Watch Brand Website template?
 The craft section steps through the movement part by part as you scroll: mainspring, gear train, escapement and balance wheel. Each step pairs a diagram drawn in code with mono annotation labels on hairline leader lines that draw themselves in, and the balance wheel oscillates softly. Reveals run at 800ms with gentle hero parallax, and visitors who prefer reduced motion get calm static fades instead.
 
-### How do I build a luxury watch brand website with AI?
+### How do I build a luxury watch brand website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add luxury-watch-brand-website, replace [BRAND], [ORIGIN], [PRICE_FROM] and [WARRANTY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Luxury Watch Brand Website demo?
+### Which AI model built the Luxury Watch Brand Website template demo?
 The Diver watch microbrand case was built by MiniMax M4 in MiniMax Code; the Luxury watch brand case was built by GLM-5.4 in ZCode; the Luxury watch brand case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Diver watch microbrand case was built by Kimi K3.1 Pro in Kimi Code; the Diver watch microbrand case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Luxury watch brand case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Luxury Watch Brand Website template use?
-Luxury Watch Brand Website is a 2-page site built with React, Tailwind CSS and Motion, with parallax, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Luxury Watch Brand Website is a 2-page website template tailored for lead generation and product launches, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Luxury Watch Brand Website template free to use?
-Luxury Watch Brand Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Luxury Watch Brand Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Luxury Watch Brand Website template work on mobile?
 Yes. Every Luxury Watch Brand Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

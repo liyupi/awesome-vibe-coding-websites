@@ -11,8 +11,8 @@ A serene Architectural Digest flagship for a fictional Nordic architectural stud
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Landing Page](../../types/landing-page.md), [Portfolio](../../types/portfolio.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -90,19 +90,19 @@ Start with the five variables: BRAND, STUDIO_REGION, HERO_HEADLINE, BASE_TURNKEY
 ### How does the site turn visitors into site feasibility inquiries?
 The Nordic Architectural Timber Cabin Studio template is built for lead generation. A visitor configures a cabin typology, cladding and off-grid add-ons, and the choices are saved into a slide-over Site Dossier Drawer kept in localStorage. The page closes with a Site Feasibility Consultation Band that points to the studio inquiry email, so a landowner can send the dossier details straight to the studio. The crane-assembly timeline and built-works monograph support that conversion with proof of process.
 
-### How do I build a nordic architectural timber cabin studio with AI?
+### How do I build a nordic architectural timber cabin studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add nordic-architectural-timber-cabin-studio, replace [BRAND], [STUDIO_REGION], [HERO_HEADLINE] and [BASE_TURNKEY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Nordic Architectural Timber Cabin Studio demo?
+### Which AI model built the Nordic Architectural Timber Cabin Studio website template demo?
 The Furu & Fjord — Wilderness Shelters case was built by MiniMax M4 in MiniMax Code; the Skog & Spant — Nordic CLT Cabins case was built by GLM-5.4 in ZCode; the Skog & Spant — Nordic CLT Cabins case was built by GPT-6.2 Sol in Codex; the Furu & Fjord — Wilderness Shelters case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Nordic Architectural Timber Cabin Studio template use?
-Nordic Architectural Timber Cabin Studio is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Nordic Architectural Timber Cabin Studio website template use?
+Nordic Architectural Timber Cabin Studio is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Nordic Architectural Timber Cabin Studio template free to use?
-Nordic Architectural Timber Cabin Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Nordic Architectural Timber Cabin Studio website template free to use?
+Nordic Architectural Timber Cabin Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Nordic Architectural Timber Cabin Studio template work on mobile?
+### Does the Nordic Architectural Timber Cabin Studio website template work on mobile?
 Yes. Every Nordic Architectural Timber Cabin Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

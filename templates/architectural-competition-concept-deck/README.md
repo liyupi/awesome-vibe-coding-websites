@@ -78,17 +78,17 @@ The Architectural Competition Concept Deck is built for presenting live. Arrow, 
 ### Can I use this deck for client work or a real competition submission?
 The Architectural Competition Concept Deck is a Pro template. Its brief, stack and variables are public, but the full prompt and the demo source code come with Pro membership, and Pro covers commercial and client use. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I build an architectural competition concept deck with AI?
+### How do I build an architectural competition concept deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architectural-competition-concept-deck, replace [FIRM_NAME], [PROJECT_NAME], [SITE_CITY] and [GROSS_AREA] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Architectural Competition Concept Deck demo?
+### Which AI model built the Architectural Competition Concept Deck template demo?
 The Kastner & Sol — Museum Competition case was built by GPT-6.2 Sol in Codex; the Boreal Studio — Maritime Library Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Architectural Competition Concept Deck template use?
-Architectural Competition Concept Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Architectural Competition Concept Deck is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Architectural Competition Concept Deck template free to use?
-Architectural Competition Concept Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Architectural Competition Concept Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Architectural Competition Concept Deck template work on mobile?
 Yes. Every Architectural Competition Concept Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

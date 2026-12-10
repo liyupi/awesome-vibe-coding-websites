@@ -81,17 +81,17 @@ Changes in the Resume Builder Web App template save in the browser on the curren
 ### Is the Resume Builder Web App template free, and can a career coach use it with students?
 The Resume Builder Web App template is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. A career coach charging for resume help, or anyone using it for clients, needs Pro. The template suits job seekers, students and advisers: replace the sample with a recent graduate's coursework and campus responsibilities, then print or export the result.
 
-### How do I build a resume builder web app with AI?
+### How do I build a resume builder web app template with AI?
 Copy the prompt from this page or run npx vibefather add resume-builder-web-app, replace [BRAND], [CANDIDATE], [PROFESSION] and [CAREER_FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Resume Builder Web App demo?
+### Which AI model built the Resume Builder Web App template demo?
 The Food program coordinator case was built by Gemini 4 Neon in Antigravity; the Museum exhibit designer case was built by GPT-6 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Resume Builder Web App template use?
-Resume Builder Web App is a single-page site built with React, with drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Resume Builder Web App is a single-page website template tailored for personal branding and showcasing work, built with React and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Resume Builder Web App template for a client or a business?
-The Resume Builder Web App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Resume Builder Web App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Resume Builder Web App template work on mobile?
 Yes. Every Resume Builder Web App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

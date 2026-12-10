@@ -72,19 +72,19 @@ The Fluid Typography Scale & Grid Lab includes a WCAG 2.1 contrast ratio checker
 ### Can I change the fonts and headline in the specimen stage?
 The Fluid Typography Scale & Grid Lab ships with a self-hosted font pairing switcher covering Instrument Serif, Space Grotesk, Inter and JetBrains Mono, and you can swap pairings to preview the scale in each. The specimen headline is a variable, defaulting to Clarity Through Proportion & Rhythm, so you can replace it with your own editorial line and see how it sets across the fluid range.
 
-### How do I build a fluid typography scale & grid lab with AI?
+### How do I build a fluid typography scale & grid lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fluid-typography-scale-grid-lab, replace [BRAND], [SYSTEM_TAG], [DEFAULT_RATIO] and [SPECIMEN_TITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Fluid Typography Scale & Grid Lab demo?
+### Which AI model built the Fluid Typography Scale & Grid Lab website template demo?
 The GridType Lab — Fluid Scale & Clamp Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Fluid Typography Scale & Grid Lab template use?
-Fluid Typography Scale & Grid Lab is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, live preview and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Fluid Typography Scale & Grid Lab website template use?
+Fluid Typography Scale & Grid Lab is a single-page website template tailored for devtools and creative tool, built with Tailwind CSS, React and Vite and interactive diagram, live preview and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Fluid Typography Scale & Grid Lab template free to use?
-Fluid Typography Scale & Grid Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Fluid Typography Scale & Grid Lab website template free to use?
+Fluid Typography Scale & Grid Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Fluid Typography Scale & Grid Lab template work on mobile?
+### Does the Fluid Typography Scale & Grid Lab website template work on mobile?
 Yes. Every Fluid Typography Scale & Grid Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

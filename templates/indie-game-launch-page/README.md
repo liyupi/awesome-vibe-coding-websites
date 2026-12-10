@@ -12,8 +12,8 @@ A single-page launch site for one indie game, painted rather than built. The fir
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Landing Page](../../types/landing-page.md), [Browser Game](../../types/game.md) |
-| Style | [Dark](../../styles/dark.md), [Hand-drawn](../../styles/hand-drawn.md) |
-| Effects | Parallax, Scroll Animation, Micro-interactions |
+| Style | [Hand-drawn](../../styles/hand-drawn.md), [Dark](../../styles/dark.md) |
+| Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -108,19 +108,19 @@ Nowhere. The Indie Game Launch Page template saves the email capture locally in 
 ### How does the parallax and painted scene motion behave for visitors who prefer reduced motion?
 The Indie Game Launch Page template stops the parallax drift under prefers-reduced-motion, where each painting renders at a near-static scale, and the ember motes and map dot pulses are disabled too. Pointer parallax runs only on fine pointers, so touch screens keep the scroll drift alone. The four-second settle on the key art and the reveal animations fall back to plain short fades, so the page stays readable without motion.
 
-### How do I build an indie game launch page with AI?
+### How do I build an indie game launch page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add indie-game-launch-page, replace [GAME], [STUDIO], [WORLD] and [WINDOW] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Indie Game Launch Page demo?
+### Which AI model built the Indie Game Launch Page website template demo?
 The Cozy lantern-keeping game case was built by MiniMax M4 in MiniMax Code; the Indie game launch case was built by GLM-5.4 in ZCode; the Indie game launch case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Cozy lantern-keeping game case was built by Kimi K3.1 Pro in Kimi Code; the Cozy lantern-keeping game case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Indie game launch case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Indie Game Launch Page template use?
-Indie Game Launch Page is a single-page site built with React, Tailwind CSS and Motion, with parallax, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Indie Game Launch Page website template use?
+Indie Game Launch Page is a single-page website template tailored for waitlists & signups and product launches, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Indie Game Launch Page template free to use?
-Indie Game Launch Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Indie Game Launch Page website template free to use?
+Indie Game Launch Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Indie Game Launch Page template work on mobile?
+### Does the Indie Game Launch Page website template work on mobile?
 Yes. Every Indie Game Launch Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -11,8 +11,8 @@ A single-page site for one hackathon: a hero with the event name, a live countdo
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Event](../../types/event.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Event](../../types/event.md) |
+| Style | [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
 | Effects | Countdown, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
@@ -76,19 +76,19 @@ Yes for personal, non-commercial use: the prompt of the free Hackathon Event Pag
 ### How do I host the Hackathon Event Page once it is built?
 The Hackathon Event Page template builds to static files in a dist folder with no backend, server code or external APIs, so any static host works: upload the build output and the page runs. The countdown keeps ticking in the visitor's browser because it reads the DATE variable locally, and the registration form stays local to each browser unless you connect it to a form service.
 
-### How do I build a hackathon event page with AI?
+### How do I build a hackathon event page website template with AI?
 Copy the prompt from this page or run npx vibefather add hackathon-event-page, replace [EVENT], [DATE] and [SCENE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Hackathon Event Page demo?
+### Which AI model built the Hackathon Event Page website template demo?
 The Climate-tech hackathon case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Student hackathon case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Hackathon Event Page template use?
-Hackathon Event Page is a single-page site built with React, Tailwind CSS and Motion, with countdown and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Hackathon Event Page website template use?
+Hackathon Event Page is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS, React and Motion and countdown and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Hackathon Event Page template for a client or a business?
-The Hackathon Event Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Hackathon Event Page website template for a client or a business?
+The Hackathon Event Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Hackathon Event Page template work on mobile?
+### Does the Hackathon Event Page website template work on mobile?
 Yes. Every Hackathon Event Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

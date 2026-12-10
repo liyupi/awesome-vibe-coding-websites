@@ -12,8 +12,8 @@ A one-page launch site for a command-line developer tool, written here for a fas
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
-| Effects | Text Animation, Scroll Animation, Micro-interactions |
+| Style | [Minimal](../../styles/minimal.md), [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
+| Effects | Scroll Animation, Text Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -85,19 +85,19 @@ The Dark Developer Tool Launch Page is a single page with a split hero holding t
 ### What should I edit first after generating the Dark Developer Tool Launch Page?
 Start with the five variables in the content file: set BRAND and BRAND_SLUG to your tool and command, then PRODUCT, LANGUAGES and AUDIENCE. That rewrites the install commands, terminal sessions, diff sample and benchmark labels together. After that, replace the illustrative benchmark rows with your own measurements and adjust the changelog entries to match your project.
 
-### How do I build a dark developer tool launch page with AI?
+### How do I build a dark developer tool launch page website template with AI?
 Copy the prompt from this page or run npx vibefather add dark-developer-tool-launch-page, replace [BRAND], [BRAND_SLUG], [PRODUCT] and [LANGUAGES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Dark Developer Tool Launch Page demo?
+### Which AI model built the Dark Developer Tool Launch Page website template demo?
 The Code review CLI case was built by Claude Opus 5.5 in Claude Code; the Infrastructure config linter case was built by Claude Sonnet 5.5 in Claude Code; the Code review CLI case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Dark Developer Tool Launch Page template use?
-Dark Developer Tool Launch Page is a single-page site built with React, Tailwind CSS and Motion, with text animation, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Dark Developer Tool Launch Page website template use?
+Dark Developer Tool Launch Page is a single-page website template tailored for product launches and developer tools, built with Tailwind CSS, React and Motion and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Dark Developer Tool Launch Page template for a client or a business?
-The Dark Developer Tool Launch Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Dark Developer Tool Launch Page website template for a client or a business?
+The Dark Developer Tool Launch Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Dark Developer Tool Launch Page template work on mobile?
+### Does the Dark Developer Tool Launch Page website template work on mobile?
 Yes. Every Dark Developer Tool Launch Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

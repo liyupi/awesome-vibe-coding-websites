@@ -4,14 +4,14 @@
 
 <a href="https://vibefather.ai/templates/api-webhook-inspector-replay-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/api-webhook-inspector-replay-console/37b14ac6-6295-41f5-bcc3-12fc09305fc5/webp.ce48887107.webp" width="100%" alt="API Webhook Inspector Replay Console — Developer Webhook Inspector &amp; Replay Studio built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/api-webhook-inspector-replay-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/api-webhook-inspector-replay-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A precision dark-studio developer console for inspecting incoming webhooks, verifying cryptographic HMAC SHA-256 signatures live via the browser Web Crypto API, and simulating deterministic event replays. Pre-populated with realistic billing, subscription, and order webhook traffic, it lets engineers fire fresh synthetic test events, edit signing secrets or tamper with JSON bodies to observe instant signature validation flips, inspect headers and payload trees, replay failed deliveries with custom simulated HTTP status and latency, and persist history locally.
 
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Studio](../../styles/studio.md), [Dark Tech](../../styles/dark-tech.md) |
 | Effects | Live Preview, Web Crypto, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -56,19 +56,19 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build an API webhook inspector replay console with AI?
+### How do I build an API webhook inspector replay console website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add api-webhook-inspector-replay-console, replace [BRAND], [ENDPOINT_URL], [HEADER_SIG] and [SECRET_DEFAULT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the API Webhook Inspector Replay Console demo?
+### Which AI model built the API Webhook Inspector Replay Console website template demo?
 The RelayLens — Event Bus Delivery Debugger case was built by GPT-6.2 Sol in Codex; the HookTrace — Webhook Inspector & Replay case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the API Webhook Inspector Replay Console template use?
-API Webhook Inspector Replay Console is a single-page site built with React, Tailwind CSS and Vite, with live preview, web crypto and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the API Webhook Inspector Replay Console website template use?
+API Webhook Inspector Replay Console is a single-page website template tailored for api debugging and devtools, built with Tailwind CSS, React and Vite and live preview, web crypto and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the API Webhook Inspector Replay Console template free to use?
-API Webhook Inspector Replay Console is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the API Webhook Inspector Replay Console website template free to use?
+API Webhook Inspector Replay Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the API Webhook Inspector Replay Console template work on mobile?
+### Does the API Webhook Inspector Replay Console website template work on mobile?
 Yes. Every API Webhook Inspector Replay Console build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

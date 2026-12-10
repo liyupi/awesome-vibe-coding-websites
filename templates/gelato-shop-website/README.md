@@ -11,7 +11,7 @@ A single-page site for a small-batch gelato shop, built around color. The page o
 | | |
 |---|---|
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
-| Site type | [Restaurant](../../types/restaurant.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Restaurant](../../types/restaurant.md) |
 | Style | [Playful](../../styles/playful.md), [Hand-drawn](../../styles/hand-drawn.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -77,17 +77,17 @@ The flavor wall is a grid of pastel swatch cards, one per flavor, each tagged ve
 ### Can I turn the Gelato Shop Website into a smoothie bowl bar or another dessert shop?
 Yes. The second live demo of the Gelato Shop Website already turns the same layout into a smoothie bowl bar, built by DeepSeek V4.1 Flash in DeepSeek Harness. Swap the twelve flavors for your bowls and toppings, change the dietary tags, rename the sizes and edit the two shop panels and catering copy. The pastel palette, drippy SVG shapes and cup builder stay as they are.
 
-### How do I build a gelato shop website with AI?
+### How do I build a gelato shop website template with AI?
 Copy the prompt from this page or run npx vibefather add gelato-shop-website, replace [BRAND], [CITY], [SCOOPS] and [PRICE_CUP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Gelato Shop Website demo?
+### Which AI model built the Gelato Shop Website template demo?
 The Smoothie bowl bar case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Gelato shop case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Gelato Shop Website template use?
-Gelato Shop Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Gelato Shop Website is a single-page website template tailored for lead generation and selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Gelato Shop Website template for a client or a business?
-The Gelato Shop Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Gelato Shop Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Gelato Shop Website template work on mobile?
 Yes. Every Gelato Shop Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

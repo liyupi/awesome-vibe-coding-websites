@@ -89,19 +89,19 @@ The panels hold real content: a portrait with a short bio plus stack and now lis
 ### Is there a 3D website template for a portfolio that I can use for free?
 The Isometric 3D Room Portfolio is a free template on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the source code of the demos need Pro. You can add it to a project with the VibeFather command line and run it as a static site.
 
-### How do I build an isometric 3D room portfolio with AI?
+### How do I build an isometric 3D room portfolio website template with AI?
 Copy the prompt from this page or run npx vibefather add isometric-3d-room-portfolio, replace [BRAND], [ROLE], [LOCATION] and [FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Isometric 3D Room Portfolio demo?
+### Which AI model built the Isometric 3D Room Portfolio website template demo?
 The Creative front-end developer case was built by Claude Opus 5.5 in Claude Code; the Indie game developer case was built by Claude Sonnet 5.5 in Cursor; the Creative front-end developer case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Isometric 3D Room Portfolio template use?
-Isometric 3D Room Portfolio is a single-page site built with React, Three.js and Tailwind CSS, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Isometric 3D Room Portfolio website template use?
+Isometric 3D Room Portfolio is a single-page website template tailored for personal branding and showcasing work, built with Three.js, Tailwind CSS and React and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Isometric 3D Room Portfolio template for a client or a business?
-The Isometric 3D Room Portfolio prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Isometric 3D Room Portfolio website template for a client or a business?
+The Isometric 3D Room Portfolio website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Isometric 3D Room Portfolio template work on mobile?
+### Does the Isometric 3D Room Portfolio website template work on mobile?
 Yes. Every Isometric 3D Room Portfolio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

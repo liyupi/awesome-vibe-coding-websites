@@ -75,19 +75,19 @@ No. The subscribe panel in the Product Changelog Page template is client-side on
 ### How do the copyable version anchors work on the changelog timeline?
 Each release in the Product Changelog Page template carries an anchor built from its version, so 2.4.1 becomes #v2-4-1. A link icon appears on hover or focus, and clicking copies the full URL to the clipboard with a short check confirmation. The entry also has scroll margin so the sticky header does not cover it when someone opens a shared link.
 
-### How do I build a product changelog page with AI?
+### How do I build a product changelog page website template with AI?
 Copy the prompt from this page or run npx vibefather add product-changelog-page, replace [PRODUCT] and [SUMMARY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Product Changelog Page demo?
+### Which AI model built the Product Changelog Page website template demo?
 The Developer library changelog case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Productivity app changelog case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Product Changelog Page template use?
-Product Changelog Page is a single-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Product Changelog Page website template use?
+Product Changelog Page is a single-page website template tailored for product launches and publish content, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Product Changelog Page template for a client or a business?
-The Product Changelog Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Product Changelog Page website template for a client or a business?
+The Product Changelog Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Product Changelog Page template work on mobile?
+### Does the Product Changelog Page website template work on mobile?
 Yes. Every Product Changelog Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

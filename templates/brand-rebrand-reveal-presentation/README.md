@@ -78,19 +78,19 @@ Set BRAND to the company unveiling its identity, TAGLINE to the new positioning 
 ### What does the live brand token and surface sandbox on slide 8 do?
 Slide 8 of the Brand Rebrand Reveal Presentation toggles the surface mode between gallery white, studio obsidian and electric ultramarine and switches the accent mode, restyling three code-drawn brand touchpoints side by side: a metal corporate card, a mobile treasury header and a transit out-of-home poster. It shows executives how one token set holds up across physical, product and campaign surfaces in real time.
 
-### How do I build a brand rebrand reveal presentation with AI?
+### How do I build a brand rebrand reveal presentation website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add brand-rebrand-reveal-presentation, replace [BRAND], [STUDIO_NAME], [TAGLINE] and [PRIMARY_COLOR_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Brand Rebrand Reveal Presentation demo?
+### Which AI model built the Brand Rebrand Reveal Presentation website template demo?
 The Kinetix Bio — Identity Refresh case was built by Gemini 4 Neon in Antigravity; the Verve Treasury — Rebrand Reveal case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Brand Rebrand Reveal Presentation template use?
-Brand Rebrand Reveal Presentation is a single-page site built with React and Tailwind CSS, with drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Brand Rebrand Reveal Presentation website template use?
+Brand Rebrand Reveal Presentation is a single-page website template tailored for showcasing work and product launches, built with Tailwind CSS and React and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Brand Rebrand Reveal Presentation template free to use?
-Brand Rebrand Reveal Presentation is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Brand Rebrand Reveal Presentation website template free to use?
+Brand Rebrand Reveal Presentation is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Brand Rebrand Reveal Presentation template work on mobile?
+### Does the Brand Rebrand Reveal Presentation website template work on mobile?
 Yes. Every Brand Rebrand Reveal Presentation build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

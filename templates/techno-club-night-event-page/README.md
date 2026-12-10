@@ -17,8 +17,8 @@ A strict door-policy card puts age requirements, identification, respectful cond
 | | |
 |---|---|
 | Category | [Events & Communities](../../README.md#events--communities) |
-| Site type | [Event](../../types/event.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Brutalist](../../styles/brutalist.md), [Dark](../../styles/dark.md), [Retro](../../styles/retro.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Event](../../types/event.md) |
+| Style | [Retro](../../styles/retro.md), [Brutalist](../../styles/brutalist.md), [Dark](../../styles/dark.md) |
 | Effects | Generative / Canvas, Text Animation, Micro-interactions |
 | Stack | Vite + React + TypeScript + Vanilla CSS |
 | Pages | 1 |
@@ -83,19 +83,19 @@ The venue diagram on the Techno Club Night Event Page is an original drawn schem
 ### What should I change first if I use the Techno Club Night Event Page for a real event concept?
 Start with the four variables on the Techno Club Night Event Page: set BRAND, VENUE, ADDRESS and CITY, then rewrite the hero headline, lineup rows and door policy card so the demo-only wording matches how your event actually operates. Replace the fictional artist names and notes, adjust the set times, and confirm the venue diagram and access notes describe your real room before publishing.
 
-### How do I build a techno club night event page with AI?
+### How do I build a techno club night event page website template with AI?
 Copy the prompt from this page or run npx vibefather add techno-club-night-event-page, replace [BRAND], [VENUE], [CITY] and [ADDRESS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Techno Club Night Event Page demo?
+### Which AI model built the Techno Club Night Event Page website template demo?
 The Underground techno night case was built by GPT-6.1 Sol in Codex; the Warehouse electronic assembly case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Techno Club Night Event Page template use?
-Techno Club Night Event Page is a single-page site built with React, with generative / canvas, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Techno Club Night Event Page website template use?
+Techno Club Night Event Page is a single-page website template tailored for bookings & reservations and showcasing work, built with React and generative / canvas, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Techno Club Night Event Page template for a client or a business?
-The Techno Club Night Event Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Techno Club Night Event Page website template for a client or a business?
+The Techno Club Night Event Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Techno Club Night Event Page template work on mobile?
+### Does the Techno Club Night Event Page website template work on mobile?
 Yes. Every Techno Club Night Event Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

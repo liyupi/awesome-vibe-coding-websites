@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/family-office-private-wealth-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/family-office-private-wealth-deck/95705023-fcea-4523-bac9-ee99992733f8/webp.a01bcbb2a9.webp" width="100%" alt="Family Office Private Wealth Deck — 16:9 Family Office Endowment Investment Deck built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/family-office-private-wealth-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/family-office-private-wealth-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A 10-slide 16:9 institutional private wealth and multi-family office investment mandate deck dressed in Deep Forest Emerald, Warm Champagne Parchment, Obsidian Slate, and Burnished Brass. Built for private banking principals, endowment CIOs, and wealth advisors, it features an interactive 20-Year Endowment Allocation & Compounding Simulator (toggle Conservative Preservation, Balanced Endowment, and Growth-Illiquid mandates with custom annual distribution rate), an interactive Multi-Asset Correlation Heatmap Matrix across Public Equities, Private Credit, Infrastructure, Venture, and Treasury TIPS, a Tax-Alpha Direct-Indexing Waterfall SVG, Multi-Generational Estate Governance Charter, full keyboard navigation, speaker notes with timer, overview grid, fullscreen mode, and single-slide-per-page print PDF export.
 
@@ -12,7 +12,7 @@ A 10-slide 16:9 institutional private wealth and multi-family office investment 
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Interactive Diagram, Data Viz, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,17 +51,17 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a family office private wealth deck with AI?
+### How do I build a family office private wealth deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add family-office-private-wealth-deck, replace [BRAND], [BRAND_SLUG], [MANDATE_TAG] and [AUM_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Family Office Private Wealth Deck demo?
+### Which AI model built the Family Office Private Wealth Deck template demo?
 The Alder & Crest — Multi-Family Endowment Mandate case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Family Office Private Wealth Deck template use?
-Family Office Private Wealth Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Family Office Private Wealth Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Family Office Private Wealth Deck template free to use?
-Family Office Private Wealth Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Family Office Private Wealth Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Family Office Private Wealth Deck template work on mobile?
 Yes. Every Family Office Private Wealth Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -75,17 +75,17 @@ The Daily Word Puzzle Game template takes a GAME variable for the invented game'
 ### How do I make the Daily Word Puzzle Game accessible to keyboard and touch players?
 The Daily Word Puzzle Game template listens for physical keyboard input on the page, so letters, Enter and Backspace work without focusing the on-screen keyboard, and every on-screen key is a real button for touch. It also respects reduced motion: tile states swap instantly and the invalid-guess shake is replaced by a toast explaining the problem. Focus outlines are defined on every interactive element.
 
-### How do I build a daily word puzzle game with AI?
+### How do I build a daily word puzzle game template with AI?
 Copy the prompt from this page or run npx vibefather add daily-word-puzzle-game, replace [GAME] and [FLAVOR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Daily Word Puzzle Game demo?
+### Which AI model built the Daily Word Puzzle Game template demo?
 The Five-letter food words game case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Five-letter word game case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Daily Word Puzzle Game template use?
-Daily Word Puzzle Game is a single-page site built with React, Tailwind CSS and Motion, with keyboard and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Daily Word Puzzle Game is a single-page website template tailored for showcasing work and play, built with Tailwind CSS, React and Motion and keyboard and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Daily Word Puzzle Game template for a client or a business?
-The Daily Word Puzzle Game prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Daily Word Puzzle Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Daily Word Puzzle Game template work on mobile?
 Yes. Every Daily Word Puzzle Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

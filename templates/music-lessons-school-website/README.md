@@ -78,17 +78,17 @@ Keep the layout and swap the subject matter. In the Music Lessons School Website
 ### What pricing and booking details come with the Music Lessons School Website template?
 The pricing section lists 30 minutes at $38, 45 minutes at $52 and 60 minutes at $64, with notes for online lessons at $6 less per lesson and 10% off a second student in a family, billed monthly with no registration fee. The template labels these as sample prices, so set your own before launch. Booking a teacher opening prefills the trial lesson form with that teacher and time.
 
-### How do I build a music lessons school website with AI?
+### How do I build a music lessons school website template with AI?
 Copy the prompt from this page or run npx vibefather add music-lessons-school-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Music Lessons School Website demo?
+### Which AI model built the Music Lessons School Website template demo?
 The Music academy, Foxhollow case was built by Kimi K3.1 Pro in Kimi Code; the Music school, Birchwood case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Music Lessons School Website template use?
-Music Lessons School Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Music Lessons School Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Music Lessons School Website template for a client or a business?
-The Music Lessons School Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Music Lessons School Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Music Lessons School Website template work on mobile?
 Yes. Every Music Lessons School Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

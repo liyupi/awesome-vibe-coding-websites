@@ -77,17 +77,17 @@ The three therapist profiles in the Physical Therapy Clinic Website template use
 ### How does the insurance block answer network and self-pay questions?
 The insurance section of the Physical Therapy Clinic Website template lists accepted networks with ticks and states the self-pay rate from the SELF_PAY variable, so visitors see the honest math before they call. Edit the network rows and the self-pay sentence to match your contracts and pricing. The template avoids promising coverage, so keep the wording factual when you adapt it to your clinic.
 
-### How do I build a physical therapy clinic website with AI?
+### How do I build a physical therapy clinic website template with AI?
 Copy the prompt from this page or run npx vibefather add physical-therapy-clinic-website, replace [CLINIC], [CITY], [FOCUS] and [SELF_PAY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Physical Therapy Clinic Website demo?
+### Which AI model built the Physical Therapy Clinic Website template demo?
 The Sports rehab clinic case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Outpatient PT clinic case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Physical Therapy Clinic Website template use?
-Physical Therapy Clinic Website is a 2-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Physical Therapy Clinic Website is a 2-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Physical Therapy Clinic Website template for a client or a business?
-The Physical Therapy Clinic Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Physical Therapy Clinic Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Physical Therapy Clinic Website template work on mobile?
 Yes. Every Physical Therapy Clinic Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

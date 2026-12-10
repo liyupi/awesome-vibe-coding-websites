@@ -11,7 +11,7 @@ A museum-grade creative direction and industrial design studio portfolio anchore
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Tactile Sound, Micro-interactions, Hover Effects |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -85,19 +85,19 @@ The Magnetic Design Studio Case Index template is a Pro template, so commercial 
 ### What should I change first after adding the template to my project?
 Replace the five variables first: BRAND, CITY, TAGLINE, AVAILABILITY and CONTACT_EMAIL. Then swap the six case studies and their photography for your own projects, and rewrite the manifesto pillars and estimator tiers to match how you scope work. The sound toggle is muted by default, so leave it off unless tactile clicks suit your studio's tone.
 
-### How do I build a magnetic design studio case index with AI?
+### How do I build a magnetic design studio case index website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add magnetic-design-studio-case-index, replace [BRAND], [CITY], [TAGLINE] and [AVAILABILITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Magnetic Design Studio Case Index demo?
+### Which AI model built the Magnetic Design Studio Case Index website template demo?
 The Copenhagen architectural monograph studio case was built by GLM-5.4 in ZCode; the Zurich & Kyoto creative studio case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Magnetic Design Studio Case Index template use?
-Magnetic Design Studio Case Index is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, micro-interactions and hover effects. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Magnetic Design Studio Case Index website template use?
+Magnetic Design Studio Case Index is a single-page website template tailored for showcasing work and freelance, built with Tailwind CSS, React and Vite and tactile sound, micro-interactions and hover effects. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Magnetic Design Studio Case Index template free to use?
-Magnetic Design Studio Case Index is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Magnetic Design Studio Case Index website template free to use?
+Magnetic Design Studio Case Index is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Magnetic Design Studio Case Index template work on mobile?
+### Does the Magnetic Design Studio Case Index website template work on mobile?
 Yes. Every Magnetic Design Studio Case Index build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

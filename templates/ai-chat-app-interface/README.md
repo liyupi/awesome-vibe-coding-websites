@@ -104,19 +104,19 @@ The AI Chat App Interface template includes searchable, pinnable, renameable and
 ### Can I use the AI Chat App Interface template for a client project?
 The AI Chat App Interface template is a Pro template, so commercial and client work is covered by Pro membership. Pro also gives you the full prompt, the source code of the demos and the publicly listed brief, stack and variables. Free prompts and every DESIGN.md remain available for personal, non-commercial use under CC BY-NC 4.0, which is not enough for client delivery.
 
-### How do I build an AI chat app interface with AI?
+### How do I build an AI chat app interface website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-chat-app-interface, replace [BRAND], [WORKSPACE], [USER_NAME] and [ASSISTANT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the AI Chat App Interface demo?
+### Which AI model built the AI Chat App Interface website template demo?
 The Product studio assistant case was built by MiniMax M4 in MiniMax Code; the Product studio assistant case was built by GLM-5.4 in ZCode; the Community learning assistant case was built by Gemini 4 Neon in Antigravity; the Product studio assistant case was built by Kimi K3.1 Pro in Kimi Code; the Product studio assistant case was built by GPT-6 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the AI Chat App Interface template use?
-AI Chat App Interface is a single-page site built with React and Tailwind CSS, with text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the AI Chat App Interface website template use?
+AI Chat App Interface is a single-page website template tailored for internal tools and productivity, built with Tailwind CSS and React and text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the AI Chat App Interface template free to use?
-AI Chat App Interface is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the AI Chat App Interface website template free to use?
+AI Chat App Interface is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the AI Chat App Interface template work on mobile?
+### Does the AI Chat App Interface website template work on mobile?
 Yes. Every AI Chat App Interface build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

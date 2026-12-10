@@ -11,7 +11,7 @@ A commanding foundry-monograph 16:9 interactive web presentation deck crafted fo
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,17 +73,17 @@ The Green Hydrogen Steel Pitch Deck runs in the browser with Left, Right, Space,
 ### What do I need to use the Green Hydrogen Steel Pitch Deck for a client project?
 The Green Hydrogen Steel Pitch Deck is a Pro template. Its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Commercial and client use, including pitching a real steel or hydrogen project to investors, requires Pro; the free prompts and all DESIGN.md files are licensed for personal, non-commercial use only.
 
-### How do I build a green hydrogen steel pitch deck with AI?
+### How do I build a green hydrogen steel pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add green-hydrogen-steel-pitch-deck, replace [BRAND], [BRAND_SLUG], [MILL_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Green Hydrogen Steel Pitch Deck demo?
+### Which AI model built the Green Hydrogen Steel Pitch Deck template demo?
 The NordFerrum — Green Hydrogen DRI Steelworks case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Green Hydrogen Steel Pitch Deck template use?
-Green Hydrogen Steel Pitch Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Green Hydrogen Steel Pitch Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Green Hydrogen Steel Pitch Deck template free to use?
-Green Hydrogen Steel Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Green Hydrogen Steel Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Green Hydrogen Steel Pitch Deck template work on mobile?
 Yes. Every Green Hydrogen Steel Pitch Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

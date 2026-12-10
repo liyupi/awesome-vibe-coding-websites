@@ -77,17 +77,17 @@ Start with the four variables: set HOSPITAL_NAME to your system, REGION_NAME to 
 ### Does the Hospital Website template include a patient portal and appointment booking flow?
 The Hospital Website template includes a guided Appointment Request flow that ends in an instant sample confirmation ticket, plus an interactive mock Patient Portal preview with tabbed Lab Results, Care Team Messages and a reply composer, and Billing Statements. Both are front-end previews with sample records and no backend, so connect them to your own scheduling or portal system before going live.
 
-### How do I build a hospital website with AI?
+### How do I build a hospital website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hospital-website, replace [HOSPITAL_NAME], [REGION_NAME], [PHONE_MAIN] and [EMERGENCY_LINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Hospital Website demo?
+### Which AI model built the Hospital Website template demo?
 The Harborview Regional Medical case was built by GPT-6.2 Sol in Codex; the Meridian Valley Health case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hospital Website template use?
-Hospital Website is a 7-page site built with React, Tailwind CSS and Typescript, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hospital Website is a 7-page website template tailored for inform and book appointments, built with Tailwind CSS, React and Typescript and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Hospital Website template free to use?
-Hospital Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Hospital Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Hospital Website template work on mobile?
 Yes. Every Hospital Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

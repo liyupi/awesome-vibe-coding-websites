@@ -11,9 +11,9 @@ A daylight mineral-science 16:9 interactive investor pitch deck for a closed-loo
 | | |
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
-| Effects | Svg Data Viz, Interactive Slides |
+| Effects | SVG Data Viz, Interactive Slides |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -78,17 +78,17 @@ The Geothermal Lithium Brine Deck template runs a viewport-locked 16:9 stage wit
 ### Which variables do I change first to make the deck my own lithium project?
 Start with the five variables in the Geothermal Lithium Brine Deck template: BRAND for your company name, RECOVERY_RATE for your direct lithium recovery figure, CYCLE_TIME for your extraction speed against evaporation ponds, PURITY_GRADE for your battery-grade assay, and ROUND_TARGET for the round on the closing slide. Each appears on the cover, the brine schematic telemetry and the closing syndicate slide. After that, rewrite the headline and paragraph copy for every slide in the content file so the numbers and the story agree.
 
-### How do I build a geothermal lithium brine deck with AI?
+### How do I build a geothermal lithium brine deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add geothermal-lithium-brine-deck, replace [BRAND], [RECOVERY_RATE], [CYCLE_TIME] and [PURITY_GRADE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Geothermal Lithium Brine Deck demo?
+### Which AI model built the Geothermal Lithium Brine Deck template demo?
 The CalderaIon — Closed-Loop Brine Carbonate Pitch Deck case was built by GPT-6.2 Sol in Codex; the SalaraLith — Geothermal Direct Lithium Extraction Deck case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Geothermal Lithium Brine Deck template use?
-Geothermal Lithium Brine Deck is a single-page site built with React, Tailwind CSS and Vite, with svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Geothermal Lithium Brine Deck is a single-page website template tailored for pitch deck and climate tech, built with Tailwind CSS, React and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Geothermal Lithium Brine Deck template free to use?
-Geothermal Lithium Brine Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Geothermal Lithium Brine Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Geothermal Lithium Brine Deck template work on mobile?
 Yes. Every Geothermal Lithium Brine Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

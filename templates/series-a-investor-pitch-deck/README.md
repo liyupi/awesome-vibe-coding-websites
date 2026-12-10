@@ -85,17 +85,17 @@ The Series A Investor Pitch Deck template includes a dedicated landscape print s
 ### What do I need to change first to make the pitch deck about my startup?
 Start with the five variables in the content module: BRAND, CATEGORY, HQ_CITY, CURRENT_ARR and RAISE_AMOUNT. Then rewrite the slide copy, cohort tables, financial driver defaults, team bios and speaker notes for your own numbers and story. The Series A Investor Pitch Deck template is built so layout, colors and motion stay as designed while every headline and figure is replaced.
 
-### How do I build a series a investor pitch deck with AI?
+### How do I build a series a investor pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add series-a-investor-pitch-deck, replace [BRAND], [CATEGORY], [RAISE_AMOUNT] and [CURRENT_ARR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Series A Investor Pitch Deck demo?
+### Which AI model built the Series A Investor Pitch Deck template demo?
 The Autonomous robotics fleet platform case was built by MiniMax M4 in MiniMax Code; the Developer infrastructure startup case was built by Gemini 4 Neon in Antigravity; the Developer infrastructure startup case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Series A Investor Pitch Deck template use?
-Series A Investor Pitch Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Series A Investor Pitch Deck is a single-page website template tailored for data & metrics and fundraising & pitches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Series A Investor Pitch Deck template free to use?
-Series A Investor Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Series A Investor Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Series A Investor Pitch Deck template work on mobile?
 Yes. Every Series A Investor Pitch Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

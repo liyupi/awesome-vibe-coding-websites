@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/spatial-computing-os-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/spatial-computing-os-keynote-deck/a1a283e8-62c2-440f-90c2-29817ebacff1/webp.b2df3c7997.webp" width="100%" alt="Spatial Computing OS Keynote Deck — 16:9 Interactive Spatial OS Product Keynote built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/spatial-computing-os-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/spatial-computing-os-keynote-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A 10-slide 16:9 spatial computing hardware and operating system product keynote deck crafted in Deep Optical Obsidian, Arctic Titanium Glass, Spectral Cyan, and Warm Amber Laser. Designed for hardware founders, AR/MR teams, and product designers, it features an interactive 3-Layer Spatial Window Depth Explorer with live tilt & focal-plane focus toggle, a live PPD/FOV Visual Acuity & Gesture-Latency Telemetry Explorer, an interactive multi-layer Optical Pancake Stack & Acoustic Raytracing SVG schematic, SDK roadmap, pricing tier matrix, keyboard navigation, speaker notes with live timer, overview grid, fullscreen mode, and single-slide-per-page print PDF export.
 
@@ -56,17 +56,17 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a spatial computing OS keynote deck with AI?
+### How do I build a spatial computing OS keynote deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add spatial-computing-os-keynote-deck, replace [BRAND], [BRAND_SLUG], [OS_NAME] and [HEADLINE_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Spatial Computing OS Keynote Deck demo?
+### Which AI model built the Spatial Computing OS Keynote Deck template demo?
 The Prism V2 — Ultralight Mixed-Reality OS case was built by GPT-6.2 Sol in Codex; the Lumina Arc OS — Spatial Hardware Keynote case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Spatial Computing OS Keynote Deck template use?
-Spatial Computing OS Keynote Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Spatial Computing OS Keynote Deck is a single-page website template tailored for product launches and pitch deck, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Spatial Computing OS Keynote Deck template free to use?
-Spatial Computing OS Keynote Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Spatial Computing OS Keynote Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Spatial Computing OS Keynote Deck template work on mobile?
 Yes. Every Spatial Computing OS Keynote Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

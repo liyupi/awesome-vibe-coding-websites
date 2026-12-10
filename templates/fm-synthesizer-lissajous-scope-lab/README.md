@@ -11,7 +11,7 @@ A deeply tactile Japanese laboratory-instrument 2-Operator FM Synthesizer powere
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
 | Effects | Tactile Sound, Micro-interactions, Canvas Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ Custom patches in the FM Synthesizer Lissajous Scope Lab are saved in the browse
 ### What should I change first to make the FM Synthesizer Lissajous Scope Lab my own instrument?
 Start with the content variables: set BRAND to your synth name, BRAND_SLUG to your lowercase handle, DEFAULT_PATCH to the patch you want loaded on arrival, SCOPE_BADGE to your spec line and PLAY_HINT to your keyboard instruction. Then rewrite the headlines and labels in the content file to match. The FM engine, Lissajous plotting and keyboard mapping stay as built.
 
-### How do I build a FM synthesizer lissajous scope lab with AI?
+### How do I build a FM synthesizer lissajous scope lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fm-synthesizer-lissajous-scope-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_PATCH] and [SCOPE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the FM Synthesizer Lissajous Scope Lab demo?
+### Which AI model built the FM Synthesizer Lissajous Scope Lab website template demo?
 The LissaFM — 2-Op FM Synth & Oscilloscope Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the FM Synthesizer Lissajous Scope Lab template use?
-FM Synthesizer Lissajous Scope Lab is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the FM Synthesizer Lissajous Scope Lab website template use?
+FM Synthesizer Lissajous Scope Lab is a single-page website template tailored for music tool and interactive demo, built with Tailwind CSS, React and Vite and tactile sound, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the FM Synthesizer Lissajous Scope Lab template free to use?
-FM Synthesizer Lissajous Scope Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the FM Synthesizer Lissajous Scope Lab website template free to use?
+FM Synthesizer Lissajous Scope Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the FM Synthesizer Lissajous Scope Lab template work on mobile?
+### Does the FM Synthesizer Lissajous Scope Lab website template work on mobile?
 Yes. Every FM Synthesizer Lissajous Scope Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

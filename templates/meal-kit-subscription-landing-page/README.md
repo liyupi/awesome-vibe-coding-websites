@@ -72,19 +72,19 @@ The Meal Kit Subscription Landing Page template is free. Its prompt and every DE
 ### What should I change first when adapting the meal kit template for my own brand?
 Start with the variables in the prompt: [BRAND], [CITY], [MENU_FOCUS] and [PER_SERVING]. The brand name also drives the wordmark, page title, footer, the hello@ email address and the localStorage keys, so setting it first keeps everything consistent. Then replace the six dish cards and the trust strip, and check that the plan selector math matches your real pricing before publishing.
 
-### How do I build a meal kit subscription landing page with AI?
+### How do I build a meal kit subscription landing page website template with AI?
 Copy the prompt from this page or run npx vibefather add meal-kit-subscription-landing-page, replace [BRAND], [CITY], [MENU_FOCUS] and [PER_SERVING] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Meal Kit Subscription Landing Page demo?
+### Which AI model built the Meal Kit Subscription Landing Page website template demo?
 The Farm-to-table meal kit case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Meal Kit Subscription Landing Page template use?
-Meal Kit Subscription Landing Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Meal Kit Subscription Landing Page website template use?
+Meal Kit Subscription Landing Page is a single-page website template tailored for waitlists & signups and selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Meal Kit Subscription Landing Page template for a client or a business?
-The Meal Kit Subscription Landing Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Meal Kit Subscription Landing Page website template for a client or a business?
+The Meal Kit Subscription Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Meal Kit Subscription Landing Page template work on mobile?
+### Does the Meal Kit Subscription Landing Page website template work on mobile?
 Yes. Every Meal Kit Subscription Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

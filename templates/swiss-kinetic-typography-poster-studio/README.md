@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/swiss-kinetic-typography-poster-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/swiss-kinetic-typography-poster-studio/793f1f67-1837-4075-bb37-d88adfe3ffef/webp.f86a18881d.webp" width="100%" alt="Swiss Kinetic Typography Poster Studio — Swiss Kinetic Typography &amp; Poster SVG Studio built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/swiss-kinetic-typography-poster-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/swiss-kinetic-typography-poster-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A vivid International Typographic Style kinetic poster and exhibition graphic studio dressed in Raw Newsprint, Vermilion Red, Klein Blue, Signal Yellow, and Carbon Black. Crafted for graphic designers, exhibition curators, record labels, and creative technologists, it offers 6 iconic Swiss modernist poster archetypes (Diagonal Constructivist, Asymmetric 12-Col Monograph, Concentric Acoustic Circles, Stacked Kinetic Stripes, Brutalist Split Columns, Optical Dot Matrix), live headline/subtitle/venue/metadata copy editors, 6 curated Swiss Risograph colorways, a live 60fps toggleable Kinetic Motion Engine (Wave, Stagger, Orbit, Breath) with an interactive Phase Scrubber to freeze any exact kinetic frame, aspect-ratio switching (A3 Portrait 2:3, Record Sleeve 1:1, Exhibition Banner 16:9), subtle Risograph paper grain & registration crop-mark toggles, and authentic offline 2x HTML5 Canvas PNG + standalone clean vector SVG file export.
 
@@ -13,7 +13,7 @@ A vivid International Typographic Style kinetic poster and exhibition graphic st
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Visual Generator](../../types/visual-asset.md), [Tool](../../types/tool.md) |
 | Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Bold](../../styles/bold.md) |
-| Effects | Export Png, Kinetic Type |
+| Effects | Export PNG, Kinetic Type |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -51,19 +51,19 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a swiss kinetic typography poster studio with AI?
+### How do I build a swiss kinetic typography poster studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add swiss-kinetic-typography-poster-studio, replace [BRAND], [BRAND_SLUG], [DEFAULT_HEADLINE] and [DEFAULT_VENUE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Swiss Kinetic Typography Poster Studio demo?
+### Which AI model built the Swiss Kinetic Typography Poster Studio website template demo?
 The RasterGrid 64 — Swiss Kinetic Poster Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Swiss Kinetic Typography Poster Studio template use?
-Swiss Kinetic Typography Poster Studio is a single-page site built with React, Tailwind CSS, Vite and Canvas, with export png and kinetic type. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Swiss Kinetic Typography Poster Studio website template use?
+Swiss Kinetic Typography Poster Studio is a single-page website template tailored for poster maker and graphic design, built with Tailwind CSS, React, Vite and Canvas and export png and kinetic type. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Swiss Kinetic Typography Poster Studio template free to use?
-Swiss Kinetic Typography Poster Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Swiss Kinetic Typography Poster Studio website template free to use?
+Swiss Kinetic Typography Poster Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Swiss Kinetic Typography Poster Studio template work on mobile?
+### Does the Swiss Kinetic Typography Poster Studio website template work on mobile?
 Yes. Every Swiss Kinetic Typography Poster Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

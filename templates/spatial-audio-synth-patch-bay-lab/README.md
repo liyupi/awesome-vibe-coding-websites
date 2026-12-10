@@ -4,14 +4,14 @@
 
 <a href="https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/spatial-audio-synth-patch-bay-lab/60c104d9-8549-4cc9-b734-b6862206e7c6/webp.8d14cdc2e7.webp" width="100%" alt="Spatial Audio Synth Patch Bay Lab — Web Audio Modular Eurorack Synth &amp; XY Lab built by GLM-5.4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A tactile, playable modular Eurorack hardware synthesizer and 3D stereo-panning sound-design studio running 100% client-side on the browser Web Audio API. Engineered in dark brushed anodized aluminum, phosphor-amber oscilloscope glow, and brass-capped rotary knobs, it packs dual oscillators, a resonant low-pass filter, an LFO modulator, an interactive SVG Catenary Patch Bay where routing color-coded cables genuinely rewires modulation, a draggable 2D XY Stereo Spatial Panner radar, a live 60fps HTML Canvas oscilloscope, 6 playable factory presets, a 13-key synth strip, and an instant Mute/Power switch with zero external audio files.
 
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Industrial](../../styles/industrial.md), [Tactile](../../styles/tactile.md), [Dark Tech](../../styles/dark-tech.md) |
 | Effects | Tactile Sound, Interactive Diagram, Audio, Canvas Viz |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -56,19 +56,19 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a spatial audio synth patch bay lab with AI?
+### How do I build a spatial audio synth patch bay lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add spatial-audio-synth-patch-bay-lab, replace [BRAND], [CHASSIS_CODE], [DEFAULT_PRESET] and [DEFAULT_ROOT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Spatial Audio Synth Patch Bay Lab demo?
+### Which AI model built the Spatial Audio Synth Patch Bay Lab website template demo?
 The SubHarmonic Lab — Ambient Drone Patch Desk case was built by GLM-5.4 in ZCode; the VektorRack-04 — Modular Spatial Synth case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Spatial Audio Synth Patch Bay Lab template use?
-Spatial Audio Synth Patch Bay Lab is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, interactive diagram, audio and canvas viz. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Spatial Audio Synth Patch Bay Lab website template use?
+Spatial Audio Synth Patch Bay Lab is a single-page website template tailored for music synth and interactive lab, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram, audio and canvas viz. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Spatial Audio Synth Patch Bay Lab template free to use?
-Spatial Audio Synth Patch Bay Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Spatial Audio Synth Patch Bay Lab website template free to use?
+Spatial Audio Synth Patch Bay Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Spatial Audio Synth Patch Bay Lab template work on mobile?
+### Does the Spatial Audio Synth Patch Bay Lab website template work on mobile?
 Yes. Every Spatial Audio Synth Patch Bay Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

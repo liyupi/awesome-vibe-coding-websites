@@ -11,7 +11,7 @@ Bridal Boutique Website is a single-page site for an independent bridal salon, i
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -85,17 +85,17 @@ Start with the five variables: set BRAND to your boutique name, CITY to your tow
 ### Is there a bridal shop website template I can build with an AI coding agent?
 Yes. The Bridal Boutique Website template on VibeFather is a published prompt you can hand to an AI coding agent such as Claude Code, Codex, Cursor or Gemini CLI to generate a one-page bridal salon site. It ships with a style quiz, a filterable gown collection, appointment booking with party size and a six-step alterations timeline. The brief, stack and variables are public; the full prompt and demo source code come with Pro.
 
-### How do I build a bridal boutique website with AI?
+### How do I build a bridal boutique website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bridal-boutique-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Bridal Boutique Website demo?
+### Which AI model built the Bridal Boutique Website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Bridal salon, Windham Bay case was built by Kimi K3.1 Pro in Kimi Code; the Bridal boutique, Hartswell case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Bridal Boutique Website template use?
-Bridal Boutique Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Bridal Boutique Website is a single-page website template tailored for bookings & reservations and selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Bridal Boutique Website template free to use?
-Bridal Boutique Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Bridal Boutique Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Bridal Boutique Website template work on mobile?
 Yes. Every Bridal Boutique Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

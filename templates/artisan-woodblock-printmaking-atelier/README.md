@@ -12,7 +12,7 @@ A tranquil Kyoto printmaking flagship for a fictional mokuhanga studio hand-carv
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,19 +85,19 @@ Three live demos of the Artisan Woodblock Printmaking Atelier template were buil
 ### How do I add a wine club or collector mailing list signup to a woodblock printmaking site?
 The Artisan Woodblock Printmaking Atelier template has no mailing list form, so add one in the Collector Folio & Artist Residency Inquiry Band. Point it at your own mailing list provider and keep the copy in the same quiet, edition-house tone as the rest of the page. You can also add a short line under the Print Folio Drawer inviting visitors to hear about new editions, using STUDIO_EMAIL as the contact.
 
-### How do I build an artisan woodblock printmaking atelier with AI?
+### How do I build an artisan woodblock printmaking atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisan-woodblock-printmaking-atelier, replace [BRAND], [STUDIO_CITY], [HERO_HEADLINE] and [PRINT_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Artisan Woodblock Printmaking Atelier demo?
+### Which AI model built the Artisan Woodblock Printmaking Atelier website template demo?
 The Sakura & Kento — Woodblock Prints case was built by GLM-5.4 in ZCode; the Baren & Kozo — Kyoto Editions case was built by GPT-6.2 Sol in Codex; the Sakura & Kento — Woodblock Prints case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Artisan Woodblock Printmaking Atelier template use?
-Artisan Woodblock Printmaking Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Artisan Woodblock Printmaking Atelier website template use?
+Artisan Woodblock Printmaking Atelier is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Artisan Woodblock Printmaking Atelier template free to use?
-Artisan Woodblock Printmaking Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Artisan Woodblock Printmaking Atelier website template free to use?
+Artisan Woodblock Printmaking Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Artisan Woodblock Printmaking Atelier template work on mobile?
+### Does the Artisan Woodblock Printmaking Atelier website template work on mobile?
 Yes. Every Artisan Woodblock Printmaking Atelier build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

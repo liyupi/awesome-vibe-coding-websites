@@ -73,17 +73,17 @@ The Electric Hydrofoil Commuter Ferry Deck ships with a print stylesheet that hi
 ### Which AI coding tools can build the Electric Hydrofoil Commuter Ferry Deck from its prompt?
 The live demo of the Electric Hydrofoil Commuter Ferry Deck was built with Gemini 4 Neon in Antigravity. The prompt itself is tool-agnostic: it asks for a Vite, React, TypeScript and Tailwind CSS project with inline SVG diagrams and no backend, so you can paste it into Claude Code, Codex, Cursor, Windsurf, GitHub Copilot or Gemini CLI. You can also add the template with the npx vibefather add command.
 
-### How do I build an electric hydrofoil commuter ferry deck with AI?
+### How do I build an electric hydrofoil commuter ferry deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add electric-hydrofoil-commuter-ferry-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [FOIL_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Electric Hydrofoil Commuter Ferry Deck demo?
+### Which AI model built the Electric Hydrofoil Commuter Ferry Deck template demo?
 The Skagerak Foil — Zero-Wake Commuter Ferries case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Electric Hydrofoil Commuter Ferry Deck template use?
-Electric Hydrofoil Commuter Ferry Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Electric Hydrofoil Commuter Ferry Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Electric Hydrofoil Commuter Ferry Deck template free to use?
-Electric Hydrofoil Commuter Ferry Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Electric Hydrofoil Commuter Ferry Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Electric Hydrofoil Commuter Ferry Deck template work on mobile?
 Yes. Every Electric Hydrofoil Commuter Ferry Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

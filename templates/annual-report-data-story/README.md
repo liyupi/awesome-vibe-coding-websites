@@ -91,19 +91,19 @@ Yes. The Annual Report Data Story template includes a build step that reads the 
 ### What happens to the count-up numbers and charts for visitors who prefer reduced motion?
 Visitors who prefer reduced motion see the Annual Report Data Story template in its final state: every number already counted up and every chart fully drawn. The animations are wrapped so they only run when motion is allowed, and the default markup is always the finished version. That keeps the report readable for everyone without losing the scroll effects for those who want them.
 
-### How do I build an annual report data story with AI?
+### How do I build an annual report data story website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add annual-report-data-story, replace [BRAND], [BUSINESS], [REPORT_YEAR] and [LEADER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Annual Report Data Story demo?
+### Which AI model built the Annual Report Data Story website template demo?
 The Cold chain freight company case was built by Kimi K3.1 Pro in Kimi Code; the Cold chain freight company case was built by Claude Opus 5.5 in Claude Code; the Clean water nonprofit case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Annual Report Data Story template use?
-Annual Report Data Story is a single-page site built with GSAP, Plain HTML and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Annual Report Data Story website template use?
+Annual Report Data Story is a single-page website template tailored for data & metrics and fundraising & pitches, built with GSAP, Tailwind CSS and Plain HTML and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Annual Report Data Story template free to use?
-Annual Report Data Story is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Annual Report Data Story website template free to use?
+Annual Report Data Story is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Annual Report Data Story template work on mobile?
+### Does the Annual Report Data Story website template work on mobile?
 Yes. Every Annual Report Data Story build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

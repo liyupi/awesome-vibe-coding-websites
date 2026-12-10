@@ -90,19 +90,19 @@ The Neon Hovercar City Runner maps keys for desktop and gives phones large butto
 ### Can I host the Neon Hovercar City Runner as a static site and keep a local best score?
 The Neon Hovercar City Runner builds to minified static files with source maps off, so you can host it on any static host. Fonts are self-hosted and the favicon is code-drawn, so nothing loads from a CDN. The page stores only your best haul integer in localStorage under a key derived from a slug of BRAND, and the simulation pauses when the document is hidden without auto-resuming.
 
-### How do I build a neon hovercar city runner with AI?
+### How do I build a neon hovercar city runner website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add neon-hovercar-city-runner, replace [BRAND], [CITY], [VEHICLE] and [CARGO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Neon Hovercar City Runner demo?
+### Which AI model built the Neon Hovercar City Runner website template demo?
 The Saltarcade salvage run case was built by MiniMax M4 in MiniMax Code; the Amberwharf courier run case was built by Grok 4.7 in Grok Build; the Saltarcade salvage run case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Neon Hovercar City Runner template use?
-Neon Hovercar City Runner is a single-page site built with Three.js, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Neon Hovercar City Runner website template use?
+Neon Hovercar City Runner is a single-page website template tailored for fun & play, built with Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Neon Hovercar City Runner template free to use?
-Neon Hovercar City Runner is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Neon Hovercar City Runner website template free to use?
+Neon Hovercar City Runner is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Neon Hovercar City Runner template work on mobile?
+### Does the Neon Hovercar City Runner website template work on mobile?
 Yes. Every Neon Hovercar City Runner build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

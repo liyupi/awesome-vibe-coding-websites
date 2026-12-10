@@ -12,7 +12,7 @@ Interactive Color Palette Contrast Lab is a precision Swiss-style color engineer
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [SaaS](../../types/saas.md), [Interactive Toy](../../types/toy.md) |
-| Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md), [Swiss](../../styles/swiss.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -72,19 +72,19 @@ The Interactive Color Palette Contrast Lab generates an 11-step perceptual ramp 
 ### Is the Interactive Color Palette Contrast Lab free to use?
 The Interactive Color Palette Contrast Lab is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and commercial or client work needs a Pro license. The live demo was built by Gemini 4 Neon in Antigravity, and you can add the template to a project with the VibeFather CLI.
 
-### How do I build an interactive color palette contrast lab with AI?
+### How do I build an interactive color palette contrast lab website template with AI?
 Copy the prompt from this page or run npx vibefather add interactive-color-palette-contrast-lab, replace [BRAND], [DEFAULT_PALETTE_NAME], [DEFAULT_HUE] and [SPECIMEN_PRODUCT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Interactive Color Palette Contrast Lab demo?
+### Which AI model built the Interactive Color Palette Contrast Lab website template demo?
 The ChromaGrid — OKLCH Token Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Interactive Color Palette Contrast Lab template use?
-Interactive Color Palette Contrast Lab is a single-page site built with React and Tailwind CSS, with generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Interactive Color Palette Contrast Lab website template use?
+Interactive Color Palette Contrast Lab is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS and React and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Interactive Color Palette Contrast Lab template for a client or a business?
-The Interactive Color Palette Contrast Lab prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Interactive Color Palette Contrast Lab website template for a client or a business?
+The Interactive Color Palette Contrast Lab website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Interactive Color Palette Contrast Lab template work on mobile?
+### Does the Interactive Color Palette Contrast Lab website template work on mobile?
 Yes. Every Interactive Color Palette Contrast Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

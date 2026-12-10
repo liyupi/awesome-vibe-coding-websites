@@ -13,7 +13,7 @@ Endless Hall is a one-page online exhibition built with three.js. Twenty-four fr
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | Drag & Physics, Cursor Effects, 3D / WebGL |
+| Effects | Cursor Effects, Drag & Physics, 3D / WebGL |
 | Stack | Vite 5 + TypeScript + three.js + Plain CSS, custom properties + three |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
@@ -85,19 +85,19 @@ The 3D Photo Gallery template calms its motion fully under reduced-motion settin
 ### Can I run the 3D Photo Gallery as a 3D picture gallery slideshow for a print shop?
 The 3D Photo Gallery template suits a print shop that wants a set of images to feel like a place rather than a grid. One of the live demos was built as a landscape print shop. Set BRAND to the shop name, EXHIBITION to the print series, name the four rooms after paper or format ranges, and put opening hours or pickup details in VISIT_LINE.
 
-### How do I build a 3D photo gallery with AI?
+### How do I build a 3D photo gallery website template with AI?
 Copy the prompt from this page or run npx vibefather add 3d-photo-gallery, replace [BRAND], [EXHIBITION], [COLLECTION_NOTE] and [ROOMS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the 3D Photo Gallery demo?
+### Which AI model built the 3D Photo Gallery website template demo?
 The Photography archive exhibition case was built by Gemini 4 Carbon in Cursor; the Photography archive exhibition case was built by Claude Opus 5.5 in Cursor; the Landscape print shop case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the 3D Photo Gallery template use?
-3D Photo Gallery is a single-page site built with Plain HTML and Three.js, with drag & physics, cursor effects and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Photo Gallery website template use?
+3D Photo Gallery is a single-page website template tailored for showcasing work and creative, built with Three.js and Plain HTML and cursor effects, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the 3D Photo Gallery template for a client or a business?
-The 3D Photo Gallery prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the 3D Photo Gallery website template for a client or a business?
+The 3D Photo Gallery website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the 3D Photo Gallery template work on mobile?
+### Does the 3D Photo Gallery website template work on mobile?
 Yes. Every 3D Photo Gallery build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

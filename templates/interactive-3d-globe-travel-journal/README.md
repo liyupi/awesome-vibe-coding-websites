@@ -11,7 +11,7 @@ A single-page travel journal built around a dotted 3D globe that follows the rea
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Blog](../../types/blog.md), [Personal Site](../../types/personal.md) |
+| Site type | [Personal Site](../../types/personal.md), [Blog](../../types/blog.md) |
 | Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + vanilla TypeScript + Tailwind CSS 3.4 + three + gsap + lenis |
@@ -113,19 +113,19 @@ Three.js is never loaded in those cases. On screens narrower than the desktop br
 ### What do the stats strip and legend in the Interactive 3D Globe Travel Journal show?
 The stats strip works out countries, cities and great-circle kilometers from the route data, so the numbers update when you change the stops. The legend filters the arcs by leg of the trip, letting readers view one part of the journey at a time. Both read from the same content file as the globe.
 
-### How do I build an interactive 3D globe travel journal with AI?
+### How do I build an interactive 3D globe travel journal website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add interactive-3d-globe-travel-journal, replace [BRAND], [WRITER], [JOURNEY] and [FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Interactive 3D Globe Travel Journal demo?
+### Which AI model built the Interactive 3D Globe Travel Journal website template demo?
 The Pacific sailing journal case was built by MiniMax M4 in MiniMax Code; the Overland travel writer case was built by GLM-5.4 in ZCode; the Overland travel writer case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Pacific sailing journal case was built by Kimi K3.1 Pro in Kimi Code; the Overland travel writer case was built by Claude Opus 5.5 in Cursor; the Pacific sailing journal case was built by Claude Sonnet 5.5 in Cursor; the Overland travel writer case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Interactive 3D Globe Travel Journal template use?
-Interactive 3D Globe Travel Journal is a single-page site built with GSAP, Three.js and Tailwind CSS, with scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Interactive 3D Globe Travel Journal website template use?
+Interactive 3D Globe Travel Journal is a single-page website template tailored for personal branding and showcasing work, built with GSAP, Three.js and Tailwind CSS and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Interactive 3D Globe Travel Journal template free to use?
-Interactive 3D Globe Travel Journal is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Interactive 3D Globe Travel Journal website template free to use?
+Interactive 3D Globe Travel Journal is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Interactive 3D Globe Travel Journal template work on mobile?
+### Does the Interactive 3D Globe Travel Journal website template work on mobile?
 Yes. Every Interactive 3D Globe Travel Journal build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

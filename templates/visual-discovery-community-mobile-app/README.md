@@ -84,17 +84,17 @@ The Visual Discovery Community Mobile App template stores likes, bookmarks, foll
 ### Which AI coding agents can build the Visual Discovery Community Mobile App template?
 The Visual Discovery Community Mobile App template ships as a published prompt you can hand to an AI coding agent such as Claude Code, Codex, Cursor, Windsurf, GitHub Copilot or Gemini CLI. The three live demos were built by Kimi K3.1 Pro in Kimi Code, MiniMax M4 in MiniMax Code and Gemini 4 Neon in Antigravity, each from the same brief. You can also add the template with the VibeFather CLI command and edit it from there.
 
-### How do I build a visual discovery community mobile app with AI?
+### How do I build a visual discovery community mobile app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add visual-discovery-community-mobile-app, replace [BRAND], [COMMUNITY_TOPIC], [CITY] and [MEMBER_COUNT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Visual Discovery Community Mobile App demo?
+### Which AI model built the Visual Discovery Community Mobile App template demo?
 The Slow living & home studio club case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Interior & craft community case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Visual Discovery Community Mobile App template use?
-Visual Discovery Community Mobile App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Visual Discovery Community Mobile App is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Visual Discovery Community Mobile App template free to use?
-Visual Discovery Community Mobile App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Visual Discovery Community Mobile App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Visual Discovery Community Mobile App template work on mobile?
 Yes. Every Visual Discovery Community Mobile App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

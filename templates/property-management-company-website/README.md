@@ -11,7 +11,7 @@ Property Management Company Website is a single-page site for a residential prop
 | | |
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
-| Site type | [Real Estate](../../types/real-estate.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Real Estate](../../types/real-estate.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -85,17 +85,17 @@ The Property Management Company Website template has two live demos: a rental ma
 ### How do I change the firm name, town and broker on the Property Management Company Website template?
 The Property Management Company Website template has five variables: BRAND for the firm name, CITY for the town used in the map star and office address, FOUNDER for the managing broker named in the hero and testimonials, PHONE for the office and emergency line, and EXPERIENCE for the years managing. Changing them rewrites the dependent copy, the tel link, the service-area map labels and the saved data keys.
 
-### How do I build a property management company website with AI?
+### How do I build a property management company website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add property-management-company-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Property Management Company Website demo?
+### Which AI model built the Property Management Company Website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Condo management, Port Bay case was built by Kimi K3.1 Pro in Kimi Code; the Rental management, Ellsworth case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Property Management Company Website template use?
-Property Management Company Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Property Management Company Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Property Management Company Website template free to use?
-Property Management Company Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Property Management Company Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Property Management Company Website template work on mobile?
 Yes. Every Property Management Company Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -19,7 +19,7 @@ To adapt it, change the hotel name, the place, the property description and the 
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
 | Site type | [Hotel](../../types/hotel.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Parallax, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react + tailwindcss, |
 | Pages | 3 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6 Astra](../../models/gpt-6-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
@@ -107,17 +107,17 @@ The Boutique Hotel Website template has three pages: a home page, a rooms page a
 ### Is there a luxury hotel website template I can build with AI?
 The Boutique Hotel Website template on VibeFather is a three-page site for a small independent hotel, built from one published prompt. It uses warm off-white paper, deep sea-slate ink and a rust accent, with a Cormorant Garamond display face and coastal photographs. The copy avoids words like luxury and instead gives concrete facts: room sizes, capacities, rates, opening hours and distances.
 
-### How do I build a boutique hotel website with AI?
+### How do I build a boutique hotel website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add boutique-hotel-website, replace [BRAND], [PLACE], [STAY] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Boutique Hotel Website demo?
+### Which AI model built the Boutique Hotel Website template demo?
 The Coastal boutique hotel case was built by MiniMax M4 in MiniMax Code; the Island sauna retreat case was built by GLM-5.4 in ZCode; the Coastal boutique hotel case was built by Gemini 4 Carbon in Cursor; the Coastal boutique hotel case was built by Claude Opus 5.5 in Cursor; the Coastal boutique hotel case was built by GPT-6 Astra in Codex; the Island sauna retreat case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Boutique Hotel Website template use?
-Boutique Hotel Website is a 3-page site built with React, Tailwind CSS and Motion, with parallax, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Boutique Hotel Website is a 3-page website template tailored for bookings & reservations and hospitality, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Boutique Hotel Website template free to use?
-Boutique Hotel Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Boutique Hotel Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Boutique Hotel Website template work on mobile?
 Yes. Every Boutique Hotel Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

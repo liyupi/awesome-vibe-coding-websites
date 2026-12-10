@@ -77,17 +77,17 @@ Start with the four variables: BRAND, STUDIO_NAME, LEAD_NAME and CYCLE_NAME. The
 ### Who is the Team Wiki Workspace App template designed for?
 The Team Wiki Workspace App template is designed for small product teams, design studios, engineering leads and startup founders who want an internal wiki or project handbook rather than a marketing site. It suits teams that need nested documentation, meeting notes, product specs and a lightweight deliverables database in one workspace. The seeded content is written in a warm, organized studio tone with concrete deliverables and sprint milestones, so it reads as an inhabited workspace from the first load.
 
-### How do I build a team wiki workspace app with AI?
+### How do I build a team wiki workspace app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add team-wiki-workspace-app, replace [BRAND], [STUDIO_NAME], [LEAD_NAME] and [CYCLE_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Team Wiki Workspace App demo?
+### Which AI model built the Team Wiki Workspace App template demo?
 The Robotics lab engineering wiki case was built by GPT-6.2 Sol in Codex; the Design studio product wiki case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Team Wiki Workspace App template use?
-Team Wiki Workspace App is a single-page site built with React and Tailwind CSS, with drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Team Wiki Workspace App is a single-page website template tailored for data & metrics and showcasing work, built with Tailwind CSS and React and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Team Wiki Workspace App template free to use?
-Team Wiki Workspace App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Team Wiki Workspace App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Team Wiki Workspace App template work on mobile?
 Yes. Every Team Wiki Workspace App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

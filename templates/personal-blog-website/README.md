@@ -11,7 +11,7 @@ Personal Blog Website is a calm, reader-first literary journal and developer not
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Blog](../../types/blog.md), [Personal Site](../../types/personal.md) |
+| Site type | [Personal Site](../../types/personal.md), [Blog](../../types/blog.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
@@ -77,17 +77,17 @@ The Personal Blog Website template is not distributed as a public GitHub reposit
 ### What should I change first after building the Personal Blog Website template?
 Start with the four variables: set BRAND to your publication name, AUTHOR_NAME to your name, LOCATION to your city and BIO_LINE to your one-sentence introduction. Then replace the 12 seeded Markdown essays with your own writing and update the About and Now pages. The default copy is written for a fictional writer in Gothenburg, so every headline, caption and excerpt needs rewriting for your voice.
 
-### How do I build a personal blog website with AI?
+### How do I build a personal blog website template with AI?
 Copy the prompt from this page or run npx vibefather add personal-blog-website, replace [BRAND], [AUTHOR_NAME], [LOCATION] and [BIO_LINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Personal Blog Website demo?
+### Which AI model built the Personal Blog Website template demo?
 The Type & cycling notebook case was built by GPT-6.2 Sol in Codex; the Craft & small-software journal case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Personal Blog Website template use?
-Personal Blog Website is a 6-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Personal Blog Website is a 6-page website template tailored for personal branding and teaching & explaining, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Personal Blog Website template for a client or a business?
-The Personal Blog Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Personal Blog Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Personal Blog Website template work on mobile?
 Yes. Every Personal Blog Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

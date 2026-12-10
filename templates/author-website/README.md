@@ -85,17 +85,17 @@ The Author Website template already includes a newsletter form that validates in
 ### What should I change first in the Author Website template if I am a poet or memoirist?
 Start with BRAND, GENRE, LOCATION and FEATURED_BOOK, then rewrite the hero copy and the book excerpts so they describe your own work rather than the default mystery novel. Replace the four code-drawn covers' titles and author text, update the events, and revise the press kit biography. The warm vellum palette, Fraunces headlines and reading columns suit poetry and memoir without layout changes.
 
-### How do I build an author website with AI?
+### How do I build an author website template with AI?
 Copy the prompt from this page or run npx vibefather add author-website, replace [BRAND], [GENRE], [FEATURED_BOOK] and [LOCATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Author Website demo?
+### Which AI model built the Author Website template demo?
 The Literary mystery novelist case was built by Kimi K3.1 Pro in Kimi Code; the Speculative fiction author case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Author Website template use?
-Author Website is a 5-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Author Website is a 5-page website template tailored for personal branding and showcasing work, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Author Website template for a client or a business?
-The Author Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Author Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Author Website template work on mobile?
 Yes. Every Author Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

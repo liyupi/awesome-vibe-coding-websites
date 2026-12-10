@@ -12,7 +12,7 @@ A hushed architectural luxury flagship for a Nordic-Japanese thermal bathhouse a
 |---|---|
 | Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
+| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -90,19 +90,19 @@ Start with the five variables: BRAND, LOCATION, HERO_HEADLINE, DAY_PASS_PRICE an
 ### How do I build a luxury wellness spa website with an AI coding agent?
 Use the Architectural Thermal Spa Retreat prompt with an AI coding agent such as Claude Code, Codex or Cursor. It gives the agent a brief, stack, variables and section list for a Nordic-Japanese bathhouse, so the agent produces a working Vite and React landing page with the circuit planner and booking drawer. Four demos on the page were built by GLM-5.4, MiniMax M4, Kimi K3.1 Pro and GPT-6.2 Sol.
 
-### How do I build an architectural thermal spa retreat with AI?
+### How do I build an architectural thermal spa retreat website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architectural-thermal-spa-retreat, replace [BRAND], [LOCATION], [HERO_HEADLINE] and [DAY_PASS_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Architectural Thermal Spa Retreat demo?
+### Which AI model built the Architectural Thermal Spa Retreat website template demo?
 The Sora Onsen — Nordic Basalt Sauna House case was built by MiniMax M4 in MiniMax Code; the Kuro & Cedar — Architectural Thermal Sanctuary case was built by GLM-5.4 in ZCode; the Kuro & Cedar — Architectural Thermal Sanctuary case was built by GPT-6.2 Sol in Codex; the Sora Onsen — Nordic Basalt Sauna House case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Architectural Thermal Spa Retreat template use?
-Architectural Thermal Spa Retreat is a single-page site built with React, Tailwind CSS and Vite, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Architectural Thermal Spa Retreat website template use?
+Architectural Thermal Spa Retreat is a single-page website template tailored for bookings & reservations and product launches, built with Tailwind CSS, React and Vite and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Architectural Thermal Spa Retreat template free to use?
-Architectural Thermal Spa Retreat is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Architectural Thermal Spa Retreat website template free to use?
+Architectural Thermal Spa Retreat is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Architectural Thermal Spa Retreat template work on mobile?
+### Does the Architectural Thermal Spa Retreat website template work on mobile?
 Yes. Every Architectural Thermal Spa Retreat build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

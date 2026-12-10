@@ -11,7 +11,7 @@ A crisp daily-utility time-blocking workspace engineered with physical spring mo
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [SaaS](../../types/saas.md), [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -77,19 +77,19 @@ The Spring Physics Time Blocker Calendar synthesizes its own audio with the Web 
 ### Can I use the Spring Physics Time Blocker Calendar for client work or inside my own product?
 Commercial and client use of the Spring Physics Time Blocker Calendar needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt plus the demo source code to Pro members. The DESIGN.md file is free for personal, non-commercial use under CC BY-NC 4.0. You can install the template with npx vibefather add spring-physics-time-blocker-calendar.
 
-### How do I build a spring physics time blocker calendar with AI?
+### How do I build a spring physics time blocker calendar website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add spring-physics-time-blocker-calendar, replace [BRAND], [WORKSPACE_NAME], [USER_NAME] and [FOCUS_TARGET_HOURS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Spring Physics Time Blocker Calendar demo?
+### Which AI model built the Spring Physics Time Blocker Calendar website template demo?
 The Cadence — Deep Work Calendar case was built by MiniMax M4 in MiniMax Code; the TempoGrid — Engineering Week case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Spring Physics Time Blocker Calendar template use?
-Spring Physics Time Blocker Calendar is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Spring Physics Time Blocker Calendar website template use?
+Spring Physics Time Blocker Calendar is a single-page website template tailored for productivity and scheduling, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Spring Physics Time Blocker Calendar template free to use?
-Spring Physics Time Blocker Calendar is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Spring Physics Time Blocker Calendar website template free to use?
+Spring Physics Time Blocker Calendar is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Spring Physics Time Blocker Calendar template work on mobile?
+### Does the Spring Physics Time Blocker Calendar website template work on mobile?
 Yes. Every Spring Physics Time Blocker Calendar build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

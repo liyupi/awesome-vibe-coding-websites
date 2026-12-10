@@ -78,17 +78,17 @@ Commercial and client use of the Workout & Gym Logger App requires Pro, which al
 ### How do I change the weight unit and weekly goal in the Workout & Gym Logger App?
 Set UNIT_LABEL to lbs or kg and WEEKLY_GOAL to your consistency target, such as 4 Sessions / Week. Both variables appear in the Today and Progress views of the Workout & Gym Logger App. Because the seeded copy is written for the default values, rewrite every headline, label and paragraph that references them so the app stays consistent, keeping the same length, tone and structure.
 
-### How do I build a workout & gym logger app with AI?
+### How do I build a workout & gym logger app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add workout-gym-logger-app, replace [BRAND], [ATHLETE_NAME], [PROGRAM_NAME] and [UNIT_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Workout & Gym Logger App demo?
+### Which AI model built the Workout & Gym Logger App template demo?
 The Kettlebell & bodyweight tracker case was built by GLM-5.4 in ZCode; the Push pull legs strength logger case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Workout & Gym Logger App template use?
-Workout & Gym Logger App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Workout & Gym Logger App is a single-page website template tailored for data & metrics and fun & play, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Workout & Gym Logger App template free to use?
-Workout & Gym Logger App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Workout & Gym Logger App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Workout & Gym Logger App template work on mobile?
 Yes. Every Workout & Gym Logger App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

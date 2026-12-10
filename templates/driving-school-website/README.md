@@ -78,17 +78,17 @@ A lesson booking on the Driving School Website template stays in the visitor's b
 ### What should I change first in the Driving School Website template?
 Start with the brand, city, audience and promise variables in the content file, then rewrite the dependent copy so no default-brand text remains. Next, replace the four lesson packages and their per-lesson pricing, add your own instructor profiles, and swap the five quiz questions. The road-sign look, fonts and motion stay as they are.
 
-### How do I build a driving school website with AI?
+### How do I build a driving school website template with AI?
 Copy the prompt from this page or run npx vibefather add driving-school-website, replace [BRAND], [CITY], [AUDIENCE] and [PROMISE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Driving School Website demo?
+### Which AI model built the Driving School Website template demo?
 The Greenlight Driving School case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Driving School Website template use?
-Driving School Website is a single-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Driving School Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Driving School Website template for a client or a business?
-The Driving School Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Driving School Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Driving School Website template work on mobile?
 Yes. Every Driving School Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -11,7 +11,7 @@ Freelancer Agency Client Portal is a self-contained client delivery web applicat
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
+| Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -78,19 +78,19 @@ Yes. The Freelancer Agency Client Portal includes an invoices table with payment
 ### How do I reset the demo data after clients have clicked around the portal?
 The Freelancer Agency Client Portal template stores every mutation under a versioned localStorage key and includes a Reset Demo Data action. Use that control to clear new review pins, resolved comments, deliverable approvals, uploaded mock file records and chat messages, returning the portal to its two seeded engagements for a fresh walkthrough.
 
-### How do I build a freelancer agency client portal with AI?
+### How do I build a freelancer agency client portal website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add freelancer-agency-client-portal, replace [BRAND], [STUDIO_ROLE], [CLIENT_A] and [CLIENT_B] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Freelancer Agency Client Portal demo?
+### Which AI model built the Freelancer Agency Client Portal website template demo?
 The Brand & video production house case was built by MiniMax M4 in MiniMax Code; the Design & engineering studio case was built by GPT-6.2 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Freelancer Agency Client Portal template use?
-Freelancer Agency Client Portal is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Freelancer Agency Client Portal website template use?
+Freelancer Agency Client Portal is a single-page website template tailored for data & metrics and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Freelancer Agency Client Portal template free to use?
-Freelancer Agency Client Portal is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Freelancer Agency Client Portal website template free to use?
+Freelancer Agency Client Portal is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Freelancer Agency Client Portal template work on mobile?
+### Does the Freelancer Agency Client Portal website template work on mobile?
 Yes. Every Freelancer Agency Client Portal build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

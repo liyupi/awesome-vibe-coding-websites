@@ -73,19 +73,19 @@ The System Architecture Diagram Studio template offers four visual styles: Swiss
 ### Do my saved diagrams stay private, and can I use them at work?
 Saved diagrams persist in the browser's localStorage, and the studio runs entirely client-side with no backend or external API, so nothing is uploaded. The template itself is a Pro template: the brief, stack and variables are public, the full prompt and demo source come with Pro, and commercial or client use requires Pro.
 
-### How do I build a system architecture diagram studio with AI?
+### How do I build a system architecture diagram studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add system-architecture-diagram-studio, replace [BRAND], [BRAND_SLUG], [DEFAULT_ARCH] and [EXPORT_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the System Architecture Diagram Studio demo?
+### Which AI model built the System Architecture Diagram Studio website template demo?
 The TierDraft — 2x PNG System Architecture Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the System Architecture Diagram Studio template use?
-System Architecture Diagram Studio is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram and canvas export. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the System Architecture Diagram Studio website template use?
+System Architecture Diagram Studio is a single-page website template tailored for design tool and developer tools, built with Tailwind CSS, React and Vite and interactive diagram and canvas export. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the System Architecture Diagram Studio template free to use?
-System Architecture Diagram Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the System Architecture Diagram Studio website template free to use?
+System Architecture Diagram Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the System Architecture Diagram Studio template work on mobile?
+### Does the System Architecture Diagram Studio website template work on mobile?
 Yes. Every System Architecture Diagram Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

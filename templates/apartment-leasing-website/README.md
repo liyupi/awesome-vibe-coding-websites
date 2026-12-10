@@ -17,7 +17,7 @@ Six generated architectural images create one consistent property shoot. Brand, 
 | | |
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
-| Site type | [Real Estate](../../types/real-estate.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Real Estate](../../types/real-estate.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -92,17 +92,17 @@ Yes, with Pro. Commercial and client use of the Apartment Leasing Website requir
 ### How do tour requests work on the Apartment Leasing Website without a backend?
 Visitors carry a selected unit into the tour form, choose an in-person or video tour, and get an on-device confirmation. The form runs entirely in the browser with no server code or external APIs, so nothing is submitted anywhere. To receive real requests, connect the form to your own mailing list or booking tool, or point visitors to the LEASING_EMAIL address instead.
 
-### How do I build an apartment leasing website with AI?
+### How do I build an apartment leasing website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add apartment-leasing-website, replace [BRAND], [PROPERTY_TYPE], [LOCATION] and [STARTING_RENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Apartment Leasing Website demo?
+### Which AI model built the Apartment Leasing Website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Courtyard apartment residences case was built by Kimi K3.1 Pro in Kimi Code; the Waterfront loft residences case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Apartment Leasing Website template use?
-Apartment Leasing Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Apartment Leasing Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Apartment Leasing Website template free to use?
-Apartment Leasing Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Apartment Leasing Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Apartment Leasing Website template work on mobile?
 Yes. Every Apartment Leasing Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -11,8 +11,8 @@ Restaurant POS Interface is a fast, high-contrast touch-first point-of-sale and 
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [Restaurant](../../types/restaurant.md) |
-| Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md), [Swiss](../../styles/swiss.md) |
+| Site type | [Restaurant](../../types/restaurant.md), [Dashboard](../../types/dashboard.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -78,19 +78,19 @@ The Restaurant POS Interface splits a check evenly across 2 to 6 guests at settl
 ### Which AI coding agents can build the Restaurant POS Interface from the prompt?
 The two live demos of the Restaurant POS Interface were built by Gemini 4 Neon in Antigravity and by MiniMax M4 in MiniMax Code. The published prompt is written for an AI coding agent that can run a Vite and React project, so agents such as Claude Code, Codex, Cursor, Windsurf, Gemini CLI and GitHub Copilot can work from it. The comparison pages on VibeFather show how the same prompt came out across models.
 
-### How do I build a restaurant POS interface with AI?
+### How do I build a restaurant POS interface website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add restaurant-pos-interface, replace [BRAND], [SERVICE_SHIFT], [SERVER_NAME] and [TAX_RATE_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Restaurant POS Interface demo?
+### Which AI model built the Restaurant POS Interface website template demo?
 The Sora Izakaya — Counter & Bar POS case was built by MiniMax M4 in MiniMax Code; the Bistro Ember — Floor & KDS Terminal case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Restaurant POS Interface template use?
-Restaurant POS Interface is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Restaurant POS Interface website template use?
+Restaurant POS Interface is a single-page website template tailored for bookings & reservations and selling online, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Restaurant POS Interface template free to use?
-Restaurant POS Interface is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Restaurant POS Interface website template free to use?
+Restaurant POS Interface is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Restaurant POS Interface template work on mobile?
+### Does the Restaurant POS Interface website template work on mobile?
 Yes. Every Restaurant POS Interface build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

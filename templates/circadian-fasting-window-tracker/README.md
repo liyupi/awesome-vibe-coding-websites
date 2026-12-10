@@ -73,19 +73,19 @@ The Circadian Fasting Window Tracker stores your fast state, start time, protoco
 ### Can I use the Circadian Fasting Window Tracker for a client's wellness brand?
 Commercial and client use of the Circadian Fasting Window Tracker requires Pro. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. For a client build, set BRAND and BRAND_SLUG to their name and handle so their localStorage keys and copy are their own.
 
-### How do I build a circadian fasting window tracker with AI?
+### How do I build a circadian fasting window tracker website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add circadian-fasting-window-tracker, replace [BRAND], [BRAND_SLUG], [DEFAULT_PROTOCOL] and [HYDRATION_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Circadian Fasting Window Tracker demo?
+### Which AI model built the Circadian Fasting Window Tracker website template demo?
 The SolFast — Circadian Fasting & Hydration PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Circadian Fasting Window Tracker template use?
-Circadian Fasting Window Tracker is a single-page site built with React, Tailwind CSS and Vite, with micro-interactions, local storage and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Circadian Fasting Window Tracker website template use?
+Circadian Fasting Window Tracker is a single-page website template tailored for habit tracker and health, built with Tailwind CSS, React and Vite and micro-interactions, local storage and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Circadian Fasting Window Tracker template free to use?
-Circadian Fasting Window Tracker is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Circadian Fasting Window Tracker website template free to use?
+Circadian Fasting Window Tracker is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Circadian Fasting Window Tracker template work on mobile?
+### Does the Circadian Fasting Window Tracker website template work on mobile?
 Yes. Every Circadian Fasting Window Tracker build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

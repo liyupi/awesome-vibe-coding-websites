@@ -72,19 +72,19 @@ The Studio Acoustic Room Mode Simulator accepts room dimensions in meters or fee
 ### How do I rebrand the simulator for my own studio or acoustics business?
 The Studio Acoustic Room Mode Simulator keeps its copy, image paths and links in one content file keyed by section, so you can swap the brand name, subtitle and default room dimensions without touching components. Set the brand to your studio or product name, rewrite the subtitle as your own specification line, and adjust the default length and width to a typical room you treat.
 
-### How do I build a studio acoustic room mode simulator with AI?
+### How do I build a studio acoustic room mode simulator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add studio-acoustic-room-mode-simulator, replace [BRAND], [SUBTITLE], [DEFAULT_L] and [DEFAULT_W] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Studio Acoustic Room Mode Simulator demo?
+### Which AI model built the Studio Acoustic Room Mode Simulator website template demo?
 The ModeScope A-300 — Studio Acoustics Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Studio Acoustic Room Mode Simulator template use?
-Studio Acoustic Room Mode Simulator is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, interactive diagram and data viz. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Studio Acoustic Room Mode Simulator website template use?
+Studio Acoustic Room Mode Simulator is a single-page website template tailored for creative tool and interactive demo, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram and data viz. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Studio Acoustic Room Mode Simulator template free to use?
-Studio Acoustic Room Mode Simulator is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Studio Acoustic Room Mode Simulator website template free to use?
+Studio Acoustic Room Mode Simulator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Studio Acoustic Room Mode Simulator template work on mobile?
+### Does the Studio Acoustic Room Mode Simulator website template work on mobile?
 Yes. Every Studio Acoustic Room Mode Simulator build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

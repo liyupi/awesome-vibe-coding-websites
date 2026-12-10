@@ -15,7 +15,7 @@ The defaults present Ember & Route, an invented Sonoran street-food truck in Tuc
 | | |
 |---|---|
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
-| Site type | [Restaurant](../../types/restaurant.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Restaurant](../../types/restaurant.md) |
 | Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md), [Hand-drawn](../../styles/hand-drawn.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -83,17 +83,17 @@ Six variables control the Food Truck Website: BRAND, CUISINE, CITY, SIGNATURE_DI
 ### Can I use the Food Truck Website template for a food cart or a taco trailer?
 Yes. The Food Truck Website template suits taco trucks, sandwich trailers, food carts, and other small mobile food businesses that rotate between markets, office districts, and private events. Set BRAND and CUISINE to your operation, replace the menu and schedule with your own stops, and adjust the catering section to the formats you actually offer.
 
-### How do I build a food truck website with AI?
+### How do I build a food truck website template with AI?
 Copy the prompt from this page or run npx vibefather add food-truck-website, replace [BRAND], [CUISINE], [CITY] and [SIGNATURE_DISH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Food Truck Website demo?
+### Which AI model built the Food Truck Website template demo?
 The Sonoran taco truck case was built by Kimi K3.1 Pro in Kimi Code; the Santa Fe taco truck case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Food Truck Website template use?
-Food Truck Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Food Truck Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Food Truck Website template for a client or a business?
-The Food Truck Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Food Truck Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Food Truck Website template work on mobile?
 Yes. Every Food Truck Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

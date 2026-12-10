@@ -19,7 +19,7 @@ To adapt it, change the variables and rewrite the copy in the one content file. 
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
 | Style | [Playful](../../styles/playful.md), [Hand-drawn](../../styles/hand-drawn.md) |
-| Effects | Text Animation, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Text Animation, Micro-interactions |
 | Stack | Vite 5 + TypeScript + Vanilla CSS + gsap |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -103,19 +103,19 @@ The Hand-Drawn Scroll Explainer template draws each of its six scenes stroke by 
 ### What happens on the Hand-Drawn Scroll Explainer when someone prefers reduced motion?
 With reduced motion turned on, the Hand-Drawn Scroll Explainer template shows the whole page fully drawn and static, so nothing depends on scrolling to become readable. The stick-figure narrator keeps its poses and the recap diagram and cheat sheet appear complete. A print stylesheet also hides the top bar, progress trail, intro and the six scenes, printing only the recap and cheat sheet.
 
-### How do I build a Hand-Drawn scroll explainer with AI?
+### How do I build a Hand-Drawn scroll explainer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hand-drawn-scroll-explainer, replace [BRAND], [TOPIC], [AUDIENCE] and [KEY_PARTS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Hand-Drawn Scroll Explainer demo?
+### Which AI model built the Hand-Drawn Scroll Explainer website template demo?
 The Photosynthesis case was built by MiniMax M4 in MiniMax Code; the Photosynthesis case was built by GLM-5.4 in ZCode; the How a web page loads case was built by Kimi K3.1 Pro in Kimi Code; the Photosynthesis case was built by Claude Opus 5.5 in Claude Code; the How a web page loads case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Hand-Drawn Scroll Explainer template use?
-Hand-Drawn Scroll Explainer is a single-page site built with GSAP and Plain HTML, with text animation, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Hand-Drawn Scroll Explainer website template use?
+Hand-Drawn Scroll Explainer is a single-page website template tailored for teaching & explaining and education, built with GSAP and Plain HTML and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Hand-Drawn Scroll Explainer template free to use?
-Hand-Drawn Scroll Explainer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Hand-Drawn Scroll Explainer website template free to use?
+Hand-Drawn Scroll Explainer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Hand-Drawn Scroll Explainer template work on mobile?
+### Does the Hand-Drawn Scroll Explainer website template work on mobile?
 Yes. Every Hand-Drawn Scroll Explainer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

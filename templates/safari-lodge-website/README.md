@@ -13,7 +13,7 @@ A single-page site for a high-end safari lodge, built like a film: charcoal grou
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
-| Effects | Parallax, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -84,17 +84,17 @@ Client and commercial use of the Safari Lodge Website template requires VibeFath
 ### Is there a safari lodge web design template I can build with AI?
 Yes. The Safari Lodge Website template on VibeFather is a published prompt for a single-page luxury safari lodge site, with a charcoal ground, ochre and olive accents, warm grain, Fraunces display type and slow parallax and scroll reveals that honor reduced-motion settings. Three live demos show the layout, including a photography-first safari lodge variation, and you can add the template to a project with the VibeFather command line.
 
-### How do I build a safari lodge website with AI?
+### How do I build a safari lodge website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add safari-lodge-website, replace [BRAND], [REGION], [SUITES] and [RATE_FROM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Safari Lodge Website demo?
+### Which AI model built the Safari Lodge Website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Photo safari lodge case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Safari lodge case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Safari Lodge Website template use?
-Safari Lodge Website is a single-page site built with React, Tailwind CSS and Motion, with parallax, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Safari Lodge Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Safari Lodge Website template free to use?
-Safari Lodge Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Safari Lodge Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Safari Lodge Website template work on mobile?
 Yes. Every Safari Lodge Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

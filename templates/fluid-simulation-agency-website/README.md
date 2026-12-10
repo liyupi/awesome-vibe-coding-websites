@@ -11,7 +11,7 @@ A kinetic creative agency website driven by a full-viewport real-time WebGL Navi
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
 | Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md), Neon |
 | Effects | Webgl Fluid, Scroll Color Shift, Cursor Reactive |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
@@ -77,17 +77,17 @@ Commercial and client work with the Fluid Simulation Agency Website template nee
 ### How do I add my own case studies to the Selected Work section?
 The Fluid Simulation Agency Website template ships with four interactive case cards, each with a code-drawn animated preview and a detail drawer. Replace the project entries in the content file with your own titles, descriptions and links, and keep the previews as generated Canvas or SVG animation or point them at your own visuals. The fluid palette shifts per section as visitors scroll, so check each new card against the active dye colors.
 
-### How do I build a fluid simulation agency website with AI?
+### How do I build a fluid simulation agency website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fluid-simulation-agency-website, replace [BRAND], [CITY], [STUDIO_TAGLINE] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Fluid Simulation Agency Website demo?
+### Which AI model built the Fluid Simulation Agency Website template demo?
 The SOLSTICE MOTION (Kinetic Brand & Audio Lab) case was built by GPT-6.2 Sol in Codex; the KINETIK LAB (Creative Tech Studio) case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Fluid Simulation Agency Website template use?
-Fluid Simulation Agency Website is a single-page site built with React, Vite and Webgl, with webgl fluid, scroll color shift and cursor reactive. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Fluid Simulation Agency Website is a single-page website template tailored for showcasing work and convert leads, built with React, Vite and Webgl and webgl fluid, scroll color shift and cursor reactive. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Fluid Simulation Agency Website template free to use?
-Fluid Simulation Agency Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Fluid Simulation Agency Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Fluid Simulation Agency Website template work on mobile?
 Yes. Every Fluid Simulation Agency Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

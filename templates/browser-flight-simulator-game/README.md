@@ -84,17 +84,17 @@ Yes. The Browser Flight Simulator Game is built around four variables: BRAND for
 ### Does the Browser Flight Simulator Game need 3D models, audio files or a server to run?
 No. The Browser Flight Simulator Game builds every island, beach, pine forest, harbor town, lighthouse, runway, cloud and the aircraft procedurally in Three.js, with a custom ocean shader for waves and shoreline foam. Propeller, wind, ring chime and mail drop sounds are synthesized in the browser with Web Audio. The build is static files, so there is no backend and no external asset downloads.
 
-### How do I build a browser flight simulator game with AI?
+### How do I build a browser flight simulator game template with AI?
 Copy the prompt from this page or run npx vibefather add browser-flight-simulator-game, replace [BRAND], [ARCHIPELAGO_NAME], [AIRCRAFT_NAME] and [HARBOR_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Browser Flight Simulator Game demo?
+### Which AI model built the Browser Flight Simulator Game template demo?
 The Golden-hour coastal archipelago case was built by GLM-5.4 in ZCode; the Nordic fjord mailplane run case was built by GPT-6.2 Sol in Codex; the Golden-hour coastal archipelago case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Browser Flight Simulator Game template use?
-Browser Flight Simulator Game is a single-page site built with React, Three.js and Tailwind CSS, with generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Browser Flight Simulator Game is a single-page website template tailored for fun & play and showcasing work, built with Three.js, Tailwind CSS and React and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Browser Flight Simulator Game template for a client or a business?
-The Browser Flight Simulator Game prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Browser Flight Simulator Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Browser Flight Simulator Game template work on mobile?
 Yes. Every Browser Flight Simulator Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

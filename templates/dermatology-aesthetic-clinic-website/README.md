@@ -78,17 +78,17 @@ The Dermatology Aesthetic Clinic Website template handles booking entirely clien
 ### How do I replace the sample photography with photos of my own clinic?
 The Dermatology Aesthetic Clinic Website template uses six architectural daylight photographs: a reception sanctuary hero, a treatment suite, an apothecary still-life, an oak consultation lounge and two environmental specialist portraits. Replace the image files in the public images folder with your own clinic photography, keeping the same aspect ratios and calm daylight treatment. The prompt deliberately avoids tight face close-ups and sterile clinical stock, so keep that direction when you swap them.
 
-### How do I build a dermatology aesthetic clinic website with AI?
+### How do I build a dermatology aesthetic clinic website template with AI?
 Copy the prompt from this page or run npx vibefather add dermatology-aesthetic-clinic-website, replace [BRAND], [CITY], [HERO_HEADLINE] and [CONSULTATION_FEE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Dermatology Aesthetic Clinic Website demo?
+### Which AI model built the Dermatology Aesthetic Clinic Website template demo?
 The Portland architectural skin clinic case was built by GLM-5.4 in ZCode; the Zurich modern dermatology sanctuary case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Dermatology Aesthetic Clinic Website template use?
-Dermatology Aesthetic Clinic Website is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, micro-interactions and tabs. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Dermatology Aesthetic Clinic Website is a single-page website template tailored for book appointments and promote brand, built with Tailwind CSS, React and Vite and scroll animation, micro-interactions and tabs. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Dermatology Aesthetic Clinic Website template for a client or a business?
-The Dermatology Aesthetic Clinic Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Dermatology Aesthetic Clinic Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Dermatology Aesthetic Clinic Website template work on mobile?
 Yes. Every Dermatology Aesthetic Clinic Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

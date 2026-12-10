@@ -11,7 +11,7 @@ A home search portal built around the two things people actually do: scan a list
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -83,19 +83,19 @@ The Property Search Map Portal listing page includes a mortgage estimate with sl
 ### Can I use the Property Search Map Portal template for a client's real estate website?
 Commercial and client use of the Property Search Map Portal needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I build a property search map portal with AI?
+### How do I build a property search map portal website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add property-search-map-portal, replace [BRAND], [CITY] and [AGENT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Property Search Map Portal demo?
+### Which AI model built the Property Search Map Portal website template demo?
 The Rivermont home search case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Bayport home search portal case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Property Search Map Portal template use?
-Property Search Map Portal is a 3-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Property Search Map Portal website template use?
+Property Search Map Portal is a 3-page website template tailored for data & metrics and lead generation, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Property Search Map Portal template free to use?
-Property Search Map Portal is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Property Search Map Portal website template free to use?
+Property Search Map Portal is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Property Search Map Portal template work on mobile?
+### Does the Property Search Map Portal website template work on mobile?
 Yes. Every Property Search Map Portal build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

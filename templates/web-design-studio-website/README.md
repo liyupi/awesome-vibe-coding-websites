@@ -13,7 +13,7 @@ A site for a small studio that designs and builds websites, written to sell fixe
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Agency](../../types/agency.md) |
 | Style | [Playful](../../styles/playful.md), [Swiss](../../styles/swiss.md) |
-| Effects | Drag & Physics, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Drag & Physics, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -83,17 +83,17 @@ VibeFather has free template prompts you can build with an AI coding agent for p
 ### How do the before and after case study sliders and sample results work on the Web Design Studio Website template?
 Each case study on the Web Design Studio Website template pairs a dated layout with its redesign in a slider the visitor drags to compare the two. The measured results beside each case study are marked as sample numbers, so replace them with your own figures and swap the case study content for real projects before the site goes live.
 
-### How do I build a web design studio website with AI?
+### How do I build a web design studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add web-design-studio-website, replace [BRAND], [CITY] and [LAUNCH_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Web Design Studio Website demo?
+### Which AI model built the Web Design Studio Website template demo?
 The Seattle web studio case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Austin web studio case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Web Design Studio Website template use?
-Web Design Studio Website is a single-page site built with React, Tailwind CSS and Motion, with drag & physics, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Web Design Studio Website is a single-page website template tailored for lead generation and selling online, built with Tailwind CSS, React and Motion and scroll animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Web Design Studio Website template free to use?
-Web Design Studio Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Web Design Studio Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Web Design Studio Website template work on mobile?
 Yes. Every Web Design Studio Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

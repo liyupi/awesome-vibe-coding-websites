@@ -76,17 +76,17 @@ Nowhere on its own. The order-for-pickup form in the Independent Bookstore Websi
 ### How do the events calendar and open-now hours work?
 The Independent Bookstore Website template names events by weekday and draws each one as a ticket-stub card, so you edit the event list in the content file rather than a calendar system. The open-now indicator reads the hours table against the visitor's clock, so set accurate hours for each day or the pill will show the shop as closed.
 
-### How do I build an independent bookstore website with AI?
+### How do I build an independent bookstore website template with AI?
 Copy the prompt from this page or run npx vibefather add independent-bookstore-website, replace [SHOP], [CITY] and [GENRE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Independent Bookstore Website demo?
+### Which AI model built the Independent Bookstore Website template demo?
 The Sci-fi specialty bookstore case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Corner indie bookstore case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Independent Bookstore Website template use?
-Independent Bookstore Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Independent Bookstore Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Independent Bookstore Website template for a client or a business?
-The Independent Bookstore Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Independent Bookstore Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Independent Bookstore Website template work on mobile?
 Yes. Every Independent Bookstore Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

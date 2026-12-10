@@ -78,17 +78,17 @@ Slide 04 of the Team Onboarding Handbook Deck is a filterable who-to-ask directo
 ### Is the Team Onboarding Handbook Deck free to use and can I run it for my own studio?
 The Team Onboarding Handbook Deck prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, including onboarding decks for a company or a client, needs a VibeFather Pro license, which also includes the source code of the demos. You can install the template with npx vibefather add team-onboarding-handbook-deck and edit the content file for your studio.
 
-### How do I build a team onboarding handbook deck with AI?
+### How do I build a team onboarding handbook deck template with AI?
 Copy the prompt from this page or run npx vibefather add team-onboarding-handbook-deck, replace [BRAND], [WELCOME_TITLE], [BUDDY_NAME] and [STUDIO_LOCATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Team Onboarding Handbook Deck demo?
+### Which AI model built the Team Onboarding Handbook Deck template demo?
 The Distributed engineering guild onboarding case was built by GLM-5.4 in ZCode; the Remote-first design studio handbook case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Team Onboarding Handbook Deck template use?
-Team Onboarding Handbook Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Team Onboarding Handbook Deck is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Team Onboarding Handbook Deck template for a client or a business?
-The Team Onboarding Handbook Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Team Onboarding Handbook Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Team Onboarding Handbook Deck template work on mobile?
 Yes. Every Team Onboarding Handbook Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

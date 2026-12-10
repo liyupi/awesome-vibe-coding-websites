@@ -11,9 +11,9 @@ A lookbook for an invented fashion label, built like a printed issue: near-monoc
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Landing Page](../../types/landing-page.md), [Portfolio](../../types/portfolio.md) |
-| Style | [Editorial](../../styles/editorial.md), [Brutalist](../../styles/brutalist.md), [Minimal](../../styles/minimal.md) |
-| Effects | Parallax, Scroll Animation, Micro-interactions |
+| Site type | [Portfolio](../../types/portfolio.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Brutalist](../../styles/brutalist.md) |
+| Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -101,17 +101,17 @@ No. The Fashion Lookbook Website draws the campaign film slot in code as an hone
 ### How do I use the Fashion Lookbook Website for a client project?
 Commercial and client use of the Fashion Lookbook Website needs Pro, which also gives you the full prompt and the source code of the demos. Free access covers the brief, stack and variables publicly, and free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. Start by swapping BRAND, COLLECTION, SEASON and ACCENT, then replace the photographs and credits.
 
-### How do I build a fashion lookbook website with AI?
+### How do I build a fashion lookbook website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fashion-lookbook-website, replace [BRAND], [COLLECTION], [SEASON] and [ACCENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Fashion Lookbook Website demo?
+### Which AI model built the Fashion Lookbook Website template demo?
 The Tailoring capsule label case was built by MiniMax M4 in MiniMax Code; the Fashion lookbook case was built by GLM-5.4 in ZCode; the Fashion lookbook case was built by GPT-6.2 Sol in Codex; the Tailoring capsule label case was built by Kimi K3.1 Pro in Kimi Code; the Tailoring capsule label case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Fashion lookbook case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Fashion Lookbook Website template use?
-Fashion Lookbook Website is a single-page site built with React, Tailwind CSS and Motion, with parallax, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Fashion Lookbook Website is a single-page website template tailored for showcasing work and product launches, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Fashion Lookbook Website template free to use?
-Fashion Lookbook Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Fashion Lookbook Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Fashion Lookbook Website template work on mobile?
 Yes. Every Fashion Lookbook Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

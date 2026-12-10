@@ -11,7 +11,7 @@ An editorial, gesture-driven personal brand website for a fictional young racing
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Portfolio](../../types/portfolio.md), [3d Experience](../../types/3d-experience.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [3D Experience](../../types/3d-experience.md) |
 | Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
 | Effects | 3D / WebGL, Scroll Scrub |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + three + lucide-react |
@@ -84,17 +84,17 @@ The Racing Driver Personal Website template builds a sculpted full-face helmet e
 ### How do I add my own race calendar, results and merch to the Racing Driver Personal Website?
 Edit the driver data file in the Racing Driver Personal Website template: it holds the fictional profile stats, eight circuits, round results, points, lap telemetry path, behind-the-scenes stories, partners and store SKUs. Replace those entries with your own season, then check the globe calendar, points chart and cart drawer still read correctly on desktop and at 390px mobile.
 
-### How do I build a racing driver personal website with AI?
+### How do I build a racing driver personal website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add racing-driver-personal-website, replace [DRIVER_NAME], [CAR_NUMBER], [TEAM_NAME] and [SERIES_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Racing Driver Personal Website demo?
+### Which AI model built the Racing Driver Personal Website template demo?
 The Tomasz Lind #19 (Nordring Racing) case was built by GPT-6.2 Sol in Codex; the Kaelen Vance #47 (Voltara Motorsport) case was built by Gemini 4 Neon in Antigravity; the Kaelen Vance #47 (Voltara Motorsport) case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Racing Driver Personal Website template use?
-Racing Driver Personal Website is a single-page site built with React, Three.js, Vite and Webgl, with 3d / webgl and scroll scrub. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Racing Driver Personal Website is a single-page website template tailored for personal branding and showcase, built with Three.js, React, Vite and Webgl and 3d / webgl and scroll scrub. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Racing Driver Personal Website template free to use?
-Racing Driver Personal Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Racing Driver Personal Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Racing Driver Personal Website template work on mobile?
 Yes. Every Racing Driver Personal Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

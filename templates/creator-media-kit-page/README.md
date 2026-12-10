@@ -84,19 +84,19 @@ The audience charts and stats on the Creator Media Kit Page template are illustr
 ### Can I use the Creator Media Kit Page template for a newsletter writer or educator instead of a video creator?
 Yes. The Creator Media Kit Page template is built for independent video makers, newsletter writers, educators, and creative personalities. Set CREATOR_NICHE to your subject and AUDIENCE to your readers or students, then rewrite the channel formats, partnership cases, and rate packages to match your formats. The two live demos show the same layout applied to small-space gardening and seasonal home cooking.
 
-### How do I build a creator media kit page with AI?
+### How do I build a creator media kit page website template with AI?
 Copy the prompt from this page or run npx vibefather add creator-media-kit-page, replace [BRAND], [CREATOR_NICHE], [AUDIENCE] and [LOCATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Creator Media Kit Page demo?
+### Which AI model built the Creator Media Kit Page website template demo?
 The Small-space gardening case was built by Kimi K3.1 Pro in Kimi Code; the Seasonal home cooking case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Creator Media Kit Page template use?
-Creator Media Kit Page is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Creator Media Kit Page website template use?
+Creator Media Kit Page is a single-page website template tailored for personal branding and lead generation, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Creator Media Kit Page template for a client or a business?
-The Creator Media Kit Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Creator Media Kit Page website template for a client or a business?
+The Creator Media Kit Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Creator Media Kit Page template work on mobile?
+### Does the Creator Media Kit Page website template work on mobile?
 Yes. Every Creator Media Kit Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

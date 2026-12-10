@@ -73,17 +73,17 @@ The simulator in the Photonic AI Interconnect Chip Deck compares copper SerDes a
 ### What should I edit first to turn this deck into my own optical hardware pitch?
 Start with the five variables in the content file: [BRAND], [BRAND_SLUG], [CHIP_CODE], [ROUND_BADGE] and [HERO_SPEC]. Then replace the waveguide die layout labels, the foundry yield progression milestones and the hyperscaler design-win economics with your own tape-out history and customer pipeline. The Photonic AI Interconnect Chip Deck keeps all copy in one content file so the swap does not touch the interactive components.
 
-### How do I build a photonic AI interconnect chip deck with AI?
+### How do I build a photonic AI interconnect chip deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add photonic-ai-interconnect-chip-deck, replace [BRAND], [BRAND_SLUG], [CHIP_CODE] and [ROUND_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Photonic AI Interconnect Chip Deck demo?
+### Which AI model built the Photonic AI Interconnect Chip Deck template demo?
 The LumenDie — 64T Silicon Photonics Fabric case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Photonic AI Interconnect Chip Deck template use?
-Photonic AI Interconnect Chip Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Photonic AI Interconnect Chip Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Photonic AI Interconnect Chip Deck template free to use?
-Photonic AI Interconnect Chip Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Photonic AI Interconnect Chip Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Photonic AI Interconnect Chip Deck template work on mobile?
 Yes. Every Photonic AI Interconnect Chip Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

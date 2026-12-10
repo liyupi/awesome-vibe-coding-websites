@@ -75,17 +75,17 @@ The cohort table on the Coding Bootcamp Website template shows three sample coho
 ### What should I check before publishing the Coding Bootcamp Website template?
 Replace the invented school and program, then rewrite the outcomes block and tuition cards so every sample stat and disclaimer is accurate or removed, since the template labels them as samples. Swap the three AI-generated instructor portraits for real staff photos and update their bios, connect the application form to a real inbox, and read the FAQ so it matches your admissions process.
 
-### How do I build a coding bootcamp website with AI?
+### How do I build a coding bootcamp website template with AI?
 Copy the prompt from this page or run npx vibefather add coding-bootcamp-website, replace [SCHOOL] and [PROGRAM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Coding Bootcamp Website demo?
+### Which AI model built the Coding Bootcamp Website template demo?
 The Data analytics bootcamp case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Full-stack web bootcamp case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Coding Bootcamp Website template use?
-Coding Bootcamp Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Coding Bootcamp Website is a single-page website template tailored for lead generation and selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Coding Bootcamp Website template for a client or a business?
-The Coding Bootcamp Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Coding Bootcamp Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Coding Bootcamp Website template work on mobile?
 Yes. Every Coding Bootcamp Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

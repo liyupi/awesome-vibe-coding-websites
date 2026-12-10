@@ -96,17 +96,17 @@ The Sales CRM Dashboard template is a Pro template, and commercial or client wor
 ### Are there CRM dashboard examples I can open before building my own?
 Five live demos of the Sales CRM Dashboard template are published, built from the same prompt by GLM-5.3, DeepSeek V4.1 Flash, MiniMax M4, Kimi K3.1 Pro and GLM-5.4. Four show a B2B sales team CRM and one shows an agency pipeline CRM, so you can compare how each model handled the kanban, table and charts.
 
-### How do I build a sales CRM dashboard with AI?
+### How do I build a sales CRM dashboard template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add sales-crm-dashboard, replace [BRAND], [TEAM], [FOCUS] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Sales CRM Dashboard demo?
+### Which AI model built the Sales CRM Dashboard template demo?
 The B2B sales team CRM case was built by MiniMax M4 in MiniMax Code; the B2B sales team CRM case was built by GLM-5.4 in ZCode; the B2B sales team CRM case was built by Kimi K3.1 Pro in Kimi Code; the Agency pipeline CRM case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the B2B sales team CRM case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Sales CRM Dashboard template use?
-Sales CRM Dashboard is a single-page site built with React, Tailwind CSS and Motion, with drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Sales CRM Dashboard is a single-page website template tailored for data & metrics, built with Tailwind CSS, React and Motion and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Sales CRM Dashboard template free to use?
-Sales CRM Dashboard is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Sales CRM Dashboard is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Sales CRM Dashboard template work on mobile?
 Yes. Every Sales CRM Dashboard build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

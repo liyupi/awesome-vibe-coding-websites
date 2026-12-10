@@ -17,7 +17,7 @@ Brand, positioning, location, audience, specialty, and contact email are variabl
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
 | Effects | Page Transitions, Scroll Animation, Micro-interactions |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 4 + motion + lucide-react |
@@ -97,17 +97,17 @@ Commercial and client use of the Video Production Company Website template needs
 ### What should I change first in the Video Production Company Website template?
 Start with the BRAND, TAGLINE, LOCATION, SPECIALTY, AUDIENCE, and CONTACT_EMAIL variables, then rewrite the six project records, services, sample prices, process steps, and inquiry options in the content file. The template's default identity is a commercial and branded-documentary studio, so a different focus needs every project, client, and detail replaced. Check the hero reel, the filterable work archive, and the brief form on a phone before publishing.
 
-### How do I build a video production company website with AI?
+### How do I build a video production company website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add video-production-company-website, replace [BRAND], [TAGLINE], [LOCATION] and [SPECIALTY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Video Production Company Website demo?
+### Which AI model built the Video Production Company Website template demo?
 The Commercial film studio case was built by MiniMax M4 in MiniMax Code; the Commercial film studio case was built by GLM-5.4 in ZCode; the Commercial film studio case was built by Kimi K3.1 Pro in Kimi Code; the Event film collective case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Video Production Company Website template use?
-Video Production Company Website is a 5-page site built with React, Tailwind CSS and Motion, with page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Video Production Company Website is a 5-page website template tailored for lead generation and showcasing work, built with Tailwind CSS, React and Motion and page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Video Production Company Website template free to use?
-Video Production Company Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Video Production Company Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Video Production Company Website template work on mobile?
 Yes. Every Video Production Company Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

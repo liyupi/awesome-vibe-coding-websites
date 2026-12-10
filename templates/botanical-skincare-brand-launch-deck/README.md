@@ -78,17 +78,17 @@ The Botanical Skincare Brand Launch Deck ships with four original Nano Banana ph
 ### Do I need a Pro membership to use the Botanical Skincare Brand Launch Deck for a client pitch?
 Yes. The Botanical Skincare Brand Launch Deck is a Pro template, and commercial or client work needs Pro. Pro members see the full prompt and get the demo source code, while the brief, stack and variables are public. Every DESIGN.md is free to read under CC BY-NC 4.0, and free templates' prompts are for personal, non-commercial use only.
 
-### How do I build a botanical skincare brand launch deck with AI?
+### How do I build a botanical skincare brand launch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add botanical-skincare-brand-launch-deck, replace [BRAND], [COLLECTION_NAME], [CITY_ORIGIN] and [RAISE_TARGET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Botanical Skincare Brand Launch Deck demo?
+### Which AI model built the Botanical Skincare Brand Launch Deck template demo?
 The Soraia Skin — Kyoto Apothecary Deck case was built by GLM-5.4 in ZCode; the Verdena — Botanical Retail Pitch case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Botanical Skincare Brand Launch Deck template use?
-Botanical Skincare Brand Launch Deck is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Botanical Skincare Brand Launch Deck is a single-page website template tailored for fundraising & pitches and product launches, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Botanical Skincare Brand Launch Deck template free to use?
-Botanical Skincare Brand Launch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Botanical Skincare Brand Launch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Botanical Skincare Brand Launch Deck template work on mobile?
 Yes. Every Botanical Skincare Brand Launch Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

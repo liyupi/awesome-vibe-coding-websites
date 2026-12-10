@@ -17,7 +17,7 @@ This template suits night markets, food-truck rallies, lantern festivals, and cu
 | | |
 |---|---|
 | Category | [Events & Communities](../../README.md#events--communities) |
-| Site type | [Event](../../types/event.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Event](../../types/event.md) |
 | Style | [Playful](../../styles/playful.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -83,19 +83,19 @@ The vendor application form validates entries and saves them to the browser's lo
 ### Is the Night Market Food Festival template free, and what do I need to run it?
 The Night Market Food Festival template is free, and its prompt and DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Commercial or client use needs Pro, which also includes the demo source code. It builds to static files with Vite, React, Tailwind CSS and Motion, so it can be hosted anywhere that serves static sites.
 
-### How do I build a night market food festival with AI?
+### How do I build a night market food festival website template with AI?
 Copy the prompt from this page or run npx vibefather add night-market-food-festival, replace [BRAND], [CITY], [VENUE] and [HOURS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Night Market Food Festival demo?
+### Which AI model built the Night Market Food Festival website template demo?
 The Winter street-food market case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Lantern Row Night Market case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Night Market Food Festival template use?
-Night Market Food Festival is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Night Market Food Festival website template use?
+Night Market Food Festival is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Night Market Food Festival template for a client or a business?
-The Night Market Food Festival prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Night Market Food Festival website template for a client or a business?
+The Night Market Food Festival website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Night Market Food Festival template work on mobile?
+### Does the Night Market Food Festival website template work on mobile?
 Yes. Every Night Market Food Festival build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

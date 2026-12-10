@@ -77,19 +77,19 @@ Set the four variables: BRAND for the bathhouse name, FJORD_LOCATION for the coa
 ### Is there a free AI prompt for a sauna or cold plunge bathhouse website?
 No free prompt for this bathhouse design is published. The Nordic Timber Sauna Bathhouse template is Pro: its brief, stack and variables are shown publicly, and the full prompt and demo source code come with Pro membership. Free templates on VibeFather publish their prompts for personal, non-commercial use under CC BY-NC 4.0. Two live demos, Kald & Ved built with Gemini 4 Neon in Antigravity and Sisu Pier built with GPT-6.2 Sol in Codex, show how the same prompt renders.
 
-### How do I build a nordic timber sauna bathhouse with AI?
+### How do I build a nordic timber sauna bathhouse website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add nordic-timber-sauna-bathhouse, replace [BRAND], [FJORD_LOCATION], [HERO_HEADLINE] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Nordic Timber Sauna Bathhouse demo?
+### Which AI model built the Nordic Timber Sauna Bathhouse website template demo?
 The Sisu Pier — Archipelago Bathhouse case was built by GPT-6.2 Sol in Codex; the Kald & Ved — Fjord Sauna case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Nordic Timber Sauna Bathhouse template use?
-Nordic Timber Sauna Bathhouse is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Nordic Timber Sauna Bathhouse website template use?
+Nordic Timber Sauna Bathhouse is a single-page website template tailored for bookings & reservations and wellness, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Nordic Timber Sauna Bathhouse template free to use?
-Nordic Timber Sauna Bathhouse is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Nordic Timber Sauna Bathhouse website template free to use?
+Nordic Timber Sauna Bathhouse is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Nordic Timber Sauna Bathhouse template work on mobile?
+### Does the Nordic Timber Sauna Bathhouse website template work on mobile?
 Yes. Every Nordic Timber Sauna Bathhouse build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

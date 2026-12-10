@@ -73,17 +73,17 @@ The Open Source DevTool Growth Pitch Deck template ships with a print stylesheet
 ### Which AI coding agents can build this investor deck from the prompt?
 The live ForgeKit OSS demo of the Open Source DevTool Growth Pitch Deck was built with Gemini 4 Neon in Antigravity. The prompt is written for any AI coding agent that can run a Vite, React and Tailwind CSS project, including Claude Code, Codex, Cursor, Windsurf, GitHub Copilot and Gemini CLI. Comparison pages on VibeFather show how different models handled the same prompt.
 
-### How do I build an open source DevTool growth pitch deck with AI?
+### How do I build an open source DevTool growth pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add open-source-devtool-growth-pitch-deck, replace [BRAND], [BRAND_SLUG], [CLI_CMD] and [ROUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Open Source DevTool Growth Pitch Deck demo?
+### Which AI model built the Open Source DevTool Growth Pitch Deck template demo?
 The ForgeKit OSS — Open-Core Build Runtime case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Open Source DevTool Growth Pitch Deck template use?
-Open Source DevTool Growth Pitch Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Open Source DevTool Growth Pitch Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Open Source DevTool Growth Pitch Deck template free to use?
-Open Source DevTool Growth Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Open Source DevTool Growth Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Open Source DevTool Growth Pitch Deck template work on mobile?
 Yes. Every Open Source DevTool Growth Pitch Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

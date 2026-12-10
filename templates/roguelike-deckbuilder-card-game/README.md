@@ -13,7 +13,7 @@ A complete browser-playable roguelike deckbuilder set on a storm-wrecked chain o
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Web App](../../types/web-app.md), [Browser Game](../../types/game.md) |
 | Style | [Dark](../../styles/dark.md), Nautical, Tactical |
-| Effects | Card Animations, Procedural Svg, Interactive Map |
+| Effects | Card Animations, Procedural SVG, Interactive Map |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -84,17 +84,17 @@ The Roguelike Deckbuilder Card Game template persists each run in localStorage, 
 ### How do I add or rebalance cards in the Roguelike Deckbuilder Card Game template?
 Cards and relics live in the catalog file, where each entry defines suit, rarity, cost, base stats, upgraded (+) stats and an SVG emblem. To add a card, write a new entry in the same shape and draw its emblem in the art component; the combat engine reads the catalog for damage previews, card rewards and the compendium, so no other wiring is needed.
 
-### How do I build a roguelike deckbuilder card game with AI?
+### How do I build a roguelike deckbuilder card game template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add roguelike-deckbuilder-card-game, replace [BRAND], [HERO_NAME], [WORLD_NAME] and [STUDIO_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Roguelike Deckbuilder Card Game demo?
+### Which AI model built the Roguelike Deckbuilder Card Game template demo?
 The Beacon Drift · Warden Corvus case was built by GPT-6.2 Sol in Codex; the Lantern Spire · Keeper Mira case was built by Gemini 4 Neon in Antigravity; the Lantern Spire · Keeper Mira case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Roguelike Deckbuilder Card Game template use?
-Roguelike Deckbuilder Card Game is a single-page site built with React, Vite and Typescript, with card animations, procedural svg and interactive map. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Roguelike Deckbuilder Card Game is a single-page website template tailored for play game and entertainment, built with React, Vite and Typescript and card animations, procedural svg and interactive map. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Roguelike Deckbuilder Card Game template free to use?
-Roguelike Deckbuilder Card Game is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Roguelike Deckbuilder Card Game is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Roguelike Deckbuilder Card Game template work on mobile?
 Yes. Every Roguelike Deckbuilder Card Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

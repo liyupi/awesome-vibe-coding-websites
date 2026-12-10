@@ -84,17 +84,17 @@ No. The Personal Budget Dashboard runs entirely in your browser with localStorag
 ### What can I change first in the Personal Budget Dashboard template?
 Start with the five variables: BRAND for the wordmark and storage namespace, OWNER_NAME, BUDGET_CONTEXT, CURRENCY and SAMPLE_MONTH. Then adjust the eight category budgets and the sample transactions to match your own month. The Overview, Transactions and Goals views share the same state, so edits update the summary, donut, daily chart and progress bars together.
 
-### How do I build a personal budget dashboard with AI?
+### How do I build a personal budget dashboard template with AI?
 Copy the prompt from this page or run npx vibefather add personal-budget-dashboard, replace [BRAND], [OWNER_NAME], [BUDGET_CONTEXT] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Personal Budget Dashboard demo?
+### Which AI model built the Personal Budget Dashboard template demo?
 The Two-income household case was built by Kimi K3.1 Pro in Kimi Code; the Freelance illustration budget case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Personal Budget Dashboard template use?
-Personal Budget Dashboard is a 3-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Personal Budget Dashboard is a 3-page website template tailored for data & metrics and productivity, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Personal Budget Dashboard template for a client or a business?
-The Personal Budget Dashboard prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Personal Budget Dashboard template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Personal Budget Dashboard template work on mobile?
 Yes. Every Personal Budget Dashboard build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

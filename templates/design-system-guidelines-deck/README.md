@@ -78,17 +78,17 @@ The Design System Guidelines Deck suits design and frontend teams walking throug
 ### What do I need before I can use the Design System Guidelines Deck prompt?
 The Design System Guidelines Deck is a Pro template. Pro members see the full prompt and get the source code of the demos, then run the prompt in an AI coding agent such as Claude Code, Codex, Cursor, Windsurf or Gemini CLI. You also need your own tokens, type scale and component rules ready to drop into the BRAND, MANIFESTO, LEAD_AUTHOR, TOKEN_PREFIX and SYSTEM_VERSION variables.
 
-### How do I build a design system guidelines deck with AI?
+### How do I build a design system guidelines deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add design-system-guidelines-deck, replace [BRAND], [SYSTEM_VERSION], [LEAD_AUTHOR] and [MANIFESTO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Design System Guidelines Deck demo?
+### Which AI model built the Design System Guidelines Deck template demo?
 The Industrial hardware brand guidelines case was built by GLM-5.4 in ZCode; the Swiss UI design system handbook case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Design System Guidelines Deck template use?
-Design System Guidelines Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Design System Guidelines Deck is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Design System Guidelines Deck template free to use?
-Design System Guidelines Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Design System Guidelines Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Design System Guidelines Deck template work on mobile?
 Yes. Every Design System Guidelines Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

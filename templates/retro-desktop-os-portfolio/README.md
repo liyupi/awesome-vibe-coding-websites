@@ -115,19 +115,19 @@ The Retro Desktop OS Portfolio demos were built by Claude Opus 5.5 in Cursor, Ge
 ### What should I change first in the Retro Desktop OS Portfolio template?
 Start with the five variables: BRAND sets the shell name in the boot log, start menu banner and desktop watermark, while OWNER_NAME, DISCIPLINE, CITY and CONTACT_EMAIL drive the About copy and the Contact window. Then rewrite the six projects and their previews in the content file so the Work browser shows your own work. Check the stacked accordion layout on a phone and confirm the reduced-motion path skips the boot.
 
-### How do I build a retro desktop OS portfolio with AI?
+### How do I build a retro desktop OS portfolio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add retro-desktop-os-portfolio, replace [BRAND], [OWNER_NAME], [DISCIPLINE] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Retro Desktop OS Portfolio demo?
+### Which AI model built the Retro Desktop OS Portfolio website template demo?
 The Motion designer portfolio case was built by MiniMax M4 in MiniMax Code; the Motion designer portfolio case was built by GLM-5.4 in ZCode; the Motion designer portfolio case was built by Gemini 4 Carbon in Cursor; the Motion designer portfolio case was built by Kimi K3.1 Pro in Kimi Code; the Motion designer portfolio case was built by Claude Opus 5.5 in Cursor; the Illustrator portfolio case was built by Claude Opus 5.5 in Cursor; the Motion designer portfolio case was built by GPT-6 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Retro Desktop OS Portfolio template use?
-Retro Desktop OS Portfolio is a single-page site built with React, Tailwind CSS and Motion, with text animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Retro Desktop OS Portfolio website template use?
+Retro Desktop OS Portfolio is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS, React and Motion and text animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Retro Desktop OS Portfolio template free to use?
-Retro Desktop OS Portfolio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Retro Desktop OS Portfolio website template free to use?
+Retro Desktop OS Portfolio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Retro Desktop OS Portfolio template work on mobile?
+### Does the Retro Desktop OS Portfolio website template work on mobile?
 Yes. Every Retro Desktop OS Portfolio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

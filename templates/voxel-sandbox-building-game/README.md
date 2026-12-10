@@ -76,17 +76,17 @@ The Voxel Sandbox Building Game hotbar holds 12 pastel materials: Mint Turf, Pea
 ### Is the Voxel Sandbox Building Game free to use, and can I rename the world and village?
 The Voxel Sandbox Building Game is a free template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, while commercial or client work needs a VibeFather Pro license. You set BRAND for the sandbox title, VILLAGE_NAME for the sunset village and WORLD_SEED for the default terrain, then rewrite the headlines and labels to match your own names.
 
-### How do I build a voxel sandbox building game with AI?
+### How do I build a voxel sandbox building game template with AI?
 Copy the prompt from this page or run npx vibefather add voxel-sandbox-building-game, replace [BRAND], [VILLAGE_NAME] and [WORLD_SEED] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Voxel Sandbox Building Game demo?
+### Which AI model built the Voxel Sandbox Building Game template demo?
 The Sorbet terrace coastal valley case was built by GPT-6.2 Sol in Codex; the Pastel lakeside sunset village case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Voxel Sandbox Building Game template use?
-Voxel Sandbox Building Game is a single-page site built with React, Three.js and Tailwind CSS, with generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Voxel Sandbox Building Game is a single-page website template tailored for fun & play and showcasing work, built with Three.js, Tailwind CSS and React and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Voxel Sandbox Building Game template for a client or a business?
-The Voxel Sandbox Building Game prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Voxel Sandbox Building Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Voxel Sandbox Building Game template work on mobile?
 Yes. Every Voxel Sandbox Building Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

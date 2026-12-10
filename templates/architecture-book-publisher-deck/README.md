@@ -11,7 +11,7 @@ A refined museum-monograph 16:9 interactive web presentation deck crafted for in
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md) |
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,17 +73,17 @@ The Architecture Book Publisher Deck includes a live Offset Print-Run & Collecto
 ### How do I navigate the Architecture Book Publisher Deck during a pitch, and what is the keyboard grid for?
 The Architecture Book Publisher Deck is a 16:9 presentation stage driven by the keyboard: left and right arrows and Space move between the 10 slides, Home and End jump to the first and last, G opens the Slide Overview Grid and N shows Presenter Notes. On a 390x844 phone the slides stack vertically, so the same deck reads as a scrolling catalog page.
 
-### How do I build an architecture book publisher deck with AI?
+### How do I build an architecture book publisher deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architecture-book-publisher-deck, replace [BRAND], [BRAND_SLUG], [SEASON_LIST] and [PRINT_CRAFT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Architecture Book Publisher Deck demo?
+### Which AI model built the Architecture Book Publisher Deck template demo?
 The Quarto & Spine — Architectural Monograph Press case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Architecture Book Publisher Deck template use?
-Architecture Book Publisher Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Architecture Book Publisher Deck is a single-page website template tailored for pitch deck and media, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Architecture Book Publisher Deck template free to use?
-Architecture Book Publisher Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Architecture Book Publisher Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Architecture Book Publisher Deck template work on mobile?
 Yes. Every Architecture Book Publisher Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -13,7 +13,7 @@ Space Tech Startup Website is a deep-space marketing site for an invented small-
 | Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | Parallax, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -96,17 +96,17 @@ The launch manifest rail is content-driven: edit the milestone entries in the co
 ### Which AI coding agents built the Space Tech Startup Website demos?
 Five live demos of the Space Tech Startup Website template were built by AI coding agents: GLM-5.3 in ZCode, DeepSeek V4.1 Flash in DeepSeek Harness, MiniMax M4 in MiniMax Code, Kimi K3.1 Pro in Kimi Code and GLM-5.4 in ZCode. Four show a satellite constellation startup and one shows an orbital propellant depot. You can compare them on the page.
 
-### How do I build a space tech startup website with AI?
+### How do I build a space tech startup website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add space-tech-startup-website, replace [BRAND], [CONSTELLATION], [SERVICE] and [HQ_LINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Space Tech Startup Website demo?
+### Which AI model built the Space Tech Startup Website template demo?
 The Satellite constellation startup case was built by MiniMax M4 in MiniMax Code; the Satellite constellation startup case was built by GLM-5.4 in ZCode; the Satellite constellation startup case was built by Kimi K3.1 Pro in Kimi Code; the Orbital propellant depot case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Satellite constellation startup case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Space Tech Startup Website template use?
-Space Tech Startup Website is a single-page site built with React, Tailwind CSS and Motion, with parallax, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Space Tech Startup Website is a single-page website template tailored for fundraising & pitches and product launches, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Space Tech Startup Website template free to use?
-Space Tech Startup Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Space Tech Startup Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Space Tech Startup Website template work on mobile?
 Yes. Every Space Tech Startup Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

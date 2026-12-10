@@ -19,7 +19,7 @@ Change the brand, workspace, audience, measurement focus, and owner to make anot
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
+| Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite + React + TypeScript + Vanilla CSS + lucide-react |
@@ -105,19 +105,19 @@ The SaaS App Dashboard Starter is driven by five variables: BRAND, WORKSPACE, AU
 ### Where is my data stored in the SaaS App Dashboard Starter, and does it survive a refresh?
 The SaaS App Dashboard Starter keeps everything in browser storage and restores changes on later visits, including a saved theme and selected workspace. If storage is denied, full or holds malformed data, it recovers to valid seed state and falls back to an in-memory store, showing a compact Session only indicator. No passwords or real credentials are ever stored, and no data leaves the browser.
 
-### How do I build a SaaS app dashboard starter with AI?
+### How do I build a SaaS app dashboard starter website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add saas-app-dashboard-starter, replace [BRAND], [WORKSPACE], [AUDIENCE] and [FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the SaaS App Dashboard Starter demo?
+### Which AI model built the SaaS App Dashboard Starter website template demo?
 The Commerce operations analytics case was built by MiniMax M4 in MiniMax Code; the Subscription product analytics case was built by GLM-5.4 in ZCode; the Commerce operations analytics case was built by Gemini 4 Neon in Antigravity; the Subscription product analytics case was built by Kimi K3.1 Pro in Kimi Code; the Subscription product analytics case was built by GPT-6 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the SaaS App Dashboard Starter template use?
-SaaS App Dashboard Starter is a 11-page site built with React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the SaaS App Dashboard Starter website template use?
+SaaS App Dashboard Starter is a 11-page website template tailored for data & metrics and developer tools, built with React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the SaaS App Dashboard Starter template free to use?
-SaaS App Dashboard Starter is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the SaaS App Dashboard Starter website template free to use?
+SaaS App Dashboard Starter is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the SaaS App Dashboard Starter template work on mobile?
+### Does the SaaS App Dashboard Starter website template work on mobile?
 Yes. Every SaaS App Dashboard Starter build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

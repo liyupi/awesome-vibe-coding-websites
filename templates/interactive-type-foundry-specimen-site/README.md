@@ -73,17 +73,17 @@ The Interactive Type Foundry Specimen Site includes an Interactive Glyph Map and
 ### Can I print the specimen as an A4 poster from the browser?
 Yes. The Interactive Type Foundry Specimen Site includes a Print Specimen trigger in the sticky header and a print stylesheet that lays the active typeface showcase onto an A4 poster. Set the tester to the family, size and phrase you want, then print from the browser to get a clean proof sheet without the on-screen controls.
 
-### How do I build an interactive type foundry specimen site with AI?
+### How do I build an interactive type foundry specimen site template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add interactive-type-foundry-specimen-site, replace [BRAND], [FOUNDRY_CITY], [FAMILY_ONE] and [FAMILY_TWO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Interactive Type Foundry Specimen Site demo?
+### Which AI model built the Interactive Type Foundry Specimen Site template demo?
 The Kerne Foundry — Swiss Type Specimen case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Interactive Type Foundry Specimen Site template use?
-Interactive Type Foundry Specimen Site is a single-page site built with React and Tailwind CSS, with text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interactive Type Foundry Specimen Site is a single-page website template tailored for showcasing work and selling online, built with Tailwind CSS and React and text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Interactive Type Foundry Specimen Site template free to use?
-Interactive Type Foundry Specimen Site is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Interactive Type Foundry Specimen Site is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Interactive Type Foundry Specimen Site template work on mobile?
 Yes. Every Interactive Type Foundry Specimen Site build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

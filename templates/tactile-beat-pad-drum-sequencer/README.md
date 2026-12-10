@@ -12,7 +12,7 @@ Tactile Beat Pad Drum Sequencer is an industrial hardware-inspired browser groov
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Personal Site](../../types/personal.md), [Interactive Toy](../../types/toy.md) |
-| Style | [Minimal](../../styles/minimal.md), [Retro](../../styles/retro.md), [Swiss](../../styles/swiss.md) |
+| Style | [Retro](../../styles/retro.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Tactile Sound, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -77,19 +77,19 @@ The Tactile Beat Pad Drum Sequencer ships with four preset switches: Lo-Fi Dust,
 ### How do I rebrand the Tactile Beat Pad Drum Sequencer as my own hardware?
 Set BRAND to your product name, MODEL_CODE to the chassis silkscreen badge, DEFAULT_PRESET to the groove you want on load, and ACCENT_COLOR_NAME to your LED hue, then rewrite the labels and readouts to match. The template keeps copy in a single content file so you can swap the branding without touching the sequencer layout or audio engine.
 
-### How do I build a tactile beat pad drum sequencer with AI?
+### How do I build a tactile beat pad drum sequencer website template with AI?
 Copy the prompt from this page or run npx vibefather add tactile-beat-pad-drum-sequencer, replace [BRAND], [MODEL_CODE], [DEFAULT_PRESET] and [ACCENT_COLOR_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Tactile Beat Pad Drum Sequencer demo?
+### Which AI model built the Tactile Beat Pad Drum Sequencer website template demo?
 The Pulsebox 16 — Analog Synth Sequencer case was built by GLM-5.4 in ZCode; the Klangwerk MK-4 — Desktop Groovebox case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Tactile Beat Pad Drum Sequencer template use?
-Tactile Beat Pad Drum Sequencer is a single-page site built with React and Tailwind CSS, with tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Tactile Beat Pad Drum Sequencer website template use?
+Tactile Beat Pad Drum Sequencer is a single-page website template tailored for fun & play and showcasing work, built with Tailwind CSS and React and tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Tactile Beat Pad Drum Sequencer template for a client or a business?
-The Tactile Beat Pad Drum Sequencer prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Tactile Beat Pad Drum Sequencer website template for a client or a business?
+The Tactile Beat Pad Drum Sequencer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Tactile Beat Pad Drum Sequencer template work on mobile?
+### Does the Tactile Beat Pad Drum Sequencer website template work on mobile?
 Yes. Every Tactile Beat Pad Drum Sequencer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

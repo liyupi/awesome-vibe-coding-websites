@@ -2,7 +2,7 @@
 
 > Studio and agency sites: bold intros, service lists, selected work and contact sections.
 
-15 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+17 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -101,6 +101,20 @@
 <b><a href="../templates/3d-portal-worlds-journey">3D Portal Worlds Journey</a></b><br>
 <sub>A hands-off drift through eight code-drawn 3D worlds linked by portals, with generated ambient sound.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/3d-portal-worlds-journey/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/monolithic-architecture-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/monolithic-architecture-studio-website/69e12bab-14ef-474c-828f-1e8dbfc4e464/shot_desktop.19bab99720.webp" width="100%" alt="Monolithic Architecture Studio Website website template — live demo built by Claude Fable 5.2"></a><br>
+<b><a href="../templates/monolithic-architecture-studio-website">Monolithic Architecture Studio Website</a></b> <sup>PRO</sup><br>
+<sub>Warm limestone architectural firm website with live solar-shadow courtyard elevation canvas, Daylight/Dusk switch and blueprint drawer.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/monolithic-architecture-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/monolithic-architecture-studio-website/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/kinetic-spatial-design-agency/c00e8dda-269d-485b-885f-1d7c586e5815/shot_desktop.f9f5c85d4e.webp" width="100%" alt="Kinetic Spatial Design Agency website template — live demo built by Claude Fable 5.2"></a><br>
+<b><a href="../templates/kinetic-spatial-design-agency">Kinetic Spatial Design Agency</a></b> <sup>PRO</sup><br>
+<sub>Swiss-brutalist creative agency showcase with kinetic glass-grid hero, cursor previews, playable showreel and monograph drawer.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/kinetic-spatial-design-agency/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

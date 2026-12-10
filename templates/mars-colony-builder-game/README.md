@@ -16,7 +16,7 @@ The HUD is dark glass with one copper accent for the sol, the forecast, the stoc
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Browser Game](../../types/game.md) |
-| Style | [Dark](../../styles/dark.md), [Glass](../../styles/glass.md) |
+| Style | [Glass](../../styles/glass.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -82,17 +82,17 @@ Start with the five variables in the Mars Colony Builder Game: set BRAND, CRATER
 ### Does the Mars Colony Builder Game save progress and run without a server?
 The Mars Colony Builder Game keeps the grid and stocks in localStorage, so Resume survey continues a run after a reload. It builds to static files with no backend, no external APIs, and no server code, so you can host it on any static host. The preview uses the same tick as Advance sol, so what you see before committing is what resolves.
 
-### How do I build a mars colony builder game with AI?
+### How do I build a mars colony builder game template with AI?
 Copy the prompt from this page or run npx vibefather add mars-colony-builder-game, replace [BRAND], [CRATER], [EXPEDITION] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Mars Colony Builder Game demo?
+### Which AI model built the Mars Colony Builder Game template demo?
 The Hearthline Crater Colony case was built by Grok 4.7 in Grok Build; the Saltmere Rim Outpost case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Mars Colony Builder Game template use?
-Mars Colony Builder Game is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mars Colony Builder Game is a single-page website template tailored for fun & play, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Mars Colony Builder Game template for a client or a business?
-The Mars Colony Builder Game prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Mars Colony Builder Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Mars Colony Builder Game template work on mobile?
 Yes. Every Mars Colony Builder Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

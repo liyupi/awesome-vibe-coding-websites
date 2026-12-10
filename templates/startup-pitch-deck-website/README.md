@@ -97,17 +97,17 @@ Printing the Startup Pitch Deck Website template gives one landscape slide per p
 ### What should I change first in the Startup Pitch Deck Website template?
 Start with the five variables: the startup name, the one-line product description, the audience phrase, the round you are raising and the contact email. Then replace the invented freight-audit company's slide copy, chart data and speaker notes with your own. The market circles, revenue line, bars and counting headline numbers all read from the same content file, so updating the data updates the charts.
 
-### How do I build a startup pitch deck website with AI?
+### How do I build a startup pitch deck website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add startup-pitch-deck-website, replace [BRAND], [PRODUCT], [AUDIENCE] and [ROUND] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Startup Pitch Deck Website demo?
+### Which AI model built the Startup Pitch Deck Website template demo?
 The Freight audit startup case was built by Gemini 4 Neon in Antigravity; the Freight audit startup case was built by Kimi K3.1 Pro in Kimi Code; the Freight audit startup case was built by Claude Opus 5.5 in Claude Code; the Vineyard irrigation startup case was built by Claude Sonnet 5.5 in Claude Code; the Freight audit startup case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Startup Pitch Deck Website template use?
-Startup Pitch Deck Website is a 2-page site built with React, Tailwind CSS and Motion, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Startup Pitch Deck Website is a 2-page website template tailored for fundraising & pitches, built with Tailwind CSS, React and Motion and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Startup Pitch Deck Website template free to use?
-Startup Pitch Deck Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Startup Pitch Deck Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Startup Pitch Deck Website template work on mobile?
 Yes. Every Startup Pitch Deck Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

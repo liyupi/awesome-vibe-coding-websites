@@ -11,8 +11,8 @@ A serene contemporary architectural design gallery flagship showcasing limited-e
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Portfolio](../../types/portfolio.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [E-commerce](../../types/ecommerce.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -90,19 +90,19 @@ Start with the variables in the content file: set BRAND to your gallery name, GA
 ### How do I host the finished gallery site and keep the inquiry form working?
 The Collectible Lighting Gallery template builds to static files in dist/ with no backend or external APIs, so you can host it on any static host. The Private Inquiry form saves to localStorage in the visitor's browser, which keeps the demo self-contained. For real acquisition enquiries, connect the form to your own email or form service after generating the site.
 
-### How do I build a collectible lighting gallery with AI?
+### How do I build a collectible lighting gallery website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add collectible-lighting-gallery, replace [BRAND], [EXHIBITION_TITLE], [HERO_HEADLINE] and [GALLERY_CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Collectible Lighting Gallery demo?
+### Which AI model built the Collectible Lighting Gallery website template demo?
 The Atelier Nord — Monolithic Stone & Bronze Salon case was built by MiniMax M4 in MiniMax Code; the Galerie Solaire — Collectible Lighting Gallery case was built by GLM-5.4 in ZCode; the Galerie Solaire — Collectible Lighting Gallery case was built by GPT-6.2 Sol in Codex; the Atelier Nord — Monolithic Stone & Bronze Salon case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Collectible Lighting Gallery template use?
-Collectible Lighting Gallery is a single-page site built with React, Tailwind CSS and Vite, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Collectible Lighting Gallery website template use?
+Collectible Lighting Gallery is a single-page website template tailored for showcasing work and sell products, built with Tailwind CSS, React and Vite and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Collectible Lighting Gallery template free to use?
-Collectible Lighting Gallery is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Collectible Lighting Gallery website template free to use?
+Collectible Lighting Gallery is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Collectible Lighting Gallery template work on mobile?
+### Does the Collectible Lighting Gallery website template work on mobile?
 Yes. Every Collectible Lighting Gallery build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

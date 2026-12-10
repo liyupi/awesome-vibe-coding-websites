@@ -78,17 +78,17 @@ Set HOUSE_NAME to your fashion house, CAPSULE_TITLE to your collection title, SH
 ### Can I use the Luxury Fashion Lookbook Keynote Deck for client work or a real wholesale appointment?
 Commercial and client use of the Luxury Fashion Lookbook Keynote Deck requires Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid buyer appointment or a client pitch needs Pro.
 
-### How do I build a luxury fashion lookbook keynote deck with AI?
+### How do I build a luxury fashion lookbook keynote deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add luxury-fashion-lookbook-keynote-deck, replace [HOUSE_NAME], [CAPSULE_TITLE], [SHOWROOM_CITY] and [MIN_ORDER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Luxury Fashion Lookbook Keynote Deck demo?
+### Which AI model built the Luxury Fashion Lookbook Keynote Deck template demo?
 The Maison Vael — Lookbook Keynote case was built by GPT-6.2 Sol in Codex; the Atelier Nord — Knitwear Buyer Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Luxury Fashion Lookbook Keynote Deck template use?
-Luxury Fashion Lookbook Keynote Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Luxury Fashion Lookbook Keynote Deck is a single-page website template tailored for showcasing work and selling online, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Luxury Fashion Lookbook Keynote Deck template free to use?
-Luxury Fashion Lookbook Keynote Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Luxury Fashion Lookbook Keynote Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Luxury Fashion Lookbook Keynote Deck template work on mobile?
 Yes. Every Luxury Fashion Lookbook Keynote Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

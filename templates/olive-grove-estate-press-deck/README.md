@@ -78,17 +78,17 @@ The Olive Grove Estate Press Deck includes an interactive 5-Parcel Terraced Esta
 ### Which AI coding tools can build the Olive Grove Estate Press Deck prompt?
 The Olive Grove Estate Press Deck prompt is written for AI coding agents that can run a Vite, React, TypeScript and Tailwind CSS project in a terminal. The two live demos on the page were built with Gemini 4 Neon in Antigravity and GLM-5.4 in ZCode. You can also run the prompt in Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI, and add the template to a project with npx vibefather add olive-grove-estate-press-deck.
 
-### How do I build an olive grove estate press deck with AI?
+### How do I build an olive grove estate press deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add olive-grove-estate-press-deck, replace [BRAND], [BRAND_SLUG], [ESTATE_REGION] and [ROUND_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Olive Grove Estate Press Deck demo?
+### Which AI model built the Olive Grove Estate Press Deck template demo?
 The Finca Valverde — Dry-Farmed Harvest Estate case was built by GLM-5.4 in ZCode; the Tenuta Olea — Single-Estate Olive Press case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Olive Grove Estate Press Deck template use?
-Olive Grove Estate Press Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Olive Grove Estate Press Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Olive Grove Estate Press Deck template free to use?
-Olive Grove Estate Press Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Olive Grove Estate Press Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Olive Grove Estate Press Deck template work on mobile?
 Yes. Every Olive Grove Estate Press Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

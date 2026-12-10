@@ -11,9 +11,9 @@ A commanding Swiss aerospace 16:9 interactive investor pitch deck crafted for ne
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Technical](../../styles/technical.md) |
-| Effects | Svg Data Viz, Interactive Slides |
+| Effects | SVG Data Viz, Interactive Slides |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -73,17 +73,17 @@ Commercial and client use of the Autonomous Cargo Airship Pitch Deck requires Pr
 ### Which parts of the Autonomous Cargo Airship Pitch Deck should I change first for my own company?
 Start with the five variables in the Autonomous Cargo Airship Pitch Deck: set BRAND to your cargo airship company name, PAYLOAD to your maximum lift capacity, RANGE_KM to your unrefueled corridor distance, CO2_REDUCTION to your carbon intensity figure, and ROUND_TARGET to your financing round label. Then rewrite every headline, paragraph and label in the content file so the deck matches your values, keeping the same length and tone.
 
-### How do I build an autonomous cargo airship pitch deck with AI?
+### How do I build an autonomous cargo airship pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add autonomous-cargo-airship-pitch-deck, replace [BRAND], [PAYLOAD], [RANGE_KM] and [CO2_REDUCTION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Autonomous Cargo Airship Pitch Deck demo?
+### Which AI model built the Autonomous Cargo Airship Pitch Deck template demo?
 The StratoLifter — Heavy-Lift Cargo Airship Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Autonomous Cargo Airship Pitch Deck template use?
-Autonomous Cargo Airship Pitch Deck is a single-page site built with React, Tailwind CSS and Vite, with svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Autonomous Cargo Airship Pitch Deck is a single-page website template tailored for pitch deck and climate tech, built with Tailwind CSS, React and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Autonomous Cargo Airship Pitch Deck template free to use?
-Autonomous Cargo Airship Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Autonomous Cargo Airship Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Autonomous Cargo Airship Pitch Deck template work on mobile?
 Yes. Every Autonomous Cargo Airship Pitch Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

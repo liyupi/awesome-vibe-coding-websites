@@ -78,19 +78,19 @@ Yes. The Monogram and Bench Commission Allocation Drawer in the Hand-Stitched Br
 ### How do I run the Hand-Stitched Bridle Leather Atelier template locally and publish it?
 Add the Hand-Stitched Bridle Leather Atelier template to a project with npx vibefather add hand-stitched-bridle-leather-atelier, then run the Vite build to produce static files in dist. The stack is Vite, React, TypeScript and Tailwind CSS, with no server code, so the output can be hosted on any static host. Keep base set to './' so the built page loads its assets by relative path.
 
-### How do I build a Hand-Stitched bridle leather atelier with AI?
+### How do I build a Hand-Stitched bridle leather atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hand-stitched-bridle-leather-atelier, replace [BRAND], [BRAND_SLUG], [CITY] and [BENCH_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Hand-Stitched Bridle Leather Atelier demo?
+### Which AI model built the Hand-Stitched Bridle Leather Atelier website template demo?
 The Moray Leatherworks — Bespoke Travel Goods case was built by GPT-6.2 Sol in Codex; the Alder & Bridle — Oak-Bark Saddlery Atelier case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Hand-Stitched Bridle Leather Atelier template use?
-Hand-Stitched Bridle Leather Atelier is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, micro-interactions and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Hand-Stitched Bridle Leather Atelier website template use?
+Hand-Stitched Bridle Leather Atelier is a single-page website template tailored for showcase and luxury craft, built with Tailwind CSS, React and Vite and interactive diagram, micro-interactions and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Hand-Stitched Bridle Leather Atelier template free to use?
-Hand-Stitched Bridle Leather Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Hand-Stitched Bridle Leather Atelier website template free to use?
+Hand-Stitched Bridle Leather Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Hand-Stitched Bridle Leather Atelier template work on mobile?
+### Does the Hand-Stitched Bridle Leather Atelier website template work on mobile?
 Yes. Every Hand-Stitched Bridle Leather Atelier build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

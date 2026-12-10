@@ -13,7 +13,7 @@ A warm, museum-tactile zero-bezel daylight mobile PWA crafted for vinyl record c
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md) |
-| Effects | Svg Art, Offline Pwa |
+| Effects | SVG Art, Offline PWA |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -71,17 +71,17 @@ The Vinyl Record Collection Catalog App template filters the crate by genre (All
 ### Can I edit the Vinyl Record Collection Catalog App prompt in Claude Code or Codex?
 Yes. Pro members get the Vinyl Record Collection Catalog App prompt, and you can paste it into Claude Code, Codex, Cursor, Windsurf, Gemini CLI or Antigravity and change the [BRAND], [DEFAULT_SHELF] and [DEFAULT_CARTRIDGE] values before running it. The demo on this page was built by Gemini 4 Neon in Antigravity. Keep the layout, colours and motion as written and rewrite the copy for your own values.
 
-### How do I build a vinyl record collection catalog app with AI?
+### How do I build a vinyl record collection catalog app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add vinyl-record-collection-catalog-app, replace [BRAND], [DEFAULT_SHELF] and [DEFAULT_CARTRIDGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Vinyl Record Collection Catalog App demo?
+### Which AI model built the Vinyl Record Collection Catalog App template demo?
 The GrooveShelf — Archival Vinyl Record Catalog PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Vinyl Record Collection Catalog App template use?
-Vinyl Record Collection Catalog App is a single-page site built with React, Tailwind CSS and Vite, with svg art and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Vinyl Record Collection Catalog App is a single-page website template tailored for collection and music, built with Tailwind CSS, React and Vite and svg art and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Vinyl Record Collection Catalog App template free to use?
-Vinyl Record Collection Catalog App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Vinyl Record Collection Catalog App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Vinyl Record Collection Catalog App template work on mobile?
 Yes. Every Vinyl Record Collection Catalog App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

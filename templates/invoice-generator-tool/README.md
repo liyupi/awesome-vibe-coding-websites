@@ -85,17 +85,17 @@ The Invoice Generator Tool template calculates line-item totals, applies fixed o
 ### What do I change first to make this invoice generator fit my own business?
 Start with the six variables: BRAND for the generator name, ISSUER_NAME and ISSUER_LOCATION for your business and city, CLIENT_NAME for the sample client, SERVICE_TYPE for the trade the sample line items describe, and CURRENCY for your starting code. Then rewrite the sample line items, addresses and notes so they stay coherent with your service type.
 
-### How do I build an invoice generator tool with AI?
+### How do I build an invoice generator tool template with AI?
 Copy the prompt from this page or run npx vibefather add invoice-generator-tool, replace [BRAND], [ISSUER_NAME], [ISSUER_LOCATION] and [CLIENT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Invoice Generator Tool demo?
+### Which AI model built the Invoice Generator Tool template demo?
 The Design studio invoice case was built by Kimi K3.1 Pro in Kimi Code; the Bicycle repair invoice case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Invoice Generator Tool template use?
-Invoice Generator Tool is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Invoice Generator Tool is a single-page website template tailored for productivity and finance, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Invoice Generator Tool template for a client or a business?
-The Invoice Generator Tool prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Invoice Generator Tool template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Invoice Generator Tool template work on mobile?
 Yes. Every Invoice Generator Tool build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

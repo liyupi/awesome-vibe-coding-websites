@@ -77,19 +77,19 @@ The Furniture Store Catalog template is a catalogue, not a checkout. Its bag cou
 ### What should I change first when adapting the Furniture Store Catalog template for my own shop?
 Start with the four variables: STORE, CITY, CRAFT_NOTE and DELIVERY_NOTE, which drive the wordmark, titles, hero line, craft strip, product page and store locator. Then replace the eight original pieces and their dimensions, finishes and images in the content file. The three-showroom locator with hours and the craft strip about joinery, materials and delivery are the next places to make the copy your own.
 
-### How do I build a furniture store catalog with AI?
+### How do I build a furniture store catalog website template with AI?
 Copy the prompt from this page or run npx vibefather add furniture-store-catalog, replace [STORE], [CITY], [CRAFT_NOTE] and [DELIVERY_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Furniture Store Catalog demo?
+### Which AI model built the Furniture Store Catalog website template demo?
 The Scandinavian furniture store case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Workshop furniture brand case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Furniture Store Catalog template use?
-Furniture Store Catalog is a 2-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Furniture Store Catalog website template use?
+Furniture Store Catalog is a 2-page website template tailored for showcasing work and selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Furniture Store Catalog template for a client or a business?
-The Furniture Store Catalog prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Furniture Store Catalog website template for a client or a business?
+The Furniture Store Catalog website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Furniture Store Catalog template work on mobile?
+### Does the Furniture Store Catalog website template work on mobile?
 Yes. Every Furniture Store Catalog build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

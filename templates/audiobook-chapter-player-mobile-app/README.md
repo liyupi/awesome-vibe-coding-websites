@@ -13,7 +13,7 @@ A warm evening literary audiobook library and chapter listening PWA (viewport IS
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md), Media Player |
 | Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md), [Warm](../../styles/warm.md) |
-| Effects | Tactile Sound, Micro-interactions, Mobile Pwa |
+| Effects | Tactile Sound, Micro-interactions, Mobile PWA |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -78,17 +78,17 @@ Yes. The Audiobook Chapter Player Mobile App starts from Web Audio synthesized p
 ### Does the player work offline as an installed app on a phone?
 The Audiobook Chapter Player Mobile App is built as a mobile-first PWA with a native-feeling bottom tab bar and a docked mini-player, and it builds to static files in dist. The template does not include a service worker, so offline use and home-screen installation need that piece added yourself. Once served, the layout fills the viewport on phones and expands to a left rail with split player and chapter panes on desktop.
 
-### How do I build an audiobook chapter player mobile app with AI?
+### How do I build an audiobook chapter player mobile app template with AI?
 Copy the prompt from this page or run npx vibefather add audiobook-chapter-player-mobile-app, replace [BRAND], [LISTENER_NAME], [TAGLINE] and [DAILY_GOAL_MIN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Audiobook Chapter Player Mobile App demo?
+### Which AI model built the Audiobook Chapter Player Mobile App template demo?
 The Vesper Audio — Evening Chapter Listening App case was built by MiniMax M4 in MiniMax Code; the Folio & Hum — Literary Audiobook PWA case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Audiobook Chapter Player Mobile App template use?
-Audiobook Chapter Player Mobile App is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Audiobook Chapter Player Mobile App is a single-page website template tailored for listen audio and personal library, built with Tailwind CSS, React and Vite and tactile sound, micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Audiobook Chapter Player Mobile App template for a client or a business?
-The Audiobook Chapter Player Mobile App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Audiobook Chapter Player Mobile App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Audiobook Chapter Player Mobile App template work on mobile?
 Yes. Every Audiobook Chapter Player Mobile App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

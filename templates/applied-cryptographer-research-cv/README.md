@@ -73,19 +73,19 @@ Commercial and client use of the Applied Cryptographer Research CV template requ
 ### What should I change first in the Applied Cryptographer Research CV template?
 Start with the five variables, because the candidate name, role title, location, email and specialty feed the header and research statement. Then replace the proof-system benchmark matrix rows with your own prover time, proof size and verifier figures, and swap the publications index entries for your peer-reviewed papers. Finally check the ATS Print View so the PDF fits one to two pages.
 
-### How do I build an applied cryptographer research CV with AI?
+### How do I build an applied cryptographer research CV website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add applied-cryptographer-research-cv, replace [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Applied Cryptographer Research CV demo?
+### Which AI model built the Applied Cryptographer Research CV website template demo?
 The Dr. Henrik Lindstrom — Principal Applied Cryptographer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Applied Cryptographer Research CV template use?
-Applied Cryptographer Research CV is a single-page site built with React, Tailwind CSS and Vite, with dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Applied Cryptographer Research CV website template use?
+Applied Cryptographer Research CV is a single-page website template tailored for academic cv and job search, built with Tailwind CSS, React and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Applied Cryptographer Research CV template free to use?
-Applied Cryptographer Research CV is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Applied Cryptographer Research CV website template free to use?
+Applied Cryptographer Research CV is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Applied Cryptographer Research CV template work on mobile?
+### Does the Applied Cryptographer Research CV website template work on mobile?
 Yes. Every Applied Cryptographer Research CV build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

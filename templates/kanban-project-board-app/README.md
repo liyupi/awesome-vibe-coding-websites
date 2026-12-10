@@ -75,17 +75,17 @@ The Kanban Project Board App has a filters bar with a text search, label chips a
 ### What do I change first when adapting the Kanban Project Board App to my own team?
 Start with the two variables: set BOARD to your board or project name, which drives the wordmark, page title and storage key, and set PROJECT to one concrete lowercase phrase describing the effort, which rewrites the topbar blurb, card titles and subtasks. Then edit the teammates, label set and seeded cards in the content file so the four columns read true for your work.
 
-### How do I build a kanban project board app with AI?
+### How do I build a kanban project board app template with AI?
 Copy the prompt from this page or run npx vibefather add kanban-project-board-app, replace [BOARD] and [PROJECT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Kanban Project Board App demo?
+### Which AI model built the Kanban Project Board App template demo?
 The Wedding planning board case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Product launch board case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Kanban Project Board App template use?
-Kanban Project Board App is a single-page site built with React, Tailwind CSS and Motion, with drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Kanban Project Board App is a single-page website template tailored for internal tools and productivity, built with Tailwind CSS, React and Motion and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Kanban Project Board App template for a client or a business?
-The Kanban Project Board App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Kanban Project Board App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Kanban Project Board App template work on mobile?
 Yes. Every Kanban Project Board App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -13,7 +13,7 @@ An authoritative, zero-fluff Swiss typographic dual-mode web resume and 1-page A
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Personal Site](../../types/personal.md), [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
-| Effects | Interactive Diagram, Micro-interactions, Print Pdf |
+| Effects | Interactive Diagram, Micro-interactions, Print PDF |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -73,17 +73,17 @@ Yes. The Staff AI Systems Engineer Resume template has a one-click Copy Plain-Te
 ### How do I customize this resume template for my own name and experience?
 The Staff AI Systems Engineer Resume template uses variables for your name, role, location, email and code profile, and the prompt asks you to keep all copy in one content file keyed by section. Change the variables first, then rewrite every headline, metric and project description for your own systems work, keeping the same length and Swiss typographic structure. The Role-Emphasis Filter labels and architecture drawers need to match your actual projects.
 
-### How do I build a staff AI systems engineer resume with AI?
+### How do I build a staff AI systems engineer resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add staff-ai-systems-engineer-resume, replace [NAME], [ROLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Staff AI Systems Engineer Resume demo?
+### Which AI model built the Staff AI Systems Engineer Resume template demo?
 The Daniel Chen — Staff AI Systems Engineer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Staff AI Systems Engineer Resume template use?
-Staff AI Systems Engineer Resume is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Staff AI Systems Engineer Resume is a single-page website template tailored for devtools and career, built with Tailwind CSS, React and Vite and interactive diagram, micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Staff AI Systems Engineer Resume template free to use?
-Staff AI Systems Engineer Resume is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Staff AI Systems Engineer Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Staff AI Systems Engineer Resume template work on mobile?
 Yes. Every Staff AI Systems Engineer Resume build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

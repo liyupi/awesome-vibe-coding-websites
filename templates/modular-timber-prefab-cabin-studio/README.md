@@ -11,8 +11,8 @@ Modular Timber Prefab Cabin Studio is an architectural product showcase and buil
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -78,19 +78,19 @@ Set [BRAND] to your studio name, [REGION] to your manufacturing and delivery are
 ### How do I add a wine club signup or enquiry form to a cabin studio site?
 The Modular Timber Prefab Cabin Studio template already captures intent through the Production Slot Reservation drawer. Point that drawer, or a new enquiry form in the same drawer, at your mailing list or CRM, and keep the numbered reservation and chosen systems summary in the message so your team sees which footprint and off-grid options the buyer configured.
 
-### How do I build a modular timber prefab cabin studio with AI?
+### How do I build a modular timber prefab cabin studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add modular-timber-prefab-cabin-studio, replace [BRAND], [REGION], [LEAD_ARCHITECT] and [ENTRY_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Modular Timber Prefab Cabin Studio demo?
+### Which AI model built the Modular Timber Prefab Cabin Studio website template demo?
 The FjordGrid — Off-Grid Cedar Dwellings case was built by MiniMax M4 in MiniMax Code; the Skoghaus — Nordic Timber Cabins case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Modular Timber Prefab Cabin Studio template use?
-Modular Timber Prefab Cabin Studio is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Modular Timber Prefab Cabin Studio website template use?
+Modular Timber Prefab Cabin Studio is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Modular Timber Prefab Cabin Studio template free to use?
-Modular Timber Prefab Cabin Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Modular Timber Prefab Cabin Studio website template free to use?
+Modular Timber Prefab Cabin Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Modular Timber Prefab Cabin Studio template work on mobile?
+### Does the Modular Timber Prefab Cabin Studio website template work on mobile?
 Yes. Every Modular Timber Prefab Cabin Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

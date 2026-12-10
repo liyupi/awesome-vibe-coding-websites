@@ -78,17 +78,17 @@ Edit the variables in the content file: set BRAND to your app name, USER_NAME to
 ### What should I change first after generating the Focus Timer & Habit Companion App?
 Start with the variables in the content file: BRAND, USER_NAME, CALM_MOTTO, DEFAULT_TASK, and DAILY_FOCUS_GOAL. Then review the six default micro-habits and the task label options to match your audience. Check the mobile bottom tab bar and desktop side rail at 390x844 and 1440x900, and confirm the ambient sound mixer and timer ring behave as expected.
 
-### How do I build a focus timer & habit companion app with AI?
+### How do I build a focus timer & habit companion app template with AI?
 Copy the prompt from this page or run npx vibefather add focus-timer-habit-companion-app, replace [BRAND], [USER_NAME], [DAILY_FOCUS_GOAL] and [DEFAULT_TASK] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Focus Timer & Habit Companion App demo?
+### Which AI model built the Focus Timer & Habit Companion App template demo?
 The Writer studio sprint & reading habits case was built by GLM-5.4 in ZCode; the Calm Pomodoro & daily micro-habits case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Focus Timer & Habit Companion App template use?
-Focus Timer & Habit Companion App is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Focus Timer & Habit Companion App is a single-page website template tailored for data & metrics and fun & play, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Focus Timer & Habit Companion App template for a client or a business?
-The Focus Timer & Habit Companion App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Focus Timer & Habit Companion App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Focus Timer & Habit Companion App template work on mobile?
 Yes. Every Focus Timer & Habit Companion App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

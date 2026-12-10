@@ -91,19 +91,19 @@ The Danmaku Video Platform template suits creators, community builders and devel
 ### Can I use the Danmaku Video Platform template for a client project?
 The Danmaku Video Platform template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Every site built from the template is in English.
 
-### How do I build a danmaku video platform with AI?
+### How do I build a danmaku video platform website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add danmaku-video-platform, replace [BRAND], [TAGLINE], [CONTENT_FOCUS] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Danmaku Video Platform demo?
+### Which AI model built the Danmaku Video Platform website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Visual culture films case was built by Kimi K3.1 Pro in Kimi Code; the Travel and food films case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Danmaku Video Platform template use?
-Danmaku Video Platform is a 2-page site built with React and Tailwind CSS, with page transitions, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Danmaku Video Platform website template use?
+Danmaku Video Platform is a 2-page website template tailored for fun & play and showcasing work, built with Tailwind CSS and React and page transitions, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Danmaku Video Platform template free to use?
-Danmaku Video Platform is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Danmaku Video Platform website template free to use?
+Danmaku Video Platform is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Danmaku Video Platform template work on mobile?
+### Does the Danmaku Video Platform website template work on mobile?
 Yes. Every Danmaku Video Platform build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

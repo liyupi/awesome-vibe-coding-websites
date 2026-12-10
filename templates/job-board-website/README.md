@@ -75,17 +75,17 @@ Saved jobs on the Job Board Website template are stored in the browser's local s
 ### What should I change first when turning the Job Board Website template into a city or niche board?
 Start with [BOARD] and [FOCUS] to set the board name and the niche the hero line and listings speak to, then rewrite the twelve jobs, the company profiles and the tag vocabulary so the board reads true for your market. After that, adjust the salary slider stops and the location select options to match local pay ranges and the places your audience searches.
 
-### How do I build a job board website with AI?
+### How do I build a job board website template with AI?
 Copy the prompt from this page or run npx vibefather add job-board-website, replace [BOARD] and [FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Job Board Website demo?
+### Which AI model built the Job Board Website template demo?
 The Climate jobs board case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Design jobs board case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Job Board Website template use?
-Job Board Website is a 4-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Job Board Website is a 4-page website template tailored for lead generation and showcasing work, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Job Board Website template for a client or a business?
-The Job Board Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Job Board Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Job Board Website template work on mobile?
 Yes. Every Job Board Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

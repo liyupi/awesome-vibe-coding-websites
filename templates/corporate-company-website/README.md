@@ -11,8 +11,8 @@ Corporate Company Website is a multi-page enterprise template designed for diver
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Agency](../../types/agency.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Agency](../../types/agency.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 6 |
@@ -96,17 +96,17 @@ Start with the four variables: BRAND for the group name, TICKER for the exchange
 ### How does the contact form route investor, media and careers inquiries on this corporate site?
 The Corporate Company Website template's Contact view routes submissions dynamically by inquiry type: Investor Relations, Commercial Procurement, Media and Careers. Each choice leads to its own confirmation state, so a journalist and a procurement lead see different responses. The form runs locally with no backend, so connect it to your own inbox or form service before going live.
 
-### How do I build a corporate company website with AI?
+### How do I build a corporate company website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add corporate-company-website, replace [BRAND], [TICKER], [HQ_CITY] and [CEO_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Corporate Company Website demo?
+### Which AI model built the Corporate Company Website template demo?
 The Swiss industrial rail & energy group case was built by MiniMax M4 in MiniMax Code; the Swiss industrial rail & energy group case was built by GLM-5.4 in ZCode; the Dutch materials & grid storage group case was built by GPT-6.2 Sol in Codex; the Swiss industrial rail & energy group case was built by Gemini 4 Neon in Antigravity; the Swiss industrial rail & energy group case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Corporate Company Website template use?
-Corporate Company Website is a 6-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Corporate Company Website is a 6-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Corporate Company Website template free to use?
-Corporate Company Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Corporate Company Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Corporate Company Website template work on mobile?
 Yes. Every Corporate Company Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

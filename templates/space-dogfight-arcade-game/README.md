@@ -16,7 +16,7 @@ Developers and indie hackers can change six variables: squadron, call sign, sect
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Browser Game](../../types/game.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Glass](../../styles/glass.md) |
+| Style | [Glass](../../styles/glass.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + TypeScript + three.js + Tailwind CSS 3.4 + three |
 | Pages | 1 |
@@ -83,17 +83,17 @@ The Space Dogfight Arcade Game builds to static files with no backend, no server
 ### Is the Space Dogfight Arcade Game prompt free to use for my own project?
 The Space Dogfight Arcade Game is a free template, and free prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also covers the source code of the demos. The brief, stack, and variables are shown publicly on the template page.
 
-### How do I build a space dogfight arcade game with AI?
+### How do I build a space dogfight arcade game template with AI?
 Copy the prompt from this page or run npx vibefather add space-dogfight-arcade-game, replace [BRAND], [CALLSIGN], [SECTOR] and [FOE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Space Dogfight Arcade Game demo?
+### Which AI model built the Space Dogfight Arcade Game template demo?
 The Cinder Patrol squadron case was built by Grok 4.7 in Grok Build; the Saltglass Wing patrol case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Space Dogfight Arcade Game template use?
-Space Dogfight Arcade Game is a single-page site built with Plain HTML, Three.js and Tailwind CSS, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Space Dogfight Arcade Game is a single-page website template tailored for fun & play, built with Three.js, Tailwind CSS and Plain HTML and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Space Dogfight Arcade Game template for a client or a business?
-The Space Dogfight Arcade Game prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Space Dogfight Arcade Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Space Dogfight Arcade Game template work on mobile?
 Yes. Every Space Dogfight Arcade Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

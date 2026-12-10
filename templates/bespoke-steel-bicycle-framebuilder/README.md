@@ -11,8 +11,8 @@ A commanding Monocle-and-cycling-journal flagship for a fictional custom steel b
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Landing Page](../../types/landing-page.md), [Portfolio](../../types/portfolio.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -90,19 +90,19 @@ Start with the hero: set BRAND, ATELIER_CITY and HERO_HEADLINE, then replace the
 ### Who is the Bespoke Steel Bicycle Framebuilder template designed for?
 The Bespoke Steel Bicycle Framebuilder template suits custom bicycle framebuilders, bespoke cycling workshops, artisanal sports-craft ateliers and hand-built industrial design houses. It is an editorial, minimal, luxury landing page and portfolio aimed at lead generation and showcasing work, with a Monocle-and-cycling-journal tone that pairs steel metallurgy, fit authority and alpine touring atmosphere for riders commissioning one frame at a time.
 
-### How do I build a bespoke steel bicycle framebuilder with AI?
+### How do I build a bespoke steel bicycle framebuilder website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-steel-bicycle-framebuilder, replace [BRAND], [ATELIER_CITY], [HERO_HEADLINE] and [FRAMESET_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Bespoke Steel Bicycle Framebuilder demo?
+### Which AI model built the Bespoke Steel Bicycle Framebuilder website template demo?
 The Passo Ferro — Alpine Cycles case was built by MiniMax M4 in MiniMax Code; the Brazed & Pine — Steel Framebuilder case was built by GLM-5.4 in ZCode; the Brazed & Pine — Steel Framebuilder case was built by GPT-6.2 Sol in Codex; the Brazed & Pine — Steel Framebuilder case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Bespoke Steel Bicycle Framebuilder template use?
-Bespoke Steel Bicycle Framebuilder is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Bespoke Steel Bicycle Framebuilder website template use?
+Bespoke Steel Bicycle Framebuilder is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Bespoke Steel Bicycle Framebuilder template free to use?
-Bespoke Steel Bicycle Framebuilder is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Bespoke Steel Bicycle Framebuilder website template free to use?
+Bespoke Steel Bicycle Framebuilder is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Bespoke Steel Bicycle Framebuilder template work on mobile?
+### Does the Bespoke Steel Bicycle Framebuilder website template work on mobile?
 Yes. Every Bespoke Steel Bicycle Framebuilder build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -11,7 +11,7 @@ A distinctive hydrographic-chart 16:9 interactive presentation deck crafted for 
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,17 +73,17 @@ Commercial and client use of the Offshore Kelp Blue-Carbon Deck requires a Pro s
 ### What should I check first after generating the Offshore Kelp Blue-Carbon Deck with an AI agent?
 First, verify that the 16:9 presentation stage locks correctly at a desktop viewport and that keyboard navigation works with the left and right arrows, space bar, home, end, G for the overview grid, and N for presenter notes. Then test the interactive Bathymetric Nutrient-Upwelling Explorer and the IRR modeler to ensure the live calculations respond to your inputs. Finally, confirm the vertical slide stack on mobile displays properly.
 
-### How do I build an offshore kelp Blue-Carbon deck with AI?
+### How do I build an offshore kelp Blue-Carbon deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add offshore-kelp-blue-carbon-deck, replace [BRAND], [BRAND_SLUG], [OCEAN_SITE] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Offshore Kelp Blue-Carbon Deck demo?
+### Which AI model built the Offshore Kelp Blue-Carbon Deck template demo?
 The PelagicFrond — Offshore Kelp Blue-Carbon Farm case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Offshore Kelp Blue-Carbon Deck template use?
-Offshore Kelp Blue-Carbon Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Offshore Kelp Blue-Carbon Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Offshore Kelp Blue-Carbon Deck template free to use?
-Offshore Kelp Blue-Carbon Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Offshore Kelp Blue-Carbon Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Offshore Kelp Blue-Carbon Deck template work on mobile?
 Yes. Every Offshore Kelp Blue-Carbon Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

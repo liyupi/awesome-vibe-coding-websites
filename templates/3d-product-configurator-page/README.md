@@ -13,9 +13,9 @@ It suits hardware founders, small audio or gadget brands and developers who want
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Minimal](../../styles/minimal.md) |
-| Effects | Drag & Physics, Scroll Animation, 3D / WebGL |
+| Effects | Scroll Animation, Drag & Physics, 3D / WebGL |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + react@18 + three@0.169.0 + @react-three/fiber@8.17 |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -99,19 +99,19 @@ Scrolling keeps the 3D stage pinned while the headphones come apart into eight n
 ### Can I use the 3D Product Configurator Page for a client project?
 Commercial and client use of the 3D Product Configurator Page template needs Pro. The Pro template shows the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I build a 3D product configurator page with AI?
+### How do I build a 3D product configurator page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-product-configurator-page, replace [BRAND], [PRODUCT_NAME], [PRODUCT_TYPE] and [BASE_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the 3D Product Configurator Page demo?
+### Which AI model built the 3D Product Configurator Page website template demo?
 The Studio monitor headphones case was built by MiniMax M4 in MiniMax Code; the Wireless headphones case was built by GLM-5.4 in ZCode; the Wireless headphones case was built by Kimi K3.1 Pro in Kimi Code; the Studio monitor headphones case was built by Claude Sonnet 5.5 in Claude Code; the Wireless headphones case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the 3D Product Configurator Page template use?
-3D Product Configurator Page is a single-page site built with GSAP, React and Three.js, with drag & physics, scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Product Configurator Page website template use?
+3D Product Configurator Page is a single-page website template tailored for product launches and selling online, built with GSAP, Three.js and React and scroll animation, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the 3D Product Configurator Page template free to use?
-3D Product Configurator Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the 3D Product Configurator Page website template free to use?
+3D Product Configurator Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the 3D Product Configurator Page template work on mobile?
+### Does the 3D Product Configurator Page website template work on mobile?
 Yes. Every 3D Product Configurator Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

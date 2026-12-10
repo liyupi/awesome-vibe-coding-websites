@@ -91,19 +91,19 @@ The Jelly Squish Physics Toy template is free. Its prompt and DESIGN.md are free
 ### How do I make the jelly firmer or looser, and what happens with reduced motion?
 A stiffness slider in the control tray maps to the solver's restoration and damping, so its endpoints feel clearly different: loose wobble at one end, a firmer bounce at the other. If a visitor has reduced-motion enabled, the Jelly Squish Physics Toy disables decorative transitions and reduces drop height, impulse amplitude and rebound duration while keeping deliberate direct manipulation working.
 
-### How do I build a jelly squish physics toy with AI?
+### How do I build a jelly squish physics toy website template with AI?
 Copy the prompt from this page or run npx vibefather add jelly-squish-physics-toy, replace [BRAND], [HEADLINE], [INTRO] and [FLAVORS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Jelly Squish Physics Toy demo?
+### Which AI model built the Jelly Squish Physics Toy website template demo?
 The Soft fruit jelly studio case was built by MiniMax M4 in MiniMax Code; the Soft fruit jelly studio case was built by GPT-6.1 Sol in Codex; the Tropical jelly tasting room case was built by GPT-6.1 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Jelly Squish Physics Toy template use?
-Jelly Squish Physics Toy is a single-page site built with Plain HTML and Three.js, with drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Jelly Squish Physics Toy website template use?
+Jelly Squish Physics Toy is a single-page website template tailored for fun & play and creative, built with Three.js and Plain HTML and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Jelly Squish Physics Toy template for a client or a business?
-The Jelly Squish Physics Toy prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Jelly Squish Physics Toy website template for a client or a business?
+The Jelly Squish Physics Toy website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Jelly Squish Physics Toy template work on mobile?
+### Does the Jelly Squish Physics Toy website template work on mobile?
 Yes. Every Jelly Squish Physics Toy build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

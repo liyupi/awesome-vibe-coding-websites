@@ -13,7 +13,7 @@ A tactile, classroom-inspired biology explainer featuring a complete cutaway 3D 
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md), Interactive Guide |
 | Style | [Editorial](../../styles/editorial.md), Risograph, Pastel |
-| Effects | 3d Model, Scroll Camera, Interactive Diagram |
+| Effects | 3D Model, Scroll Camera, Interactive Diagram |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -77,19 +77,19 @@ Follow a Protein is a guided mode that animates a glowing coral-butter cargo bea
 ### Is the 3D Animal Cell Explainer free, and can I use it in a classroom?
 The 3D Animal Cell Explainer is a free template, and its prompt and DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, which covers classroom teaching. Commercial use, client work or a paid course needs Pro, which also gives you the full prompt and the source code of the demos.
 
-### How do I build a 3D animal cell explainer with AI?
+### How do I build a 3D animal cell explainer website template with AI?
 Copy the prompt from this page or run npx vibefather add 3d-animal-cell-explainer, replace [BRAND], [TITLE], [SUBTITLE] and [COURSE_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the 3D Animal Cell Explainer demo?
+### Which AI model built the 3D Animal Cell Explainer website template demo?
 The Biofield Studio · The Living Cell Cutaway case was built by GPT-6.2 Sol in Codex; the Cellfolio Press · Inside the Animal Cell case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the 3D Animal Cell Explainer template use?
-3D Animal Cell Explainer is a single-page site built with React, Three.js and Vite, with 3d model, scroll camera and interactive diagram. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Animal Cell Explainer website template use?
+3D Animal Cell Explainer is a single-page website template tailored for teach concept and educate visitors, built with Three.js, React and Vite and 3d model, scroll camera and interactive diagram. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the 3D Animal Cell Explainer template for a client or a business?
-The 3D Animal Cell Explainer prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the 3D Animal Cell Explainer website template for a client or a business?
+The 3D Animal Cell Explainer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the 3D Animal Cell Explainer template work on mobile?
+### Does the 3D Animal Cell Explainer website template work on mobile?
 Yes. Every 3D Animal Cell Explainer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

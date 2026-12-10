@@ -72,19 +72,19 @@ Yes. The API Response Showcase Card Studio includes a live JSON validator and pr
 ### How do I save cards I have made and come back to them later?
 The API Response Showcase Card Studio keeps a saved cards shelf in the browser's localStorage, so the cards you build stay on that device without an account or a server. Save each finished card from the studio, and when you return to the page reopen it from the shelf, adjust the theme or endpoint and export again. Nothing is uploaded anywhere.
 
-### How do I build an API response showcase card studio with AI?
+### How do I build an API response showcase card studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add api-response-showcase-card-studio, replace [BRAND], [BRAND_SLUG], [SAMPLE_ENDPOINT] and [SAMPLE_LATENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the API Response Showcase Card Studio demo?
+### Which AI model built the API Response Showcase Card Studio website template demo?
 The PayloadPlate — API Response Card PNG Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the API Response Showcase Card Studio template use?
-API Response Showcase Card Studio is a single-page site built with React, Tailwind CSS and Vite, with canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the API Response Showcase Card Studio website template use?
+API Response Showcase Card Studio is a single-page website template tailored for devtools and api docs, built with Tailwind CSS, React and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the API Response Showcase Card Studio template free to use?
-API Response Showcase Card Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the API Response Showcase Card Studio website template free to use?
+API Response Showcase Card Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the API Response Showcase Card Studio template work on mobile?
+### Does the API Response Showcase Card Studio website template work on mobile?
 Yes. Every API Response Showcase Card Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

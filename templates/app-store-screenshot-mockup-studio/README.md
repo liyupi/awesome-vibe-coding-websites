@@ -13,7 +13,7 @@ A production-grade mobile app launch screenshot studio dressed in Studio Chalk, 
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Visual Generator](../../types/visual-asset.md), [Tool](../../types/tool.md) |
 | Style | [Editorial](../../styles/editorial.md), [Colorful](../../styles/colorful.md), [Modern](../../styles/modern.md) |
-| Effects | Export Png, Interactive Controls |
+| Effects | Export PNG, Interactive Controls |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -78,19 +78,19 @@ Yes. The App Store Screenshot Mockup Studio template includes EN, JA, DE and ES 
 ### How do I rebrand the App Store Screenshot Mockup Studio template for my own app studio?
 Set BRAND to your studio name, BRAND_SLUG to the export filename prefix, SAMPLE_APP to the app shown on first load and DEFAULT_PALETTE to your starting backdrop theme, then rewrite the headlines, labels and sample slide copy for your own launch. EXPORT_SPEC labels the resolution pill in the header, and the template keeps all copy in one content file so it can be replaced without touching components.
 
-### How do I build an app store screenshot mockup studio with AI?
+### How do I build an app store screenshot mockup studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add app-store-screenshot-mockup-studio, replace [BRAND], [BRAND_SLUG], [SAMPLE_APP] and [DEFAULT_PALETTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the App Store Screenshot Mockup Studio demo?
+### Which AI model built the App Store Screenshot Mockup Studio website template demo?
 The ScreenCraft — Mobile Launch Kit Builder case was built by GPT-6.2 Sol in Codex; the LaunchStrip — Panoramic Store Shot Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the App Store Screenshot Mockup Studio template use?
-App Store Screenshot Mockup Studio is a single-page site built with React, Tailwind CSS, Vite and Canvas, with export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the App Store Screenshot Mockup Studio website template use?
+App Store Screenshot Mockup Studio is a single-page website template tailored for app launch and marketing assets, built with Tailwind CSS, React, Vite and Canvas and export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the App Store Screenshot Mockup Studio template free to use?
-App Store Screenshot Mockup Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the App Store Screenshot Mockup Studio website template free to use?
+App Store Screenshot Mockup Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the App Store Screenshot Mockup Studio template work on mobile?
+### Does the App Store Screenshot Mockup Studio website template work on mobile?
 Yes. Every App Store Screenshot Mockup Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

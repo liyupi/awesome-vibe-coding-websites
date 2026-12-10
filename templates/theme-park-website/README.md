@@ -77,17 +77,17 @@ The map is one illustrated SVG with four colored zones and fourteen ride dots. T
 ### Are the ride heights, show times and ticket buttons real on this theme park website?
 No. Every height requirement, hour and show time is labeled sample data, and the ticket buttons are demo buttons that say plainly no ticketing is connected. The plan-your-day checklist saves only to local storage in the visitor's browser. Replace the sample values in the content file with your real ones before the page goes in front of guests.
 
-### How do I build a theme park website with AI?
+### How do I build a theme park website template with AI?
 Copy the prompt from this page or run npx vibefather add theme-park-website, replace [BRAND], [CITY], [TICKET_DAY] and [RIDES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Theme Park Website demo?
+### Which AI model built the Theme Park Website template demo?
 The Water park case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Theme park case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Theme Park Website template use?
-Theme Park Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Theme Park Website is a single-page website template tailored for fun & play and selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Theme Park Website template for a client or a business?
-The Theme Park Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Theme Park Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Theme Park Website template work on mobile?
 Yes. Every Theme Park Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

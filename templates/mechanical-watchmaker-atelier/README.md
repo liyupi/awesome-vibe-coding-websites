@@ -11,9 +11,9 @@ A museum-grade haute horlogerie flagship for an independent Swiss mechanical wat
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
-| Effects | Scroll Animation, Custom Svg, Micro-interactions |
+| Effects | Scroll Animation, Custom SVG, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -90,19 +90,19 @@ Set BRAND, REFERENCE_NAME, HERO_HEADLINE, VALLEY_CITY and ATELIER_EMAIL in the c
 ### What should I change first to make this watchmaker landing page feel like my atelier?
 Start with the hero: replace HERO_HEADLINE and the macro photograph with your own openworked timepiece, then update the caliber spec bar to your movement's real figures. Next rewrite the four finishing techniques and three horological monographs in the content file, and adjust the six gallery photographs so the finishing dossier matches your hand-beveled anglage work rather than the sample studio shots.
 
-### How do I build a mechanical watchmaker atelier with AI?
+### How do I build a mechanical watchmaker atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-watchmaker-atelier, replace [BRAND], [REFERENCE_NAME], [HERO_HEADLINE] and [VALLEY_CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Mechanical Watchmaker Atelier demo?
+### Which AI model built the Mechanical Watchmaker Atelier website template demo?
 The Atelier Mercier — Calibre M-01 Régulateur case was built by MiniMax M4 in MiniMax Code; the Vaucher & Fils — Ref. 04 Chronomètre case was built by GLM-5.4 in ZCode; the Vaucher & Fils — Ref. 04 Chronomètre case was built by GPT-6.2 Sol in Codex; the Atelier Mercier — Calibre M-01 Régulateur case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Mechanical Watchmaker Atelier template use?
-Mechanical Watchmaker Atelier is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Mechanical Watchmaker Atelier website template use?
+Mechanical Watchmaker Atelier is a single-page website template tailored for showcasing work and product launches, built with Tailwind CSS, React and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Mechanical Watchmaker Atelier template free to use?
-Mechanical Watchmaker Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Mechanical Watchmaker Atelier website template free to use?
+Mechanical Watchmaker Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Mechanical Watchmaker Atelier template work on mobile?
+### Does the Mechanical Watchmaker Atelier website template work on mobile?
 Yes. Every Mechanical Watchmaker Atelier build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

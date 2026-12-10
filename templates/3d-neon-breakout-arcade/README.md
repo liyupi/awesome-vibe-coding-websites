@@ -91,19 +91,19 @@ The 3D Neon Breakout Arcade bar follows the mouse, the left and right arrow keys
 ### What should I change first in the 3D Neon Breakout Arcade template?
 Start with the five variables in the content module: BRAND, VENUE, CITY, ATTENDANT and TAGLINE. Those words rewrite the start card, the attendant sentence, the hours line and the five round names to fit your setting. Leave the maps, ball speeds, colors and pickup cells alone unless you want to redesign the court, then check the start sheet on a phone before shipping.
 
-### How do I build a 3D neon breakout arcade with AI?
+### How do I build a 3D neon breakout arcade website template with AI?
 Copy the prompt from this page or run npx vibefather add 3d-neon-breakout-arcade, replace [BRAND], [VENUE], [CITY] and [ATTENDANT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the 3D Neon Breakout Arcade demo?
+### Which AI model built the 3D Neon Breakout Arcade website template demo?
 The Pier arcade cabinet case was built by MiniMax M4 in MiniMax Code; the Pier arcade cabinet case was built by Grok 4.7 in Grok Build; the Campus rec cabinet case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the 3D Neon Breakout Arcade template use?
-3D Neon Breakout Arcade is a single-page site built with Plain HTML and Three.js, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Neon Breakout Arcade website template use?
+3D Neon Breakout Arcade is a single-page website template tailored for fun & play, built with Three.js and Plain HTML and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the 3D Neon Breakout Arcade template for a client or a business?
-The 3D Neon Breakout Arcade prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the 3D Neon Breakout Arcade website template for a client or a business?
+The 3D Neon Breakout Arcade website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the 3D Neon Breakout Arcade template work on mobile?
+### Does the 3D Neon Breakout Arcade website template work on mobile?
 Yes. Every 3D Neon Breakout Arcade build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

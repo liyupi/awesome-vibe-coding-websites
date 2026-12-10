@@ -78,17 +78,17 @@ The Architectural Matcha Tea House Deck template includes a live Flagship Tea Ba
 ### How do I export the matcha tea house deck to PDF for investors?
 The Architectural Matcha Tea House Deck template includes a dedicated print stylesheet that hides the interactive controls, modals and speaker notes and prints all 10 slides at exact 16:9 landscape aspect ratio, one slide per page. Use your browser's print dialog and choose save as PDF. The result is a clean leave-behind deck for investor follow-ups.
 
-### How do I build an architectural matcha tea house deck with AI?
+### How do I build an architectural matcha tea house deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architectural-matcha-tea-house-deck, replace [BRAND], [BRAND_SLUG], [HARVEST_NOTE] and [ROUND_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Architectural Matcha Tea House Deck demo?
+### Which AI model built the Architectural Matcha Tea House Deck template demo?
 The Kiri Tea House — Architectural Matcha Rollout case was built by GLM-5.4 in ZCode; the SoraCha Atelier — Single-Cultivar Matcha Bar case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Architectural Matcha Tea House Deck template use?
-Architectural Matcha Tea House Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Architectural Matcha Tea House Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Architectural Matcha Tea House Deck template free to use?
-Architectural Matcha Tea House Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Architectural Matcha Tea House Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Architectural Matcha Tea House Deck template work on mobile?
 Yes. Every Architectural Matcha Tea House Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

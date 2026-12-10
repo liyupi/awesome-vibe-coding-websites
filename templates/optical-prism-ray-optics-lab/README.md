@@ -11,7 +11,7 @@ A breathtaking interactive geometric optics laboratory rendered on a precision m
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Dark](../../styles/dark.md), [Technical](../../styles/technical.md), [Tactile](../../styles/tactile.md) |
 | Effects | Canvas Physics |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -71,19 +71,19 @@ Yes. The BRAND variable sets the optical laboratory workbench name, defaulting t
 ### Can I export images from the Optical Prism Ray Optics Lab for slides or reports?
 The Optical Prism Ray Optics Lab template includes an instant Save PNG capture that exports the current bench as a crisp lab plate. Arrange your prisms, choose monochromatic or full-spectrum white beam, then save the canvas image for lecture slides, lab reports or documentation. The export uses the same HiDPI rendering as the live bench, so ray paths and angle labels stay legible.
 
-### How do I build an optical prism ray optics lab with AI?
+### How do I build an optical prism ray optics lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add optical-prism-ray-optics-lab, replace [BRAND], [DEFAULT_GLASS] and [DEFAULT_PRESET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Optical Prism Ray Optics Lab demo?
+### Which AI model built the Optical Prism Ray Optics Lab website template demo?
 The SpectraBench — Interactive Prism & Ray Optics Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Optical Prism Ray Optics Lab template use?
-Optical Prism Ray Optics Lab is a single-page site built with React, Tailwind CSS and Vite, with canvas physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Optical Prism Ray Optics Lab website template use?
+Optical Prism Ray Optics Lab is a single-page website template tailored for interactive lab and interactive demo, built with Tailwind CSS, React and Vite and canvas physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Optical Prism Ray Optics Lab template free to use?
-Optical Prism Ray Optics Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Optical Prism Ray Optics Lab website template free to use?
+Optical Prism Ray Optics Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Optical Prism Ray Optics Lab template work on mobile?
+### Does the Optical Prism Ray Optics Lab website template work on mobile?
 Yes. Every Optical Prism Ray Optics Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

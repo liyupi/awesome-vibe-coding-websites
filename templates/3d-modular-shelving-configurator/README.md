@@ -12,8 +12,8 @@ A warm Nordic architectural Three.js parametric modular shelving and credenza co
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
-| Effects | 3D / WebGL, Tactile Sound, Micro-interactions |
+| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
+| Effects | Tactile Sound, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
@@ -72,19 +72,19 @@ The 3D Modular Shelving Configurator offers two offline exports: a high-DPI 3D s
 ### Can I use the 3D Modular Shelving Configurator for a client's furniture brand?
 The 3D Modular Shelving Configurator is a Pro template on VibeFather. Pro templates show the brief, stack, and variables publicly, and the full prompt plus source code of the demos come with Pro membership. Commercial and client use requires Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. Every site built from the template is in English.
 
-### How do I build a 3D modular shelving configurator with AI?
+### How do I build a 3D modular shelving configurator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-modular-shelving-configurator, replace [BRAND], [SYSTEM_NAME], [LEAD_TIME] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the 3D Modular Shelving Configurator demo?
+### Which AI model built the 3D Modular Shelving Configurator website template demo?
 The Nordframe — System 01 Studio Wall case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the 3D Modular Shelving Configurator template use?
-3D Modular Shelving Configurator is a single-page site built with React, Three.js and Tailwind CSS, with 3d / webgl, tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Modular Shelving Configurator website template use?
+3D Modular Shelving Configurator is a single-page website template tailored for lead generation and selling online, built with Three.js, Tailwind CSS and React and tactile sound, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the 3D Modular Shelving Configurator template free to use?
-3D Modular Shelving Configurator is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the 3D Modular Shelving Configurator website template free to use?
+3D Modular Shelving Configurator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the 3D Modular Shelving Configurator template work on mobile?
+### Does the 3D Modular Shelving Configurator website template work on mobile?
 Yes. Every 3D Modular Shelving Configurator build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

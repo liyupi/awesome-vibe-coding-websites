@@ -78,17 +78,17 @@ The Autonomous Warehouse Robotics Deck template ships a dedicated print styleshe
 ### Which AI coding agents can build a robotics investor deck like this one?
 The two live demos of the Autonomous Warehouse Robotics Deck were built by Gemini 4 Neon in Antigravity and GLM-5.4 in ZCode. You can paste the published prompt into other coding agents too, such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. The prompt fixes the stack, palette and interactive slides, so the agent follows a tested structure instead of inventing one.
 
-### How do I build an autonomous warehouse robotics deck with AI?
+### How do I build an autonomous warehouse robotics deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add autonomous-warehouse-robotics-deck, replace [BRAND], [BRAND_SLUG], [BOT_MODEL] and [ROUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Autonomous Warehouse Robotics Deck demo?
+### Which AI model built the Autonomous Warehouse Robotics Deck template demo?
 The KinetiGrid — Cold-Chain Pallet AMRs case was built by GLM-5.4 in ZCode; the VektorLift — Autonomous Fulfillment Fleet case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Autonomous Warehouse Robotics Deck template use?
-Autonomous Warehouse Robotics Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Autonomous Warehouse Robotics Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Autonomous Warehouse Robotics Deck template free to use?
-Autonomous Warehouse Robotics Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Autonomous Warehouse Robotics Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Autonomous Warehouse Robotics Deck template work on mobile?
 Yes. Every Autonomous Warehouse Robotics Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

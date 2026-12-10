@@ -78,19 +78,19 @@ The Video Thumbnail Banner Studio keeps a preset library in your browser through
 ### How do I add my own photo to a thumbnail in the Video Thumbnail Banner Studio?
 The Video Thumbnail Banner Studio has an optional local photo upload dropzone in the left art-direction rail. It reads the image through FileReader, never uploading it anywhere, and lets you toggle between a circular cutout, a framed cutout, or a background blend. If you skip the upload, the studio draws a crisp geometric or UI visual anchor so the preview still looks finished on load.
 
-### How do I build a video thumbnail banner studio with AI?
+### How do I build a video thumbnail banner studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add video-thumbnail-banner-studio, replace [BRAND], [CHANNEL_NAME], [DEFAULT_BADGE] and [DEFAULT_HEADLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Video Thumbnail Banner Studio demo?
+### Which AI model built the Video Thumbnail Banner Studio website template demo?
 The Thumbforge — Indie SaaS OG Kit case was built by MiniMax M4 in MiniMax Code; the Framehook — Creator Thumbnail Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Video Thumbnail Banner Studio template use?
-Video Thumbnail Banner Studio is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Video Thumbnail Banner Studio website template use?
+Video Thumbnail Banner Studio is a single-page website template tailored for product launches and creator tools, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Video Thumbnail Banner Studio template free to use?
-Video Thumbnail Banner Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Video Thumbnail Banner Studio website template free to use?
+Video Thumbnail Banner Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Video Thumbnail Banner Studio template work on mobile?
+### Does the Video Thumbnail Banner Studio website template work on mobile?
 Yes. Every Video Thumbnail Banner Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

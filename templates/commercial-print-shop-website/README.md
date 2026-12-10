@@ -78,17 +78,17 @@ No. The Commercial Print Shop Website uses an honestly simulated upload chip: cl
 ### What is included in the Commercial Print Shop Website template besides the calculator?
 The Commercial Print Shop Website is a single page with a header and hero, a five-product catalog in print-buyer language, the instant quote calculator, a file-prep guide written as a pressman's checklist, a simulated upload chip, turnaround cutoffs and pickup-or-delivery logistics. It also draws its CMYK devices in code: registration marks, a four-swatch bar, halftone fields and misregistered headline shadows. Five generated photos show ink, paper and presses.
 
-### How do I build a commercial print shop website with AI?
+### How do I build a commercial print shop website template with AI?
 Copy the prompt from this page or run npx vibefather add commercial-print-shop-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Commercial Print Shop Website demo?
+### Which AI model built the Commercial Print Shop Website template demo?
 The Print shop, Drayton case was built by Kimi K3.1 Pro in Kimi Code; the Print shop, Ironbridge case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Commercial Print Shop Website template use?
-Commercial Print Shop Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Commercial Print Shop Website is a single-page website template tailored for lead generation and selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Commercial Print Shop Website template for a client or a business?
-The Commercial Print Shop Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Commercial Print Shop Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Commercial Print Shop Website template work on mobile?
 Yes. Every Commercial Print Shop Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -12,7 +12,7 @@ Smart Home Control App is a tactile, dark-slate connected home controller PWA en
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
-| Style | [Bento Grid](../../styles/bento.md), [Dark](../../styles/dark.md), [Glass](../../styles/glass.md) |
+| Style | [Glass](../../styles/glass.md), [Bento Grid](../../styles/bento.md), [Dark](../../styles/dark.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -78,17 +78,17 @@ The Smart Home Control App template is a Pro template, so commercial and client 
 ### Can I run the Smart Home Control App prompt in Claude Code or Cursor?
 Yes. The Smart Home Control App prompt is plain build instructions, so you can paste it into Claude Code, Codex, Cursor, Windsurf, GitHub Copilot, Gemini CLI or any other coding agent. The two live demos were built by Gemini 4 Neon in Antigravity and GLM-5.4 in ZCode, and you can compare those runs on the site.
 
-### How do I build a smart home control app with AI?
+### How do I build a smart home control app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add smart-home-control-app, replace [BRAND], [HOME_NAME], [RESIDENT_NAME] and [DEFAULT_TEMP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Smart Home Control App demo?
+### Which AI model built the Smart Home Control App template demo?
 The Coastal timber cabin home automation case was built by GLM-5.4 in ZCode; the Connected loft smart home controller case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Smart Home Control App template use?
-Smart Home Control App is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Smart Home Control App is a single-page website template tailored for data & metrics and fun & play, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Smart Home Control App template free to use?
-Smart Home Control App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Smart Home Control App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Smart Home Control App template work on mobile?
 Yes. Every Smart Home Control App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

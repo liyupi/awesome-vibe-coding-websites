@@ -77,17 +77,17 @@ The Solar Installer Website template exposes four variables: COMPANY, CITY, RATE
 ### What should I change first to adapt the Solar Installer Website template to my solar business?
 Start with COMPANY, CITY, RATE and SEGMENT, because they drive the wordmark, hero line, footer, gallery neighborhoods and the calculator math. Then rewrite the financing options, the how-it-works steps and the FAQ answers in your own voice, and replace the six gallery roofs with your own projects. Keep the sample-data caption and stated assumptions on every savings figure so the page stays honest.
 
-### How do I build a solar installer website with AI?
+### How do I build a solar installer website template with AI?
 Copy the prompt from this page or run npx vibefather add solar-installer-website, replace [COMPANY], [CITY], [RATE] and [SEGMENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Solar Installer Website demo?
+### Which AI model built the Solar Installer Website template demo?
 The Commercial solar installer case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Residential solar installer case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Solar Installer Website template use?
-Solar Installer Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Solar Installer Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Solar Installer Website template for a client or a business?
-The Solar Installer Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Solar Installer Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Solar Installer Website template work on mobile?
 Yes. Every Solar Installer Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

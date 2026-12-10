@@ -12,7 +12,7 @@ A luminous Dutch-master studio flagship for a fictional fine-art pigment mill ha
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,19 +85,19 @@ The Artisan Mineral Oil Paint Mill template suits fine-art natural pigment mills
 ### Can I use the Artisan Mineral Oil Paint Mill template for a client's pigment or art-materials business?
 Commercial and client use of the Artisan Mineral Oil Paint Mill template needs Pro. Pro members see the full prompt for this template, along with its brief, stack and variables, and the source code of the live demos comes with Pro. The published DESIGN.md and the prompts of free templates are licensed for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I build an artisan mineral oil paint mill with AI?
+### How do I build an artisan mineral oil paint mill website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisan-mineral-oil-paint-mill, replace [BRAND], [MILL_CITY], [HERO_HEADLINE] and [TUBE_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Artisan Mineral Oil Paint Mill demo?
+### Which AI model built the Artisan Mineral Oil Paint Mill website template demo?
 The Porphyry & Lapis — Mineral Oils case was built by GLM-5.4 in ZCode; the Muller & Earth — Fine Pigments case was built by GPT-6.2 Sol in Codex; the Porphyry & Lapis — Mineral Oils case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Artisan Mineral Oil Paint Mill template use?
-Artisan Mineral Oil Paint Mill is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Artisan Mineral Oil Paint Mill website template use?
+Artisan Mineral Oil Paint Mill is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Artisan Mineral Oil Paint Mill template free to use?
-Artisan Mineral Oil Paint Mill is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Artisan Mineral Oil Paint Mill website template free to use?
+Artisan Mineral Oil Paint Mill is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Artisan Mineral Oil Paint Mill template work on mobile?
+### Does the Artisan Mineral Oil Paint Mill website template work on mobile?
 Yes. Every Artisan Mineral Oil Paint Mill build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

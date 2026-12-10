@@ -18,7 +18,7 @@ This template suits indie hackers, developers, and designers who need an adaptab
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Browser Game](../../types/game.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Hand-drawn](../../styles/hand-drawn.md) |
+| Style | [Minimal](../../styles/minimal.md), [Hand-drawn](../../styles/hand-drawn.md), [Dark](../../styles/dark.md) |
 | Effects | Generative / Canvas, 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + TypeScript 5 + Vanilla CSS + three + lucide |
 | Pages | 1 |
@@ -84,19 +84,19 @@ The painted look comes from a custom full-screen shader that combines tonal wash
 ### What should I check before shipping this game on a real site?
 Play a full run on desktop and on a phone to confirm that keyboard, mouse and simultaneous touch controls behave the same, since they share one simulation. Check that dodge invulnerability and combo inputs feel readable, that the reduced-motion and accessibility behaviour is present, and that the build stays under the stated size limit. The game saves only your best completion time and sound preference, so there is no backend to configure.
 
-### How do I build an ink wash mountain adventure with AI?
+### How do I build an ink wash mountain adventure website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ink-wash-mountain-adventure, replace [BRAND], [WORLD], [SETTING] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Ink Wash Mountain Adventure demo?
+### Which AI model built the Ink Wash Mountain Adventure website template demo?
 The Rainveil Guardian Trial case was built by Kimi K3.1 Pro in Kimi Code; the Cloudpine Moonlit Trial case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Ink Wash Mountain Adventure template use?
-Ink Wash Mountain Adventure is a single-page site built with Three.js, with generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Ink Wash Mountain Adventure website template use?
+Ink Wash Mountain Adventure is a single-page website template tailored for fun & play and creative, built with Three.js and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Ink Wash Mountain Adventure template free to use?
-Ink Wash Mountain Adventure is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Ink Wash Mountain Adventure website template free to use?
+Ink Wash Mountain Adventure is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Ink Wash Mountain Adventure template work on mobile?
+### Does the Ink Wash Mountain Adventure website template work on mobile?
 Yes. Every Ink Wash Mountain Adventure build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

@@ -78,17 +78,17 @@ Yes. The Biotech Startup Website template includes an alternate demo built as a 
 ### Does the Biotech Startup Website template include photos or image files?
 The Biotech Startup Website template uses no photographs. Every visual is drawn in code: the hero molecule is an eighteen-atom ball-and-stick model on canvas, the two drifting cell shapes are SVG, the mechanism panel has a drawn circuit diagram, and the dot grid is a CSS gradient. That keeps the build small and the page crisp, and it means you do not need to source or license imagery to launch.
 
-### How do I build a biotech startup website with AI?
+### How do I build a biotech startup website template with AI?
 Copy the prompt from this page or run npx vibefather add biotech-startup-website, replace [BRAND], [PLATFORM], [FOCUS] and [HQ_LINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Biotech Startup Website demo?
+### Which AI model built the Biotech Startup Website template demo?
 The Soil microbiome startup case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Protein design biotech case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Biotech Startup Website template use?
-Biotech Startup Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Biotech Startup Website is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Biotech Startup Website template for a client or a business?
-The Biotech Startup Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Biotech Startup Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Biotech Startup Website template work on mobile?
 Yes. Every Biotech Startup Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

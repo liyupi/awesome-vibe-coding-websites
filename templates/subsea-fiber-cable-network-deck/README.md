@@ -11,9 +11,9 @@ A cinema-grade 16:9 interactive infrastructure pitch deck crafted for subsea tel
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Technical](../../styles/technical.md) |
-| Effects | Svg Data Viz, Interactive Slides |
+| Effects | SVG Data Viz, Interactive Slides |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -73,17 +73,17 @@ The Subsea Fiber Cable Network Deck template includes an interactive Fiber-Pair,
 ### What keyboard shortcuts does the Subsea Fiber Cable Network Deck support during a presentation?
 The Subsea Fiber Cable Network Deck template supports arrow keys and Space to move between slides, G to open the 9-slide overview grid, N to open the presenter speaker notes drawer, F for fullscreen, and clickable progress pips. The deck locks to a 16:9 widescreen stage so nothing overflows vertically on a desktop display, and it falls back to a stacked card layout on mobile.
 
-### How do I build a subsea fiber cable network deck with AI?
+### How do I build a subsea fiber cable network deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add subsea-fiber-cable-network-deck, replace [BRAND], [CORRIDOR], [CAPACITY] and [ROUTE_KM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Subsea Fiber Cable Network Deck demo?
+### Which AI model built the Subsea Fiber Cable Network Deck template demo?
 The PelagicNet — North Atlantic Subsea Fiber Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Subsea Fiber Cable Network Deck template use?
-Subsea Fiber Cable Network Deck is a single-page site built with React, Tailwind CSS and Vite, with svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Subsea Fiber Cable Network Deck is a single-page website template tailored for pitch deck and infrastructure, built with Tailwind CSS, React and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Subsea Fiber Cable Network Deck template free to use?
-Subsea Fiber Cable Network Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Subsea Fiber Cable Network Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Subsea Fiber Cable Network Deck template work on mobile?
 Yes. Every Subsea Fiber Cable Network Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

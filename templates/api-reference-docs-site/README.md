@@ -83,17 +83,17 @@ Commercial and client use of the API Reference Docs Site needs Pro. The template
 ### What should I update first after generating the API Reference Docs Site?
 Start with BRAND, PRODUCT and VERSION, then replace the eight endpoint entries with your real routes, parameters and response bodies. Check that the copy buttons return the active tab's text and that the response status chips match your actual codes. Search ranks against titles, paths and parameter names, so give each endpoint a clear title and group before you test it.
 
-### How do I build an API reference docs site with AI?
+### How do I build an API reference docs site template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add api-reference-docs-site, replace [BRAND], [PRODUCT] and [VERSION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the API Reference Docs Site demo?
+### Which AI model built the API Reference Docs Site template demo?
 The Expenses API reference case was built by Kimi K3.1 Pro in Kimi Code; the Forms API reference case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Expenses API reference case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the API Reference Docs Site template use?
-API Reference Docs Site is a single-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+API Reference Docs Site is a single-page website template tailored for product launches and developer tools, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the API Reference Docs Site template free to use?
-API Reference Docs Site is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+API Reference Docs Site is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the API Reference Docs Site template work on mobile?
 Yes. Every API Reference Docs Site build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

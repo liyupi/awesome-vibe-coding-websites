@@ -76,17 +76,17 @@ The Feel the Scale tab in the Spend a Billion Dollars Game template stacks $100 
 ### How do I add my own items and prices to the shopping grid?
 The Spend a Billion Dollars Game template keeps all 60 catalog items, categories, milestones and copy variables in one data file. To add your own, edit the item name, price, one-line note and category there; the sticker artwork is drawn in code, so new items need a matching flat-sticker illustration. Keep prices between the existing range and avoid real brands, real people and calendar dates.
 
-### How do I build a spend a billion dollars game with AI?
+### How do I build a spend a billion dollars game template with AI?
 Copy the prompt from this page or run npx vibefather add spend-a-billion-dollars-game, replace [BRAND], [BENEFACTOR] and [LEDGER_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Spend a Billion Dollars Game demo?
+### Which AI model built the Spend a Billion Dollars Game template demo?
 The Uncle Otto's Windfall ($100B Estate) case was built by GPT-6.2 Sol in Codex; the Aunt Margo's Vault ($100B Inheritance) case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Spend a Billion Dollars Game template use?
-Spend a Billion Dollars Game is a 2-page site built with React, Vite and Canvas, with number counter, interactive scale and canvas export. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Spend a Billion Dollars Game is a 2-page website template tailored for play game and entertainment, built with React, Vite and Canvas and number counter, interactive scale and canvas export. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Spend a Billion Dollars Game template for a client or a business?
-The Spend a Billion Dollars Game prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Spend a Billion Dollars Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Spend a Billion Dollars Game template work on mobile?
 Yes. Every Spend a Billion Dollars Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -82,17 +82,17 @@ The two live demos of the Insurance Agency Quote Website template were built by 
 ### What should I change first when adapting the Insurance Agency Quote Website template to a real agency?
 Start with the five variables: set BRAND to your agency name, BRAND_SLUG to your handle, AUDIENCE to the people you serve, SERVICE_AREA to your real territory, and PROMISE to your own central message. Then replace the fictional agent profiles, sample client stories, contact details, and claims checklists with your own. Keep the quote form's transparent limits visible so visitors still understand that no premium is estimated and no coverage is bound.
 
-### How do I build an insurance agency quote website with AI?
+### How do I build an insurance agency quote website template with AI?
 Copy the prompt from this page or run npx vibefather add insurance-agency-quote-website, replace [BRAND], [BRAND_SLUG], [AUDIENCE] and [SERVICE_AREA] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Insurance Agency Quote Website demo?
+### Which AI model built the Insurance Agency Quote Website template demo?
 The Independent local agency case was built by Kimi K3.1 Pro in Kimi Code; the Urban family agency case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Insurance Agency Quote Website template use?
-Insurance Agency Quote Website is a 3-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Insurance Agency Quote Website is a 3-page website template tailored for teaching & explaining and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Insurance Agency Quote Website template for a client or a business?
-The Insurance Agency Quote Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Insurance Agency Quote Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Insurance Agency Quote Website template work on mobile?
 Yes. Every Insurance Agency Quote Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

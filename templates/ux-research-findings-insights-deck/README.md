@@ -73,17 +73,17 @@ The UX Research Findings Insights Deck includes presenter ergonomics built into 
 ### Can I export the UX research deck to PDF for stakeholders who missed the session?
 Yes. The UX Research Findings Insights Deck includes a print stylesheet that renders all eleven 16:9 slides one per landscape page, with the presenter toolbar and navigation hidden. Use the Print PDF button on the top toolbar or slide 11, or your browser's print command, then save as PDF. The interactive funnel on slide 05 prints in its default state, so set the segment you want shown before printing.
 
-### How do I build an UX research findings insights deck with AI?
+### How do I build an UX research findings insights deck template with AI?
 Copy the prompt from this page or run npx vibefather add ux-research-findings-insights-deck, replace [PRODUCT_NAME], [STUDY_TITLE], [RESEARCH_LEAD] and [PARTICIPANT_COUNT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the UX Research Findings Insights Deck demo?
+### Which AI model built the UX Research Findings Insights Deck template demo?
 The Cartwright — Checkout UX Study case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the UX Research Findings Insights Deck template use?
-UX Research Findings Insights Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+UX Research Findings Insights Deck is a single-page website template tailored for data & metrics and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the UX Research Findings Insights Deck template for a client or a business?
-The UX Research Findings Insights Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The UX Research Findings Insights Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the UX Research Findings Insights Deck template work on mobile?
 Yes. Every UX Research Findings Insights Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

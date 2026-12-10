@@ -12,7 +12,7 @@ A luminous museum-gallery flagship for a fictional contemporary silversmithing a
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -90,19 +90,19 @@ Commercial and client use of the Hand-Raised Silver Hollowware Atelier template 
 ### What should I change first to make this template my own atelier?
 Start with the brand variables: set BRAND to your silversmith atelier name, ATELIER_CITY to your workshop cities, HERO_HEADLINE to your own sculptural line, VESSEL_BASE to your starting commission price and ATELIER_EMAIL to your gallery address. Then rewrite the copy in the content file for the three collection plates, the raising and annealing protocol and the commission band, and replace the six photographs with your own vessels and bench shots.
 
-### How do I build a Hand-Raised silver hollowware atelier with AI?
+### How do I build a Hand-Raised silver hollowware atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hand-raised-silver-hollowware-atelier, replace [BRAND], [ATELIER_CITY], [HERO_HEADLINE] and [VESSEL_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Hand-Raised Silver Hollowware Atelier demo?
+### Which AI model built the Hand-Raised Silver Hollowware Atelier website template demo?
 The Stake & Silver — Hollowware Atelier case was built by GLM-5.4 in ZCode; the Stake & Silver — Hollowware Atelier case was built by GPT-6.2 Sol in Codex; the Planish & Form — Sterling Studio case was built by Gemini 4 Neon in Antigravity; the Stake & Silver — Hollowware Atelier case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Hand-Raised Silver Hollowware Atelier template use?
-Hand-Raised Silver Hollowware Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Hand-Raised Silver Hollowware Atelier website template use?
+Hand-Raised Silver Hollowware Atelier is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Hand-Raised Silver Hollowware Atelier template free to use?
-Hand-Raised Silver Hollowware Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Hand-Raised Silver Hollowware Atelier website template free to use?
+Hand-Raised Silver Hollowware Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Hand-Raised Silver Hollowware Atelier template work on mobile?
+### Does the Hand-Raised Silver Hollowware Atelier website template work on mobile?
 Yes. Every Hand-Raised Silver Hollowware Atelier build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

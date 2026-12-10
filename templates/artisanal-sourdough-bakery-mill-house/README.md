@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/artisanal-sourdough-bakery-mill-house/9659af5d-7892-4ce7-89d1-80b1db2a786d/webp.864f42461e.webp" width="100%" alt="Artisanal Sourdough Bakery Mill House — Editorial Stone-Milled Sourdough Bakery Site built by GPT-6.2 Sol and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A warm sunlit editorial website for a heritage stone-milled grain sourdough bakery and morning bakehouse. Anchored by 4 cohesive daylight photographs (blistered country sourdough crumb, heritage wheat sheaves beside stone mill and levain jars, sunlit limestone bakery counter, laminated morning pastries) in Flour Linen, Crust Terracotta, Stone-Mill Charcoal, Heritage Wheat Gold, and Rye Sage, it features an interactive Hourly Fresh-Out-of-the-Oven Bake Schedule, a Heritage Grain & Hydration Explorer, and an interactive Morning Pickup & Cafe Wholesale Box Builder persisted in localStorage.
 
@@ -56,19 +56,19 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build an artisanal sourdough bakery mill house with AI?
+### How do I build an artisanal sourdough bakery mill house website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisanal-sourdough-bakery-mill-house, replace [BRAND], [CITY_NEIGHBORHOOD], [HEAD_BAKER] and [OPEN_HOURS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Artisanal Sourdough Bakery Mill House demo?
+### Which AI model built the Artisanal Sourdough Bakery Mill House website template demo?
 The Levain House — Heritage Grain Bakery case was built by GPT-6.2 Sol in Codex; the Hearth & Mill — Stone-Milled Bakehouse case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Artisanal Sourdough Bakery Mill House template use?
-Artisanal Sourdough Bakery Mill House is a single-page site built with React, Tailwind CSS and Vite, with interactive schedule, calculator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Artisanal Sourdough Bakery Mill House website template use?
+Artisanal Sourdough Bakery Mill House is a single-page website template tailored for bakery and food drink, built with Tailwind CSS, React and Vite and interactive schedule, calculator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Artisanal Sourdough Bakery Mill House template free to use?
-Artisanal Sourdough Bakery Mill House is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Artisanal Sourdough Bakery Mill House website template free to use?
+Artisanal Sourdough Bakery Mill House is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Artisanal Sourdough Bakery Mill House template work on mobile?
+### Does the Artisanal Sourdough Bakery Mill House website template work on mobile?
 Yes. Every Artisanal Sourdough Bakery Mill House build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

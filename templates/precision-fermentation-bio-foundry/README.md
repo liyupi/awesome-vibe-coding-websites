@@ -11,7 +11,7 @@ A warm laboratory-monograph 16:9 interactive web presentation deck crafted for p
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ Start with the variables in the content file: set BRAND to your company name, BR
 ### Which AI coding tools can build the Precision Fermentation Bio-Foundry deck?
 The live ZymCraft Bio demo of the Precision Fermentation Bio-Foundry template was built with Gemini 4 Neon in Antigravity. The published prompt is written to be run in an AI coding agent such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI, and the stack is plain Vite, React and Tailwind CSS with no backend.
 
-### How do I build a precision fermentation Bio-Foundry with AI?
+### How do I build a precision fermentation Bio-Foundry website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add precision-fermentation-bio-foundry, replace [BRAND], [BRAND_SLUG], [TITER_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Precision Fermentation Bio-Foundry demo?
+### Which AI model built the Precision Fermentation Bio-Foundry website template demo?
 The ZymCraft Bio — Precision Fermentation Foundry case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Precision Fermentation Bio-Foundry template use?
-Precision Fermentation Bio-Foundry is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Precision Fermentation Bio-Foundry website template use?
+Precision Fermentation Bio-Foundry is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Precision Fermentation Bio-Foundry template free to use?
-Precision Fermentation Bio-Foundry is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Precision Fermentation Bio-Foundry website template free to use?
+Precision Fermentation Bio-Foundry is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Precision Fermentation Bio-Foundry template work on mobile?
+### Does the Precision Fermentation Bio-Foundry website template work on mobile?
 Yes. Every Precision Fermentation Bio-Foundry build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

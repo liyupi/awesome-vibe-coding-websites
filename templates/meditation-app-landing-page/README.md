@@ -77,19 +77,19 @@ Yes. One of the two live demos of the Meditation App Landing Page template is a 
 ### Is the Meditation App Landing Page template free, and what do I get with Pro?
 The Meditation App Landing Page template is free: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which shows the brief, stack and variables publicly and gives members the full prompt and the demo source code. The page itself has no checkout, so pricing stays sample copy you replace.
 
-### How do I build a meditation app landing page with AI?
+### How do I build a meditation app landing page website template with AI?
 Copy the prompt from this page or run npx vibefather add meditation-app-landing-page, replace [BRAND], [PRICE_MONTH], [SESSIONS] and [FREE_MINUTES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Meditation App Landing Page demo?
+### Which AI model built the Meditation App Landing Page website template demo?
 The Deep-work focus timer case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Meditation app case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Meditation App Landing Page template use?
-Meditation App Landing Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Meditation App Landing Page website template use?
+Meditation App Landing Page is a single-page website template tailored for product launches and health, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Meditation App Landing Page template for a client or a business?
-The Meditation App Landing Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Meditation App Landing Page website template for a client or a business?
+The Meditation App Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Meditation App Landing Page template work on mobile?
+### Does the Meditation App Landing Page website template work on mobile?
 Yes. Every Meditation App Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

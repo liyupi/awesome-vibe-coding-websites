@@ -78,17 +78,17 @@ The Coastal Oyster Farm Pavilion Brand Deck is written for blue-economy regenera
 ### Does the Coastal Oyster Farm Pavilion Brand Deck need a backend or external APIs?
 The Coastal Oyster Farm Pavilion Brand Deck builds to static files with Vite and React and needs no backend, server code or external APIs. The merroir explorer and the EBITDA simulator run in the browser, and the four coastal photographs live in the public images folder with relative paths. You can host the built output on any static host, and the keyboard navigation, overview grid and fullscreen mode work without a network connection once the page has loaded.
 
-### How do I build a coastal oyster farm pavilion brand deck with AI?
+### How do I build a coastal oyster farm pavilion brand deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add coastal-oyster-farm-pavilion-brand-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [MERROIR_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Coastal Oyster Farm Pavilion Brand Deck demo?
+### Which AI model built the Coastal Oyster Farm Pavilion Brand Deck template demo?
 The Saltmarsh House — Regenerative Oyster Bay case was built by GLM-5.4 in ZCode; the Tidehaven Shellfish — Cold-Water Merroir case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Coastal Oyster Farm Pavilion Brand Deck template use?
-Coastal Oyster Farm Pavilion Brand Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Coastal Oyster Farm Pavilion Brand Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Coastal Oyster Farm Pavilion Brand Deck template free to use?
-Coastal Oyster Farm Pavilion Brand Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Coastal Oyster Farm Pavilion Brand Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Coastal Oyster Farm Pavilion Brand Deck template work on mobile?
 Yes. Every Coastal Oyster Farm Pavilion Brand Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

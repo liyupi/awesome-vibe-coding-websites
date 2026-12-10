@@ -11,8 +11,8 @@ An architectural real-estate sales website for a fictional 48-townhome residenti
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + three + lucide-react |
 | Pages | 1 |
@@ -84,17 +84,17 @@ Start with COMMUNITY_NAME, DEVELOPER_NAME, DISTRICT_NAME and STARTING_PRICE, whi
 ### What sections come with the new home development template besides the 3D house?
 The New Home Development Website template also includes a golden-hour community gallery, three townhome models (The Ash, The Birch and The Cedar) with switchable multi-level 2D floor plans, a Phase 1 to 4 construction progress timeline, a code-drawn neighbourhood commute map, an interactive mortgage estimator and a register-interest form that saves locally in the browser.
 
-### How do I build a new home development website with AI?
+### How do I build a new home development website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add new-home-development-website, replace [COMMUNITY_NAME], [DEVELOPER_NAME], [DISTRICT_NAME] and [STARTING_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the New Home Development Website demo?
+### Which AI model built the New Home Development Website template demo?
 The Linden Terrace (48 Townhomes) case was built by GPT-6.2 Sol in Codex; the Alder Row (48 Townhomes) case was built by Gemini 4 Neon in Antigravity; the Alder Row (48 Townhomes) case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the New Home Development Website template use?
-New Home Development Website is a single-page site built with React, Three.js and Tailwind CSS, with scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+New Home Development Website is a single-page website template tailored for lead generation and showcasing work, built with Three.js, Tailwind CSS and React and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the New Home Development Website template free to use?
-New Home Development Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+New Home Development Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the New Home Development Website template work on mobile?
 Yes. Every New Home Development Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

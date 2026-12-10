@@ -19,7 +19,7 @@ The template suits developer tools, prompt libraries, UI kit stores, component c
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Aurora](../../styles/aurora.md), [Dark](../../styles/dark.md) |
-| Effects | Marquee, Scroll Animation |
+| Effects | Scroll Animation, Marquee |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor |
@@ -91,19 +91,19 @@ Each row of the hero wall is a flex track holding its card list twice, so it tra
 ### Can I use the Template Library Landing Page template to sell UI kits or components?
 The Template Library Landing Page template suits any product with many visual examples: UI kit stores, component catalogs, developer tools and prompt libraries. Replace the invented mini-sites with your own categories, point the trending grid at your real items and rewrite the FAQ around your licensing and delivery.
 
-### How do I build a template library landing page with AI?
+### How do I build a template library landing page website template with AI?
 Copy the prompt from this page or run npx vibefather add template-library-landing-page, replace [BRAND], [BRAND_SLUG], [CONTACT_EMAIL] and [SPOTS_TOTAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Template Library Landing Page demo?
+### Which AI model built the Template Library Landing Page website template demo?
 The Website template library case was built by MiniMax M4 in MiniMax Code; the Website template library case was built by Claude Opus 5.5 in Cursor; the Icon and illustration library case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Template Library Landing Page template use?
-Template Library Landing Page is a single-page site built with React, Tailwind CSS and Motion, with marquee and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Template Library Landing Page website template use?
+Template Library Landing Page is a single-page website template tailored for waitlists & signups and product launches, built with Tailwind CSS, React and Motion and scroll animation and marquee. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Template Library Landing Page template for a client or a business?
-The Template Library Landing Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Template Library Landing Page website template for a client or a business?
+The Template Library Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Template Library Landing Page template work on mobile?
+### Does the Template Library Landing Page website template work on mobile?
 Yes. Every Template Library Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

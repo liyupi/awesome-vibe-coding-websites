@@ -78,17 +78,17 @@ A cidery or wine taproom can re-point the tap list and flight builder by rewriti
 ### What should I change first after adding the Craft Brewery Taproom Website to my project?
 Start with the five variables: set the brewery name, town, head brewer, phone and years brewing so the hero, hours, footer and tour copy all read as yours. Then replace the twelve invented beers and their swatch colors, the food trucks and the weekday events with your real taproom schedule. Check the age gate and tour booking still work after the content swap.
 
-### How do I build a craft brewery taproom website with AI?
+### How do I build a craft brewery taproom website template with AI?
 Copy the prompt from this page or run npx vibefather add craft-brewery-taproom-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Craft Brewery Taproom Website demo?
+### Which AI model built the Craft Brewery Taproom Website template demo?
 The Brewery taproom, Forgemont case was built by Kimi K3.1 Pro in Kimi Code; the Brewery taproom, Millrace case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Craft Brewery Taproom Website template use?
-Craft Brewery Taproom Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Craft Brewery Taproom Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Craft Brewery Taproom Website template for a client or a business?
-The Craft Brewery Taproom Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Craft Brewery Taproom Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Craft Brewery Taproom Website template work on mobile?
 Yes. Every Craft Brewery Taproom Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

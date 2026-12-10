@@ -77,17 +77,17 @@ The Academic Researcher Website template is organised for exactly that: the home
 ### How does the printable CV work and can I edit the entries?
 The CV page in the Academic Researcher Website template has a print stylesheet that hides the navigation and footer, sets black text on white and removes margins, so the browser's print dialog saves a clean PDF. Every CV entry lives in the content file with the rest of the copy, so you edit education, positions, grants and teaching there rather than on the page itself.
 
-### How do I build an academic researcher website with AI?
+### How do I build an academic researcher website template with AI?
 Copy the prompt from this page or run npx vibefather add academic-researcher-website, replace [BRAND], [FIELD], [UNIVERSITY] and [LAB_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Academic Researcher Website demo?
+### Which AI model built the Academic Researcher Website template demo?
 The Computational ecology professor case was built by GLM-5.4 in ZCode; the Urban ecology professor case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Academic Researcher Website template use?
-Academic Researcher Website is a 7-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Academic Researcher Website is a 7-page website template tailored for personal branding and teaching & explaining, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Academic Researcher Website template for a client or a business?
-The Academic Researcher Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Academic Researcher Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Academic Researcher Website template work on mobile?
 Yes. Every Academic Researcher Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

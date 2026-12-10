@@ -76,19 +76,19 @@ The Restaurant QR Menu Page works as a wine-bar counter card, and one of its liv
 ### Does the Restaurant QR Menu Page template need a backend or internet connection to work?
 The Restaurant QR Menu Page builds to static files with no backend, server code or external APIs. The order tally persists in local storage on the guest's phone, and the call-waiter button is a screen state rather than a network request. You can host the built files on any static host and the menu loads as a normal web page.
 
-### How do I build a restaurant QR menu page with AI?
+### How do I build a restaurant QR menu page website template with AI?
 Copy the prompt from this page or run npx vibefather add restaurant-qr-menu-page, replace [BRAND], [TABLE] and [SERVICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Restaurant QR Menu Page demo?
+### Which AI model built the Restaurant QR Menu Page website template demo?
 The Wine bar counter card case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Bistro QR menu case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Restaurant QR Menu Page template use?
-Restaurant QR Menu Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Restaurant QR Menu Page website template use?
+Restaurant QR Menu Page is a single-page website template tailored for selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Restaurant QR Menu Page template for a client or a business?
-The Restaurant QR Menu Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Restaurant QR Menu Page website template for a client or a business?
+The Restaurant QR Menu Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Restaurant QR Menu Page template work on mobile?
+### Does the Restaurant QR Menu Page website template work on mobile?
 Yes. Every Restaurant QR Menu Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

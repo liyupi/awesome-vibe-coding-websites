@@ -13,7 +13,7 @@ Daybloom is a single-page landing site for a mobile app, written around an inven
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Landing Page](../../types/landing-page.md), [App Landing](../../types/app-landing.md) |
 | Style | [Playful](../../styles/playful.md), [Minimal](../../styles/minimal.md) |
-| Effects | Marquee, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Marquee, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor |
@@ -97,19 +97,19 @@ The Habit Tracker App Landing Page includes Free and Plus pricing with a sliding
 ### Can I use the Habit Tracker App Landing Page for a client project?
 The Habit Tracker App Landing Page is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I build a habit tracker app landing page with AI?
+### How do I build a habit tracker app landing page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add habit-tracker-app-landing-page, replace [BRAND], [APP_PURPOSE], [AUDIENCE] and [HABIT_EXAMPLES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Habit Tracker App Landing Page demo?
+### Which AI model built the Habit Tracker App Landing Page website template demo?
 The Habit tracker app case was built by MiniMax M4 in MiniMax Code; the Habit tracker app case was built by Gemini 4 Carbon in Cursor; the Habit tracker app case was built by Kimi K3.1 Pro in Kimi Code; the Habit tracker app case was built by Claude Opus 5.5 in Cursor; the Plant-care reminder app case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Habit Tracker App Landing Page template use?
-Habit Tracker App Landing Page is a single-page site built with React, Tailwind CSS and Motion, with marquee, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Habit Tracker App Landing Page website template use?
+Habit Tracker App Landing Page is a single-page website template tailored for product launches and health, built with Tailwind CSS, React and Motion and scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Habit Tracker App Landing Page template free to use?
-Habit Tracker App Landing Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Habit Tracker App Landing Page website template free to use?
+Habit Tracker App Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Habit Tracker App Landing Page template work on mobile?
+### Does the Habit Tracker App Landing Page website template work on mobile?
 Yes. Every Habit Tracker App Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

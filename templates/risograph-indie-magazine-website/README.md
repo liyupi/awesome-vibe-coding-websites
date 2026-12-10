@@ -83,17 +83,17 @@ Each story card on the Risograph Indie Magazine Website has a separate Save stor
 ### What should I edit first in the Risograph Indie Magazine Website to make it my own publication?
 Start with the single content module, which holds every headline, standfirst, article paragraph, contributor note and print price. Rewrite the issue theme and cover intro first, then the six stories with your own subjects and read times, then the four contributor roles and portraits. Keep the two-ink palette, the halftone artwork and the reading progress line, since those carry the risograph feel.
 
-### How do I build a risograph indie magazine website with AI?
+### How do I build a risograph indie magazine website template with AI?
 Copy the prompt from this page or run npx vibefather add risograph-indie-magazine-website, replace [BRAND], [ISSUE_THEME], [CITY] and [PRINT_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Risograph Indie Magazine Website demo?
+### Which AI model built the Risograph Indie Magazine Website template demo?
 The Independent culture magazine case was built by GPT-6.1 Sol in Codex; the Design and making journal case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Risograph Indie Magazine Website template use?
-Risograph Indie Magazine Website is a 2-page site built with React, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Risograph Indie Magazine Website is a 2-page website template tailored for showcasing work and selling online, built with React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Risograph Indie Magazine Website template for a client or a business?
-The Risograph Indie Magazine Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Risograph Indie Magazine Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Risograph Indie Magazine Website template work on mobile?
 Yes. Every Risograph Indie Magazine Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

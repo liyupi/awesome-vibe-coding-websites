@@ -72,19 +72,19 @@ The Camera Lens Optical Depth-of-Field Lab template builds to static files with 
 ### Which AI tools can build a camera lens depth-of-field simulator from this prompt?
 The published Camera Lens Optical Depth-of-Field Lab prompt works with coding agents such as Claude Code, Codex, Cursor, Windsurf, GitHub Copilot, Gemini CLI and Antigravity. The live demo on this page was built by Gemini 4 Neon in Antigravity. The prompt fixes the stack, the optical equations and the sections, so different agents produce the same structure and you compare the results on the demos.
 
-### How do I build a camera lens optical Depth-of-Field lab with AI?
+### How do I build a camera lens optical Depth-of-Field lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add camera-lens-optical-depth-of-field-lab, replace [BRAND], [ENGRAVING], [DEFAULT_FOCAL] and [DEFAULT_APERTURE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Camera Lens Optical Depth-of-Field Lab demo?
+### Which AI model built the Camera Lens Optical Depth-of-Field Lab website template demo?
 The OptikLab M-50 — Optical Depth-of-Field Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Camera Lens Optical Depth-of-Field Lab template use?
-Camera Lens Optical Depth-of-Field Lab is a single-page site built with React, Tailwind CSS, Vite and Canvas, with interactive diagram and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Camera Lens Optical Depth-of-Field Lab website template use?
+Camera Lens Optical Depth-of-Field Lab is a single-page website template tailored for creative tool and interactive demo, built with Tailwind CSS, React, Vite and Canvas and interactive diagram and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Camera Lens Optical Depth-of-Field Lab template free to use?
-Camera Lens Optical Depth-of-Field Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Camera Lens Optical Depth-of-Field Lab website template free to use?
+Camera Lens Optical Depth-of-Field Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Camera Lens Optical Depth-of-Field Lab template work on mobile?
+### Does the Camera Lens Optical Depth-of-Field Lab website template work on mobile?
 Yes. Every Camera Lens Optical Depth-of-Field Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -11,9 +11,9 @@ A crystal-clear daylight Swiss engineering simulator where developers execute re
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Technical](../../styles/technical.md) |
-| Effects | Svg Data Viz, Live Simulation |
+| Effects | SVG Data Viz, Live Simulation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -71,19 +71,19 @@ The Git Rebase Merge Graph Visualizer suits educators because the Commit Inspect
 ### How do I rebrand the Git Rebase Merge Graph Visualizer for my own repo or team?
 Set the brand name, the default repository name and the default feature branch in the template's content file, then rewrite the headlines and scenario copy to match. The default sample repository is edge-router-core on a feat/auth-tokens branch, so swapping those for your own service and branch makes the demo read like your team's work. The graph colors, Swiss layout and monospace SHA badges stay as designed.
 
-### How do I build a git rebase merge graph visualizer with AI?
+### How do I build a git rebase merge graph visualizer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add git-rebase-merge-graph-visualizer, replace [BRAND], [DEFAULT_REPO] and [DEFAULT_BRANCH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Git Rebase Merge Graph Visualizer demo?
+### Which AI model built the Git Rebase Merge Graph Visualizer website template demo?
 The GraphGit — Interactive Commit DAG & Rebase Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Git Rebase Merge Graph Visualizer template use?
-Git Rebase Merge Graph Visualizer is a single-page site built with React, Tailwind CSS and Vite, with svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Git Rebase Merge Graph Visualizer website template use?
+Git Rebase Merge Graph Visualizer is a single-page website template tailored for devtools and education, built with Tailwind CSS, React and Vite and svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Git Rebase Merge Graph Visualizer template free to use?
-Git Rebase Merge Graph Visualizer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Git Rebase Merge Graph Visualizer website template free to use?
+Git Rebase Merge Graph Visualizer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Git Rebase Merge Graph Visualizer template work on mobile?
+### Does the Git Rebase Merge Graph Visualizer website template work on mobile?
 Yes. Every Git Rebase Merge Graph Visualizer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

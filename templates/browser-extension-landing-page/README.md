@@ -76,19 +76,19 @@ The Browser Extension Landing Page uses drawn generic install buttons with a man
 ### Which parts of the Browser Extension Landing Page should I edit first for my own extension?
 Start with the content file: set BRAND, JOB and SHORTCUT, then rewrite the H1, the three-step rail, the feature trio and the privacy manifesto so they describe what your extension touches and never touches. The privacy section matters most for this audience, since the page is written for people who read permissions before installing. Finally update the review row and FAQ, and check the mockup labels still match.
 
-### How do I build a browser extension landing page with AI?
+### How do I build a browser extension landing page website template with AI?
 Copy the prompt from this page or run npx vibefather add browser-extension-landing-page, replace [BRAND], [JOB] and [SHORTCUT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Browser Extension Landing Page demo?
+### Which AI model built the Browser Extension Landing Page website template demo?
 The Tab manager extension case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Reading-mode extension case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Browser Extension Landing Page template use?
-Browser Extension Landing Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Browser Extension Landing Page website template use?
+Browser Extension Landing Page is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Browser Extension Landing Page template for a client or a business?
-The Browser Extension Landing Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Browser Extension Landing Page website template for a client or a business?
+The Browser Extension Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Browser Extension Landing Page template work on mobile?
+### Does the Browser Extension Landing Page website template work on mobile?
 Yes. Every Browser Extension Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

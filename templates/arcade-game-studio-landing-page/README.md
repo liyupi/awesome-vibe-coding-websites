@@ -16,8 +16,8 @@ Below the hero are a scrolling ticker of game titles, a grid of cartridge-shaped
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Landing Page](../../types/landing-page.md), [Browser Game](../../types/game.md) |
-| Style | [Pixel Art](../../styles/pixel.md), [Dark](../../styles/dark.md), [Retro](../../styles/retro.md) |
-| Effects | Text Animation, Marquee, Micro-interactions |
+| Style | [Pixel Art](../../styles/pixel.md), [Retro](../../styles/retro.md), [Dark](../../styles/dark.md) |
+| Effects | Marquee, Text Animation, Micro-interactions |
 | Stack | Vite 5 + vanilla TypeScript + Hand-written vanilla CSS |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -89,19 +89,19 @@ Start in the content file: set BRAND to your studio name, HERO_GAME to your play
 ### Are there image files to license in the Arcade Game Studio Landing Page template?
 No. Every sprite, icon and illustration in the Arcade Game Studio Landing Page template is drawn in code, so there are no image files to license. The only third-party assets are two Fontsource font packages, Press Start 2P and VT323, both under the OFL-1.1 license and listed in the project's ASSETS.md. The favicon is a 16 by 16 pixel coin drawn as crisp edges.
 
-### How do I build an arcade game studio landing page with AI?
+### How do I build an arcade game studio landing page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add arcade-game-studio-landing-page, replace [BRAND], [HERO_GAME], [STUDIO_PITCH] and [HOME_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Arcade Game Studio Landing Page demo?
+### Which AI model built the Arcade Game Studio Landing Page website template demo?
 The Retro arcade bar case was built by Gemini 4 Carbon in Cursor; the Indie game studio case was built by Kimi K3.1 Pro in Kimi Code; the Indie game studio case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Arcade Game Studio Landing Page template use?
-Arcade Game Studio Landing Page is a single-page site built with Plain HTML, with text animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Arcade Game Studio Landing Page website template use?
+Arcade Game Studio Landing Page is a single-page website template tailored for fun & play and product launches, built with Plain HTML and marquee, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Arcade Game Studio Landing Page template free to use?
-Arcade Game Studio Landing Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Arcade Game Studio Landing Page website template free to use?
+Arcade Game Studio Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Arcade Game Studio Landing Page template work on mobile?
+### Does the Arcade Game Studio Landing Page website template work on mobile?
 Yes. Every Arcade Game Studio Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

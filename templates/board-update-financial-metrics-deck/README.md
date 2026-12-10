@@ -78,17 +78,17 @@ Arrow keys, Space, Home and End move between slides, and touch swipe works on a 
 ### Can I use this board deck template for a client's board packet or my own company?
 Commercial and client use of the Board Update Financial Metrics Deck requires Pro, which also gives you the full prompt and the demo source code. Free access covers the published brief, stack and variables plus personal, non-commercial use of prompts and DESIGN.md files. The deck is written for B2B SaaS board reporting, so a client outside that model needs its slides rewritten.
 
-### How do I build a board update financial metrics deck with AI?
+### How do I build a board update financial metrics deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add board-update-financial-metrics-deck, replace [BRAND], [CEO_NAME], [HEADLINE_ARR] and [NDR_PCT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Board Update Financial Metrics Deck demo?
+### Which AI model built the Board Update Financial Metrics Deck template demo?
 The Ledgerline — SaaS Board Deck case was built by MiniMax M4 in MiniMax Code; the Meridian Cloud — Series B Board Review case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Board Update Financial Metrics Deck template use?
-Board Update Financial Metrics Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Board Update Financial Metrics Deck is a single-page website template tailored for data & metrics and fundraising & pitches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Board Update Financial Metrics Deck template free to use?
-Board Update Financial Metrics Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Board Update Financial Metrics Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Board Update Financial Metrics Deck template work on mobile?
 Yes. Every Board Update Financial Metrics Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

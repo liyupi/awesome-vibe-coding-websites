@@ -77,17 +77,17 @@ The Personal Resume Website template includes a masthead with your name, role, c
 ### How do I swap the placeholder portrait for my own photo?
 Replace the portrait image file in the Personal Resume Website template with your own photograph, keeping the same path so the masthead and the print header both pick it up. The default portrait is an AI-generated placeholder, so a real headshot is the better choice for recruiters. Keep the image dimensions close to the original so the masthead and the A4 print layout stay balanced.
 
-### How do I build a personal resume website with AI?
+### How do I build a personal resume website template with AI?
 Copy the prompt from this page or run npx vibefather add personal-resume-website, replace [NAME], [ROLE], [FIELD] and [BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Personal Resume Website demo?
+### Which AI model built the Personal Resume Website template demo?
 The Product designer resume case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Backend engineer resume case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Personal Resume Website template use?
-Personal Resume Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Personal Resume Website is a single-page website template tailored for personal branding, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Personal Resume Website template for a client or a business?
-The Personal Resume Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Personal Resume Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Personal Resume Website template work on mobile?
 Yes. Every Personal Resume Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

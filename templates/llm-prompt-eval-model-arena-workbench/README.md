@@ -11,7 +11,7 @@ A crisp Swiss-editorial light-mode AI engineering evaluation workbench dressed i
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [Webapp](../../types/webapp.md) |
+| Site type | [Dashboard](../../types/dashboard.md), [WebApp](../../types/webapp.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Data Viz, Drawer, Interactive Table |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ The LLM Prompt Eval Model Arena Workbench is built for AI platform engineers, pr
 ### Can I use the LLM Prompt Eval Model Arena Workbench prompt for a client project?
 The full prompt for the LLM Prompt Eval Model Arena Workbench is available to Pro members, and commercial or client work requires Pro. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Pro also includes the source code of the demos, so you can adapt the workbench for a client's internal evaluation tooling.
 
-### How do I build a LLM prompt eval model arena workbench with AI?
+### How do I build a LLM prompt eval model arena workbench website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add llm-prompt-eval-model-arena-workbench, replace [BRAND], [BRAND_SLUG], [EXPERIMENT_ID] and [SUITE_COUNT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the LLM Prompt Eval Model Arena Workbench demo?
+### Which AI model built the LLM Prompt Eval Model Arena Workbench website template demo?
 The BenchGrid — Prompt Eval & Model Arena case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the LLM Prompt Eval Model Arena Workbench template use?
-LLM Prompt Eval Model Arena Workbench is a single-page site built with React, with data viz, drawer and interactive table. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the LLM Prompt Eval Model Arena Workbench website template use?
+LLM Prompt Eval Model Arena Workbench is a single-page website template tailored for ai evals and developer tools, built with React and data viz, drawer and interactive table. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the LLM Prompt Eval Model Arena Workbench template free to use?
-LLM Prompt Eval Model Arena Workbench is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the LLM Prompt Eval Model Arena Workbench website template free to use?
+LLM Prompt Eval Model Arena Workbench is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the LLM Prompt Eval Model Arena Workbench template work on mobile?
+### Does the LLM Prompt Eval Model Arena Workbench website template work on mobile?
 Yes. Every LLM Prompt Eval Model Arena Workbench build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

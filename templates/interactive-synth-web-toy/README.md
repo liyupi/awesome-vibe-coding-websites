@@ -84,19 +84,19 @@ No. Every sound in the Interactive Synth Web Toy is synthesized live with the We
 ### Can I use the Interactive Synth Web Toy as a teaching tool for a music class?
 Yes. The Interactive Synth Web Toy suits teachers who need a quick way to show pitch, rhythm and waveforms to a class, and one of the live demos is a classroom music lab. The wide waveform scope shows the sound as it plays, the 16-step grid makes rhythm visible, and reduced-motion users get a still trace instead of a moving one.
 
-### How do I build an interactive synth web toy with AI?
+### How do I build an interactive synth web toy website template with AI?
 Copy the prompt from this page or run npx vibefather add interactive-synth-web-toy, replace [BRAND], [TAGLINE], [VOICE_NAMES] and [PATTERN_NAMES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Interactive Synth Web Toy demo?
+### Which AI model built the Interactive Synth Web Toy website template demo?
 The Neon pocket synth case was built by Claude Opus 5.5 in Claude Code; the Classroom music lab case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Interactive Synth Web Toy template use?
-Interactive Synth Web Toy is a single-page site built with Plain HTML, with drag & physics, tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Interactive Synth Web Toy website template use?
+Interactive Synth Web Toy is a single-page website template tailored for teaching & explaining and fun & play, built with Plain HTML and drag & physics, tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Interactive Synth Web Toy template for a client or a business?
-The Interactive Synth Web Toy prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Interactive Synth Web Toy website template for a client or a business?
+The Interactive Synth Web Toy website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Interactive Synth Web Toy template work on mobile?
+### Does the Interactive Synth Web Toy website template work on mobile?
 Yes. Every Interactive Synth Web Toy build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

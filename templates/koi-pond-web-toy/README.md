@@ -83,19 +83,19 @@ Yes. The Koi Pond Web Toy reads three optional query parameters on load: season,
 ### What should I change first to make the koi pond feel like my own?
 Start with BRAND and TAGLINE in the content file, since they set the large title, the small wordmark and the page title. Then set START_SEASON and START_NIGHT to the mood you want on first load, adjust KOI_COUNT for how busy the pond feels, and set FOCUS_MINUTES to the session length you actually work in.
 
-### How do I build a koi pond web toy with AI?
+### How do I build a koi pond web toy website template with AI?
 Copy the prompt from this page or run npx vibefather add koi-pond-web-toy, replace [BRAND], [TAGLINE], [START_SEASON] and [START_NIGHT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Koi Pond Web Toy demo?
+### Which AI model built the Koi Pond Web Toy website template demo?
 The Autumn koi pond case was built by Claude Fable 5.2 in Claude Code; the Summer night study pond case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Koi Pond Web Toy template use?
-Koi Pond Web Toy is a single-page site built with Plain HTML, with generative / canvas, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Koi Pond Web Toy website template use?
+Koi Pond Web Toy is a single-page website template tailored for fun & play, built with Plain HTML and generative / canvas, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Koi Pond Web Toy template for a client or a business?
-The Koi Pond Web Toy prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Koi Pond Web Toy website template for a client or a business?
+The Koi Pond Web Toy website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Koi Pond Web Toy template work on mobile?
+### Does the Koi Pond Web Toy website template work on mobile?
 Yes. Every Koi Pond Web Toy build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

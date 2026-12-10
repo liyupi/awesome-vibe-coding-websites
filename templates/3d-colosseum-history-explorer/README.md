@@ -95,19 +95,19 @@ No. The 3D Colosseum History Explorer builds its model entirely from code using 
 ### How do the guided tour and learning stops work in the 3D Colosseum History Explorer?
 The 3D Colosseum History Explorer has four learning stops covering the arena floor, hypogeum, seating tiers and shade canopy. Each stop moves the camera to a useful view and pairs the scene with a short note. Visitors can explore freely by dragging and zooming, or follow a guided tour with pause, previous, next and exit controls. Reduced motion keeps every learning feature available through immediate state changes.
 
-### How do I build a 3D colosseum history explorer with AI?
+### How do I build a 3D colosseum history explorer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-colosseum-history-explorer, replace [BRAND], [EDITION], [AUDIENCE] and [ACCENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the 3D Colosseum History Explorer demo?
+### Which AI model built the 3D Colosseum History Explorer website template demo?
 The Architectural field study case was built by MiniMax M4 in MiniMax Code; the Architectural field study case was built by Kimi K3.1 Pro in Kimi Code; the Architectural field study case was built by GPT-6.1 Sol in Codex; the Museum learning edition case was built by GPT-6.1 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the 3D Colosseum History Explorer template use?
-3D Colosseum History Explorer is a single-page site built with Plain HTML and Three.js, with drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Colosseum History Explorer website template use?
+3D Colosseum History Explorer is a single-page website template tailored for teaching & explaining and education, built with Three.js and Plain HTML and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the 3D Colosseum History Explorer template free to use?
-3D Colosseum History Explorer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the 3D Colosseum History Explorer website template free to use?
+3D Colosseum History Explorer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the 3D Colosseum History Explorer template work on mobile?
+### Does the 3D Colosseum History Explorer website template work on mobile?
 Yes. Every 3D Colosseum History Explorer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

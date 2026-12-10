@@ -11,9 +11,9 @@ A cleanroom-precision 16:9 interactive deep-tech investor pitch deck crafted for
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Technical](../../styles/technical.md) |
-| Effects | Svg Data Viz, Interactive Slides |
+| Effects | SVG Data Viz, Interactive Slides |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -73,17 +73,17 @@ The Silicon Photonics Optical Pitch Deck template uses five variables: BRAND for
 ### Can I use the Silicon Photonics Optical Pitch Deck for a client or a funded startup?
 The Silicon Photonics Optical Pitch Deck template is a Pro template. Its brief, stack and variables are public, the full prompt is available to Pro members, and Pro includes the source code of the demos for commercial and client work. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0. You can add the template to a project with npx vibefather add silicon-photonics-optical-pitch-deck.
 
-### How do I build a silicon photonics optical pitch deck with AI?
+### How do I build a silicon photonics optical pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add silicon-photonics-optical-pitch-deck, replace [BRAND], [LINK_SPEED], [ENERGY_EFF] and [REACH_M] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Silicon Photonics Optical Pitch Deck demo?
+### Which AI model built the Silicon Photonics Optical Pitch Deck template demo?
 The LumenDie — Co-Packaged Silicon Photonics Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Silicon Photonics Optical Pitch Deck template use?
-Silicon Photonics Optical Pitch Deck is a single-page site built with React, Tailwind CSS and Vite, with svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Silicon Photonics Optical Pitch Deck is a single-page website template tailored for pitch deck and hardware, built with Tailwind CSS, React and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Silicon Photonics Optical Pitch Deck template free to use?
-Silicon Photonics Optical Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Silicon Photonics Optical Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Silicon Photonics Optical Pitch Deck template work on mobile?
 Yes. Every Silicon Photonics Optical Pitch Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

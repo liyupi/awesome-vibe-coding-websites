@@ -13,7 +13,7 @@ Summer Camp Website is a hand-crafted site for a fictional lakeside sleepaway ca
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Playful](../../styles/playful.md), [Hand-drawn](../../styles/hand-drawn.md) |
-| Effects | Parallax, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -77,17 +77,17 @@ Yes. The Summer Camp Website template's alternate demo is a farm day camp built 
 ### What should I change first after generating the Summer Camp Website?
 After generating the Summer Camp Website, start with the four variables: set BRAND to your camp name, rewrite CAMP_FOCUS around your actual activities, confirm AGE_RANGE and set SESSION_LENGTH. Then rewrite the three age-band programs with your real activity chips, the Monday-to-Sunday week strip, the cabin and safety cards, the staff row, the fees table and the FAQs. Replace the three camp photographs with your own golden-hour shots and point the registration form at your booking process.
 
-### How do I build a summer camp website with AI?
+### How do I build a summer camp website template with AI?
 Copy the prompt from this page or run npx vibefather add summer-camp-website, replace [BRAND], [CAMP_FOCUS], [AGE_RANGE] and [SESSION_LENGTH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Summer Camp Website demo?
+### Which AI model built the Summer Camp Website template demo?
 The Farm day camp case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Lakeside sleepaway camp case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Summer Camp Website template use?
-Summer Camp Website is a single-page site built with React, Tailwind CSS and Motion, with parallax, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Summer Camp Website is a single-page website template tailored for bookings & reservations and education, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Summer Camp Website template for a client or a business?
-The Summer Camp Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Summer Camp Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Summer Camp Website template work on mobile?
 Yes. Every Summer Camp Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

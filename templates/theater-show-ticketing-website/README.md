@@ -15,7 +15,7 @@ Use the template for a new musical, a repertory season or a neighborhood theater
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Event](../../types/event.md) |
+| Site type | [Event](../../types/event.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions |
 | Stack | Vite + React + Vanilla CSS + qrcode + lucide-react |
@@ -88,17 +88,17 @@ The Theater Show Ticketing Website template includes a visit guide and a group e
 ### Can I add programs and interval drinks to an order in the Theater Show Ticketing Website template?
 Programs and interval drinks can be added to the order in the Theater Show Ticketing Website template. Add-on prices sit behind the same small adapter as performance inventory and local orders, so a developer can connect a real box office later. The basket keeps the timed hold visible, and the review shows every line before simulated checkout issues the e-ticket.
 
-### How do I build a theater show ticketing website with AI?
+### How do I build a theater show ticketing website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add theater-show-ticketing-website, replace [BRAND], [SHOW], [CITY] and [ADDRESS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Theater Show Ticketing Website demo?
+### Which AI model built the Theater Show Ticketing Website template demo?
 The Copper arch musical case was built by GPT-6.2 Astra in Codex; the Lantern stage musical case was built by Gemini 4 Neon in Antigravity; the Copper arch musical case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Theater Show Ticketing Website template use?
-Theater Show Ticketing Website is a 8-page site built with React, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Theater Show Ticketing Website is a 8-page website template tailored for bookings & reservations and selling online, built with React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Theater Show Ticketing Website template free to use?
-Theater Show Ticketing Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Theater Show Ticketing Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Theater Show Ticketing Website template work on mobile?
 Yes. Every Theater Show Ticketing Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

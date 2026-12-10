@@ -11,7 +11,7 @@ A crisp, responsive cloud storage and creative asset file manager web app seeded
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [Dashboard](../../types/dashboard.md), [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -77,19 +77,19 @@ The Cloud Drive File Manager template is a Pro template, so commercial and clien
 ### How do sharing permissions and the trash restore work in the Cloud Drive File Manager?
 The Share Link dialog in the Cloud Drive File Manager template lets you pick Private or Anyone with Link and a Viewer or Editor role, then confirm with a copy-link step. Deleted files move to Trash with an item count in the sidebar, where Restore and Empty Trash controls bring them back or clear them. Share settings and trash state persist in localStorage alongside the files.
 
-### How do I build a cloud drive file manager with AI?
+### How do I build a cloud drive file manager website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cloud-drive-file-manager, replace [BRAND], [WORKSPACE_NAME], [USER_NAME] and [STORAGE_LIMIT_GB] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Cloud Drive File Manager demo?
+### Which AI model built the Cloud Drive File Manager website template demo?
 The StrataFiles — Product Ops Storage case was built by MiniMax M4 in MiniMax Code; the VaultDesk — Creative Agency Drive case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Cloud Drive File Manager template use?
-Cloud Drive File Manager is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Cloud Drive File Manager website template use?
+Cloud Drive File Manager is a single-page website template tailored for productivity and file management, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Cloud Drive File Manager template free to use?
-Cloud Drive File Manager is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Cloud Drive File Manager website template free to use?
+Cloud Drive File Manager is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Cloud Drive File Manager template work on mobile?
+### Does the Cloud Drive File Manager website template work on mobile?
 Yes. Every Cloud Drive File Manager build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

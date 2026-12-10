@@ -17,7 +17,7 @@ The paper look comes from one small shader: fibre grain, crisp creases, warm bou
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Landing Page](../../types/landing-page.md), [App Landing](../../types/app-landing.md) |
 | Style | [Playful](../../styles/playful.md), Papercraft |
-| Effects | Parallax, Scroll Animation, 3D / WebGL |
+| Effects | Scroll Animation, Parallax, 3D / WebGL |
 | Stack | Vite 5 + vanilla TypeScript + Vanilla CSS, custom properties + three + gsap + lucide |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -90,19 +90,19 @@ Start with the hero: set BRAND and PRODUCT so the headline and sign-up button ov
 ### What happens on the Papercraft 3D Landing Page for visitors without WebGL or with reduced motion?
 The Papercraft 3D Landing Page falls back to illustrated stops drawn as inline SVG for visitors without WebGL or with reduced motion enabled. The same landscape shapes that build the 3D layers also produce the static posters, so the story and the sections stay readable. Phones get a lighter version of the scene with the same five-stop journey.
 
-### How do I build a papercraft 3D landing page with AI?
+### How do I build a papercraft 3D landing page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add papercraft-3d-landing-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [CARGO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Papercraft 3D Landing Page demo?
+### Which AI model built the Papercraft 3D Landing Page website template demo?
 The Slow-mail pen-pal app case was built by Claude Fable 5.2 in Claude Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Heirloom seed club case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Papercraft 3D Landing Page template use?
-Papercraft 3D Landing Page is a single-page site built with GSAP, Plain HTML and Three.js, with parallax, scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Papercraft 3D Landing Page website template use?
+Papercraft 3D Landing Page is a single-page website template tailored for waitlists & signups and product launches, built with GSAP, Three.js and Plain HTML and scroll animation, parallax and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Papercraft 3D Landing Page template free to use?
-Papercraft 3D Landing Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Papercraft 3D Landing Page website template free to use?
+Papercraft 3D Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Papercraft 3D Landing Page template work on mobile?
+### Does the Papercraft 3D Landing Page website template work on mobile?
 Yes. Every Papercraft 3D Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

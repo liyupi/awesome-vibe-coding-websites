@@ -19,7 +19,7 @@ Change the team name, code, discipline, home city, and season through the variab
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md), Esports |
 | Style | [Editorial](../../styles/editorial.md), [Brutalist](../../styles/brutalist.md), [Dark](../../styles/dark.md) |
-| Effects | Marquee, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Marquee, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript 5 + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 5 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -84,17 +84,17 @@ The template includes a shop with category filters, size and quantity controls, 
 ### Which AI tools can build the Esports Team Website from the prompt?
 The published prompt works with AI coding agents such as Claude Code, Codex, Cursor, Windsurf, Gemini CLI and GitHub Copilot. The two live demos on the page were built by Kimi K3.1 Pro in Kimi Code and DeepSeek V4.1 Flash in DeepSeek Harness. The template uses React, Tailwind CSS and Motion, and builds to static files.
 
-### How do I build an esports team website with AI?
+### How do I build an esports team website template with AI?
 Copy the prompt from this page or run npx vibefather add esports-team-website, replace [BRAND], [TEAM_CODE], [DISCIPLINE] and [HOME_CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Esports Team Website demo?
+### Which AI model built the Esports Team Website template demo?
 The Tactical arena team case was built by Kimi K3.1 Pro in Kimi Code; the Survival arena team case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Esports Team Website template use?
-Esports Team Website is a 5-page site built with React, Tailwind CSS and Motion, with marquee, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Esports Team Website is a 5-page website template tailored for showcasing work and selling online, built with Tailwind CSS, React and Motion and scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Esports Team Website template for a client or a business?
-The Esports Team Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Esports Team Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Esports Team Website template work on mobile?
 Yes. Every Esports Team Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

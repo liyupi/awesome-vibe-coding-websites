@@ -72,19 +72,19 @@ The Product Roadmap Timeline Card Studio ships with five curated studio themes: 
 ### Does the roadmap studio work offline and keep my data private?
 The Product Roadmap Timeline Card Studio runs entirely in the browser with no backend, server code or external APIs, so once the static build is loaded it works offline. Roadmaps you save stay in your browser's localStorage rather than on a server. That makes it suitable for internal roadmaps and customer-facing updates you would rather not upload to a third-party planning tool.
 
-### How do I build a product roadmap timeline card studio with AI?
+### How do I build a product roadmap timeline card studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add product-roadmap-timeline-card-studio, replace [BRAND], [BRAND_SLUG], [SAMPLE_TITLE] and [SAMPLE_SUBTITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Product Roadmap Timeline Card Studio demo?
+### Which AI model built the Product Roadmap Timeline Card Studio website template demo?
 The MilestonePlate — Product Roadmap PNG Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Product Roadmap Timeline Card Studio template use?
-Product Roadmap Timeline Card Studio is a single-page site built with React, Tailwind CSS and Vite, with canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Product Roadmap Timeline Card Studio website template use?
+Product Roadmap Timeline Card Studio is a single-page website template tailored for product planning and design tool, built with Tailwind CSS, React and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Product Roadmap Timeline Card Studio template free to use?
-Product Roadmap Timeline Card Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Product Roadmap Timeline Card Studio website template free to use?
+Product Roadmap Timeline Card Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Product Roadmap Timeline Card Studio template work on mobile?
+### Does the Product Roadmap Timeline Card Studio website template work on mobile?
 Yes. Every Product Roadmap Timeline Card Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

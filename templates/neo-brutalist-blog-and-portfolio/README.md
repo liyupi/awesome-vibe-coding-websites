@@ -17,9 +17,9 @@ The blog index filters posts by tag and by title on the client, and the post pag
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Blog](../../types/blog.md), [Personal Site](../../types/personal.md) |
+| Site type | [Personal Site](../../types/personal.md), [Blog](../../types/blog.md) |
 | Style | [Playful](../../styles/playful.md), [Brutalist](../../styles/brutalist.md) |
-| Effects | Marquee, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Marquee, Micro-interactions |
 | Stack | Vite 5 + vanilla HTML/CSS/JS + Vanilla CSS + lucide |
 | Pages | 3 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor |
@@ -91,19 +91,19 @@ Yes. The Neo-Brutalist Blog and Portfolio template suits anyone who publishes wo
 ### Is the Neo-Brutalist Blog and Portfolio template free to use?
 The Neo-Brutalist Blog and Portfolio template is free. Its prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, and Pro members also get the full prompt and the source code of the demos. The template has three pages and builds to static files with no backend.
 
-### How do I build a Neo-Brutalist blog and portfolio with AI?
+### How do I build a Neo-Brutalist blog and portfolio website template with AI?
 Copy the prompt from this page or run npx vibefather add neo-brutalist-blog-and-portfolio, replace [BRAND], [ROLE], [BEAT] and [LOCATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Neo-Brutalist Blog and Portfolio demo?
+### Which AI model built the Neo-Brutalist Blog and Portfolio website template demo?
 The Writer and illustrator case was built by MiniMax M4 in MiniMax Code; the Writer and illustrator case was built by Claude Opus 5.5 in Cursor; the Food writer and printmaker case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Neo-Brutalist Blog and Portfolio template use?
-Neo-Brutalist Blog and Portfolio is a 3-page site built with Plain HTML, with marquee, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Neo-Brutalist Blog and Portfolio website template use?
+Neo-Brutalist Blog and Portfolio is a 3-page website template tailored for personal branding and showcasing work, built with Plain HTML and scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Neo-Brutalist Blog and Portfolio template for a client or a business?
-The Neo-Brutalist Blog and Portfolio prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Neo-Brutalist Blog and Portfolio website template for a client or a business?
+The Neo-Brutalist Blog and Portfolio website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Neo-Brutalist Blog and Portfolio template work on mobile?
+### Does the Neo-Brutalist Blog and Portfolio website template work on mobile?
 Yes. Every Neo-Brutalist Blog and Portfolio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

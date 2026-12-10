@@ -78,19 +78,19 @@ Start with the content file: replace the four forge photographs with your own st
 ### How do I run the Handcrafted Kitchen Knife Forge template locally?
 Add the Handcrafted Kitchen Knife Forge template to a project with npx vibefather add handcrafted-kitchen-knife-forge, then install dependencies and start the Vite dev server. The build produces static files in dist/ with no backend or external APIs, so the finished knife forge site can be hosted on any static host. The four photographs are downloaded into the public images folder and referenced by relative paths.
 
-### How do I build a handcrafted kitchen knife forge with AI?
+### How do I build a handcrafted kitchen knife forge website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add handcrafted-kitchen-knife-forge, replace [BRAND], [FORGE_LOCATION], [MASTER_SMITH] and [SIGNATURE_STEEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Handcrafted Kitchen Knife Forge demo?
+### Which AI model built the Handcrafted Kitchen Knife Forge website template demo?
 The Anvil & Grain — Bespoke Chef Knives case was built by GLM-5.4 in ZCode; the Kurogane Forge — Hand-Forged Culinary Blades case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Handcrafted Kitchen Knife Forge template use?
-Handcrafted Kitchen Knife Forge is a single-page site built with React, Tailwind CSS and Vite, with data viz, interactive configurator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Handcrafted Kitchen Knife Forge website template use?
+Handcrafted Kitchen Knife Forge is a single-page website template tailored for commission and craft atelier, built with Tailwind CSS, React and Vite and data viz, interactive configurator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Handcrafted Kitchen Knife Forge template free to use?
-Handcrafted Kitchen Knife Forge is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Handcrafted Kitchen Knife Forge website template free to use?
+Handcrafted Kitchen Knife Forge is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Handcrafted Kitchen Knife Forge template work on mobile?
+### Does the Handcrafted Kitchen Knife Forge website template work on mobile?
 Yes. Every Handcrafted Kitchen Knife Forge build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

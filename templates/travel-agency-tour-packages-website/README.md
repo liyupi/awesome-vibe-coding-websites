@@ -89,17 +89,17 @@ Commercial and client use of the Travel Agency Tour Packages Website template ne
 ### Does the tour detail page break if someone opens a tour link directly?
 The tour detail page on the Travel Agency Tour Packages Website template reads the tour slug from the address and shows the matching tour. Opened without a query or with an unknown slug, it shows the first tour rather than an error. The day-by-day itinerary accordion, drawn route map, inclusions and exclusions and booking form all render from the same content file.
 
-### How do I build a travel agency tour packages website with AI?
+### How do I build a travel agency tour packages website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add travel-agency-tour-packages-website, replace [BRAND], [DESTINATIONS], [FOUNDED] and [GROUP_MAX] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Travel Agency Tour Packages Website demo?
+### Which AI model built the Travel Agency Tour Packages Website template demo?
 The Nordic and Highland tours case was built by GLM-5.4 in ZCode; the Nordic and Highland tours case was built by Kimi K3.1 Pro in Kimi Code; the Iberian and Moroccan tours case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Nordic and Highland tours case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Travel Agency Tour Packages Website template use?
-Travel Agency Tour Packages Website is a 3-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Travel Agency Tour Packages Website is a 3-page website template tailored for bookings & reservations and travel, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Travel Agency Tour Packages Website template free to use?
-Travel Agency Tour Packages Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Travel Agency Tour Packages Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Travel Agency Tour Packages Website template work on mobile?
 Yes. Every Travel Agency Tour Packages Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

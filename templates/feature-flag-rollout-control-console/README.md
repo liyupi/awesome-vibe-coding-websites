@@ -11,7 +11,7 @@ A precision B2B DevOps and release-engineering feature flag management workspace
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Studio](../../styles/studio.md) |
 | Effects | Live Preview, Interactive Rules, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ Each flag has a percentage rollout slider that sets how much traffic receives th
 ### What should I check before toggling a flag in Production in this console?
 The console color-codes environments, with Production marked crimson and guarded, Staging amber and Development indigo. Before changing a Production flag, run the user context through the SDK Flag Evaluation Sandbox to confirm the JSON resolution, review the targeting rules, then check the audit history afterward. The kill switch is separate from the percentage slider so you can shut a flag off quickly.
 
-### How do I build a feature flag rollout control console with AI?
+### How do I build a feature flag rollout control console website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add feature-flag-rollout-control-console, replace [BRAND], [BRAND_SLUG], [PROJECT_NAME] and [ORG_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Feature Flag Rollout Control Console demo?
+### Which AI model built the Feature Flag Rollout Control Console website template demo?
 The ToggleGrid — Progressive Delivery Control case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Feature Flag Rollout Control Console template use?
-Feature Flag Rollout Control Console is a single-page site built with React, Tailwind CSS and Vite, with live preview, interactive rules and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Feature Flag Rollout Control Console website template use?
+Feature Flag Rollout Control Console is a single-page website template tailored for release management and devtools, built with Tailwind CSS, React and Vite and live preview, interactive rules and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Feature Flag Rollout Control Console template free to use?
-Feature Flag Rollout Control Console is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Feature Flag Rollout Control Console website template free to use?
+Feature Flag Rollout Control Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Feature Flag Rollout Control Console template work on mobile?
+### Does the Feature Flag Rollout Control Console website template work on mobile?
 Yes. Every Feature Flag Rollout Control Console build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -11,7 +11,7 @@ A portfolio for an illustrator whose work has to be seen rather than described. 
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Portfolio](../../types/portfolio.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md), [Hand-drawn](../../styles/hand-drawn.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -77,17 +77,17 @@ Two live demos of the Illustrator Portfolio Website template are published on Vi
 ### How do I make the gallery and process lightbox show my own artwork instead of the sample pieces?
 Replace the five sample images in the Illustrator Portfolio Website template with your own files under the same names, then edit the titles, client types and alt text in the content file. Thumbnails, pencil lines and colour roughs are derived from the finished artwork in code through an SVG filter, so each new piece produces its own process stages without extra files.
 
-### How do I build an illustrator portfolio website with AI?
+### How do I build an illustrator portfolio website template with AI?
 Copy the prompt from this page or run npx vibefather add illustrator-portfolio-website, replace [BRAND], [CITY], [HERO_TITLE] and [SPECIALTY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Illustrator Portfolio Website demo?
+### Which AI model built the Illustrator Portfolio Website template demo?
 The Picture-book illustrator case was built by GLM-5.4 in ZCode; the Packaging and mural illustrator case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Illustrator Portfolio Website template use?
-Illustrator Portfolio Website is a 5-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Illustrator Portfolio Website is a 5-page website template tailored for personal branding and showcasing work, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Illustrator Portfolio Website template for a client or a business?
-The Illustrator Portfolio Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Illustrator Portfolio Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Illustrator Portfolio Website template work on mobile?
 Yes. Every Illustrator Portfolio Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

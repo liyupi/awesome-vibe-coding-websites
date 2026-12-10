@@ -16,7 +16,7 @@ To adapt it, change five values: the tool's name, its binary, a one-line purpose
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Docs](../../types/docs.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
 | Effects | Text Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 4 |
@@ -82,17 +82,17 @@ Each command example in the Terminal-Style Docs Site sits in a terminal window w
 ### Where can I host a Terminal-Style Docs Site, and does it need a server?
 The Terminal-Style Docs Site template is a static site with hash routing and no backend. It builds into a single folder you can host anywhere, including static hosting or an internal file share. Setup uses Vite, React, TypeScript and Tailwind CSS, and the build produces the static files without server code or external APIs. There is nothing to run on a server for search or navigation.
 
-### How do I build a Terminal-Style docs site with AI?
+### How do I build a Terminal-Style docs site template with AI?
 Copy the prompt from this page or run npx vibefather add terminal-style-docs-site, replace [BRAND], [BINARY], [PURPOSE] and [VERSION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Terminal-Style Docs Site demo?
+### Which AI model built the Terminal-Style Docs Site template demo?
 The Task runner CLI case was built by Claude Opus 5.5 in Cursor; the Database migration CLI case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Terminal-Style Docs Site template use?
-Terminal-Style Docs Site is a 4-page site built with React and Tailwind CSS, with text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Terminal-Style Docs Site is a 4-page website template tailored for teaching & explaining and developer tools, built with Tailwind CSS and React and text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Terminal-Style Docs Site template for a client or a business?
-The Terminal-Style Docs Site prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Terminal-Style Docs Site template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Terminal-Style Docs Site template work on mobile?
 Yes. Every Terminal-Style Docs Site build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

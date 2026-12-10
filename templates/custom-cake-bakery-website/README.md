@@ -17,7 +17,7 @@ Adapt the brand, city, specialty, lead time, pickup address, and order email thr
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Restaurant](../../types/restaurant.md) |
+| Site type | [Restaurant](../../types/restaurant.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + Motion + lucide-react |
@@ -85,17 +85,17 @@ The Custom Cake Bakery Website template uses the LEAD_TIME_DAYS variable to enfo
 ### What is included in the Custom Cake Bakery Website template besides the cake builder?
 The Custom Cake Bakery Website template is a single page with a sticky header and navigation, a hero with a large cake photograph, a gallery of four finishes, the configurator, a process section explaining how ordering works, a visit section with pickup details, plus opening hours, testimonials and FAQs. Six coordinated generated photographs cover the hero, gallery and process, while the cake preview and icons are drawn in code.
 
-### How do I build a custom cake bakery website with AI?
+### How do I build a custom cake bakery website template with AI?
 Copy the prompt from this page or run npx vibefather add custom-cake-bakery-website, replace [BRAND], [CITY], [SPECIALTY] and [LEAD_TIME_DAYS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Custom Cake Bakery Website demo?
+### Which AI model built the Custom Cake Bakery Website template demo?
 The Garden celebration cakes case was built by Kimi K3.1 Pro in Kimi Code; the Retro cake bakery case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Custom Cake Bakery Website template use?
-Custom Cake Bakery Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Custom Cake Bakery Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Custom Cake Bakery Website template for a client or a business?
-The Custom Cake Bakery Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Custom Cake Bakery Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Custom Cake Bakery Website template work on mobile?
 Yes. Every Custom Cake Bakery Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

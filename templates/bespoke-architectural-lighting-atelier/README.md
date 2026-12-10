@@ -11,7 +11,7 @@ A gallery-grade sculptural lighting and architectural luminaire foundry website 
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -77,19 +77,19 @@ Start with the four variables: set BRAND to your foundry name, STUDIO_CITY to yo
 ### Does the fixture configurator save a specifier's choices?
 The Custom Fixture Configurator on the Bespoke Architectural Lighting Atelier template lets a visitor set fixture model, metal finish, diffuser stone or glass, and suspension drop length in centimetres, with lead time and trade pricing updating live. A Save to Project Schedule action keeps the selection in localStorage, and the showroom consultation drawer is also persisted, so a specifier can return to the same browser and find the schedule.
 
-### How do I build a bespoke architectural lighting atelier with AI?
+### How do I build a bespoke architectural lighting atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-architectural-lighting-atelier, replace [BRAND], [STUDIO_CITY], [HERO_HEADLINE] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Bespoke Architectural Lighting Atelier demo?
+### Which AI model built the Bespoke Architectural Lighting Atelier website template demo?
 The Solaia Brass — Antwerp Luminaires case was built by MiniMax M4 in MiniMax Code; the Lumen & Stone — Alabaster Foundry case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Bespoke Architectural Lighting Atelier template use?
-Bespoke Architectural Lighting Atelier is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Bespoke Architectural Lighting Atelier website template use?
+Bespoke Architectural Lighting Atelier is a single-page website template tailored for brand showcase and interior design, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Bespoke Architectural Lighting Atelier template free to use?
-Bespoke Architectural Lighting Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Bespoke Architectural Lighting Atelier website template free to use?
+Bespoke Architectural Lighting Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Bespoke Architectural Lighting Atelier template work on mobile?
+### Does the Bespoke Architectural Lighting Atelier website template work on mobile?
 Yes. Every Bespoke Architectural Lighting Atelier build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -11,8 +11,8 @@ A serene Kinfolk and Cereal flagship for a fictional archival paper mill, vintag
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Landing Page](../../types/landing-page.md), [Portfolio](../../types/portfolio.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -90,19 +90,19 @@ The Fine-Paper & Letterpress Bindery template is a single landing page with five
 ### How do I add a sample swatch request or commission inquiry form to the bindery site?
 The Fine-Paper & Letterpress Bindery template ships without a form or backend, so the commission band and the Swatch & Print Dossier Drawer currently point to PRESS_EMAIL. To collect requests, replace that mail link with a form that posts to your own form service, and keep the configured stock, impression method, stitch and edition run as hidden fields so the inquiry arrives with the visitor's specifier choices attached.
 
-### How do I build a Fine-Paper & letterpress bindery with AI?
+### How do I build a Fine-Paper & letterpress bindery website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fine-paper-letterpress-bindery, replace [BRAND], [PRESS_CITY], [HERO_HEADLINE] and [EDITION_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Fine-Paper & Letterpress Bindery demo?
+### Which AI model built the Fine-Paper & Letterpress Bindery website template demo?
 The Sora Rag Press — Archival Books case was built by MiniMax M4 in MiniMax Code; the Karta & Platen — Paper & Bindery case was built by GLM-5.4 in ZCode; the Karta & Platen — Paper & Bindery case was built by GPT-6.2 Sol in Codex; the Karta & Platen — Paper & Bindery case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Fine-Paper & Letterpress Bindery template use?
-Fine-Paper & Letterpress Bindery is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Fine-Paper & Letterpress Bindery website template use?
+Fine-Paper & Letterpress Bindery is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Fine-Paper & Letterpress Bindery template free to use?
-Fine-Paper & Letterpress Bindery is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Fine-Paper & Letterpress Bindery website template free to use?
+Fine-Paper & Letterpress Bindery is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Fine-Paper & Letterpress Bindery template work on mobile?
+### Does the Fine-Paper & Letterpress Bindery website template work on mobile?
 Yes. Every Fine-Paper & Letterpress Bindery build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

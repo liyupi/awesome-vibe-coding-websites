@@ -12,7 +12,7 @@ A serene architectural-botanical flagship for a fictional cedar-slatted bonsai c
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,19 +85,19 @@ Run npx vibefather add heritage-bonsai-moss-conservatory in your terminal. The c
 ### Does the bonsai conservatory template include a specimen gallery and a way to capture inquiries?
 The Heritage Bonsai & Moss Conservatory template includes a three-plate Heritage Specimens Gallery (a cedar bench evergreen row, a translucent autumn mountain maple and an aged pine nebari with velvet moss macro), a Cultivation Tools & Moss Courtyard Protocol section, and a Private Conservatory Viewing & Winter Boarding Inquiry Band. Visitors can also save planner choices into the Specimen Dossier Drawer before they contact you.
 
-### How do I build a heritage bonsai & moss conservatory with AI?
+### How do I build a heritage bonsai & moss conservatory website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add heritage-bonsai-moss-conservatory, replace [BRAND], [CONSERVATORY_REGION], [HERO_HEADLINE] and [SPECIMEN_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Heritage Bonsai & Moss Conservatory demo?
+### Which AI model built the Heritage Bonsai & Moss Conservatory website template demo?
 The Koke & Hinoki — Bonsai Conservatory case was built by GLM-5.4 in ZCode; the Koke & Hinoki — Bonsai Conservatory case was built by GPT-6.2 Sol in Codex; the Koke & Hinoki — Bonsai Conservatory case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Heritage Bonsai & Moss Conservatory template use?
-Heritage Bonsai & Moss Conservatory is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Heritage Bonsai & Moss Conservatory website template use?
+Heritage Bonsai & Moss Conservatory is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Heritage Bonsai & Moss Conservatory template free to use?
-Heritage Bonsai & Moss Conservatory is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Heritage Bonsai & Moss Conservatory website template free to use?
+Heritage Bonsai & Moss Conservatory is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Heritage Bonsai & Moss Conservatory template work on mobile?
+### Does the Heritage Bonsai & Moss Conservatory website template work on mobile?
 Yes. Every Heritage Bonsai & Moss Conservatory build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

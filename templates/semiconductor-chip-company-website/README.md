@@ -4,15 +4,15 @@
 
 <a href="https://vibefather.ai/templates/semiconductor-chip-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/semiconductor-chip-company-website/1324680a-0d6a-4311-842e-1fd159b5dac7/webp.f40c789cb7.webp" width="100%" alt="Semiconductor Chip Company Website — AI Silicon &amp; Semiconductor Chip Architecture Site built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/semiconductor-chip-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/semiconductor-chip-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 Semiconductor Chip Company Website is an industrial-precision hardware engineering showcase built for AI accelerator startups, fabless chip designers, photonics interconnect teams, and silicon systems companies. Styled in cleanroom obsidian, titanium slate, and subtle lithographic cyan accents, the page opens immediately into a commanding technical masthead featuring an interactive SVG Wafer & Die Microarchitecture Floorplan rather than vague stock renders. Engineers can hover and click distinct silicon subsystems across the reticle die—Tensor Matrix Tiles, 192 MB On-Die SRAM Fabric, HBM4 Memory Stacks, Optical Co-Packaged SerDes, and Deterministic Thermal Controllers—to inspect live area in mm², aggregate bandwidth in TB/s, clock voltage, and architecture notes. Below, an interactive Workload Efficiency Comparator switches cleanly across four datacenter and edge workloads (70B LLM Decode, Vision Transformer Batch, Multimodal Prefill, and Edge Robotics Control), updating crisp custom SVG Tokens-per-Watt and p99 Tail-Latency comparisons alongside thermal envelope telemetry. A structured Datasheet & Compiler SDK Matrix details supported numerical precisions (FP4, FP8, BF16), interconnect topology, and rack power envelopes, while a persistent Evaluation Kit & Sample Silicon Allocation drawer lets hardware leads configure form factor (PCIe Gen6 Card, 8-Chip Mezzanine Tray, or Liquid-Cooled Rack) and submit an allocation brief saved in localStorage. Built with Vite, React, TypeScript, Tailwind CSS, and self-hosted Space Grotesk, Inter, and JetBrains Mono fonts.
 
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -56,17 +56,17 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a semiconductor chip company website with AI?
+### How do I build a semiconductor chip company website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add semiconductor-chip-company-website, replace [BRAND], [FLAGSHIP_CHIP], [PROCESS_NODE] and [PEAK_THROUGHPUT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Semiconductor Chip Company Website demo?
+### Which AI model built the Semiconductor Chip Company Website template demo?
 The LithoCore Systems — Photonics AI Chips case was built by MiniMax M4 in MiniMax Code; the Aethel Silicon — AI Accelerator Foundry case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Semiconductor Chip Company Website template use?
-Semiconductor Chip Company Website is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Semiconductor Chip Company Website is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Semiconductor Chip Company Website template free to use?
-Semiconductor Chip Company Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Semiconductor Chip Company Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Semiconductor Chip Company Website template work on mobile?
 Yes. Every Semiconductor Chip Company Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

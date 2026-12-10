@@ -89,17 +89,17 @@ No. The Harbor Town Delivery Game runs entirely in the browser with Three.js and
 ### What can I change first to make the Harbor Town Delivery Game feel like my own?
 Start with BRAND, TOWN_NAME and SETTING to rename the courier company and the town, then set DELIVERY_ITEM to whatever your route carries and ROUND_SECONDS to the shift length you want. The prompt also asks the builder to rewrite destination names, street signs and scene dressing so the alpine bakery direction works without touching the road system.
 
-### How do I build a harbor town delivery game with AI?
+### How do I build a harbor town delivery game template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add harbor-town-delivery-game, replace [BRAND], [TOWN_NAME], [SETTING] and [DELIVERY_ITEM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Harbor Town Delivery Game demo?
+### Which AI model built the Harbor Town Delivery Game template demo?
 The Fernfall Bakery Route case was built by MiniMax M4 in MiniMax Code; the Bellbuoy Parcel Run case was built by Kimi K3.1 Pro in Kimi Code; the Fernfall Bakery Route case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Harbor Town Delivery Game template use?
-Harbor Town Delivery Game is a single-page site built with Three.js, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Harbor Town Delivery Game is a single-page website template tailored for fun & play, built with Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Harbor Town Delivery Game template free to use?
-Harbor Town Delivery Game is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Harbor Town Delivery Game is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Harbor Town Delivery Game template work on mobile?
 Yes. Every Harbor Town Delivery Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

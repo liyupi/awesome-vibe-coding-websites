@@ -13,7 +13,7 @@ A portfolio for a freelance copywriter in which the words are the design. The fi
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Text Animation, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Text Animation, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -76,17 +76,17 @@ The tone-of-voice playground lets a visitor pick a personality, warm, wry, direc
 ### What should I change first in the Copywriter Portfolio Website template?
 Set BRAND, CITY and SPECIALTY in the content file first, then rewrite every headline and paragraph that used the default name, city and specialty so the page reads as one voice. After that, replace the sample briefs, before and after pairs, client names, packages and quotes with your own, and check the hero card and sample grid on a narrow screen.
 
-### How do I build a copywriter portfolio website with AI?
+### How do I build a copywriter portfolio website template with AI?
 Copy the prompt from this page or run npx vibefather add copywriter-portfolio-website, replace [BRAND], [CITY] and [SPECIALTY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Copywriter Portfolio Website demo?
+### Which AI model built the Copywriter Portfolio Website template demo?
 The Website and email copywriter case was built by GLM-5.4 in ZCode; the Tagline and long-form copywriter case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Copywriter Portfolio Website template use?
-Copywriter Portfolio Website is a single-page site built with React, Tailwind CSS and Motion, with text animation, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Copywriter Portfolio Website is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS, React and Motion and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Copywriter Portfolio Website template for a client or a business?
-The Copywriter Portfolio Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Copywriter Portfolio Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Copywriter Portfolio Website template work on mobile?
 Yes. Every Copywriter Portfolio Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -11,9 +11,9 @@ An executive 11-slide 16:9 brand growth & omnichannel strategy deck for a fictio
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Slide Deck](../../types/slides.md), Presentation |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
-| Effects | Custom Svg, Micro-interactions, Print Pdf |
+| Site type | [Slide Deck](../../types/slides.md), [E-commerce](../../types/ecommerce.md), Presentation |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
+| Effects | Custom SVG, Micro-interactions, Print PDF |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -77,17 +77,17 @@ Set BRAND, DECK_TITLE, TARGET_ARR and FLAGSHIP_SKU in the content file, then rew
 ### What keyboard shortcuts and presentation controls does the Ecommerce Brand Strategy Deck include?
 The Ecommerce Brand Strategy Deck template supports arrow keys, Space, Home and End for navigation, plus touch swipe on mobile. G opens an 11-slide thumbnail overview grid, N toggles a floating speaker notes drawer with a live presentation timer, F toggles fullscreen and Escape closes overlays. A thin roasted terracotta progress bar and a mono slide counter sit in the bottom control dock, which is hidden when printing.
 
-### How do I build an ecommerce brand strategy deck with AI?
+### How do I build an ecommerce brand strategy deck template with AI?
 Copy the prompt from this page or run npx vibefather add ecommerce-brand-strategy-deck, replace [BRAND], [FLAGSHIP_SKU], [DECK_TITLE] and [TARGET_ARR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Ecommerce Brand Strategy Deck demo?
+### Which AI model built the Ecommerce Brand Strategy Deck template demo?
 The Nordic kitchenware omnichannel deck case was built by GPT-6.2 Sol in Codex; the Specialty coffee hardware brand deck case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Ecommerce Brand Strategy Deck template use?
-Ecommerce Brand Strategy Deck is a single-page site built with React, Tailwind CSS and Vite, with custom svg, micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Ecommerce Brand Strategy Deck is a single-page website template tailored for pitch investors and present strategy, built with Tailwind CSS, React and Vite and custom svg, micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Ecommerce Brand Strategy Deck template for a client or a business?
-The Ecommerce Brand Strategy Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Ecommerce Brand Strategy Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Ecommerce Brand Strategy Deck template work on mobile?
 Yes. Every Ecommerce Brand Strategy Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

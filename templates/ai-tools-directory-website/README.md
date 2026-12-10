@@ -84,17 +84,17 @@ Saved picks, votes, comparison choices, submissions, newsletter preferences and 
 ### Can I run the AI Tools Directory Website template as a static site on any host?
 Yes. The AI Tools Directory Website template builds to static files in a dist folder and uses hash-based routing, so it can be deployed under any URL subdirectory on a static host. There is no server code and no external API. Filter and search state lives inside the URL hash, so shared links keep their query, category, pricing, platform and sort selections.
 
-### How do I build an AI tools directory website with AI?
+### How do I build an AI tools directory website template with AI?
 Copy the prompt from this page or run npx vibefather add ai-tools-directory-website, replace [BRAND], [DIRECTORY_FOCUS], [AUDIENCE] and [NEWSLETTER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the AI Tools Directory Website demo?
+### Which AI model built the AI Tools Directory Website template demo?
 The Creative studio tools case was built by Gemini 4 Neon in Antigravity; the Independent AI tools case was built by GPT-6 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the AI Tools Directory Website template use?
-AI Tools Directory Website is a 8-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+AI Tools Directory Website is a 8-page website template tailored for lead generation and publish content, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the AI Tools Directory Website template for a client or a business?
-The AI Tools Directory Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The AI Tools Directory Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the AI Tools Directory Website template work on mobile?
 Yes. Every AI Tools Directory Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

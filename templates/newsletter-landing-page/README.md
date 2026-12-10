@@ -78,19 +78,19 @@ Yes. The default content follows an invented letter about the craft of small sof
 ### Which AI coding tools can build the Newsletter Landing Page template?
 The published demos were built by GLM-5.3 in ZCode and DeepSeek V4.1 Flash in DeepSeek Harness. The prompt is written for any AI coding agent that can scaffold a Vite and React project, including Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI. You can also add the template with npx vibefather add newsletter-landing-page.
 
-### How do I build a newsletter landing page with AI?
+### How do I build a newsletter landing page website template with AI?
 Copy the prompt from this page or run npx vibefather add newsletter-landing-page, replace [BRAND], [AUTHOR], [TOPIC] and [CADENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Newsletter Landing Page demo?
+### Which AI model built the Newsletter Landing Page website template demo?
 The Rail travel newsletter case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Software-craft newsletter case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Newsletter Landing Page template use?
-Newsletter Landing Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Newsletter Landing Page website template use?
+Newsletter Landing Page is a single-page website template tailored for personal branding, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Newsletter Landing Page template for a client or a business?
-The Newsletter Landing Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Newsletter Landing Page website template for a client or a business?
+The Newsletter Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Newsletter Landing Page template work on mobile?
+### Does the Newsletter Landing Page website template work on mobile?
 Yes. Every Newsletter Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

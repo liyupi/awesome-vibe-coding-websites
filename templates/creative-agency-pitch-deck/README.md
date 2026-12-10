@@ -78,17 +78,17 @@ Start with the five variables: set BRAND to your studio name, CLIENT_NAME and LO
 ### What is a pitch deck template and who is the Creative Agency Pitch Deck for?
 A pitch deck template is a ready-made slide structure you fill with your own content. The Creative Agency Pitch Deck template suits independent brand studios, creative directors and design consultancies pitching flagship hospitality or lifestyle rebrands. It is built for hospitality founders, brand VPs and hotel ownership groups evaluating a rebrand partner, with transparent scope and investment tiers.
 
-### How do I build a creative agency pitch deck with AI?
+### How do I build a creative agency pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add creative-agency-pitch-deck, replace [BRAND], [CLIENT_NAME], [LOCATION] and [INVESTMENT_ANCHOR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Creative Agency Pitch Deck demo?
+### Which AI model built the Creative Agency Pitch Deck template demo?
 The Boutique desert resort rebrand pitch case was built by GLM-5.4 in ZCode; the Hospitality rebrand studio pitch case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Creative Agency Pitch Deck template use?
-Creative Agency Pitch Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Creative Agency Pitch Deck is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Creative Agency Pitch Deck template free to use?
-Creative Agency Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Creative Agency Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Creative Agency Pitch Deck template work on mobile?
 Yes. Every Creative Agency Pitch Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

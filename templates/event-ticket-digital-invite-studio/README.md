@@ -78,19 +78,19 @@ The Event Ticket Digital Invite Studio template lists five art style cards in th
 ### Can I flip the ticket over to show entry instructions or a venue map?
 The Event Ticket Digital Invite Studio template includes a Flip Front / Back control under the ticket stage. The back of the pass shows a small venue entry map drawn as SVG and guest check-in instructions, so the same digital invite carries practical arrival details. A separate 3D Tilt On/Off toggle turns the pointer-following tilt and specular sheen off, and the ticket displays flat when the viewer prefers reduced motion.
 
-### How do I build an event ticket digital invite studio with AI?
+### How do I build an event ticket digital invite studio website template with AI?
 Copy the prompt from this page or run npx vibefather add event-ticket-digital-invite-studio, replace [STUDIO_NAME], [EVENT_TITLE], [ATTENDEE_NAME] and [PASS_TIER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Event Ticket Digital Invite Studio demo?
+### Which AI model built the Event Ticket Digital Invite Studio website template demo?
 The Botanical gallery opening invite case was built by GPT-6.2 Sol in Codex; the Design summit VIP pass generator case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Event Ticket Digital Invite Studio template use?
-Event Ticket Digital Invite Studio is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Event Ticket Digital Invite Studio website template use?
+Event Ticket Digital Invite Studio is a single-page website template tailored for launch and events, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Event Ticket Digital Invite Studio template for a client or a business?
-The Event Ticket Digital Invite Studio prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Event Ticket Digital Invite Studio website template for a client or a business?
+The Event Ticket Digital Invite Studio website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Event Ticket Digital Invite Studio template work on mobile?
+### Does the Event Ticket Digital Invite Studio website template work on mobile?
 Yes. Every Event Ticket Digital Invite Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

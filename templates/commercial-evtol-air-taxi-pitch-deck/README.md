@@ -73,17 +73,17 @@ The Commercial eVTOL Air Taxi Pitch Deck template includes a print stylesheet th
 ### How do I present the deck live, with keyboard navigation and speaker notes?
 The Commercial eVTOL Air Taxi Pitch Deck template supports full keyboard navigation, a speaker notes timer, an overview grid and a fullscreen mode. Open the deck in a browser, go fullscreen and move between slides with the keyboard. Use the overview grid to jump to the certification tracker or unit economics slide during questions, and the notes timer to keep the raise presentation on schedule.
 
-### How do I build a commercial eVTOL air taxi pitch deck with AI?
+### How do I build a commercial eVTOL air taxi pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add commercial-evtol-air-taxi-pitch-deck, replace [BRAND], [BRAND_SLUG], [AIRCRAFT_CODE] and [ROUND_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Commercial eVTOL Air Taxi Pitch Deck demo?
+### Which AI model built the Commercial eVTOL Air Taxi Pitch Deck template demo?
 The AeroVert VX-4 — Electric Air Taxi Series C case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Commercial eVTOL Air Taxi Pitch Deck template use?
-Commercial eVTOL Air Taxi Pitch Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Commercial eVTOL Air Taxi Pitch Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Commercial eVTOL Air Taxi Pitch Deck template free to use?
-Commercial eVTOL Air Taxi Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Commercial eVTOL Air Taxi Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Commercial eVTOL Air Taxi Pitch Deck template work on mobile?
 Yes. Every Commercial eVTOL Air Taxi Pitch Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

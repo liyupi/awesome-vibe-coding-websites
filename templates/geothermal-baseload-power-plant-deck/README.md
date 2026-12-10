@@ -73,17 +73,17 @@ The Subsurface Well-Depth Thermal Explorer is an inline SVG cross-section of the
 ### How do I export the geothermal deck to PDF for printing or sharing?
 The Geothermal Baseload Power Plant Deck template includes a dedicated print stylesheet that hides the interactive HUD, modals and speaker notes and prints all 10 slides cleanly at 16:9 landscape with a page break after each slide. Use the browser print dialog and choose save as PDF. Each slide exports on its own page, which suits investor packets and data-room uploads.
 
-### How do I build a geothermal baseload power plant deck with AI?
+### How do I build a geothermal baseload power plant deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add geothermal-baseload-power-plant-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [TECH_THESIS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Geothermal Baseload Power Plant Deck demo?
+### Which AI model built the Geothermal Baseload Power Plant Deck template demo?
 The CalderaCore Energy — 24/7 Deep Geothermal Baseload case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Geothermal Baseload Power Plant Deck template use?
-Geothermal Baseload Power Plant Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Geothermal Baseload Power Plant Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Geothermal Baseload Power Plant Deck template free to use?
-Geothermal Baseload Power Plant Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Geothermal Baseload Power Plant Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Geothermal Baseload Power Plant Deck template work on mobile?
 Yes. Every Geothermal Baseload Power Plant Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

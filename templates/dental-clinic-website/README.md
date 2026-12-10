@@ -84,17 +84,17 @@ Yes. The Dental Clinic Website template is built for any local health practice, 
 ### What should I change first on the dental clinic website template?
 Start with the five variables: BRAND, CITY, SPECIALTY, PHONE and NEW_PATIENT_OFFER. Then replace the invented Calder Springs address, the sixteen treatments and their price ranges, the opening hours and the team credentials in the content file. Swap the clinic interior photos for your own rooms and equipment, and point the booking form at a real destination.
 
-### How do I build a dental clinic website with AI?
+### How do I build a dental clinic website template with AI?
 Copy the prompt from this page or run npx vibefather add dental-clinic-website, replace [BRAND], [CITY], [SPECIALTY] and [NEW_PATIENT_OFFER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Dental Clinic Website demo?
+### Which AI model built the Dental Clinic Website template demo?
 The Family dental clinic case was built by Claude Opus 5.5 in Cursor; the Neighborhood vet clinic case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Dental Clinic Website template use?
-Dental Clinic Website is a 2-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Dental Clinic Website is a 2-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Dental Clinic Website template for a client or a business?
-The Dental Clinic Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Dental Clinic Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Dental Clinic Website template work on mobile?
 Yes. Every Dental Clinic Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

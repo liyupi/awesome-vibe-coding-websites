@@ -11,7 +11,7 @@ Holographic Trading Card Showcase is a tactile collector showcase and pre-order 
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Playful](../../styles/playful.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
 | Effects | Cursor Effects, 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
@@ -96,19 +96,19 @@ The Holographic Trading Card Showcase template is a Pro template. Commercial and
 ### What should I change first after adding the Holographic Trading Card Showcase template?
 Start with the four variables: BRAND, SERIES_NAME, BOX_PRICE and PACK_COUNT. The default copy is written for Abyssal Foil Press and the Hadal Bloom series, so every headline, paragraph and label needs rewriting for your own set. After that, swap the card catalog data, since the stats, lore, rarity, habitat and foil type drive the hero, binder, detail inspector and deck builder.
 
-### How do I build a holographic trading card showcase with AI?
+### How do I build a holographic trading card showcase website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add holographic-trading-card-showcase, replace [BRAND], [SERIES_NAME], [BOX_PRICE] and [PACK_COUNT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Holographic Trading Card Showcase demo?
+### Which AI model built the Holographic Trading Card Showcase website template demo?
 The Deep-sea bioluminescent card set case was built by MiniMax M4 in MiniMax Code; the Deep-sea bioluminescent card set case was built by GLM-5.4 in ZCode; the Bathyal drift creature card set case was built by GPT-6.2 Sol in Codex; the Deep-sea bioluminescent card set case was built by Gemini 4 Neon in Antigravity; the Deep-sea bioluminescent card set case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Holographic Trading Card Showcase template use?
-Holographic Trading Card Showcase is a single-page site built with React and Tailwind CSS, with cursor effects, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Holographic Trading Card Showcase website template use?
+Holographic Trading Card Showcase is a single-page website template tailored for fun & play and product launches, built with Tailwind CSS and React and cursor effects, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Holographic Trading Card Showcase template free to use?
-Holographic Trading Card Showcase is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Holographic Trading Card Showcase website template free to use?
+Holographic Trading Card Showcase is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Holographic Trading Card Showcase template work on mobile?
+### Does the Holographic Trading Card Showcase website template work on mobile?
 Yes. Every Holographic Trading Card Showcase build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

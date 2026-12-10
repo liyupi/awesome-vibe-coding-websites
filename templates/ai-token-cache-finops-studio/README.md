@@ -11,7 +11,7 @@ A daylight Swiss FinOps modeling console engineered for CTOs, AI product manager
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Calculator, Interactive Chart, Live Calculator |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ Rename the brand and workload preset in the content file, then edit the four gen
 ### When does a self-hosted GPU cluster beat serverless API pricing in this template?
 The AI Token Cache FinOps Studio template plots a breakeven volume curve that compares serverless API spend against a dedicated GPU cluster reservation cost, calculated from an hourly rate multiplied across the replicas needed for peak throughput. The intersection shows the daily request volume where self-hosting becomes cheaper, so you can judge whether your workload is above or below that line.
 
-### How do I build an AI token cache FinOps studio with AI?
+### How do I build an AI token cache FinOps studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-token-cache-finops-studio, replace [BRAND], [BRAND_SLUG], [WORKLOAD_PRESET] and [SEAT_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the AI Token Cache FinOps Studio demo?
+### Which AI model built the AI Token Cache FinOps Studio website template demo?
 The TokenMargin — AI Unit Economics & Prompt Cache Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the AI Token Cache FinOps Studio template use?
-AI Token Cache FinOps Studio is a single-page site built with React, Tailwind CSS and Vite, with calculator, interactive chart and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the AI Token Cache FinOps Studio website template use?
+AI Token Cache FinOps Studio is a single-page website template tailored for finance tool and ai, built with Tailwind CSS, React and Vite and calculator, interactive chart and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the AI Token Cache FinOps Studio template free to use?
-AI Token Cache FinOps Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the AI Token Cache FinOps Studio website template free to use?
+AI Token Cache FinOps Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the AI Token Cache FinOps Studio template work on mobile?
+### Does the AI Token Cache FinOps Studio website template work on mobile?
 Yes. Every AI Token Cache FinOps Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

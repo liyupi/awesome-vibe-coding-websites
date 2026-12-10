@@ -13,7 +13,7 @@ A single-page website for a digital marketing agency: a declaration-sized hero w
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Agency](../../types/agency.md) |
 | Style | [Brutalist](../../styles/brutalist.md), [Dark](../../styles/dark.md) |
-| Effects | Marquee, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Marquee, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -77,17 +77,17 @@ No. The proposal form on the Digital Marketing Agency Website confirms client-si
 ### Can I get the Digital Marketing Agency Website template as HTML or from GitHub?
 The Digital Marketing Agency Website template is built with Vite, React, TypeScript and Tailwind CSS, and the build produces static HTML, CSS, JavaScript and fonts in a dist folder that you can host anywhere. The prompt is published on VibeFather and the demo source code comes with Pro; there is no separate GitHub repository for the template.
 
-### How do I build a digital marketing agency website with AI?
+### How do I build a digital marketing agency website template with AI?
 Copy the prompt from this page or run npx vibefather add digital-marketing-agency-website, replace [AGENCY], [CITY], [SPECIALTY] and [MANIFESTO_WORD] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Digital Marketing Agency Website demo?
+### Which AI model built the Digital Marketing Agency Website template demo?
 The Brand content studio case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Eight-person growth studio case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Digital Marketing Agency Website template use?
-Digital Marketing Agency Website is a single-page site built with React, Tailwind CSS and Motion, with marquee, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Digital Marketing Agency Website is a single-page website template tailored for lead generation, built with Tailwind CSS, React and Motion and scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Digital Marketing Agency Website template for a client or a business?
-The Digital Marketing Agency Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Digital Marketing Agency Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Digital Marketing Agency Website template work on mobile?
 Yes. Every Digital Marketing Agency Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

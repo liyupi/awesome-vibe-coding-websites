@@ -11,8 +11,8 @@ A poetic Kyoto-meets-Grasse botanical incense, wild hinoki oil, and copper-alemb
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -90,19 +90,19 @@ The Botanical Incense & Apothecary Studio template keeps its slide-over Apotheca
 ### What should I change first in the Botanical Incense & Apothecary Studio template?
 Start with the five variables: BRAND, STUDIO_CITY, HERO_HEADLINE, DISCOVERY_PRICE and APOTHECARY_EMAIL. Then replace the six botanical and smoke photographs with your own product and studio shots, and rewrite the three-chapter copper alembic and wild-harvesting essay for your own distillation process. The Botanical Incense & Apothecary Studio template keeps the nine scent notes, six products and distillation yield ratios in the same content file, so update those to your real catalogue.
 
-### How do I build a botanical incense & apothecary studio with AI?
+### How do I build a botanical incense & apothecary studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add botanical-incense-apothecary-studio, replace [BRAND], [STUDIO_CITY], [HERO_HEADLINE] and [DISCOVERY_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Botanical Incense & Apothecary Studio demo?
+### Which AI model built the Botanical Incense & Apothecary Studio website template demo?
 The Brume & Cèdre — Grasse Hydrosols case was built by MiniMax M4 in MiniMax Code; the Kōro & Still — Botanical Incense case was built by GLM-5.4 in ZCode; the Kōro & Still — Botanical Incense case was built by GPT-6.2 Sol in Codex; the Brume & Cèdre — Grasse Hydrosols case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Botanical Incense & Apothecary Studio template use?
-Botanical Incense & Apothecary Studio is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Botanical Incense & Apothecary Studio website template use?
+Botanical Incense & Apothecary Studio is a single-page website template tailored for product launches and selling online, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Botanical Incense & Apothecary Studio template free to use?
-Botanical Incense & Apothecary Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Botanical Incense & Apothecary Studio website template free to use?
+Botanical Incense & Apothecary Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Botanical Incense & Apothecary Studio template work on mobile?
+### Does the Botanical Incense & Apothecary Studio website template work on mobile?
 Yes. Every Botanical Incense & Apothecary Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -72,19 +72,19 @@ The Barbell Strength Overload Lift Tracker template is built as an offline-first
 ### Which AI coding agents can build the Barbell Strength Overload Lift Tracker from its prompt?
 The live IronRack demo of the Barbell Strength Overload Lift Tracker was built with Gemini 4 Neon in Antigravity. The prompt is written as a plain brief and stack specification, so it can also be handed to Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. The template pages for each of those tools let you compare how they approach a build.
 
-### How do I build a barbell strength overload lift tracker with AI?
+### How do I build a barbell strength overload lift tracker website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add barbell-strength-overload-lift-tracker, replace [BRAND], [UNIT_DEFAULT], [SESSION_TAG] and [ATHLETE_SPLIT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Barbell Strength Overload Lift Tracker demo?
+### Which AI model built the Barbell Strength Overload Lift Tracker website template demo?
 The IronRack — Progressive Barbell Tracker case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Barbell Strength Overload Lift Tracker template use?
-Barbell Strength Overload Lift Tracker is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, interactive diagram and offline first. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Barbell Strength Overload Lift Tracker website template use?
+Barbell Strength Overload Lift Tracker is a single-page website template tailored for productivity and health, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram and offline first. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Barbell Strength Overload Lift Tracker template free to use?
-Barbell Strength Overload Lift Tracker is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Barbell Strength Overload Lift Tracker website template free to use?
+Barbell Strength Overload Lift Tracker is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Barbell Strength Overload Lift Tracker template work on mobile?
+### Does the Barbell Strength Overload Lift Tracker website template work on mobile?
 Yes. Every Barbell Strength Overload Lift Tracker build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

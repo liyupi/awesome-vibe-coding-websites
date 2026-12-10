@@ -4,14 +4,14 @@
 
 <a href="https://vibefather.ai/templates/mechanical-keyboard-switch-sound-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/mechanical-keyboard-switch-sound-lab/41a226f1-9ce1-4345-a8b5-b4434186367a/webp.afa4963a5c.webp" width="100%" alt="Mechanical Keyboard Switch Sound Lab — Web Audio 65% Mechanical Switch Sound Lab built by MiniMax M4 and Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/mechanical-keyboard-switch-sound-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/mechanical-keyboard-switch-sound-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A tactile, obsessively engineered 65% mechanical keyboard sound tester and switch acoustics workbench running 100% in the browser via the Web Audio API. Tap real keys on your computer keyboard or click sculpted on-screen PBT keycaps to physically depress switches and hear distinct downstroke and upstroke acoustics across 5 custom switch profiles (Thocky Tactile, Linear Cream, Clicky Blue, Silent Dampened, Electro-Capacitive) with zero external audio files, 4 designer keycap colorways, an interactive SVG switch force-travel curve, live typing sprint WPM/accuracy tracker, per-key press heatmap, and an immediate Mute switch.
 
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Minimal](../../styles/minimal.md), [Industrial](../../styles/industrial.md), [Tactile](../../styles/tactile.md) |
 | Effects | Tactile Sound, Keyboard Interactive, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -56,19 +56,19 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a mechanical keyboard switch sound lab with AI?
+### How do I build a mechanical keyboard switch sound lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-keyboard-switch-sound-lab, replace [BRAND], [BOARD_MODEL], [DEFAULT_SWITCH] and [DEFAULT_COLORWAY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Mechanical Keyboard Switch Sound Lab demo?
+### Which AI model built the Mechanical Keyboard Switch Sound Lab website template demo?
 The KeyForge Studio — Custom 65% Switch Deck case was built by MiniMax M4 in MiniMax Code; the ThockLab-65 — Switch Acoustics Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Mechanical Keyboard Switch Sound Lab template use?
-Mechanical Keyboard Switch Sound Lab is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, keyboard interactive and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Mechanical Keyboard Switch Sound Lab website template use?
+Mechanical Keyboard Switch Sound Lab is a single-page website template tailored for interactive lab and typing test, built with Tailwind CSS, React and Vite and tactile sound, keyboard interactive and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Mechanical Keyboard Switch Sound Lab template free to use?
-Mechanical Keyboard Switch Sound Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Mechanical Keyboard Switch Sound Lab website template free to use?
+Mechanical Keyboard Switch Sound Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Mechanical Keyboard Switch Sound Lab template work on mobile?
+### Does the Mechanical Keyboard Switch Sound Lab website template work on mobile?
 Yes. Every Mechanical Keyboard Switch Sound Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

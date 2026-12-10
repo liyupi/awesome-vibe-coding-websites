@@ -11,7 +11,7 @@ Used Car Dealership Website is a full storefront for an independent used-car dea
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Minimal](../../styles/minimal.md), [Bold](../../styles/bold.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -85,17 +85,17 @@ The trade-in estimator on the Used Car Dealership Website template asks for year
 ### How do the inventory filters and compare work on the Used Car Dealership Website template?
 Filters on the Used Car Dealership Website template combine make, body type and fuel chips with maximum price, maximum mileage and minimum year sliders, plus a sort dropdown and a live count such as showing 14 of 24. Shoppers can save cars with a heart and add up to three to a compare tray, which opens a side-by-side table where differing values are marked in signal yellow.
 
-### How do I build an used car dealership website with AI?
+### How do I build an used car dealership website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add used-car-dealership-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Used Car Dealership Website demo?
+### Which AI model built the Used Car Dealership Website template demo?
 The Independent dealer, Bellhaven case was built by Gemini 4 Neon in Antigravity; the Fleet and family dealer, Port Aldan case was built by Kimi K3.1 Pro in Kimi Code; the Independent dealer, Bellhaven case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Used Car Dealership Website template use?
-Used Car Dealership Website is a 5-page site built with React, Tailwind CSS and Motion, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Used Car Dealership Website is a 5-page website template tailored for lead generation and selling online, built with Tailwind CSS, React and Motion and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Used Car Dealership Website template free to use?
-Used Car Dealership Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Used Car Dealership Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Used Car Dealership Website template work on mobile?
 Yes. Every Used Car Dealership Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

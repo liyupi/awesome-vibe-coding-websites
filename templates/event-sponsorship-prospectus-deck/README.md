@@ -73,17 +73,17 @@ Yes. The Event Sponsorship Prospectus Deck template uses variables for the event
 ### Is the Event Sponsorship Prospectus Deck template free to use?
 The Event Sponsorship Prospectus Deck prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client use, such as building a prospectus for a paid event agency client, needs a VibeFather Pro license. The live demo was built by Gemini 4 Neon in Antigravity, and the full prompt is published on the template page.
 
-### How do I build an event sponsorship prospectus deck with AI?
+### How do I build an event sponsorship prospectus deck template with AI?
 Copy the prompt from this page or run npx vibefather add event-sponsorship-prospectus-deck, replace [EVENT_NAME], [HOST_CITY], [ATTENDEE_COUNT] and [TITLE_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Event Sponsorship Prospectus Deck demo?
+### Which AI model built the Event Sponsorship Prospectus Deck template demo?
 The SYNTAX // SUMMIT — Prospectus case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Event Sponsorship Prospectus Deck template use?
-Event Sponsorship Prospectus Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Event Sponsorship Prospectus Deck is a single-page website template tailored for lead generation and selling online, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Event Sponsorship Prospectus Deck template for a client or a business?
-The Event Sponsorship Prospectus Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Event Sponsorship Prospectus Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Event Sponsorship Prospectus Deck template work on mobile?
 Yes. Every Event Sponsorship Prospectus Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

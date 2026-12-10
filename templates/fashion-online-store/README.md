@@ -12,7 +12,7 @@ A four-page storefront for a small fashion label: a campaign home with new arriv
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 4 |
@@ -96,17 +96,17 @@ The shop page filters by category, size and color, and sorts the grid through ba
 ### How do I adapt the Fashion Online Store template to my own brand and products?
 Set BRAND, CITY, MATERIAL and SHIP_FREE to your own values, then rewrite the products, filters, policies and announcement bar in the single content file the template reads from. Replace the garment photography with your own images and keep the quiet palette and Playfair Display headlines. The cart keys are prefixed with your brand, so stored carts stay separate.
 
-### How do I build a fashion online store with AI?
+### How do I build a fashion online store template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fashion-online-store, replace [BRAND], [CITY], [MATERIAL] and [SHIP_FREE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Fashion Online Store demo?
+### Which AI model built the Fashion Online Store template demo?
 The Linen label in Lisbon case was built by MiniMax M4 in MiniMax Code; the Linen label in Lisbon case was built by GLM-5.4 in ZCode; the Linen label in Lisbon case was built by Kimi K3.1 Pro in Kimi Code; the Cotton label in Portland case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Linen label in Lisbon case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Fashion Online Store template use?
-Fashion Online Store is a 4-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Fashion Online Store is a 4-page website template tailored for selling online and fashion, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Fashion Online Store template free to use?
-Fashion Online Store is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Fashion Online Store is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Fashion Online Store template work on mobile?
 Yes. Every Fashion Online Store build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

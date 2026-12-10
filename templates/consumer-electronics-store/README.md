@@ -83,17 +83,17 @@ The Consumer Electronics Store template ships with five brand-free studio photos
 ### Can I use the Consumer Electronics Store template for a client electronics shop?
 Commercial and client use of the Consumer Electronics Store template needs Pro. Pro shows the full prompt to members and includes the source code of the demos, so you can adapt the mega menu, spec filters, protection-plan cart and mock checkout for a client. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How do I build a consumer electronics store with AI?
+### How do I build a consumer electronics store template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add consumer-electronics-store, replace [STORE_NAME], [TAGLINE] and [SUPPORT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Consumer Electronics Store demo?
+### Which AI model built the Consumer Electronics Store template demo?
 The Kinetik Goods case was built by GPT-6.2 Sol in Codex; the VoltGrid Hardware case was built by Gemini 4 Neon in Antigravity; the VoltGrid Hardware case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Consumer Electronics Store template use?
-Consumer Electronics Store is a 7-page site built with React, Tailwind CSS and Typescript, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Consumer Electronics Store is a 7-page website template tailored for compare and sell products, built with Tailwind CSS, React and Typescript and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Consumer Electronics Store template free to use?
-Consumer Electronics Store is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Consumer Electronics Store is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Consumer Electronics Store template work on mobile?
 Yes. Every Consumer Electronics Store build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

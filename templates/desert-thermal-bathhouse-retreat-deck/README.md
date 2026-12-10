@@ -12,7 +12,7 @@ A 10-slide 16:9 luxury desert architectural thermal bathhouse and sanctuary hosp
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Interactive Diagram, Data Viz, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -78,17 +78,17 @@ Set BRAND, BRAND_SLUG, ROUND_BADGE, SITE_NOTE and HERO_METRIC first, because tho
 ### How do I export the deck as a PDF for a data room?
 The Desert Thermal Bathhouse Retreat Deck template ships with a dedicated print stylesheet that hides the interactive HUD, modals and speaker notes and prints all 10 slides at exact 16:9 landscape ratio with a page break after each slide. Use your browser's print dialog and choose save as PDF to produce a single-slide-per-page file.
 
-### How do I build a desert thermal bathhouse retreat deck with AI?
+### How do I build a desert thermal bathhouse retreat deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add desert-thermal-bathhouse-retreat-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [SITE_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Desert Thermal Bathhouse Retreat Deck demo?
+### Which AI model built the Desert Thermal Bathhouse Retreat Deck template demo?
 The Kestrel Canyon Thermae — Desert Wellness Retreat case was built by GPT-6.2 Sol in Codex; the Solara Mesa Baths — Thermal Sanctuary Fund case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Desert Thermal Bathhouse Retreat Deck template use?
-Desert Thermal Bathhouse Retreat Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Desert Thermal Bathhouse Retreat Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Desert Thermal Bathhouse Retreat Deck template free to use?
-Desert Thermal Bathhouse Retreat Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Desert Thermal Bathhouse Retreat Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Desert Thermal Bathhouse Retreat Deck template work on mobile?
 Yes. Every Desert Thermal Bathhouse Retreat Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -11,7 +11,7 @@ A daylight Swiss backend reliability console for API engineers, SREs, and SaaS p
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [SaaS](../../types/saas.md), [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Live Calculator |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ The Dead-Letter Queue inspector lists failed events with Idempotency-Key tags an
 ### Is the Webhook Backoff & DLQ Replay Console template usable for client work?
 The Webhook Backoff & DLQ Replay Console template is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demo. The brief, stack and variables are visible to everyone, so you can check the scope before deciding whether it fits a client project.
 
-### How do I build a webhook backoff & DLQ replay console with AI?
+### How do I build a webhook backoff & DLQ replay console website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add webhook-backoff-dlq-replay-console, replace [BRAND], [BRAND_SLUG], [ENDPOINT_SAMPLE] and [RETRY_POLICY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Webhook Backoff & DLQ Replay Console demo?
+### Which AI model built the Webhook Backoff & DLQ Replay Console website template demo?
 The HookRelay — Webhook Backoff & DLQ Console case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Webhook Backoff & DLQ Replay Console template use?
-Webhook Backoff & DLQ Replay Console is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Webhook Backoff & DLQ Replay Console website template use?
+Webhook Backoff & DLQ Replay Console is a single-page website template tailored for monitoring and developer tools, built with Tailwind CSS, React and Vite and interactive diagram and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Webhook Backoff & DLQ Replay Console template free to use?
-Webhook Backoff & DLQ Replay Console is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Webhook Backoff & DLQ Replay Console website template free to use?
+Webhook Backoff & DLQ Replay Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Webhook Backoff & DLQ Replay Console template work on mobile?
+### Does the Webhook Backoff & DLQ Replay Console website template work on mobile?
 Yes. Every Webhook Backoff & DLQ Replay Console build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

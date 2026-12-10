@@ -76,19 +76,19 @@ The Music Audio Visualizer template includes a one-click PNG screenshot download
 ### Is there a free music visualizer template I can build with an AI coding agent?
 The Music Audio Visualizer template on VibeFather is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs a Pro license, which also gives access to the source code of the live demos. You can add it to a project with the VibeFather CLI or copy the prompt into Claude Code, Codex, Cursor or another agent.
 
-### How do I build a music audio visualizer with AI?
+### How do I build a music audio visualizer website template with AI?
 Copy the prompt from this page or run npx vibefather add music-audio-visualizer, replace [BRAND], [TRACK_TITLE] and [DEFAULT_THEME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Music Audio Visualizer demo?
+### Which AI model built the Music Audio Visualizer website template demo?
 The ChromaBeat (Solar Pulse) case was built by GPT-6.2 Sol in Codex; the SynapseWave (Midnight Neon) case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Music Audio Visualizer template use?
-Music Audio Visualizer is a single-page site built with React, Three.js and Tailwind CSS, with generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Music Audio Visualizer website template use?
+Music Audio Visualizer is a single-page website template tailored for fun & play and showcasing work, built with Three.js, Tailwind CSS and React and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Music Audio Visualizer template for a client or a business?
-The Music Audio Visualizer prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Music Audio Visualizer website template for a client or a business?
+The Music Audio Visualizer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Music Audio Visualizer template work on mobile?
+### Does the Music Audio Visualizer website template work on mobile?
 Yes. Every Music Audio Visualizer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

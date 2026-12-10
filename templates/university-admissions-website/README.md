@@ -83,17 +83,17 @@ Start with the four variables: set BRAND to your institution name, LOCATION to y
 ### Where is the visit-day sign-up stored, and does it need a backend?
 The visit-day sign-up on the University Admissions Website template is saved in the visitor's browser with localStorage, namespaced to the brand slug, and the shortlist is stored the same way. The build is static Vite with React and Tailwind CSS, with no backend and no external APIs, so a real admissions office would connect the saved request to its own form or scheduling system.
 
-### How do I build an university admissions website with AI?
+### How do I build an university admissions website template with AI?
 Copy the prompt from this page or run npx vibefather add university-admissions-website, replace [BRAND], [LOCATION], [AUDIENCE] and [SIGNATURE_STRENGTH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the University Admissions Website demo?
+### Which AI model built the University Admissions Website template demo?
 The Music conservatory admissions case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Stonewater University case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the University Admissions Website template use?
-University Admissions Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+University Admissions Website is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the University Admissions Website template for a client or a business?
-The University Admissions Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The University Admissions Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the University Admissions Website template work on mobile?
 Yes. Every University Admissions Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

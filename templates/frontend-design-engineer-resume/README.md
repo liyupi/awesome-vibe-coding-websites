@@ -73,17 +73,17 @@ The Frontend Design Engineer Resume is a Pro template. Pro members get the full 
 ### Which AI coding agent should I use to build the Frontend Design Engineer Resume?
 The published demo of the Frontend Design Engineer Resume was built with Gemini 4 Neon in Antigravity. The prompt is written for any AI coding agent that can run a Vite and React project, including Claude Code, Codex, Cursor, Windsurf and Gemini CLI. Paste the full prompt, set your variables, then run the build and check the print output.
 
-### How do I build a frontend design engineer resume with AI?
+### How do I build a frontend design engineer resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add frontend-design-engineer-resume, replace [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION] and [HEADLINE_METRIC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Frontend Design Engineer Resume demo?
+### Which AI model built the Frontend Design Engineer Resume template demo?
 The Clara Sato — Design Engineer CV case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Frontend Design Engineer Resume template use?
-Frontend Design Engineer Resume is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Frontend Design Engineer Resume is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Frontend Design Engineer Resume template free to use?
-Frontend Design Engineer Resume is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Frontend Design Engineer Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Frontend Design Engineer Resume template work on mobile?
 Yes. Every Frontend Design Engineer Resume build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -4,14 +4,14 @@
 
 <a href="https://vibefather.ai/templates/multi-currency-treasury-cashflow-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/multi-currency-treasury-cashflow-console/9c85b6e0-229f-44ad-9daf-c645e64c5bce/webp.6a9f68e115.webp" width="100%" alt="Multi-Currency Treasury Cashflow Console — CFO Multi-Currency Treasury &amp; Cashflow Console built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/multi-currency-treasury-cashflow-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/multi-currency-treasury-cashflow-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 An editorial daylight CFO treasury and multi-currency cashflow forecasting console crafted in Warm Ivory Slate, Pure Paper, Deep Forest Slate, Mint Inflow, Coral Outflow, and Amber FX Alert. Built for startup CFOs, global SaaS finance leads, and international agencies, it consolidates 5 operating & Treasury-bill sweep accounts (USD, EUR, GBP, JPY, SGD) into a selectable Base Reporting Currency, lets finance teams drag a live FX Spot Shock Slider (-10% to +10%) to inspect instantaneous currency translation impact, explore an interactive 13-Week Rolling Cashflow Waterfall SVG (weekly customer inflows, payroll/cloud/tax outflows, and ending runway line), toggle 4 CFO Scenario Stress-Tests (Base Plan, Hiring Surge +6 Eng, Enterprise AR 30d Slip, FX -8% Headwind), simulate settling pending AP/AR invoices in an interactive Aging Ledger, and export offline CSV treasury forecast reports.
 
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [Webapp](../../types/webapp.md) |
+| Site type | [Dashboard](../../types/dashboard.md), [WebApp](../../types/webapp.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Data Viz, Simulation, Interactive Table |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -51,19 +51,19 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a Multi-Currency treasury cashflow console with AI?
+### How do I build a Multi-Currency treasury cashflow console website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add multi-currency-treasury-cashflow-console, replace [BRAND], [BRAND_SLUG], [ENTITY_NAME] and [TOTAL_CASH_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Multi-Currency Treasury Cashflow Console demo?
+### Which AI model built the Multi-Currency Treasury Cashflow Console website template demo?
 The Coffre Treasury — Global Cashflow Desk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Multi-Currency Treasury Cashflow Console template use?
-Multi-Currency Treasury Cashflow Console is a single-page site built with React, Tailwind CSS and Vite, with data viz, simulation and interactive table. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Multi-Currency Treasury Cashflow Console website template use?
+Multi-Currency Treasury Cashflow Console is a single-page website template tailored for treasury and finance, built with Tailwind CSS, React and Vite and data viz, simulation and interactive table. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Multi-Currency Treasury Cashflow Console template free to use?
-Multi-Currency Treasury Cashflow Console is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Multi-Currency Treasury Cashflow Console website template free to use?
+Multi-Currency Treasury Cashflow Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Multi-Currency Treasury Cashflow Console template work on mobile?
+### Does the Multi-Currency Treasury Cashflow Console website template work on mobile?
 Yes. Every Multi-Currency Treasury Cashflow Console build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

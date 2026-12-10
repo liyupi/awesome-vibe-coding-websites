@@ -81,19 +81,19 @@ Open a ticket in the Social Media Content Calendar and the caption sits beside i
 ### Can I move a post to another day when a shoot slips?
 Yes. In the Social Media Content Calendar, choose a new week and daypart in the editor and the ticket moves to that slot, keeping the same post ID so the board picks up the change. The Monday to Sunday grid shows each post within its day, and the media contact sheet shows which posts use each photograph.
 
-### How do I build a social media content calendar with AI?
+### How do I build a social media content calendar website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add social-media-content-calendar, replace [BRAND], [CYCLE_NAME], [AUDIENCE] and [CAMPAIGNS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Social Media Content Calendar demo?
+### Which AI model built the Social Media Content Calendar website template demo?
 The Wholesale stationery previews case was built by Gemini 4 Neon in Antigravity; the Home desk launch case was built by GPT-6 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Social Media Content Calendar template use?
-Social Media Content Calendar is a 4-page site built with React, with drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Social Media Content Calendar website template use?
+Social Media Content Calendar is a 4-page website template tailored for publish content and productivity, built with React and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Social Media Content Calendar template free to use?
-Social Media Content Calendar is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Social Media Content Calendar website template free to use?
+Social Media Content Calendar is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Social Media Content Calendar template work on mobile?
+### Does the Social Media Content Calendar website template work on mobile?
 Yes. Every Social Media Content Calendar build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

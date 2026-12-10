@@ -72,19 +72,19 @@ The Sourdough Hydration & Bulk Ferment Timer ships with five curated artisan for
 ### Does the fold alarm make a sound, and does the timer keep working without internet?
 The stretch-and-fold countdown timer in the Sourdough Hydration & Bulk Ferment Timer plays a synthesized wooden-bell chime through Web Audio when each fold is due, so you hear it from another room without a separate alarm app. The site is built as an offline-first PWA with no backend or external APIs, so once it is loaded it runs from the browser without a connection and keeps your journal in localStorage.
 
-### How do I build a sourdough hydration & bulk ferment timer with AI?
+### How do I build a sourdough hydration & bulk ferment timer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add sourdough-hydration-bulk-ferment-timer, replace [BRAND], [DEFAULT_FORMULA], [DEFAULT_TEMP] and [BATCH_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Sourdough Hydration & Bulk Ferment Timer demo?
+### Which AI model built the Sourdough Hydration & Bulk Ferment Timer website template demo?
 The LevainClock — Sourdough Hydration & Timer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Sourdough Hydration & Bulk Ferment Timer template use?
-Sourdough Hydration & Bulk Ferment Timer is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, interactive diagram and offline first. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Sourdough Hydration & Bulk Ferment Timer website template use?
+Sourdough Hydration & Bulk Ferment Timer is a single-page website template tailored for productivity and hospitality, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram and offline first. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Sourdough Hydration & Bulk Ferment Timer template free to use?
-Sourdough Hydration & Bulk Ferment Timer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Sourdough Hydration & Bulk Ferment Timer website template free to use?
+Sourdough Hydration & Bulk Ferment Timer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Sourdough Hydration & Bulk Ferment Timer template work on mobile?
+### Does the Sourdough Hydration & Bulk Ferment Timer website template work on mobile?
 Yes. Every Sourdough Hydration & Bulk Ferment Timer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

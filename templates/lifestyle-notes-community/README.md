@@ -82,19 +82,19 @@ The Lifestyle Notes Community template is free. Its prompt and DESIGN.md are fre
 ### How do the carousel, filtering and saved notes behave for keyboard and touch users?
 The note carousel moves with arrow buttons, dots, left and right keyboard keys, and pointer or touch swipes with a 45px threshold, with no autoplay. Masonry filter and search changes animate while keeping document reading order and focus, and touch targets are at least 44px. The site honors reduced motion by disabling transforms and smooth scrolling, and every image carries content-specific alt text.
 
-### How do I build a lifestyle notes community with AI?
+### How do I build a lifestyle notes community website template with AI?
 Copy the prompt from this page or run npx vibefather add lifestyle-notes-community, replace [BRAND], [NICHE], [AUDIENCE] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Lifestyle Notes Community demo?
+### Which AI model built the Lifestyle Notes Community website template demo?
 The Slow living notes case was built by Kimi K3.1 Pro in Kimi Code; the City weekend notes case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Lifestyle Notes Community template use?
-Lifestyle Notes Community is a 3-page site built with React, Tailwind CSS and Motion, with page transitions, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Lifestyle Notes Community website template use?
+Lifestyle Notes Community is a 3-page website template tailored for personal branding and showcasing work, built with Tailwind CSS, React and Motion and page transitions, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Lifestyle Notes Community template for a client or a business?
-The Lifestyle Notes Community prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Lifestyle Notes Community website template for a client or a business?
+The Lifestyle Notes Community website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Lifestyle Notes Community template work on mobile?
+### Does the Lifestyle Notes Community website template work on mobile?
 Yes. Every Lifestyle Notes Community build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

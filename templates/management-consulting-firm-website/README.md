@@ -77,17 +77,17 @@ The engagement request form on the Management Consulting Firm Website template c
 ### How do I adapt the Management Consulting Firm Website template for my own consultancy?
 Start with the four variables, then rewrite the copy in the single content file: the positioning hero, the five practice areas, the six insights posts, the three cases and the four partner one-liners. Keep the partner voice short and concrete, keep sample labels on any figures, and replace the AI-generated portraits and stock photography with images of your actual team and offices.
 
-### How do I build a management consulting firm website with AI?
+### How do I build a management consulting firm website template with AI?
 Copy the prompt from this page or run npx vibefather add management-consulting-firm-website, replace [FIRM], [CITY], [SPECIALTY] and [ENGAGEMENTS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Management Consulting Firm Website demo?
+### Which AI model built the Management Consulting Firm Website template demo?
 The Operations consulting firm case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Six-person strategy boutique case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Management Consulting Firm Website template use?
-Management Consulting Firm Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Management Consulting Firm Website is a single-page website template tailored for lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Management Consulting Firm Website template for a client or a business?
-The Management Consulting Firm Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Management Consulting Firm Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Management Consulting Firm Website template work on mobile?
 Yes. Every Management Consulting Firm Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

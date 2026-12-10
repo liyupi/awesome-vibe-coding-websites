@@ -13,7 +13,7 @@ A single-page site for an interior design studio: a finished-room hero, two drag
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md) |
-| Effects | Drag & Physics, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -77,17 +77,17 @@ The Interior Design Studio Website template keeps every string in one content fi
 ### Which parts of the Interior Design Studio Website template should I change first?
 Change the four variables first: studio name, city, style words and scope of work. The Interior Design Studio Website template drives the wordmark, page title, hero line, services intro, gallery project types and consultation room options from those values, so setting them makes the whole page read correctly. After that, replace the two before/after image pairs with your own matched photos, since the reveal only feels believable when both images show the same room from the same angle.
 
-### How do I build an interior design studio website with AI?
+### How do I build an interior design studio website template with AI?
 Copy the prompt from this page or run npx vibefather add interior-design-studio-website, replace [STUDIO], [CITY], [STYLE_WORDS] and [SCOPES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Interior Design Studio Website demo?
+### Which AI model built the Interior Design Studio Website template demo?
 The Hospitality design studio case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Residential design studio case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Interior Design Studio Website template use?
-Interior Design Studio Website is a single-page site built with React, Tailwind CSS and Motion, with drag & physics, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interior Design Studio Website is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS, React and Motion and scroll animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Interior Design Studio Website template for a client or a business?
-The Interior Design Studio Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Interior Design Studio Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Interior Design Studio Website template work on mobile?
 Yes. Every Interior Design Studio Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

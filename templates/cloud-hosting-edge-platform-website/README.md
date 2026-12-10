@@ -11,9 +11,9 @@ A precision dark developer cloud and edge-compute platform in deep obsidian char
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Technical](../../styles/technical.md) |
-| Effects | Scroll Animation, Custom Svg, Micro-interactions |
+| Effects | Scroll Animation, Custom SVG, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -85,17 +85,17 @@ The pricing calculator is driven by unit rates kept in the content file. Change 
 ### Which AI coding agents built the Cloud Hosting Edge Platform Website demos?
 The live demos on the Cloud Hosting Edge Platform Website template page were built by Kimi K3.1 Pro in Kimi Code, MiniMax M4 in MiniMax Code, and Gemini 4 Neon in Antigravity. Each demo came from the same published prompt, so you can compare how different agents interpreted the deploy simulator, latency map and pricing calculator before choosing a tool for your own build.
 
-### How do I build a cloud hosting edge platform website with AI?
+### How do I build a cloud hosting edge platform website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cloud-hosting-edge-platform-website, replace [BRAND], [CLI_CMD], [EDGE_POPS] and [HERO_HEADLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Cloud Hosting Edge Platform Website demo?
+### Which AI model built the Cloud Hosting Edge Platform Website template demo?
 The StrataMesh — Distributed Runtime Cloud case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Vektor Edge — Global Edge Compute Cloud case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Cloud Hosting Edge Platform Website template use?
-Cloud Hosting Edge Platform Website is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Cloud Hosting Edge Platform Website is a single-page website template tailored for product launches and developer tools, built with Tailwind CSS, React and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Cloud Hosting Edge Platform Website template free to use?
-Cloud Hosting Edge Platform Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Cloud Hosting Edge Platform Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Cloud Hosting Edge Platform Website template work on mobile?
 Yes. Every Cloud Hosting Edge Platform Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

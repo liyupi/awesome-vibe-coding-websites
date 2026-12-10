@@ -11,7 +11,7 @@ A serene Kyoto-and-Copenhagen-inspired specialty coffee roastery and tasting-roo
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -77,19 +77,19 @@ The Architectural Specialty Coffee Roastery template includes an interactive Pou
 ### How do I add my own coffee photos and micro-lot data to the Architectural Specialty Coffee Roastery template?
 The Architectural Specialty Coffee Roastery template ships with 5 original Nano Banana photographs and a fictional catalog of 6 high-elevation micro-lots with altitude, varietal and 5-axis SVG flavor radar profiles. Replace the images in the public images folder with your own roastery photography, then update the micro-lot catalog, flavor notes, roast progression stages and subscription tiers in the central content file so every section reflects your lots.
 
-### How do I build an architectural specialty coffee roastery with AI?
+### How do I build an architectural specialty coffee roastery website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architectural-specialty-coffee-roastery, replace [BRAND], [CITY_ORIGIN], [HERO_HEADLINE] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Architectural Specialty Coffee Roastery demo?
+### Which AI model built the Architectural Specialty Coffee Roastery website template demo?
 The NordRoast — Helsinki Tasting Room case was built by MiniMax M4 in MiniMax Code; the Kama Coffee Lab — Micro-Lot Bar case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Architectural Specialty Coffee Roastery template use?
-Architectural Specialty Coffee Roastery is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Architectural Specialty Coffee Roastery website template use?
+Architectural Specialty Coffee Roastery is a single-page website template tailored for online store and brand showcase, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Architectural Specialty Coffee Roastery template free to use?
-Architectural Specialty Coffee Roastery is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Architectural Specialty Coffee Roastery website template free to use?
+Architectural Specialty Coffee Roastery is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Architectural Specialty Coffee Roastery template work on mobile?
+### Does the Architectural Specialty Coffee Roastery website template work on mobile?
 Yes. Every Architectural Specialty Coffee Roastery build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

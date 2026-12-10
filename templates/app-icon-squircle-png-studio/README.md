@@ -73,19 +73,19 @@ The App Icon & Squircle PNG Studio includes a monogram mode with one or two char
 ### Do saved icon variations stay after I close the browser?
 Saved icon slots in the App Icon & Squircle PNG Studio are stored in localStorage, so your variations remain in the same browser on the same device after you close the tab. They are not synced to an account or across devices. Export the PNG and SVG files you want to keep, since clearing browser data removes the saved slots.
 
-### How do I build an app icon & squircle PNG studio with AI?
+### How do I build an app icon & squircle PNG studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add app-icon-squircle-png-studio, replace [BRAND], [BRAND_SLUG], [DEFAULT_MONOGRAM] and [DEFAULT_PRESET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the App Icon & Squircle PNG Studio demo?
+### Which AI model built the App Icon & Squircle PNG Studio website template demo?
 The SquircleCraft — 1024px App Icon & Favicon Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the App Icon & Squircle PNG Studio template use?
-App Icon & Squircle PNG Studio is a single-page site built with React, Tailwind CSS and Vite, with canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the App Icon & Squircle PNG Studio website template use?
+App Icon & Squircle PNG Studio is a single-page website template tailored for branding and design tool, built with Tailwind CSS, React and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the App Icon & Squircle PNG Studio template free to use?
-App Icon & Squircle PNG Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the App Icon & Squircle PNG Studio website template free to use?
+App Icon & Squircle PNG Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the App Icon & Squircle PNG Studio template work on mobile?
+### Does the App Icon & Squircle PNG Studio website template work on mobile?
 Yes. Every App Icon & Squircle PNG Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

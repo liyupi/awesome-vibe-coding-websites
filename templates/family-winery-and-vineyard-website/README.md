@@ -13,7 +13,7 @@ A three-page website for a small family winery that sells its wines online and p
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md) |
-| Effects | Parallax, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 3 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
@@ -78,17 +78,17 @@ The Family Winery and Vineyard Website template uses slow, deliberate motion bui
 ### Can I use this winery template for a cidery or a small farm that hosts tastings?
 The Family Winery and Vineyard Website template suits cideries with tasting rooms and small farms that sell by mail and host visitors. To adapt it, change the grape varieties variable to your apple cultivars or farm products, rewrite the eight product cards with your ciders or preserves, and update the tasting experiences on the visit page to match your tours. The booking widget, estate map, product filters and slide-over cart work for any business that pours drinks on site and ships bottles.
 
-### How do I build a family winery and vineyard website with AI?
+### How do I build a family winery and vineyard website template with AI?
 Copy the prompt from this page or run npx vibefather add family-winery-and-vineyard-website, replace [BRAND], [FAMILY], [REGION] and [VARIETIES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Family Winery and Vineyard Website demo?
+### Which AI model built the Family Winery and Vineyard Website template demo?
 The Willamette Pinot Noir estate case was built by Claude Opus 5.5 in Cursor; the Sierra foothills Zinfandel estate case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Family Winery and Vineyard Website template use?
-Family Winery and Vineyard Website is a 3-page site built with React, Tailwind CSS and Motion, with parallax, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Family Winery and Vineyard Website is a 3-page website template tailored for bookings & reservations and selling online, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Family Winery and Vineyard Website template for a client or a business?
-The Family Winery and Vineyard Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Family Winery and Vineyard Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Family Winery and Vineyard Website template work on mobile?
 Yes. Every Family Winery and Vineyard Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

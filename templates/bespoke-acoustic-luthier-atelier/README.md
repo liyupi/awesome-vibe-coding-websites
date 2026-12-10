@@ -11,7 +11,7 @@ A chiaroscuro craft flagship for an independent master acoustic luthier studio h
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Landing Page](../../types/landing-page.md), [Portfolio](../../types/portfolio.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -90,19 +90,19 @@ The Bespoke Acoustic Luthier Atelier template is a Pro template, and Pro covers 
 ### What should I change first to make the atelier template feel like my own workshop?
 Start with the five variables: BRAND, ATELIER_CITY, ATELIER_EMAIL, HERO_HEADLINE and COMMISSION_BASE. Then replace the six workshop photographs with your own bench and instrument shots, rewrite the three craft chapters for your methods, and edit the Timber Vault ledger rows so the billets and air-seasoned years match your stock. The archive filters for Violin, Classical Guitar, Cello and Viola stay useful if you build all four.
 
-### How do I build a bespoke acoustic luthier atelier with AI?
+### How do I build a bespoke acoustic luthier atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-acoustic-luthier-atelier, replace [BRAND], [ATELIER_CITY], [HERO_HEADLINE] and [COMMISSION_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Bespoke Acoustic Luthier Atelier demo?
+### Which AI model built the Bespoke Acoustic Luthier Atelier website template demo?
 The Atelier Lindholm — Nordic Strings case was built by MiniMax M4 in MiniMax Code; the Bottega Bellini — Bespoke Luthier case was built by GLM-5.4 in ZCode; the Bottega Bellini — Bespoke Luthier case was built by GPT-6.2 Sol in Codex; the Atelier Lindholm — Nordic Strings case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Bespoke Acoustic Luthier Atelier template use?
-Bespoke Acoustic Luthier Atelier is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Bespoke Acoustic Luthier Atelier website template use?
+Bespoke Acoustic Luthier Atelier is a single-page website template tailored for bookings & reservations and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Bespoke Acoustic Luthier Atelier template free to use?
-Bespoke Acoustic Luthier Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Bespoke Acoustic Luthier Atelier website template free to use?
+Bespoke Acoustic Luthier Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Bespoke Acoustic Luthier Atelier template work on mobile?
+### Does the Bespoke Acoustic Luthier Atelier website template work on mobile?
 Yes. Every Bespoke Acoustic Luthier Atelier build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

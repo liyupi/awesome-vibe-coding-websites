@@ -78,19 +78,19 @@ Commercial and client use of the Year In Review Data Card Generator template req
 ### How do I rebrand the poster footer and studio name for my own recap?
 Set STUDIO_BRAND to your generator or studio name, PERSON_NAME and PERSON_HANDLE to the person being recapped, RECAP_TITLE to the edition label and HEADLINE_METRIC to the hero focus figure. Those variables live in the content file the prompt asks you to keep, so you can swap the copy without touching layout, colors, type or motion.
 
-### How do I build a year in review data card generator with AI?
+### How do I build a year in review data card generator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add year-in-review-data-card-generator, replace [STUDIO_BRAND], [PERSON_NAME], [PERSON_HANDLE] and [RECAP_TITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Year In Review Data Card Generator demo?
+### Which AI model built the Year In Review Data Card Generator website template demo?
 The Indie founder year recap studio case was built by MiniMax M4 in MiniMax Code; the Developer annual milestone poster case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Year In Review Data Card Generator template use?
-Year In Review Data Card Generator is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Year In Review Data Card Generator website template use?
+Year In Review Data Card Generator is a single-page website template tailored for personal branding and data & metrics, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Year In Review Data Card Generator template free to use?
-Year In Review Data Card Generator is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Year In Review Data Card Generator website template free to use?
+Year In Review Data Card Generator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Year In Review Data Card Generator template work on mobile?
+### Does the Year In Review Data Card Generator website template work on mobile?
 Yes. Every Year In Review Data Card Generator build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -12,7 +12,7 @@ A commercial-grade Scandinavian industrial-design 3D packaging modeling and prin
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Swiss](../../styles/swiss.md) |
+| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
@@ -85,19 +85,19 @@ The 3D Packaging Mockup Studio template suits packaging designers, D2C skincare,
 ### Do I need Pro to use this template for client packaging work?
 Yes. The 3D Packaging Mockup Studio template is a Pro template, so commercial and client use needs Pro, which also includes the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The brief, stack and variables for this template are public either way.
 
-### How do I build a 3D packaging mockup studio with AI?
+### How do I build a 3D packaging mockup studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-packaging-mockup-studio, replace [BRAND], [SAMPLE_BRAND], [SAMPLE_PRODUCT] and [SAMPLE_VOLUME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the 3D Packaging Mockup Studio demo?
+### Which AI model built the 3D Packaging Mockup Studio website template demo?
 The Diecraft — Specialty Coffee & Hardware case was built by GPT-6.2 Sol in Codex; the Foldform — Botanical Serum Packaging case was built by Claude Fable 5.2 in Claude Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the 3D Packaging Mockup Studio template use?
-3D Packaging Mockup Studio is a single-page site built with React, Three.js and Tailwind CSS, with drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Packaging Mockup Studio website template use?
+3D Packaging Mockup Studio is a single-page website template tailored for product launches and selling online, built with Three.js, Tailwind CSS and React and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the 3D Packaging Mockup Studio template free to use?
-3D Packaging Mockup Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the 3D Packaging Mockup Studio website template free to use?
+3D Packaging Mockup Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the 3D Packaging Mockup Studio template work on mobile?
+### Does the 3D Packaging Mockup Studio website template work on mobile?
 Yes. Every 3D Packaging Mockup Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

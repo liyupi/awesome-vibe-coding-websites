@@ -78,17 +78,17 @@ The City Transit & Route Planner App keeps saved trips and the Home and Work com
 ### What do I need to change before using this route planner for a real bus network?
 Start with the transit graph: the City Transit & Route Planner App ships with 18 fictional coastal stations and three lines, so replace those stations, interchanges and line colors with your own network before anything else. Then set BRAND, CITY_NAME, SINGLE_FARE, HOME_STATION and WORK_STATION, and rewrite the service advisory ticker and line names to match your operators.
 
-### How do I build a city transit & route planner app with AI?
+### How do I build a city transit & route planner app template with AI?
 Copy the prompt from this page or run npx vibefather add city-transit-route-planner-app, replace [BRAND], [CITY_NAME], [HOME_STATION] and [WORK_STATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the City Transit & Route Planner App demo?
+### Which AI model built the City Transit & Route Planner App template demo?
 The Alpine valley rail & tram planner case was built by GLM-5.4 in ZCode; the Coastal metro transit companion case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the City Transit & Route Planner App template use?
-City Transit & Route Planner App is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+City Transit & Route Planner App is a single-page website template tailored for data & metrics and fun & play, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the City Transit & Route Planner App template for a client or a business?
-The City Transit & Route Planner App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The City Transit & Route Planner App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the City Transit & Route Planner App template work on mobile?
 Yes. Every City Transit & Route Planner App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

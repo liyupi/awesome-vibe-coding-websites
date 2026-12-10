@@ -13,7 +13,7 @@ This is a four-page portfolio for a motion designer, type animator or title desi
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Personal Site](../../types/personal.md), [Portfolio](../../types/portfolio.md) |
 | Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
-| Effects | Text Animation, Cursor Effects, Scroll Animation |
+| Effects | Scroll Animation, Cursor Effects, Text Animation |
 | Stack | Vite 5 + vanilla TypeScript, multi-page + Tailwind CSS 3.4 + gsap + lenis + lucide |
 | Pages | 4 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -102,19 +102,19 @@ The Kinetic Typography Portfolio builds every case study from the projects list 
 ### What should I change first to make the Kinetic Typography Portfolio my own?
 Start with the five variables: BRAND, DISCIPLINE, CITY, SPECIALTIES and AVAILABILITY. Then rewrite the project list and clients in the content file so they fit your work. The template's default copy is written for a motion designer and type animator in Rotterdam, so headlines, services and project descriptions need to match your discipline. Keep the layout, palette and motion as they are.
 
-### How do I build a kinetic typography portfolio with AI?
+### How do I build a kinetic typography portfolio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add kinetic-typography-portfolio, replace [BRAND], [DISCIPLINE], [CITY] and [SPECIALTIES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Kinetic Typography Portfolio demo?
+### Which AI model built the Kinetic Typography Portfolio website template demo?
 The Film title designer case was built by MiniMax M4 in MiniMax Code; the Motion designer case was built by GLM-5.4 in ZCode; the Motion designer case was built by Kimi K3.1 Pro in Kimi Code; the Motion designer case was built by Claude Opus 5.5 in Claude Code; the Film title designer case was built by Claude Sonnet 5.5 in Claude Code; the Motion designer case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Kinetic Typography Portfolio template use?
-Kinetic Typography Portfolio is a 4-page site built with GSAP, Plain HTML and Tailwind CSS, with text animation, cursor effects and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Kinetic Typography Portfolio website template use?
+Kinetic Typography Portfolio is a 4-page website template tailored for personal branding and showcasing work, built with GSAP, Tailwind CSS and Plain HTML and scroll animation, cursor effects and text animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Kinetic Typography Portfolio template free to use?
-Kinetic Typography Portfolio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Kinetic Typography Portfolio website template free to use?
+Kinetic Typography Portfolio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Kinetic Typography Portfolio template work on mobile?
+### Does the Kinetic Typography Portfolio website template work on mobile?
 Yes. Every Kinetic Typography Portfolio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -88,19 +88,19 @@ Yes, with Pro. The Online Learning Platform template can be adapted for a course
 ### How do I change the platform name and learner shown on the certificate?
 Set PLATFORM_NAME and LEARNER_NAME in the content file, and set STREAK_DAYS for the dashboard counter. The certificate page uses the learner name together with a course selector, serial ID and total hours, and a print button. Because all copy sits in one content file keyed by section, you can swap names, course titles and instructor bios without editing components.
 
-### How do I build an online learning platform with AI?
+### How do I build an online learning platform website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add online-learning-platform, replace [PLATFORM_NAME], [LEARNER_NAME] and [STREAK_DAYS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Online Learning Platform demo?
+### Which AI model built the Online Learning Platform website template demo?
 The Brightleaf Academy case was built by MiniMax M4 in MiniMax Code; the Northstar Guild case was built by GPT-6.2 Sol in Codex; the Brightleaf Academy case was built by Gemini 4 Neon in Antigravity; the Brightleaf Academy case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Online Learning Platform template use?
-Online Learning Platform is a 5-page site built with React, Tailwind CSS and Typescript, with interactive canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Online Learning Platform website template use?
+Online Learning Platform is a 5-page website template tailored for teaching & explaining and learn, built with Tailwind CSS, React and Typescript and interactive canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Online Learning Platform template free to use?
-Online Learning Platform is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Online Learning Platform website template free to use?
+Online Learning Platform is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Online Learning Platform template work on mobile?
+### Does the Online Learning Platform website template work on mobile?
 Yes. Every Online Learning Platform build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

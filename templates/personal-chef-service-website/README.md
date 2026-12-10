@@ -17,7 +17,7 @@ Swap the chef, city, cuisine, and promise to tune the voice; menus, tiers, steps
 | | |
 |---|---|
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
-| Site type | [Restaurant](../../types/restaurant.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Restaurant](../../types/restaurant.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
@@ -83,17 +83,17 @@ The Personal Chef Service Website template is free for personal, non-commercial 
 ### What sections does the Personal Chef Service Website template include for a private chef?
 The Personal Chef Service Website template is a one-page site with a candlelit hero, three tasting menus as course cards with per-guest rates, a four-step timeline of how a dinner runs, three event-type cards with group sizes, two client quotes, a per-guest pricing calculator and a local inquiry form. Six candlelit photographs cover plated dishes, table settings and hands at work.
 
-### How do I build a personal chef service website with AI?
+### How do I build a personal chef service website template with AI?
 Copy the prompt from this page or run npx vibefather add personal-chef-service-website, replace [BRAND], [CITY], [CUISINE] and [PROMISE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Personal Chef Service Website demo?
+### Which AI model built the Personal Chef Service Website template demo?
 The Kaiseki-style private chef case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Mediterranean private chef (Maren Holt) case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Personal Chef Service Website template use?
-Personal Chef Service Website is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Personal Chef Service Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Personal Chef Service Website template for a client or a business?
-The Personal Chef Service Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Personal Chef Service Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Personal Chef Service Website template work on mobile?
 Yes. Every Personal Chef Service Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

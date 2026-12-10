@@ -72,19 +72,19 @@ In the Print Cafe Menu Poster Designer, dietary badges are toggles on each menu 
 ### Is the Print Cafe Menu Poster Designer free to use, and does it need a backend?
 The Print Cafe Menu Poster Designer is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, while commercial and client work needs a Pro license. The site itself is a static front end built with Vite, React, TypeScript and Tailwind CSS, with no backend, server code or external APIs. Menus persist in the browser through localStorage, so saved menus stay on the device that created them.
 
-### How do I build a print cafe menu poster designer with AI?
+### How do I build a print cafe menu poster designer website template with AI?
 Copy the prompt from this page or run npx vibefather add print-cafe-menu-poster-designer, replace [BRAND], [DEFAULT_VENUE], [VENUE_LOCATION] and [DEFAULT_CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Print Cafe Menu Poster Designer demo?
+### Which AI model built the Print Cafe Menu Poster Designer website template demo?
 The CartePress — Parisian Bistro Menu case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Print Cafe Menu Poster Designer template use?
-Print Cafe Menu Poster Designer is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Print Cafe Menu Poster Designer website template use?
+Print Cafe Menu Poster Designer is a single-page website template tailored for print design and food drink, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Print Cafe Menu Poster Designer template for a client or a business?
-The Print Cafe Menu Poster Designer prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Print Cafe Menu Poster Designer website template for a client or a business?
+The Print Cafe Menu Poster Designer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Print Cafe Menu Poster Designer template work on mobile?
+### Does the Print Cafe Menu Poster Designer website template work on mobile?
 Yes. Every Print Cafe Menu Poster Designer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

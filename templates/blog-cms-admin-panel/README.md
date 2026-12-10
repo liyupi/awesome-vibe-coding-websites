@@ -11,7 +11,7 @@ Blog CMS Admin Panel is a calm, publication-grade headless content management wo
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [Blog](../../types/blog.md) |
+| Site type | [Blog](../../types/blog.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -72,19 +72,19 @@ The Blog CMS Admin Panel is a Pro template, so commercial and client use require
 ### What should I change first to make the Blog CMS Admin Panel fit my publication?
 Start with the four variables: set BRAND to your publication name, PUBLICATION_DOMAIN to your live blog domain, CHIEF_EDITOR to the default editor account and PRIMARY_TOPIC to your editorial focus. The SEO inspector and slug preview use the domain, so it should be correct before you write. Then rewrite the starter articles and headlines for your subject, keeping the same tone and structure, and keep the copy in one content file so it can be swapped later.
 
-### How do I build a blog CMS admin panel with AI?
+### How do I build a blog CMS admin panel website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add blog-cms-admin-panel, replace [BRAND], [PUBLICATION_DOMAIN], [CHIEF_EDITOR] and [PRIMARY_TOPIC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Blog CMS Admin Panel demo?
+### Which AI model built the Blog CMS Admin Panel website template demo?
 The Inkline Dispatch — Dev Blog Admin case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Blog CMS Admin Panel template use?
-Blog CMS Admin Panel is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Blog CMS Admin Panel website template use?
+Blog CMS Admin Panel is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Blog CMS Admin Panel template free to use?
-Blog CMS Admin Panel is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Blog CMS Admin Panel website template free to use?
+Blog CMS Admin Panel is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Blog CMS Admin Panel template work on mobile?
+### Does the Blog CMS Admin Panel website template work on mobile?
 Yes. Every Blog CMS Admin Panel build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

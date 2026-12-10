@@ -77,17 +77,17 @@ The Museum Exhibition Website template is a free template. Its prompt and DESIGN
 ### Can I use the Museum Exhibition Website template for a design fair or a touring exhibition instead of a museum?
 Yes. The Museum Exhibition Website template is built for any venue that sells timed entry, including galleries, archives, design fairs and touring shows. Set BRAND and CITY to the organiser and location, put the fair or tour name in SHOW_NAME, and rewrite the object captions and four-event programme for the exhibitors or stops on the tour.
 
-### How do I build a museum exhibition website with AI?
+### How do I build a museum exhibition website template with AI?
 Copy the prompt from this page or run npx vibefather add museum-exhibition-website, replace [BRAND], [CITY], [SHOW_NAME] and [TICKET_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Museum Exhibition Website demo?
+### Which AI model built the Museum Exhibition Website template demo?
 The Quiet horology museum case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Measure of Days case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Museum Exhibition Website template use?
-Museum Exhibition Website is a single-page site built with React, Tailwind CSS and Motion, with drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Museum Exhibition Website is a single-page website template tailored for bookings & reservations and showcasing work, built with Tailwind CSS, React and Motion and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Museum Exhibition Website template for a client or a business?
-The Museum Exhibition Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Museum Exhibition Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Museum Exhibition Website template work on mobile?
 Yes. Every Museum Exhibition Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

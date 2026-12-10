@@ -78,17 +78,17 @@ The Urban Micro Mobility Proposal Deck is built for both audiences: city transit
 ### Which AI coding agents can build this proposal deck, and how do I start from the prompt?
 The published prompt for the Urban Micro Mobility Proposal Deck works with AI coding agents such as Claude Code, Codex, Cursor, Windsurf, GitHub Copilot and Gemini CLI. The two live demos were built by Gemini 4 Neon in Antigravity and MiniMax M4 in MiniMax Code. Pro members get the full prompt and demo source code, and can add the template with npx vibefather add urban-micro-mobility-proposal-deck.
 
-### How do I build an urban micro mobility proposal deck with AI?
+### How do I build an urban micro mobility proposal deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add urban-micro-mobility-proposal-deck, replace [BRAND], [BRAND_SLUG], [CITY_TARGET] and [BIKE_MODEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Urban Micro Mobility Proposal Deck demo?
+### Which AI model built the Urban Micro Mobility Proposal Deck template demo?
 The NordLane — Docked Cargo-Bike Civic Fleet case was built by MiniMax M4 in MiniMax Code; the VeloGrid — Municipal E-Bike Transit Network case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Urban Micro Mobility Proposal Deck template use?
-Urban Micro Mobility Proposal Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Urban Micro Mobility Proposal Deck is a single-page website template tailored for pitch deck and proposal, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Urban Micro Mobility Proposal Deck template free to use?
-Urban Micro Mobility Proposal Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Urban Micro Mobility Proposal Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Urban Micro Mobility Proposal Deck template work on mobile?
 Yes. Every Urban Micro Mobility Proposal Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

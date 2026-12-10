@@ -80,19 +80,19 @@ Start with the three variables: BRAND for your studio name, BOARD for the board 
 ### Can I use the Mechanical Keyboard Configurator for client work or a commercial keyboard store?
 Commercial and client use needs Pro. The Mechanical Keyboard Configurator template shows its brief, stack and variables publicly, and Pro members get the full prompt plus the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a shop selling boards to customers falls under Pro.
 
-### How do I build a mechanical keyboard configurator with AI?
+### How do I build a mechanical keyboard configurator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-keyboard-configurator, replace [BRAND], [BOARD] and [COLORWAY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Mechanical Keyboard Configurator demo?
+### Which AI model built the Mechanical Keyboard Configurator website template demo?
 The Studio keyboard case was built by GPT-6.2 Astra in Codex; the Foundry keyboard case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Mechanical Keyboard Configurator template use?
-Mechanical Keyboard Configurator is a single-page site built with React and Three.js, with drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Mechanical Keyboard Configurator website template use?
+Mechanical Keyboard Configurator is a single-page website template tailored for selling online and creative, built with Three.js and React and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Mechanical Keyboard Configurator template free to use?
-Mechanical Keyboard Configurator is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Mechanical Keyboard Configurator website template free to use?
+Mechanical Keyboard Configurator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Mechanical Keyboard Configurator template work on mobile?
+### Does the Mechanical Keyboard Configurator website template work on mobile?
 Yes. Every Mechanical Keyboard Configurator build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

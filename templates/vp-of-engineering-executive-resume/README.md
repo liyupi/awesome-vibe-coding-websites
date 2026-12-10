@@ -13,7 +13,7 @@ An understated, authoritative executive dual-mode web dossier and 1-page ATS pri
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Personal Site](../../types/personal.md), [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
-| Effects | Interactive Diagram, Micro-interactions, Print Pdf |
+| Effects | Interactive Diagram, Micro-interactions, Print PDF |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -73,17 +73,17 @@ The VP of Engineering Executive Resume template is a Pro template on VibeFather.
 ### What should I change first when adapting this resume to a CTO or Head of Platform role?
 Start with the variables: set NAME, ROLE, LOCATION, EMAIL and HANDLE to your own details, then rewrite the headline and case studies so the metrics match your track record. The template's copy is written for the default VP of Engineering profile, so every headline, paragraph and label needs the same length and tone for your role before the lens filter categories and print sheet will read correctly.
 
-### How do I build a VP of engineering executive resume with AI?
+### How do I build a VP of engineering executive resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add vp-of-engineering-executive-resume, replace [NAME], [ROLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the VP of Engineering Executive Resume demo?
+### Which AI model built the VP of Engineering Executive Resume template demo?
 The Marcus Lindholm — VP of Engineering case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the VP of Engineering Executive Resume template use?
-VP of Engineering Executive Resume is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+VP of Engineering Executive Resume is a single-page website template tailored for devtools and career, built with Tailwind CSS, React and Vite and interactive diagram, micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the VP of Engineering Executive Resume template free to use?
-VP of Engineering Executive Resume is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+VP of Engineering Executive Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the VP of Engineering Executive Resume template work on mobile?
 Yes. Every VP of Engineering Executive Resume build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

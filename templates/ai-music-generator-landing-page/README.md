@@ -18,7 +18,7 @@ All text and track metadata live in one editable module. The alternate example c
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [App Landing](../../types/app-landing.md) |
-| Style | [Aurora](../../styles/aurora.md), [Dark](../../styles/dark.md), [Glass](../../styles/glass.md) |
+| Style | [Aurora](../../styles/aurora.md), [Glass](../../styles/glass.md), [Dark](../../styles/dark.md) |
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite + React + TypeScript + Vanilla CSS |
 | Pages | 1 |
@@ -90,19 +90,19 @@ Start with the four variables: set BRAND to your product name, PRODUCT to what t
 ### Does the AI Music Generator Landing Page template work without a backend or AI service?
 The AI Music Generator Landing Page template builds to static files with no backend, server code or external APIs. Playback uses one HTML audio element and one Web Audio analyzer per mounted player, and the credit-based pricing comparison does its arithmetic locally so visitors can inspect it without starting a subscription. That makes the page a static demonstration of a product concept rather than a working generation service.
 
-### How do I build an AI music generator landing page with AI?
+### How do I build an AI music generator landing page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-music-generator-landing-page, replace [BRAND], [AUDIENCE], [PRODUCT] and [STARTER_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the AI Music Generator Landing Page demo?
+### Which AI model built the AI Music Generator Landing Page website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Video music sketchpad case was built by GPT-6.1 Sol in Codex; the Game soundtrack idea desk case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the AI Music Generator Landing Page template use?
-AI Music Generator Landing Page is a single-page site built with React, with generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the AI Music Generator Landing Page website template use?
+AI Music Generator Landing Page is a single-page website template tailored for product launches and ai, built with React and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the AI Music Generator Landing Page template free to use?
-AI Music Generator Landing Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the AI Music Generator Landing Page website template free to use?
+AI Music Generator Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the AI Music Generator Landing Page template work on mobile?
+### Does the AI Music Generator Landing Page website template work on mobile?
 Yes. Every AI Music Generator Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

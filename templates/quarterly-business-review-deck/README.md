@@ -11,7 +11,7 @@ Designed for SaaS operations leaders, chief operating officers, and revenue team
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Dashboard](../../types/dashboard.md), [Slide Deck](../../types/slides.md) |
+| Site type | [Slide Deck](../../types/slides.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -78,17 +78,17 @@ The Quarterly Business Review Deck template supports F for fullscreen, arrow key
 ### Is there a free quarterly business review presentation template I can build with AI?
 The Quarterly Business Review Deck is a free template on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and you can add it to a project with npx vibefather add quarterly-business-review-deck. Commercial or client use, including presenting it for a paying company, requires Pro, which also unlocks the full prompt and the demo source code.
 
-### How do I build a quarterly business review deck with AI?
+### How do I build a quarterly business review deck template with AI?
 Copy the prompt from this page or run npx vibefather add quarterly-business-review-deck, replace [BRAND], [QUARTER_LABEL], [HEADLINE_ARR] and [TEAM_SCOPE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Quarterly Business Review Deck demo?
+### Which AI model built the Quarterly Business Review Deck template demo?
 The Fintech payments executive QBR case was built by GLM-5.4 in ZCode; the SaaS operations quarterly review case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Quarterly Business Review Deck template use?
-Quarterly Business Review Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Quarterly Business Review Deck is a single-page website template tailored for data & metrics and product launches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Quarterly Business Review Deck template for a client or a business?
-The Quarterly Business Review Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Quarterly Business Review Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Quarterly Business Review Deck template work on mobile?
 Yes. Every Quarterly Business Review Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

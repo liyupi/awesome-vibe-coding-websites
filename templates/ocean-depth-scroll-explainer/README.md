@@ -13,7 +13,7 @@ Fathom is a long-scroll explainer in which every pixel of scrolling takes the re
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
 | Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
-| Effects | Generative / Canvas, Cursor Effects, Scroll Animation |
+| Effects | Scroll Animation, Cursor Effects, Generative / Canvas |
 | Stack | Vite 5 + vanilla TypeScript + Plain CSS, custom properties + gsap + lenis |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
@@ -85,19 +85,19 @@ No backend is needed. The Ocean Depth Scroll Explainer template builds to static
 ### Can I use the Ocean Depth Scroll Explainer template for a client project?
 The Ocean Depth Scroll Explainer template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos; the brief, stack and variables are public. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How do I build an ocean depth scroll explainer with AI?
+### How do I build an ocean depth scroll explainer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ocean-depth-scroll-explainer, replace [BRAND], [TITLE], [SUBJECT] and [ZONES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Ocean Depth Scroll Explainer demo?
+### Which AI model built the Ocean Depth Scroll Explainer website template demo?
 The Ocean science centre case was built by Gemini 4 Neon in Antigravity; the Ocean science centre case was built by Claude Opus 5.5 in Cursor; the Trench expedition film case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Ocean Depth Scroll Explainer template use?
-Ocean Depth Scroll Explainer is a single-page site built with GSAP and Plain HTML, with generative / canvas, cursor effects and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Ocean Depth Scroll Explainer website template use?
+Ocean Depth Scroll Explainer is a single-page website template tailored for teaching & explaining and education, built with GSAP and Plain HTML and scroll animation, cursor effects and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Ocean Depth Scroll Explainer template free to use?
-Ocean Depth Scroll Explainer is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Ocean Depth Scroll Explainer website template free to use?
+Ocean Depth Scroll Explainer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Ocean Depth Scroll Explainer template work on mobile?
+### Does the Ocean Depth Scroll Explainer website template work on mobile?
 Yes. Every Ocean Depth Scroll Explainer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

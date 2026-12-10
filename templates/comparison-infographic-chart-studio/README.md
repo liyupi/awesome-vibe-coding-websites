@@ -78,19 +78,19 @@ The Comparison Infographic Chart Studio keeps saved chart presets in localStorag
 ### Can I use the Comparison Infographic Chart Studio for client work and commercial posts?
 Commercial and client use of the Comparison Infographic Chart Studio needs Pro, which also unlocks the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The exported PNG and SVG cards are yours to publish, but check that the benchmark numbers and source footnote you enter are accurate before posting.
 
-### How do I build a comparison infographic chart studio with AI?
+### How do I build a comparison infographic chart studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add comparison-infographic-chart-studio, replace [BRAND], [DEFAULT_KICKER], [DEFAULT_TITLE] and [DEFAULT_SOURCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Comparison Infographic Chart Studio demo?
+### Which AI model built the Comparison Infographic Chart Studio website template demo?
 The Chartpress — Benchmark Cards case was built by MiniMax M4 in MiniMax Code; the Dataframe — SaaS Growth Visuals case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Comparison Infographic Chart Studio template use?
-Comparison Infographic Chart Studio is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Comparison Infographic Chart Studio website template use?
+Comparison Infographic Chart Studio is a single-page website template tailored for data & metrics and product launches, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Comparison Infographic Chart Studio template free to use?
-Comparison Infographic Chart Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Comparison Infographic Chart Studio website template free to use?
+Comparison Infographic Chart Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Comparison Infographic Chart Studio template work on mobile?
+### Does the Comparison Infographic Chart Studio website template work on mobile?
 Yes. Every Comparison Infographic Chart Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

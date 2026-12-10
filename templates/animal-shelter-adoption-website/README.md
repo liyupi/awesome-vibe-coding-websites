@@ -77,17 +77,17 @@ Replace every invented item first: the shelter name, city, pet roster, staff nam
 ### Is the Animal Shelter Adoption Website free to use for a nonprofit rescue?
 The Animal Shelter Adoption Website is a free template. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. A rescue that wants to publish it or a freelancer building it for a client needs Pro, which also unlocks the full prompt and the demo source code. Every site is in English.
 
-### How do I build an animal shelter adoption website with AI?
+### How do I build an animal shelter adoption website template with AI?
 Copy the prompt from this page or run npx vibefather add animal-shelter-adoption-website, replace [SHELTER], [CITY], [PETS] and [FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Animal Shelter Adoption Website demo?
+### Which AI model built the Animal Shelter Adoption Website template demo?
 The Cat rescue adoption case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the No-kill shelter adoption case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Animal Shelter Adoption Website template use?
-Animal Shelter Adoption Website is a 2-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Animal Shelter Adoption Website is a 2-page website template tailored for fundraising & pitches and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Animal Shelter Adoption Website template for a client or a business?
-The Animal Shelter Adoption Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Animal Shelter Adoption Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Animal Shelter Adoption Website template work on mobile?
 Yes. Every Animal Shelter Adoption Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

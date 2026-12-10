@@ -11,7 +11,7 @@ A daylight Swiss executive finance and RevOps analytics console for SaaS founder
 | | |
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
-| Site type | [Webapp](../../types/webapp.md) |
+| Site type | [WebApp](../../types/webapp.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Data Viz, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -72,19 +72,19 @@ The heatmap switches between All Segments, Enterprise, Mid-Market and Self-Serve
 ### Do I need a backend or database to run this retention and NDR workbench?
 No. The SaaS Cohort Retention NDR Analytics Lab template builds to static files with Vite, and all cohort datasets, ARR waterfall calculations and LTV:CAC sensitivity math run deterministically in the browser. There is no server code and no external API, which makes it straightforward to host as a static site or open locally for a finance review.
 
-### How do I build a SaaS cohort retention NDR analytics lab with AI?
+### How do I build a SaaS cohort retention NDR analytics lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add saas-cohort-retention-ndr-analytics-lab, replace [BRAND], [COMPANY_BADGE], [PERIOD_LABEL] and [DEFAULT_SEGMENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the SaaS Cohort Retention NDR Analytics Lab demo?
+### Which AI model built the SaaS Cohort Retention NDR Analytics Lab website template demo?
 The CohortLedger — SaaS NDR & Retention Console case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the SaaS Cohort Retention NDR Analytics Lab template use?
-SaaS Cohort Retention NDR Analytics Lab is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the SaaS Cohort Retention NDR Analytics Lab website template use?
+SaaS Cohort Retention NDR Analytics Lab is a single-page website template tailored for investor and analytics, built with Tailwind CSS, React and Vite and interactive diagram, data viz and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the SaaS Cohort Retention NDR Analytics Lab template free to use?
-SaaS Cohort Retention NDR Analytics Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the SaaS Cohort Retention NDR Analytics Lab website template free to use?
+SaaS Cohort Retention NDR Analytics Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the SaaS Cohort Retention NDR Analytics Lab template work on mobile?
+### Does the SaaS Cohort Retention NDR Analytics Lab website template work on mobile?
 Yes. Every SaaS Cohort Retention NDR Analytics Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

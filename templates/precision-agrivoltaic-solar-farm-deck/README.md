@@ -11,9 +11,9 @@ A sunlit, botanical-engineering 16:9 interactive investor pitch deck crafted for
 | | |
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
-| Site type | [Ppt](../../types/ppt.md) |
+| Site type | [PPT](../../types/ppt.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md) |
-| Effects | Svg Data Viz, Interactive Slides |
+| Effects | SVG Data Viz, Interactive Slides |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -73,17 +73,17 @@ Commercial and client use of the Precision Agrivoltaic Solar Farm Deck requires 
 ### What should I change first in the Precision Agrivoltaic Solar Farm Deck to fit my own solar farm project?
 Start with the five variables: set BRAND to your agrivoltaic developer name, LAND_EFF to your combined land productivity metric, WATER_SAVE to your irrigation reduction figure, CANOPY_HEIGHT to your structure clearance, and FUND_TARGET to your raise label. Then rewrite the slide headlines, the calculator assumptions and the canopy SVG labels to match your project. All copy and links sit in one content file, so you can swap them without touching the layout or components.
 
-### How do I build a precision agrivoltaic solar farm deck with AI?
+### How do I build a precision agrivoltaic solar farm deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add precision-agrivoltaic-solar-farm-deck, replace [BRAND], [LAND_EFF], [WATER_SAVE] and [CANOPY_HEIGHT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Precision Agrivoltaic Solar Farm Deck demo?
+### Which AI model built the Precision Agrivoltaic Solar Farm Deck template demo?
 The HelioGrove — Dual-Use Agrivoltaic Solar Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Precision Agrivoltaic Solar Farm Deck template use?
-Precision Agrivoltaic Solar Farm Deck is a single-page site built with React, Tailwind CSS and Vite, with svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Precision Agrivoltaic Solar Farm Deck is a single-page website template tailored for pitch deck and climate tech, built with Tailwind CSS, React and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Precision Agrivoltaic Solar Farm Deck template free to use?
-Precision Agrivoltaic Solar Farm Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Precision Agrivoltaic Solar Farm Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Precision Agrivoltaic Solar Farm Deck template work on mobile?
 Yes. Every Precision Agrivoltaic Solar Farm Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

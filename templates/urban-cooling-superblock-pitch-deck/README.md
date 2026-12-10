@@ -11,7 +11,7 @@ A luminous Scandinavian civic-architecture 16:9 interactive web presentation dec
 | | |
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
-| Site type | [Real Estate](../../types/real-estate.md), [Ppt](../../types/ppt.md) |
+| Site type | [Real Estate](../../types/real-estate.md), [PPT](../../types/ppt.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,17 +73,17 @@ Set the variables in the Urban Cooling Superblock Pitch Deck: BRAND for your stu
 ### Do I need Pro to use the Urban Cooling Superblock Pitch Deck for a client project?
 Yes. The Urban Cooling Superblock Pitch Deck is a Pro template. Pro members see the full prompt and get the source code of the demos, which covers commercial and client work. The free prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0, so a paid municipal or studio pitch needs Pro.
 
-### How do I build an urban cooling superblock pitch deck with AI?
+### How do I build an urban cooling superblock pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add urban-cooling-superblock-pitch-deck, replace [BRAND], [BRAND_SLUG], [DISTRICT_SPEC] and [CLIMATE_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Urban Cooling Superblock Pitch Deck demo?
+### Which AI model built the Urban Cooling Superblock Pitch Deck template demo?
 The NordPlan — Urban Cooling Superblock Masterplan case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Urban Cooling Superblock Pitch Deck template use?
-Urban Cooling Superblock Pitch Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Urban Cooling Superblock Pitch Deck is a single-page website template tailored for pitch deck and architecture, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Urban Cooling Superblock Pitch Deck template free to use?
-Urban Cooling Superblock Pitch Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Urban Cooling Superblock Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Urban Cooling Superblock Pitch Deck template work on mobile?
 Yes. Every Urban Cooling Superblock Pitch Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

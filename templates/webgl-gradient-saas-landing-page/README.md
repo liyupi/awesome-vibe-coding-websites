@@ -17,9 +17,9 @@ To adapt it, change the brand, slug, product and audience. The builder rewrites 
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Aurora](../../styles/aurora.md), [Minimal](../../styles/minimal.md), [Glass](../../styles/glass.md) |
-| Effects | Generative / Canvas, Cursor Effects, Scroll Animation |
+| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
+| Style | [Aurora](../../styles/aurora.md), [Glass](../../styles/glass.md), [Minimal](../../styles/minimal.md) |
+| Effects | Scroll Animation, Cursor Effects, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + ogl + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -90,19 +90,19 @@ Below the hero, the WebGL Gradient SaaS Landing Page runs a marquee of invented 
 ### How do I set up the pricing tiers and the monthly or yearly switch for my own product?
 The WebGL Gradient SaaS Landing Page ships three-tier pricing with a monthly and yearly toggle, and the seat names follow the audience variable. To adapt it, rewrite the tier names, the feature lists and the seat wording in the content file so they match how you actually sell, and keep the toggle and card layout as they are. Every call to action on the page is an in-page anchor, so nothing submits.
 
-### How do I build a WebGL gradient SaaS landing page with AI?
+### How do I build a WebGL gradient SaaS landing page website template with AI?
 Copy the prompt from this page or run npx vibefather add webgl-gradient-saas-landing-page, replace [BRAND], [BRAND_SLUG], [PRODUCT] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the WebGL Gradient SaaS Landing Page demo?
+### Which AI model built the WebGL Gradient SaaS Landing Page website template demo?
 The Finance close software case was built by Claude Opus 5.5 in Claude Code; the Feature flag platform case was built by Claude Sonnet 5.5 in Claude Code; the Finance close software case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the WebGL Gradient SaaS Landing Page template use?
-WebGL Gradient SaaS Landing Page is a single-page site built with React, Tailwind CSS and Motion, with generative / canvas, cursor effects and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the WebGL Gradient SaaS Landing Page website template use?
+WebGL Gradient SaaS Landing Page is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS, React and Motion and scroll animation, cursor effects and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the WebGL Gradient SaaS Landing Page template for a client or a business?
-The WebGL Gradient SaaS Landing Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the WebGL Gradient SaaS Landing Page website template for a client or a business?
+The WebGL Gradient SaaS Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the WebGL Gradient SaaS Landing Page template work on mobile?
+### Does the WebGL Gradient SaaS Landing Page website template work on mobile?
 Yes. Every WebGL Gradient SaaS Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

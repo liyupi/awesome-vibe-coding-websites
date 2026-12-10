@@ -11,8 +11,8 @@ Artisanal Matcha Tea Tasting Room is an editorial hospitality and specialty reta
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Restaurant](../../types/restaurant.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Site type | [Restaurant](../../types/restaurant.md), [E-commerce](../../types/ecommerce.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -78,19 +78,19 @@ The two published demos of the Artisanal Matcha Tea Tasting Room were built by G
 ### How do I use the Artisanal Matcha Tea Tasting Room for a client tea business?
 The Artisanal Matcha Tea Tasting Room prompt is free for personal, non-commercial use under CC BY-NC 4.0, while commercial and client work needs Pro. Pro also gives you the full prompt and the source code of the demos, so you can rebrand the tasting room for a client, adjust the cultivar notes and flight price, and wire the reservation drawer to their booking system.
 
-### How do I build an artisanal matcha tea tasting room with AI?
+### How do I build an artisanal matcha tea tasting room website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisanal-matcha-tea-tasting-room, replace [BRAND], [CITY], [FOUNDER] and [SIGNATURE_CULTIVAR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Artisanal Matcha Tea Tasting Room demo?
+### Which AI model built the Artisanal Matcha Tea Tasting Room website template demo?
 The Kiri & Stone — Uji Tea Counter case was built by MiniMax M4 in MiniMax Code; the Soraen — Kyoto Matcha House case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Artisanal Matcha Tea Tasting Room template use?
-Artisanal Matcha Tea Tasting Room is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Artisanal Matcha Tea Tasting Room website template use?
+Artisanal Matcha Tea Tasting Room is a single-page website template tailored for bookings & reservations and selling online, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Artisanal Matcha Tea Tasting Room template free to use?
-Artisanal Matcha Tea Tasting Room is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Artisanal Matcha Tea Tasting Room website template free to use?
+Artisanal Matcha Tea Tasting Room is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Artisanal Matcha Tea Tasting Room template work on mobile?
+### Does the Artisanal Matcha Tea Tasting Room website template work on mobile?
 Yes. Every Artisanal Matcha Tea Tasting Room build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

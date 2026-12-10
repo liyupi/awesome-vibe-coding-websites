@@ -85,19 +85,19 @@ The Meeting Scheduler Booking Page template is free. Its prompt and DESIGN.md ar
 ### Can I add a real backend or calendar connection to the Meeting Scheduler Booking Page?
 The Meeting Scheduler Booking Page template ships with client-side sample availability and localStorage only, so real bookings need your own backend or calendar service added on top. The four booking states, host-to-visitor time conversion and ICS generation are already built, which gives you a clear place to send confirmed bookings once you connect a server.
 
-### How do I build a meeting scheduler booking page with AI?
+### How do I build a meeting scheduler booking page website template with AI?
 Copy the prompt from this page or run npx vibefather add meeting-scheduler-booking-page, replace [BRAND], [HOST_NAME], [HOST_ROLE] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Meeting Scheduler Booking Page demo?
+### Which AI model built the Meeting Scheduler Booking Page website template demo?
 The Product strategy sessions case was built by Kimi K3.1 Pro in Kimi Code; the Career coaching sessions case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Meeting Scheduler Booking Page template use?
-Meeting Scheduler Booking Page is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Meeting Scheduler Booking Page website template use?
+Meeting Scheduler Booking Page is a single-page website template tailored for bookings & reservations, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Meeting Scheduler Booking Page template for a client or a business?
-The Meeting Scheduler Booking Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Meeting Scheduler Booking Page website template for a client or a business?
+The Meeting Scheduler Booking Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Meeting Scheduler Booking Page template work on mobile?
+### Does the Meeting Scheduler Booking Page website template work on mobile?
 Yes. Every Meeting Scheduler Booking Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -15,9 +15,9 @@ To adapt it, change the brand, the service region, the audience and the day rate
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Agency](../../types/agency.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Agency](../../types/agency.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
-| Effects | Drag & Physics, Parallax |
+| Effects | Parallax, Drag & Physics |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -81,17 +81,17 @@ The Drone Services Company Website template is free for personal, non-commercial
 ### Where does the quote form on the drone services site send enquiries?
 The quote form on the Drone Services Company Website template is client-side only. The site is static with no backend and no external APIs, so the form collects a project brief in the browser and does not deliver email on its own. Connect it to your own form endpoint or mailing list before you use the page to take real enquiries.
 
-### How do I build a drone services company website with AI?
+### How do I build a drone services company website template with AI?
 Copy the prompt from this page or run npx vibefather add drone-services-company-website, replace [BRAND], [SERVICE_REGION], [AUDIENCE] and [DAY_RATE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Drone Services Company Website demo?
+### Which AI model built the Drone Services Company Website template demo?
 The Mountain West surveyor case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Aerial survey company case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Drone Services Company Website template use?
-Drone Services Company Website is a single-page site built with React, Tailwind CSS and Motion, with drag & physics and parallax. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Drone Services Company Website is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS, React and Motion and parallax and drag & physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Drone Services Company Website template for a client or a business?
-The Drone Services Company Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Drone Services Company Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Drone Services Company Website template work on mobile?
 Yes. Every Drone Services Company Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

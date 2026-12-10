@@ -4,14 +4,14 @@
 
 <a href="https://vibefather.ai/templates/distributed-job-queue-cron-scheduler-ui?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/distributed-job-queue-cron-scheduler-ui/3b1bc3ae-43a4-458d-8d25-1112b64b13bb/webp.bff142f423.webp" width="100%" alt="Distributed Job Queue Cron Scheduler UI — Backend Worker Queue &amp; Cron Scheduler UI built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/distributed-job-queue-cron-scheduler-ui?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/distributed-job-queue-cron-scheduler-ui?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A precision B2B backend infrastructure console for orchestrating distributed worker queues and scheduled cron jobs. Pairs an interactive 5-field visual Cron Expression Builder (computing plain-English translations and the next 8 upcoming execution timestamps purely in TypeScript) with a multi-queue job throughput and dead-letter retry workbench supporting Active, Delayed, Completed, and Failed Dead-Letter tabs, one-click Trigger Run Now, Retry Job, Retry All Dead-Letter, Pause/Resume Queue, formatted JSON payload and stack-trace inspection, worker concurrency monitors, and localStorage persistence.
 
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Studio](../../styles/studio.md), [Dark Tech](../../styles/dark-tech.md) |
 | Effects | Data Viz, Interactive Parser, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -51,19 +51,19 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a distributed job queue cron scheduler UI with AI?
+### How do I build a distributed job queue cron scheduler UI website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add distributed-job-queue-cron-scheduler-ui, replace [BRAND], [CLUSTER_ID], [PRIMARY_QUEUE] and [DEFAULT_CRON] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Distributed Job Queue Cron Scheduler UI demo?
+### Which AI model built the Distributed Job Queue Cron Scheduler UI website template demo?
 The QueuePulse — Worker & Cron Control Plane case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Distributed Job Queue Cron Scheduler UI template use?
-Distributed Job Queue Cron Scheduler UI is a single-page site built with React, Tailwind CSS and Vite, with data viz, interactive parser and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Distributed Job Queue Cron Scheduler UI website template use?
+Distributed Job Queue Cron Scheduler UI is a single-page website template tailored for devtools and job queue, built with Tailwind CSS, React and Vite and data viz, interactive parser and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Distributed Job Queue Cron Scheduler UI template free to use?
-Distributed Job Queue Cron Scheduler UI is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Distributed Job Queue Cron Scheduler UI website template free to use?
+Distributed Job Queue Cron Scheduler UI is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Distributed Job Queue Cron Scheduler UI template work on mobile?
+### Does the Distributed Job Queue Cron Scheduler UI website template work on mobile?
 Yes. Every Distributed Job Queue Cron Scheduler UI build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

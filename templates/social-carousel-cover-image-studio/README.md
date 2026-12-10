@@ -12,7 +12,7 @@ Social Carousel Cover Image Studio is a fast, offline-ready visual asset creator
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
-| Style | [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -77,19 +77,19 @@ No. The Social Carousel Cover Image Studio template runs entirely in the browser
 ### How do I add the Social Carousel Cover Image Studio template to my own project?
 Run npx vibefather add social-carousel-cover-image-studio to pull the template into your project. The Social Carousel Cover Image Studio template is a Pro template, so commercial and client use requires Pro membership, which also gives you the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I build a social carousel cover image studio with AI?
+### How do I build a social carousel cover image studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add social-carousel-cover-image-studio, replace [BRAND], [AUTHOR_HANDLE], [DEFAULT_SERIES] and [NICHE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Social Carousel Cover Image Studio demo?
+### Which AI model built the Social Carousel Cover Image Studio website template demo?
 The Product launch announcement deck case was built by MiniMax M4 in MiniMax Code; the Design tips social carousel case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Social Carousel Cover Image Studio template use?
-Social Carousel Cover Image Studio is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Social Carousel Cover Image Studio website template use?
+Social Carousel Cover Image Studio is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Social Carousel Cover Image Studio template free to use?
-Social Carousel Cover Image Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Social Carousel Cover Image Studio website template free to use?
+Social Carousel Cover Image Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Social Carousel Cover Image Studio template work on mobile?
+### Does the Social Carousel Cover Image Studio website template work on mobile?
 Yes. Every Social Carousel Cover Image Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -11,7 +11,7 @@ Tattoo Studio Website is a dark, editorial multi-page site for an independent ta
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
 | Effects | Page Transitions, Scroll Animation, Micro-interactions |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 3.4 + Motion + Lucide |
@@ -78,17 +78,17 @@ The Tattoo Studio Website template uses five variables: BRAND, CITY, STUDIO_FOCU
 ### How does the flash library work on the Tattoo Studio Website template?
 The flash library on the Tattoo Studio Website template is a filterable grid of original SVG drawings rather than copied tattoo imagery. Each design shows size, placement and pricing, and links into the consultation form. The demo includes nine motifs across three sheets with consistent 2 px strokes, and you can replace them with your own line artwork.
 
-### How do I build a tattoo studio website with AI?
+### How do I build a tattoo studio website template with AI?
 Copy the prompt from this page or run npx vibefather add tattoo-studio-website, replace [BRAND], [CITY], [STUDIO_FOCUS] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Tattoo Studio Website demo?
+### Which AI model built the Tattoo Studio Website template demo?
 The Independent tattoo studio case was built by Kimi K3.1 Pro in Kimi Code; the Botanical tattoo studio case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tattoo Studio Website template use?
-Tattoo Studio Website is a 6-page site built with React, Tailwind CSS and Motion, with page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tattoo Studio Website is a 6-page website template tailored for bookings & reservations and showcasing work, built with Tailwind CSS, React and Motion and page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Tattoo Studio Website template for a client or a business?
-The Tattoo Studio Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Tattoo Studio Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Tattoo Studio Website template work on mobile?
 Yes. Every Tattoo Studio Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

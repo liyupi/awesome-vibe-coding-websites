@@ -11,8 +11,8 @@ This template is a single-page launch site for a limited clothing release, and i
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Dark](../../styles/dark.md), [Retro](../../styles/retro.md), Y2k |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Style | [Retro](../../styles/retro.md), [Dark](../../styles/dark.md), Y2k |
 | Effects | Marquee, Drag & Physics, 3D / WebGL |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + react@18 + three@0.169.0 + @react-three/fiber@8.17.10 |
 | Pages | 1 |
@@ -85,19 +85,19 @@ Yes. The Y2K Chrome Fashion Drop Page builds the wordmark live from the outlines
 ### What do the stickers and size chips on the Y2K Chrome Fashion Drop Page actually show?
 Die-cut stickers mark edition sizes and low stock over each product, using the EDITION_SIZE value for the '1 OF ...' labels. Size chips show available, low and sold-out states per piece, and a selection summary follows every choice down the page. Product cards can be dragged sideways and catch a moving holographic sheen under the pointer.
 
-### How do I build a Y2K chrome fashion drop page with AI?
+### How do I build a Y2K chrome fashion drop page website template with AI?
 Copy the prompt from this page or run npx vibefather add y2k-chrome-fashion-drop-page, replace [BRAND], [DROP_NAME], [PRODUCT_LINE] and [HOME_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Y2K Chrome Fashion Drop Page demo?
+### Which AI model built the Y2K Chrome Fashion Drop Page website template demo?
 The Streetwear label capsule case was built by Gemini 4 Carbon in Cursor; the Streetwear label capsule case was built by Claude Opus 5.5 in Claude Code; the Indie game studio merch case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Y2K Chrome Fashion Drop Page template use?
-Y2K Chrome Fashion Drop Page is a single-page site built with React, Three.js and Tailwind CSS, with marquee, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Y2K Chrome Fashion Drop Page website template use?
+Y2K Chrome Fashion Drop Page is a single-page website template tailored for waitlists & signups and selling online, built with Three.js, Tailwind CSS and React and marquee, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Y2K Chrome Fashion Drop Page template for a client or a business?
-The Y2K Chrome Fashion Drop Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Y2K Chrome Fashion Drop Page website template for a client or a business?
+The Y2K Chrome Fashion Drop Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Y2K Chrome Fashion Drop Page template work on mobile?
+### Does the Y2K Chrome Fashion Drop Page website template work on mobile?
 Yes. Every Y2K Chrome Fashion Drop Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

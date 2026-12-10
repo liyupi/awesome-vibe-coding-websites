@@ -77,19 +77,19 @@ Claude Code, Codex, Cursor and other AI coding agents can build the Developer Ut
 ### Does the Developer Utilities Toolbox upload or store the data I paste into it?
 The Developer Utilities Toolbox runs every operation locally in the browser with no network calls or uploads, so JSON, JWTs and hashes stay on your machine. Favorites, recent tool history and the theme preference are saved in localStorage under keys derived from BRAND. The JWT inspector notes that signature verification requires your own secret offline.
 
-### How do I build a developer utilities toolbox with AI?
+### How do I build a developer utilities toolbox website template with AI?
 Copy the prompt from this page or run npx vibefather add developer-utilities-toolbox, replace [BRAND], [TAGLINE], [DOMAIN_HINT] and [SUPPORT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Developer Utilities Toolbox demo?
+### Which AI model built the Developer Utilities Toolbox website template demo?
 The Kestrel Tools case was built by GPT-6.2 Sol in Codex; the BenchKit case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Developer Utilities Toolbox template use?
-Developer Utilities Toolbox is a 16-page site built with React, Tailwind CSS and Vite, with dark mode and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Developer Utilities Toolbox website template use?
+Developer Utilities Toolbox is a 16-page website template tailored for productivity and developer tools, built with Tailwind CSS, React and Vite and dark mode and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Developer Utilities Toolbox template for a client or a business?
-The Developer Utilities Toolbox prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Developer Utilities Toolbox website template for a client or a business?
+The Developer Utilities Toolbox website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Developer Utilities Toolbox template work on mobile?
+### Does the Developer Utilities Toolbox website template work on mobile?
 Yes. Every Developer Utilities Toolbox build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

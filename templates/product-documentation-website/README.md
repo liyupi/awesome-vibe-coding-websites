@@ -77,17 +77,17 @@ Start with the four variables: set BRAND to your product name, PKG_NAME to your 
 ### Is there a technical documentation website example I can look at before building?
 Product Documentation Website has two live demos built from the same prompt: an event routing SDK and a background job queue SDK. One was built with Gemini 4 Neon in Antigravity and the other with GPT-6.2 Sol in Codex. Both show the three-column shell, synced JavaScript, Python and cURL tabs, version switcher, Cmd+K search and the interactive Try it panel, so you can compare how the same brief reads for two different SDK products.
 
-### How do I build a product documentation website with AI?
+### How do I build a product documentation website template with AI?
 Copy the prompt from this page or run npx vibefather add product-documentation-website, replace [BRAND], [PKG_NAME], [API_BASE] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Product Documentation Website demo?
+### Which AI model built the Product Documentation Website template demo?
 The Background job queue SDK case was built by GPT-6.2 Sol in Codex; the Event routing SDK docs case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Product Documentation Website template use?
-Product Documentation Website is a 4-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Product Documentation Website is a 4-page website template tailored for teaching & explaining and product launches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Product Documentation Website template for a client or a business?
-The Product Documentation Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Product Documentation Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Product Documentation Website template work on mobile?
 Yes. Every Product Documentation Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

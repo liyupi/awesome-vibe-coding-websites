@@ -96,19 +96,19 @@ The inquiry form on the info page collects names, email, date, venue and a note,
 ### How do I build a wedding photography portfolio that looks cinematic rather than like a grid?
 The Wedding Photographer Portfolio template uses a near-black home page, one full-bleed hero frame, letterboxed wedding cards with place and season, and story pages that mix full-bleed and half-bleed frames with quiet captions. Italiana sets the film-serif display type and Manrope the body. To adapt it, replace the images and rewrite the statement and captions in the content file.
 
-### How do I build a wedding photographer portfolio with AI?
+### How do I build a wedding photographer portfolio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add wedding-photographer-portfolio, replace [BRAND], [REGION], [FOUNDED] and [YEARLY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Wedding Photographer Portfolio demo?
+### Which AI model built the Wedding Photographer Portfolio website template demo?
 The Hudson Valley wedding photographer case was built by GLM-5.4 in ZCode; the Hudson Valley wedding photographer case was built by Gemini 4 Neon in Antigravity; the Hudson Valley wedding photographer case was built by Kimi K3.1 Pro in Kimi Code; the Pacific Northwest photographer case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Hudson Valley wedding photographer case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Wedding Photographer Portfolio template use?
-Wedding Photographer Portfolio is a 4-page site built with React, Tailwind CSS and Motion, with page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Wedding Photographer Portfolio website template use?
+Wedding Photographer Portfolio is a 4-page website template tailored for bookings & reservations and showcasing work, built with Tailwind CSS, React and Motion and page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Wedding Photographer Portfolio template free to use?
-Wedding Photographer Portfolio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Wedding Photographer Portfolio website template free to use?
+Wedding Photographer Portfolio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Wedding Photographer Portfolio template work on mobile?
+### Does the Wedding Photographer Portfolio website template work on mobile?
 Yes. Every Wedding Photographer Portfolio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

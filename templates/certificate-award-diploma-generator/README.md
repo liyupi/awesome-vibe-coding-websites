@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/certificate-award-diploma-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/certificate-award-diploma-generator/7120cc1d-ec76-4541-90fe-54de8ba238d3/webp.25021947cd.webp" width="100%" alt="Certificate Award Diploma Generator — Offline Certificate &amp; Course Diploma Generator built by Gemini 4 Neon"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/certificate-award-diploma-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/certificate-award-diploma-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 Certificate Award Diploma Generator is a publication-grade offline visual-asset studio crafted for indie course creators, technical bootcamps, workshop instructors, and design academies issuing crisp completion diplomas and honor certificates. Opening straight into a zero-scroll split studio above the fold, the left control column customizes recipient name, course or award title, issuing academy, completion citation, instructor signature name, credential ID, and optional embossed seal badge while the right stage previews a razor-sharp landscape diploma in real time. Creators can switch among four refined art-directed themes—Classic Ivory Guilloche Border, Modern Swiss Minimal Grid, Midnight Navy Gold Foil, and Botanical Sage Monograph—each rendered with crisp geometric framing, delicate ornamental corners, and expressive vector calligraphic signatures. A built-in Batch Recipient Switcher lets instructors add or paste a list of cohort graduates and step cleanly through personalized diplomas in one click. Clicking Export 2x PNG renders the entire certificate deterministically onto a non-tainting high-DPI HTML5 Canvas 2D using self-hosted Cormorant Garamond, Plus Jakarta Sans, and IBM Plex Mono fonts, while Print Landscape PDF outputs an exact full-bleed A4/Letter page via @media print. Saved certificate templates persist seamlessly in localStorage.
 
@@ -51,19 +51,19 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## FAQ
 
-### How do I build a certificate award diploma generator with AI?
+### How do I build a certificate award diploma generator website template with AI?
 Copy the prompt from this page or run npx vibefather add certificate-award-diploma-generator, replace [ACADEMY_NAME], [RECIPIENT_NAME], [COURSE_TITLE] and [INSTRUCTOR_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Certificate Award Diploma Generator demo?
+### Which AI model built the Certificate Award Diploma Generator website template demo?
 The Meridian Design Academy — Honor Diploma case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Certificate Award Diploma Generator template use?
-Certificate Award Diploma Generator is a single-page site built with React and Tailwind CSS, with generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Certificate Award Diploma Generator website template use?
+Certificate Award Diploma Generator is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS and React and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Certificate Award Diploma Generator template for a client or a business?
-The Certificate Award Diploma Generator prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Certificate Award Diploma Generator website template for a client or a business?
+The Certificate Award Diploma Generator website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Certificate Award Diploma Generator template work on mobile?
+### Does the Certificate Award Diploma Generator website template work on mobile?
 Yes. Every Certificate Award Diploma Generator build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

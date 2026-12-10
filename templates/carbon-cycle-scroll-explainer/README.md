@@ -13,7 +13,7 @@ Carbon Cycle Scroll Explainer is a single-page science story built around one il
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
 | Style | [Playful](../../styles/playful.md), [Dark](../../styles/dark.md), Illustrated |
-| Effects | Generative / Canvas, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + vanilla TypeScript + Vanilla CSS + gsap + lucide |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -79,19 +79,19 @@ The Carbon Cycle Scroll Explainer is a free template. Its prompt and every DESIG
 ### How does the page handle readers who prefer reduced motion or want to print it?
 Motion in the Carbon Cycle Scroll Explainer is gated on the reader's reduced-motion setting. When reduced motion is on, the page falls back to stepped static scenes instead of the pinned particle animation, so the story still reads in order. The build also includes print rules and a print button, so teachers can hand out the explainer as a static document.
 
-### How do I build a carbon cycle scroll explainer with AI?
+### How do I build a carbon cycle scroll explainer website template with AI?
 Copy the prompt from this page or run npx vibefather add carbon-cycle-scroll-explainer, replace [BRAND], [TOPIC], [RESERVOIRS] and [FLOWS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Carbon Cycle Scroll Explainer demo?
+### Which AI model built the Carbon Cycle Scroll Explainer website template demo?
 The The water cycle case was built by Gemini 4 Carbon in Cursor; the The carbon cycle case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Carbon Cycle Scroll Explainer template use?
-Carbon Cycle Scroll Explainer is a single-page site built with GSAP and Plain HTML, with generative / canvas, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Carbon Cycle Scroll Explainer website template use?
+Carbon Cycle Scroll Explainer is a single-page website template tailored for teaching & explaining and education, built with GSAP and Plain HTML and scroll animation, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Carbon Cycle Scroll Explainer template for a client or a business?
-The Carbon Cycle Scroll Explainer prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Carbon Cycle Scroll Explainer website template for a client or a business?
+The Carbon Cycle Scroll Explainer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Carbon Cycle Scroll Explainer template work on mobile?
+### Does the Carbon Cycle Scroll Explainer website template work on mobile?
 Yes. Every Carbon Cycle Scroll Explainer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -84,17 +84,17 @@ Each episode in the Podcast Show Website template has its own detail view with c
 ### Does the subscribe button and RSS feed work without a backend?
 The Podcast Show Website template ships a static RSS feed and local subscribe actions with no backend. The RSS button opens the bundled feed file, the email update form is a transparent local-only demo, and the copy show link button copies the show URL. To go live, point the feed at your real hosting address and connect the email form to your own mailing list provider.
 
-### How do I build a podcast show website with AI?
+### How do I build a podcast show website template with AI?
 Copy the prompt from this page or run npx vibefather add podcast-show-website, replace [BRAND], [SHOW_TOPIC], [AUDIENCE] and [HOST_NAMES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Podcast Show Website demo?
+### Which AI model built the Podcast Show Website template demo?
 The Everyday object stories case was built by Kimi K3.1 Pro in Kimi Code; the Neighborhood climate stories case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Podcast Show Website template use?
-Podcast Show Website is a 4-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Podcast Show Website is a 4-page website template tailored for personal branding and teaching & explaining, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Podcast Show Website template for a client or a business?
-The Podcast Show Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Podcast Show Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Podcast Show Website template work on mobile?
 Yes. Every Podcast Show Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

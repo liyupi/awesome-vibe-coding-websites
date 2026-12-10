@@ -73,17 +73,17 @@ The Low-Earth Optical Satellite Mesh Deck includes an interactive SVG that plots
 ### Which AI coding agent should I use to build this deck, and can I export it to PDF?
 The live HeliosLink Orbit demo of the Low-Earth Optical Satellite Mesh Deck was built with Gemini 4 Neon in Antigravity, but the prompt also works with Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. The deck ships a print stylesheet that hides the interactive HUD, modals and speaker notes, and prints all 10 slides at exact 16:9 landscape with one slide per page for PDF export.
 
-### How do I build a Low-Earth optical satellite mesh deck with AI?
+### How do I build a Low-Earth optical satellite mesh deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add low-earth-optical-satellite-mesh-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [ORBIT_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Low-Earth Optical Satellite Mesh Deck demo?
+### Which AI model built the Low-Earth Optical Satellite Mesh Deck template demo?
 The HeliosLink Orbit — 100G Laser Mesh Network case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Low-Earth Optical Satellite Mesh Deck template use?
-Low-Earth Optical Satellite Mesh Deck is a single-page site built with React, Tailwind CSS and Vite, with interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Low-Earth Optical Satellite Mesh Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Low-Earth Optical Satellite Mesh Deck template free to use?
-Low-Earth Optical Satellite Mesh Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Low-Earth Optical Satellite Mesh Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Low-Earth Optical Satellite Mesh Deck template work on mobile?
 Yes. Every Low-Earth Optical Satellite Mesh Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

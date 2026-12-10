@@ -11,7 +11,7 @@ A parametric Three.js 3D trade-show exhibition booth and conference stand config
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Event](../../types/event.md) |
+| Site type | [Event](../../types/event.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
@@ -72,19 +72,19 @@ The 3D Exhibition Booth Configurator exports a 2400x1350 PNG that combines the c
 ### How do I adapt the booth configurator for a different brand or exhibition city?
 Change the booth studio name, exhibitor headline, wall tagline and exhibition city in the single content file, then rewrite the surrounding copy for your brand. The 3D Exhibition Booth Configurator also lets you swap floor finishes and brand accent colours, and switch between Hall Ambient and Dramatic Spotlight lighting, so the same booth shell can present a hardware startup or a spatial design studio.
 
-### How do I build a 3D exhibition booth configurator with AI?
+### How do I build a 3D exhibition booth configurator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-exhibition-booth-configurator, replace [BRAND], [EXHIBITOR_NAME], [WALL_TAGLINE] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the 3D Exhibition Booth Configurator demo?
+### Which AI model built the 3D Exhibition Booth Configurator website template demo?
 The Standform — Hall B Pavilion case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the 3D Exhibition Booth Configurator template use?
-3D Exhibition Booth Configurator is a single-page site built with React, Three.js and Tailwind CSS, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Exhibition Booth Configurator website template use?
+3D Exhibition Booth Configurator is a single-page website template tailored for lead generation and product launches, built with Three.js, Tailwind CSS and React and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the 3D Exhibition Booth Configurator template free to use?
-3D Exhibition Booth Configurator is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the 3D Exhibition Booth Configurator website template free to use?
+3D Exhibition Booth Configurator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the 3D Exhibition Booth Configurator template work on mobile?
+### Does the 3D Exhibition Booth Configurator website template work on mobile?
 Yes. Every 3D Exhibition Booth Configurator build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

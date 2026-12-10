@@ -12,7 +12,7 @@ A quiet, high-authority editorial website for an early-stage venture capital fun
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md), [Company Site](../../types/company-site.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,17 +85,17 @@ The Venture Capital Angel Fund Website template includes a structured pitch-deck
 ### Which variables do I change first to make the Venture Capital Angel Fund Website my own?
 Start with the five variables in the Venture Capital Angel Fund Website template: BRAND for the fund name, FUND_SIZE for the vehicle summary, HERO_HEADLINE for the investment thesis headline, CITIES for office locations and PITCH_EMAIL for the founder pitch inbox. The default copy is written for Alder & Meridian, so rewrite every headline, paragraph and label to match your fund's tone and thesis while keeping the same length and structure.
 
-### How do I build a venture capital angel fund website with AI?
+### How do I build a venture capital angel fund website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add venture-capital-angel-fund-website, replace [BRAND], [FUND_SIZE], [HERO_HEADLINE] and [CITIES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Venture Capital Angel Fund Website demo?
+### Which AI model built the Venture Capital Angel Fund Website template demo?
 The Northstar Harbour Ventures — Deep-Tech Fund case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Alder & Meridian — Early-Stage Seed Fund case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Venture Capital Angel Fund Website template use?
-Venture Capital Angel Fund Website is a single-page site built with React, Tailwind CSS and Vite, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Venture Capital Angel Fund Website is a single-page website template tailored for showcasing work and generate leads, built with Tailwind CSS, React and Vite and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Venture Capital Angel Fund Website template free to use?
-Venture Capital Angel Fund Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Venture Capital Angel Fund Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Venture Capital Angel Fund Website template work on mobile?
 Yes. Every Venture Capital Angel Fund Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -78,17 +78,17 @@ The Sustainability ESG Impact Report Deck is driven by five variables: BRAND for
 ### Can I use the Sustainability ESG Impact Report Deck for a client's annual ESG report?
 Commercial and client work with the Sustainability ESG Impact Report Deck needs a Pro membership, which is also what unlocks the full prompt and the demo source code. The published brief, stack and variables are visible to everyone. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client engagement falls under Pro.
 
-### How do I build a sustainability ESG impact report deck with AI?
+### How do I build a sustainability ESG impact report deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add sustainability-esg-impact-report-deck, replace [BRAND], [REPORT_TITLE], [CARBON_REDUCTION] and [FACILITY_COUNT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Sustainability ESG Impact Report Deck demo?
+### Which AI model built the Sustainability ESG Impact Report Deck template demo?
 The Sylva Materials — ESG Impact Deck case was built by MiniMax M4 in MiniMax Code; the Nordic Grain — Regenerative Food ESG case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Sustainability ESG Impact Report Deck template use?
-Sustainability ESG Impact Report Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Sustainability ESG Impact Report Deck is a single-page website template tailored for data & metrics and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Sustainability ESG Impact Report Deck template free to use?
-Sustainability ESG Impact Report Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Sustainability ESG Impact Report Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Sustainability ESG Impact Report Deck template work on mobile?
 Yes. Every Sustainability ESG Impact Report Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

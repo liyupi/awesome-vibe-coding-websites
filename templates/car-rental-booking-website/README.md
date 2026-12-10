@@ -90,17 +90,17 @@ The Car Rental Booking Website template saves non-sensitive booking state, such 
 ### Can I use the Car Rental Booking Website template for client work?
 The Car Rental Booking Website template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public on the page. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I build a car rental booking website with AI?
+### How do I build a car rental booking website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add car-rental-booking-website, replace [BRAND], [CITY], [AUDIENCE] and [BRAND_PROMISE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Car Rental Booking Website demo?
+### Which AI model built the Car Rental Booking Website template demo?
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Pacific Northwest drives case was built by Kimi K3.1 Pro in Kimi Code; the Texas city escapes case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Car Rental Booking Website template use?
-Car Rental Booking Website is a 5-page site built with React, Tailwind CSS and Motion, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Car Rental Booking Website is a 5-page website template tailored for bookings & reservations and travel, built with Tailwind CSS, React and Motion and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Car Rental Booking Website template free to use?
-Car Rental Booking Website is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Car Rental Booking Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Car Rental Booking Website template work on mobile?
 Yes. Every Car Rental Booking Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

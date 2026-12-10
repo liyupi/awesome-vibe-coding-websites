@@ -77,17 +77,17 @@ Set BRAND, PRODUCT_NAME, TAGLINE, and CONTACT_EMAIL in the content file, then re
 ### Which AI coding agents can build the Industrial Hardware Launch Keynote Deck template?
 The live demos of the Industrial Hardware Launch Keynote Deck template were built by Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex. You can also paste the published prompt into Claude Code, Cursor, GitHub Copilot, Windsurf, or Gemini CLI. The prompt specifies Vite, React, TypeScript, Tailwind CSS, lucide-react, and the four studio images, so any agent that follows a detailed brief can produce the deck.
 
-### How do I build an industrial hardware launch keynote deck with AI?
+### How do I build an industrial hardware launch keynote deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add industrial-hardware-launch-keynote-deck, replace [BRAND], [PRODUCT_NAME], [TAGLINE] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Industrial Hardware Launch Keynote Deck demo?
+### Which AI model built the Industrial Hardware Launch Keynote Deck template demo?
 The OptikaLab — Rangefinder Launch case was built by GPT-6.2 Sol in Codex; the Klangwerk — Field-01 Keynote case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Industrial Hardware Launch Keynote Deck template use?
-Industrial Hardware Launch Keynote Deck is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Industrial Hardware Launch Keynote Deck is a single-page website template tailored for product launches and pitch deck, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Industrial Hardware Launch Keynote Deck template free to use?
-Industrial Hardware Launch Keynote Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Industrial Hardware Launch Keynote Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Industrial Hardware Launch Keynote Deck template work on mobile?
 Yes. Every Industrial Hardware Launch Keynote Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

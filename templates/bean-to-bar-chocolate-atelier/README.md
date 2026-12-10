@@ -11,9 +11,9 @@ A rich sensory direct-to-consumer flagship for a single-origin bean-to-bar craft
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Warm](../../styles/warm.md) |
-| Effects | Scroll Animation, Custom Svg, Micro-interactions |
+| Effects | Scroll Animation, Custom SVG, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -90,19 +90,19 @@ The Bean-to-Bar Chocolate Atelier is a one-page storefront with a tactile editor
 ### How do I change the brand name, city and headline in the Bean-to-Bar Chocolate Atelier template?
 Set BRAND, STUDIO_CITY, HERO_HEADLINE, FLIGHT_PRICE and ATELIER_EMAIL in the template's content file. The defaults are Cacao & Loom, Portland and Oaxaca, a headline about single-estate cacao stone-ground for seventy-two hours, a flight price and a contact email. The prompt asks you to rewrite every headline, paragraph, label and image for your own values while keeping the layout, colors, type and motion as described.
 
-### How do I build a Bean-to-Bar chocolate atelier with AI?
+### How do I build a Bean-to-Bar chocolate atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bean-to-bar-chocolate-atelier, replace [BRAND], [STUDIO_CITY], [HERO_HEADLINE] and [FLIGHT_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Bean-to-Bar Chocolate Atelier demo?
+### Which AI model built the Bean-to-Bar Chocolate Atelier website template demo?
 The Solera Cacao — Single-Estate Craft Chocolate case was built by MiniMax M4 in MiniMax Code; the Cacao & Loom — Bean-to-Bar Chocolate Store case was built by GLM-5.4 in ZCode; the Cacao & Loom — Bean-to-Bar Chocolate Store case was built by GPT-6.2 Sol in Codex; the Solera Cacao — Single-Estate Craft Chocolate case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Bean-to-Bar Chocolate Atelier template use?
-Bean-to-Bar Chocolate Atelier is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Bean-to-Bar Chocolate Atelier website template use?
+Bean-to-Bar Chocolate Atelier is a single-page website template tailored for product launches and sell products, built with Tailwind CSS, React and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Bean-to-Bar Chocolate Atelier template free to use?
-Bean-to-Bar Chocolate Atelier is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Bean-to-Bar Chocolate Atelier website template free to use?
+Bean-to-Bar Chocolate Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Bean-to-Bar Chocolate Atelier template work on mobile?
+### Does the Bean-to-Bar Chocolate Atelier website template work on mobile?
 Yes. Every Bean-to-Bar Chocolate Atelier build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -11,9 +11,9 @@ An 11-slide Swiss-grid project wrap-up, impact review, and promotion case-study 
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [SaaS](../../types/saas.md), [Slide Deck](../../types/slides.md), [Portfolio](../../types/portfolio.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [SaaS](../../types/saas.md), [Slide Deck](../../types/slides.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Technical](../../styles/technical.md) |
-| Effects | Custom Svg, Micro-interactions |
+| Effects | Custom SVG, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code |
@@ -73,17 +73,17 @@ The Project Post Launch Case Study Deck is built for live presenting: arrow keys
 ### Is the Project Post Launch Case Study Deck free to use?
 The Project Post Launch Case Study Deck is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and adapt it for yourself at no cost. Commercial use, client work and the demo source code require Pro, which also unlocks the full prompts for Pro templates.
 
-### How do I build a project post launch case study deck with AI?
+### How do I build a project post launch case study deck template with AI?
 Copy the prompt from this page or run npx vibefather add project-post-launch-case-study-deck, replace [PROJECT_NAME], [ORG_NAME], [PRESENTER_NAME] and [HEADLINE_WIN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Project Post Launch Case Study Deck demo?
+### Which AI model built the Project Post Launch Case Study Deck template demo?
 The Realtime Search Index — Engineering Launch Review case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Project Post Launch Case Study Deck template use?
-Project Post Launch Case Study Deck is a single-page site built with React, Tailwind CSS and Vite, with custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Project Post Launch Case Study Deck is a single-page website template tailored for showcasing work and pitch deck, built with Tailwind CSS, React and Vite and custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Project Post Launch Case Study Deck template for a client or a business?
-The Project Post Launch Case Study Deck prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Project Post Launch Case Study Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Project Post Launch Case Study Deck template work on mobile?
 Yes. Every Project Post Launch Case Study Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

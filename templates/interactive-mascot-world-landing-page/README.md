@@ -79,19 +79,19 @@ No. The Interactive Mascot World Landing Page template draws the whole island wi
 ### Is there a free interactive landing page template I can build with AI?
 The Interactive Mascot World Landing Page is a free template on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also gives access to the full prompt and the source code of the demos. You can add it to a project with the vibefather add command.
 
-### How do I build an interactive mascot world landing page with AI?
+### How do I build an interactive mascot world landing page website template with AI?
 Copy the prompt from this page or run npx vibefather add interactive-mascot-world-landing-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [MASCOT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Interactive Mascot World Landing Page demo?
+### Which AI model built the Interactive Mascot World Landing Page website template demo?
 The Notes app case was built by Claude Fable 5.2 in Claude Code; the Household budgeting app case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Interactive Mascot World Landing Page template use?
-Interactive Mascot World Landing Page is a 2-page site built with Plain HTML, with generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Interactive Mascot World Landing Page website template use?
+Interactive Mascot World Landing Page is a 2-page website template tailored for waitlists & signups and product launches, built with Plain HTML and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Interactive Mascot World Landing Page template for a client or a business?
-The Interactive Mascot World Landing Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Interactive Mascot World Landing Page website template for a client or a business?
+The Interactive Mascot World Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Interactive Mascot World Landing Page template work on mobile?
+### Does the Interactive Mascot World Landing Page website template work on mobile?
 Yes. Every Interactive Mascot World Landing Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ## Credits

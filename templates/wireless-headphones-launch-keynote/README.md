@@ -12,8 +12,8 @@ A cinema-grade 12-slide 16:9 interactive product launch keynote crafted for flag
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
-| Effects | 3D / WebGL, Tactile Sound, Micro-interactions |
+| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Effects | Tactile Sound, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
@@ -73,19 +73,19 @@ The Wireless Headphones Launch Keynote template includes an interactive 0-100% e
 ### Can I export the keynote as a PDF or present it fullscreen?
 The Wireless Headphones Launch Keynote template prints to a clean PDF with one crisp 16:9 landscape page per slide, using a dedicated print stylesheet that hides interactive controls and speaker notes. Press F for fullscreen, G for the thumbnail grid and N for speaker notes with a live timer. Keyboard and touch navigation work during the live presentation, and the Web Audio ticks are opt-in through a sound toggle.
 
-### How do I build a wireless headphones launch keynote with AI?
+### How do I build a wireless headphones launch keynote website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add wireless-headphones-launch-keynote, replace [BRAND], [MODEL_NAME], [TAGLINE] and [PRICE_USD] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Wireless Headphones Launch Keynote demo?
+### Which AI model built the Wireless Headphones Launch Keynote website template demo?
 The Solis Audio — Reference One case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Wireless Headphones Launch Keynote template use?
-Wireless Headphones Launch Keynote is a single-page site built with React, Three.js and Tailwind CSS, with 3d / webgl, tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Wireless Headphones Launch Keynote website template use?
+Wireless Headphones Launch Keynote is a single-page website template tailored for fundraising & pitches and product launches, built with Three.js, Tailwind CSS and React and tactile sound, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Wireless Headphones Launch Keynote template free to use?
-Wireless Headphones Launch Keynote is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Wireless Headphones Launch Keynote website template free to use?
+Wireless Headphones Launch Keynote is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Wireless Headphones Launch Keynote template work on mobile?
+### Does the Wireless Headphones Launch Keynote website template work on mobile?
 Yes. Every Wireless Headphones Launch Keynote build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

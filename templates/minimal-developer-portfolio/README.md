@@ -77,19 +77,19 @@ The Minimal Developer Portfolio template ships with two photographs: a portrait 
 ### How do I add a new project or blog post to the Minimal Developer Portfolio?
 The Minimal Developer Portfolio template lists projects, posts and repos from one content file, so adding an entry means adding an object with a title, a one-line what-and-why, stack tags and a link. Writing entries take a title, a short description, a read time and a link. Repo cards take a name, a blurb, a language dot and a star count. Keep the counts consistent with the sections that show them.
 
-### How do I build a minimal developer portfolio with AI?
+### How do I build a minimal developer portfolio website template with AI?
 Copy the prompt from this page or run npx vibefather add minimal-developer-portfolio, replace [NAME], [ROLE], [FOCUS] and [LOCATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Minimal Developer Portfolio demo?
+### Which AI model built the Minimal Developer Portfolio website template demo?
 The Frontend developer portfolio case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Backend developer portfolio case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Minimal Developer Portfolio template use?
-Minimal Developer Portfolio is a single-page site built with React, Tailwind CSS and Motion, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Minimal Developer Portfolio website template use?
+Minimal Developer Portfolio is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Minimal Developer Portfolio template for a client or a business?
-The Minimal Developer Portfolio prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Minimal Developer Portfolio website template for a client or a business?
+The Minimal Developer Portfolio website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Minimal Developer Portfolio template work on mobile?
+### Does the Minimal Developer Portfolio website template work on mobile?
 Yes. Every Minimal Developer Portfolio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

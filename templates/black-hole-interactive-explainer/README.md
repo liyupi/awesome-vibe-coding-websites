@@ -11,7 +11,7 @@ An interactive astrophysics explainer opening immediately on a real-time GLSL ra
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Interactive Explainer](../../types/explainer.md), [Landing Page](../../types/landing-page.md) |
+| Site type | [Landing Page](../../types/landing-page.md), [Interactive Explainer](../../types/explainer.md) |
 | Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, 3D / WebGL |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + three + lucide-react |
@@ -77,19 +77,19 @@ The two live demos of the Black Hole Interactive Explainer were built by Gemini 
 ### What should I change first in the Black Hole Interactive Explainer, and does it respect reduced motion?
 Start with the four variables in the hero: OBSERVATORY_NAME, OBJECT_NAME, MASS_LABEL and DISTANCE_LABEL, then adjust the Doppler beaming toggle, disk glow slider and the three camera presets (Lensed Overlook, Edge-On Disk, Polar View) to suit your specimen. The Black Hole Interactive Explainer respects prefers-reduced-motion by pausing auto-orbit rotation while keeping drag orbit and every lab slider responsive. The ray-marched black hole renders on the first frame with no loading gate, and the site is a static Vite build you can host anywhere.
 
-### How do I build a black hole interactive explainer with AI?
+### How do I build a black hole interactive explainer website template with AI?
 Copy the prompt from this page or run npx vibefather add black-hole-interactive-explainer, replace [OBSERVATORY_NAME], [OBJECT_NAME], [MASS_LABEL] and [DISTANCE_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Black Hole Interactive Explainer demo?
+### Which AI model built the Black Hole Interactive Explainer website template demo?
 The Singularity Field Notes (Cygnus-Core 9) case was built by GPT-6.2 Sol in Codex; the Event Horizon Atlas (Aurelia-X1) case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Black Hole Interactive Explainer template use?
-Black Hole Interactive Explainer is a single-page site built with React, Three.js, Tailwind CSS and Webgl, with scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Black Hole Interactive Explainer website template use?
+Black Hole Interactive Explainer is a single-page website template tailored for teaching & explaining and showcasing work, built with Three.js, Tailwind CSS, React and Webgl and scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Black Hole Interactive Explainer template for a client or a business?
-The Black Hole Interactive Explainer prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Black Hole Interactive Explainer website template for a client or a business?
+The Black Hole Interactive Explainer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Black Hole Interactive Explainer template work on mobile?
+### Does the Black Hole Interactive Explainer website template work on mobile?
 Yes. Every Black Hole Interactive Explainer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

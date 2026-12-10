@@ -12,7 +12,7 @@ A radiant Kinfolk and Cereal flagship for a fictional family-run Mediterranean o
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -90,19 +90,19 @@ Four live demos of the Single-Estate Olive Oil Grove & Mill template were built 
 ### What should I change first when adapting the Single-Estate Olive Oil Grove & Mill template?
 Start with the five variables in the Single-Estate Olive Oil Grove & Mill template: BRAND, ESTATE_REGION, HERO_HEADLINE, CRUET_BASE and ESTATE_EMAIL. Then replace the six estate photographs with your own grove, mill and courtyard shots, and rewrite the three-plate harvest monograph and the four-hour tree-to-press chronicle so they describe your pressing day rather than the fictional estate.
 
-### How do I build a Single-Estate olive oil grove & mill with AI?
+### How do I build a Single-Estate olive oil grove & mill website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add single-estate-olive-oil-grove-mill, replace [BRAND], [ESTATE_REGION], [HERO_HEADLINE] and [CRUET_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Single-Estate Olive Oil Grove & Mill demo?
+### Which AI model built the Single-Estate Olive Oil Grove & Mill website template demo?
 The Solera Verde — Stone Frantoio case was built by MiniMax M4 in MiniMax Code; the Pietra & Ulivo — Estate Mill case was built by GLM-5.4 in ZCode; the Pietra & Ulivo — Estate Mill case was built by GPT-6.2 Sol in Codex; the Pietra & Ulivo — Estate Mill case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Single-Estate Olive Oil Grove & Mill template use?
-Single-Estate Olive Oil Grove & Mill is a single-page site built with React and Tailwind CSS, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Single-Estate Olive Oil Grove & Mill website template use?
+Single-Estate Olive Oil Grove & Mill is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Single-Estate Olive Oil Grove & Mill template free to use?
-Single-Estate Olive Oil Grove & Mill is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Single-Estate Olive Oil Grove & Mill website template free to use?
+Single-Estate Olive Oil Grove & Mill is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Single-Estate Olive Oil Grove & Mill template work on mobile?
+### Does the Single-Estate Olive Oil Grove & Mill website template work on mobile?
 Yes. Every Single-Estate Olive Oil Grove & Mill build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

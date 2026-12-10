@@ -13,7 +13,7 @@ A two-page website for a small litigation and employment law firm, built to read
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Parallax, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 2 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
@@ -77,17 +77,17 @@ The consultation intake on the Editorial Law Firm Website is a four-step form th
 ### Can I adapt the Editorial Law Firm Website for a mediator, tax adviser or architecture practice?
 The Editorial Law Firm Website suits any professional service that sells judgement and track record. The template description names tax advisers, mediators, consultancies and architects alongside small law practices and solo attorneys. Set BRAND and CITY, change PRACTICE_FOCUS to your discipline, rewrite the six practice areas, case results and fee table for your work, and keep the editorial type and numbered sections.
 
-### How do I build an editorial law firm website with AI?
+### How do I build an editorial law firm website template with AI?
 Copy the prompt from this page or run npx vibefather add editorial-law-firm-website, replace [BRAND], [PRACTICE_FOCUS], [CITY] and [CLIENTS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Editorial Law Firm Website demo?
+### Which AI model built the Editorial Law Firm Website template demo?
 The Employment law firm case was built by Claude Opus 5.5 in Cursor; the Immigration & family practice case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Editorial Law Firm Website template use?
-Editorial Law Firm Website is a 2-page site built with React, Tailwind CSS and Motion, with parallax, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Editorial Law Firm Website is a 2-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Editorial Law Firm Website template for a client or a business?
-The Editorial Law Firm Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Editorial Law Firm Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Editorial Law Firm Website template work on mobile?
 Yes. Every Editorial Law Firm Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

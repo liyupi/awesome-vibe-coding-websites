@@ -73,19 +73,19 @@ Commercial and client use of the Box Breathing & Calm Pacer PWA template require
 ### What should I change first when rebranding the breathwork app?
 Start with the variables: set BRAND to your app name, BRAND_SLUG to a lowercase handle for the storage key, DEFAULT_PROTOCOL to the cadence you want open on launch, SESSION_GOAL to your daily target pill and CHIME_LABEL to the wording of the sound toggle. Then rewrite the headlines and labels in the content file so the copy matches the new brand.
 
-### How do I build a box breathing & calm pacer PWA with AI?
+### How do I build a box breathing & calm pacer PWA website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add box-breathing-calm-pacer-pwa, replace [BRAND], [BRAND_SLUG], [DEFAULT_PROTOCOL] and [SESSION_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Box Breathing & Calm Pacer PWA demo?
+### Which AI model built the Box Breathing & Calm Pacer PWA website template demo?
 The StillLung — Mindful Breathwork & Box Pacer PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Box Breathing & Calm Pacer PWA template use?
-Box Breathing & Calm Pacer PWA is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, local storage and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Box Breathing & Calm Pacer PWA website template use?
+Box Breathing & Calm Pacer PWA is a single-page website template tailored for habit tracker and health, built with Tailwind CSS, React and Vite and tactile sound, local storage and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Box Breathing & Calm Pacer PWA template free to use?
-Box Breathing & Calm Pacer PWA is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Box Breathing & Calm Pacer PWA website template free to use?
+Box Breathing & Calm Pacer PWA is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Box Breathing & Calm Pacer PWA template work on mobile?
+### Does the Box Breathing & Calm Pacer PWA website template work on mobile?
 Yes. Every Box Breathing & Calm Pacer PWA build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

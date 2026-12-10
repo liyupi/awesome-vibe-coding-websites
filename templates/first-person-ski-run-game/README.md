@@ -11,9 +11,9 @@ Drop into a sunlit procedural 3D alpine mountain built entirely in Three.js with
 | | |
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
-| Site type | [3d Experience](../../types/3d-experience.md), [Browser Game](../../types/game.md) |
+| Site type | [3D Experience](../../types/3d-experience.md), [Browser Game](../../types/game.md) |
 | Style | [Minimal](../../styles/minimal.md), [Daylight](../../styles/daylight.md) |
-| Effects | 3D / WebGL, Tactile Sound |
+| Effects | Tactile Sound, 3D / WebGL |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -77,17 +77,17 @@ The First-Person Ski Run Game template saves your fastest descent in localStorag
 ### Is the First-Person Ski Run Game template free to use?
 The First-Person Ski Run Game template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and play your own version at home. Commercial or client use needs Pro, which also gives you the full prompt and the source code of the demos.
 
-### How do I build a First-Person ski run game with AI?
+### How do I build a First-Person ski run game template with AI?
 Copy the prompt from this page or run npx vibefather add first-person-ski-run-game, replace [BRAND], [MOUNTAIN_NAME], [VILLAGE_NAME] and [ELEVATION_DROP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the First-Person Ski Run Game demo?
+### Which AI model built the First-Person Ski Run Game template demo?
 The Glacier Line (Kestrel Peak) case was built by GPT-6.2 Sol in Codex; the Crestline Powder (Mount Alabaster) case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the First-Person Ski Run Game template use?
-First-Person Ski Run Game is a single-page site built with React, Three.js, Vite and Webgl, with 3d / webgl and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+First-Person Ski Run Game is a single-page website template tailored for play game and entertainment, built with Three.js, React, Vite and Webgl and tactile sound and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the First-Person Ski Run Game template for a client or a business?
-The First-Person Ski Run Game prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The First-Person Ski Run Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the First-Person Ski Run Game template work on mobile?
 Yes. Every First-Person Ski Run Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

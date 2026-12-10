@@ -77,19 +77,19 @@ The Vacation Rental Booking Page template suits any single property: cabin, cott
 ### What is included in the Vacation Rental Booking Page template and is the prompt free?
 The Vacation Rental Booking Page template is a free single-page site with a dusk hero, gallery and lightbox, grouped amenities, a two-month price calendar, a live price breakdown, house rules, an area guide with a hand-drawn mini-map and a booking request form. Its prompt and DESIGN.md are free for personal, non-commercial use; commercial or client work needs Pro, which also includes the demo source code.
 
-### How do I build a vacation rental booking page with AI?
+### How do I build a vacation rental booking page website template with AI?
 Copy the prompt from this page or run npx vibefather add vacation-rental-booking-page, replace [BRAND], [REGION], [SLEEPS] and [NIGHTLY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Vacation Rental Booking Page demo?
+### Which AI model built the Vacation Rental Booking Page website template demo?
 The House in the Blue Ridge case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Cabin in the Catskills case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Vacation Rental Booking Page template use?
-Vacation Rental Booking Page is a single-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Vacation Rental Booking Page website template use?
+Vacation Rental Booking Page is a single-page website template tailored for bookings & reservations and travel, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Vacation Rental Booking Page template for a client or a business?
-The Vacation Rental Booking Page prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Vacation Rental Booking Page website template for a client or a business?
+The Vacation Rental Booking Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Vacation Rental Booking Page template work on mobile?
+### Does the Vacation Rental Booking Page website template work on mobile?
 Yes. Every Vacation Rental Booking Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

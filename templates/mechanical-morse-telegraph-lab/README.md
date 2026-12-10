@@ -11,7 +11,7 @@ A tactile, museum-grade brass and Bakelite mechanical telegraph instrument workb
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Retro](../../styles/retro.md), [Warm](../../styles/warm.md), Skeuomorphic |
 | Effects | Tactile Sound, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -72,19 +72,19 @@ The Mechanical Morse Telegraph Lab has a sidetone pitch dial that runs from 400 
 ### Is the Mechanical Morse Telegraph Lab useful for teaching Morse code in a classroom or workshop?
 The Mechanical Morse Telegraph Lab suits educators and amateur radio learners because the interactive International Morse reference matrix keys any character on click, and the paper-tape strip and decoder show the result of each press immediately. Students can start on the straight-key lever, move to the iambic paddle, then use the automated beacon transmitter to hear a correct message at a chosen speed and spacing before sending it themselves.
 
-### How do I build a mechanical morse telegraph lab with AI?
+### How do I build a mechanical morse telegraph lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-morse-telegraph-lab, replace [BRAND], [CALLSIGN], [DEFAULT_FREQ] and [DEFAULT_WPM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Mechanical Morse Telegraph Lab demo?
+### Which AI model built the Mechanical Morse Telegraph Lab website template demo?
 The BrassKey — Mechanical CW Telegraph & Paper-Tape Lab case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Mechanical Morse Telegraph Lab template use?
-Mechanical Morse Telegraph Lab is a single-page site built with React, Tailwind CSS and Vite, with tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Mechanical Morse Telegraph Lab website template use?
+Mechanical Morse Telegraph Lab is a single-page website template tailored for interactive tool and sound lab, built with Tailwind CSS, React and Vite and tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Mechanical Morse Telegraph Lab template free to use?
-Mechanical Morse Telegraph Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Mechanical Morse Telegraph Lab website template free to use?
+Mechanical Morse Telegraph Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Mechanical Morse Telegraph Lab template work on mobile?
+### Does the Mechanical Morse Telegraph Lab website template work on mobile?
 Yes. Every Mechanical Morse Telegraph Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -13,7 +13,7 @@ A razor-sharp daylight Swiss offline creative studio for crafting pixel-accurate
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
-| Effects | Live Preview, Export Png |
+| Effects | Live Preview, Export PNG |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -72,19 +72,19 @@ The OpenGraph Social Preview Banner Studio template has a Copy HTML action that 
 ### Who is the OpenGraph Social Preview Banner Studio template built for?
 The OpenGraph Social Preview Banner Studio template suits indie SaaS founders, open-source maintainers, developer-relations writers, blog and newsletter authors, and product marketers announcing a release. It replaces a round trip through image editing software: you set the headline and handle, choose a theme, check the unfurl crops, and download the PNG and meta tag from one page.
 
-### How do I build an OpenGraph social preview banner studio with AI?
+### How do I build an OpenGraph social preview banner studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add opengraph-social-preview-banner-studio, replace [BRAND], [DEFAULT_TITLE], [DEFAULT_EYEBROW] and [DEFAULT_HANDLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the OpenGraph Social Preview Banner Studio demo?
+### Which AI model built the OpenGraph Social Preview Banner Studio website template demo?
 The CardForge OG — Social Preview Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the OpenGraph Social Preview Banner Studio template use?
-OpenGraph Social Preview Banner Studio is a single-page site built with React, Tailwind CSS, Vite and Canvas, with live preview and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the OpenGraph Social Preview Banner Studio website template use?
+OpenGraph Social Preview Banner Studio is a single-page website template tailored for devtools and creative tool, built with Tailwind CSS, React, Vite and Canvas and live preview and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the OpenGraph Social Preview Banner Studio template free to use?
-OpenGraph Social Preview Banner Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the OpenGraph Social Preview Banner Studio website template free to use?
+OpenGraph Social Preview Banner Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the OpenGraph Social Preview Banner Studio template work on mobile?
+### Does the OpenGraph Social Preview Banner Studio website template work on mobile?
 Yes. Every OpenGraph Social Preview Banner Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -13,7 +13,7 @@ A serene, ultra-legible zero-bezel nautical daylight mobile PWA designed for coa
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Daylight](../../styles/daylight.md) |
-| Effects | Svg Data Viz, Offline Pwa |
+| Effects | SVG Data Viz, Offline PWA |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -71,17 +71,17 @@ The Coastal Tide Swell Planner App pairs the tide curve with a swell and offshor
 ### Can I use the Coastal Tide Swell Planner App for a client project or a surf shop?
 The Coastal Tide Swell Planner App is a Pro template. Pro members see the full prompt, stack and variables publicly and get the demo source code, and commercial or client use needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The demo was built with Gemini 4 Neon in Antigravity, and you can rebuild it in Claude Code, Codex, Cursor or Windsurf.
 
-### How do I build a coastal tide swell planner app with AI?
+### How do I build a coastal tide swell planner app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add coastal-tide-swell-planner-app, replace [BRAND], [DEFAULT_BREAK] and [DEFAULT_REGION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Coastal Tide Swell Planner App demo?
+### Which AI model built the Coastal Tide Swell Planner App template demo?
 The TideGlass — Coastal Tide & Swell Planner PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Coastal Tide Swell Planner App template use?
-Coastal Tide Swell Planner App is a single-page site built with React, Tailwind CSS and Vite, with svg data viz and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Coastal Tide Swell Planner App is a single-page website template tailored for utility and outdoors, built with Tailwind CSS, React and Vite and svg data viz and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Coastal Tide Swell Planner App template free to use?
-Coastal Tide Swell Planner App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Coastal Tide Swell Planner App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Coastal Tide Swell Planner App template work on mobile?
 Yes. Every Coastal Tide Swell Planner App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

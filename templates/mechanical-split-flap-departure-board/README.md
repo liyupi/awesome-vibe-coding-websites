@@ -11,9 +11,9 @@ An irresistibly tactile, midcentury industrial-design **Mechanical Split-Flap Di
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
-| Effects | Tactile Sound, 3d Flip |
+| Effects | Tactile Sound, 3D Flip |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -71,19 +71,19 @@ Start with the three variables in the prompt: set [BRAND] to your board or studi
 ### Do I need Pro to use the Mechanical Split Flap Departure Board for a client project?
 Yes. The Mechanical Split Flap Departure Board template is a Pro template: commercial and client work needs Pro, and Pro members see the full prompt, the brief, stack and variables plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I build a mechanical split flap departure board with AI?
+### How do I build a mechanical split flap departure board website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-split-flap-departure-board, replace [BRAND], [DEFAULT_STATION] and [DEFAULT_FRAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Mechanical Split Flap Departure Board demo?
+### Which AI model built the Mechanical Split Flap Departure Board website template demo?
 The FlapGrid — Mechanical Split-Flap Display Board case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Mechanical Split Flap Departure Board template use?
-Mechanical Split Flap Departure Board is a single-page site built with React, Tailwind CSS and Vite, with tactile sound and 3d flip. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Mechanical Split Flap Departure Board website template use?
+Mechanical Split Flap Departure Board is a single-page website template tailored for display board and interactive demo, built with Tailwind CSS, React and Vite and tactile sound and 3d flip. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Mechanical Split Flap Departure Board template free to use?
-Mechanical Split Flap Departure Board is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Mechanical Split Flap Departure Board website template free to use?
+Mechanical Split Flap Departure Board is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Mechanical Split Flap Departure Board template work on mobile?
+### Does the Mechanical Split Flap Departure Board website template work on mobile?
 Yes. Every Mechanical Split Flap Departure Board build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

@@ -78,17 +78,17 @@ Start with the five variables: BRAND, NEIGHBORHOOD, PROMO_CODE, DELIVERY_FEE and
 ### Is the Food Delivery Mobile App template a real app I can install on a phone?
 The Food Delivery Mobile App template is a responsive mobile-first web app built with Vite, React and Tailwind CSS, not a native store app. It runs in the browser at three breakpoints, with a fixed bottom tab bar for Explore, Search, Orders and Account under 768 pixels. It has no backend or external APIs, so orders, promo codes and tracking are working mocks saved in localStorage.
 
-### How do I build a food delivery mobile app with AI?
+### How do I build a food delivery mobile app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add food-delivery-mobile-app, replace [BRAND], [NEIGHBORHOOD], [PROMO_CODE] and [USER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Food Delivery Mobile App demo?
+### Which AI model built the Food Delivery Mobile App template demo?
 The Harbor district takeout marketplace case was built by GLM-5.4 in ZCode; the Neighborhood kitchen food delivery case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Food Delivery Mobile App template use?
-Food Delivery Mobile App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Food Delivery Mobile App is a single-page website template tailored for bookings & reservations and selling online, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Food Delivery Mobile App template free to use?
-Food Delivery Mobile App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Food Delivery Mobile App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Food Delivery Mobile App template work on mobile?
 Yes. Every Food Delivery Mobile App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

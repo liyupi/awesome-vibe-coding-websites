@@ -19,7 +19,7 @@ Adapt the brand, location, farm focus, share season, and pickup area through the
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md) |
-| Effects | Parallax, Scroll Animation, Micro-interactions |
+| Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 3 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -84,17 +84,17 @@ The Farm Shop and CSA Website template is free. Its prompt and the DESIGN.md are
 ### How do I turn the Farm Shop and CSA Website into a site for an orchard or a market garden?
 Set FARM_FOCUS to your actual produce, such as apples and pears or salad greens and herbs, then rewrite the seasonal calendar rows, the shop products and the CSA box contents to match. Change LOCATION and PICKUP_AREA to your address and collection towns, rename CSA_SEASON, and update the visit events with your real times and capacity. The layout, colors and motion stay as they are.
 
-### How do I build a farm shop and CSA website with AI?
+### How do I build a farm shop and CSA website template with AI?
 Copy the prompt from this page or run npx vibefather add farm-shop-and-csa-website, replace [BRAND], [LOCATION], [FARM_FOCUS] and [CSA_SEASON] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Farm Shop and CSA Website demo?
+### Which AI model built the Farm Shop and CSA Website template demo?
 The Vermont family farm case was built by Kimi K3.1 Pro in Kimi Code; the Oregon orchard farm case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Farm Shop and CSA Website template use?
-Farm Shop and CSA Website is a 3-page site built with React, Tailwind CSS and Motion, with parallax, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Farm Shop and CSA Website is a 3-page website template tailored for bookings & reservations and selling online, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Farm Shop and CSA Website template for a client or a business?
-The Farm Shop and CSA Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Farm Shop and CSA Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Farm Shop and CSA Website template work on mobile?
 Yes. Every Farm Shop and CSA Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -77,17 +77,17 @@ Commercial and client use of the EV Charging Route Companion App template requir
 ### How do I add a cold-weather range warning or a new route corridor to the trip planner?
 The Trips tab of the EV Charging Route Companion App template already recalculates arrival battery percentage and optimal fast-charge stop durations from starting state of charge, outside temperature between -5°C and 30°C, and the selected route corridor. To add a corridor, extend the route list in the content file and rewrite the corridor label; to change the temperature range, edit the slider bounds and the cold-weather range factor in the same content file.
 
-### How do I build an EV charging route companion app with AI?
+### How do I build an EV charging route companion app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ev-charging-route-companion-app, replace [BRAND], [VEHICLE_MODEL], [CORRIDOR_REGION] and [BATTERY_KWH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the EV Charging Route Companion App demo?
+### Which AI model built the EV Charging Route Companion App template demo?
 The GridPulse — Alpine Fast-Charge case was built by MiniMax M4 in MiniMax Code; the VoltRoute — Pacific EV Corridor case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the EV Charging Route Companion App template use?
-EV Charging Route Companion App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+EV Charging Route Companion App is a single-page website template tailored for navigation and mobility, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the EV Charging Route Companion App template free to use?
-EV Charging Route Companion App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+EV Charging Route Companion App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the EV Charging Route Companion App template work on mobile?
 Yes. Every EV Charging Route Companion App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -11,7 +11,7 @@ A daylight Swiss financial precision console for venture-backed founders and see
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Webapp Saas](../../types/webapp-saas.md) |
+| Site type | [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
 | Effects | Calculator, Interactive Chart, Live Calculator |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ Yes. The Startup Cap Table & SAFE Modeler saves scenario snapshots in your brows
 ### Who is the Startup Cap Table & SAFE Modeler template designed for, and what should I change first?
 The Startup Cap Table & SAFE Modeler template is built for startup founders negotiating seed SAFEs or a Series A, angel syndicates, seed VC analysts and startup CFOs. Start by setting the brand name, the sample company name, the round label and the default pool rule to your own values. Then replace the sample co-founders and SAFEs with your actual cap table before sharing the term-sheet summary.
 
-### How do I build a startup cap table & SAFE modeler with AI?
+### How do I build a startup cap table & SAFE modeler website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add startup-cap-table-safe-modeler, replace [BRAND], [BRAND_SLUG], [COMPANY_SAMPLE] and [ROUND_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Startup Cap Table & SAFE Modeler demo?
+### Which AI model built the Startup Cap Table & SAFE Modeler website template demo?
 The CapLedger — Startup Cap Table & SAFE Modeler case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Startup Cap Table & SAFE Modeler template use?
-Startup Cap Table & SAFE Modeler is a single-page site built with React, Tailwind CSS and Vite, with calculator, interactive chart and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Startup Cap Table & SAFE Modeler website template use?
+Startup Cap Table & SAFE Modeler is a single-page website template tailored for investor and finance tool, built with Tailwind CSS, React and Vite and calculator, interactive chart and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Startup Cap Table & SAFE Modeler template free to use?
-Startup Cap Table & SAFE Modeler is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Startup Cap Table & SAFE Modeler website template free to use?
+Startup Cap Table & SAFE Modeler is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Startup Cap Table & SAFE Modeler template work on mobile?
+### Does the Startup Cap Table & SAFE Modeler website template work on mobile?
 Yes. Every Startup Cap Table & SAFE Modeler build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

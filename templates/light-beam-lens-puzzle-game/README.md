@@ -18,7 +18,7 @@ Adapt the four variables to rename the game, replace its world, change the audie
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Browser Game](../../types/game.md) |
-| Style | [Aurora](../../styles/aurora.md), [Dark](../../styles/dark.md), [Glass](../../styles/glass.md) |
+| Style | [Aurora](../../styles/aurora.md), [Glass](../../styles/glass.md), [Dark](../../styles/dark.md) |
 | Effects | Generative / Canvas, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Vanilla CSS + Three.js + lucide-react |
 | Pages | 1 |
@@ -83,17 +83,17 @@ Puzzle layouts in the Light Beam Lens Puzzle Game sit in a separate level data m
 ### What do players actually control in the Light Beam Lens Puzzle Game?
 Players rotate rising and falling mirrors, aligned lenses and splitter lenses a quarter turn at a time to route a glowing beam into ring-shaped receivers. The control rail shows the current objective, move count and target, with undo and restart beside it. Keyboard and touch controls both work, every pointer action has a DOM alternative, and reduced-motion settings make rotations and beam changes instant.
 
-### How do I build a light beam lens puzzle game with AI?
+### How do I build a light beam lens puzzle game template with AI?
 Copy the prompt from this page or run npx vibefather add light-beam-lens-puzzle-game, replace [BRAND], [WORLD], [AUDIENCE] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Light Beam Lens Puzzle Game demo?
+### Which AI model built the Light Beam Lens Puzzle Game template demo?
 The Crystal cave optics case was built by Kimi K3.1 Pro in Kimi Code; the Moonlit glass desert case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Light Beam Lens Puzzle Game template use?
-Light Beam Lens Puzzle Game is a single-page site built with React and Three.js, with generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Light Beam Lens Puzzle Game is a single-page website template tailored for teaching & explaining and fun & play, built with Three.js and React and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Light Beam Lens Puzzle Game template for a client or a business?
-The Light Beam Lens Puzzle Game prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Light Beam Lens Puzzle Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Light Beam Lens Puzzle Game template work on mobile?
 Yes. Every Light Beam Lens Puzzle Game build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

@@ -11,8 +11,8 @@ Orbital Earth Observation Mission Deck is a ten-slide 16:9 interactive dark-mode
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Slide Deck](../../types/slides.md), [Portfolio](../../types/portfolio.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Slide Deck](../../types/slides.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -78,17 +78,17 @@ The Orbital Earth Observation Mission Deck exposes five variables: BRAND, MISSIO
 ### Does the Orbital Earth Observation Mission Deck work with keyboard, touch and speaker notes?
 The Orbital Earth Observation Mission Deck supports keyboard arrows and the Spacebar, touch swipe and a toggleable 10-slide Overview Grid for navigation. Collapsible Speaker Notes let a presenter keep talking points on screen. These behaviors are built into the React template, so you present directly from the browser without a separate slide application.
 
-### How do I build an orbital earth observation mission deck with AI?
+### How do I build an orbital earth observation mission deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add orbital-earth-observation-mission-deck, replace [BRAND], [MISSION_NAME], [CHIEF_ENGINEER] and [ORBIT_ALTITUDE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Orbital Earth Observation Mission Deck demo?
+### Which AI model built the Orbital Earth Observation Mission Deck template demo?
 The AetherSat — Coastal Methane Telemetry case was built by MiniMax M4 in MiniMax Code; the Heliosphere-04 — Hyperspectral Mission case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Orbital Earth Observation Mission Deck template use?
-Orbital Earth Observation Mission Deck is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Orbital Earth Observation Mission Deck is a single-page website template tailored for fundraising & pitches and product launches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Orbital Earth Observation Mission Deck template free to use?
-Orbital Earth Observation Mission Deck is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Orbital Earth Observation Mission Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Orbital Earth Observation Mission Deck template work on mobile?
 Yes. Every Orbital Earth Observation Mission Deck build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

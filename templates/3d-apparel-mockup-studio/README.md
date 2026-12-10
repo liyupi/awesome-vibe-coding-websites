@@ -12,7 +12,7 @@ A zero-backend Three.js 3D apparel and merch mockup workbench crafted for street
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Brutalist](../../styles/brutalist.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Brutalist](../../styles/brutalist.md) |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
@@ -72,19 +72,19 @@ The 3D Apparel Mockup Studio template is a static Vite and React build with no b
 ### Can I use the 3D Apparel Mockup Studio template for client merch projects?
 The 3D Apparel Mockup Studio template is a Pro template, and commercial or client work needs Pro. Pro members see the full prompt and get the demo source code, which is what you need to adapt the studio for a client's drop. Free templates and DESIGN.md files are licensed for personal, non-commercial use only.
 
-### How do I build a 3D apparel mockup studio with AI?
+### How do I build a 3D apparel mockup studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-apparel-mockup-studio, replace [BRAND], [COLLECTION_NAME], [GRAPHIC_HEADLINE] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the 3D Apparel Mockup Studio demo?
+### Which AI model built the 3D Apparel Mockup Studio website template demo?
 The Loomform — Heavyweight Drop 01 case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the 3D Apparel Mockup Studio template use?
-3D Apparel Mockup Studio is a single-page site built with React, Three.js and Tailwind CSS, with 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the 3D Apparel Mockup Studio website template use?
+3D Apparel Mockup Studio is a single-page website template tailored for product launches and selling online, built with Three.js, Tailwind CSS and React and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the 3D Apparel Mockup Studio template free to use?
-3D Apparel Mockup Studio is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the 3D Apparel Mockup Studio website template free to use?
+3D Apparel Mockup Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the 3D Apparel Mockup Studio template work on mobile?
+### Does the 3D Apparel Mockup Studio website template work on mobile?
 Yes. Every 3D Apparel Mockup Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

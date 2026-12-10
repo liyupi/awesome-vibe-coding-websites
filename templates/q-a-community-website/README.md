@@ -84,17 +84,17 @@ The Q&A Community Website template shows reputation levels and local progress in
 ### Is the Q&A Community Website template free to use?
 The Q&A Community Website template is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and the live demos are public. Commercial or client work needs Pro, which also includes the source code of the demos. You can add it to a project with the command npx vibefather add q-a-community-website.
 
-### How do I build a Q&A community website with AI?
+### How do I build a Q&A community website template with AI?
 Copy the prompt from this page or run npx vibefather add q-a-community-website, replace [BRAND], [COMMUNITY_FOCUS], [AUDIENCE] and [TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Q&A Community Website demo?
+### Which AI model built the Q&A Community Website template demo?
 The Urban gardening community case was built by Kimi K3.1 Pro in Kimi Code; the Home baking community case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Q&A Community Website template use?
-Q&A Community Website is a 5-page site built with React, Tailwind CSS and Motion, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Q&A Community Website is a 5-page website template tailored for teaching & explaining and publish content, built with Tailwind CSS, React and Motion and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Q&A Community Website template for a client or a business?
-The Q&A Community Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Q&A Community Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Q&A Community Website template work on mobile?
 Yes. Every Q&A Community Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

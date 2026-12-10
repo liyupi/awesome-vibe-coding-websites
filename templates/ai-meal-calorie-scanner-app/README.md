@@ -77,17 +77,17 @@ Yes. The AI Meal Calorie Scanner App template persists logged meals, portion adj
 ### Can I add a real photo upload and nutrition API to this meal scanner?
 The AI Meal Calorie Scanner App template has no backend and no external APIs, so adding real scanning means connecting your own image upload and a nutrition data source, then replacing the sample dish data with the returned results. The existing scan sweep, ingredient callout pins, portion multiplier and log-to-diary flow give you the interface to feed those results into.
 
-### How do I build an AI meal calorie scanner app with AI?
+### How do I build an AI meal calorie scanner app template with AI?
 Copy the prompt from this page or run npx vibefather add ai-meal-calorie-scanner-app, replace [BRAND], [USER_NAME], [DAILY_GOAL_KCAL] and [FEATURED_SCAN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the AI Meal Calorie Scanner App demo?
+### Which AI model built the AI Meal Calorie Scanner App template demo?
 The Plant-forward nutrition log PWA case was built by GPT-6.2 Sol in Codex; the AI photo meal & macro tracker case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the AI Meal Calorie Scanner App template use?
-AI Meal Calorie Scanner App is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+AI Meal Calorie Scanner App is a single-page website template tailored for data & metrics and productivity, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the AI Meal Calorie Scanner App template for a client or a business?
-The AI Meal Calorie Scanner App prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The AI Meal Calorie Scanner App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the AI Meal Calorie Scanner App template work on mobile?
 Yes. Every AI Meal Calorie Scanner App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

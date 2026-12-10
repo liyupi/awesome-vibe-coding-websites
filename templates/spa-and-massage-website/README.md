@@ -12,7 +12,7 @@ A two-page website for an independent day spa: a home page with treatments, dura
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 2 |
@@ -77,17 +77,17 @@ The home page of the Spa and Massage Website template includes six priced treatm
 ### What should I change first when adapting the Spa and Massage Website template to my own studio?
 Start with the four variables on the Spa and Massage Website template: BRAND, CITY, STREET and SPECIALTIES. Then rewrite the content file so treatment names, prices, durations, therapist profiles, packages and FAQ answers describe your real services. Replace the six photographs with your own treatment room, linens and therapist portraits, and check the booking flow on a phone before publishing.
 
-### How do I build a spa and massage website with AI?
+### How do I build a spa and massage website template with AI?
 Copy the prompt from this page or run npx vibefather add spa-and-massage-website, replace [BRAND], [CITY], [STREET] and [SPECIALTIES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Spa and Massage Website demo?
+### Which AI model built the Spa and Massage Website template demo?
 The Neighborhood spa in Portland case was built by Kimi K3.1 Pro in Kimi Code; the Coastal spa in Monterey case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Spa and Massage Website template use?
-Spa and Massage Website is a 2-page site built with React, Tailwind CSS and Motion, with scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Spa and Massage Website is a 2-page website template tailored for bookings & reservations and beauty, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Spa and Massage Website template for a client or a business?
-The Spa and Massage Website prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+The Spa and Massage Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
 ### Does the Spa and Massage Website template work on mobile?
 Yes. Every Spa and Massage Website build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

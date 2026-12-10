@@ -11,7 +11,7 @@ A tactile browser-based music theory and guitar voicing studio built around a fu
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tactile Ui](../../types/tactile-ui.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md) |
 | Style | [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md), [Tactile](../../styles/tactile.md) |
 | Effects | Tactile Sound, Interactive Diagram, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -73,19 +73,19 @@ The Guitar Chord Voicing & CAGED Lab lets you pick any root note from C to B and
 ### Who is the Guitar Chord Voicing & CAGED Lab template aimed at?
 The Guitar Chord Voicing & CAGED Lab template suits guitarists, songwriters, music educators and jazz or neo-soul learners who want harmony to be both visible and audible on one screen. It is also a good starting point for anyone building a browser music tool or interactive demo. The warm luthier-bench look, color-coded CAGED zones and live chord-name detection keep the page focused on playing rather than reading.
 
-### How do I build a guitar chord voicing & CAGED lab with AI?
+### How do I build a guitar chord voicing & CAGED lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add guitar-chord-voicing-caged-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_KEY] and [TONE_MODE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
 
-### Which AI model built the Guitar Chord Voicing & CAGED Lab demo?
+### Which AI model built the Guitar Chord Voicing & CAGED Lab website template demo?
 The FretAtlas — Interactive Guitar Voicing & CAGED Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
-### What tech stack and pages does the Guitar Chord Voicing & CAGED Lab template use?
-Guitar Chord Voicing & CAGED Lab is a single-page site built with React, Tailwind CSS and Vite, with tactile sound, interactive diagram and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Guitar Chord Voicing & CAGED Lab website template use?
+Guitar Chord Voicing & CAGED Lab is a single-page website template tailored for music tool and interactive demo, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Guitar Chord Voicing & CAGED Lab template free to use?
-Guitar Chord Voicing & CAGED Lab is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Guitar Chord Voicing & CAGED Lab website template free to use?
+Guitar Chord Voicing & CAGED Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Guitar Chord Voicing & CAGED Lab template work on mobile?
+### Does the Guitar Chord Voicing & CAGED Lab website template work on mobile?
 Yes. Every Guitar Chord Voicing & CAGED Lab build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

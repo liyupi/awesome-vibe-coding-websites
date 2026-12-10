@@ -84,19 +84,19 @@ The Lo-fi Room Ambience Mixer template generates its five ambient loops locally 
 ### How do I make the Lo-fi Room Ambience Mixer usable for people who prefer reduced motion or keyboard controls?
 The Lo-fi Room Ambience Mixer template already respects reduced-motion preferences, showing static rain, flame, steam, record and birds, and changing interface state instantly. Controls keep 44px minimum pointer targets with spacing between them, sliders are labeled, and the focus timer announces completion in an aria-live region. Keep those behaviors when you rewrite labels, and check the room at mobile widths before publishing.
 
-### How do I build a lo-fi room ambience mixer with AI?
+### How do I build a lo-fi room ambience mixer website template with AI?
 Copy the prompt from this page or run npx vibefather add lo-fi-room-ambience-mixer, replace [BRAND], [ROOM_NAME], [ROOM_SETTING] and [ROOM_TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Lo-fi Room Ambience Mixer demo?
+### Which AI model built the Lo-fi Room Ambience Mixer website template demo?
 The Rainy reading room case was built by Kimi K3.1 Pro in Kimi Code; the Seaside writing room case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Lo-fi Room Ambience Mixer template use?
-Lo-fi Room Ambience Mixer is a single-page site built with React and Tailwind CSS, with micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Lo-fi Room Ambience Mixer website template use?
+Lo-fi Room Ambience Mixer is a single-page website template tailored for fun & play and creative, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Can I use the Lo-fi Room Ambience Mixer template for a client or a business?
-The Lo-fi Room Ambience Mixer prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
+### Can I use the Lo-fi Room Ambience Mixer website template for a client or a business?
+The Lo-fi Room Ambience Mixer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.
 
-### Does the Lo-fi Room Ambience Mixer template work on mobile?
+### Does the Lo-fi Room Ambience Mixer website template work on mobile?
 Yes. Every Lo-fi Room Ambience Mixer build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

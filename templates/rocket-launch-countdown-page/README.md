@@ -92,19 +92,19 @@ The Rocket Launch Countdown Page keeps its copy in one content file and its sett
 ### What can visitors do with the 3D rocket on the Rocket Launch Countdown Page?
 Visitors can drag the canvas to orbit the two-stage rocket and tower on the night pad, and the slow idle spin stops at the first touch. Pressing play runs a compressed ascent on the same model: engine start, liftoff, climb, stage separation, the shell opening and orbit insertion, with a scrubber and mission timeline that jump to the same beats or return the vehicle to the pad.
 
-### How do I build a rocket launch countdown page with AI?
+### How do I build a rocket launch countdown page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add rocket-launch-countdown-page, replace [BRAND], [VEHICLE], [MISSION] and [RANGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Rocket Launch Countdown Page demo?
+### Which AI model built the Rocket Launch Countdown Page website template demo?
 The Coastal satellite launch case was built by MiniMax M4 in MiniMax Code; the Coastal satellite launch case was built by Grok 4.7 in Grok Build; the Crop imaging launch case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
-### What tech stack and pages does the Rocket Launch Countdown Page template use?
-Rocket Launch Countdown Page is a single-page site built with React, Three.js and Tailwind CSS, with drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+### What tech stack and pages does the Rocket Launch Countdown Page website template use?
+Rocket Launch Countdown Page is a single-page website template tailored for waitlists & signups and product launches, built with Three.js, Tailwind CSS and React and drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
-### Is the Rocket Launch Countdown Page template free to use?
-Rocket Launch Countdown Page is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+### Is the Rocket Launch Countdown Page website template free to use?
+Rocket Launch Countdown Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
-### Does the Rocket Launch Countdown Page template work on mobile?
+### Does the Rocket Launch Countdown Page website template work on mobile?
 Yes. Every Rocket Launch Countdown Page build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
 
 ---

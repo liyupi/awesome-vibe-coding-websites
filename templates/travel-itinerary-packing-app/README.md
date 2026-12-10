@@ -78,17 +78,17 @@ Travelers using the Travel Itinerary & Packing App template can add new stops, e
 ### Can Claude Code or Cursor build the Travel Itinerary & Packing App from the published prompt?
 The Travel Itinerary & Packing App template ships with a published prompt you can paste into an AI coding agent such as Claude Code, Cursor, Codex, Windsurf or Gemini CLI. The demo versions on the page were built by GLM-5.4 in ZCode and MiniMax M4 in MiniMax Code. The prompt specifies the Vite and React stack, Tailwind CSS styling, the mobile four-tab bar and the desktop sidebar layout.
 
-### How do I build a travel itinerary & packing app with AI?
+### How do I build a travel itinerary & packing app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add travel-itinerary-packing-app, replace [BRAND], [DESTINATION], [TRAVELERS] and [TRIP_BUDGET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Travel Itinerary & Packing App demo?
+### Which AI model built the Travel Itinerary & Packing App template demo?
 The 5-day Mediterranean coastal getaway case was built by MiniMax M4 in MiniMax Code; the Island hopping summer ferry trip case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Travel Itinerary & Packing App template use?
-Travel Itinerary & Packing App is a single-page site built with React and Tailwind CSS, with page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Travel Itinerary & Packing App is a single-page website template tailored for bookings & reservations and fun & play, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Travel Itinerary & Packing App template free to use?
-Travel Itinerary & Packing App is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Travel Itinerary & Packing App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Travel Itinerary & Packing App template work on mobile?
 Yes. Every Travel Itinerary & Packing App build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.

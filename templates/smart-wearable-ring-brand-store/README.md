@@ -11,9 +11,9 @@ A luxury consumer hardware flagship in obsidian velvet, brushed slate, burnished
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
-| Effects | Scroll Animation, Custom Svg, Micro-interactions |
+| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Effects | Scroll Animation, Custom SVG, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -85,17 +85,17 @@ The Smart Wearable Ring Brand Store template includes an interactive cross-secti
 ### Where do preorders go, and does the cart save between visits?
 The preorder bag in the Smart Wearable Ring Brand Store template is stored in the browser's localStorage, so a visitor's selected finish, size, sizing kit choice and care plan survive a page reload. There is no backend and no payment integration: the template is a static Vite build, so you connect the bag to your own checkout, preorder form or email capture before taking real orders.
 
-### How do I build a smart wearable ring brand store with AI?
+### How do I build a smart wearable ring brand store template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add smart-wearable-ring-brand-store, replace [BRAND], [MODEL_NAME], [HERO_HEADLINE] and [STARTING_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
-### Which AI model built the Smart Wearable Ring Brand Store demo?
+### Which AI model built the Smart Wearable Ring Brand Store template demo?
 The Karoa Titanium Smart Ring Store case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Sora Ceramic Biometric Ring Store case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Smart Wearable Ring Brand Store template use?
-Smart Wearable Ring Brand Store is a single-page site built with React, Tailwind CSS and Vite, with scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Smart Wearable Ring Brand Store is a single-page website template tailored for product launches and sell products, built with Tailwind CSS, React and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Smart Wearable Ring Brand Store template free to use?
-Smart Wearable Ring Brand Store is a Pro template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+Smart Wearable Ring Brand Store is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
 
 ### Does the Smart Wearable Ring Brand Store template work on mobile?
 Yes. Every Smart Wearable Ring Brand Store build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
