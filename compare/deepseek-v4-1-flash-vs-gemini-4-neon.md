@@ -20,6 +20,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-flower-garden-toy/d0526e1a-69f1-4981-b059-1708f3d15e54/shot_desktop.67f21ec2aa.webp" width="100%" alt="3D Flower Garden Toy built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/luxury-watch-brand-website">Luxury Watch Brand Website</a></b> — <sub>A quiet-luxury watch brand site with a craft scroll story and a dial-and-strap configurator.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/luxury-watch-brand-website/55a10bb9-4f4d-4247-89cc-627bde49cbde/shot_desktop.5f5836625f.webp" width="100%" alt="Luxury Watch Brand Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/luxury-watch-brand-website/2e35de93-b0cb-4262-b1cf-4d92db6d6898/shot_desktop.d2c8a46d68.webp" width="100%" alt="Luxury Watch Brand Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/interactive-3d-globe-travel-journal">Interactive 3D Globe Travel Journal</a></b> — <sub>A travel writer's journal where routes arc across a dotted 3D globe as readers scroll from stop to stop.</sub></td>
 </tr>
 <tr>
@@ -32,13 +39,6 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/indie-game-launch-page/5c344e2d-eb13-4bdf-9f0b-90cbad3452af/shot_desktop.3c82495d6e.webp" width="100%" alt="Indie Game Launch Page built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/indie-game-launch-page/13eb1e23-085f-4e42-96f8-cf503f51565e/shot_desktop.d88f82d90a.webp" width="100%" alt="Indie Game Launch Page built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/luxury-watch-brand-website">Luxury Watch Brand Website</a></b> — <sub>A quiet-luxury watch brand site with a craft scroll story and a dial-and-strap configurator.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/luxury-watch-brand-website/55a10bb9-4f4d-4247-89cc-627bde49cbde/shot_desktop.5f5836625f.webp" width="100%" alt="Luxury Watch Brand Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/luxury-watch-brand-website/2e35de93-b0cb-4262-b1cf-4d92db6d6898/shot_desktop.d2c8a46d68.webp" width="100%" alt="Luxury Watch Brand Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/cinematic-scroll-product-story">Cinematic Scroll Product Story</a></b> — <sub>A film-style scroll story for a hardware launch: pinned scenes, typed captions, counting specs and preorder.</sub></td>
@@ -181,18 +181,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/car-rental-booking-website/afd8e368-7857-4997-99ee-6504208f64e7/shot_desktop.6d574cdaa0.webp" width="100%" alt="Car Rental Booking Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/financial-advisor-website">Financial Advisor Website</a></b> — <sub>Independent advisor site with a sample retirement calculator, plain-words fee table, credentials and intro-call booking.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/financial-advisor-website/18f66f24-5cae-4904-a153-f2da8269bff1/shot_desktop.479be46f88.webp" width="100%" alt="Financial Advisor Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/financial-advisor-website/1d37bd2d-1a8c-42fb-bb02-cd3415bef477/shot_desktop.d3248d9d98.webp" width="100%" alt="Financial Advisor Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/startup-pitch-deck-website">Startup Pitch Deck Website</a></b> — <sub>A 12-slide investor deck as a website: keyboard and swipe slides, live charts, presenter notes, PDF print.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/startup-pitch-deck-website/4eebe086-da2d-4d44-ae08-a0716dc01894/shot_desktop.ac625097c5.webp" width="100%" alt="Startup Pitch Deck Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/startup-pitch-deck-website/ebcf9223-ff64-4f9d-9007-a73436e6b86c/shot_desktop.1945e3cdc7.webp" width="100%" alt="Startup Pitch Deck Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/financial-advisor-website">Financial Advisor Website</a></b> — <sub>Independent advisor site with a sample retirement calculator, plain-words fee table, credentials and intro-call booking.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/financial-advisor-website/18f66f24-5cae-4904-a153-f2da8269bff1/shot_desktop.479be46f88.webp" width="100%" alt="Financial Advisor Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/financial-advisor-website/1d37bd2d-1a8c-42fb-bb02-cd3415bef477/shot_desktop.d3248d9d98.webp" width="100%" alt="Financial Advisor Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 </table>
 

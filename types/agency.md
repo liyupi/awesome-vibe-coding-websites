@@ -35,16 +35,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/video-production-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/video-production-company-website/a6af2d8b-246e-4ca8-be1e-7c2d5aa72d8a/shot_desktop.b95de7c87e.webp" width="100%" alt="Video Production Company Website website template — live demo built by MiniMax M4, GLM-5.4, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
-<b><a href="../templates/video-production-company-website">Video Production Company Website</a></b> <sup>PRO</sup><br>
-<sub>A cinematic studio site with a still-frame reel, filterable work, and a practical project brief.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/video-production-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/video-production-company-website/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/swiss-design-agency-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/swiss-design-agency-portfolio/bfcad493-8fc9-4708-9ded-3598305f864a/shot_desktop.a89509e86c.webp" width="100%" alt="Swiss Design Agency Portfolio website template — live demo built by MiniMax M4 and Claude Opus 5.5"></a><br>
 <b><a href="../templates/swiss-design-agency-portfolio">Swiss Design Agency Portfolio</a></b><br>
 <sub>Swiss-style agency portfolio on a strict 12-column grid, with morphing case-study page transitions.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/swiss-design-agency-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/swiss-design-agency-portfolio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/video-production-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/video-production-company-website/a6af2d8b-246e-4ca8-be1e-7c2d5aa72d8a/shot_desktop.b95de7c87e.webp" width="100%" alt="Video Production Company Website website template — live demo built by MiniMax M4, GLM-5.4, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
+<b><a href="../templates/video-production-company-website">Video Production Company Website</a></b> <sup>PRO</sup><br>
+<sub>A cinematic studio site with a still-frame reel, filterable work, and a practical project brief.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/video-production-company-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/video-production-company-website/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -97,32 +97,32 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/insurance-agency-quote-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/insurance-agency-quote-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/3d-portal-worlds-journey/358dc16a-c6f4-4ff9-9080-7d8ad849a2f1/shot_desktop.6ce312a713.webp" width="100%" alt="3D Portal Worlds Journey website template — live demo built by Claude Fable 5.2 and Claude Opus 5.5"></a><br>
-<b><a href="../templates/3d-portal-worlds-journey">3D Portal Worlds Journey</a></b><br>
-<sub>A hands-off drift through eight code-drawn 3D worlds linked by portals, with generated ambient sound.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/3d-portal-worlds-journey/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/monolithic-architecture-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/monolithic-architecture-studio-website/69e12bab-14ef-474c-828f-1e8dbfc4e464/shot_desktop.19bab99720.webp" width="100%" alt="Monolithic Architecture Studio Website website template — live demo built by Claude Fable 5.2"></a><br>
 <b><a href="../templates/monolithic-architecture-studio-website">Monolithic Architecture Studio Website</a></b> <sup>PRO</sup><br>
 <sub>Warm limestone architectural firm website with live solar-shadow courtyard elevation canvas, Daylight/Dusk switch and blueprint drawer.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/monolithic-architecture-studio-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/monolithic-architecture-studio-website/prompt.md">Prompt</a></sub>
 </td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/kinetic-spatial-design-agency/c00e8dda-269d-485b-885f-1d7c586e5815/shot_desktop.f9f5c85d4e.webp" width="100%" alt="Kinetic Spatial Design Agency website template — live demo built by Claude Fable 5.2"></a><br>
-<b><a href="../templates/kinetic-spatial-design-agency">Kinetic Spatial Design Agency</a></b> <sup>PRO</sup><br>
-<sub>Swiss-brutalist creative agency showcase with kinetic glass-grid hero, cursor previews, playable showreel and monograph drawer.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/kinetic-spatial-design-agency/prompt.md">Prompt</a></sub>
-</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/3d-portal-worlds-journey/358dc16a-c6f4-4ff9-9080-7d8ad849a2f1/shot_desktop.6ce312a713.webp" width="100%" alt="3D Portal Worlds Journey website template — live demo built by Claude Fable 5.2 and Claude Opus 5.5"></a><br>
+<b><a href="../templates/3d-portal-worlds-journey">3D Portal Worlds Journey</a></b><br>
+<sub>A hands-off drift through eight code-drawn 3D worlds linked by portals, with generated ambient sound.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/3d-portal-worlds-journey/prompt.md">Prompt</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/magnetic-design-studio-case-index?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/magnetic-design-studio-case-index/d07d5026-5fd8-4bef-ba0a-1866456b3789/shot_desktop.048eca5b90.webp" width="100%" alt="Magnetic Design Studio Case Index website template — live demo built by GLM-5.4, GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/magnetic-design-studio-case-index">Magnetic Design Studio Case Index</a></b> <sup>PRO</sup><br>
 <sub>Editorial design studio portfolio with magnetic hover-reveal case index, bespoke photography, tactile filters, and scope estimator.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/magnetic-design-studio-case-index?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/magnetic-design-studio-case-index/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/kinetic-spatial-design-agency/c00e8dda-269d-485b-885f-1d7c586e5815/shot_desktop.f9f5c85d4e.webp" width="100%" alt="Kinetic Spatial Design Agency website template — live demo built by Claude Fable 5.2"></a><br>
+<b><a href="../templates/kinetic-spatial-design-agency">Kinetic Spatial Design Agency</a></b> <sup>PRO</sup><br>
+<sub>Swiss-brutalist creative agency showcase with kinetic glass-grid hero, cursor previews, playable showreel and monograph drawer.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/kinetic-spatial-design-agency/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

@@ -13,18 +13,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/offline-flight-boarding-pass-trip-wallet?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/offline-flight-boarding-pass-trip-wallet/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/multi-cloud-ai-gpu-finops-spend-console/ec3edd01-314c-451f-a18e-3706ff3458db/shot_desktop.c8cdad642d.webp" width="100%" alt="Multi-Cloud AI GPU FinOps Spend Console website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/multi-cloud-ai-gpu-finops-spend-console">Multi-Cloud AI GPU FinOps Spend Console</a></b> <sup>PRO</sup><br>
-<sub>Daylight Swiss AI GPU FinOps workbench tracking cluster utilization, idle node waste, and live reserved vs spot savings.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/multi-cloud-ai-gpu-finops-spend-console/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/llm-prompt-eval-model-arena-workbench?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/llm-prompt-eval-model-arena-workbench/0eb75f5e-6f36-4e4f-aadc-8c96b3341974/shot_desktop.111ab94665.webp" width="100%" alt="LLM Prompt Eval Model Arena Workbench website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/llm-prompt-eval-model-arena-workbench">LLM Prompt Eval Model Arena Workbench</a></b> <sup>PRO</sup><br>
 <sub>Swiss light-mode AI eval console with prompt diff matrices, Pareto latency-cost scatter plot, JSON diff drawer, and CSV export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/llm-prompt-eval-model-arena-workbench?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/llm-prompt-eval-model-arena-workbench/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/multi-cloud-ai-gpu-finops-spend-console/ec3edd01-314c-451f-a18e-3706ff3458db/shot_desktop.c8cdad642d.webp" width="100%" alt="Multi-Cloud AI GPU FinOps Spend Console website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/multi-cloud-ai-gpu-finops-spend-console">Multi-Cloud AI GPU FinOps Spend Console</a></b> <sup>PRO</sup><br>
+<sub>Daylight Swiss AI GPU FinOps workbench tracking cluster utilization, idle node waste, and live reserved vs spot savings.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/multi-cloud-ai-gpu-finops-spend-console/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/saas-cohort-retention-ndr-analytics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/saas-cohort-retention-ndr-analytics-lab/50300962-8333-4afe-83dc-87f439abc96f/shot_desktop.2df361c97b.webp" width="100%" alt="SaaS Cohort Retention NDR Analytics Lab website template — live demo built by Gemini 4 Neon"></a><br>
