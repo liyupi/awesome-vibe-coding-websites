@@ -55,24 +55,24 @@
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/personal-resume-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/personal-resume-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/software-ai-engineer-dual-mode-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/software-ai-engineer-dual-mode-resume/ca8f0d5b-2277-453f-bb43-54c35d5ffcd5/shot_desktop.0e8b76c97a.webp" width="100%" alt="Software AI Engineer Dual Mode Resume website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/software-ai-engineer-dual-mode-resume">Software AI Engineer Dual Mode Resume</a></b><br>
+<sub>Interactive developer resume with skill filter, contribution heatmap, architecture cases and clean A4 ATS PDF print.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/software-ai-engineer-dual-mode-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/software-ai-engineer-dual-mode-resume/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/academic-researcher-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/academic-researcher-website/a761e99d-209a-412a-aa33-dbf549fc1c43/shot_desktop.c42d9daf32.webp" width="100%" alt="Academic Researcher Website website template — live demo built by GLM-5.4 and Kimi K3.1 Pro"></a><br>
 <b><a href="../templates/academic-researcher-website">Academic Researcher Website</a></b><br>
 <sub>Professor's homepage with filterable publications, copy-BibTeX, teaching, talks, a printable CV and the lab.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/academic-researcher-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/academic-researcher-website/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/author-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/author-website/a94beb5d-a017-4d41-97cf-dc12c630344a/shot_desktop.f488f76dcf.webp" width="100%" alt="Author Website website template — live demo built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
 <b><a href="../templates/author-website">Author Website</a></b><br>
 <sub>A warm literary home for novels, excerpts, events and reader letters.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/author-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/author-website/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/software-ai-engineer-dual-mode-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/software-ai-engineer-dual-mode-resume/ca8f0d5b-2277-453f-bb43-54c35d5ffcd5/shot_desktop.0e8b76c97a.webp" width="100%" alt="Software AI Engineer Dual Mode Resume website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/software-ai-engineer-dual-mode-resume">Software AI Engineer Dual Mode Resume</a></b><br>
-<sub>Interactive developer resume with skill filter, contribution heatmap, architecture cases and clean A4 ATS PDF print.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/software-ai-engineer-dual-mode-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/software-ai-engineer-dual-mode-resume/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -83,38 +83,38 @@
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/musician-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/musician-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-analog-hi-fi-radio-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/tactile-analog-hi-fi-radio-console/a17268c5-d211-4593-a53f-346b4a3815d7/shot_desktop.44a7324d21.webp" width="100%" alt="Tactile Analog Hi-Fi Radio Console website template — live demo built by Claude Fable 5.2"></a><br>
+<b><a href="../templates/tactile-analog-hi-fi-radio-console">Tactile Analog Hi-Fi Radio Console</a></b> <sup>PRO</sup><br>
+<sub>Warm ceramic mid-century tactile desktop radio &amp; Web Audio ambient console with inertia FM dial, amber VU meters, EQ knobs and scope.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/tactile-analog-hi-fi-radio-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/tactile-analog-hi-fi-radio-console/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ux-designer-case-study-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/ux-designer-case-study-portfolio/7f9033be-c460-4697-a408-120cfa226aca/shot_desktop.dabbcb5d7f.webp" width="100%" alt="UX Designer Case Study Portfolio website template — live demo built by Gemini 4 Neon, Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
 <b><a href="../templates/ux-designer-case-study-portfolio">UX Designer Case Study Portfolio</a></b> <sup>PRO</sup><br>
 <sub>A process-led UX portfolio with long-form case studies, code-drawn artifacts, and clear project outcomes.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/ux-designer-case-study-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/ux-designer-case-study-portfolio/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/link-in-bio-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/link-in-bio-page/8eb17451-de07-4a0b-83d7-6b7f002ab32c/shot_desktop.15322b3d43.webp" width="100%" alt="Link in Bio Page website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
 <b><a href="../templates/link-in-bio-page">Link in Bio Page</a></b><br>
 <sub>Mobile-first link-in-bio page with the creator's portrait, big tap targets, a video card, product minis and a local email capture.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/link-in-bio-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/link-in-bio-page/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/creator-media-kit-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/creator-media-kit-page/aaa9b8da-656b-4c93-8be5-c29365011cc1/shot_desktop.f7e4b4d5d9.webp" width="100%" alt="Creator Media Kit Page website template — live demo built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
 <b><a href="../templates/creator-media-kit-page">Creator Media Kit Page</a></b><br>
 <sub>An editorial media kit with animated audience stats, partnership cases, rates, and a sponsor inquiry flow.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/creator-media-kit-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/creator-media-kit-page/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/financial-advisor-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/financial-advisor-website/1d37bd2d-1a8c-42fb-bb02-cd3415bef477/shot_desktop.d3248d9d98.webp" width="100%" alt="Financial Advisor Website website template — live demo built by Gemini 4 Neon, DeepSeek V4.1 Flash and GLM-5.3"></a><br>
 <b><a href="../templates/financial-advisor-website">Financial Advisor Website</a></b> <sup>PRO</sup><br>
 <sub>Independent advisor site with a sample retirement calculator, plain-words fee table, credentials and intro-call booking.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/financial-advisor-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/financial-advisor-website/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/tactile-analog-hi-fi-radio-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/tactile-analog-hi-fi-radio-console/a17268c5-d211-4593-a53f-346b4a3815d7/shot_desktop.44a7324d21.webp" width="100%" alt="Tactile Analog Hi-Fi Radio Console website template — live demo built by Claude Fable 5.2"></a><br>
-<b><a href="../templates/tactile-analog-hi-fi-radio-console">Tactile Analog Hi-Fi Radio Console</a></b> <sup>PRO</sup><br>
-<sub>Warm ceramic mid-century tactile desktop radio &amp; Web Audio ambient console with inertia FM dial, amber VU meters, EQ knobs and scope.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/tactile-analog-hi-fi-radio-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/tactile-analog-hi-fi-radio-console/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -133,16 +133,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/therapist-private-practice-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/therapist-private-practice-website/e14bca3f-13c7-4000-baec-3db1025dfcf7/shot_desktop.a2d665f757.webp" width="100%" alt="Therapist Private Practice Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/therapist-private-practice-website">Therapist Private Practice Website</a></b><br>
-<sub>Calm single-page therapist practice site with approach, specialties, fees, what to expect in a first session, and a contact form.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/therapist-private-practice-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/therapist-private-practice-website/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/tactile-beat-pad-drum-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/tactile-beat-pad-drum-sequencer/09efe3b8-0eb8-4015-8e98-490b0ecb13ef/shot_desktop.bd5d9a316f.webp" width="100%" alt="Tactile Beat Pad Drum Sequencer website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/tactile-beat-pad-drum-sequencer">Tactile Beat Pad Drum Sequencer</a></b><br>
 <sub>Hardware-inspired Web Audio 16-step beat pad groovebox with synth engine, oscilloscope, and URL sharing.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-beat-pad-drum-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/tactile-beat-pad-drum-sequencer/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/therapist-private-practice-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/therapist-private-practice-website/e14bca3f-13c7-4000-baec-3db1025dfcf7/shot_desktop.a2d665f757.webp" width="100%" alt="Therapist Private Practice Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/therapist-private-practice-website">Therapist Private Practice Website</a></b><br>
+<sub>Calm single-page therapist practice site with approach, specialties, fees, what to expect in a first session, and a contact form.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/therapist-private-practice-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/therapist-private-practice-website/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

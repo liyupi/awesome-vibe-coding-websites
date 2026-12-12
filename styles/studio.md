@@ -27,18 +27,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/database-schema-er-diagram-whiteboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/database-schema-er-diagram-whiteboard/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/distributed-job-queue-cron-scheduler-ui?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/distributed-job-queue-cron-scheduler-ui/3b1bc3ae-43a4-458d-8d25-1112b64b13bb/shot_desktop.8f0dfc4de3.webp" width="100%" alt="Distributed Job Queue Cron Scheduler UI website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/distributed-job-queue-cron-scheduler-ui">Distributed Job Queue Cron Scheduler UI</a></b> <sup>PRO</sup><br>
-<sub>Backend job queue &amp; cron scheduler console with a live 5-field visual Cron builder, next-10 schedule parser, and dead-letter retry desk.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/distributed-job-queue-cron-scheduler-ui?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/distributed-job-queue-cron-scheduler-ui/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/feature-flag-rollout-control-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/feature-flag-rollout-control-console/fdef7b19-b614-4c87-a0ed-87de06024aab/shot_desktop.9f40935136.webp" width="100%" alt="Feature Flag Rollout Control Console website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/feature-flag-rollout-control-console">Feature Flag Rollout Control Console</a></b> <sup>PRO</sup><br>
 <sub>B2B DevOps feature flag SaaS console with multi-env kill switches, percentage rollout sliders, targeting rules, and SDK sandbox.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/feature-flag-rollout-control-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/feature-flag-rollout-control-console/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/distributed-job-queue-cron-scheduler-ui?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/distributed-job-queue-cron-scheduler-ui/3b1bc3ae-43a4-458d-8d25-1112b64b13bb/shot_desktop.8f0dfc4de3.webp" width="100%" alt="Distributed Job Queue Cron Scheduler UI website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/distributed-job-queue-cron-scheduler-ui">Distributed Job Queue Cron Scheduler UI</a></b> <sup>PRO</sup><br>
+<sub>Backend job queue &amp; cron scheduler console with a live 5-field visual Cron builder, next-10 schedule parser, and dead-letter retry desk.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/distributed-job-queue-cron-scheduler-ui?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/distributed-job-queue-cron-scheduler-ui/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

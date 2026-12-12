@@ -26,28 +26,28 @@
 <sub>Architectural field study · Codex · <a href="https://vibefather.ai/templates/3d-colosseum-history-explorer?case=a6bd31ab-6cf3-4ecc-ab6f-7f39ac2de9de&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/techno-club-night-event-page?case=2392216c-3d86-46ae-b023-cac51818f016&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/techno-club-night-event-page/2392216c-3d86-46ae-b023-cac51818f016/shot_desktop.6f1719986c.webp" width="100%" alt="Techno Club Night Event Page built by GPT-6.1 Sol in Codex"></a><br>
-<b><a href="../templates/techno-club-night-event-page">Techno Club Night Event Page</a></b><br>
-<sub>Underground techno night · Codex · <a href="https://vibefather.ai/templates/techno-club-night-event-page?case=2392216c-3d86-46ae-b023-cac51818f016&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/quirky-gadget-product-launch-page?case=2c3de2d4-f352-42fc-9ddd-ac0a2e75995c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/quirky-gadget-product-launch-page/2c3de2d4-f352-42fc-9ddd-ac0a2e75995c/shot_desktop.b9fb7615a0.webp" width="100%" alt="Quirky Gadget Product Launch Page built by GPT-6.1 Sol in Codex"></a><br>
 <b><a href="../templates/quirky-gadget-product-launch-page">Quirky Gadget Product Launch Page</a></b> <sup>PRO</sup><br>
 <sub>Pocket celebration gadget · Codex · <a href="https://vibefather.ai/templates/quirky-gadget-product-launch-page?case=2c3de2d4-f352-42fc-9ddd-ac0a2e75995c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-wooden-fish-tapping-toy?case=8737be0f-edb7-468a-95da-7e7872787f0a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-wooden-fish-tapping-toy/8737be0f-edb7-468a-95da-7e7872787f0a/shot_desktop.b8e6c46ed2.webp" width="100%" alt="3D Wooden Fish Tapping Toy built by GPT-6.1 Sol in Codex"></a><br>
 <b><a href="../templates/3d-wooden-fish-tapping-toy">3D Wooden Fish Tapping Toy</a></b><br>
 <sub>Rainlit cedar pavilion · Codex · <a href="https://vibefather.ai/templates/3d-wooden-fish-tapping-toy?case=8737be0f-edb7-468a-95da-7e7872787f0a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-wooden-fish-tapping-toy?case=5d8266b1-5c65-4c30-aa4c-ab28fb7afde8&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-wooden-fish-tapping-toy/5d8266b1-5c65-4c30-aa4c-ab28fb7afde8/shot_desktop.fa5300e80e.webp" width="100%" alt="3D Wooden Fish Tapping Toy built by GPT-6.1 Sol in Codex"></a><br>
 <b><a href="../templates/3d-wooden-fish-tapping-toy">3D Wooden Fish Tapping Toy</a></b><br>
 <sub>Amber walnut temple · Codex · <a href="https://vibefather.ai/templates/3d-wooden-fish-tapping-toy?case=5d8266b1-5c65-4c30-aa4c-ab28fb7afde8&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/techno-club-night-event-page?case=2392216c-3d86-46ae-b023-cac51818f016&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/techno-club-night-event-page/2392216c-3d86-46ae-b023-cac51818f016/shot_desktop.6f1719986c.webp" width="100%" alt="Techno Club Night Event Page built by GPT-6.1 Sol in Codex"></a><br>
+<b><a href="../templates/techno-club-night-event-page">Techno Club Night Event Page</a></b><br>
+<sub>Underground techno night · Codex · <a href="https://vibefather.ai/templates/techno-club-night-event-page?case=2392216c-3d86-46ae-b023-cac51818f016&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/sea-salt-brand-website?case=67c490d9-d1f9-41ab-b1b3-cbf43fc1cc61&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/sea-salt-brand-website/67c490d9-d1f9-41ab-b1b3-cbf43fc1cc61/shot_desktop.07962048f1.webp" width="100%" alt="Sea Salt Brand Website built by GPT-6.1 Sol in Codex"></a><br>
@@ -62,16 +62,16 @@
 <sub>Early readers and counters · Codex · <a href="https://vibefather.ai/templates/kids-learning-app-landing-page?case=312cfc11-ee4f-4105-947a-14d21856b205&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/spinning-hexagon-physics-toy?case=ed16549f-37fa-48ef-96b9-ff891fae0504&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/spinning-hexagon-physics-toy/ed16549f-37fa-48ef-96b9-ff891fae0504/shot_desktop.6cc044608d.webp" width="100%" alt="Spinning Hexagon Physics Toy built by GPT-6.1 Sol in Codex"></a><br>
-<b><a href="../templates/spinning-hexagon-physics-toy">Spinning Hexagon Physics Toy</a></b><br>
-<sub>Creative break playground · Codex · <a href="https://vibefather.ai/templates/spinning-hexagon-physics-toy?case=ed16549f-37fa-48ef-96b9-ff891fae0504&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/jelly-squish-physics-toy?case=670172d8-dc9f-4e27-83f7-7045f2a9caf1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/jelly-squish-physics-toy/670172d8-dc9f-4e27-83f7-7045f2a9caf1/shot_desktop.6b708df451.webp" width="100%" alt="Jelly Squish Physics Toy built by GPT-6.1 Sol in Codex"></a><br>
+<b><a href="../templates/jelly-squish-physics-toy">Jelly Squish Physics Toy</a></b><br>
+<sub>Soft fruit jelly studio · Codex · <a href="https://vibefather.ai/templates/jelly-squish-physics-toy?case=670172d8-dc9f-4e27-83f7-7045f2a9caf1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/jelly-squish-physics-toy?case=670172d8-dc9f-4e27-83f7-7045f2a9caf1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/jelly-squish-physics-toy/670172d8-dc9f-4e27-83f7-7045f2a9caf1/shot_desktop.6b708df451.webp" width="100%" alt="Jelly Squish Physics Toy built by GPT-6.1 Sol in Codex"></a><br>
-<b><a href="../templates/jelly-squish-physics-toy">Jelly Squish Physics Toy</a></b><br>
-<sub>Soft fruit jelly studio · Codex · <a href="https://vibefather.ai/templates/jelly-squish-physics-toy?case=670172d8-dc9f-4e27-83f7-7045f2a9caf1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/spinning-hexagon-physics-toy?case=ed16549f-37fa-48ef-96b9-ff891fae0504&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/spinning-hexagon-physics-toy/ed16549f-37fa-48ef-96b9-ff891fae0504/shot_desktop.6cc044608d.webp" width="100%" alt="Spinning Hexagon Physics Toy built by GPT-6.1 Sol in Codex"></a><br>
+<b><a href="../templates/spinning-hexagon-physics-toy">Spinning Hexagon Physics Toy</a></b><br>
+<sub>Creative break playground · Codex · <a href="https://vibefather.ai/templates/spinning-hexagon-physics-toy?case=ed16549f-37fa-48ef-96b9-ff891fae0504&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/interactive-apartment-floor-plan-tour?case=98a734ea-5425-4d3f-934e-47bcc822c27b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/interactive-apartment-floor-plan-tour/98a734ea-5425-4d3f-934e-47bcc822c27b/shot_desktop.f1ca409b68.webp" width="100%" alt="Interactive Apartment Floor Plan Tour built by GPT-6.1 Sol in Codex"></a><br>

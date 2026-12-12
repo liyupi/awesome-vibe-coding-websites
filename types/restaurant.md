@@ -69,18 +69,18 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/food-truck-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/food-truck-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/restaurant-pos-interface?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/restaurant-pos-interface/2c0c6aca-4a42-45ed-9a8e-cfc3c8a1f836/shot_desktop.e241fc57b5.webp" width="100%" alt="Restaurant POS Interface website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/restaurant-pos-interface">Restaurant POS Interface</a></b> <sup>PRO</sup><br>
-<sub>Touch-first restaurant POS terminal with live floor map, course firing, split check, and KDS queue.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/restaurant-pos-interface?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/restaurant-pos-interface/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/artisanal-matcha-tea-tasting-room?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/artisanal-matcha-tea-tasting-room/997fad06-1e99-4f3d-9879-3784ff3a2a59/shot_desktop.c4f0dcd3c0.webp" width="100%" alt="Artisanal Matcha Tea Tasting Room website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/artisanal-matcha-tea-tasting-room">Artisanal Matcha Tea Tasting Room</a></b> <sup>PRO</sup><br>
 <sub>Kyoto ceremonial matcha tasting room with real photography, cultivar explorer, and whisk timer.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/artisanal-matcha-tea-tasting-room?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/artisanal-matcha-tea-tasting-room/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/restaurant-pos-interface?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/restaurant-pos-interface/2c0c6aca-4a42-45ed-9a8e-cfc3c8a1f836/shot_desktop.e241fc57b5.webp" width="100%" alt="Restaurant POS Interface website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/restaurant-pos-interface">Restaurant POS Interface</a></b> <sup>PRO</sup><br>
+<sub>Touch-first restaurant POS terminal with live floor map, course firing, split check, and KDS queue.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/restaurant-pos-interface?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/restaurant-pos-interface/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/artisan-sake-brewery-tasting-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/artisan-sake-brewery-tasting-house/e7c4dfdd-0c60-4c28-9f81-f6c1e0e3800d/shot_desktop.d5dc68e546.webp" width="100%" alt="Artisan Sake Brewery Tasting House website template — live demo built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a><br>

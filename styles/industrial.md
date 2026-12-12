@@ -35,16 +35,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/euclidean-polymeter-groove-sequencer/bb26a4f5-3e2c-468f-a140-ede0ac02494f/shot_desktop.e80425e897.webp" width="100%" alt="Euclidean Polymeter Groove Sequencer website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/euclidean-polymeter-groove-sequencer">Euclidean Polymeter Groove Sequencer</a></b> <sup>PRO</sup><br>
-<sub>Tactile 6-track Euclidean polymeter drum &amp; acid bass synth with Web Audio engine, concentric SVG polygons, and MIDI export.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/euclidean-polymeter-groove-sequencer/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/low-earth-optical-satellite-mesh-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/low-earth-optical-satellite-mesh-deck/28a5ccf6-de41-40c7-92db-ee81a5e0c0c9/shot_desktop.965382ec5b.webp" width="100%" alt="Low-Earth Optical Satellite Mesh Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/low-earth-optical-satellite-mesh-deck">Low-Earth Optical Satellite Mesh Deck</a></b> <sup>PRO</sup><br>
 <sub>16:9 aerospace Series B pitch deck for laser inter-satellite optical comms with live orbital latency SVG and terminal ARR model.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/low-earth-optical-satellite-mesh-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/low-earth-optical-satellite-mesh-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/euclidean-polymeter-groove-sequencer/bb26a4f5-3e2c-468f-a140-ede0ac02494f/shot_desktop.e80425e897.webp" width="100%" alt="Euclidean Polymeter Groove Sequencer website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/euclidean-polymeter-groove-sequencer">Euclidean Polymeter Groove Sequencer</a></b> <sup>PRO</sup><br>
+<sub>Tactile 6-track Euclidean polymeter drum &amp; acid bass synth with Web Audio engine, concentric SVG polygons, and MIDI export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/euclidean-polymeter-groove-sequencer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/euclidean-polymeter-groove-sequencer/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -83,6 +83,20 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/clean-energy-microgrid-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/clean-energy-microgrid-dashboard/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tactile-polyrhythm-metronome-trainer-lab/755b8aea-2dff-4ba5-848e-a2dd4556f7d7/shot_desktop.aac6d4617b.webp" width="100%" alt="Tactile Polyrhythm Metronome Trainer Lab website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/tactile-polyrhythm-metronome-trainer-lab">Tactile Polyrhythm Metronome Trainer Lab</a></b> <sup>PRO</sup><br>
+<sub>Horological Web Audio API polyrhythm trainer with rotating beat rings, rotary aluminum BPM dial, Tap Tempo, and speed ramp.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-polyrhythm-metronome-trainer-lab/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-pomodoro-focus-timer-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tactile-pomodoro-focus-timer-desk/caa108b9-c8de-43fe-82e8-e24619d4e8d3/shot_desktop.b59c95063a.webp" width="100%" alt="Tactile Pomodoro Focus Timer Desk website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/tactile-pomodoro-focus-timer-desk">Tactile Pomodoro Focus Timer Desk</a></b> <sup>PRO</sup><br>
+<sub>Industrial tactile deep-work timer with draggable rotary dial, Web Audio clicks &amp; ambient soundscape mixer, and task queue.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-pomodoro-focus-timer-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-pomodoro-focus-timer-desk/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/studio-acoustic-room-mode-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/studio-acoustic-room-mode-simulator/49d0f47b-ad18-4a63-95c1-49aba2806a9d/shot_desktop.b373120a9a.webp" width="100%" alt="Studio Acoustic Room Mode Simulator website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/studio-acoustic-room-mode-simulator">Studio Acoustic Room Mode Simulator</a></b> <sup>PRO</sup><br>
 <sub>Tactile studio acoustics lab plotting 30-300Hz room modes, 2D standing-wave pressure heatmaps, bass traps, and Web Audio.</sub><br>
@@ -101,20 +115,6 @@
 <b><a href="../templates/geothermal-baseload-power-plant-deck">Geothermal Baseload Power Plant Deck</a></b> <sup>PRO</sup><br>
 <sub>16:9 enhanced geothermal energy pitch deck with interactive well-depth thermal explorer and data-center PPA LCOE simulator.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/geothermal-baseload-power-plant-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/geothermal-baseload-power-plant-deck/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tactile-polyrhythm-metronome-trainer-lab/755b8aea-2dff-4ba5-848e-a2dd4556f7d7/shot_desktop.aac6d4617b.webp" width="100%" alt="Tactile Polyrhythm Metronome Trainer Lab website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/tactile-polyrhythm-metronome-trainer-lab">Tactile Polyrhythm Metronome Trainer Lab</a></b> <sup>PRO</sup><br>
-<sub>Horological Web Audio API polyrhythm trainer with rotating beat rings, rotary aluminum BPM dial, Tap Tempo, and speed ramp.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-polyrhythm-metronome-trainer-lab/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/tactile-pomodoro-focus-timer-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tactile-pomodoro-focus-timer-desk/caa108b9-c8de-43fe-82e8-e24619d4e8d3/shot_desktop.b59c95063a.webp" width="100%" alt="Tactile Pomodoro Focus Timer Desk website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/tactile-pomodoro-focus-timer-desk">Tactile Pomodoro Focus Timer Desk</a></b> <sup>PRO</sup><br>
-<sub>Industrial tactile deep-work timer with draggable rotary dial, Web Audio clicks &amp; ambient soundscape mixer, and task queue.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-pomodoro-focus-timer-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-pomodoro-focus-timer-desk/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

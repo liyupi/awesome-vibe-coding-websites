@@ -74,21 +74,21 @@
 <sub>Night hall snake · Grok Build · <a href="https://vibefather.ai/templates/neon-snake-3d-game?case=bcc699f2-1ce2-4544-acf2-b5b757f140ae&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/mars-colony-builder-game?case=2f70789f-9773-471c-966c-2ca42c3a3c09&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/mars-colony-builder-game/2f70789f-9773-471c-966c-2ca42c3a3c09/shot_desktop.3202ab7b44.webp" width="100%" alt="Mars Colony Builder Game built by Grok 4.7 in Grok Build"></a><br>
-<b><a href="../templates/mars-colony-builder-game">Mars Colony Builder Game</a></b><br>
-<sub>Saltmere Rim Outpost · Grok Build · <a href="https://vibefather.ai/templates/mars-colony-builder-game?case=2f70789f-9773-471c-966c-2ca42c3a3c09&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/space-dogfight-arcade-game?case=7041fb7e-09fa-4573-91c8-4fb8666e18d7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/space-dogfight-arcade-game/7041fb7e-09fa-4573-91c8-4fb8666e18d7/shot_desktop.c9b20b9cd3.webp" width="100%" alt="Space Dogfight Arcade Game built by Grok 4.7 in Grok Build"></a><br>
+<b><a href="../templates/space-dogfight-arcade-game">Space Dogfight Arcade Game</a></b><br>
+<sub>Cinder Patrol squadron · Grok Build · <a href="https://vibefather.ai/templates/space-dogfight-arcade-game?case=7041fb7e-09fa-4573-91c8-4fb8666e18d7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/mars-colony-builder-game?case=2f70789f-9773-471c-966c-2ca42c3a3c09&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/mars-colony-builder-game/2f70789f-9773-471c-966c-2ca42c3a3c09/shot_desktop.3202ab7b44.webp" width="100%" alt="Mars Colony Builder Game built by Grok 4.7 in Grok Build"></a><br>
+<b><a href="../templates/mars-colony-builder-game">Mars Colony Builder Game</a></b><br>
+<sub>Saltmere Rim Outpost · Grok Build · <a href="https://vibefather.ai/templates/mars-colony-builder-game?case=2f70789f-9773-471c-966c-2ca42c3a3c09&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mars-colony-builder-game?case=5f787637-e0bf-460e-aeb8-9abdb3b13dc7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/mars-colony-builder-game/5f787637-e0bf-460e-aeb8-9abdb3b13dc7/shot_desktop.52b18247a0.webp" width="100%" alt="Mars Colony Builder Game built by Grok 4.7 in Grok Build"></a><br>
 <b><a href="../templates/mars-colony-builder-game">Mars Colony Builder Game</a></b><br>
 <sub>Hearthline Crater Colony · Grok Build · <a href="https://vibefather.ai/templates/mars-colony-builder-game?case=5f787637-e0bf-460e-aeb8-9abdb3b13dc7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/space-dogfight-arcade-game?case=7041fb7e-09fa-4573-91c8-4fb8666e18d7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/space-dogfight-arcade-game/7041fb7e-09fa-4573-91c8-4fb8666e18d7/shot_desktop.c9b20b9cd3.webp" width="100%" alt="Space Dogfight Arcade Game built by Grok 4.7 in Grok Build"></a><br>
-<b><a href="../templates/space-dogfight-arcade-game">Space Dogfight Arcade Game</a></b><br>
-<sub>Cinder Patrol squadron · Grok Build · <a href="https://vibefather.ai/templates/space-dogfight-arcade-game?case=7041fb7e-09fa-4573-91c8-4fb8666e18d7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>

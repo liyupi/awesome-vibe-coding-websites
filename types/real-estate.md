@@ -49,16 +49,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/olive-grove-estate-press-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/olive-grove-estate-press-deck/fadfbc63-2203-4b2e-8a92-0504a741031d/shot_desktop.31fb1c1be4.webp" width="100%" alt="Olive Grove Estate Press Deck website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/olive-grove-estate-press-deck">Olive Grove Estate Press Deck</a></b> <sup>PRO</sup><br>
-<sub>Real-photo 16:9 Mediterranean olive grove &amp; cold-press estate investment deck with interactive terroir parcel map and yield model.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/olive-grove-estate-press-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/olive-grove-estate-press-deck/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/adaptive-reuse-museum-masterplan-deck/0eaed0c6-9b33-42a6-acdf-5fd91c328717/shot_desktop.934cd7585c.webp" width="100%" alt="Adaptive-Reuse Museum Masterplan Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/adaptive-reuse-museum-masterplan-deck">Adaptive-Reuse Museum Masterplan Deck</a></b> <sup>PRO</sup><br>
 <sub>Monolithic travertine 16:9 adaptive-reuse industrial museum competition deck with interactive clerestory lux conservation louver SVG.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/adaptive-reuse-museum-masterplan-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/olive-grove-estate-press-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/olive-grove-estate-press-deck/fadfbc63-2203-4b2e-8a92-0504a741031d/shot_desktop.31fb1c1be4.webp" width="100%" alt="Olive Grove Estate Press Deck website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/olive-grove-estate-press-deck">Olive Grove Estate Press Deck</a></b> <sup>PRO</sup><br>
+<sub>Real-photo 16:9 Mediterranean olive grove &amp; cold-press estate investment deck with interactive terroir parcel map and yield model.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/olive-grove-estate-press-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/olive-grove-estate-press-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

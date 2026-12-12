@@ -83,18 +83,18 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/podcast-show-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/podcast-show-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/mobile-comic-webtoon-reader-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/mobile-comic-webtoon-reader-app/82274566-926b-447a-860a-6a2c0efbb201/shot_desktop.c7232820c5.webp" width="100%" alt="Mobile Comic Webtoon Reader App website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/mobile-comic-webtoon-reader-app">Mobile Comic Webtoon Reader App</a></b> <sup>PRO</sup><br>
-<sub>Zero-bezel vertical comic and webtoon reader PWA with original SVG panels, themes, and bookmarks.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/mobile-comic-webtoon-reader-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/mobile-comic-webtoon-reader-app/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/blog-cms-admin-panel?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/blog-cms-admin-panel/f50bba78-d78a-4b47-abaf-6e48c51cb600/shot_desktop.5c9bc4bdab.webp" width="100%" alt="Blog CMS Admin Panel website template — live demo built by MiniMax M4"></a><br>
 <b><a href="../templates/blog-cms-admin-panel">Blog CMS Admin Panel</a></b> <sup>PRO</sup><br>
 <sub>Editorial headless blog CMS admin with split Markdown studio, live SEO score, and scheduling queue.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <a href="https://vibefather.ai/templates/blog-cms-admin-panel?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/blog-cms-admin-panel/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/mobile-comic-webtoon-reader-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/mobile-comic-webtoon-reader-app/82274566-926b-447a-860a-6a2c0efbb201/shot_desktop.c7232820c5.webp" width="100%" alt="Mobile Comic Webtoon Reader App website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/mobile-comic-webtoon-reader-app">Mobile Comic Webtoon Reader App</a></b> <sup>PRO</sup><br>
+<sub>Zero-bezel vertical comic and webtoon reader PWA with original SVG panels, themes, and bookmarks.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/mobile-comic-webtoon-reader-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/mobile-comic-webtoon-reader-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
