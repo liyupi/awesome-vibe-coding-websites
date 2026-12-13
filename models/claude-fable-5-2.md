@@ -26,16 +26,16 @@
 <sub>Helios Grid — Autonomous Dev Workspace · Claude Code · <a href="https://vibefather.ai/templates/agentic-ai-workspace-launch-page?case=5108d374-2c1b-44ef-b171-cb618ffaba6e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-bespoke-fragrance-scent-studio?case=4492d1d7-ecd2-4682-9c8a-577a59403fe9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-bespoke-fragrance-scent-studio/4492d1d7-ecd2-4682-9c8a-577a59403fe9/shot_desktop.a3cebde1b5.webp" width="100%" alt="3D Bespoke Fragrance Scent Studio built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/3d-bespoke-fragrance-scent-studio">3D Bespoke Fragrance Scent Studio</a></b> <sup>PRO</sup><br>
-<sub>Maison Vesper — Atelier No. 07 · Claude Code · <a href="https://vibefather.ai/templates/3d-bespoke-fragrance-scent-studio?case=4492d1d7-ecd2-4682-9c8a-577a59403fe9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?case=f00d754d-573f-42c4-a89b-d8935cad6e6c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-pcb-circuit-board-inspector/f00d754d-573f-42c4-a89b-d8935cad6e6c/shot_desktop.b4cfbd3d0c.webp" width="100%" alt="3D PCB Circuit Board Inspector built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/3d-pcb-circuit-board-inspector">3D PCB Circuit Board Inspector</a></b> <sup>PRO</sup><br>
+<sub>TraceCore — Edge AI Compute Board R4 · Claude Code · <a href="https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?case=f00d754d-573f-42c4-a89b-d8935cad6e6c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?case=f00d754d-573f-42c4-a89b-d8935cad6e6c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-pcb-circuit-board-inspector/f00d754d-573f-42c4-a89b-d8935cad6e6c/shot_desktop.b4cfbd3d0c.webp" width="100%" alt="3D PCB Circuit Board Inspector built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/3d-pcb-circuit-board-inspector">3D PCB Circuit Board Inspector</a></b> <sup>PRO</sup><br>
-<sub>TraceCore — Edge AI Compute Board R4 · Claude Code · <a href="https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?case=f00d754d-573f-42c4-a89b-d8935cad6e6c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/3d-bespoke-fragrance-scent-studio?case=4492d1d7-ecd2-4682-9c8a-577a59403fe9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-bespoke-fragrance-scent-studio/4492d1d7-ecd2-4682-9c8a-577a59403fe9/shot_desktop.a3cebde1b5.webp" width="100%" alt="3D Bespoke Fragrance Scent Studio built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/3d-bespoke-fragrance-scent-studio">3D Bespoke Fragrance Scent Studio</a></b> <sup>PRO</sup><br>
+<sub>Maison Vesper — Atelier No. 07 · Claude Code · <a href="https://vibefather.ai/templates/3d-bespoke-fragrance-scent-studio?case=4492d1d7-ecd2-4682-9c8a-577a59403fe9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-topographic-route-planner?case=9a43498c-9102-4b4b-abbe-e3c6ff751cb5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-topographic-route-planner/9a43498c-9102-4b4b-abbe-e3c6ff751cb5/shot_desktop.899345bfda.webp" width="100%" alt="3D Topographic Route Planner built by Claude Fable 5.2 in Claude Code"></a><br>
@@ -122,16 +122,16 @@
 <sub>Autumn koi pond · Claude Code · <a href="https://vibefather.ai/templates/koi-pond-web-toy?case=1db79b12-d8d9-490c-8d30-93389e2dd89d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/interactive-mascot-world-landing-page?case=21db8525-4b34-43df-9df0-3d1694e46556&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/interactive-mascot-world-landing-page/21db8525-4b34-43df-9df0-3d1694e46556/shot_desktop.12d7afa93e.webp" width="100%" alt="Interactive Mascot World Landing Page built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/interactive-mascot-world-landing-page">Interactive Mascot World Landing Page</a></b><br>
-<sub>Notes app · Claude Code · <a href="https://vibefather.ai/templates/interactive-mascot-world-landing-page?case=21db8525-4b34-43df-9df0-3d1694e46556&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/papercraft-3d-landing-page?case=0c7f1362-de37-4d80-b21a-867ad81767a7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/papercraft-3d-landing-page/0c7f1362-de37-4d80-b21a-867ad81767a7/shot_desktop.e32ec24815.webp" width="100%" alt="Papercraft 3D Landing Page built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/papercraft-3d-landing-page">Papercraft 3D Landing Page</a></b> <sup>PRO</sup><br>
+<sub>Slow-mail pen-pal app · Claude Code · <a href="https://vibefather.ai/templates/papercraft-3d-landing-page?case=0c7f1362-de37-4d80-b21a-867ad81767a7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/papercraft-3d-landing-page?case=0c7f1362-de37-4d80-b21a-867ad81767a7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/papercraft-3d-landing-page/0c7f1362-de37-4d80-b21a-867ad81767a7/shot_desktop.e32ec24815.webp" width="100%" alt="Papercraft 3D Landing Page built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/papercraft-3d-landing-page">Papercraft 3D Landing Page</a></b> <sup>PRO</sup><br>
-<sub>Slow-mail pen-pal app · Claude Code · <a href="https://vibefather.ai/templates/papercraft-3d-landing-page?case=0c7f1362-de37-4d80-b21a-867ad81767a7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/interactive-mascot-world-landing-page?case=21db8525-4b34-43df-9df0-3d1694e46556&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/interactive-mascot-world-landing-page/21db8525-4b34-43df-9df0-3d1694e46556/shot_desktop.12d7afa93e.webp" width="100%" alt="Interactive Mascot World Landing Page built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/interactive-mascot-world-landing-page">Interactive Mascot World Landing Page</a></b><br>
+<sub>Notes app · Claude Code · <a href="https://vibefather.ai/templates/interactive-mascot-world-landing-page?case=21db8525-4b34-43df-9df0-3d1694e46556&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/motion-graphics-explainer-landing-page?case=e0f3222a-8041-4f18-afe2-159db2f9ff4c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/motion-graphics-explainer-landing-page/e0f3222a-8041-4f18-afe2-159db2f9ff4c/shot_desktop.9413d97aba.webp" width="100%" alt="Motion Graphics Explainer Landing Page built by Claude Fable 5.2 in Claude Code"></a><br>

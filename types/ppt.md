@@ -21,6 +21,20 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/subsea-fiber-cable-network-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/subsea-fiber-cable-network-deck/49665c3c-df86-497f-bd3c-7161599ca5eb/shot_desktop.3275a736c2.webp" width="100%" alt="Subsea Fiber Cable Network Deck website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/subsea-fiber-cable-network-deck">Subsea Fiber Cable Network Deck</a></b> <sup>PRO</sup><br>
+<sub>Interactive 16:9 subsea dark-fiber consortium pitch deck with SVG bathymetric trench maps, live hop latency calculator, and speaker notes.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/subsea-fiber-cable-network-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/subsea-fiber-cable-network-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/geothermal-lithium-brine-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/geothermal-lithium-brine-deck/0d786bbd-0712-4fa8-a6aa-fde601e651a3/shot_desktop.4014b8002b.webp" width="100%" alt="Geothermal Lithium Brine Deck website template — live demo built by GPT-6.2 Sol and Claude Opus 5.5"></a><br>
+<b><a href="../templates/geothermal-lithium-brine-deck">Geothermal Lithium Brine Deck</a></b> <sup>PRO</sup><br>
+<sub>Interactive 16:9 direct lithium extraction pitch deck with closed-loop brine schematic, DLE capex calculator, and speaker notes.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/geothermal-lithium-brine-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/geothermal-lithium-brine-deck/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/precision-fermentation-bio-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/precision-fermentation-bio-foundry/e1a88149-606d-42cd-8130-c74870b621e1/shot_desktop.eb2eed3986.webp" width="100%" alt="Precision Fermentation Bio-Foundry website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/precision-fermentation-bio-foundry">Precision Fermentation Bio-Foundry</a></b> <sup>PRO</sup><br>
 <sub>Warm scientific 16:9 precision fermentation bio-foundry pitch deck with interactive bioreactor scale cost-parity SVG and offtake modeler.</sub><br>
@@ -49,30 +63,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/subsea-fiber-cable-network-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/subsea-fiber-cable-network-deck/49665c3c-df86-497f-bd3c-7161599ca5eb/shot_desktop.3275a736c2.webp" width="100%" alt="Subsea Fiber Cable Network Deck website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/subsea-fiber-cable-network-deck">Subsea Fiber Cable Network Deck</a></b> <sup>PRO</sup><br>
-<sub>Interactive 16:9 subsea dark-fiber consortium pitch deck with SVG bathymetric trench maps, live hop latency calculator, and speaker notes.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/subsea-fiber-cable-network-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/subsea-fiber-cable-network-deck/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/urban-e-cargo-fleet-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/urban-e-cargo-fleet-pitch-deck/7728e98f-2e16-47ca-a2bd-699de0a0f673/shot_desktop.2df86aa562.webp" width="100%" alt="Urban E-Cargo Fleet Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/urban-e-cargo-fleet-pitch-deck">Urban E-Cargo Fleet Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Swiss 16:9 swappable-battery e-cargo logistics pitch deck with diesel-van vs micro-hub parcel density SVG and unit-cost modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/urban-e-cargo-fleet-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/urban-e-cargo-fleet-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/green-hydrogen-steel-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/green-hydrogen-steel-pitch-deck/d80a2c7f-7edc-48ca-b276-59ca9429a704/shot_desktop.6ebdcb6707.webp" width="100%" alt="Green Hydrogen Steel Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/green-hydrogen-steel-pitch-deck">Green Hydrogen Steel Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Foundry-editorial 16:9 green-hydrogen direct-reduction steelmaking pitch deck with interactive CO2 waterfall SVG and CBAM tariff modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/green-hydrogen-steel-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/green-hydrogen-steel-pitch-deck/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/geothermal-lithium-brine-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/geothermal-lithium-brine-deck/0d786bbd-0712-4fa8-a6aa-fde601e651a3/shot_desktop.4014b8002b.webp" width="100%" alt="Geothermal Lithium Brine Deck website template — live demo built by GPT-6.2 Sol and Claude Opus 5.5"></a><br>
-<b><a href="../templates/geothermal-lithium-brine-deck">Geothermal Lithium Brine Deck</a></b> <sup>PRO</sup><br>
-<sub>Interactive 16:9 direct lithium extraction pitch deck with closed-loop brine schematic, DLE capex calculator, and speaker notes.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/geothermal-lithium-brine-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/geothermal-lithium-brine-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
