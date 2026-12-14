@@ -13,52 +13,52 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/box-breathing-calm-pacer-pwa?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/box-breathing-calm-pacer-pwa/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/precision-fermentation-bio-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/precision-fermentation-bio-foundry/e1a88149-606d-42cd-8130-c74870b621e1/shot_desktop.eb2eed3986.webp" width="100%" alt="Precision Fermentation Bio-Foundry website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/precision-fermentation-bio-foundry">Precision Fermentation Bio-Foundry</a></b> <sup>PRO</sup><br>
+<sub>Warm scientific 16:9 precision fermentation bio-foundry pitch deck with interactive bioreactor scale cost-parity SVG and offtake modeler.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/precision-fermentation-bio-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/precision-fermentation-bio-foundry/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/browser-csv-pivot-analytics-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/browser-csv-pivot-analytics-studio/cd359d51-b335-4532-8c8b-33690f682ea6/shot_desktop.f18dbeb375.webp" width="100%" alt="Browser CSV Pivot Analytics Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/browser-csv-pivot-analytics-studio">Browser CSV Pivot Analytics Studio</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss zero-upload CSV pivot table and BI studio with multi-dimensional SUM/AVG/P95 heatmaps, SVG charts, and Markdown export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/browser-csv-pivot-analytics-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/browser-csv-pivot-analytics-studio/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/staff-ai-systems-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/staff-ai-systems-engineer-resume/ed000586-bd48-46e0-88d6-2a463b0fb470/shot_desktop.8179a5f1bf.webp" width="100%" alt="Staff AI Systems Engineer Resume website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/staff-ai-systems-engineer-resume">Staff AI Systems Engineer Resume</a></b> <sup>PRO</sup><br>
 <sub>Dual-mode interactive web dossier and 1-page ATS print PDF resume for Staff ML/LLM infrastructure engineers with role filter.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/staff-ai-systems-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/staff-ai-systems-engineer-resume/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/autonomous-wind-assist-cargo-ship-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/autonomous-wind-assist-cargo-ship-deck/156e6a05-c28e-4548-b910-0fbfd3b00b80/shot_desktop.37b254caf6.webp" width="100%" alt="Autonomous Wind-Assist Cargo Ship Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/autonomous-wind-assist-cargo-ship-deck">Autonomous Wind-Assist Cargo Ship Deck</a></b> <sup>PRO</sup><br>
 <sub>16:9 maritime climate pitch deck for wind-assisted electric cargo vessels with interactive ocean wind-route and charter IRR model.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/autonomous-wind-assist-cargo-ship-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/autonomous-wind-assist-cargo-ship-deck/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/multi-cloud-ai-gpu-finops-spend-console/ec3edd01-314c-451f-a18e-3706ff3458db/shot_desktop.c8cdad642d.webp" width="100%" alt="Multi-Cloud AI GPU FinOps Spend Console website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/multi-cloud-ai-gpu-finops-spend-console">Multi-Cloud AI GPU FinOps Spend Console</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss AI GPU FinOps workbench tracking cluster utilization, idle node waste, and live reserved vs spot savings.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/multi-cloud-ai-gpu-finops-spend-console/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/webhook-backoff-dlq-replay-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/webhook-backoff-dlq-replay-console/53596155-0319-4d1b-a5fc-b48230823841/shot_desktop.24d0df1934.webp" width="100%" alt="Webhook Backoff &amp; DLQ Replay Console website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/webhook-backoff-dlq-replay-console">Webhook Backoff &amp; DLQ Replay Console</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss reliability console simulating exponential backoff jitter, Web Crypto HMAC-SHA256 signing, and DLQ batch replay.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/webhook-backoff-dlq-replay-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/webhook-backoff-dlq-replay-console/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ai-token-cache-finops-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-token-cache-finops-studio/c317fbb5-5e0f-472b-92d9-bf4b9383422a/shot_desktop.71184242c0.webp" width="100%" alt="AI Token Cache FinOps Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/ai-token-cache-finops-studio">AI Token Cache FinOps Studio</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss AI FinOps console modeling multi-turn prompt cache savings, batch 50% pricing, token ratios, and self-hosted GPU breakeven.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/ai-token-cache-finops-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-token-cache-finops-studio/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/precision-fermentation-bio-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/precision-fermentation-bio-foundry/e1a88149-606d-42cd-8130-c74870b621e1/shot_desktop.eb2eed3986.webp" width="100%" alt="Precision Fermentation Bio-Foundry website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/precision-fermentation-bio-foundry">Precision Fermentation Bio-Foundry</a></b> <sup>PRO</sup><br>
-<sub>Warm scientific 16:9 precision fermentation bio-foundry pitch deck with interactive bioreactor scale cost-parity SVG and offtake modeler.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/precision-fermentation-bio-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/precision-fermentation-bio-foundry/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

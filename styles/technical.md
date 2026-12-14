@@ -83,6 +83,20 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/optical-prism-ray-optics-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/autonomous-cargo-airship-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/autonomous-cargo-airship-pitch-deck/389907c1-a62d-4549-9c21-40e7a3f7b82f/shot_desktop.b4aba60028.webp" width="100%" alt="Autonomous Cargo Airship Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/autonomous-cargo-airship-pitch-deck">Autonomous Cargo Airship Pitch Deck</a></b> <sup>PRO</sup><br>
+<sub>Interactive 16:9 zero-emission heavy-lift cargo airship pitch deck with SVG hull cutaway, payload-range calculator, and speaker notes.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/autonomous-cargo-airship-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/autonomous-cargo-airship-pitch-deck/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/api-response-showcase-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/api-response-showcase-card-studio/bd4449c1-2c97-4c0f-be68-d734c8d0da07/shot_desktop.15a229f665.webp" width="100%" alt="API Response Showcase Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/api-response-showcase-card-studio">API Response Showcase Card Studio</a></b> <sup>PRO</sup><br>
+<sub>Offline 2x PNG and vector SVG studio crafting clean HTTP request and syntax-highlighted JSON response cards for docs and launch posts.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/api-response-showcase-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/api-response-showcase-card-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/principal-game-engine-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/principal-game-engine-engineer-resume/273b6afb-b52d-4fdf-91f1-038796c2d0c6/shot_desktop.53f8624b0a.webp" width="100%" alt="Principal Game Engine Engineer Resume website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/principal-game-engine-engineer-resume">Principal Game Engine Engineer Resume</a></b> <sup>PRO</sup><br>
 <sub>Dual-mode interactive C++ and Vulkan rendering engineer dossier with GPU frame-budget inspector and print-clean single-column ATS resume.</sub><br>
@@ -125,38 +139,24 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tls-handshake-certificate-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tls-handshake-certificate-inspector/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/api-response-showcase-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/api-response-showcase-card-studio/bd4449c1-2c97-4c0f-be68-d734c8d0da07/shot_desktop.15a229f665.webp" width="100%" alt="API Response Showcase Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/api-response-showcase-card-studio">API Response Showcase Card Studio</a></b> <sup>PRO</sup><br>
-<sub>Offline 2x PNG and vector SVG studio crafting clean HTTP request and syntax-highlighted JSON response cards for docs and launch posts.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/api-response-showcase-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/api-response-showcase-card-studio/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/thermal-battery-industrial-heat-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/thermal-battery-industrial-heat-deck/fbc253cb-8a67-4e94-8eb6-03f3131c5a1c/shot_desktop.37bfae896a.webp" width="100%" alt="Thermal Battery Industrial Heat Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/thermal-battery-industrial-heat-deck">Thermal Battery Industrial Heat Deck</a></b> <sup>PRO</sup><br>
 <sub>Interactive 16:9 refractory brick thermal energy storage pitch deck with SVG kiln cutaway, LCOH $/MMBtu calculator, and speaker notes.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/thermal-battery-industrial-heat-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/thermal-battery-industrial-heat-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/aerospace-propulsion-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/aerospace-propulsion-engineer-resume/2a4af5d3-11e0-4cd7-bc8a-ac1220cbbeee/shot_desktop.5fe608b40b.webp" width="100%" alt="Aerospace Propulsion Engineer Resume website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/aerospace-propulsion-engineer-resume">Aerospace Propulsion Engineer Resume</a></b> <sup>PRO</sup><br>
 <sub>Dual-mode interactive rocket propulsion engineer dossier with hot-fire campaign matrix, chamber curve, and print-clean ATS resume.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/aerospace-propulsion-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/aerospace-propulsion-engineer-resume/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/code-diff-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/code-diff-comparison-card-studio/ebbb236d-1334-4dd8-985d-fa338964ad3e/shot_desktop.764fb40d61.webp" width="100%" alt="Code Diff Comparison Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/code-diff-comparison-card-studio">Code Diff Comparison Card Studio</a></b> <sup>PRO</sup><br>
 <sub>Offline 2x PNG and vector SVG studio crafting syntax-highlighted before-and-after code diff cards for threads, docs, and slides.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/code-diff-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/code-diff-comparison-card-studio/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/autonomous-cargo-airship-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/autonomous-cargo-airship-pitch-deck/389907c1-a62d-4549-9c21-40e7a3f7b82f/shot_desktop.b4aba60028.webp" width="100%" alt="Autonomous Cargo Airship Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/autonomous-cargo-airship-pitch-deck">Autonomous Cargo Airship Pitch Deck</a></b> <sup>PRO</sup><br>
-<sub>Interactive 16:9 zero-emission heavy-lift cargo airship pitch deck with SVG hull cutaway, payload-range calculator, and speaker notes.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/autonomous-cargo-airship-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/autonomous-cargo-airship-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

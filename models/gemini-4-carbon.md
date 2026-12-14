@@ -45,14 +45,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/music-festival-website?case=7d2fa76f-4f83-4c69-aba1-386bcbe506eb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/music-festival-website/7d2fa76f-4f83-4c69-aba1-386bcbe506eb/shot_desktop.9d1e0fa7b3.webp" width="100%" alt="Music Festival Website built by Gemini 4 Carbon in Cursor"></a><br>
-<b><a href="../templates/music-festival-website">Music Festival Website</a></b> <sup>PRO</sup><br>
-<sub>Lakeside indie festival · Cursor · <a href="https://vibefather.ai/templates/music-festival-website?case=7d2fa76f-4f83-4c69-aba1-386bcbe506eb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=90fb5510-12de-4417-8ec4-9cb119db17d9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/90fb5510-12de-4417-8ec4-9cb119db17d9/shot_desktop.90dc4ecc64.webp" width="100%" alt="Solar System 3D Explainer built by Gemini 4 Carbon in Cursor"></a><br>
 <b><a href="../templates/solar-system-3d-explainer">Solar System 3D Explainer</a></b> <sup>PRO</sup><br>
 <sub>The Solar System · Cursor · <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=90fb5510-12de-4417-8ec4-9cb119db17d9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/music-festival-website?case=7d2fa76f-4f83-4c69-aba1-386bcbe506eb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/music-festival-website/7d2fa76f-4f83-4c69-aba1-386bcbe506eb/shot_desktop.9d1e0fa7b3.webp" width="100%" alt="Music Festival Website built by Gemini 4 Carbon in Cursor"></a><br>
+<b><a href="../templates/music-festival-website">Music Festival Website</a></b> <sup>PRO</sup><br>
+<sub>Lakeside indie festival · Cursor · <a href="https://vibefather.ai/templates/music-festival-website?case=7d2fa76f-4f83-4c69-aba1-386bcbe506eb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
