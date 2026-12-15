@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An interior design studio: set BRAND to your studio name, COMMUNITY_TOPIC to room reveals and material studies, and replace the six editorial photos with your own project shots.
-- A ceramics makers' collective: point CITY at your workshop towns, set MEMBER_COUNT to your maker count, and use the boards to group glaze tests and kiln results.
-- A travel moodboard creator: set COMMUNITY_TOPIC to city walks and cafe rituals, then swap the seeded notes for your own trip photography and creator handles.
-- A fashion curation community: set BRAND and CITY to your label, rewrite the topic tabs around seasonal looks, and link the create-post drawer to your mailing list.
+- An interior design studio: set BRAND to your studio name, COMMUNITY_TOPIC to room tours and material palettes, and swap the seeded notes for your own project photography.
+- A ceramics maker collective: point CITY at your workshop towns, rewrite topic tabs around glazes and firing, and use boards for kiln-load inspiration.
+- A travel curator: set COMMUNITY_TOPIC to city guides and slow itineraries, replace the six photos with destination shots, and seed boards per region.
+- A personal moodboard account: use BRAND as your handle, keep MEMBER_COUNT small, and fill Saved boards with references for client presentations.
 
 ## FAQ
 
-### What sections and features does the Visual Discovery Community Mobile App template include?
-The Visual Discovery Community Mobile App template is a single-page PWA with a masonry photo feed that opens on topic tabs and live search. Each card opens a note detail sheet with a multi-slide photo gallery, follow-creator toggle, board picker and threaded comments. Members like and bookmark notes with persisted local counts, organize saves into custom boards, and publish new notes through a create-post drawer. A bottom tab bar on phones and a left navigation rail on desktop hold the four primary tabs.
+### How do I customize the Visual Discovery Community Mobile App for my own niche, like fashion or travel?
+The Visual Discovery Community Mobile App template keeps all community metadata, seeded notes, creator handles, topic tags, default comments and collection boards in one content module. Set BRAND, COMMUNITY_TOPIC, CITY and MEMBER_COUNT to your values, then rewrite every headline, paragraph and label for your niche and swap the six editorial photographs for your own. The layout, colors, type and motion stay as described.
 
-### How do I change the community name, topic, city and member count in this template?
-The Visual Discovery Community Mobile App template exposes four variables: BRAND, COMMUNITY_TOPIC, CITY and MEMBER_COUNT. Set BRAND to your community name, COMMUNITY_TOPIC to what members photograph and share, CITY to your featured hubs and MEMBER_COUNT to your size label. All seeded notes, creator handles, topic tags, default comments and boards live in one content module, so you swap the copy there and the feed, detail sheets and boards update together.
+### What can members actually do in the Visual Discovery Community Mobile App?
+The Visual Discovery Community Mobile App template lets members browse a masonry photo feed, filter across topic tabs, search notes in real time, like and bookmark posts with persisted local counts, and open any card into a detail sheet with a multi-slide gallery, follow-creator toggle, board picker and threaded comments. They can organize saved inspirations into custom boards and publish new visual notes through a create-post drawer stored in localStorage.
 
-### Can I use the Visual Discovery Community Mobile App template for a client project or a commercial community?
-Commercial and client use of the Visual Discovery Community Mobile App template needs Pro. Pro templates show the brief, stack and variables publicly, and the full prompt plus the demo source code come with Pro membership. The free prompt and every DESIGN.md are licensed for personal, non-commercial use only. If you are building a paid community app for a brand, check that your Pro access covers the project before you start.
+### How does the Visual Discovery Community Mobile App layout change between phone and desktop?
+The Visual Discovery Community Mobile App template is a three-breakpoint responsive PWA with no fake phone bezel. On mobile phones the viewport itself acts as the app: a fluid two-column masonry feed with a fixed bottom tab bar for Explore, Following, Post and Saved. On tablets and desktops it expands into a left navigation rail beside a four-column masonry showcase.
 
-### How do the saved boards and new posts persist without a backend?
-The Visual Discovery Community Mobile App template stores likes, bookmarks, follows, comments, custom collection boards and newly created posts in the browser's localStorage. There is no backend, server code or external API, so each visitor's saves and posts stay on their own device. For a real community where members see each other's posts, you would connect the content module to your own data source while keeping the same layout and interactions.
+### Can I use the Visual Discovery Community Mobile App template for a client project?
+Commercial and client use of the Visual Discovery Community Mobile App template needs Pro. The template is a Pro template: its brief, stack and variables are public and the full prompt is available to Pro members, and the source code of the demos comes with Pro. Every DESIGN.md and free templates' prompts are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### Which AI coding agents can build the Visual Discovery Community Mobile App template?
-The Visual Discovery Community Mobile App template ships as a published prompt you can hand to an AI coding agent such as Claude Code, Codex, Cursor, Windsurf, GitHub Copilot or Gemini CLI. The three live demos were built by Kimi K3.1 Pro in Kimi Code, MiniMax M4 in MiniMax Code and Gemini 4 Neon in Antigravity, each from the same brief. You can also add the template with the VibeFather CLI command and edit it from there.
+### How do I add the Visual Discovery Community Mobile App to my project and host it?
+Run npx vibefather add visual-discovery-community-mobile-app to bring the Visual Discovery Community Mobile App template into your project. The build produces static files in a dist folder with no backend, server code or external APIs, so it can be hosted on any static host. Keep the base path relative and the six photographs in a public images folder referenced by relative paths.
 
 ### How do I build a visual discovery community mobile app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add visual-discovery-community-mobile-app, replace [BRAND], [COMMUNITY_TOPIC], [CITY] and [MEMBER_COUNT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add visual-disco
 The Slow living & home studio club case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Interior & craft community case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Visual Discovery Community Mobile App template use?
-Visual Discovery Community Mobile App is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Visual Discovery Community Mobile App is a single-page website template tailored for showcasing work and personal branding, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Visual Discovery Community Mobile App template free to use?
 Visual Discovery Community Mobile App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

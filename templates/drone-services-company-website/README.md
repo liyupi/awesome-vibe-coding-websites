@@ -16,8 +16,8 @@ To adapt it, change the brand, the service region, the audience and the day rate
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Landing Page](../../types/landing-page.md), [Agency](../../types/agency.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
-| Effects | Parallax, Drag & Physics |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
+| Effects | Drag & Physics, Parallax |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -88,7 +88,7 @@ Copy the prompt from this page or run npx vibefather add drone-services-company-
 The Mountain West surveyor case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Aerial survey company case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Drone Services Company Website template use?
-Drone Services Company Website is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS, React and Motion and parallax and drag & physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Drone Services Company Website is a single-page website template tailored for showcasing work and lead generation, built with React, Tailwind CSS and Motion and drag & physics and parallax. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Drone Services Company Website template for a client or a business?
 The Drone Services Company Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

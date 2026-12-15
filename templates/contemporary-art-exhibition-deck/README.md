@@ -12,7 +12,7 @@ A luminous 12-slide 16:9 interactive curatorial proposal and cultural patronage 
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A regional kunsthalle: set BRAND to your institution, EXHIBITION_TITLE to your season opener, and rewrite the sponsorship tiers for your local patron circle.
-- An architecture biennial: use VENUE_CITY for the pavilion label and replace the floorplan wings with your own venues, capacities and daylight specs.
-- A private gallery pitching a solo show: swap the Nano Banana museum photos for your artist's install shots and rewrite the curatorial statement around one body of work.
-- A cultural foundation seeking corporate partners: keep the budget donut and reach charts, and rework the sponsorship matrix around your symposium and education programs.
+- A kunsthalle or museum: set BRAND to your institution, EXHIBITION_TITLE to your show, and rewrite the five floorplan wings to match your real galleries.
+- An architectural biennial: swap the curatorial chapters for pavilion themes, update VENUE_CITY to the site, and rework the timeline phases for build and opening.
+- A private gallery pitching corporate patrons: replace the sponsorship matrix tiers with your own packages and point CONTACT_EMAIL at your director's inbox.
+- A cultural foundation: keep the audience reach and funding donut slides, set BRAND to the foundation, and adapt the symposium program to your grantee artists.
 
 ## FAQ
 
-### What is included in the Contemporary Art Exhibition Deck template?
-The Contemporary Art Exhibition Deck template is a 12-slide 16:9 curatorial and sponsorship deck for museums, galleries, biennials and cultural foundations. It includes an interactive Exhibition Floorplan with five clickable wings, patron sponsorship tiers, a 240-page catalog breakdown, audience reach charts, production timeline, budget donut, presenter notes with timer, slide overview grid, fullscreen mode and a print stylesheet that outputs one slide per page.
+### What does the Contemporary Art Exhibition Deck template include for pitching exhibitions to sponsors?
+The Contemporary Art Exhibition Deck template is a 12-slide 16:9 curatorial and sponsorship deck. It covers an exhibition cover, curatorial statement with three spatial chapters, materiality and conservation light specs, a chromatic light commission, a clickable floorplan, a print monograph breakdown, symposium voices, audience reach charts, a production timeline, patron tiers, a funding progress donut and a closing patron inquiry. Four original museum photographs anchor the slides.
 
-### How does the interactive Exhibition Floorplan work in this deck?
-Slide 5 of the Contemporary Art Exhibition Deck shows an architectural SVG gallery plan with five clickable wings: Entry Atrium, Monolith Hall, Relief Corridor, Ultramarine Alcove and Reading Room. Clicking a wing updates its dimensions in square meters, featured works count, hourly visitor capacity, daylight control specs and the patron naming opportunity live, so you can walk a sponsor through the space during a pitch.
+### How does the interactive Exhibition Floorplan and Spatial Zoning slide work?
+The floorplan slide in the Contemporary Art Exhibition Deck template is a real architectural SVG gallery plan with five clickable wings: Entry Atrium, Monolith Hall, Relief Corridor, Ultramarine Alcove and Reading Room. Clicking a wing updates its dimensions in square metres, featured works count, hourly visitor capacity, daylight control specs and the patron naming opportunity live, so you can walk a sponsor through the space during a pitch.
 
-### Can I use the Contemporary Art Exhibition Deck for a client exhibition pitch?
-Commercial and client use of the Contemporary Art Exhibition Deck requires Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, while the full prompt and the source code of the demos come with Pro membership.
+### Can I export the Contemporary Art Exhibition Deck as a PDF for a board or sponsor meeting?
+Yes. The Contemporary Art Exhibition Deck template includes a dedicated print stylesheet that outputs exactly one clean 16:9 slide per page with the navigation controls hidden, so you can save the whole deck as a PDF from the browser print dialog. The keyboard, touch, overview grid, speaker notes and fullscreen controls stay for presenting live.
 
-### How do I change the museum name and exhibition title in the deck?
-Set BRAND to your museum or foundation, EXHIBITION_TITLE to your exhibition, VENUE_CITY to the city and wing label, and CONTACT_EMAIL to your patron relations address. The Contemporary Art Exhibition Deck keeps all copy, image paths and links in one content file keyed by section, so you can swap the text without touching components. Rewrite headlines, labels and captions to match your values.
+### How do I customize the Contemporary Art Exhibition Deck for my own museum or gallery?
+Set the four variables: BRAND for your institution name, EXHIBITION_TITLE for the show, VENUE_CITY for the city and wing label, and CONTACT_EMAIL for your patron relations address. Then rewrite the slide copy, floorplan wing specs, patron tiers and speaker notes to match your exhibition, keeping the Swiss grid, ultramarine accent and gallery photography intact.
 
-### Does the Contemporary Art Exhibition Deck export to a PDF for printing?
-Yes. The Contemporary Art Exhibition Deck includes a dedicated print stylesheet that outputs exactly one clean 16:9 slide per page, with the navigation controls hidden. Use your browser's print dialog to save the deck as a PDF for board packets, patron mailings or gallery handouts.
+### Which AI tools can build the Contemporary Art Exhibition Deck, and do I need Pro?
+The live demos of the Contemporary Art Exhibition Deck were built with GPT-6.2 Sol in Codex and Gemini 4 Neon in Antigravity, and you can run the prompt in Claude Code, Cursor, Windsurf or Gemini CLI too. The template is a Pro template: the brief, stack and variables are public, and the full prompt and demo source code come with Pro.
 
 ### How do I build a contemporary art exhibition deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add contemporary-art-exhibition-deck, replace [BRAND], [EXHIBITION_TITLE], [VENUE_CITY] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add contemporary
 The Kunsthalle Nord — Light & Stone case was built by GPT-6.2 Sol in Codex; the Fondazione Vela — Spatial Biennial case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Contemporary Art Exhibition Deck template use?
-Contemporary Art Exhibition Deck is a single-page website template tailored for pitch deck and sponsorship, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Contemporary Art Exhibition Deck is a single-page website template tailored for pitch deck and sponsorship, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Contemporary Art Exhibition Deck template free to use?
 Contemporary Art Exhibition Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

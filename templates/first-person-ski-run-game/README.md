@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A local ski club: set BRAND to the club name, MOUNTAIN_NAME to your home hill and VILLAGE_NAME to the base lodge, then rename the three runs after your actual pistes.
-- A winter sports shop: keep the carving game and replace the trail map labels with your product categories, linking the finish card to a seasonal gear guide.
-- A tourism board for a mountain town: use VILLAGE_NAME for the real village, set ELEVATION_DROP to the valley drop and rewrite the summit copy to invite visitors.
-- A school or university game project: set BRAND to the course name, keep the Blue run as the tutorial and use the ghost replay to show students how physics tuning changes a run.
+- A local ski club: set BRAND to your club name, MOUNTAIN_NAME to your home hill and VILLAGE_NAME to the nearest town, then rename the three runs after your own pistes.
+- A winter sports school: keep the slalom gates and trick scoring but rewrite the finish card copy to invite players to book a lesson, using BRAND and ELEVATION_DROP for the school identity.
+- A mountain tourism board: point VILLAGE_NAME at a real-feeling resort village, use Alpenglow lighting and Snowfall weather to sell the destination, and link the trail map to your visitor info.
+- A game jam or portfolio piece: change BRAND to your studio name, keep the procedural Three.js terrain and ghost replay, and use the trail map modal as a showcase of your run design.
 
 ## FAQ
 
-### What is included in the First-Person Ski Run Game template?
-The First-Person Ski Run Game template is a single-page browser game built with Three.js and React. It includes a procedural alpine mountain with groomed pistes, moguls, pine forests, a moving gondola and a valley village, plus three runs (Blue, Red, Black), timed slalom gates, freeride jumps with trick scoring, a localStorage ghost replay, an SVG trail map, weather and time-of-day toggles, first-person and chase cameras, synthesized wind and carving audio, and keyboard, mouse, gamepad and touch controls.
+### How do I add a ski club or resort branding to the First-Person Ski Run Game?
+The First-Person Ski Run Game template exposes four variables you can set: BRAND for the game title, MOUNTAIN_NAME for the fictional peak, VILLAGE_NAME for the base village, and ELEVATION_DROP for the vertical badge in the HUD. Change these in the content file, then rewrite every headline and label that references the defaults so the trail map, finish card and telemetry bar match your club or resort identity.
 
-### How do I change the mountain name, village and vertical drop in this ski game?
-The First-Person Ski Run Game template exposes four variables: BRAND for the game title, MOUNTAIN_NAME for the fictional peak, VILLAGE_NAME for the base village and ELEVATION_DROP for the HUD badge. Set them in the content file the prompt asks you to keep, and rewrite every headline, label and paragraph that mentions the defaults so the summit vista, trail map and finish card match your own mountain.
+### What do the Blue, Red and Black runs in the First-Person Ski Run Game actually change?
+The First-Person Ski Run Game template ships three runs of rising difficulty: Blue Glacier Cruiser, Red Timber Ridge and Black Ice Chute. Each run sets its own piste markers, gate layout and terrain challenge, so Blue is the gentlest descent and Black is the steepest chute. You can switch between them from the bottom dock or teleport to any start gate from the interactive SVG trail map.
 
-### Can I add a ski club or resort-branded version of this game?
-Yes. The First-Person Ski Run Game template is designed for fictional alpine branding, so you can set BRAND to a ski club or resort name, MOUNTAIN_NAME to your local peak and VILLAGE_NAME to the base town, then rewrite the run names and trail map labels to match. Keep the Blue, Red and Black difficulty structure so players still understand the progression, and avoid naming real resorts or peaks in the copy.
+### Can I change the weather and time of day in the First-Person Ski Run Game?
+Yes. The First-Person Ski Run Game template includes live weather toggles for Bluebird, Snowfall and Fog, plus a time-of-day switch for Morning, Noon and Alpenglow. Both sit in the compact bottom dock alongside the camera, audio and trail map controls, so players can change the light and atmosphere without leaving the slope.
 
-### How does the ghost replay and personal best work in the ski game?
-The First-Person Ski Run Game template saves your fastest descent in localStorage and replays it as a translucent ghost skier on the slope. The HUD shows a ghost split delta against your current run, and the SVG trail map lists saved personal best times and ghost status for each of the three runs. Clearing the finish banner opens a card with your time, gates hit, trick bonus and a new-record badge when you beat the ghost.
+### How does the ghost replay work in the First-Person Ski Run Game?
+The First-Person Ski Run Game template saves your fastest descent to localStorage and replays it as a translucent ghost skier on your next attempt. The HUD shows a ghost split delta so you can see whether you are ahead or behind, and the finish card flags a new-record ghost badge when you beat your saved time. Clearing browser storage resets the ghost.
 
-### Is the First-Person Ski Run Game template free to use?
-The First-Person Ski Run Game template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and play your own version at home. Commercial or client use needs Pro, which also gives you the full prompt and the source code of the demos.
+### Is there a free 3D ski game template I can build with AI?
+The First-Person Ski Run Game is a free template on VibeFather: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and you can add it with npx vibefather add first-person-ski-run-game. Commercial or client use needs Pro, which also unlocks the full prompt and the source code of the live demos built by Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex.
 
 ### How do I build a First-Person ski run game template with AI?
 Copy the prompt from this page or run npx vibefather add first-person-ski-run-game, replace [BRAND], [MOUNTAIN_NAME], [VILLAGE_NAME] and [ELEVATION_DROP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add first-person-ski-run-ga
 The Glacier Line (Kestrel Peak) case was built by GPT-6.2 Sol in Codex; the Crestline Powder (Mount Alabaster) case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the First-Person Ski Run Game template use?
-First-Person Ski Run Game is a single-page website template tailored for play game and entertainment, built with Three.js, React, Vite and Webgl and tactile sound and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+First-Person Ski Run Game is a single-page website template tailored for play game and entertainment, built with React, Three.js, Vite and Webgl and tactile sound and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the First-Person Ski Run Game template for a client or a business?
 The First-Person Ski Run Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

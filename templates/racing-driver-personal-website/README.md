@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A karting or junior formula driver: set DRIVER_NAME, CAR_NUMBER and TEAM_NAME, then swap the eight circuits and results for your own season calendar.
-- A sim racing creator: keep the 3D helmet hero and lap telemetry, and replace the merch SKUs with your streaming setup and sponsor links.
-- A motorsport sponsor deck: use the Season Dashboard and points chart as proof of reach, and rewrite the paddock cards as partnership stories.
-- A racing team's driver roster: duplicate the page per driver, changing SERIES_NAME and liveries so each driver keeps their own season colors.
+- A karting or junior formula driver: set DRIVER_NAME, CAR_NUMBER, TEAM_NAME and SERIES_NAME to your own season, then replace the 8 fictional circuits and results with your real calendar.
+- A sim racing creator: keep the 3D helmet and telemetry lap replay, swap the merch store for your setup and overlay links, and point the Fan Club pass at your community signup.
+- A motorsport sponsor or team page: rewrite the paddock cards as partnership stories, set TEAM_NAME to the outfit, and replace the merch SKUs with team apparel.
+- A racing school or track day business: use the globe calendar for your circuits, relabel the results table as coaching sessions, and use the Fan Club pass as a booking confirmation.
 
 ## FAQ
 
-### What sections does the Racing Driver Personal Website template include?
-The Racing Driver Personal Website template is a single-page site with a draggable 3D helmet hero, a Season Dashboard with a globe circuit calendar, results table and points chart, an On Track lap replay with speed, gear, RPM and G-force readouts, paddock cards, a partner strip, a merch store with a local cart drawer, and a Fan Club pass saved in localStorage.
+### How do I change the driver name, team and car number on the Racing Driver Personal Website?
+The Racing Driver Personal Website template is driven by four variables: DRIVER_NAME, CAR_NUMBER, TEAM_NAME and SERIES_NAME. Set them in the prompt before you generate, or edit the content file afterwards, and the helmet decals, headlines, results table and merch all update. The default values are Kaelen Vance, #47, Voltara Motorsport and Apex World Touring; replace them with your own driver and rewrite any copy that references the defaults.
 
-### How do I change the driver name, car number and team on the Racing Driver Personal Website?
-Set DRIVER_NAME, CAR_NUMBER, TEAM_NAME and SERIES_NAME in the template's content file to your own values. The Racing Driver Personal Website template uses those four variables on the helmet livery decals, headlines, results table and merch, so rewrite every headline, paragraph and label that mentions the default driver, team or series to match.
+### What is the draggable 3D helmet on the Racing Driver Personal Website and how does it morph between liveries?
+The hero of the Racing Driver Personal Website template contains a full-face racing helmet built entirely in code with Three.js, with no model files. You can drag it to spin it, and it morphs smoothly between three season liveries, Cobalt Velocity, Safety Flare and Midnight Carbon, as you scroll or click the livery chips. The car number and racing stripes are drawn as texture decals, so changing CAR_NUMBER changes the helmet.
 
-### Can I use the Racing Driver Personal Website template for a client or commercial project?
-Commercial and client use of the Racing Driver Personal Website template needs Pro. Pro members see the brief, stack and variables publicly and get the full prompt plus the source code of the demos. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only, so a sponsor-facing or client site requires Pro.
+### Does the Racing Driver Personal Website include lap telemetry and race results sections?
+Yes. The Racing Driver Personal Website template includes a Season Dashboard with an interactive code-drawn globe circuit calendar across 8 fictional tracks, a round-by-round results table and a points chart. Below that, an On Track section replays a lap around a code-drawn circuit with live speed, gear, RPM and G-force readouts, scrubbed by scrolling or by dragging a slider. All figures come from fictional data stored in the template.
 
-### How does the 3D helmet and lap telemetry work in the Racing Driver Personal Website?
-The Racing Driver Personal Website template builds a sculpted full-face helmet entirely in Three.js, with no model files, that you drag to spin and that morphs across three season liveries as you scroll or click livery chips. The On Track section scrubs a code-drawn circuit lap replay with live speed, gear, RPM and G-force readouts driven by stored telemetry data.
+### Can I use the Racing Driver Personal Website for a client or a real racing driver?
+The Racing Driver Personal Website is a Pro template, so commercial and client use is covered by Pro. The full prompt, the publicly shown brief, stack and variables, and the demo source code come with Pro membership. Free templates on VibeFather are for personal, non-commercial use only, and every DESIGN.md is free under CC BY-NC 4.0. The demo content is fictional, so swap in real driver, team and series details before publishing.
 
-### How do I add my own race calendar, results and merch to the Racing Driver Personal Website?
-Edit the driver data file in the Racing Driver Personal Website template: it holds the fictional profile stats, eight circuits, round results, points, lap telemetry path, behind-the-scenes stories, partners and store SKUs. Replace those entries with your own season, then check the globe calendar, points chart and cart drawer still read correctly on desktop and at 390px mobile.
+### How do the merch store and Fan Club pass work on the Racing Driver Personal Website?
+The Racing Driver Personal Website template includes a Replica Helmet and Merch store with a working local cart drawer, so visitors can add fictional products and see the cart update without a backend. There is also a Fan Club pass generator that builds a personalised digital pass and saves it in the browser with localStorage. Both are demo features: connect the store to your own checkout and the pass to your mailing list if you want them live.
 
 ### How do I build a racing driver personal website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add racing-driver-personal-website, replace [DRIVER_NAME], [CAR_NUMBER], [TEAM_NAME] and [SERIES_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add racing-drive
 The Tomasz Lind #19 (Nordring Racing) case was built by GPT-6.2 Sol in Codex; the Kaelen Vance #47 (Voltara Motorsport) case was built by Gemini 4 Neon in Antigravity; the Kaelen Vance #47 (Voltara Motorsport) case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Racing Driver Personal Website template use?
-Racing Driver Personal Website is a single-page website template tailored for personal branding and showcase, built with Three.js, React, Vite and Webgl and 3d / webgl and scroll scrub. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Racing Driver Personal Website is a single-page website template tailored for personal branding and showcase, built with React, Three.js, Vite and Webgl and 3d / webgl and scroll scrub. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Racing Driver Personal Website template free to use?
 Racing Driver Personal Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

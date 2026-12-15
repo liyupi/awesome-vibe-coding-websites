@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A newsletter writer: set [BRAND] to your publication, [SAMPLE_SHOW] to your masthead, and use the Widescreen Pull-Quote preset for quote cards.
-- A podcast producer: set [SAMPLE_SHOW] to your series name, [SAMPLE_EP] to the episode label, and pick Studio Obsidian for episode art.
-- A nonfiction author: set [SAMPLE_QUOTE] to a line from your book and [CREDIT] to your name, then export Vertical Story cards.
-- A founder communicator: set [BRAND] to your company, swap the waveform seed per launch, and save each cover to the Saved Episodes Shelf.
+- A newsletter writer: set [BRAND] to your publication, [SAMPLE_SHOW] to its name, and use the Widescreen Pull-Quote preset for a weekly quote card.
+- An interview podcast host: set [SAMPLE_EP] to each episode's label, paste the guest's line into the quote field, and export the Podcast Cover preset.
+- A nonfiction author: choose the Bookcloth Linen theme, set [SAMPLE_QUOTE] to a line from the book, and use the Vertical Story preset for launch posts.
+- A founder sharing talks: keep Studio Obsidian, set [BRAND] to your company, and tune the waveform seed to match each keynote's audio.
 
 ## FAQ
 
-### What can I actually make with the Quote & Podcast Cover PNG Studio template?
-The Quote & Podcast Cover PNG Studio template makes two things: literary pull-quote cards and podcast episode covers. You type a quote or show title, pick one of three aspect presets (Podcast Cover 1200×1200 @ 2x, Widescreen Pull-Quote 1600×900 @ 2x, or Vertical Story 1080×1350 @ 2x), choose a book-press theme, and download a 2x Retina PNG or standalone SVG. It runs entirely in the browser with no backend or external APIs.
+### How do I make a podcast cover with AI that exports a PNG and an SVG?
+The Quote & Podcast Cover PNG Studio template renders each card through one shared SVG generator, so the live preview, the standalone .svg download and the 2x Retina .png export all match exactly. You set the quote, show title, episode badge and aspect preset, then download the PNG or SVG. The demo was built by Gemini 4 Neon in Antigravity, and the full prompt is available to Pro members.
 
-### How does the generative acoustic waveform work on these podcast cover cards?
-The Generative Acoustic Waveform Bar Strip is a seeded bar pattern that draws across the cover. You control the bar seed, the highlight progress and the density, so the same seed always produces the same waveform in the live preview, the SVG download and the 2x PNG export. It is decorative audio art rather than a real waveform reading from an audio file.
+### What aspect ratios and themes does the Quote & Podcast Cover PNG Studio include?
+The Quote & Podcast Cover PNG Studio includes three aspect presets: Podcast Cover at 1200×1200 at 2x, Widescreen Pull-Quote at 1600×900 at 2x, and Vertical Story at 1080×1350 at 2x. It pairs them with five book-press themes: Bookcloth Linen, Studio Obsidian, Terracotta Press, Forest Monograph and Swiss Newsprint. Six curated starter presets let you begin from a finished card.
 
-### Which themes and starter presets come with the Quote & Podcast Cover PNG Studio?
-The Quote & Podcast Cover PNG Studio template includes five book-press themes: Bookcloth Linen, Studio Obsidian, Terracotta Press, Forest Monograph and Swiss Newsprint. It also ships with six curated one-click starter presets, so you can begin from a finished card layout and change the quote copy, guest attribution, show title and episode badge rather than starting from an empty canvas.
+### Can I save the covers I make and come back to them later?
+The Quote & Podcast Cover PNG Studio keeps saved cards in your browser's localStorage on a Saved Episodes Shelf, so they stay on that device and browser between visits. Nothing is sent to a server, which is why the studio works offline. Download the PNG or SVG for anything you want to keep permanently or move to another machine.
 
-### Can I save podcast covers I make and come back to them later?
-Yes. The Quote & Podcast Cover PNG Studio template keeps a Saved Episodes Shelf in your browser's localStorage, so cards you save stay on that device between visits. Because the shelf is local storage rather than an account, it does not sync across browsers or computers, and clearing site data removes the saved cards.
+### How does the generative acoustic waveform work on the podcast covers?
+The Quote & Podcast Cover PNG Studio draws a Generative Acoustic Waveform Bar Strip from a bar seed, so the same seed produces the same waveform every time. You can adjust the seed, the highlight progress and the bar density to suggest an episode's audio shape. The waveform is part of the shared renderer, so it appears identically in the preview, PNG and SVG.
 
-### Is the Quote & Podcast Cover PNG Studio template usable for client work?
-The Quote & Podcast Cover PNG Studio template is a Pro template on VibeFather. The brief, stack and variables are public, while the full prompt and the demo source code come with Pro. Commercial and client use needs Pro, and free templates on VibeFather are licensed for personal, non-commercial use only.
+### Can I use this template for client podcast artwork if I buy Pro?
+Yes. The Quote & Podcast Cover PNG Studio is a Pro template, and Pro covers commercial and client work plus the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. The studio has no backend and no external APIs, so you can export covers for a client's show entirely offline.
 
 ### How do I build a quote & podcast cover PNG studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add quote-podcast-cover-png-studio, replace [BRAND], [BRAND_SLUG], [SAMPLE_SHOW] and [SAMPLE_EP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add quote-podcas
 The PressQuote — Editorial Quote & Podcast Cover Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Quote & Podcast Cover PNG Studio website template use?
-Quote & Podcast Cover PNG Studio is a single-page website template tailored for content creation and design tool, built with Tailwind CSS, React and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Quote & Podcast Cover PNG Studio is a single-page website template tailored for content creation and design tool, built with React, Tailwind CSS and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Quote & Podcast Cover PNG Studio website template free to use?
 Quote & Podcast Cover PNG Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A cold-chain logistics startup: set BRAND and BOT_MODEL to your pallet AMRs and rewrite the sensor stack labels for refrigeration and temperature monitoring.
-- A warehouse automation consultancy: keep the RaaS calculator and change ROUND_LABEL to a client proposal label with your own deployment assumptions.
-- An industrial robotics founder raising a Series A: set HERO_METRIC to your throughput claim and replace the fleet simulator copy with your pilot site layout.
-- A university robotics lab: set BRAND to the lab name and use the sensor stack slide to explain LiDAR layers to grant reviewers and sponsors.
+- A cold-chain logistics startup: set BRAND to your company, BOT_MODEL to your pallet AMR, and swap the simulator warehouse layout for freezer aisles.
+- A warehouse automation consultancy: keep the sensor safety stack slide but replace the RaaS calculator defaults with your client's throughput and labor rates.
+- A robotics hardware maker raising a Series A: set ROUND_LABEL to your stage and HERO_METRIC to your unit's payload or uptime claim.
+- An intralogistics product manager: use the pathfinding simulator to show fleet density limits, then edit speaker notes to match your route-planning talk track.
 
 ## FAQ
 
-### What interactive parts does the Autonomous Warehouse Robotics Deck template include beyond static slides?
-The Autonomous Warehouse Robotics Deck template includes three working slides: a live SVG warehouse fleet pathfinding simulator, a clickable four-layer LiDAR and safety sensor stack schematic, and a live Robot-as-a-Service payback calculator. It also adds keyboard navigation, an overview grid, speaker notes with a timer, fullscreen mode, and single-slide-per-page PDF print export, so the deck behaves like a presentation tool rather than a set of images.
+### What interactive slides come with the Autonomous Warehouse Robotics Deck template?
+The Autonomous Warehouse Robotics Deck template includes three interactive slides: a live SVG warehouse fleet pathfinding simulator, a clickable four-layer LiDAR and safety sensor stack schematic, and a live Robot-as-a-Service unit-economics payback calculator. The deck also has keyboard navigation, an overview grid, speaker notes with a timer, fullscreen mode and single-slide-per-page PDF print export across its 10 slides.
 
-### How do I change the robot model, company name and funding round in the robotics pitch deck?
-Set BRAND to your robotics company name, BRAND_SLUG to the lowercase handle used in email and domain references, BOT_MODEL to your flagship chassis, ROUND_LABEL to the funding stage eyebrow, and HERO_METRIC to your headline proof point. All slide copy, telemetry datasets, calculator defaults and speaker notes live in one content file, so the deck updates without touching the layout, colors or motion.
+### How do I change the robotics company name and robot model in this investor deck?
+Set the BRAND variable to your robotics company name, BRAND_SLUG to your lowercase handle, BOT_MODEL to your flagship chassis name, ROUND_LABEL to your funding stage and HERO_METRIC to your headline performance claim. The deck copy is keyed off these variables in one content file, so changing them updates the cover, slide headlines, simulator labels and calculator defaults together.
 
-### Can I use the Autonomous Warehouse Robotics Deck for a client pitch or an investor meeting?
-The Autonomous Warehouse Robotics Deck is a Pro template, so commercial and client use is covered. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
+### Can I use the Autonomous Warehouse Robotics Deck for a client pitch?
+Commercial and client use of the Autonomous Warehouse Robotics Deck requires Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro.
 
-### How do I export the robotics deck to PDF with one slide per page?
-The Autonomous Warehouse Robotics Deck template ships a dedicated print stylesheet that hides the top bar, bottom rail, modals and notes drawer, then renders every slide in sequence at exact 16:9 landscape page size with a page break after each. Use your browser's print dialog and save as PDF to get a clean single-slide-per-page handout for investor follow-ups.
+### How does the RaaS payback calculator in the warehouse robotics deck work?
+The RaaS payback calculator slide lets you model Robot-as-a-Service unit economics live during the pitch. Its formula defaults live in the deck's central content file alongside the telemetry datasets, so you can adjust the assumptions to match your fleet pricing and warehouse throughput before presenting. The calculator updates payback months as you change the inputs.
 
-### Which AI coding agents can build a robotics investor deck like this one?
-The two live demos of the Autonomous Warehouse Robotics Deck were built by Gemini 4 Neon in Antigravity and GLM-5.4 in ZCode. You can paste the published prompt into other coding agents too, such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. The prompt fixes the stack, palette and interactive slides, so the agent follows a tested structure instead of inventing one.
+### How do I export the Autonomous Warehouse Robotics Deck to PDF?
+The Autonomous Warehouse Robotics Deck template includes a dedicated print stylesheet that hides the top bar, bottom rail, modals and notes drawer. Printing from the browser renders every slide sequentially at exact 16:9 landscape page dimensions with a page break after each slide, giving you a single-slide-per-page PDF of the full 10-slide presentation.
 
 ### How do I build an autonomous warehouse robotics deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add autonomous-warehouse-robotics-deck, replace [BRAND], [BRAND_SLUG], [BOT_MODEL] and [ROUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add autonomous-w
 The KinetiGrid — Cold-Chain Pallet AMRs case was built by GLM-5.4 in ZCode; the VektorLift — Autonomous Fulfillment Fleet case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Autonomous Warehouse Robotics Deck template use?
-Autonomous Warehouse Robotics Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Autonomous Warehouse Robotics Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Autonomous Warehouse Robotics Deck template free to use?
 Autonomous Warehouse Robotics Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

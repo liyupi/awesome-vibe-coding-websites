@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hollow-board shaper in Cornwall: set COAST_LOCATION to your bay, TIMBER_SOURCE to local cedar, and swap the four photos for your own glassing and shaping shots.
-- A wooden paddle and handplane maker: keep the volume calculator, relabel the board models as paddle lengths, and rewrite the anatomy section for your own construction.
-- A surf school or coastal rental shop: use the commission estimator as a custom order enquiry, set BUILD_LEAD to your turnaround, and point the saved quiver configs at your booking inbox.
-- An eco-conscious surf brand: set BRAND and HEAD_SHAPER, keep the zero-foam story, and replace the timber strip layouts with the woods and offcuts your workshop actually uses.
+- A hollow-timber board builder: set BRAND and TIMBER_SOURCE to your woods, replace the four photos with your own boards, and point the commission estimator at your BUILD_LEAD.
+- A coastal woodworking atelier: keep the Hollow-Chamber Anatomy cutaway but rewrite the board models as furniture or canoe commissions and set COAST_LOCATION to your workshop town.
+- A surf school or coastal lodge: set BRAND to the school, swap the volume calculator copy for lesson and board-hire details, and use the estimator as a booking enquiry form.
+- A solo shaper starting out: set HEAD_SHAPER to your name, keep one or two board models, and shorten BUILD_LEAD to your actual turnaround for custom orders.
 
 ## FAQ
 
-### How does the board outline and liter-volume calculator work on the wooden surfboard studio template?
-The Custom Wooden Surfboard Shaper Studio template includes an interactive Board Outline and Liter-Volume Calculator that draws a live orthographic SVG outline as visitors adjust board dimensions. Surfers see the template shape update and the volume in liters calculated from the entered length, width and thickness, so they can compare a board against the four models stored in the content file before requesting a commission.
+### What does the Custom Wooden Surfboard Shaper Studio template include?
+The Custom Wooden Surfboard Shaper Studio template is a one-page coastal craft site with four natural-light photographs, an interactive Board Outline and Liter-Volume Calculator that draws live orthographic SVG board templates, a Hollow-Chamber Anatomy cutaway, and a Custom Shaping Bay commission estimator. It runs on Vite, React, TypeScript and Tailwind CSS, and it saves custom quiver configurations in the browser's local storage.
 
-### Can I use the Custom Wooden Surfboard Shaper Studio template for my own surfboard business?
-The Custom Wooden Surfboard Shaper Studio template is a Pro template, so commercial and client use requires Pro access. Pro members get the full prompt and the source code of the demos, which they can rebrand for their own shaping studio. Free prompts and every DESIGN.md on VibeFather are for personal, non-commercial use under CC BY-NC 4.0.
+### Can the volume calculator and commission estimator be adapted to my own board models and build times?
+Yes. The Custom Wooden Surfboard Shaper Studio template keeps four board models, the liter-volume formulas, three timber strip layouts and the hollow-chamber specs in one content file, and the commission summary reads the BUILD_LEAD variable. Replace the board models and formulas with your own shapes, set BUILD_LEAD to your real lead time, and the calculator and estimator follow.
+
+### How do I make a wooden surfboard website with AI?
+Start from the Custom Wooden Surfboard Shaper Studio prompt and give it to an AI coding agent such as Claude Code, Codex, Cursor or Windsurf. The prompt already fixes the layout, the Salt Chalk, Deep Pacific Teal and Western Red Cedar palette, the four photographs and the calculator behaviour, so the agent builds a working coastal craft site rather than a blank page. Then set BRAND, COAST_LOCATION, HEAD_SHAPER, TIMBER_SOURCE and BUILD_LEAD to your studio.
+
+### Who is the Custom Wooden Surfboard Shaper Studio template for?
+The Custom Wooden Surfboard Shaper Studio template suits independent wooden surfboard shapers, hollow-timber board builders and small coastal craft studios that take commissions. It is written for dedicated surfers and eco-conscious watermen who want to specify board length, liter volume and timber inlay before ordering. A studio selling stock boards rather than bespoke commissions would need to rework the commission estimator into a product list.
 
 ### What should I change first in the Custom Wooden Surfboard Shaper Studio template?
-Start with the five variables: set BRAND to your studio name, COAST_LOCATION to your bay and region, HEAD_SHAPER to the shaper names, TIMBER_SOURCE to the woods you build with, and BUILD_LEAD to your real allocation time. Then rewrite the headlines and paragraphs in the content file to match, and replace the four coastal photographs with images of your own boards and shaping bay.
-
-### How do I add a commission request form to the Custom Wooden Surfboard Shaper Studio template?
-The Custom Wooden Surfboard Shaper Studio template ships with a Custom Shaping Bay commission estimator that saves quiver configurations in local storage, but it has no backend. To take real orders, connect the estimator's submit action to a form service or your own endpoint, and include the saved board length, volume and timber inlay choices in the request so you receive the full specification.
-
-### Which AI coding tools can build the Custom Wooden Surfboard Shaper Studio template?
-The two live demos of the Custom Wooden Surfboard Shaper Studio template were built by Gemini 4 Neon in Antigravity and by GLM-5.4 in ZCode. The published prompt is plain text, so you can also paste it into Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. VibeFather has comparison pages for these tools if you want to see how each one handles a build.
+Set the five variables first: BRAND for your studio name, COAST_LOCATION for the masthead subtitle, HEAD_SHAPER for the shaper names, TIMBER_SOURCE for your signature woods, and BUILD_LEAD for your real allocation time. Then swap the four photographs for your own boards, shavings and glassing shots, and rewrite the headlines and paragraphs so they describe your shaping bay rather than the default Mendocino studio.
 
 ### How do I build a custom wooden surfboard shaper studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add custom-wooden-surfboard-shaper-studio, replace [BRAND], [COAST_LOCATION], [HEAD_SHAPER] and [TIMBER_SOURCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add custom-woode
 The Tidewood Craft — Coastal Cedar Surfboards case was built by GLM-5.4 in ZCode; the Saltgrain Boards — Hollow Timber Shapers case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Custom Wooden Surfboard Shaper Studio website template use?
-Custom Wooden Surfboard Shaper Studio is a single-page website template tailored for commission and craft atelier, built with Tailwind CSS, React and Vite and calculator, interactive configurator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Custom Wooden Surfboard Shaper Studio is a single-page website template tailored for commission and craft atelier, built with React, Tailwind CSS and Vite and calculator, interactive configurator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Custom Wooden Surfboard Shaper Studio website template free to use?
 Custom Wooden Surfboard Shaper Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

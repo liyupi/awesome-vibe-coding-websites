@@ -74,27 +74,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An agency pipeline: set BRAND to your studio name, FOCUS to retainer work and rename the five stages to match your pitch-to-signed process.
-- A hardware startup: fill TEAM and FOCUS with your product line, then swap the seeded deals and owners for your real reps and accounts.
-- A freelance consultant: set CURRENCY to your billing code and trim the owners list to yourself, keeping the drawer notes as a client log.
-- A regional distributor: rename stages to quote, sample, order and delivery, and relabel the revenue chart months to your fiscal calendar.
+- An indie founder selling a single product: set BRAND to your product name, FOCUS to what you sell, and trim the seeded deals to your real prospects before sharing a demo link.
+- A small agency tracking client work: set TEAM to the agency, rewrite deal titles as retainer or project names, and use the owners as account leads on the pipeline kanban.
+- A B2B hardware or supply sales team: set FOCUS to your product line and CURRENCY to your market's code so deal values, totals and chart ticks read correctly.
+- A sales trainer or consultant showing CRM practice: keep the invented seed data, rename stages to your method's steps, and walk clients through the deal drawer and activity timeline.
 
 ## FAQ
 
 ### What does the Sales CRM Dashboard template actually include?
-The Sales CRM Dashboard template is a single-page CRM app with a five-stage pipeline kanban, a contacts table with sortable columns and owner and status filters, a deal drawer with an activity timeline and inline-editable fields, and an insights view with a revenue-by-month bar chart, stage distribution and top deals. About forty invented companies and deals are seeded on first load.
+The Sales CRM Dashboard template is a single-page CRM app with four working screens: a five-stage pipeline kanban with drag-and-drop deal cards, a contacts table with sortable columns, text search and owner and status filters, a deal drawer with inline-editable fields, notes and an activity timeline, and an insights view with a revenue-by-month bar chart, stage distribution and top deals. About forty invented companies and deals are seeded on first load.
 
-### How do I change the deals, owners and pipeline stages to match my business?
-The Sales CRM Dashboard template reads stages, owners, seed companies, deals, activities and chart labels from one content file, so you edit the stages list, the owners and the seed data there and every view follows. Set TEAM, BRAND, FOCUS and CURRENCY in the variables, then rewrite the copy in the same file.
-
-### Do the drag-and-drop moves and edits in the Sales CRM Dashboard template survive a page reload?
-Yes. Every change in the Sales CRM Dashboard template persists to localStorage: a stage move, a new note, an edited deal value or a won toggle all survive reload. Data is keyed by the brand name, and a Reset demo data button returns the app to its seeded state at any time.
+### Does the Sales CRM Dashboard save my changes after I reload the page?
+Yes. The Sales CRM Dashboard template keeps the whole dataset in localStorage under a key built from your brand name, so a stage move, a note, an edited deal value or a contact filter survives a reload. A Reset demo data button restores the seeded deals and contacts whenever you want a clean start, and nothing is sent to a server.
 
 ### Can I use the Sales CRM Dashboard template for a client project?
-The Sales CRM Dashboard template is a Pro template, and commercial or client work needs Pro. Pro shows the brief, stack and variables publicly and gives members the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+Commercial and client use of the Sales CRM Dashboard template needs a Pro membership, which also gives you the full prompt and the source code of the demos. The published brief, stack and variables are visible to everyone, while the prompt itself and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### Are there CRM dashboard examples I can open before building my own?
-Five live demos of the Sales CRM Dashboard template are published, built from the same prompt by GLM-5.3, DeepSeek V4.1 Flash, MiniMax M4, Kimi K3.1 Pro and GLM-5.4. Four show a B2B sales team CRM and one shows an agency pipeline CRM, so you can compare how each model handled the kanban, table and charts.
+### Which parts of the Sales CRM Dashboard do I change to make it my own CRM?
+Four variables drive the Sales CRM Dashboard template: BRAND sets the app name and storage key, TEAM sets the company using the CRM, FOCUS sets what they sell and shapes the seed company names and deal titles, and CURRENCY sets money formatting across values, totals and chart ticks. Stages, owners, seed data and chart labels all read from one content file, so swapping the variables and rewriting that copy is enough.
+
+### How do I change the pipeline stages or the deal fields in the Sales CRM Dashboard?
+Pipeline stages, owners, seed deals and chart labels for the Sales CRM Dashboard template live in one typed content file, so you edit the stage list there and the kanban columns, stage distribution chart and deal drawer follow. Deal fields such as company, value, owner and age are seeded from the same file, and every change you make in the app persists to localStorage.
 
 ### How do I build a sales CRM dashboard template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add sales-crm-dashboard, replace [BRAND], [TEAM], [FOCUS] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -103,7 +103,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add sales-crm-da
 The B2B sales team CRM case was built by MiniMax M4 in MiniMax Code; the B2B sales team CRM case was built by GLM-5.4 in ZCode; the B2B sales team CRM case was built by Kimi K3.1 Pro in Kimi Code; the Agency pipeline CRM case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the B2B sales team CRM case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Sales CRM Dashboard template use?
-Sales CRM Dashboard is a single-page website template tailored for data & metrics, built with Tailwind CSS, React and Motion and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Sales CRM Dashboard is a single-page website template tailored for data & metrics, built with React, Tailwind CSS and Motion and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Sales CRM Dashboard template free to use?
 Sales CRM Dashboard is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

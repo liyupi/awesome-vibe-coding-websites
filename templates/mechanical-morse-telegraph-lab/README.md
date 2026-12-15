@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A museum exhibit: set [BRAND] to the collection name, load a historic callsign into [CALLSIGN], and leave the straight-key and decoder running as a hands-on station.
-- An amateur radio club: put the club callsign in [CALLSIGN], set [DEFAULT_WPM] to your practice speed, and use the beacon presets for weekly sending drills.
-- A classroom teacher: set [BRAND] to your course, lower [DEFAULT_WPM] for beginners, and use the Morse reference matrix as a clickable alphabet during lessons.
-- An audio or interaction design portfolio: keep the brass workbench, set [BRAND] to your studio, and tune [DEFAULT_FREQ] to the sidetone pitch you want visitors to hear first.
+- An amateur radio club: set [BRAND] to your club name, [CALLSIGN] to your club call, and adjust [DEFAULT_WPM] to the speed you teach beginners at.
+- A science museum kiosk: keep the brass key and paper-tape strip, set [CALLSIGN] to a short visitor message, and lower [DEFAULT_FREQ] for quieter rooms.
+- A Morse code tutor: set [BRAND] to your course name, use the beacon transmitter for practice drills, and set [DEFAULT_WPM] to the student's starting speed.
+- An audio synthesis portfolio piece: set [BRAND] to your studio, tune [DEFAULT_FREQ] to your preferred tone, and show the CW sidetone and relay clack as your work.
 
 ## FAQ
 
-### How does the Morse code decoder on the Mechanical Morse Telegraph Lab actually work?
-The Mechanical Morse Telegraph Lab decoder reads each keying pulse in real time and adapts its timing to how fast you send, so dots and dashes become ASCII copy without you setting a speed first. The decoded text appears beside the moving cream paper-tape strip, which inks the same pulses as they happen. You can key with the brass straight-key lever on Space or a mouse and touch hold, or switch to the iambic paddle on Z for dots and X for dashes.
+### How do I change the brand name, callsign and default speed in the Mechanical Morse Telegraph Lab?
+The Mechanical Morse Telegraph Lab template exposes four variables: BRAND engraves the brass serial nameplate, CALLSIGN loads the beacon transmitter input, DEFAULT_FREQ sets the sidetone pitch label and DEFAULT_WPM sets the starting keying speed. Edit them in the content file, then rewrite every headline and label that references the defaults so the copy matches your own call sign and settings.
 
-### Can I use the Mechanical Morse Telegraph Lab to practice sending a callsign for amateur radio?
-The Mechanical Morse Telegraph Lab includes a Text-to-CW Automated Beacon Transmitter with rotary speed and Farnsworth spacing dials and quick maritime and aviation callsign presets. Load your own practice message into the transmitter input, set the words-per-minute dial between 8 and 32, and the beacon keys the sidetone for you. You can also key the same message by hand on the straight-key or iambic paddle and compare your timing with the decoded output.
+### What can I actually do in the Mechanical Morse Telegraph Lab besides press the key?
+The Mechanical Morse Telegraph Lab template is a working telegraph bench. Hold the machined brass straight-key lever with Space or mouse and touch, or switch to the dual-lever iambic paddle for Z dots and X dashes. A Web Audio CW sidetone runs from 400 to 900 Hz, the cream paper-tape strip inks every pulse, a timing-adaptive decoder prints ASCII, and the beacon transmitter sends typed text at 8 to 32 WPM with Farnsworth spacing.
 
-### What can I change in the Mechanical Morse Telegraph Lab to make it my own telegraph bench?
-The Mechanical Morse Telegraph Lab keeps its copy, image paths and links in one content file, so you can swap the brand name engraved on the brass serial nameplate, the default beacon message, the starting sidetone pitch and the starting keying speed without touching layout or motion. The prompt lists those as variables for brand, callsign, default frequency and default words per minute, and asks you to rewrite every headline and label to match your values.
+### Is the Morse code sound in the Mechanical Morse Telegraph Lab a real audio file?
+No audio files ship with the Mechanical Morse Telegraph Lab template. Every CW sidetone and relay clack is synthesized in the browser with the Web Audio API, starting only after the first user gesture. The oscillator gain uses short attack and release ramps so keying does not click, and a persistent Mute toggle plus volume dial sit in the top bench bar.
 
-### Can I change the sidetone pitch and mute the sound on the Mechanical Morse Telegraph Lab?
-The Mechanical Morse Telegraph Lab has a sidetone pitch dial that runs from 400 to 900 Hz and a Mute toggle in the top bench bar. All CW audio and the soft relay click are synthesized with the Web Audio API, so there are no audio files to load, and the oscillator starts only after your first click or key press. The gain uses a smooth raised-cosine envelope so keying does not produce audio clicks.
+### Can I use the Mechanical Morse Telegraph Lab template for a museum exhibit or a teaching demo?
+The Mechanical Morse Telegraph Lab template suits educators, interaction designers and hardware enthusiasts who want a hands-on Morse and CW demonstration. Its International Morse reference matrix keys any character on click, which makes it usable as a teaching aid. Free template prompts and DESIGN.md files are for personal, non-commercial use; running it for a museum, school or client needs Pro, which also includes the demo source code.
 
-### Is the Mechanical Morse Telegraph Lab useful for teaching Morse code in a classroom or workshop?
-The Mechanical Morse Telegraph Lab suits educators and amateur radio learners because the interactive International Morse reference matrix keys any character on click, and the paper-tape strip and decoder show the result of each press immediately. Students can start on the straight-key lever, move to the iambic paddle, then use the automated beacon transmitter to hear a correct message at a chosen speed and spacing before sending it themselves.
+### How do I install the Mechanical Morse Telegraph Lab template in my project?
+Run npx vibefather add mechanical-morse-telegraph-lab to pull the Mechanical Morse Telegraph Lab template into your project. The build is Vite with React and Tailwind CSS and produces static files in dist, so it deploys to any static host with no backend and no external APIs. Pro members get the full prompt and the demo source code; the brief, stack and variables are public.
 
 ### How do I build a mechanical morse telegraph lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-morse-telegraph-lab, replace [BRAND], [CALLSIGN], [DEFAULT_FREQ] and [DEFAULT_WPM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-m
 The BrassKey — Mechanical CW Telegraph & Paper-Tape Lab case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Mechanical Morse Telegraph Lab website template use?
-Mechanical Morse Telegraph Lab is a single-page website template tailored for interactive tool and sound lab, built with Tailwind CSS, React and Vite and tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mechanical Morse Telegraph Lab is a single-page website template tailored for interactive tool and sound lab, built with React, Tailwind CSS and Vite and tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Mechanical Morse Telegraph Lab website template free to use?
 Mechanical Morse Telegraph Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

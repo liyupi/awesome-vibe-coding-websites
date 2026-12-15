@@ -12,7 +12,7 @@ Data Scientist ML Engineer Resume is a Swiss-typographic dual-mode curriculum vi
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An applied scientist moving into LLM inference: set PRIMARY_SPECIALTY to your track, rewrite the four KPI blocks with your own latency and eval numbers, and tag each role accordingly.
-- A data leader targeting staff roles: keep the publications ledger, replace the open-source entries with your team's shipped systems, and expand the skills matrix toward production infrastructure.
-- A computer vision engineer: point the domain filter at Computer Vision, swap the ranking benchmarks for precision-recall sparklines, and rewrite the architecture notes for your detection or imaging pipelines.
-- A new PhD on the job market: shorten the experience timeline to one or two roles, lead with the publications and education blocks, and keep the print mode to a single page.
+- An applied scientist moving from research to industry: set the headline to your specialization, rewrite the three roles around production metrics and swap the publications ledger for your papers.
+- A data leader targeting staff or principal roles: raise the impact strip to org-level outcomes, expand the MLOps filter entries and replace the skills matrix with platform and team-scaling work.
+- A computer vision engineer: set the primary specialty to vision, lead the experience entries with detection and imaging systems, and keep the Computer Vision filter as the default reading path.
+- A new-graduate ML candidate: keep the print mode for applications, use the open-source exhibits ledger for course projects and internships, and shorten the experience timeline to two entries.
 
 ## FAQ
 
-### How does the ATS-Safe Print Mode differ from the interactive portfolio view?
-The Data Scientist ML Engineer Resume template has two modes. Interactive Portfolio Mode keeps the skill filter pills, expandable architecture notes, SVG benchmark bars and BibTeX copy buttons. ATS-Safe Print Mode hides the sticky control bar and every interactive element, then reflows the content into a single black-and-white column with strict print pagination rules, so Print / Save PDF produces a clean one-to-two page document that applicant tracking systems can read.
+### How does the ATS-Safe Print Mode differ from Interactive Portfolio Mode?
+The Data Scientist ML Engineer Resume template has two modes on one page. Interactive Portfolio Mode keeps the sticky control bar, domain filter pills, expandable system architecture notes and inline SVG benchmark charts. ATS-Safe Print Mode strips that chrome into a black-and-white single-column document with strict print pagination rules, so Print / Save PDF produces a clean ATS-readable file. The toggle sits in the top control bar and disappears when printing.
 
-### What can hiring managers actually filter or inspect on this ML engineer resume?
-Hiring managers can filter experience entries by domain using the pill strip: All, LLM Inference, Ranking & RecSys, Computer Vision and MLOps. Each role carries matching domain tags, and an Inspect Architecture & Eval Metrics accordion opens inline SVG latency and throughput charts plus ablation summaries. The publications ledger lets readers copy BibTeX snippets, and the header offers one-click Copy Email and Copy Markdown CV.
+### What do the domain skill filters actually change on the resume?
+The Domain Filter pill strip in the Data Scientist ML Engineer Resume template covers All, LLM Inference, Ranking & RecSys, Computer Vision and MLOps. Selecting a domain highlights the matching experience entries and their tags, so a hiring manager reading for ranking systems sees the Verve Commerce role and its NDCG work first. The filter is interactive only and has no effect on the printed ATS document.
 
-### How do I change the candidate name, headline and specialty in the prompt?
-The Data Scientist ML Engineer Resume prompt exposes five variables: CANDIDATE_NAME, HEADLINE, LOCATION, EMAIL and PRIMARY_SPECIALTY. Replace the defaults, then rewrite every headline, paragraph and label that referenced the original values, keeping the same length, tone and structure. The prompt asks you to keep all copy in one content file so the text can be swapped later without touching layout components.
+### Can I copy the resume as Markdown or BibTeX instead of sending a PDF?
+Yes. The Data Scientist ML Engineer Resume template includes a Copy Markdown CV action in the control bar that puts a plain-text resume on the clipboard, and a Copy Email action for the contact address. Each publication and open-source exhibit in the Selected Research Publications ledger has its own Copy BibTeX control. All three work in the browser with no backend, so they run on static hosting.
+
+### What do I need to change to make this resume my own?
+Set the prompt variables for candidate name, headline, location and work mode, contact email and primary specialty, then rewrite the copy that follows from them: the four-metric impact strip, the three experience entries at invented firms, the publications ledger, the skills matrix and the education block. Keep the Swiss layout, type and motion as described. The template keeps all copy in one content file so sections can be swapped without touching components.
 
 ### Is the Data Scientist ML Engineer Resume template free to use?
-The Data Scientist ML Engineer Resume template is free. Its prompt and DESIGN.md are available under CC BY-NC 4.0 for personal, non-commercial use. Commercial use, client work and the source code of the demos require a VibeFather Pro license. The live demo was built by Gemini 4 Neon in Antigravity from the published prompt.
-
-### Which AI coding agents can I use to build this resume template?
-The Data Scientist ML Engineer Resume prompt is written for any AI coding agent that can run a Vite project, including Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI. The published demo was generated by Gemini 4 Neon in Antigravity. The stack is Vite, React, TypeScript and Tailwind CSS with self-hosted fonts, and the build outputs static files with no backend or external APIs.
+The Data Scientist ML Engineer Resume template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, including building a resume site for a paying client, needs a VibeFather Pro license. The demo was built with Gemini 4 Neon in Antigravity, and you can rebuild it with Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI.
 
 ### How do I build a data scientist ML engineer resume template with AI?
 Copy the prompt from this page or run npx vibefather add data-scientist-ml-engineer-resume, replace [CANDIDATE_NAME], [HEADLINE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the prompt from this page or run npx vibefather add data-scientist-ml-engin
 The Dr. Priya Nair — Staff ML Engineer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Data Scientist ML Engineer Resume template use?
-Data Scientist ML Engineer Resume is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Data Scientist ML Engineer Resume is a single-page website template tailored for showcasing work and personal branding, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Data Scientist ML Engineer Resume template for a client or a business?
 The Data Scientist ML Engineer Resume template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

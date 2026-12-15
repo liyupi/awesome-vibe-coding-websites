@@ -12,7 +12,7 @@ An immersive browser-native spatial soundstage built on the Web Audio API's `Pan
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Tactile UI](../../types/tactile-ui.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md), [Tactile](../../styles/tactile.md) |
 | Effects | Tactile Sound, Micro-interactions, Canvas Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A game audio studio: set BRAND to your studio, rename the four stems to your in-game ambience layers and use the saved scenes as spatial mix presets for level reviews.
-- An ambient musician: keep the harp ostinato and cello drone, lower the sub pulse, and set SCENE_DEFAULT to your album's listening room name.
-- A Web Audio workshop: set ENGINE_BADGE to your course spec and use the elevation sliders and ear meters to demonstrate HRTF panning live in class.
-- A spatial computing demo booth: set HEADPHONE_TIP to your booth instructions and save a few scenes so visitors can compare front, side and behind placements quickly.
+- An ambient music label: set BRAND to your imprint, rename the four stems to your release names, and save each spatial mix as a scene preset for listeners.
+- A game audio portfolio: use the four orb positions to demo weapon, weather and ambience layers, and export scene JSON as sample spatial layouts for clients.
+- A sound design classroom: keep the ear meters and elevation sliders visible, label each stem with a lesson term, and save student mixes to localStorage for review.
+- A meditation app landing page: set SCENE_DEFAULT to a calm preset, soften the reverb default, and point the headphone tip at your guided listening session.
 
 ## FAQ
 
-### How does the 3D Binaural Spatial Audio HRTF Stage make sound move around my head?
-The 3D Binaural Spatial Audio HRTF Stage routes four synthesized acoustic stems through Web Audio PannerNode nodes set to HRTF panning and inverse distance attenuation. Dragging a glowing orb around the central listener head changes its 3D position, so the sound shifts left, right, closer, farther and behind you in real time. Headphones are recommended to hear the 360-degree binaural cues clearly.
+### How does the 3D Binaural Spatial Audio HRTF Stage make sound travel around my head?
+The 3D Binaural Spatial Audio HRTF Stage routes four synthesized stems through Web Audio PannerNode nodes set to HRTF panning with inverse distance attenuation. Dragging an orb around the listener head updates its 3D position and the listener yaw, so you hear the source move left, right, closer, farther and behind you. Elevation sliders add height from -45 to +45 degrees, and the Left/Right ear meters show the binaural balance.
 
-### What are the four acoustic stems in the 3D Binaural Spatial Audio HRTF Stage?
-The 3D Binaural Spatial Audio HRTF Stage synthesizes four stems in the browser with no external audio files: Warm Cello Drone, Gentle Rain Chimes, Plucked Harp Ostinato and Analog Sub Pulse. Each stem has its own glowing orb on the polar radar, so you can drag them independently around the listener and hear the mix change as you move them.
+### What audio stems are included and do I need to upload any sound files?
+The 3D Binaural Spatial Audio HRTF Stage synthesizes all four stems in the browser with no external audio files: a Warm Cello Fifth Drone, Filtered Rain and Wind Chimes, a Plucked Pentatonic Harp Arpeggio, and a Soft Analog Sub Pulse. You can drag each orb to reposition its source, change its elevation, toggle Smooth Auto-Orbit, and dial Room Reverb Wetness to shape the shared reverb send.
 
-### Can I save a custom spatial mix in the 3D Binaural Spatial Audio HRTF Stage?
-Yes. The 3D Binaural Spatial Audio HRTF Stage saves custom spatial scenes in localStorage. After positioning the orbs, adjusting per-source elevation, room reverb wetness and auto-orbit, you can store the scene and reload it later. The exported scene JSON filename uses the lowercase brand handle, which defaults to aurafield.
+### Can I save my own spatial audio mix and reopen it later?
+The 3D Binaural Spatial Audio HRTF Stage saves custom spatial scenes in localStorage, so a mix you build stays in the browser between visits. Each saved scene captures the source positions, elevation settings and reverb wetness. The template also exports scene JSON named from the BRAND_SLUG variable, which you can use as a starting preset in a project or share with collaborators.
 
-### What can I change first in the 3D Binaural Spatial Audio HRTF Stage template?
-Start with the brand variables: set BRAND to your studio name, SCENE_DEFAULT to the preset label you want loaded first, ENGINE_BADGE to your DSP spec and HEADPHONE_TIP to your listening note. The default brand is AuraField and the default scene is Nocturne Chamber. Keep the copy in one content file so headlines and labels can be swapped without touching components.
+### How do I rebrand the spatial audio stage for my own studio or sound project?
+Set BRAND to your studio name, BRAND_SLUG to your domain handle for exported scene filenames, SCENE_DEFAULT to your opening preset label, ENGINE_BADGE to your DSP spec line, and HEADPHONE_TIP to your listening note. All copy lives in one content file keyed by section, so you can rewrite the headlines and labels without touching the spatial audio engine or the polar Canvas rendering.
 
-### Can I use the 3D Binaural Spatial Audio HRTF Stage for a client project?
-The 3D Binaural Spatial Audio HRTF Stage is a Pro template. Commercial and client use requires Pro, while free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Pro members see the full prompt and get the source code of the demos, so you can adapt the stage for a client's spatial audio product.
+### What should I check before using the 3D Binaural Spatial Audio HRTF Stage on a client project?
+The 3D Binaural Spatial Audio HRTF Stage is a Pro template, so commercial and client use requires Pro, and the demo source code comes with Pro. Test the drag interaction and ear meters on phones and tablets, confirm the headphone prompt reads clearly, and check that the polar Canvas and reverb controls stay usable at small widths. The site is English-only and needs no backend or external APIs.
 
 ### How do I build a 3D binaural spatial audio HRTF stage website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-binaural-spatial-audio-hrtf-stage, replace [BRAND], [BRAND_SLUG], [SCENE_DEFAULT] and [ENGINE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-binaural-
 The AuraField — 3D Binaural HRTF Spatial Soundstage case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D Binaural Spatial Audio HRTF Stage website template use?
-3D Binaural Spatial Audio HRTF Stage is a single-page website template tailored for music tool and interactive demo, built with Tailwind CSS, React and Vite and tactile sound, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Binaural Spatial Audio HRTF Stage is a single-page website template tailored for music tool and interactive demo, built with React, Tailwind CSS and Vite and tactile sound, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Binaural Spatial Audio HRTF Stage website template free to use?
 3D Binaural Spatial Audio HRTF Stage is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ A crisp, responsive cloud storage and creative asset file manager web app seeded
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [WebApp SaaS](../../types/webapp-saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design agency: set BRAND and WORKSPACE_NAME to your studio, then rewrite the seeded folder tree and sample files to match your real client and campaign structure.
-- A SaaS product team: raise STORAGE_LIMIT_GB to your plan cap and relabel the file-type filter chips for specs, sheets and decks instead of design assets.
-- An indie builder shipping a demo: keep the fictional workspace but swap USER_NAME and the 16 sample files so the empty-free first load shows your own product's documents.
-- A freelance creative director: set USER_NAME to your name, trim the Shared with Team view and keep Starred and Recent as the main daily views.
+- A design agency: set [BRAND] to your studio name, [WORKSPACE_NAME] to your client workspace, and rename the nested folder tree to match your brand systems, decks and contracts.
+- A SaaS product team: set [USER_NAME] to the signed-in teammate, [STORAGE_LIMIT_GB] to your plan cap, and swap the sample files for product specs, sheets and roadmap decks.
+- An enterprise portal: keep the minimal Swiss palette, set [BRAND] to your department name, and use the Share Link dialog's viewer and editor roles to model internal permissions.
+- An indie builder: point [BRAND] at your side project, set [WORKSPACE_NAME] to your personal drive, and trim the seeded folders to the few categories you actually store.
 
 ## FAQ
 
-### Can the Cloud Drive File Manager template upload files and keep them after a page reload?
-The Cloud Drive File Manager template accepts drag-and-drop onto the file canvas and a real file picker from the Upload File button, then stores every upload in the browser's localStorage. Renames, moves, stars, share settings, new folders and trashed items persist the same way. There is no backend, so files stay in that browser only and are not synced between devices or teammates.
+### How do I add drag-and-drop file uploads to a cloud storage site built with AI?
+The Cloud Drive File Manager template already includes working client-side drag-and-drop upload: you can drop files onto the file canvas or use the '+ Upload File' button to open a real file picker. Uploaded files, names and metadata persist in localStorage, so the workspace stays populated after a refresh. You direct the AI agent to keep this upload behavior and point it at your own [BRAND] and [WORKSPACE_NAME] values.
 
-### What does the file preview drawer show for documents, decks and images?
-Clicking any file in the Cloud Drive File Manager template opens a 360px preview and inspector drawer with an enlarged code-drawn preview: rendered Markdown and text, vector layout cards for design files, chart slides for decks, and a live image preview for local uploads. The same drawer lists size, folder path, relative modified time and owner, plus inline rename, a move selector and the Share Link dialog.
+### What sections and features come with the Cloud Drive File Manager template?
+The Cloud Drive File Manager template is a single-page workspace with a collapsible nested folder tree sidebar, Quick Access views (All Files, Recent, Starred, Shared with Team, Trash with item count), a sticky command bar with breadcrumbs, filename search, file-type filter chips, sort dropdown and Grid/List toggle, a file browser canvas with hover actions, a right-hand File Preview and Metadata Drawer, a Share Link permissions dialog and a live storage quota bar.
 
-### How do I change the brand name, workspace and storage quota in this template?
-The Cloud Drive File Manager template exposes four variables: BRAND for the product name, WORKSPACE_NAME for the team workspace, USER_NAME for the signed-in user and STORAGE_LIMIT_GB for the quota shown in the sidebar bar. Set them in the prompt before you generate, or edit the content file afterwards, and rewrite the seeded folder tree and sample files so they match your own business.
+### How do I change the brand name, workspace and storage limit in this file manager?
+Set the four template variables: [BRAND] for the cloud drive product name, [WORKSPACE_NAME] for the team workspace shown in breadcrumbs and the sidebar, [USER_NAME] for the signed-in user, and [STORAGE_LIMIT_GB] for the quota cap on the segmented storage bar. The published prompt tells the AI agent to rewrite every headline, label and paragraph for your values while keeping the layout, colors, type and motion as described.
 
-### Can I use the Cloud Drive File Manager template for a client project or a commercial product?
-The Cloud Drive File Manager template is a Pro template, so commercial and client work needs a Pro membership. Pro members see the full prompt and get the demo source code. The published brief, stack and variables are visible to everyone, and every DESIGN.md on VibeFather is free for personal, non-commercial use under CC BY-NC 4.0.
+### Can I use the Cloud Drive File Manager template for a client project or commercial product?
+Commercial and client use of the Cloud Drive File Manager template needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. The free prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do sharing permissions and the trash restore work in the Cloud Drive File Manager?
-The Share Link dialog in the Cloud Drive File Manager template lets you pick Private or Anyone with Link and a Viewer or Editor role, then confirm with a copy-link step. Deleted files move to Trash with an item count in the sidebar, where Restore and Empty Trash controls bring them back or clear them. Share settings and trash state persist in localStorage alongside the files.
+### How do I make the file previews and sharing dialog work with my own files?
+The Cloud Drive File Manager template seeds sixteen sample files with preview content and SVG specs, and the File Preview and Metadata Drawer renders code-drawn image, Markdown, deck and PDF previews instantly. To use your own content, replace the seeded folder tree and sample files in the content file with your workspace, then keep the Share Link dialog's Private or Anyone with Link viewer and editor roles as your permission model.
 
 ### How do I build a cloud drive file manager website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cloud-drive-file-manager, replace [BRAND], [WORKSPACE_NAME], [USER_NAME] and [STORAGE_LIMIT_GB] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add cloud-drive-
 The StrataFiles — Product Ops Storage case was built by MiniMax M4 in MiniMax Code; the VaultDesk — Creative Agency Drive case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Cloud Drive File Manager website template use?
-Cloud Drive File Manager is a single-page website template tailored for productivity and file management, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Cloud Drive File Manager is a single-page website template tailored for productivity and file management, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Cloud Drive File Manager website template free to use?
 Cloud Drive File Manager is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

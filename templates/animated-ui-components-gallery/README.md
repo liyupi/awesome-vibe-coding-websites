@@ -11,8 +11,8 @@ A precision dark gallery of 30 original animated UI components engineered for la
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Portfolio](../../types/portfolio.md), [Docs](../../types/docs.md) |
-| Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md), [Dark](../../styles/dark.md) |
+| Site type | [Docs](../../types/docs.md), [Portfolio](../../types/portfolio.md) |
+| Style | [Dark](../../styles/dark.md), [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
 | Effects | Cursor Effects, Text Animation, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 1 |
@@ -66,27 +66,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design studio portfolio: set BRAND to your studio name, keep the dark canvas, and feature your own motion work in the 30-card grid while the Workbench shows your signature accent color.
-- A developer tool launch page: set TAGLINE to your product promise, point the gallery cards at your real UI primitives, and use the Copy as Prompt button to let visitors take snippets into their own agent.
-- A design system documentation site: rename BRAND to your library, map the six category filters to your component groups, and use the code snippet tab to show your own React and Tailwind usage.
-- A freelance frontend developer's portfolio: set DEFAULT_ACCENT to your personal brand color, replace the gallery descriptions with project notes, and link the Workbench demos to live client builds.
+- A design-system team: set BRAND to your library name and DEFAULT_ACCENT to your brand hex, then keep the Workbench as an internal component playground for engineers.
+- A freelance frontend developer: publish the gallery as a portfolio piece, swap the TAGLINE for your specialty and link each copied snippet back to your contact page.
+- A developer-tools startup: use the 30 micro-interactions as a launch-page kit, and point the Copy as Prompt button at your own onboarding docs.
+- A coding bootcamp instructor: rename BRAND to your course, set a calm accent, and use the category filters to teach one animation pattern per lesson.
 
 ## FAQ
 
-### What animated UI components are included in the Animated UI Components Gallery?
-The Animated UI Components Gallery includes 30 working components, among them a Magnetic Button, Spotlight Card, Text Scramble, Split-Letter Reveal, Infinite Logo Marquee, Magnifying Dock, Number Ticker, 3D Tilt Card, Cursor Trail Pad, Ripple and Confetti Button, Scroll-Stacking Cards, Aurora Mesh Background, Morphing Pill Toast, Typewriter Terminal, Image Comparison Slider, and Kinetic Pricing Toggle. Each one is an interactive preview you can tune and copy.
+### What animated UI components are included in the Animated UI Components Gallery template?
+The Animated UI Components Gallery template includes 30 original animated React and Tailwind UI components, among them a Magnetic Button, Spotlight Card, Text Scramble, Split-Letter Reveal, Animated Icon Beams, Infinite Logo Marquee, Conic Gradient Border, Magnifying Dock, Number Ticker, 3D Tilt Card, Cursor Trail Pad, Ripple and Confetti Button, Scroll-Stacking Cards, Animated Sliding Tabs, Aurora Mesh Background, Glowing Interactive Grid, Morphing Pill Toast, Typewriter Terminal, Image Comparison Slider, and more micro-interactions.
 
-### How do I change the accent color and animation speed in the gallery?
-The Animated UI Components Gallery has a featured Workbench with Speed (0.5x to 2.5x), Intensity (20% to 100%), and Accent sliders, plus a Light/Dark preview surface toggle. Set DEFAULT_ACCENT to your brand hex so the gallery opens on your color, and visitors can still change accent, speed and intensity live to see how each component behaves.
+### Can I change the accent color, speed and intensity of the animations in the Animated UI Components Gallery?
+Yes. The Animated UI Components Gallery template has a featured Workbench with live sliders for Speed (0.5x to 2.5x), Intensity (20% to 100%) and Accent color, defaulting to electric violet #7C5CFF. You can also switch between Light and Dark preview surfaces. Visitors can change these values live, and the template variables BRAND, TAGLINE and DEFAULT_ACCENT let you set the starting name, subtitle and accent color for the whole gallery.
 
-### Can I copy the React and Tailwind code for these components into my own project?
-Yes. Every component in the Animated UI Components Gallery has a copyable React and Tailwind snippet tab, and the Copy as Prompt button turns any component into a ready-to-paste prompt for an AI coding agent. The snippets are written for the template's Vite, React, TypeScript and Tailwind CSS stack, so you may need to adjust imports when moving them into a different setup.
+### How do I copy a component or prompt from the Animated UI Components Gallery?
+The Animated UI Components Gallery template gives each of its 30 components a copyable React and Tailwind snippet tab and a one-click Copy as Prompt button. A search bar and six category filters help you find a component, and the keyboard-accessible command palette lets you jump anywhere. You can paste the snippet into your own React project or hand the prompt to an AI coding agent to rebuild that interaction.
 
-### Who is the Animated UI Components Gallery template for?
-The Animated UI Components Gallery is built for frontend developers, design engineers and indie builders who want polished drop-in landing-page micro-interactions without writing each animation from scratch. Designers use it to preview motion and color choices before handoff, and developers use it as a working reference for buttons, cards, backgrounds, toasts and cursor effects.
+### Is there a free animated UI components gallery I can build with AI?
+The Animated UI Components Gallery is a Pro template on VibeFather, so its full prompt and demo source code come with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, while commercial and client use needs Pro. The page shows the brief, stack and variables publicly, and the four live demos were built by Gemini 4 Neon, GPT-6.2 Sol, MiniMax M4 and Kimi K3.1 Pro.
 
-### How do I rename the gallery and replace the default branding?
-Set BRAND to your gallery or studio name, TAGLINE to your subtitle, and DEFAULT_ACCENT to your starting accent hex in the Animated UI Components Gallery. Then rewrite the hero headline, category labels and component descriptions to match your brand voice. The prompt asks you to keep all copy in one content file so you can swap text without touching the animation components.
+### What should I change first in the Animated UI Components Gallery template?
+Start with the three variables: set BRAND to your library or studio name, TAGLINE to a short subtitle, and DEFAULT_ACCENT to the hex color your brand opens with. Then review the 30 component entries and their copy in the content file, and adjust the Workbench slider ranges if you want different default Speed or Intensity limits. The layout, dark near-black canvas and motion stay as described in the prompt.
 
 ### How do I build an animated UI components gallery website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add animated-ui-components-gallery, replace [BRAND], [TAGLINE] and [DEFAULT_ACCENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -95,7 +95,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add animated-ui-
 The KineticKit (Electric Violet #7C5CFF) case was built by MiniMax M4 in MiniMax Code; the MotionForge (Cyber Cyan #00D4FF) case was built by GPT-6.2 Sol in Codex; the KineticKit (Electric Violet #7C5CFF) case was built by Gemini 4 Neon in Antigravity; the KineticKit (Electric Violet #7C5CFF) case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Animated UI Components Gallery website template use?
-Animated UI Components Gallery is a single-page website template tailored for showcasing work and product launches, built with Tailwind CSS and React and cursor effects, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Animated UI Components Gallery is a single-page website template tailored for product launches and showcasing work, built with React and Tailwind CSS and cursor effects, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Animated UI Components Gallery website template free to use?
 Animated UI Components Gallery is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

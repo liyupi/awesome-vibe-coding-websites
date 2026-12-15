@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A family olive farm raising its first outside round: set BRAND to the estate name, ESTATE_REGION to your hillside, and rewrite the yield simulator with your own parcel sizes.
-- A regenerative farmland fund: keep the 5-Parcel Terroir Map but relabel each parcel with your holdings and swap HERO_METRIC for your fund's lead underwriting metric.
-- A luxury agriturismo developer: use the hospitality simulator to model room rates and tasting visits, and replace the press pavilion photo with your own property.
-- A specialty food investor deck: change ROUND_BADGE to your sector, keep the bottle margin slide, and rewrite the harvest slides around your portfolio company's crop.
+- A regenerative farmland fund: set BRAND to the fund name, ESTATE_REGION to the actual terroir, and replace the parcel map with your own acquisition parcels and yield assumptions.
+- A luxury agriturismo developer: keep the hospitality simulator, rename the rooms and tasting experiences, and set HERO_METRIC to your occupancy and nightly rate proof point.
+- A specialty olive oil DTC brand: use the emerald oil-pour photograph as the hero, set ROUND_BADGE to your raise, and link the bottle margin simulator to your retail pricing.
+- A family estate seeking outside investors: change BRAND and BRAND_SLUG to the family name, rewrite the speaker notes as a personal history, and print the deck as a PDF leave-behind.
 
 ## FAQ
 
-### What is included in the Olive Grove Estate Press Deck template?
-The Olive Grove Estate Press Deck template is a 10-slide 16:9 investment deck for a Mediterranean olive estate. It includes four real daylight photographs, an interactive 5-Parcel Terraced Estate Terroir Map, a live Harvest Yield, Bottle Margin and Agriturismo Hospitality Simulator, full keyboard navigation, speaker notes with a timer, an overview grid, fullscreen mode and print PDF export. The deck is built with Vite, React, TypeScript and Tailwind CSS.
+### What slides and interactive tools come with the Olive Grove Estate Press Deck template?
+The Olive Grove Estate Press Deck template is a 10-slide 16:9 investment deck built around four real daylight photographs: a limestone hillside press pavilion, an emerald first-harvest oil pour, a vaulted tasting cellar and a cold-extraction micro-mill hall. It includes an interactive 5-Parcel Terraced Estate Terroir Map, a live Harvest Yield, Bottle Margin and Agriturismo Hospitality Simulator, speaker notes with a timer, an overview grid, fullscreen mode and single-slide-per-page print PDF export.
 
-### How do I change the olive estate name, region and investment metric in this deck?
-The Olive Grove Estate Press Deck template uses five variables: BRAND for the estate name, BRAND_SLUG for the domain handle in investor contact, ESTATE_REGION for the hillside elevation and terroir badge, ROUND_BADGE for the investment memo eyebrow and HERO_METRIC for the lead proof metric. Set them in the content file, then rewrite every headline and paragraph that references the default values so the deck reads as one estate.
+### How do I change the olive estate name, region and investment round details in the deck?
+The Olive Grove Estate Press Deck template keeps its copy in one content area keyed by section, so you change five variables: BRAND for your estate name, BRAND_SLUG for the domain handle used in investor contact, ESTATE_REGION for the hillside elevation and terroir badge, ROUND_BADGE for the investment memo eyebrow, and HERO_METRIC for the lead polyphenol and DTC margin figure. Rewrite every headline, paragraph and image reference to match your own estate.
 
-### Can I use the Olive Grove Estate Press Deck for a client investment pitch?
-The Olive Grove Estate Press Deck is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The deck is one page with ten 16:9 slides and no backend, so you can present it in a browser or export it to PDF.
+### Can I edit the terroir parcel map and yield simulator for a real olive farm?
+The 5-Parcel Terraced Estate Terroir Map and the Harvest Yield, Bottle Margin and Agriturismo Hospitality Simulator are part of the Olive Grove Estate Press Deck template and are designed to be edited through the content file and the variable values. Set your parcel names, terroir notes, yields, bottle margins and hospitality assumptions to match the farm you are presenting, and keep the same layout and warm palette.
 
-### How does the interactive terroir map and yield simulator work in the olive grove deck?
-The Olive Grove Estate Press Deck includes an interactive 5-Parcel Terraced Estate Terroir Map drawn as SVG and a live Harvest Yield, Bottle Margin and Agriturismo Hospitality Simulator. The map lets you select each of the five parcels, and the simulator shows how harvest yield, bottle margin and hospitality income respond. Both are slide content, not separate pages, and are hidden when you print the deck to PDF.
+### How do I export the Olive Grove Estate Press Deck as a PDF for investors?
+The Olive Grove Estate Press Deck template includes a dedicated print stylesheet that hides the interactive controls, modals and speaker notes and outputs all 10 slides at exact 16:9 landscape aspect ratio with a page break after each slide. Open the deck in a browser, choose print, and save as PDF to get one slide per page for emailing to investors.
 
-### Which AI coding tools can build the Olive Grove Estate Press Deck prompt?
-The Olive Grove Estate Press Deck prompt is written for AI coding agents that can run a Vite, React, TypeScript and Tailwind CSS project in a terminal. The two live demos on the page were built with Gemini 4 Neon in Antigravity and GLM-5.4 in ZCode. You can also run the prompt in Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI, and add the template to a project with npx vibefather add olive-grove-estate-press-deck.
+### Can I use the Olive Grove Estate Press Deck for a client pitch or a real estate fund?
+The Olive Grove Estate Press Deck template is a Pro template, and commercial or client use requires Pro. Pro members see the full prompt and get the source code of the demos, so an agency or fund can adapt the deck for a real estate or hospitality pitch. Free templates' prompts and every DESIGN.md are for personal, non-commercial use only.
 
 ### How do I build an olive grove estate press deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add olive-grove-estate-press-deck, replace [BRAND], [BRAND_SLUG], [ESTATE_REGION] and [ROUND_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add olive-grove-
 The Finca Valverde — Dry-Farmed Harvest Estate case was built by GLM-5.4 in ZCode; the Tenuta Olea — Single-Estate Olive Press case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Olive Grove Estate Press Deck template use?
-Olive Grove Estate Press Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Olive Grove Estate Press Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Olive Grove Estate Press Deck template free to use?
 Olive Grove Estate Press Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

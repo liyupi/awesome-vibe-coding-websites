@@ -12,7 +12,7 @@ Orbital Earth Observation Mission Deck is a ten-slide 16:9 interactive dark-mode
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Portfolio](../../types/portfolio.md), [Slide Deck](../../types/slides.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A climate-intelligence satellite startup: set BRAND and MISSION_NAME to your constellation, then rewrite the swath explorer labels for your revisit targets.
-- A hyperspectral optics lab: keep the band comparator, swap CHIEF_ENGINEER for your principal investigator and adjust the wavelength specs to your instrument.
-- A deep-tech venture partner: use the deck as a portfolio briefing, replacing the mission phase with your fund thesis and the orbital exhibit with market coverage.
-- A maritime or agricultural data buyer: set ORBIT_ALTITUDE to your service shell and rewrite the methane and vegetation channels around the crops or waters you monitor.
+- A climate-intelligence satellite operator: set BRAND to your company, MISSION_NAME to your constellation, and rewrite the swath explorer notes to reference your own revisit targets and data buyers.
+- A hyperspectral optics lab: keep the Hyperspectral Optical Band Comparator, change the four channel labels to your instrument bands, and update CHIEF_ENGINEER and ORBIT_ALTITUDE to match your payload.
+- A deep-tech venture partner: use the deck as a portfolio company briefing by replacing the mission name and phase with the startup's designation, and adjust speaker notes to frame the investment case.
+- An agricultural data buyer: set MISSION_NAME to your crop-monitoring service, swap the glacial delta photo for your own coverage area, and use the revisit explorer to show how often fields are imaged.
 
 ## FAQ
 
-### What slides and interactive exhibits are included in the Orbital Earth Observation Mission Deck?
-The Orbital Earth Observation Mission Deck is a ten-slide 16:9 presentation with an SVG Orbital Constellation & Revisit Cadence Explorer that switches between 4-Satellite Polar Seed, 12-Satellite Sun-Synchronous and 24-Satellite Sub-Hourly Global configurations, recalculating swath width, daily mapped square kilometers and revisit interval. A Hyperspectral Optical Band Comparator toggles Visible RGB, Near-Infrared Vegetation, Shortwave Methane Detection and Thermal Ocean Flux channels with wavelength specs.
+### What is included in the Orbital Earth Observation Mission Deck template?
+The Orbital Earth Observation Mission Deck template is a ten-slide 16:9 dark-mode presentation built with Vite, React, TypeScript and Tailwind CSS. It includes three aerospace photographs, an Orbital Constellation and Revisit Cadence Explorer, a Hyperspectral Optical Band Comparator, a toggleable Overview Grid, collapsible speaker notes, keyboard and touch navigation, and a landscape print stylesheet that exports all slides to PDF from the browser.
 
-### How do I export the Orbital Earth Observation Mission Deck to PDF?
-The Orbital Earth Observation Mission Deck includes a landscape print stylesheet, so you export all ten slides straight from the browser using its print command and save as PDF. No extra plugin or design tool is needed. Because the deck is built with Vite and React, the print layout is part of the template and keeps the dark aerospace styling and slide order intact.
+### Who is the Orbital Earth Observation Mission Deck template designed for?
+The Orbital Earth Observation Mission Deck template suits aerospace startups, climate-intelligence satellite operators, hyperspectral optics labs and deep-tech investors briefing an orbital constellation mission. Its mission-control typography and live telemetry exhibits are built for audiences such as venture partners, climate monitoring agencies, maritime and agricultural data buyers, and aerospace mission review boards who expect technical proof rather than passive diagrams.
 
-### Can I use the Orbital Earth Observation Mission Deck for a client pitch or investor briefing?
-The Orbital Earth Observation Mission Deck is a Pro template. Commercial and client use, including investor briefings and agency work, requires Pro membership, which also unlocks the full prompt and the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0.
+### How do I customize the Orbital Earth Observation Mission Deck for my own satellite mission?
+Change the five variables in the content file: BRAND for your aerospace company name, MISSION_NAME for the mission designation, MISSION_PHASE for the readiness kicker, CHIEF_ENGINEER for the mission lead, and ORBIT_ALTITUDE for the target orbital shell. Then rewrite every headline, paragraph, label and image caption to match your values, keeping the same length, tone and structure so the layout and mission-control typography stay intact.
 
-### How do I change the company name, mission name and orbital altitude in the deck?
-The Orbital Earth Observation Mission Deck exposes five variables: BRAND, MISSION_NAME, MISSION_PHASE, CHIEF_ENGINEER and ORBIT_ALTITUDE. Set them to your aerospace company, mission designation, review milestone, lead engineer and target orbital shell. The prompt asks you to rewrite every headline, paragraph and label to match the new values while keeping the same length, tone and structure, with copy kept in one content file.
+### How does the Orbital Constellation and Revisit Cadence Explorer work?
+The Orbital Constellation and Revisit Cadence Explorer is an SVG exhibit that switches between three configurations: a 4-Satellite Polar Seed, a 12-Satellite Sun-Synchronous setup and a 24-Satellite Sub-Hourly Global constellation. When a presenter selects a configuration, the explorer recalculates ground swath width, daily mapped square kilometers and revisit interval live, so the audience sees the engineering trade-offs of each orbital shell during the briefing.
 
-### Does the Orbital Earth Observation Mission Deck work with keyboard, touch and speaker notes?
-The Orbital Earth Observation Mission Deck supports keyboard arrows and the Spacebar, touch swipe and a toggleable 10-slide Overview Grid for navigation. Collapsible Speaker Notes let a presenter keep talking points on screen. These behaviors are built into the React template, so you present directly from the browser without a separate slide application.
+### Can I export the Orbital Earth Observation Mission Deck to PDF?
+Yes. The Orbital Earth Observation Mission Deck template includes a landscape print stylesheet, so you can export all ten slides to PDF directly from the browser using the print dialog. The layout is designed to hold its 16:9 proportions and dark aerospace styling in the printed version, which makes the deck suitable for sending to mission review boards or investors who prefer a static document.
 
 ### How do I build an orbital earth observation mission deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add orbital-earth-observation-mission-deck, replace [BRAND], [MISSION_NAME], [CHIEF_ENGINEER] and [ORBIT_ALTITUDE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add orbital-eart
 The AetherSat — Coastal Methane Telemetry case was built by MiniMax M4 in MiniMax Code; the Heliosphere-04 — Hyperspectral Mission case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Orbital Earth Observation Mission Deck template use?
-Orbital Earth Observation Mission Deck is a single-page website template tailored for fundraising & pitches and product launches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Orbital Earth Observation Mission Deck is a single-page website template tailored for product launches and fundraising & pitches, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Orbital Earth Observation Mission Deck template free to use?
 Orbital Earth Observation Mission Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent jazz label: set [BRAND] to your pressing house, preload [DEFAULT_ALBUM] and [DEFAULT_ARTIST] with your next release, and use the Mid-Century Jazz Offset archetype for the sleeve.
-- A DJ releasing a limited 12-inch: switch to the Risograph Duotone archetype, fill the Back Sleeve tracklist with your mixes, and set [CATALOG_NO] to your pressing code.
-- A graphic designer pitching cover art: keep [BRAND] as your studio name, use the Swiss Geometric Minimal archetype, and export front, back and label PNGs for the client deck.
-- A playlist curator making collectible artwork: set [DEFAULT_ALBUM] to the playlist title, turn on the Japanese obi strip, and raise the grain slider for an archival sleeve look.
+- For a jazz trio: set [BRAND] to your pressing name, [DEFAULT_ALBUM] to the record you are releasing, and keep the Mid-Century Jazz Offset archetype with the obi strip on.
+- For an electronic label: use the Risograph Duotone or Ambient Gradient Mesh cover, swap the back sleeve credits for remix and mastering notes, and export the center label for each pressing.
+- For a playlist curator: set [DEFAULT_ARTIST] to your handle, rename the tracklist to your mix sequence, and export the square sleeve as cover art for streaming and social posts.
+- For a graphic designer pitching sleeve work: duplicate the studio per client, change the palette to their brand colors, and export front, back and label PNGs as a three-view concept deck.
 
 ## FAQ
 
-### What cover styles can I design with the Vinyl Record Sleeve Label Studio?
-The Vinyl Record Sleeve Label Studio includes 6 procedural LP cover archetypes: Mid-Century Jazz Offset, Japanese Obi Monograph, Swiss Geometric Minimal, Risograph Duotone, Ambient Gradient Mesh, and Brutalist Press Catalog. Each archetype changes the layout, type treatment and color logic of the 12-inch sleeve, obi strip and center disc label, so you can move between a jazz pressing look and a brutalist catalog sheet without rebuilding the artwork from scratch.
+### What does the Vinyl Record Sleeve Label Studio template actually make?
+The Vinyl Record Sleeve Label Studio template builds a single-page tool for designing 12-inch vinyl LP artwork. It covers a front sleeve with an optional Japanese obi strip, a back sleeve with tracklist and liner credits, and a center 33 RPM disc label, which you can download as 2x square PNGs at 2000×2000 px. Everything runs offline in the browser with no backend.
 
-### How do I export vinyl cover artwork as a PNG from the Vinyl Record Sleeve Label Studio?
-The Vinyl Record Sleeve Label Studio exports the active view as a 2000 by 2000 pixel square PNG through an offline HTML5 Canvas engine. Switch to the Front 12-inch Sleeve, the Back Tracklist Sleeve or the Center 33 RPM Disc Label, then download the 2x file. The export runs in the browser with no server or external API, so the obi strip, ring wear and grain settings appear in the downloaded image.
+### How do I design a record sleeve and center label for my own release?
+Open the Vinyl Record Sleeve Label Studio template, enter your artist name, album title and catalog code, then paste your tracklist into the back sleeve editor. Choose one of the six cover archetypes, adjust the cardboard ring-wear and grain sliders for print texture, and toggle the obi strip on or off. Use the 3-View Stage Switcher to check front, back and label before exporting.
 
-### Can I add a Japanese obi strip and aging details to the sleeve in the Vinyl Record Sleeve Label Studio?
-The Vinyl Record Sleeve Label Studio includes a toggleable vertical Japanese and English obi strip, plus sliders for subtle cardboard ring wear and grain. Turn the obi on to add a vertical band with Japanese and English text, then raise the ring-wear and grain sliders to give the sleeve an archival, handled look. Both effects carry into the 2x PNG export so the downloaded artwork matches the stage preview.
+### Can I export the vinyl artwork as a PNG for printing?
+The Vinyl Record Sleeve Label Studio template exports genuine offline PNG files at 2x resolution, 2000×2000 px square, using HTML5 Canvas. The export renders whichever view is active, so switch to the front sleeve, back sleeve or center label first and export each one you need. Downloads are prefixed with the brand slug, which you set in the content file.
 
-### What is the 3-View Stage Switcher in the Vinyl Record Sleeve Label Studio?
-The 3-View Stage Switcher moves the Vinyl Record Sleeve Label Studio between three stages: the Front 12-inch Sleeve with a peeking spinning colored vinyl disc, the Back Sleeve with tracklist and liner credits, and the Center 33 RPM Disc Label. Each stage has its own editable text, so artist, album, catalog number and tracklist stay consistent while you check the front cover, the back and the label before export.
+### What are the six cover archetypes, and can I change the colors?
+The six procedural cover archetypes are Mid-Century Jazz Offset, Japanese Obi Monograph, Swiss Geometric Minimal, Risograph Duotone, Ambient Gradient Mesh and Brutalist Press Catalog. They are painted in Archival Sleeve Cream, Deep Vinyl Ink, Jazz Cobalt, Obi Vermilion and Ochre Gold. Changing those palette values in the content file recolors the sleeve, obi strip and label together.
 
-### Can I use the Vinyl Record Sleeve Label Studio for a client's record release?
-The Vinyl Record Sleeve Label Studio is a Pro template. Commercial and client work, including artwork for a paying artist or label, requires Pro access, which also includes the full prompt and the source code of the demo. The prompt and DESIGN.md files of free templates are licensed for personal, non-commercial use only.
+### Can I use the Vinyl Record Sleeve Label Studio template for client artwork?
+The Vinyl Record Sleeve Label Studio template is a Pro template, and commercial or client use requires Pro. Pro members see the full prompt, the stack and the variables publicly, and get the demo source code. Free template prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a vinyl record sleeve label studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add vinyl-record-sleeve-label-studio, replace [BRAND], [BRAND_SLUG], [DEFAULT_ARTIST] and [DEFAULT_ALBUM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add vinyl-record
 The GroovePress — 12" Vinyl Sleeve & Obi Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Vinyl Record Sleeve Label Studio website template use?
-Vinyl Record Sleeve Label Studio is a single-page website template tailored for graphic design and music cover, built with Tailwind CSS, React, Vite and Canvas and export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Vinyl Record Sleeve Label Studio is a single-page website template tailored for graphic design and music cover, built with React, Tailwind CSS, Vite and Canvas and export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Vinyl Record Sleeve Label Studio website template free to use?
 Vinyl Record Sleeve Label Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

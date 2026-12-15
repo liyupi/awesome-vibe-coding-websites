@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A niche perfumery house: set the maison name, edition and atelier city, then replace the 12 botanical notes with your own accords and keep the pyramid composer.
-- A beauty DTC brand launching a signature scent: swap the master perfumer presets for your three hero formulas and link the gift-box pricing to your store.
-- A fragrance gift studio: rename the export card to a gift certificate, keep the label engraving for the recipient's name and set the batch code to the order reference.
-- An experiential retail pop-up: run the 3D flacon on a kiosk screen, let visitors compose a formula and hand them the exported PNG card as a takeaway.
+- A niche perfume house: set [BRAND] to your maison, [EDITION_NAME] to your signature scent, and replace the 12 botanical ingredients with your own accords and tints.
+- A beauty DTC brand launching a custom scent: point the gift-box pricing at your bundles and use the exported formula card as the shareable launch asset.
+- An experiential retail studio: keep the 3D flacon and pyramid wheel on a kiosk screen, and set [CITY] and [BATCH_CODE] to the event and its batch.
+- A fragrance creator selling bespoke commissions: rename the Master Perfumer presets to your house styles and engrave each client's name through [EDITION_NAME].
 
 ## FAQ
 
-### How do I customize the fragrance notes in the 3D Bespoke Fragrance Scent Studio template?
-The 3D Bespoke Fragrance Scent Studio template ships with 12 botanical ingredients split across Top, Heart and Base notes, each with its own tint and five-axis scent vector. You edit the note list, their colors and their Woody, Citrus, Floral, Smoky and Fresh values in the single content file, then visitors compose their own formula on the three-tier Olfactory Pyramid and watch the 3D liquid and scent radar update live.
+### How do I change the perfume notes and the scent profile in the 3D Bespoke Fragrance Scent Studio?
+The 3D Bespoke Fragrance Scent Studio template keeps its 12 botanical ingredients (4 Top, 4 Heart, 4 Base) in one content file, each with a hex tint contribution and a 5-axis olfactory vector. Swap the names, tints and vectors there to match your own accords, and the 3D liquid hue, refraction glow and Scent Radar update together on the pyramid. Four curated Master Perfumer Preset Formulas are stored in the same file if you want to replace the defaults.
 
-### Can I change the brand name, scent title and batch code on the 3D perfume bottle?
-Yes. The 3D Bespoke Fragrance Scent Studio template exposes four brand variables: the maison name, the edition name, the batch code and the atelier city. The edition name and batch code are drawn live onto the parchment label on the 3D fluted glass flacon through a canvas texture, so changing them in the content file updates the bottle, the label and the exported formula card together.
+### Can I put my own fragrance name and edition number on the 3D bottle label?
+Yes. The 3D Bespoke Fragrance Scent Studio renders the parchment bottle label live via CanvasTexture, so [BRAND], [EDITION_NAME], [BATCH_CODE] and [CITY] appear on the flacon as you type them. Set those four variables to your maison name, scent title, batch inscription and atelier city, and the same values carry through to the exported Bespoke Formula & 3D Flacon Card PNG.
 
 ### What does the exported Bespoke Formula Card PNG include?
-The 3D Bespoke Fragrance Scent Studio template exports a high-DPI Bespoke Formula and 3D Flacon Card PNG offline in the browser. The card combines the captured 3D flacon render, the list of chosen olfactory pyramid notes, the five-axis scent radar chart and a custom batch stamp, so a visitor can save and share their finished composition without any backend or account.
+The 3D Bespoke Fragrance Scent Studio exports a 2x high-DPI PNG that combines the captured 3D flacon render, the chosen Top, Heart and Base notes, the 5-axis Scent Radar and a custom batch stamp. It is generated offline in the browser with no backend or external API, so a visitor can save the card and keep it as a record of the formula they composed.
 
-### How do the concentration and bottle size options affect the gift-box pricing?
-The 3D Bespoke Fragrance Scent Studio template includes a concentration toggle for Eau de Toilette, Eau de Parfum and Extrait, plus a volume choice of 50ml or 100ml. Concentration, volume and the gift-box options all carry their own pricing values in the content file, and the displayed total updates as a visitor switches between them alongside the 3D flacon.
+### How do I set prices for the 50ml, 100ml and gift-box options?
+Concentration (Eau de Toilette, Eau de Parfum, Extrait 30%), volume (50ml or 100ml) and gift-box options all live in the same content file as the rest of the brand data. Edit the pricing entries there to match your own price list, and the live luxury gift-box pricing shown beside the 3D flacon follows your values. The template ships with sample figures, not real prices.
 
-### Can I use the 3D Bespoke Fragrance Scent Studio template for a client's perfume brand?
-Commercial and client work with the 3D Bespoke Fragrance Scent Studio template requires Pro. Pro members see the full prompt, the stack and the variables publicly and get the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use, so a paying brand project needs Pro before you hand the site over.
+### What happens if a visitor's browser cannot run Three.js?
+The 3D Bespoke Fragrance Scent Studio prompt asks for a crisp Canvas2D glass flacon fallback if WebGL fails, so the page still shows a bottle and the composer stays usable instead of going blank. The Three.js scene itself uses antialias, PCFSoftShadowMap and ACESFilmicToneMapping for the glass-and-brass look, and the build is static files with no server code.
 
 ### How do I build a 3D bespoke fragrance scent studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-bespoke-fragrance-scent-studio, replace [BRAND], [EDITION_NAME], [BATCH_CODE] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-bespoke-f
 The Maison Vesper — Atelier No. 07 case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D Bespoke Fragrance Scent Studio website template use?
-3D Bespoke Fragrance Scent Studio is a single-page website template tailored for product launches and selling online, built with Three.js, Tailwind CSS and React and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Bespoke Fragrance Scent Studio is a single-page website template tailored for product launches and selling online, built with React, Tailwind CSS and Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Bespoke Fragrance Scent Studio website template free to use?
 3D Bespoke Fragrance Scent Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

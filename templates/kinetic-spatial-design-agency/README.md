@@ -12,7 +12,7 @@ An award-caliber Swiss-brutalist creative and spatial web design agency website 
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
-| Style | [Editorial](../../styles/editorial.md), [Brutalist](../../styles/brutalist.md), [Swiss](../../styles/swiss.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Brutalist](../../styles/brutalist.md) |
 | Effects | Cursor Effects, Text Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent motion studio: set [BRAND] and [CITY] to your practice, rewrite the six case studies around your films, and swap the capabilities matrix for your motion and 3D services.
-- A brand consultancy: keep the ledger layout, replace the spatial case studies with identity systems, and point the scope estimator tiers at your naming and rollout packages.
-- A solo spatial designer: set [SPECIALTY] to interiors or exhibition design, trim the ledger to your strongest projects and link the inquiry console to your own email.
-- An architecture practice: use the monograph drawer for building studies, replace the showreel chapters with walkthroughs, and list your studio capabilities in the matrix.
+- A motion design studio: set BRAND and SPECIALTY to your reel work, then replace the six case studies with your own projects and metrics in the monograph drawer.
+- An architecture practice: keep the Swiss-brutalist grid, swap the selected-work ledger for built projects and use the scope estimator for renovation and masterplan tiers.
+- A brand consultancy: point CONTACT_EMAIL at your new-business inbox, rewrite the capabilities matrix around identity and naming, and keep the showreel scrubber as a pitch tool.
+- An independent creative director: set CITY to your base, trim the case studies to three flagship projects and use the estimator as a lightweight project inquiry form.
 
 ## FAQ
 
-### What sections does the Kinetic Spatial Design Agency template include?
-The Kinetic Spatial Design Agency template is a single-page agency site with a kinetic typography hero over a pointer-reactive glass-prism grid, a filterable selected-work ledger with cursor-tracked project previews, an expandable case-study monograph drawer with impact metrics, a playable four-chapter showreel with a timeline scrubber, a capabilities matrix and an interactive project scope estimator. The footer carries the studio name, city and inquiry email.
+### What sections and interactions does the Kinetic Spatial Design Agency template include?
+The Kinetic Spatial Design Agency template opens with oversized kinetic Syne typography over a pointer-reactive Canvas2D glass-prism grid, then a filterable selected-work ledger with cursor-tracked floating project previews and an expandable case-study monograph drawer. It continues with a playable four-chapter procedural showreel scrubber, a capabilities matrix and an interactive project scope estimator. It is a single page built with Vite, React, TypeScript and Tailwind CSS, with lucide-react icons and self-hosted fonts.
 
-### How do I customize the Kinetic Spatial Design Agency template for my own studio?
-The Kinetic Spatial Design Agency template keeps its brand values and copy in one content file. Set [BRAND] to your studio name, [CITY] to your headquarters, [SPECIALTY] to your core discipline and [CONTACT_EMAIL] to your inquiry address, then rewrite the six fictional case studies, capabilities and estimator tiers so headlines, metrics and deliverables match your real work at the same length and tone.
+### Can I use the Kinetic Spatial Design Agency template for a client project?
+Commercial and client use of the Kinetic Spatial Design Agency template needs Pro. Pro members see the brief, stack and variables publicly and get the full prompt plus the source code of the demos. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, so a paid client build requires the Pro version.
 
-### Can I use the Kinetic Spatial Design Agency template for client work?
-Commercial and client use of the Kinetic Spatial Design Agency template requires Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. Pro templates publish the brief, stack and variables openly, and Pro members also get the full prompt and the source code of the demos, so you can adapt the agency site for a paying client.
+### How do I change the studio name, city and contact email in this agency template?
+The Kinetic Spatial Design Agency prompt uses four variables: BRAND for the agency name, CITY for the studio headquarters shown in the nav and footer, SPECIALTY for the hero eyebrow line, and CONTACT_EMAIL for the header and inquiry console. Set them to your own values and rewrite every headline, paragraph and label for them, keeping the same length, tone and structure. The prompt asks that all copy stay in one content file so it can be swapped later.
 
-### How does the project scope estimator on the agency site work?
-The project scope estimator is an interactive section where a prospect picks project tiers and sees a scope and budget indication, with the tier data held in the template's content file. The Kinetic Spatial Design Agency template ships with fictional tiers, so replace them with your own service levels and ranges before publishing, and keep the inquiry console pointed at your real contact email.
+### Does the Kinetic Spatial Design Agency template need stock photos or external APIs?
+The Kinetic Spatial Design Agency template needs no stock images and no external APIs. Its hero glass-prism grid, four-chapter showreel and six selected-work hover previews are procedural Canvas2D artwork plates, so every project looks finished without photography. The build produces static files with no backend or server code, and fonts are self-hosted through fontsource packages.
 
-### How do I run the Kinetic Spatial Design Agency template locally?
-Add the Kinetic Spatial Design Agency template to a project with the command npx vibefather add kinetic-spatial-design-agency, then install dependencies and start the dev server. The template builds to static files with no backend and no external APIs, so you can host the output on any static host. The demo was built in Claude Code with Claude Fable 5.2.
+### Which AI coding agent can build the Kinetic Spatial Design Agency template?
+The live Forma Kinetic demo of the Kinetic Spatial Design Agency template was built with Claude Fable 5.2 in Claude Code. The published prompt is written for an AI coding agent that can scaffold a Vite, React, TypeScript and Tailwind CSS project and follow the brief section by section. VibeFather lists other agents such as Codex, Cursor, Windsurf, Gemini CLI and GitHub Copilot, and you can compare them on the site.
 
 ### How do I build a kinetic spatial design agency website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add kinetic-spatial-design-agency, replace [BRAND], [CITY], [SPECIALTY] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add kinetic-spat
 The Forma Kinetic — Zurich Spatial Studio case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Kinetic Spatial Design Agency website template use?
-Kinetic Spatial Design Agency is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and cursor effects, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Kinetic Spatial Design Agency is a single-page website template tailored for showcasing work and lead generation, built with React and Tailwind CSS and cursor effects, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Kinetic Spatial Design Agency website template free to use?
 Kinetic Spatial Design Agency is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

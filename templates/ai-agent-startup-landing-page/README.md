@@ -15,8 +15,8 @@ To adapt it, change the brand, the one-line product, the audience and the list o
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
-| Style | [Glass](../../styles/glass.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Dark](../../styles/dark.md), [Glass](../../styles/glass.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + gsap + lenis + lucide-react |
 | Pages | 1 |
@@ -83,27 +83,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A support automation startup: set BRAND to your name, PRODUCT to your ticket-to-resolution pitch, and AGENT_ROLES to Triage, Planner, Researcher, Builder, Reviewer, Dispatcher.
-- A finance close platform: keep the graph layout and rename the six agent roles to match a close workflow, then rewrite the metrics and pricing copy for finance teams.
-- A research pipeline product: swap the agent roles for intake, search, synthesis and review steps, and change task card titles to match your pipeline stages.
-- An indie founder launching a workflow tool: set AUDIENCE to small operations teams, trim the pricing copy to your tiers, and point the closing call to action at your trial signup.
+- A finance-close crew: set BRAND and PRODUCT to your close automation, swap AGENT_ROLES for intake, reconciliation, review and sign-off roles, and rewrite metrics as days closed.
+- An indie hacker launching a research agent: keep the six-node graph, set AUDIENCE to solo researchers, and replace pricing tiers with your own trial and plan copy.
+- A workflow automation vendor: point PRODUCT at your orchestration tool, change the integrations wall to your real connectors, and keep the pinned Plan, Act, Review section.
+- A support platform team: use the support ops demo as reference, set AGENT_ROLES to triage, draft, escalate and resolve, and rewrite the FAQ around human checkpoints.
 
 ## FAQ
 
-### How does the AI Agent Startup Landing Page show how an agent product works?
-The AI Agent Startup Landing Page template shows the product through a live node graph in the hero: six agent nodes joined by curved, glowing paths, with small task cards that travel between them, stop, change status and move on in an endless loop. Below, a pinned Plan, Act, Review section holds the screen while the same graph rearranges for each step, with a progress rail and crossfading copy.
+### What does the AI Agent Startup Landing Page template include on the page?
+The AI Agent Startup Landing Page template is a single dark page with a hero node graph where task cards travel between six agent nodes, a pinned Plan, Act, Review section that rearranges the graph for each step, usage metrics with sparklines, a six-card feature grid, an integrations wall, three pricing tiers with a monthly and annual toggle, an accordion FAQ, a closing call to action and a compact footer. All copy sits in one content file.
 
-### What do I need to change first to make the AI Agent Startup Landing Page fit my own agent product?
-Start with the four variables in the AI Agent Startup Landing Page template: BRAND, PRODUCT, AUDIENCE and AGENT_ROLES. Set the brand name and the one-line product, name your audience, then list exactly six agent roles in workflow order. Node labels, task cards, metrics, pricing copy and FAQ follow from those values, and all copy lives in one content file.
+### How do I change the agent roles and task names in the AI Agent Startup Landing Page?
+Set AGENT_ROLES to exactly six single-word roles in workflow order, then update the node labels, task card titles and step copy in the content file. The AI Agent Startup Landing Page template labels nodes N1 to N6 from that list and pairs each with a Lucide icon, so the graph, the pinned section and the task loop all follow the same six roles without layout changes.
 
 ### Can I use the AI Agent Startup Landing Page template for a client project?
-The AI Agent Startup Landing Page template is a Pro template. Commercial and client use needs Pro, and source code of the demos comes with Pro. The brief, stack and variables are public, while the full prompt is visible to Pro members. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+Commercial and client use of the AI Agent Startup Landing Page template needs Pro. The template is a Pro template: the brief, stack and variables are public, the full prompt is for Pro members, and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### Which AI coding tools and models built the AI Agent Startup Landing Page demos?
-The live demos of the AI Agent Startup Landing Page template were built with Claude Code using Claude Opus 5.5 and Claude Sonnet 5.5, DeepSeek Harness with DeepSeek V4.1 Flash, MiniMax Code with MiniMax M4, Kimi Code with Kimi K3.1 Pro, and Antigravity with Gemini 4 Neon. The demos cover support ops agents, finance close agents and a Helios Agentic Systems variant.
+### How does the scrolling node graph animation work in the AI Agent Startup Landing Page?
+The AI Agent Startup Landing Page template draws the graph as inline SVG and animates small task cards along curved paths with requestAnimationFrame, so cards stop at a node, change status and move on in a loop. GSAP holds the Plan, Act, Review section pinned on scroll while the graph rearranges, and Lenis smooths the page. The graph pauses off screen, and reduced-motion visitors get a static graph with no pinning.
 
-### How do I add a wine club signup to a winery website built with AI?
-The AI Agent Startup Landing Page template is built for AI agent products, not wineries, so a wine club signup is not part of its sections. To build a winery site with AI, start from a hospitality or landing page template instead, then direct your agent to add a signup form section and connect it to your mailing list.
+### What should I change first when adapting the AI Agent Startup Landing Page to my product?
+Start with BRAND, PRODUCT and AUDIENCE in the content file, then rewrite the hero pitch, plan descriptions and FAQ answers to match. The AI Agent Startup Landing Page template uses PRODUCT to complete a short lowercase phrase about what the product is, and AUDIENCE appears in the page title, footer and pricing copy, so those three values shape most of the page before you touch agent roles or metrics.
 
 ### How do I build an AI agent startup landing page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-agent-startup-landing-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [AGENT_ROLES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -112,7 +112,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ai-agent-sta
 The Support ops agents case was built by MiniMax M4 in MiniMax Code; the Helios Agentic Systems case was built by Gemini 4 Neon in Antigravity; the Support ops agents case was built by Kimi K3.1 Pro in Kimi Code; the Support ops agents case was built by Claude Opus 5.5 in Claude Code; the Finance close agents case was built by Claude Sonnet 5.5 in Claude Code; the Support ops agents case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the AI Agent Startup Landing Page website template use?
-AI Agent Startup Landing Page is a single-page website template tailored for lead generation and product launches, built with GSAP, Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+AI Agent Startup Landing Page is a single-page website template tailored for product launches and lead generation, built with GSAP, React and Tailwind CSS and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the AI Agent Startup Landing Page website template free to use?
 AI Agent Startup Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

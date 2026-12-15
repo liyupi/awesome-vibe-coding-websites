@@ -69,27 +69,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie film collective: set BRAND to your label, point FEATURED_VIDEO at your latest short, and rewrite the six thumbnails as your screening programme.
-- A design school channel: set AUDIENCE to students, make CONTENT_FOCUS critique and process films, and use the density map to show where lectures get reactions.
-- A travel publisher: follow the second demo, set CONTENT_FOCUS to food and place, and retitle each film to match the included frames.
-- A creator portfolio: set BRAND to your handle, make FEATURED_VIDEO your showreel, and keep the comment lanes as a live audience reaction reel.
+- A film society or repertory cinema: set BRAND to your venue, CONTENT_FOCUS to your season, and FEATURED_VIDEO to the film you are screening next.
+- A design or architecture studio portfolio: point CONTENT_FOCUS at built work, rewrite the six film titles to project names, and keep the lane comments as client or team notes.
+- A travel and food publication: follow the second demo, set AUDIENCE to home cooks and travellers, and rewrite film descriptions around destinations and dishes.
+- A classroom or study group: set AUDIENCE to students, use FEATURED_VIDEO for the week's lecture, and let viewers drop timed questions that appear in the density map.
 
 ## FAQ
 
-### How do the timed danmaku comments work in the Danmaku Video Platform template?
-The Danmaku Video Platform template places each comment in a real lane beneath the code-drawn Canvas film, timed to a moment in playback. Comments move with transform-only animation while the scene plays, and a density timeline shows where conversation gathers. You can filter the overlay, seek through the timeline, and add your own comment, which appears in the stream and the density map. Everything runs in the browser without a server.
+### How do the timed comments on the Danmaku Video Platform template work?
+The Danmaku Video Platform template plays a code-drawn Canvas scene and sends viewer reactions across real lanes above it, timed to the moment they were posted. A density map shows where conversation gathers along the timeline, and comment filters let viewers narrow the overlay. Playback, filtering, saving, following and sharing all respond in the browser without a server, so you can test the whole watch experience locally.
 
-### Can I change the featured film and catalogue focus to match my own channel?
-Yes. The Danmaku Video Platform template exposes five variables: BRAND, TAGLINE, AUDIENCE, CONTENT_FOCUS and FEATURED_VIDEO. Set FEATURED_VIDEO to your lead film, rewrite CONTENT_FOCUS for your editorial theme, and update the six film titles and descriptions so they match the included imagery. The second live demo shows a travel-and-food publication using the same layout, which shows how far the catalogue can move from the default visual-culture focus.
+### Can I use the Danmaku Video Platform template for a client project or a commercial site?
+Commercial and client use of the Danmaku Video Platform template needs Pro. The Pro template shows the brief, stack and variables publicly and gives Pro members the full prompt, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### What happens to comments, saved films and follows when I reload the page?
-Saved video IDs, followed channels, locally added comments and comment preferences persist in localStorage, so they survive a reload in the same browser. Playback time stays in memory and resets on a new visit. The Danmaku Video Platform template includes a safe fallback when storage or clipboard access is unavailable, and no comments or follows are sent to a server.
+### What should I change first to turn the Danmaku Video Platform into my own video community?
+Start with the five variables: set BRAND to your platform name, TAGLINE to your editorial line, AUDIENCE to who the catalogue addresses, CONTENT_FOCUS to your theme, and FEATURED_VIDEO to your lead film. Then rewrite the film titles, descriptions, categories and viewer reactions to match, and keep the six image subjects aligned with the rewritten titles or replace them with an equally coherent set.
 
-### Who is the Danmaku Video Platform template suited for?
-The Danmaku Video Platform template suits creators, community builders and developers who want a convincing client-side social video product rather than a static media gallery. It works for prototypes, portfolio projects and client demos where you need playback, timed comments, saving, following and sharing to respond without a backend. The default audience is curious makers and visual learners, and you can change that with the AUDIENCE variable.
+### Do I need a backend or a video hosting service to run the Danmaku Video Platform template?
+No. The Danmaku Video Platform template builds to static files with Vite and React, with no backend, server code or external APIs. The player is a code-drawn Canvas scene rather than a hosted video file, and comments, saved films, follows and viewing state stay in the browser through localStorage. That makes it useful for prototypes, portfolio projects and client-side product demos without exposing credentials.
 
-### Can I use the Danmaku Video Platform template for a client project?
-The Danmaku Video Platform template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Every site built from the template is in English.
+### Which AI coding tools can build a danmaku video platform from this prompt?
+The Danmaku Video Platform demos were built by Kimi K3.1 Pro in Kimi Code, DeepSeek V4.1 Flash in DeepSeek Harness, and Gemini 4 Neon in Antigravity. You can paste the published prompt into Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI instead. The prompt specifies Vite, React, TypeScript, Tailwind CSS and lucide-react, so pick a tool that can run a local build and preview the result.
 
 ### How do I build a danmaku video platform website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add danmaku-video-platform, replace [BRAND], [TAGLINE], [CONTENT_FOCUS] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -98,7 +98,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add danmaku-vide
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Visual culture films case was built by Kimi K3.1 Pro in Kimi Code; the Travel and food films case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Danmaku Video Platform website template use?
-Danmaku Video Platform is a 2-page website template tailored for fun & play and showcasing work, built with Tailwind CSS and React and page transitions, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Danmaku Video Platform is a 2-page website template tailored for showcasing work and fun & play, built with React and Tailwind CSS and page transitions, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Danmaku Video Platform website template free to use?
 Danmaku Video Platform is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A seed-stage payments startup: set BRAND to your company, RAIL_NAME to your clearing engine and ROUND_LABEL to your stage, then replace the corridor table with your live currency pairs.
+- An institutional FX treasury team: keep the Swiss palette, change HERO_METRIC to your settlement proof and rewrite the calculator defaults to your enterprise TPV and take rate.
+- A fintech venture partner: reuse the deck as a portfolio review template, swapping the narrative slides for your fund thesis and keeping the FX simulator for corridor comparisons.
+- A compliance-focused payments network: point the clickable architecture schematic at your own rails, licences and settlement partners, and adjust speaker notes for regulator-facing conversations.
+
 ## FAQ
+
+### What interactive slides are included in the Fintech Cross Border Payments Deck?
+The Fintech Cross Border Payments Deck includes three live slides. The Global FX Corridor & Settlement Speed Simulator lets investors test spread savings across six currency corridors. The Multi-Rail Liquidity & Compliance Architecture schematic is clickable, and the Enterprise TPV & Net Take-Rate Unit Economics Calculator models revenue from your inputs. The remaining slides cover the narrative, market and team, and every slide keeps full keyboard controls and speaker notes.
+
+### How do I change the brand name and hero metric in the cross-border payments pitch deck?
+Set BRAND, BRAND_SLUG, RAIL_NAME, ROUND_LABEL and HERO_METRIC in the content file. BRAND is your fintech name, BRAND_SLUG feeds the contact email and API snippets, RAIL_NAME is your settlement engine on the architecture slide, ROUND_LABEL is the funding eyebrow and HERO_METRIC is the lead proof headline. Rewrite the default copy around those values so every headline, label and paragraph matches your company.
+
+### Can I export the investor deck to PDF or present it fullscreen?
+The Fintech Cross Border Payments Deck exports to PDF with one slide per page at exact 16:9 landscape proportions, using a dedicated print stylesheet that hides the interactive bars, modals and speaker notes. It also has a fullscreen mode, an overview grid for jumping between slides and keyboard navigation. Open the deck in a browser, use the print dialog to save as PDF, and the ten slides keep their layout.
+
+### Who is the Fintech Cross Border Payments Deck template written for?
+The Fintech Cross Border Payments Deck template suits startup founders raising a round for a B2B cross-border payment rail or institutional FX treasury platform. It is written for fintech venture partners, banking executives and global CFOs who want to test corridor spread savings and model enterprise TPV unit economics inside the presentation. The tone is Swiss institutional clarity with tabular numbers and no hype.
+
+### Can I use the Fintech Cross Border Payments Deck for a client pitch?
+Commercial and client use of the Fintech Cross Border Payments Deck needs Pro, and the template is a Pro template: its brief, stack and variables are public, the full prompt is visible to Pro members, and the source code of the demos comes with Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a fintech cross border payments deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fintech-cross-border-payments-deck, replace [BRAND], [BRAND_SLUG], [RAIL_NAME] and [ROUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add fintech-cros
 The ClearCorridor — LATAM-APAC Treasury Mesh case was built by MiniMax M4 in MiniMax Code; the MeridianRail — Institutional FX Settlement case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Fintech Cross Border Payments Deck template use?
-Fintech Cross Border Payments Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Fintech Cross Border Payments Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Fintech Cross Border Payments Deck template free to use?
 Fintech Cross Border Payments Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ A clean, responsive mobile-first electric vehicle charging station finder and ro
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Mobile App](../../types/mobile-app.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A charging network operator: set BRAND to your network, replace the eight invented hubs with your own stalls and amenities, and keep the kW and connector filters.
-- An electric mobility startup: set VEHICLE_MODEL and BATTERY_KWH to your launch car, then rewrite the map corridor to your first service region.
-- An automotive HMI designer: use the dark cockpit palette and the live state-of-charge gauge as a reference for an in-car charging screen, swapping copy for your cluster labels.
-- A road-trip blog or driver community: set CORRIDOR_REGION to a popular highway route, list real rest stops as hubs, and link the trip planner from your articles.
+- A charging network operator: set BRAND to your network, swap the eight invented hubs for your real stations with live stall counts and kWh rates, and keep the kW and connector filters.
+- An electric mobility startup: set VEHICLE_MODEL and BATTERY_KWH to your launch vehicle, rewrite the Trips corridor for your region and use the Vehicle tab as your settings screen.
+- An automotive HMI designer: keep the zero-bezel layout, restyle the cockpit palette around your instrument cluster and present the Charge tab gauge as a charging demo for stakeholders.
+- A road-trip content publisher: set CORRIDOR_REGION to a scenic highway, rename the hubs after real rest stops and link each station drawer to your route guides.
 
 ## FAQ
 
-### What can drivers actually do inside the EV Charging Route Companion App template?
-The EV Charging Route Companion App template gives drivers four working areas: a stylized SVG highway map with charging hubs filterable by minimum kW and connector type, a live simulated fast-charging session with a state-of-charge ring and power tapering curve, a road-trip range and stop planner that reacts to starting charge and outside temperature, and a vehicle tab for battery capacity, efficiency, preferred connector and off-peak tariff. All four are pre-populated on load.
+### How does the charging session simulator work in the EV Charging Route Companion App?
+The Charge tab runs a live simulated fast-charging session: an animated circular state-of-charge gauge, a power tapering curve that peaks at 240kW and falls away past 80%, kWh added, elapsed minutes and a running cost estimate. You press Start or Stop Charge and drag the charge limit slider between 70% and 100% to see how the taper and session cost change.
 
-### How do I change the charging network, vehicle and region to match my own EV app?
-Set BRAND to your app name, VEHICLE_MODEL to the default car profile, CORRIDOR_REGION to your highway network label and BATTERY_KWH to your usable pack size. The prompt tells the AI agent to rewrite every headline, label and paragraph for your values while keeping layout, colors and motion. The eight invented charging hubs, three routes and taper curve points live in one content file, so swapping them later does not touch the interface.
+### Can I change the battery size and vehicle model in the EV Charging Route Companion App?
+Yes. The template ships with four variables: BRAND for the app name, VEHICLE_MODEL for the default EV profile, CORRIDOR_REGION for the highway network label and BATTERY_KWH for usable pack size, defaulting to 82 kWh. The Vehicle tab also holds battery capacity, efficiency in Wh/km, preferred connector and home off-peak tariff, and those settings persist in localStorage.
 
-### How does the live charging session gauge work and can I adjust the charge limit?
-The Charge tab in the EV Charging Route Companion App template runs a simulated fast-charging session: an animated state-of-charge percentage ring, a real-time kW power tapering curve that peaks at 240kW and tapers past 80%, kWh added, elapsed minutes, live estimated cost and a Start/Stop button. A charge limit slider runs from 70% to 100%, and the chosen limit plus the vehicle battery profile and favorite stations persist in localStorage.
+### How does the road-trip range planner handle cold weather and charging stops?
+The Trips tab recalculates arrival battery percentage and suggested fast-charge stop durations as you adjust starting SoC, outside temperature from -5°C to 30°C and the route corridor. Temperature acts as a cold-weather range factor, so a colder setting shortens projected range and adds time at stops. The map and its eight charging hubs give you the stations to plan those stops around.
 
-### Can I use the EV Charging Route Companion App template for a client project or a charging network brand?
-Commercial and client use of the EV Charging Route Companion App template requires Pro, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Pro templates publish the brief, stack and variables publicly, with the full prompt available to Pro members. The site is in English.
+### Can I use the EV Charging Route Companion App template for a client charging network project?
+Commercial and client work needs a Pro membership, and the EV Charging Route Companion App is a Pro template. Pro shows the brief, stack and variables publicly and gives members the full prompt plus the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How do I add a cold-weather range warning or a new route corridor to the trip planner?
-The Trips tab of the EV Charging Route Companion App template already recalculates arrival battery percentage and optimal fast-charge stop durations from starting state of charge, outside temperature between -5°C and 30°C, and the selected route corridor. To add a corridor, extend the route list in the content file and rewrite the corridor label; to change the temperature range, edit the slider bounds and the cold-weather range factor in the same content file.
+### What do I need to change first to turn this into my own EV charging app?
+Start with the four variables: set BRAND to your app name, VEHICLE_MODEL to your default car profile, CORRIDOR_REGION to your highway network and BATTERY_KWH to your pack size. Then replace the eight invented charging hubs and three highway routes with your real stations and corridors, and adjust the kW filters and connector options to match your network.
 
 ### How do I build an EV charging route companion app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ev-charging-route-companion-app, replace [BRAND], [VEHICLE_MODEL], [CORRIDOR_REGION] and [BATTERY_KWH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ev-charging-
 The GridPulse — Alpine Fast-Charge case was built by MiniMax M4 in MiniMax Code; the VoltRoute — Pacific EV Corridor case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the EV Charging Route Companion App template use?
-EV Charging Route Companion App is a single-page website template tailored for navigation and mobility, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+EV Charging Route Companion App is a single-page website template tailored for navigation and mobility, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the EV Charging Route Companion App template free to use?
 EV Charging Route Companion App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

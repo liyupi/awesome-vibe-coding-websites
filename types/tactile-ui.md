@@ -35,16 +35,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/spring-physics-time-blocker-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/spring-physics-time-blocker-calendar/bcb38295-ff9c-4ba3-902f-4cd98f8e07b6/shot_desktop.11dba4bd3c.webp" width="100%" alt="Spring Physics Time Blocker Calendar website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/spring-physics-time-blocker-calendar">Spring Physics Time Blocker Calendar</a></b> <sup>PRO</sup><br>
-<sub>Tactile time-blocking calendar with drag-to-create, 15m snap, inbox drag, spring reflow, and Web Audio detent ticks.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/spring-physics-time-blocker-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/spring-physics-time-blocker-calendar/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/optical-prism-ray-optics-lab/db99a7f1-56a5-4a1c-b597-1b56da98306c/shot_desktop.a9ed4d7992.webp" width="100%" alt="Optical Prism Ray Optics Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/optical-prism-ray-optics-lab">Optical Prism Ray Optics Lab</a></b> <sup>PRO</sup><br>
 <sub>Interactive darkroom optical bench with real Snell law refraction, Cauchy rainbow dispersion, draggable prisms, and spectrometer.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/optical-prism-ray-optics-lab/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/spring-physics-time-blocker-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/spring-physics-time-blocker-calendar/bcb38295-ff9c-4ba3-902f-4cd98f8e07b6/shot_desktop.11dba4bd3c.webp" width="100%" alt="Spring Physics Time Blocker Calendar website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/spring-physics-time-blocker-calendar">Spring Physics Time Blocker Calendar</a></b> <sup>PRO</sup><br>
+<sub>Tactile time-blocking calendar with drag-to-create, 15m snap, inbox drag, spring reflow, and Web Audio detent ticks.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/spring-physics-time-blocker-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/spring-physics-time-blocker-calendar/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

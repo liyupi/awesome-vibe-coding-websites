@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A seed-stage protein engineering startup: set BRAND and ENGINE_NAME, replace the pipeline tracker records with your own programs, and update ROUND_LABEL for your raise.
-- A computational biology lab spinning out: use HERO_METRIC for your published validation result and rewrite the docking explorer labels for your target class.
-- A pharma BD team presenting a licensing opportunity: change the IND simulator defaults to your asset economics and swap speaker notes for partner-specific talking points.
-- A scientific founder preparing a Series B: keep the clinical palette, update BRAND_SLUG for the contact email, and rewrite the pipeline stage gates to match your trial phases.
+- A computational biology spin-out: set BRAND to your lab name, ENGINE_NAME to your platform, and replace the five pipeline programs with your own targets and stage gates.
+- A peptide therapeutics startup: rewrite the docking explorer metrics for your candidate peptides and set HERO_METRIC to your own hit-to-IND speed claim.
+- A pharma business development team: keep the clinical palette, swap the investor ask for a partnering narrative and point the contact email at your BD address using BRAND_SLUG.
+- A seed-stage founder pitching a first round: change ROUND_LABEL to your stage, trim the IND simulator defaults to your budget, and add speaker notes for each slide.
 
 ## FAQ
 
-### What interactive slides are in the AI Biotech Drug Discovery Pitch Deck?
-The AI Biotech Drug Discovery Pitch Deck includes three interactive slides: an SVG Protein-Ligand Binding Affinity Explorer, a clickable Clinical Pipeline Stage-Gate Tracker, and a live Target-to-IND Capital Efficiency Simulator. The deck also provides full keyboard navigation, an overview grid, speaker notes with a timer, a fullscreen toggle, and 16:9 Print-to-PDF export across its 10 slides.
+### What interactive slides are included in the AI Biotech Drug Discovery Pitch Deck template?
+The AI Biotech Drug Discovery Pitch Deck template includes three interactive slides: an SVG Protein-Ligand Binding Affinity Explorer where investors can inspect docking metrics, a clickable Clinical Pipeline Stage-Gate Tracker covering five programs, and a live Target-to-IND Capital Efficiency Simulator. The remaining slides carry the narrative, team, market and ask, and every slide supports keyboard navigation, an overview grid, speaker notes with a timer, fullscreen and 16:9 Print-to-PDF export.
 
-### How do I change the company name and funding round in this biotech pitch deck?
-Set BRAND to your company name, BRAND_SLUG for the contact email handle, ENGINE_NAME for your discovery platform, ROUND_LABEL for the funding stage eyebrow, and HERO_METRIC for your headline proof claim. The defaults are HelixFold Bio, helixfold, FoldCraft-3 Co-Design Engine, Series A · Computational Therapeutics, and 3.9x Faster Hit-to-IND. Rewrite every headline, paragraph, and label to match your values.
+### How do I change the company name, engine name and funding round in this biotech deck?
+Set the five variables in the content file: BRAND for your biotech company name, BRAND_SLUG for the lowercase domain handle used in the contact email, ENGINE_NAME for your computational discovery platform, ROUND_LABEL for the funding stage eyebrow, and HERO_METRIC for the lead speed proof claim. Then rewrite every headline, paragraph and label that referenced the defaults so the copy stays consistent with your company, platform and round.
 
-### Can I use the AI Biotech Drug Discovery Pitch Deck for a real investor presentation?
-The AI Biotech Drug Discovery Pitch Deck is a Pro template, so commercial and client use requires Pro. The public page shows the brief, stack, and variables, while Pro members get the full prompt and the demo source code. The deck is built for life-sciences venture partners, pharma BD executives, and computational biology institutional investors.
+### Can I use the AI Biotech Drug Discovery Pitch Deck for a client or a real fundraising round?
+The AI Biotech Drug Discovery Pitch Deck template is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt, the stack and variables shown publicly, and the source code of the demos. Free prompts and DESIGN.md files cover personal, non-commercial use only under CC BY-NC 4.0. Every site is in English.
 
-### How do I export the biotech pitch deck to PDF for investors?
-The AI Biotech Drug Discovery Pitch Deck includes a dedicated print stylesheet that hides toolbars, modals, and speaker notes and renders all 10 slides at exact 16:9 landscape page proportions with page breaks. Use the browser print dialog and choose Print-to-PDF to produce a clean investor-ready file.
+### How do I present the deck and export it to PDF for investors?
+The AI Biotech Drug Discovery Pitch Deck template runs as a static site with full keyboard navigation, an overview grid, speaker notes with a timer and a fullscreen toggle. A dedicated print stylesheet hides toolbars, modals and speaker notes and renders all 10 slides at exact 16:9 landscape proportions with a page break after each, so you can print to PDF from the browser and send a clean file to investors.
 
-### Which AI coding tools built the AI Biotech Drug Discovery Pitch Deck demos?
-The two live demos were built by Gemini 4 Neon in Antigravity and by MiniMax M4 in MiniMax Code. The first demo is HelixFold Bio — Generative Small-Molecule Platform and the second is PeptiCore Labs — Programmable Peptide Therapeutics. You can compare models and tools on VibeFather before choosing one to build your own version.
+### Which AI coding tools built the demos of this biotech pitch deck template?
+Two live demos of the AI Biotech Drug Discovery Pitch Deck template were built from the same published prompt: HelixFold Bio, a generative small-molecule platform, was built with Gemini 4 Neon in Antigravity, and PeptiCore Labs, a programmable peptide therapeutics deck, was built with MiniMax M4 in MiniMax Code. You can open both demos from the page and compare how each agent handled the docking viewer, pipeline tracker and IND simulator.
 
 ### How do I build an AI biotech drug discovery pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-biotech-drug-discovery-pitch-deck, replace [BRAND], [BRAND_SLUG], [ENGINE_NAME] and [ROUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ai-biotech-d
 The PeptiCore Labs — Programmable Peptide Therapeutics case was built by MiniMax M4 in MiniMax Code; the HelixFold Bio — Generative Small-Molecule Platform case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the AI Biotech Drug Discovery Pitch Deck template use?
-AI Biotech Drug Discovery Pitch Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+AI Biotech Drug Discovery Pitch Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the AI Biotech Drug Discovery Pitch Deck template free to use?
 AI Biotech Drug Discovery Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

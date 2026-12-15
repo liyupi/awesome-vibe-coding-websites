@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A hackathon organizer: set BRAND and EVENT_NAME to your event, rename the Builder tier to your tracks, and swap the back schedule for judging times and Wi-Fi details.
+- A design summit producer: keep the Swiss Grid and Holographic Midnight Foil themes, set EVENT_DATES to your venue line, and export 2x PNGs for speaker social posts.
+- A developer-relations lead: use the Press tier for media passes, set ATTENDEE_ORG to partner companies, and print badge sheets for the check-in desk.
+- A workshop host: trim the tier list to one attendee pass, put the room and session times on the back, and export PNGs to email ahead of the day.
+
 ## FAQ
+
+### How do I change the attendee name, company and event dates on the conference badge?
+The Event Ticket Conference Badge Studio template keeps attendee and event details in one content file keyed to five variables: BRAND, EVENT_NAME, EVENT_DATES, ATTENDEE_ORG and ATTENDEE_NAME. Set those to your own studio name, summit title, hall line and default pass holder, and the live pass editor, the 2x PNG export and the print sheet all pick up the new values. Edits made in the studio are saved to localStorage.
+
+### Can I export conference badges as PNG or print a PDF badge sheet without an internet connection?
+Yes. The Event Ticket Conference Badge Studio template renders badges to a 900x1320 high-DPI HTML5 Canvas at 2x and exports them as PNG files entirely in the browser, with no server or external API involved. It also supports Print-to-PDF for multi-badge sheets, so you can produce physical lanyard badges from a laptop offline. Fonts are bundled locally so exported text renders correctly.
+
+### What are the five badge themes and role tiers in the Event Ticket Conference Badge Studio?
+The Event Ticket Conference Badge Studio template ships with five designer badge aesthetics, from Swiss Grid to Holographic Midnight Foil, and four role tiers: Keynote Speaker, VIP All-Access, Builder and Press. Each tier carries its own color ribbon, and you can flip any pass between the Front Badge and the Back Schedule/Wi-Fi view before exporting. Themes and tiers live in the content file and are easy to relabel for your event.
+
+### How does the QR code and barcode on the badge get generated?
+The Event Ticket Conference Badge Studio template generates both marks locally with pure TypeScript. A deterministic QR-like 2D finder-pattern matrix and a Code-128 style linear barcode are drawn directly onto the badge, with no external API calls and no network dependency. That means the same attendee details always produce the same code, which suits offline check-in desks and printed badge batches.
+
+### Can I use the Event Ticket Conference Badge Studio for client conferences and paid events?
+Commercial and client use of the Event Ticket Conference Badge Studio template needs a Pro membership, since this is a Pro template. Pro members see the full prompt, the brief, stack and variables publicly, and get the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build an event ticket conference badge studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add event-ticket-conference-badge-studio, replace [BRAND], [EVENT_NAME], [ATTENDEE_NAME] and [ATTENDEE_ORG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add event-ticket
 The LanyardLab — Systems Engineering Conf case was built by MiniMax M4 in MiniMax Code; the PassPress — Summit Badge & Ticket Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Event Ticket Conference Badge Studio website template use?
-Event Ticket Conference Badge Studio is a single-page website template tailored for events and conference badge, built with Tailwind CSS, React and Vite and png export, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Event Ticket Conference Badge Studio is a single-page website template tailored for events and conference badge, built with React, Tailwind CSS and Vite and png export, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Event Ticket Conference Badge Studio website template free to use?
 Event Ticket Conference Badge Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

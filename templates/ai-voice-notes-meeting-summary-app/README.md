@@ -12,7 +12,7 @@ AI Voice Notes Meeting Summary App is a responsive, mobile-first Progressive Web
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Mobile App](../../types/mobile-app.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A product team: set BRAND to your tool, WORKSPACE_LABEL to your squad, and swap the seeded notes for sprint reviews and pricing syncs with real action items.
-- A research consultant: use USER_NAME for your name, rewrite the diarized transcript as interview field memos, and tag notes by study or client.
-- A journalism desk: point FEATURED_NOTE at an interview transcript, keep the speaker avatars for sources, and export summaries as Markdown drafts.
-- A solo founder: set the workspace label to your venture, trim the seeded library to a few notes, and use the action list as your weekly task board.
+- A consultancy: set BRAND to your firm, WORKSPACE_LABEL to the client engagement, and rename FEATURED_NOTE to your kickoff call so the first note reads as a real summary.
+- A research team: keep the diarized transcript and swap the seeded notes for field interviews, using tag filters to separate studies and the Markdown export for shared briefs.
+- A solo founder: set USER_NAME to yourself, keep the four-tab mobile bar and record voice memos on the go, then check off action items from the Actions tab.
+- A product manager: point WORKSPACE_LABEL at your product area and rewrite the seeded meeting titles around roadmap reviews and pricing syncs so the workspace feels like yours.
 
 ## FAQ
 
-### Does the AI Voice Notes Meeting Summary App template actually record audio from my microphone?
-The AI Voice Notes Meeting Summary App template simulates recording rather than capturing real microphone audio. Pressing Record opens a studio-style recorder with an animated HTML5 canvas waveform, a running timer, Pause/Resume and Highlight Bookmark flags, and Finish & Synthesize generates a structured note in real time. No microphone permissions are requested and no external APIs are called, so the demo works offline and stays fully static.
+### How do I add my own branding to the AI Voice Notes Meeting Summary App template?
+The AI Voice Notes Meeting Summary App template uses four variables: BRAND sets the app name, USER_NAME sets the workspace owner, WORKSPACE_LABEL sets the short workspace subtitle, and FEATURED_NOTE sets the note that opens first. Replace them in the content file, then rewrite every headline, label and paragraph for your values so the copy matches your brand.
 
-### How do I change the app name, owner and featured meeting note in this voice notes template?
-Set four variables in the content file: BRAND for the app name (default Cadence), USER_NAME for the workspace owner, WORKSPACE_LABEL for the short workspace subtitle, and FEATURED_NOTE for the meeting summary that opens first. The AI Voice Notes Meeting Summary App template keeps all copy and seeded notes in one content file, so swapping these values and rewriting the surrounding headlines to match is enough to make the workspace your own.
+### Does the AI Voice Notes Meeting Summary App template record real audio from the microphone?
+The AI Voice Notes Meeting Summary App template simulates recording with an animated HTML5 canvas waveform, so it never requests microphone permissions. Pressing Record starts a tactile studio recorder with a running timer, Pause and Resume, and timestamp bookmarks, then Finish & Synthesize creates a structured note. To capture real audio you would need to connect your own recording service.
 
-### Can I use this AI meeting summary app template for client work or a commercial product?
-Commercial and client use of the AI Voice Notes Meeting Summary App template requires Pro. The template is a Pro template, so its brief, stack and variables are shown publicly while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the AI Voice Notes Meeting Summary App template for a client project or a commercial app?
+The AI Voice Notes Meeting Summary App template is a Pro template. Commercial and client use requires Pro, and Pro members get the full prompt and the source code of the demos. The free prompts and every DESIGN.md are licensed for personal, non-commercial use only. So for a paid client build, start from Pro.
 
-### How do I add a wine club signup or collect emails from people who use the app?
-The AI Voice Notes Meeting Summary App template has no signup form or backend, so there is nowhere to store emails yet. Add a form section to the note list or workspace sidebar and point it at a mailing list service or your own endpoint. Action items already persist in localStorage, but that data stays in the visitor's browser and is not sent anywhere.
+### Where do the notes, action items and bookmarks get saved in the AI Voice Notes Meeting Summary App?
+The AI Voice Notes Meeting Summary App template seeds five realistic voice notes with diarized speaker segments, AI summaries, key decisions and nine actionable tasks in its content file. New recordings, checked action items, bookmarks and edits persist in localStorage, so the app keeps working offline in the browser with no backend or external APIs.
 
-### What should I change first to turn this template into a meeting assistant for my own team?
-Start with the four variables: set BRAND, USER_NAME, WORKSPACE_LABEL and FEATURED_NOTE to your team's details, then replace the seeded voice notes and speaker transcript segments with realistic meetings from your own workflow. Next, rewrite the executive summary bullets and the nine action items so they read like your decisions and owners, and check the 4-tab mobile bar and desktop split-pane layout at both sizes.
+### How do I export a meeting summary from the AI Voice Notes Meeting Summary App template?
+Each note in the AI Voice Notes Meeting Summary App template opens a structured summary with AI Executive Summary bullets, a checkable Action Items list and a speaker-diarized transcript. One tap exports the note as a Markdown (.md) file. You can also filter notes by tag and search by keyword before exporting the one you want.
 
 ### How do I build an AI voice notes meeting summary app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-voice-notes-meeting-summary-app, replace [BRAND], [USER_NAME], [WORKSPACE_LABEL] and [FEATURED_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ai-voice-not
 The Clinical & research field memos case was built by MiniMax M4 in MiniMax Code; the Product & founder voice notes case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the AI Voice Notes Meeting Summary App template use?
-AI Voice Notes Meeting Summary App is a single-page website template tailored for productivity and automation, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+AI Voice Notes Meeting Summary App is a single-page website template tailored for productivity and automation, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the AI Voice Notes Meeting Summary App template free to use?
 AI Voice Notes Meeting Summary App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

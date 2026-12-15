@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A geothermal startup raising a Series B: set BRAND to your company, ROUND_BADGE to your round and HERO_METRIC to your contracted MW and LCOE.
-- A data-center power buyer evaluating baseload supply: keep the PPA LCOE and IRR simulator, and rewrite the thesis around your campus load and grid constraints.
-- A project finance bank reviewing deep-tech energy: replace the geological cross-section labels with your well design and use the capacity factor comparison as your firm-power argument.
-- A climate infrastructure fund: set the brand to your portfolio company, adjust the round badge to the fundraise stage and keep the speaker notes as your partner-meeting script.
+- A closed-loop geothermal startup raising a Series B: set BRAND and ROUND_BADGE to your round, then rewrite the TECH_THESIS and HERO_METRIC for your own well depth and contracted MW.
+- A project finance team pitching to hyperscale data-center buyers: keep the PPA LCOE and IRR simulator, and adjust the contracted MW and pricing assumptions to the buyer's corridor.
+- A climate infrastructure fund presenting a portfolio company: replace the CalderaCore Energy copy with the portfolio brand and reframe the baseload comparison slide around that asset.
+- A geothermal engineering firm pitching utilities: swap the data-center PPA framing for utility offtake and edit the thermal explorer labels to match your reservoir depths.
 
 ## FAQ
 
 ### What is included in the Geothermal Baseload Power Plant Deck template?
-The Geothermal Baseload Power Plant Deck template is a 10-slide 16:9 pitch deck for a closed-loop enhanced geothermal baseload power company. It includes geological strata cross-sections, an interactive 1km–7km Subsurface Well-Depth Thermal Explorer, a baseload capacity factor comparison against solar and wind, and a live Data-Center PPA LCOE and project IRR simulator. Keyboard navigation, speaker notes with an elapsed timer, a slide overview grid, fullscreen mode and single-slide-per-page print PDF export are built in.
+The Geothermal Baseload Power Plant Deck template is a 10-slide 16:9 pitch deck for an enhanced geothermal baseload power company. It includes a Subsurface Well-Depth Thermal Explorer covering 1km to 7km, a baseload capacity factor comparison against solar and wind duck curves, and a live Data-Center PPA LCOE and project IRR simulator. It also adds keyboard navigation, speaker notes with an elapsed timer, a slide overview grid, fullscreen mode and single-slide-per-page print PDF export.
 
-### How do I change the company name and round details in the geothermal pitch deck?
-The Geothermal Baseload Power Plant Deck template uses editable variables for the brand name, domain handle, financing round badge, drilling thesis and lead commercial metric. Set BRAND, BRAND_SLUG, ROUND_BADGE, TECH_THESIS and HERO_METRIC in the content file, then rewrite every headline, paragraph and label that references the defaults so the copy stays consistent. The layout, colors, type and motion stay as described in the prompt.
+### How do I change the company name, round badge and hero numbers in this geothermal deck?
+The Geothermal Baseload Power Plant Deck template is driven by five variables: BRAND for the company name, BRAND_SLUG for the domain handle used in the investor relations email, ROUND_BADGE for the financing round eyebrow, TECH_THESIS for the drilling and closed-loop subtitle, and HERO_METRIC for the lead LCOE and contracted MW. Replace them in the content file, then rewrite every headline, paragraph and label that referenced the default CalderaCore Energy values so the slides stay consistent.
 
-### Can I use the geothermal deck for a client project or an investor roadshow?
-Commercial and client use of the Geothermal Baseload Power Plant Deck template requires Pro. The full prompt and the source code of the demo come with Pro membership, while the brief, stack and variables are visible publicly. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### Can I use the Geothermal Baseload Power Plant Deck for a client pitch or a fundraise?
+The Geothermal Baseload Power Plant Deck template is a Pro template. Commercial and client use, including investor pitches and client presentations, requires Pro, and Pro membership also gives you the full prompt and the source code of the demo. Free prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so check your intended use before you customize the deck for a business.
 
-### How does the interactive well-depth thermal explorer work in the geothermal deck?
-The Subsurface Well-Depth Thermal Explorer is an inline SVG cross-section of the geothermal well that responds to a depth range from 1km to 7km, showing the thermal profile at each level. It sits alongside the baseload capacity factor comparison and the Data-Center PPA LCOE and project IRR simulator, so investors can move from geology to commercial output in the same slide flow. All diagrams are built with deterministic inline SVG and need no external images or APIs.
+### How does the Well-Depth Thermal Explorer and PPA LCOE simulator work in the deck?
+The Geothermal Baseload Power Plant Deck template draws its geological cross-sections, well schematics, duck-curve charts and financial bars as inline SVG with no external images or CDN calls. The Well-Depth Thermal Explorer lets you move through the 1km to 7km subsurface range, and the Data-Center PPA LCOE simulator updates the levelized cost and project IRR figures live on the slide. Speaker notes and the slide overview grid help you present those interactive slides in sequence.
 
-### How do I export the geothermal deck to PDF for printing or sharing?
-The Geothermal Baseload Power Plant Deck template includes a dedicated print stylesheet that hides the interactive HUD, modals and speaker notes and prints all 10 slides cleanly at 16:9 landscape with a page break after each slide. Use the browser print dialog and choose save as PDF. Each slide exports on its own page, which suits investor packets and data-room uploads.
+### Can I export the geothermal pitch deck to PDF for an investor data room?
+The Geothermal Baseload Power Plant Deck template includes a dedicated print stylesheet that hides the interactive HUD, modals and speaker notes and prints all 10 slides cleanly at 16:9 landscape, one slide per page with a page break after each. Use your browser's print dialog to save the deck as a PDF, which suits investor data rooms and offline review. The interactive explorer and simulator stay live in the browser version.
 
 ### How do I build a geothermal baseload power plant deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add geothermal-baseload-power-plant-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [TECH_THESIS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add geothermal-b
 The CalderaCore Energy — 24/7 Deep Geothermal Baseload case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Geothermal Baseload Power Plant Deck template use?
-Geothermal Baseload Power Plant Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Geothermal Baseload Power Plant Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Geothermal Baseload Power Plant Deck template free to use?
 Geothermal Baseload Power Plant Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

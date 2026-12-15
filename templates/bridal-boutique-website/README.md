@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A suit atelier: keep the quiz but swap the silhouette options for fit and lapel, and rewrite the gown cards as made-to-measure suits with fabric and price band.
-- A formal-occasion boutique: set BRAND and CITY, replace the bridal gowns with evening dresses, and reword the alterations timeline around event dates instead of wedding weeks.
-- A mother-of-the-bride stylist: keep the party-size appointment chips, add a section for the mother's outfit, and point the quiz results at complementary looks rather than one dress.
-- A destination bridal salon: set CITY to your resort town, change the quiz's first question to travel and climate, and filter the collection by packability alongside silhouette.
+- A suit atelier: keep the quiz and six-step timeline, rename the silhouettes to cuts, and swap the eight gowns for suits with fabric and price in the same card layout.
+- A formal-occasion boutique: point the quiz at prom or black-tie events, replace the gown collection with dresses by occasion, and keep party-size appointment booking for group fittings.
+- A mother-of-the-bride stylist: set BRAND and FOUNDER to your studio, rewrite the hero around dressing the whole party, and add your own stories to the real-wedding section.
+- A new salon with few photos: keep the no-faces house rule, set EXPERIENCE to your real years, and use the accessories section to fill the page while the collection grows.
 
 ## FAQ
 
-### What does the Bridal Boutique Website template include for brides who don't know what dress they want?
-The Bridal Boutique Website template includes a three-step style quiz that asks where the wedding is happening, the vibe and the dress the bride sketches in margins. It maps the answers to two suggested silhouettes with a one-sentence reason for each, then links straight into the gown collection filtered to those silhouettes. The quiz is stored in the browser so a bride can retake it later.
+### What does the Bridal Boutique Website template include for brides who don't know what they want yet?
+The Bridal Boutique Website template opens with a three-step style quiz: where the wedding is happening, the vibe, and the dress the bride sketches in margins. Answers map to two suggested silhouettes, each with a one-sentence reason and a link that filters the gown grid to that shape. The suggestions talk about movement and mood, never the body.
 
-### How does the gown collection filtering work on the Bridal Boutique Website template?
-The Bridal Boutique Website template shows eight sample gowns in a grid you can filter by silhouette, neckline and price band. Silhouette chips cover A-line, ballgown, mermaid and sheath; neckline chips cover sweetheart, V, boat and off-shoulder; price chips cover under $2,000, $2,000 to $3,000 and over $3,000. A live count updates as filters change, and a clear-filters chip appears when any filter is active.
+### How does appointment booking work on this bridal boutique template?
+Appointment booking on the Bridal Boutique Website template asks for party size (Just me, 2–3 VIPs, or The whole parade), a time window (weekday morning, weekday afternoon or Saturday), name, phone and an optional wedding season. On submit it shows a confirmation that the salon calls within a day. Requests save in the browser under the boutique name, so nothing reaches a server until you connect a form service.
 
-### Can the Bridal Boutique Website template take appointment bookings with party size?
-The Bridal Boutique Website template includes an appointment form with party-size chips for just me, 2 to 3 VIPs or the whole parade, plus time-window chips, name, phone and an optional wedding-season select. Submitting shows a confirmation message and saves the request in the browser under a brand-named key. It does not send email or connect to a calendar, so the salon still calls to confirm.
+### Can I filter the gown collection by silhouette, neckline and price?
+The gown collection on the Bridal Boutique Website template filters by silhouette (A-line, Ballgown, Mermaid, Sheath), neckline (Sweetheart, V, Boat, Off-shoulder) and price band (Under $2,000, $2,000–3,000, Over $3,000). A live count shows how many of the eight gowns match, a Clear filters chip appears when filters are active, and a zero-result state offers the same clear option.
 
-### What should I change first in the Bridal Boutique Website template?
-Start with the five variables: set BRAND to your boutique name, CITY to your town, FOUNDER to the stylist-owner, PHONE to your salon line and EXPERIENCE to your years in business. Then replace the eight invented gowns, their prices and the real-wedding stories with your own, because every gown, couple and price in the template is sample data. The quiz mapping and alterations timeline can stay as they are.
+### What should I change first in the Bridal Boutique Website template to make it my salon?
+Set the five variables first: BRAND for the boutique name, CITY for the town, FOUNDER for the stylist-owner, PHONE for the salon line and EXPERIENCE for the years in business. Then replace the eight sample gowns, prices, wedding stories and the six-step alterations timeline with your own. Every gown, couple and price in the template is invented sample data.
 
 ### Is there a bridal shop website template I can build with an AI coding agent?
-Yes. The Bridal Boutique Website template on VibeFather is a published prompt you can hand to an AI coding agent such as Claude Code, Codex, Cursor or Gemini CLI to generate a one-page bridal salon site. It ships with a style quiz, a filterable gown collection, appointment booking with party size and a six-step alterations timeline. The brief, stack and variables are public; the full prompt and demo source code come with Pro.
+Yes. The Bridal Boutique Website template on VibeFather is a published prompt that AI coding agents like Claude Code, Codex, Cursor or Gemini CLI can build into a one-page bridal salon site. The brief, stack and variables are public; Pro members get the full prompt and the source code of the demos, which is what commercial and client use requires.
 
 ### How do I build a bridal boutique website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bridal-boutique-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add bridal-bouti
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Bridal salon, Windham Bay case was built by Kimi K3.1 Pro in Kimi Code; the Bridal boutique, Hartswell case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Bridal Boutique Website template use?
-Bridal Boutique Website is a single-page website template tailored for bookings & reservations and selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Bridal Boutique Website is a single-page website template tailored for bookings & reservations and selling online, built with React, Tailwind CSS and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Bridal Boutique Website template free to use?
 Bridal Boutique Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ Inventory Management Dashboard is an operational supply-chain and warehouse cont
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md) |
+| Style | [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hardware startup: set [BRAND] to your company, [PRIMARY_HUB] to your assembly warehouse and [PRODUCT_CATEGORY] to your parts, then replace the sample SKUs with your bill of materials.
-- A wholesale distributor: use [SECONDARY_HUB] for your second depot, set [CURRENCY_SYMBOL] to your trading currency and load the SKU ledger with your case-pack codes and reorder thresholds.
-- An e-commerce operations lead: point the hubs at your fulfillment centers, set [PRODUCT_CATEGORY] to your best-selling line and use the Low-Stock Reorder Queue as the daily restock list.
-- A supply-chain developer building internal tooling: keep the stock adjustment reason codes and audit trail, rename [BRAND] to the internal tool name and swap the demo SKUs for test data.
+- A hardware startup tracking components: set BRAND to your company, PRIMARY_HUB and SECONDARY_HUB to your assembly and fulfillment sites, and PRODUCT_CATEGORY to your component line.
+- A wholesale distributor with regional depots: map the Newark, Reno and Rotterdam facility switcher to your own depots and keep the reorder queue for supplier POs.
+- A D2C brand selling desk gear: set PRODUCT_CATEGORY to your catalog, CURRENCY_SYMBOL to your market, and use the transfer dialog to move stock between your two hubs.
+- An operations consultant building a client tool: set BRAND to the client's name, replace the sample SKUs in the ledger with their real catalog, and export the audit trail as CSV.
 
 ## FAQ
 
-### How do I add a wine club signup to a winery website built with AI?
-The Inventory Management Dashboard template is built for warehouse stock control, not winery marketing, so it does not include a wine club signup form. You can still use its structure for a wine operation by setting [BRAND] to your estate, [PRIMARY_HUB] and [SECONDARY_HUB] to your cellar and tasting-room storage, and [PRODUCT_CATEGORY] to your wine range, then ask your AI agent to add a signup section that posts to your mailing list.
+### What does the Inventory Management Dashboard template include for tracking stock across warehouses?
+The Inventory Management Dashboard template is a single-page console that switches between All Warehouses, Newark NJ, Reno NV and Rotterdam NL. Each facility view updates total inventory valuation, SKU fill rates, low-stock alerts and warehouse capacity charts. The SKU Ledger supports instant search, category and stock-health filters, inline stock adjustments with reason codes, and an Inter-Warehouse Transfer dialog that deducts from the source hub and credits the destination.
 
-### Can I manage stock across several warehouses with this dashboard?
-Yes. The Inventory Management Dashboard switches between All Warehouses, Newark NJ, Reno NV and Rotterdam NL, and every switch updates total inventory valuation, SKU fill rates, low-stock alerts and warehouse capacity charts. The Inter-Warehouse Transfer dialog deducts units from a source facility and credits the destination hub, so you can model transfers between [PRIMARY_HUB] and [SECONDARY_HUB] or the regional hubs you name in the prompt.
+### How do reorder alerts and purchase orders work in the Inventory Management Dashboard template?
+When a SKU falls below its reorder threshold, the Inventory Management Dashboard template surfaces it in the Low-Stock Reorder Queue. Operators generate a supplier Purchase Order in one click, and marking that PO as received automatically replenishes the matching warehouse quantities. Every adjustment, transfer and received PO is written to the filterable Stock Movement Audit Trail, so the replenishment history stays visible alongside the SKU ledger.
 
-### How does the reorder and purchase order flow work when a SKU runs low?
-The Inventory Management Dashboard flags any SKU below its reorder threshold and sends operators to the Low-Stock Reorder Queue, where a supplier purchase order is generated in one click. Marking that PO as received automatically replenishes the matching warehouse quantities and writes the movement into the filterable Stock Movement Audit Trail, so stock balances and history stay in step without a backend.
+### Can I use the Inventory Management Dashboard template for a real wholesale or e-commerce operations team?
+The Inventory Management Dashboard template suits e-commerce operations leads, hardware startups and wholesale distributors managing stock across fulfillment hubs. It runs as a static Vite and React console with localStorage persistence and CSV export, so it works as an internal tool without a backend. Commercial and client use requires Pro, which also gives you the full prompt and the demo source code.
 
-### Can I export inventory data or keep my edits after closing the browser?
-The Inventory Management Dashboard runs statically with localStorage persistence, so stock adjustments, transfers and received purchase orders stay in place when you reopen the page in the same browser. CSV export is supported for moving the SKU ledger and audit trail into a spreadsheet or another system. Nothing is sent to a server, so each browser keeps its own copy of the data.
+### How do I customize the company name, warehouse hubs and product category in the Inventory Management Dashboard template?
+Set the prompt variables before generating: BRAND for your operations company name, PRIMARY_HUB and SECONDARY_HUB for your two fulfillment centers, PRODUCT_CATEGORY for the goods you track, and CURRENCY_SYMBOL for unit cost and valuation. The template prompt asks the AI agent to rewrite every headline, label and paragraph to match your values while keeping the layout, colors, type and motion as described.
 
-### What should I change first to adapt this dashboard to my own company?
-Start with the prompt variables: set [BRAND] to your operations name, [PRIMARY_HUB] and [SECONDARY_HUB] to your real fulfillment centers, [PRODUCT_CATEGORY] to the goods you track and [CURRENCY_SYMBOL] to your valuation currency. Then rewrite the default CrateLine Ops copy in the content file so headlines, labels and sample SKUs match your business, and keep the layout, colors and motion as described.
+### Is there an inventory management dashboard template I can build with an AI coding agent?
+Yes. The Inventory Management Dashboard template on VibeFather is a published prompt you can hand to an AI coding agent such as Claude Code, Codex, Cursor, Windsurf, Gemini CLI or Antigravity. The live demo, CrateLine Ops, was built by Gemini 4 Neon in Antigravity. You can also add the template with the command npx vibefather add inventory-management-dashboard, then adjust the variables for your own warehouses and products.
 
 ### How do I build an inventory management dashboard template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add inventory-management-dashboard, replace [BRAND], [PRIMARY_HUB], [SECONDARY_HUB] and [PRODUCT_CATEGORY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add inventory-ma
 The CrateLine Ops — Hardware Fulfillment case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Inventory Management Dashboard template use?
-Inventory Management Dashboard is a single-page website template tailored for data & metrics and selling online, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Inventory Management Dashboard is a single-page website template tailored for data & metrics and selling online, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Inventory Management Dashboard template free to use?
 Inventory Management Dashboard is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

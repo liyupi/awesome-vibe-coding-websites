@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A guitar teacher: set [BRAND] to your studio name, load a lesson preset as [DEFAULT_KEY], and use the CAGED zones to walk students through one shape at a time.
-- A jazz guitar channel: set [TONE_MODE] to Clean Jazz Electric, feature Drop-2 voicings in the library and build a ii-V-I progression in the sequencer as a lesson example.
-- A songwriter's notebook: keep [DEFAULT_KEY] on your current project key and use the progression strip to sketch four to eight bar ideas with the steel-string acoustic voice.
-- A music theory blog: rename [BRAND] and [TAGLINE_NOTE] to your publication, then screenshot the scale-degree overlay to illustrate intervals in each chord quality.
+- A guitar teacher: set [BRAND] to your studio name, load your [DEFAULT_KEY] progression preset and use the CAGED zones to walk students through one shape per lesson.
+- A jazz guitar channel: set [TONE_MODE] to Clean Jazz Electric, default to Drop-2 voicings and build a [DEFAULT_KEY] preset of ii-V-I progressions for viewers to hear.
+- A songwriter's sketchpad: rename [BRAND] to your project, use the 4-to-8-bar sequencer to test alternate tunings like DADGAD and Open G before recording.
+- A music educator's demo: set [TAGLINE_NOTE] to your course subtitle and use Scale Degrees overlay to show intervals on the rosewood fretboard during theory classes.
 
 ## FAQ
 
 ### How does the Guitar Chord Voicing & CAGED Lab make sound without audio files?
-The Guitar Chord Voicing & CAGED Lab synthesizes every pluck in the browser with the Web Audio API using Karplus-Strong string synthesis. You can choose between Steel-String Acoustic, Warm Nylon and Clean Jazz Electric voices, hear slow arpeggios or downstroke and upstroke strums at an adjustable speed, and add a warm spring reverb. No external audio files are loaded, so the page stays light and every chord switch is heard instantly.
+The Guitar Chord Voicing & CAGED Lab synthesizes every pluck in the browser with the Web Audio API using Karplus-Strong string synthesis, so there are no audio files to host or load. You can switch between Steel-String Acoustic, Warm Nylon and Clean Jazz Electric voices, then hear arpeggios, downstrokes or upstrokes with adjustable strum speed and warm spring reverb.
 
-### Can I build my own chord shapes by clicking frets and get the chord name?
-Yes. In the Guitar Chord Voicing & CAGED Lab you click individual frets on the rosewood neck to place notes, and the studio detects the resulting chord name live as you build it. You can then overlay scale degrees such as R, b3, 3, 5, b7, 7 and 9 or switch to plain note names, so you can see the interval structure behind each shape while you hear it strummed.
+### What guitar tunings and chord qualities can I explore in this fretboard template?
+The Guitar Chord Voicing & CAGED Lab supports Standard EADGBE, Drop D, DADGAD and Open G tunings. You pick any root note from C to B and a chord quality such as Major, Minor, Maj7, Dom7, Min7, Add9, Sus4, Dim7, Maj9 or Alt, then view it as C, A, G, E or D CAGED shapes or as Drop-2 jazz voicings on the 15-fret rosewood neck.
 
-### How do I create and save a chord progression in the Guitar Chord Voicing & CAGED Lab?
-The Guitar Chord Voicing & CAGED Lab includes a Chord Progression Sequencer that holds four to eight bars. Add chords from the voicing library or your own fret-click shapes, arrange them in the strip, and play the sequence back with the chosen guitar voice and strum style. The progression is saved in your browser through localStorage, so it is still there when you reopen the page.
+### Can I click frets to build my own chord and see its name detected automatically?
+Yes. In the Guitar Chord Voicing & CAGED Lab you click individual frets on the SVG rosewood fingerboard to build a custom chord, and the studio detects and displays the chord name live. You can overlay Scale Degrees such as R, b3, 3, 5, b7, 7 and 9 or switch to plain note names to see exactly which intervals you have placed.
 
-### Which tunings and chord qualities does the Guitar Chord Voicing & CAGED Lab cover?
-The Guitar Chord Voicing & CAGED Lab lets you pick any root note from C to B and a chord quality: Major, Minor, Maj7, Dom7, Min7, Add9, Sus4, Dim7, Maj9 or Alt. Voicing positions include the C, A, G, E and D CAGED shapes plus Drop-2 jazz voicings, and you can switch between Standard EADGBE, Drop D, DADGAD and Open G tuning. The fretboard spans fifteen frets.
+### How do I save a chord progression in the Guitar Chord Voicing & CAGED Lab?
+The Guitar Chord Voicing & CAGED Lab includes a 4-to-8-bar Chord Progression Sequencer that stores your work in localStorage, so the progression stays in the browser between visits. You add chords to the strip, set the bar length, and play the sequence back with the same synthesized guitar voices and strum settings used elsewhere in the studio.
 
-### Who is the Guitar Chord Voicing & CAGED Lab template aimed at?
-The Guitar Chord Voicing & CAGED Lab template suits guitarists, songwriters, music educators and jazz or neo-soul learners who want harmony to be both visible and audible on one screen. It is also a good starting point for anyone building a browser music tool or interactive demo. The warm luthier-bench look, color-coded CAGED zones and live chord-name detection keep the page focused on playing rather than reading.
+### Can I use the Guitar Chord Voicing & CAGED Lab for teaching guitar or in client work?
+The Guitar Chord Voicing & CAGED Lab suits guitar teachers, songwriters and music educators, but commercial or client use requires Pro. Pro members see the full prompt and get the demo source code; the prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The template brief, stack and variables are visible publicly.
 
 ### How do I build a guitar chord voicing & CAGED lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add guitar-chord-voicing-caged-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_KEY] and [TONE_MODE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add guitar-chord
 The FretAtlas — Interactive Guitar Voicing & CAGED Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Guitar Chord Voicing & CAGED Lab website template use?
-Guitar Chord Voicing & CAGED Lab is a single-page website template tailored for music tool and interactive demo, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Guitar Chord Voicing & CAGED Lab is a single-page website template tailored for music tool and interactive demo, built with React, Tailwind CSS and Vite and tactile sound, interactive diagram and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Guitar Chord Voicing & CAGED Lab website template free to use?
 Guitar Chord Voicing & CAGED Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

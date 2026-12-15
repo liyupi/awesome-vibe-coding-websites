@@ -12,7 +12,7 @@ A daylight Swiss offline creative-asset studio for SaaS founders, product market
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Live Preview, Export PNG |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A SaaS launch team: set BRAND to your product studio, HERO_PRODUCT to your new release, LEGACY_LABEL to the category incumbent, and swap rows for your real feature matrix.
-- A product marketer building pitch slides: choose the 1600x900 Widescreen format, use the Obsidian High-Contrast skin, and replace rows with metrics investors ask about.
-- An indie maker posting on social: pick the 1200x1200 Square format, use the Emerald Launch Signal skin, and export 2x PNG cards for launch threads.
-- A DevRel author comparing APIs: set Custom Metric Values for latency and limits, use the Cobalt Blueprint skin, and export SVG for documentation pages.
+- A developer-tools startup: set the brand and headline to your platform, replace PulseFlow Engine with your product and Legacy Automation with the category baseline, then rewrite rows around build speed and CI limits.
+- A product marketing manager: keep the Cobalt Blueprint skin for launch threads, use the 1200×1200 Square format for LinkedIn and swap the custom metric rows for your benchmark numbers.
+- An indie maker shipping on Product Hunt: use the Emerald Launch Signal skin, set the headline to your one-line pitch and trim the row editor to three decisive rows for the gallery image.
+- A DevRel writer preparing a talk: choose Editorial Warm Sand and the 1600×900 Widescreen format, then export the SVG so the comparison card scales cleanly inside slide decks.
 
 ## FAQ
 
-### How do I export a product comparison card as PNG or SVG?
-The Product Feature Comparison Card Studio template exports entirely in the browser with no backend. Pick one of the three canvas formats, then use the Cobalt Export buttons for 2x Retina PNG, 1x PNG, or a standalone Vector SVG. The pure-Canvas and standalone-SVG renderers are built to match the live stage pixel for pixel, so the downloaded graphic looks the same as what you see on screen.
+### How do I make an 'Us vs Legacy Stack' feature comparison graphic with AI?
+The Product Feature Comparison Card Studio template gives an AI coding agent a full brief for an offline comparison card maker. The agent builds a studio preloaded with a headline, a highlighted product and a baseline label, plus a row editor for checkmark, partial, cross and custom metric values. You edit rows and export the graphic without a design tool or backend.
 
-### Can I change the feature rows and comparison columns in the card?
-Yes. The Product Feature Comparison Card Studio template includes an interactive Row Editor that supports two or three columns. Each row can show a Checkmark, Partial, Cross, or a Custom Metric Value such as 12 ms versus 1,400 ms. You edit the rows directly in the studio, and the live preview and exported PNG or SVG update to match the current matrix.
+### What do the five card skins and three export formats in the Product Feature Comparison Card Studio look like?
+The Product Feature Comparison Card Studio template includes five card skins: Swiss Daylight Paper, Obsidian High-Contrast, Emerald Launch Signal, Editorial Warm Sand and Cobalt Blueprint. It exports in three canvas formats: 1600×900 Widescreen, 1200×1200 Square and 1080×1350 Portrait. The skins change the card's surface and contrast while the row layout stays the same.
 
-### What are the five card skins and three export formats?
-The Product Feature Comparison Card Studio template ships with five card skins: Swiss Daylight Paper, Obsidian High-Contrast, Emerald Launch Signal, Editorial Warm Sand, and Cobalt Blueprint. It also offers three export canvas formats: 1600x900 Widescreen, 1200x1200 Square, and 1080x1350 Portrait. You switch skins and formats in the studio, and the same choice carries through to the PNG and SVG downloads.
+### Can the comparison card export a crisp Retina PNG and a clean SVG for slides and social posts?
+The Product Feature Comparison Card Studio template exports a 2x Retina PNG, a 1x PNG and a standalone Vector SVG in one click, all rendered offline in the browser. The Canvas and SVG renderers are built to match the live stage, so the downloaded file looks like the card you see. That makes the output usable on X, LinkedIn, Product Hunt and pitch decks.
 
-### Can I use the Product Feature Comparison Card Studio for client work or commercial marketing?
-Commercial and client use of the Product Feature Comparison Card Studio template requires Pro. The template is a Pro template, so its brief, stack and variables are public, while the full prompt and the source code of the demo come with Pro membership. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0.
+### How do I change the product names and comparison rows in the Product Feature Comparison Card Studio?
+The Product Feature Comparison Card Studio template keeps its starter copy in one content file, so you set the brand, headline, highlighted product and legacy label there. The Row Editor then handles the comparison itself: add or remove rows, switch between two and three columns, and choose checkmark, partial, cross or a custom metric value such as a latency figure.
 
-### How do I customize the brand, product and headline in the comparison card?
-The Product Feature Comparison Card Studio template uses five variables: BRAND for the studio name, HERO_PRODUCT for the highlighted column, LEGACY_LABEL for the baseline column, HEADLINE for the exported card title, and CREDIT for the footer link. Change those values in the content file, then rewrite every headline, label and paragraph to match your own product and comparison story.
+### Who is the Product Feature Comparison Card Studio template for, and can I use it for client work?
+The Product Feature Comparison Card Studio template suits SaaS founders, product marketers, DevRel writers and indie makers who need comparison graphics for launch threads, slides and comparison pages. It is a Pro template: commercial and client use needs Pro, which also includes the full prompt and the demo source code. Free prompts and DESIGN.md files are for personal, non-commercial use.
 
 ### How do I build a product feature comparison card studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add product-feature-comparison-card-studio, replace [BRAND], [HERO_PRODUCT], [LEGACY_LABEL] and [HEADLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add product-feat
 The MatrixCraft — Launch Comparison Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Product Feature Comparison Card Studio website template use?
-Product Feature Comparison Card Studio is a single-page website template tailored for creative tool and marketing, built with Tailwind CSS, React, Vite and Canvas and live preview and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Product Feature Comparison Card Studio is a single-page website template tailored for creative tool and marketing, built with React, Tailwind CSS, Vite and Canvas and live preview and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Product Feature Comparison Card Studio website template free to use?
 Product Feature Comparison Card Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

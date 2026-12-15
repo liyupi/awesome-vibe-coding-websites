@@ -12,7 +12,7 @@ A parametric Three.js 3D trade-show exhibition booth and conference stand config
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [Event](../../types/event.md), [E-commerce](../../types/ecommerce.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A B2B SaaS startup heading to a conference: set the exhibitor headline to your product name, the wall tagline to your booth number, and enable the twin 4K demo kiosks for live product walkthroughs.
-- An exhibition fabrication studio pitching clients: keep the booth studio name as your own, plan each client stand in a different footprint, and export the floor spec sheet as the proposal attachment.
-- A hardware company launching a device: switch on the illuminated product plinth and dramatic spotlight lighting, then set the brand accent to your product colour for the backlit wall.
-- An event marketer comparing venue options: set the city to the show you are attending, toggle the lounge seating pod and hanging rig on and off, and compare the kW load and BOM before booking.
+- A stand fabrication studio: set [BRAND] to your studio, replace module prices with your real build rates and keep the BOM export as the client quote.
+- A hardware startup planning a product launch: set [EXHIBITOR_NAME] to the product name, enable the illuminated plinth and twin demo kiosks, and use the kW summary for venue forms.
+- An event marketing agency pitching several shows: set [CITY] per event, save a footprint and module set for each client, and export one spec sheet per booth.
+- A spatial design freelancer: swap the floor finishes and accent palette for your own material samples so clients see your signature look before sign-off.
 
 ## FAQ
 
-### How do I change the exhibitor name and tagline on the 3D backlit booth wall?
-The 3D Exhibition Booth Configurator renders the backlit tension-fabric brand wall from two variables: the exhibitor headline, default VERIDIAN LABS, and the wall tagline, default Next-Gen Spatial Robotics · Booth 412. Replace those values in the content file and the headline redraws live on the glowing wall and on the hanging rig signage, using whichever brand accent colour you pick.
+### How do I put my own company name and tagline on the 3D booth wall?
+The 3D Exhibition Booth Configurator template renders the backlit tension-fabric brand wall from two variables: the exhibitor name and the wall tagline, both drawn live onto the glowing wall as editable text. Set [EXHIBITOR_NAME] to your company mark and [WALL_TAGLINE] to your booth number and positioning line in the content file, and the wall, hanging rig signage and exported spec sheet all update together.
 
-### What booth footprints and modules can I plan with this template?
-The 3D Exhibition Booth Configurator offers four convention footprints: 3x3m Inline, 6x3m Linear, 6x6m Island and 4x4m Corner. On top of the footprint you toggle seven modular components: Backlit Brand Wall, Reception Demo Counter, Hanging Overhead Rig, Twin 4K Demo Kiosks, Lounge Seating Pod, Illuminated Product Plinth and Architectural Timber Louver Wall. Each module carries its own build or rental cost and electrical rating.
+### Can the booth configurator calculate build cost and electrical load for a trade show stand?
+The 3D Exhibition Booth Configurator template keeps modular component pricing and kW electrical ratings in a single content file. As you toggle the seven modules, it totals an itemized build and rental budget plus a live electrical kW load, so you can see what each addition costs before committing. Swap the unit prices and ratings for your fabricator's real numbers and the summary stays accurate.
 
-### Can the configurator show build costs and power load for a trade-show stand?
-Yes. The 3D Exhibition Booth Configurator keeps an itemized bill of materials for build and rental alongside a running electrical load in kW that updates as you switch modules on and off. That makes it a planning tool rather than a picture: you can see how adding the twin demo kiosks or the illuminated plinth changes both the budget line and the power you need to order from the venue.
+### What booth footprints can I choose in the 3D exhibition stand designer?
+The 3D Exhibition Booth Configurator template offers four standard convention footprints: 3x3m Inline, 6x3m Linear, 6x6m Island and 4x4m Corner. Switching between them rebuilds the 3D stand instantly, and the floor spec export redraws the top-down layout with a meter grid and aisle clearance arrows for the chosen size.
 
-### How does the exported floor spec sheet work, and can I use it offline?
-The 3D Exhibition Booth Configurator exports a 2400x1350 PNG that combines the captured 3D booth perspective with a vector-drawn 2D top-down floor layout, a meter grid, aisle clearance arrows, the electrical kW summary and the itemized BOM table. The export is generated in the browser with no backend or external API, so it works offline and you can hand the file straight to a fabricator.
+### Can I export the booth design as a floor plan and spec sheet for my fabricator?
+The 3D Exhibition Booth Configurator template exports a 2400x1350 PNG spec sheet offline, combining the captured 3D booth perspective, a vector-drawn 2D top-down floor layout with meter grid and aisle clearance arrows, the electrical kW summary and an itemized bill of materials. The city variable appears as the fabrication credit, so send the file straight to your stand builder.
 
-### How do I adapt the booth configurator for a different brand or exhibition city?
-Change the booth studio name, exhibitor headline, wall tagline and exhibition city in the single content file, then rewrite the surrounding copy for your brand. The 3D Exhibition Booth Configurator also lets you swap floor finishes and brand accent colours, and switch between Hall Ambient and Dramatic Spotlight lighting, so the same booth shell can present a hardware startup or a spatial design studio.
+### How do I adapt the booth configurator for a specific exhibitor or event studio?
+Set [BRAND] to your studio or platform name, [EXHIBITOR_NAME] and [WALL_TAGLINE] to the client's booth identity, and [CITY] to the fabrication city. Then edit the floor material presets, brand accent palette and module pricing in the content file to match your own catalogue. The lighting toggle, sightline overlay and dimension labels stay as they are and suit most B2B trade show briefs.
 
 ### How do I build a 3D exhibition booth configurator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-exhibition-booth-configurator, replace [BRAND], [EXHIBITOR_NAME], [WALL_TAGLINE] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-exhibitio
 The Standform — Hall B Pavilion case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D Exhibition Booth Configurator website template use?
-3D Exhibition Booth Configurator is a single-page website template tailored for lead generation and product launches, built with Three.js, Tailwind CSS and React and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Exhibition Booth Configurator is a single-page website template tailored for product launches and lead generation, built with React, Tailwind CSS and Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Exhibition Booth Configurator website template free to use?
 3D Exhibition Booth Configurator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

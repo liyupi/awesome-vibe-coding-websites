@@ -41,13 +41,6 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/annual-report-data-story/10b957a6-9840-4103-a6ea-0647a5b74dda/shot_desktop.d087844c81.webp" width="100%" alt="Annual Report Data Story built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/tactile-audio-hardware-launch-page">Tactile Audio Hardware Launch Page</a></b> — <sub>Industrial pocket synth &amp; field recorder launch page with playable Web Audio hardware deck, draggable detent knobs and LCD waveform.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/tactile-audio-hardware-launch-page/55a16835-9c80-4473-9b9b-e68d78dc67e1/shot_desktop.a9777155b0.webp" width="100%" alt="Tactile Audio Hardware Launch Page built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Claude Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/tactile-audio-hardware-launch-page/83977f79-85ed-44b0-9444-b0084d1dc7c6/shot_desktop.557bd98970.webp" width="100%" alt="Tactile Audio Hardware Launch Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/solar-system-3d-explainer">Solar System 3D Explainer</a></b> — <sub>Fly through a 3D solar system, flip to true scale and watch the planets vanish into the dark.</sub></td>
 </tr>
 <tr>
@@ -67,6 +60,13 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/daybloom/3524132d-32e3-43aa-95ac-0cf58464516d/shot_desktop.b0b9e7a6db.webp" width="100%" alt="Habit Tracker App Landing Page built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Cursor</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/habit-tracker-app-landing-page/4eb3b6be-d4f2-4237-bb3d-b18c7537d74c/shot_desktop.a03399f984.webp" width="100%" alt="Habit Tracker App Landing Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/tactile-audio-hardware-launch-page">Tactile Audio Hardware Launch Page</a></b> — <sub>Industrial pocket synth &amp; field recorder launch page with playable Web Audio hardware deck, draggable detent knobs and LCD waveform.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/tactile-audio-hardware-launch-page/55a16835-9c80-4473-9b9b-e68d78dc67e1/shot_desktop.a9777155b0.webp" width="100%" alt="Tactile Audio Hardware Launch Page built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Claude Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-kimi-k3-1-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/tactile-audio-hardware-launch-page/83977f79-85ed-44b0-9444-b0084d1dc7c6/shot_desktop.557bd98970.webp" width="100%" alt="Tactile Audio Hardware Launch Page built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/hand-drawn-scroll-explainer">Hand-Drawn Scroll Explainer</a></b> — <sub>A six-scene scroll explainer where a hand-drawn stick figure sketches any process while you scroll.</sub></td>

@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A spatial-UI startup launching a desktop app: set BRAND and HERO_HEADLINE to your product, then rename the three draggable windows to your core tools and point the early-access modal at your waitlist.
-- A creative technologist pitching a vision-computing prototype: keep the Material Lab and swap the pricing tiers for project phases, using CONTACT_EMAIL as the enquiry address for studio work.
-- An audio software maker: relabel the Ambient Audio Mixer window as your mixer, adjust the frost tint to Obsidian Smoke for a darker studio feel, and keep the Web Audio detents as the interaction signature.
-- A design-forward SaaS founder testing a launch page: change the pricing tier names and billing toggle copy to your plans, and use the Material Lab tokens to align the glass panels with your existing brand palette.
+- A spatial-UI startup launching a desktop app: set BRAND and HERO_HEADLINE to your product, rename the three dock windows to your core panels, and point the early-access modal at your waitlist.
+- A creative audio tool maker: keep the Web Audio detents, relabel the Ambient Audio Mixer window and the PrismDesk-style demo to your instrument or mixer, and edit the pricing tiers for your plans.
+- A design studio pitching vision-computing work: swap the Material Lab default tint to Obsidian Smoke, set CONTACT_EMAIL to your studio address, and replace the bento cards with your own capability descriptions.
+- An indie founder validating a productivity suite: use the Solo, Studio and Enterprise pricing cards as your draft tiers, set BRAND to your working name, and link Join Early Access to a simple form.
 
 ## FAQ
 
 ### What can visitors actually interact with on the Liquid Glass Spatial App Showcase page?
-Visitors can click, focus and drag three frosted glass windows — Focus Notes, Ambient Audio Mixer and Spatial Calendar — across the hero canvas, and switch between them from a floating bottom dock with spring-physics magnification. A Liquid-Glass Material Lab lets them move sliders for blur radius, specular edge intensity, frost tint and light elevation angle, then copy the resulting CSS tokens. A pricing toggle and early-access modal complete the page.
+Visitors can drag and focus three frosted glass windows (Focus Notes, Ambient Audio Mixer, Spatial Calendar), switch between them from a floating bottom dock with spring magnification, and adjust blur, specular edge, frost tint and light angle in the Liquid-Glass Material Lab. The navbar also has a Web Audio sound toggle for soft crystalline ticks and chimes.
 
-### How do I change the glass tint, blur and light angle on the Liquid Glass Spatial App Showcase?
-The Liquid-Glass Material Lab on the Liquid Glass Spatial App Showcase exposes live sliders for Blur Radius, Specular Edge Intensity, Frost Tint and Light Elevation Angle. Frost Tint offers Glacier, Aurora, Rose Quartz and Obsidian Smoke presets. Moving a slider updates the multi-layer glass card stack immediately and outputs copyable CSS tokens, so you can lift the values into your own build or hand them to your AI agent as a starting point.
+### How do I change the brand name, tagline and hero headline in the Liquid Glass Spatial App Showcase template?
+Set BRAND, TAGLINE, HERO_HEADLINE and CONTACT_EMAIL in the template's content file, which centralizes all copy, window presets, playground tints and pricing tiers. The default values are LumenOS, "Work in layered light.", "Spatial windows sculpted from light and depth." and a placeholder contact address. Rewrite every headline, paragraph and label for your own product at the same length and tone.
 
 ### Can I use the Liquid Glass Spatial App Showcase for a client project?
-The Liquid Glass Spatial App Showcase is a Pro template on VibeFather. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. If you are building for a paying client, plan on Pro before you start customising the brand, headline and pricing copy.
+Commercial and client use of the Liquid Glass Spatial App Showcase requires Pro. The template is a Pro template: its brief, stack and variables are shown publicly, and Pro members get the full prompt plus the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### What should I edit first after adding the Liquid Glass Spatial App Showcase to my project?
-Start with the four variables: BRAND, TAGLINE, HERO_HEADLINE and CONTACT_EMAIL. The prompt keeps all copy, spatial window presets, playground tints and pricing tiers in one content file, so you can swap the default LumenOS wording for your own product without touching layout or motion. After that, rewrite the pricing tiers and the early-access drawer text to match how you actually sell, then adjust the frost tint to suit your brand.
+### How do I add a glass blur and tint playground to my own spatial app landing page?
+Start from the Liquid Glass Spatial App Showcase prompt, which includes a Material Lab section with live sliders for Blur Radius, Specular Edge Intensity, Frost Tint options (Glacier, Aurora, Rose Quartz, Obsidian Smoke) and Light Elevation Angle. The lab updates a multi-layer glass card stack and outputs copyable CSS tokens you can paste into your own project.
 
-### Does the Liquid Glass Spatial App Showcase include sound, and can visitors turn it off?
-Yes. The Liquid Glass Spatial App Showcase synthesises soft crystalline clicks, dock ticks and focus chimes with the Web Audio API, with no external audio files. Sound starts muted or activates only after a first user gesture, and a visible Sound On/Off toggle sits in the floating glass navbar. The prompt also describes reduced-motion translucent fallbacks, so the page stays readable for visitors who prefer less animation.
+### Does the Liquid Glass Spatial App Showcase include sound effects, and can visitors mute them?
+Yes. The Liquid Glass Spatial App Showcase synthesizes soft glass ticks, dock clicks and focus chimes through the native Web Audio API with no external audio files, and starts muted until a visitor interacts. A visible Sound On/Off toggle in the floating glass navbar lets visitors mute or unmute at any time.
 
 ### How do I build a liquid glass spatial app showcase website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add liquid-glass-spatial-app-showcase, replace [BRAND], [TAGLINE], [HERO_HEADLINE] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add liquid-glass
 The PrismDesk — Glass Audio Suite case was built by MiniMax M4 in MiniMax Code; the LumenOS — Spatial Productivity case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Liquid Glass Spatial App Showcase website template use?
-Liquid Glass Spatial App Showcase is a single-page website template tailored for product launches and productivity, built with Tailwind CSS and React and micro-interactions and glass refraction. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Liquid Glass Spatial App Showcase is a single-page website template tailored for product launches and productivity, built with React and Tailwind CSS and micro-interactions and glass refraction. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Liquid Glass Spatial App Showcase website template free to use?
 Liquid Glass Spatial App Showcase is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

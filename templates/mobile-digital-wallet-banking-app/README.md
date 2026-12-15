@@ -12,7 +12,7 @@ Mobile Digital Wallet Banking App is a sleek, full-bleed mobile-first fintech Pr
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [Mobile App](../../types/mobile-app.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A travel money app: set BRAND and CARD_TIER to your wallet, keep the USD, EUR, GBP and JPY pockets and rewrite the Insights chart labels for travel spending categories.
-- A student banking startup: set ACCOUNT_HOLDER to a sample student, lower PRIMARY_BALANCE, and rename the transfer contacts and ledger entries to campus merchants.
-- A personal finance coach: use the Insights donut chart and spending limit slider to show clients a sample budget, and swap the card deck copy for your coaching tiers.
-- A fintech product team: keep the multi-currency pockets and quick transfer flow, replace the fictional contacts with test personas, and use the sample ledger to demo card controls.
+- A travel money startup: set BRAND to your wallet name, keep the USD, EUR, GBP and JPY pockets, and rewrite the transfer contacts as destination-based top-up examples.
+- A student budgeting app: use the Insights donut and Monthly Spending Limit slider as the core feature, and relabel the card tiers for a prepaid campus card.
+- A freelance designer's portfolio piece: set ACCOUNT_HOLDER to your name, keep the sample ledger clearly labeled, and link the demo from your case study page.
+- A credit union prototyping a member app: replace the fictional contacts with branch advisers and change the card freeze copy to match your card control terms.
 
 ## FAQ
 
-### What is the Mobile Digital Wallet Banking App template, and what does it include?
-The Mobile Digital Wallet Banking App template is a mobile-first fintech PWA starter on VibeFather with four areas: Wallet, Cards, Transfer and Insights. It includes an interactive 3D-tilting virtual card deck, multi-currency pockets in USD, EUR, GBP and JPY, a quick send-money flow to fictional contacts, a categorized SVG spending donut chart and a searchable sample transaction ledger. The template ships as one page and defaults to a dark obsidian theme with a working light mode toggle.
+### What does the Mobile Digital Wallet Banking App template include out of the box?
+The Mobile Digital Wallet Banking App template ships as a single-page React app with a Wallet, Cards, Transfer and Insights view. It includes a 3D pointer-tilting virtual card deck with Reveal Mock Details and Freeze Card toggles, a Monthly Spending Limit slider, four currency pockets (USD, EUR, GBP, JPY), a simulated send-money flow with animated receipts, an interactive SVG spending donut and a searchable sample transaction ledger saved in localStorage.
 
-### How do I change the brand name, account holder and starting balance in the wallet template?
-The Mobile Digital Wallet Banking App template uses four variables: BRAND for the neobank name, ACCOUNT_HOLDER for the wallet owner, PRIMARY_BALANCE for the starting USD sample balance and CARD_TIER for the primary virtual card label. Set each one in the prompt before you run it, or edit the content file afterward. Rewrite any headline or paragraph that mentions the defaults so the copy matches your values.
+### How do I change the brand name, account holder and starting balance in this wallet template?
+Edit four variables in the content file: BRAND sets the neobank name, ACCOUNT_HOLDER sets the wallet owner, PRIMARY_BALANCE sets the headline USD figure and CARD_TIER sets the label engraved on the primary virtual card. The template defaults to Vespera, Claire Okafor, $24,680.40 and Vespera Obsidian · Virtual. When your values differ, rewrite the surrounding headlines and labels to match.
 
-### Can I use the Mobile Digital Wallet Banking App template for a client fintech project?
-Commercial and client use of the Mobile Digital Wallet Banking App template needs a Pro membership. The template is a Pro template, so its brief, stack and variables are public, while the full prompt and the demo source code come with Pro. Free templates on VibeFather allow personal, non-commercial use only. Check the licensing terms before you hand the build to a client.
+### Can I use this digital wallet template for a client fintech project?
+Commercial and client work requires Pro, and the Mobile Digital Wallet Banking App template is a Pro template. Pro shows the brief, stack and variables publicly, gives Pro members the full prompt and includes the source code of the demos. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only.
 
-### How do I add a real bank API or payment provider to the wallet app?
-The Mobile Digital Wallet Banking App template runs entirely client-side with no backend and no external APIs. Balances, transfers, card freeze state and spending limits are stored in localStorage as a clearly labeled sample demo account. To connect real banking or payments, add your own server layer and replace the sample data in the content file. The template gives you the interface and interactions to build on.
+### How do I add real transactions and contacts to the wallet app?
+The Mobile Digital Wallet Banking App template keeps its sample data in one content file: four currency pocket balances, two virtual cards, five fictional transfer contacts and ten categorized transactions. Replace those entries with your own, then wire the send-money flow and ledger to your banking API. The demo has no backend, so transfers and card states persist only in localStorage until you connect a server.
 
-### What should I change first in the Mobile Digital Wallet Banking App template?
-Start with the four variables: BRAND, ACCOUNT_HOLDER, PRIMARY_BALANCE and CARD_TIER. Then replace the five fictional transfer contacts and the ten sample transactions in the content file with your own demo data. Review the copy for the Wallet, Cards, Transfer and Insights tabs so it matches your brand. Keep the layout, colors and motion as described, and check the bottom bar and card deck on a real phone.
+### Which AI coding tools can build this mobile banking PWA from the prompt?
+The published prompt has been run in Codex with GPT-6.2 Sol, Kimi Code with Kimi K3.1 Pro and MiniMax Code with MiniMax M4, each producing a live demo. You can also paste the prompt into Claude Code, Cursor, Windsurf, GitHub Copilot or Gemini CLI. The prompt specifies Vite, React, TypeScript and Tailwind CSS, so pick a tool that can run a local build.
 
 ### How do I build a mobile digital wallet banking app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mobile-digital-wallet-banking-app, replace [BRAND], [ACCOUNT_HOLDER], [PRIMARY_BALANCE] and [CARD_TIER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add mobile-digit
 The Personal neobank & card wallet case was built by MiniMax M4 in MiniMax Code; the Personal neobank & card wallet case was built by GPT-6.2 Sol in Codex; the Multi-currency travel wallet PWA case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Mobile Digital Wallet Banking App template use?
-Mobile Digital Wallet Banking App is a single-page website template tailored for data & metrics and finance, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mobile Digital Wallet Banking App is a single-page website template tailored for data & metrics and finance, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Mobile Digital Wallet Banking App template free to use?
 Mobile Digital Wallet Banking App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

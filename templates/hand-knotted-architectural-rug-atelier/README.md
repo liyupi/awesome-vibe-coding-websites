@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A bespoke rug atelier: set BRAND to your weaving house, swap the three architectural plates for your own pile relief, dye library and installation photos, and point the inquiry band at your trade inbox.
-- An interior architecture studio: keep the acoustic pile studio, rename the room sizes to your project dimensions, and replace the craft protocol with your material specification stages.
-- A collectible craft gallery: rewrite the editions gallery as your exhibition plates, set RUG_BASE to your starting piece price, and link the swatch box to your collector mailing list.
-- A textile design practice: change the fiber blends to your own yarns, adjust the relief profiles to your weave structures, and use the hero headline for your studio statement.
+- A bespoke rug atelier: set BRAND to your weaving house, RUG_BASE to your starting edition price and swap the three gallery plates for your own pile relief, dye skein and salon images.
+- An interior architecture studio: use the Loom Knot-Density & Acoustic Pile Studio to show NRC curves for client rooms, and set STUDIO_EMAIL to the address that receives trade specifications.
+- A collectible craft gallery: rewrite the Cedar Loom & Hand-Carving Craft Protocol stages to describe your own weaving cycle and replace the editions with your current exhibition pieces.
+- A Tibetan weaving workshop: set STUDIO_CITIES to your workshop and showroom cities, translate the fiber blend labels to your own wool and silk grades and link the Swatch Box to your sample request process.
 
 ## FAQ
 
-### How does the Loom Knot-Density and Acoustic Pile Studio work on the Hand-Knotted Architectural Rug Atelier template?
-The Hand-Knotted Architectural Rug Atelier template includes an interactive studio where a visitor selects knot density at 100, 150 or 200 KPSI, a fiber blend of highland wool, wool with raw mulberry silk or undyed raw boucle, a relief profile and a room size. The page renders a live SVG pile-height cross-section and an acoustic absorption curve, then saves the selection into the Architect Swatch Box Drawer, which persists in the browser.
+### What does the Loom Knot-Density & Acoustic Pile Studio actually do on the rug atelier site?
+The Loom Knot-Density & Acoustic Pile Studio is an interactive panel where a visitor chooses knot density (100, 150 or 200 KPSI), fiber blend (highland wool, wool with raw mulberry silk, or undyed raw boucle), relief profile and room size. It renders a live SVG pile-height cross-section and an acoustic absorption NRC curve, then calculates total hand-tied knots, loom weeks and trade price. Saved selections go into the Architect Swatch Box.
 
-### Can I use the Hand-Knotted Architectural Rug Atelier template for a client's rug or interior studio website?
-The Hand-Knotted Architectural Rug Atelier template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the demo source code, which they can rebrand for an interior architecture studio or rug atelier. The free DESIGN.md and the prompts of free templates cover personal, non-commercial use only.
+### How do I change the brand, studio cities and starting price in the Hand-Knotted Architectural Rug Atelier template?
+The Hand-Knotted Architectural Rug Atelier template keeps its copy and settings in one content file, with variables for BRAND, STUDIO_CITIES, HERO_HEADLINE, RUG_BASE and STUDIO_EMAIL. Set BRAND to your weaving house name, STUDIO_CITIES to your showroom and workshop cities, RUG_BASE to your starting edition price, and STUDIO_EMAIL to the address that should receive trade specification inquiries.
 
-### What should I change first in the Hand-Knotted Architectural Rug Atelier template to make it my own weaving house?
-Start with the variables in the content file: set BRAND to your weaving house name, STUDIO_CITIES to your showroom and workshop cities, HERO_HEADLINE to your own quiet textile line, RUG_BASE to your starting edition price and STUDIO_EMAIL to your trade inbox. Then rewrite the six architectural plates, the four weaving stages and the inquiry band copy to match your own loom practice.
+### Can I use the Hand-Knotted Architectural Rug Atelier template for a client's interior architecture studio?
+Commercial and client use of the Hand-Knotted Architectural Rug Atelier requires Pro. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the live demos comes with Pro, so you can adapt the site for a client's studio.
 
-### What sections come with the Hand-Knotted Architectural Rug Atelier landing page?
-The Hand-Knotted Architectural Rug Atelier template is a single landing page built around a brutalist gallery hero, the Loom Knot-Density and Acoustic Pile Studio with its Architect Swatch Box Drawer, a three-plate architectural editions gallery covering pile relief, botanical dye skeins and a salon installation, a four-stage cedar loom and hand-carving craft protocol, and a trade specification and custom loom inquiry band.
+### How do I add a trade specification or custom loom inquiry form to the rug atelier site?
+The Hand-Knotted Architectural Rug Atelier template includes a Trade Specification & Custom Loom Inquiry Band and a STUDIO_EMAIL variable. Point that band's action at your own form endpoint or mailto link using STUDIO_EMAIL, and keep the fields for room size, knot density and fiber blend so the inquiry arrives with the same specification a visitor built in the Loom Studio.
 
-### How do I add a custom loom inquiry form to the Hand-Knotted Architectural Rug Atelier template?
-The Hand-Knotted Architectural Rug Atelier template ships with a trade specification and custom loom inquiry band that points at the STUDIO_EMAIL variable. Set that variable to your trade address, then connect the band's action to your own form handler or mail service. The Architect Swatch Box Drawer already stores visitor selections in localStorage, so you can reference those choices in your inquiry copy.
+### Which parts of the Hand-Knotted Architectural Rug Atelier template should I customize first for a rug gallery?
+Start with BRAND, STUDIO_CITIES and HERO_HEADLINE, then replace the six architectural textile plates and the two craft photographs with your own rug, loom and carving images. Next adjust the three editions in the Architectural Editions Gallery and the four weaving stages in the Cedar Loom & Hand-Carving Craft Protocol so the copy matches your knotting process, dyes and showroom.
 
 ### How do I build a Hand-Knotted architectural rug atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hand-knotted-architectural-rug-atelier, replace [BRAND], [STUDIO_CITIES], [HERO_HEADLINE] and [RUG_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add hand-knotted
 The Loom & Basalt — Architectural Rugs case was built by GLM-5.4 in ZCode; the Loom & Basalt — Architectural Rugs case was built by GPT-6.2 Sol in Codex; the Atelier Trame — Woven Relief case was built by Gemini 4 Neon in Antigravity; the Loom & Basalt — Architectural Rugs case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hand-Knotted Architectural Rug Atelier website template use?
-Hand-Knotted Architectural Rug Atelier is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hand-Knotted Architectural Rug Atelier is a single-page website template tailored for showcasing work and lead generation, built with React and Tailwind CSS and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Hand-Knotted Architectural Rug Atelier website template free to use?
 Hand-Knotted Architectural Rug Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

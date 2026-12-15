@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A paid essay newsletter: set [SAMPLE_PUB] to your publication name, [SAMPLE_ISSUE] to the current dispatch number and [SAMPLE_HEADLINE] to the lead piece, then export the 2400×800 masthead each week.
-- A boutique research firm: use the Financial Salmon Newsprint theme with the Swiss Heavy Bar ornament, put the analyst's name in the byline and export the 2400×1260 cover for LinkedIn shares.
-- A local history zine: pick Forest Gazette Linen and Classic Broadsheet rules, set the masthead to the zine title and use the square 2160×2160 plate for Instagram announcements.
-- A solo media founder running several titles: save each publication as a preset on the Saved Mastheads Shelf, keep one theme per title and switch between them before exporting the weekly issue.
+- A paid subscription essayist: set [SAMPLE_PUB] to your publication name, choose Financial Salmon Newsprint, and put your subscriber-only issue headline in the Lead Essay Headline.
+- A research analyst sending weekly briefs: use the Issue Metadata Strip for report number and read time, and pick Swiss Monograph White for a restrained, data-friendly masthead.
+- A boutique media founder launching several titles: save one masthead per publication on the Saved Mastheads Shelf and vary the Double-Rule Ornament Style between them.
+- A podcast host with a written companion: set [SAMPLE_HEADLINE] to the episode topic and export the square digest plate for episode artwork across social channels.
 
 ## FAQ
 
-### What file sizes and formats can I export from the Newsletter Masthead Banner Studio?
-The Newsletter Masthead Banner Studio exports three fixed aspect ratios at 2x: a 2400×800 email masthead, a 2400×1260 issue share cover and a 2160×2160 square digest plate. Each one downloads as a retina PNG rendered on HTML5 Canvas and as a standalone SVG, so you can drop the PNG straight into an email header or hand the vector file to a designer.
+### What size images does the Newsletter Masthead Banner Studio export?
+The Newsletter Masthead Banner Studio exports three formats at 2x retina resolution: an email masthead at 1200×400, an issue social share cover at 1200×630, and a square digest plate at 1080×1080. Each downloads as a PNG rendered through HTML5 Canvas and as a standalone SVG vector, so the same design works in an email header, a social post and a square grid.
 
-### Which themes and ornament styles come with the newsletter masthead template?
-The Newsletter Masthead Banner Studio includes five print themes: London Broadsheet Cream, Financial Salmon Newsprint, Swiss Monograph White, Nocturne Press Black and Forest Gazette Linen. Each theme pairs with one of four double-rule ornament styles — Classic Broadsheet, Minimal Hairline, Swiss Heavy Bar and Monograph Frame — so a single publication can look consistent across its masthead, issue cover and square digest plate.
+### Can I save and reuse a masthead design for future newsletter issues?
+Yes. The Newsletter Masthead Banner Studio keeps a Saved Mastheads Shelf in your browser's localStorage, so you can store a publication masthead and return to it for the next issue. The template also ships with 6 starter publication presets across its 5 print themes, which you can load and adjust rather than starting from an empty canvas each week.
 
-### How do I set my publication name, issue number and headline in the masthead studio?
-Edit the Publication Masthead Name, the Issue Metadata Strip and the Lead Essay Headline fields, plus the Author Byline, and the live preview redraws instantly. The strip takes a pattern like Issue #42 · Sunday Dispatch · 6 min read, with no calendar years. Start from one of the six starter publication presets, change the values, then export PNG or SVG for that week's issue.
+### How do I change the publication name, issue number and headline on the masthead?
+The Newsletter Masthead Banner Studio has editable fields for the Publication Masthead Name, the Issue Metadata Strip, the Lead Essay Headline and the Author Byline. You can also pick a Double-Rule Ornament Style such as Classic Broadsheet, Minimal Hairline, Swiss Heavy Bar or Monograph Frame, and switch between the five print themes to match your publication's tone.
 
-### Does the Newsletter Masthead Banner Studio work without an internet connection?
-The Newsletter Masthead Banner Studio runs entirely in the browser with no backend and no external APIs, so once the page has loaded you can draft mastheads offline. PNG and SVG exports are generated on your own machine, and saved mastheads are kept in localStorage on that device. Nothing is uploaded to a server, and clearing browser storage removes the saved shelf.
+### Does the Newsletter Masthead Banner Studio need an internet connection or a server?
+No. The Newsletter Masthead Banner Studio runs entirely in the browser with no backend, server code or external APIs, so you can design and export mastheads offline. Exported PNG and SVG files are generated locally, and saved mastheads stay in localStorage on your own machine rather than in an online account.
 
-### Can I use the Newsletter Masthead Banner Studio for a paid newsletter or client publications?
-Commercial and client work needs a VibeFather Pro membership, which is also what unlocks the Newsletter Masthead Banner Studio template, its full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. With Pro, you can produce mastheads and issue covers for paid subscriptions or for clients.
+### Can I use the Newsletter Masthead Banner Studio for a client's newsletter brand?
+Commercial and client use of the Newsletter Masthead Banner Studio needs a Pro membership, since the template is a Pro template and its full prompt and demo source code come with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so check your plan before building mastheads for paying clients.
 
 ### How do I build a newsletter masthead banner studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add newsletter-masthead-banner-studio, replace [BRAND], [BRAND_SLUG], [SAMPLE_PUB] and [SAMPLE_ISSUE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add newsletter-m
 The GazetteHead — Newsletter Masthead PNG Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Newsletter Masthead Banner Studio website template use?
-Newsletter Masthead Banner Studio is a single-page website template tailored for design tool and media, built with Tailwind CSS, React and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Newsletter Masthead Banner Studio is a single-page website template tailored for design tool and media, built with React, Tailwind CSS and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Newsletter Masthead Banner Studio website template free to use?
 Newsletter Masthead Banner Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

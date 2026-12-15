@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Series A SaaS founder: set [HEADLINE_ARR] and [NDR_PCT] to your figures, then trim the cohort heatmap to the quarters you have actually reported to investors.
-- A fractional CFO serving several startups: keep the ARR waterfall and runway modeler, swap [BRAND], [CEO_NAME] and [FINANCE_EMAIL] per client and rebuild the KPI scorecard each quarter.
-- An enterprise sales leader reporting to the board: replace the hiring plan slide with pipeline coverage and CAC payback detail, and set the scenario sliders to your enterprise deal sizes.
-- A bootstrapped software company: lower the New Logo ARR and burn slider ranges to fit your scale, and reframe the capital allocation slide around reinvestment rather than fundraising.
+- A Series B SaaS CFO: set BRAND and HEADLINE_ARR to your company, replace the Bear, Base and Bull presets with your own planning cases, and point FINANCE_EMAIL at the board inbox.
+- A startup founder preparing an investor update: keep the KPI scorecard and ARR waterfall bridge, swap the board discussion prompts for fundraising milestones and next-round use of funds.
+- A finance lead at a mid-market software company: rewrite the cohort heatmap and pipeline efficiency slides for your sales segments, and adjust the NDR slider range to your retention history.
+- An operating partner reviewing a portfolio company: set CEO_NAME to the portfolio CEO, replace the hiring plan with the company's functional headcount, and use the risk ledger for diligence follow-ups.
 
 ## FAQ
 
-### How does the interactive ARR waterfall and runway modeler slide work in the board deck?
-The signature slide lets directors switch between Bear, Base and Bull scenarios or drag three sliders: Net Dollar Retention from 105% to 135%, New Logo ARR from $1.5M to $6.0M, and Monthly Net Burn from $350K to $1.1M. The SVG ARR waterfall redraws live as Starting ARR plus New plus Expansion minus Contraction minus Churn equals Ending ARR, and the Burn Multiple, Rule of 40 and runway months recalculate in the same move.
+### How do I make a board of directors deck for a SaaS company with AI?
+The Board Update Financial Metrics Deck template gives an AI coding agent a complete 12-slide brief for a quarterly B2B SaaS board review. You set BRAND, CEO_NAME, HEADLINE_ARR, NDR_PCT and FINANCE_EMAIL, then hand the prompt to a tool like Claude Code, Cursor or Codex. The agent builds a 16:9 React deck with a KPI scorecard, cohort heatmap, pipeline efficiency slide, risk ledger and an interactive ARR waterfall bridge.
 
-### Can I export this board update deck to PDF for the board packet?
-Yes. The Board Update Financial Metrics Deck template includes a dedicated print stylesheet that renders all 12 slides one per landscape 16:9 page with the presenter chrome hidden, and slide 12 carries a Print-to-PDF button. You print from the browser to get a clean PDF you can attach to the board packet alongside the [FINANCE_EMAIL] contact line.
+### How does the interactive ARR waterfall bridge and runway modeler work?
+Slide four of the Board Update Financial Metrics Deck is a live scenario modeler. Directors switch between Bear, Base and Bull cases or drag sliders for Net Dollar Retention, New Logo ARR and Monthly Net Burn. The SVG waterfall recalculates Starting ARR plus New and Expansion minus Contraction and Churn to show Ending ARR, and the slide updates Rule of 40 and Cash Runway months alongside it.
 
-### What should I change first after generating the board deck prompt?
-Start with the five variables in the content file: set [BRAND] to your company, [CEO_NAME] to the presenter, [HEADLINE_ARR] to your ending ARR, [NDR_PCT] to your net dollar retention and [FINANCE_EMAIL] to your board desk address. Then rewrite the KPI scorecard, the three wins and two misses in the CEO memo, and the cohort heatmap so the numbers match your own quarter.
+### Can I present the Board Update Financial Metrics Deck fullscreen and export it to PDF?
+The Board Update Financial Metrics Deck is built for presenting in the room. Arrow, Space, Home and End keys move between slides, touch swipe works on a tablet, and a bottom progress bar shows position. Press G for an overview thumbnail grid, N for speaker notes with a live timer, and F for fullscreen. A print stylesheet exports the 12 slides as 16:9 landscape pages for the board packet.
 
-### How do I present this deck in a live board meeting with keyboard and speaker notes?
-Arrow keys, Space, Home and End move between slides, and touch swipe works on a tablet. Press G for the overview thumbnail grid, N for speaker notes with a live timer, and F for fullscreen. A bottom progress bar shows position in the 12 slides, so you can jump to the ARR waterfall slide when a director asks a what-if question.
+### What should I change first in the Board Update Financial Metrics Deck template?
+Start with the five variables: BRAND, CEO_NAME, HEADLINE_ARR, NDR_PCT and FINANCE_EMAIL. Then rewrite the content file that holds all 12 slides so the executive memo, KPI scorecard, cohort heatmap, pipeline metrics, hiring plan and risk ledger carry your real numbers. The ARR scenario slider ranges and the Bear, Base and Bull presets are also worth aligning to your own planning assumptions.
 
-### Can I use this board deck template for a client's board packet or my own company?
-Commercial and client use of the Board Update Financial Metrics Deck requires Pro, which also gives you the full prompt and the demo source code. Free access covers the published brief, stack and variables plus personal, non-commercial use of prompts and DESIGN.md files. The deck is written for B2B SaaS board reporting, so a client outside that model needs its slides rewritten.
+### Can I use the Board Update Financial Metrics Deck for client work or my own company?
+The Board Update Financial Metrics Deck is a Pro template, so commercial and client use is covered by Pro membership. Pro also gives you the full prompt, the source code of the demos and the DESIGN.md. Free templates and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only. Every site the template produces is in English.
 
 ### How do I build a board update financial metrics deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add board-update-financial-metrics-deck, replace [BRAND], [CEO_NAME], [HEADLINE_ARR] and [NDR_PCT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add board-update
 The Ledgerline — SaaS Board Deck case was built by MiniMax M4 in MiniMax Code; the Meridian Cloud — Series B Board Review case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Board Update Financial Metrics Deck template use?
-Board Update Financial Metrics Deck is a single-page website template tailored for data & metrics and fundraising & pitches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Board Update Financial Metrics Deck is a single-page website template tailored for data & metrics and fundraising & pitches, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Board Update Financial Metrics Deck template free to use?
 Board Update Financial Metrics Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

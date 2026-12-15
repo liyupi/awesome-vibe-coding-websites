@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie audiobook publisher: set BRAND to your imprint, swap the six covers and chapter lists for your catalogue, and keep the clip bookmarks for sample highlights.
-- A fiction podcast studio: rename the shelves to Season and Queue, replace narrator credits with hosts, and link SUPPORT_EMAIL to your listener inbox.
-- A sleep and meditation audio app: set DAILY_GOAL_MIN to a nightly target, rewrite chapters as sessions, and leave the sleep timer and speed pills as they are.
-- A personal reading journal: set LISTENER_NAME to yourself, fill Notes with quote bookmarks, and use the weekly chart to track your own listening.
+- An indie audiobook publisher: set BRAND to your imprint, swap the six sample books for your catalogue and tune DAILY_GOAL_MIN to your listeners' habits.
+- A narration podcast studio: keep the chapter player and Notes clips, rename Browse moods to your series topics and seed bookmarks with episode highlights.
+- An evening reading app for a book club: set LISTENER_NAME per member, use Want to Listen and Finished shelves as the shared reading queue.
+- A creator selling serialized audio essays: keep the speed and sleep controls, replace the cover shoot with your own art and point SUPPORT_EMAIL at your inbox.
 
 ## FAQ
 
-### Does the audiobook app actually play audio, or is it just a mockup player?
-The Audiobook Chapter Player Mobile App plays real sound in the browser. Its chapter engine uses the Web Audio API to synthesize calming ambient chapter tones, so there are no external MP3 or WAV files to host. Pressing Play starts audio on the user tap, the waveform bars animate while it runs, and playback speed, sleep timer, mute, skip and scrubber controls all act on that synthesized audio.
+### Does the audiobook player actually play audio, or is it just a visual mockup?
+The Audiobook Chapter Player Mobile App plays real sound: a Web Audio API engine synthesizes calming ambient chapter soundscapes in the browser, so there are no MP3 or WAV files to host. Play starts on your tap, the waveform bars animate while it runs, and the -15s and +15s skip controls, scrubber and playback speed pills all act on that synthesized audio.
+
+### What do the playback speed and sleep timer controls do?
+The Audiobook Chapter Player Mobile App offers speed pills from 0.8x to 2.5x, and the synthesized chapter audio follows the speed you pick. The sleep timer popover sets Off, 15m, 30m or End of Chapter, and the active timer shows in sage green. The mute toggle sits beside them, and the mini-player keeps the current chapter reachable on the Library, Browse and Notes tabs.
+
+### How do the clip bookmarks and Notes tab work?
+Tapping '+ Bookmark Clip' in the Audiobook Chapter Player Mobile App saves the current book, chapter and exact timestamp into Notes, with an optional short note. Notes opens pre-seeded with four literary highlights, and tapping any timestamp badge jumps the player straight to that book, chapter and second. You can edit or delete saved clips inline, and everything persists in localStorage.
+
+### Is there a free audiobook app template I can build with AI?
+Yes. The Audiobook Chapter Player Mobile App template is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code. You can add it with the VibeFather command npx vibefather add audiobook-chapter-player-mobile-app.
 
 ### How do I turn this template into my own audiobook or podcast app?
-Set BRAND, TAGLINE, LISTENER_NAME, DAILY_GOAL_MIN and SUPPORT_EMAIL to your own values, then replace the six sample literary audiobooks, chapter lists, narrator credits and cover photographs with your catalogue. All copy, image paths and links sit in one content file, so the swap does not touch the player components. Keep the shelf filters, speed pills and bookmark controls as they are and rewrite the headlines and synopses for your titles.
-
-### Where are the listening progress, shelves and clip bookmarks stored?
-The Audiobook Chapter Player Mobile App stores shelf choices, weekly listening minutes and timestamped clip bookmarks in the browser via localStorage. Nothing is sent to a server, because the template ships with no backend and no external APIs. That means a listener's library and notes live on that device and browser only, and clearing site data resets them to the pre-seeded sample state.
-
-### Can I add my own audio files instead of the synthesized chapter previews?
-Yes. The Audiobook Chapter Player Mobile App starts from Web Audio synthesized previews, and you can point the player at your own chapter audio by extending the content and audio engine files. The transport controls, scrubber, speed pills, sleep timer and clip bookmarks are already wired to a single active playback source, so they carry over to hosted chapter files without changing the layout or the four-tab navigation.
-
-### Does the player work offline as an installed app on a phone?
-The Audiobook Chapter Player Mobile App is built as a mobile-first PWA with a native-feeling bottom tab bar and a docked mini-player, and it builds to static files in dist. The template does not include a service worker, so offline use and home-screen installation need that piece added yourself. Once served, the layout fills the viewport on phones and expands to a left rail with split player and chapter panes on desktop.
+Set BRAND, TAGLINE, LISTENER_NAME, SUPPORT_EMAIL and DAILY_GOAL_MIN to your own values, then replace the six fictional audiobooks, chapter lists, narrator credits and cover photographs in the content file. The Web Audio engine generates ambient previews rather than real narration, so plan how you will bring in actual recordings if your listeners expect spoken chapters.
 
 ### How do I build an audiobook chapter player mobile app template with AI?
 Copy the prompt from this page or run npx vibefather add audiobook-chapter-player-mobile-app, replace [BRAND], [LISTENER_NAME], [TAGLINE] and [DAILY_GOAL_MIN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add audiobook-chapter-playe
 The Vesper Audio — Evening Chapter Listening App case was built by MiniMax M4 in MiniMax Code; the Folio & Hum — Literary Audiobook PWA case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Audiobook Chapter Player Mobile App template use?
-Audiobook Chapter Player Mobile App is a single-page website template tailored for listen audio and personal library, built with Tailwind CSS, React and Vite and tactile sound, micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Audiobook Chapter Player Mobile App is a single-page website template tailored for listen audio and personal library, built with React, Tailwind CSS and Vite and tactile sound, micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Audiobook Chapter Player Mobile App template for a client or a business?
 The Audiobook Chapter Player Mobile App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

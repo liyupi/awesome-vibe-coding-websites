@@ -11,8 +11,8 @@ A high-conversion, ultra-polished deep-space-sapphire AI workspace product launc
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
-| Style | [Glass](../../styles/glass.md), [Bento Grid](../../styles/bento.md), [Dark](../../styles/dark.md) |
+| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Dark](../../styles/dark.md), [Glass](../../styles/glass.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Scroll Animation, Text Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An AI startup launching a coding agent: set BRAND and PRODUCT_TAGLINE to your platform, swap the four hero workflows for your own agent tasks and point CLI_CMD at your install command.
-- A developer-tool team shipping a new API: keep the DAG hero, replace the benchmark profiles with your endpoint latency workloads and rewrite the bento cards around your SDK features.
-- A technical product marketer at an infrastructure company: set STARTING_PRICE to your seat price and rebuild the seat calculator tiers around your compute plans and team sizes.
-- An engineering VP presenting an internal platform: keep the security compliance grid and founder manifesto, and rewrite both for your org's access model and rollout story.
+- An AI startup founder launching a coding agent: set [BRAND] and [PRODUCT_TAGLINE], then rewrite the four hero workflows to match your own agent tasks and diffs.
+- A developer-tool team shipping a CLI: set [CLI_CMD] to your real install command and keep the hero copy button as the primary call to action.
+- An engineering VP presenting an internal platform: replace the pricing calculator tiers with your team seat and compute quotas, and swap the benchmark profiles for your own workloads.
+- A technical product marketer at a security-focused AI vendor: keep the compliance grid, rewrite its entries for your certifications and point the early-access drawer at your waitlist.
 
 ## FAQ
 
-### What can visitors actually do in the Agentic AI Workspace Launch Page hero?
-The Agentic AI Workspace Launch Page hero embeds a live multi-agent workspace simulator. Visitors pick one of four engineering workflows, such as Migrate Auth to Passkeys or Fix P99 Query Lock, then watch a streaming parallel DAG execution graph, agent logs, a millisecond latency ticker and a syntax-colored code diff run above the fold. The hero is a working demo, not a static screenshot.
+### What is the live multi-agent DAG hero on the Agentic AI Workspace Launch Page template?
+The hero of the Agentic AI Workspace Launch Page template contains a working simulator, not a static screenshot. Visitors pick one of four engineering workflows (Migrate Auth to Passkeys, Fix P99 Query Lock, Generate E2E Matrix, Audit Stripe Webhook) and watch a parallel DAG execution graph stream, agent logs update, a millisecond latency ticker run and a syntax-colored code diff resolve above the fold.
 
-### How do I change the brand name, tagline, CLI command and starting price on this launch page?
-The Agentic AI Workspace Launch Page keeps its content in one content file. Set BRAND, PRODUCT_TAGLINE, CLI_CMD and STARTING_PRICE there, then rewrite every headline, paragraph, label and image that referenced the defaults so the copy stays the same length and tone. The four hero workflows, six bento widgets, three benchmark profiles, pricing tiers and FAQ items live in the same file.
+### How do I change the brand name, tagline, CLI command and starting price on the Agentic AI Workspace Launch Page template?
+The Agentic AI Workspace Launch Page template centralizes [BRAND], [PRODUCT_TAGLINE], [CLI_CMD] and [STARTING_PRICE] in one content file. Set [BRAND] to your product name, [PRODUCT_TAGLINE] to your hero promise, [CLI_CMD] to your real install command and [STARTING_PRICE] to your per-seat starting price. The prompt asks you to rewrite every headline, paragraph and label for your values while keeping layout, color, type and motion unchanged.
 
-### Can I use the Agentic AI Workspace Launch Page for a paid client project?
-Commercial and client use of the Agentic AI Workspace Launch Page needs Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt, and the source code of the demos comes with Pro. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
+### What interactive sections come after the hero on the Agentic AI Workspace Launch Page template?
+Below the hero, the Agentic AI Workspace Launch Page template runs six micro-interactive bento capability cards, an interactive workload latency and throughput benchmark visualizer with three workload profiles, a live team-seat and compute-tier pricing calculator, a security compliance grid and a founder manifesto. Each section responds to input rather than sitting as a static image, so visitors can test capability before they reach the call to action.
 
-### Which AI coding tools can build an agentic AI workspace launch page from this prompt?
-The Agentic AI Workspace Launch Page demo was built by Claude Fable 5.2 in Claude Code. The published prompt is plain instructions for an AI coding agent, so you can hand it to Codex, Cursor, Windsurf, Gemini CLI or GitHub Copilot as well. The page lists which models built the demos and links to the comparison pages.
+### Can I use the Agentic AI Workspace Launch Page template for a client project or a commercial product launch?
+Commercial and client use of the Agentic AI Workspace Launch Page template requires Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### What should I check first after generating the Agentic AI Workspace Launch Page?
-Open the page at 1440x900 and confirm the hero composition is crisp, then run each of the four hero workflows and watch the DAG nodes, latency ticker and code diff. Scroll through the six bento widgets, the benchmark visualizer and the seat calculator, and test the CLI and early-access drawer. Then check the single-column layout at 390x844 and confirm prefers-reduced-motion is respected.
+### How do I add the Agentic AI Workspace Launch Page template to my project with the VibeFather CLI?
+Run npx vibefather add agentic-ai-workspace-launch-page to pull the Agentic AI Workspace Launch Page template into your project. The template builds with Vite, React, TypeScript and Tailwind CSS, and npm run build produces static files in dist with no backend, server code or external API calls, so you can host the output anywhere that serves static files.
 
 ### How do I build an agentic AI workspace launch page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add agentic-ai-workspace-launch-page, replace [BRAND], [PRODUCT_TAGLINE], [CLI_CMD] and [STARTING_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add agentic-ai-w
 The Helios Grid — Autonomous Dev Workspace case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Agentic AI Workspace Launch Page website template use?
-Agentic AI Workspace Launch Page is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS and React and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Agentic AI Workspace Launch Page is a single-page website template tailored for product launches and lead generation, built with React and Tailwind CSS and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Agentic AI Workspace Launch Page website template free to use?
 Agentic AI Workspace Launch Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

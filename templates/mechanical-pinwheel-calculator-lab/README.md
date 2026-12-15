@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A computing history museum: set BRAND to your exhibit name, DEFAULT_FINISH to your machine's enamel, and use the guided challenges as a hands-on station beside the display case.
-- A math teacher's classroom page: keep the multiply and long division challenges, add your own exercise values, and let students check the paper tape audit roll after each attempt.
-- An industrial design portfolio: set BRAND and MODEL_CODE to your own fictional machine, pick a DEFAULT_FINISH that matches your palette, and write the copy around your design process.
-- A hardware startup's product teaser: use the brass chassis as a tactile hero, rename the register labels to your product terms, and link the footer to your launch page.
+- A computing history museum: set [BRAND] to your exhibit name, use the guided challenges as a hands-on station, and print the paper tape as a takeaway.
+- A design school teaching interaction: assign students to change [DEFAULT_FINISH] and [MODEL_CODE] and document how the lever and crank feedback teaches mechanical arithmetic.
+- A hardware startup demoing tactile controls: swap the calculator registers for your product's settings and keep the ratchet sounds and carriage metaphor to show physical interaction.
+- A math educator's classroom page: keep the multiplication and division challenges, set [BRAND] to your course name, and link the tape roll to a printable worksheet.
 
 ## FAQ
 
-### What can you actually do with the Mechanical Pinwheel Calculator Lab template?
-The Mechanical Pinwheel Calculator Lab template is a working simulation of a brass pinwheel desk calculator. You slide the eight setting levers from 0 to 9, shift the carriage left or right for decimal positions, and turn the crank clockwise to add or counter-clockwise to subtract. The 13-digit accumulator and 8-digit revolution counter roll with mechanical carry, and a paper tape audit roll records each step.
+### What can I actually do on the Mechanical Pinwheel Calculator Lab page?
+The Mechanical Pinwheel Calculator Lab is a working pinwheel calculator simulation. You slide eight vertical setting levers from 0 to 9, shift the sliding carriage left or right to change decimal positions, and turn the brass hand crank clockwise to add or counter-clockwise to subtract. A 13-digit accumulator register and an 8-digit revolution counter roll with real carry propagation, and a paper tape audit roll records each step.
 
-### How do the guided mechanical challenges teach multiplication?
-The Mechanical Pinwheel Calculator Lab template includes guided challenges such as multiplying 347 by 28 in 10 cranks, long mechanical division and decimal carriage shifting. Each challenge walks you through setting the levers, choosing crank direction and shifting the carriage so the multi-digit result appears through gear turns rather than typed answers. The revolution counter shows how many turns you made in each direction.
+### How do the guided mechanical challenges teach multiplication and division?
+The Mechanical Pinwheel Calculator Lab includes guided challenges such as multiplying 347 × 28 in 10 cranks, long mechanical division, and decimal carriage shifting. Each challenge walks you through the lever settings, crank turns and carriage moves needed, so you see how multi-digit multiplication happens through gear turns rather than a screen calculation. Completing them builds intuition for how rotary calculators worked.
 
-### Which variables do I change to rebrand the calculator for my own project?
-The Mechanical Pinwheel Calculator Lab template exposes four variables: BRAND for the nameplate, MODEL_CODE for the engraved brass spec, DEFAULT_FINISH for the chassis colorway and CREDIT for the footer link. The prompt asks you to rewrite every headline, paragraph and label to match your values, keeping the same length and tone. All copy sits in one content file so it can be swapped later.
+### What sounds does the calculator make and can I turn them off?
+The Mechanical Pinwheel Calculator Lab synthesizes metallic gear-tooth ratchet bursts on each crank turn, crisp detent clicks when you slide levers or shift the carriage, and a warm brass bell ring when the register overflows or underflows. The sound uses the Web Audio API and unlocks on your first click. A mute toggle and speed controls let you silence the machine or slow the crank animation.
 
-### Can I use the Mechanical Pinwheel Calculator Lab template for a client project or a museum exhibit?
-Commercial and client use of the Mechanical Pinwheel Calculator Lab template requires Pro. Pro templates show the brief, stack and variables publicly, and Pro members get the full prompt plus the source code of the demos. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only under CC BY-NC 4.0.
+### Can I rename the calculator brand and change its finish for a project?
+Yes. The Mechanical Pinwheel Calculator Lab exposes three variables: the brand nameplate, the engraved model code, and the default chassis finish. You set these in the content file, then rewrite the headlines and labels to match. The default values are Arithmo, MODEL IX · 8×8×13, and Obsidian Enamel & Brass, but you can make the machine your own.
 
-### How does the sound work, and can visitors turn it off?
-The Mechanical Pinwheel Calculator Lab template synthesizes its audio with the Web Audio API: metallic gear-tooth ratchet bursts on each crank turn, detent clicks when levers slide or the carriage shifts, and a resonant brass bell when the register overflows or underflows. Sound unlocks on the first click and a mute toggle lets visitors silence the machine, with speed controls alongside.
+### Can I use the Mechanical Pinwheel Calculator Lab for a client or commercial project?
+Commercial and client use of the Mechanical Pinwheel Calculator Lab requires a Pro membership. Pro templates show the brief, stack and variables publicly, and the full prompt plus the demo source code come with Pro. The free preview lets you study the concept, but building a client-facing site from it needs Pro.
 
 ### How do I build a mechanical pinwheel calculator lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-pinwheel-calculator-lab, replace [BRAND], [MODEL_CODE] and [DEFAULT_FINISH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-p
 The Arithmo — Brass Mechanical Pinwheel Calculator case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Mechanical Pinwheel Calculator Lab website template use?
-Mechanical Pinwheel Calculator Lab is a single-page website template tailored for interactive lab and interactive demo, built with Tailwind CSS, React and Vite and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mechanical Pinwheel Calculator Lab is a single-page website template tailored for interactive lab and interactive demo, built with React, Tailwind CSS and Vite and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Mechanical Pinwheel Calculator Lab website template free to use?
 Mechanical Pinwheel Calculator Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

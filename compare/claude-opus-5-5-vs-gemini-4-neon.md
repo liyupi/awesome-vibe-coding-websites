@@ -55,20 +55,6 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-lesson-slides/1b605180-2942-4573-bc2a-7474f1f4f6f5/shot_desktop.dc90c06fc6.webp" width="100%" alt="Interactive Lesson Slides built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/physics-gesture-task-workspace">Physics Gesture Task Workspace</a></b> — <sub>Tactile physics-driven task &amp; focus workspace with spring drag-reorder, slingshot complete, Web Audio chimes and ⌘K bar.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/physics-gesture-task-workspace/daad9aad-9a71-4208-8981-fa8786d76bfe/shot_desktop.d532c99591.webp" width="100%" alt="Physics Gesture Task Workspace built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Claude Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/physics-gesture-task-workspace/4a13c527-7533-4a6f-a8db-a38ffec3b132/shot_desktop.2301157bf7.webp" width="100%" alt="Physics Gesture Task Workspace built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/brand-rebrand-reveal-presentation">Brand Rebrand Reveal Presentation</a></b> — <sub>Swiss-Bauhaus 12-slide brand rebrand reveal deck with interactive before/after split curtain and live token sandbox.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/brand-rebrand-reveal-presentation/b8cf50e4-358f-46a4-a2d3-9d6d22e3976d/shot_desktop.959738fcd2.webp" width="100%" alt="Brand Rebrand Reveal Presentation built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Claude Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/brand-rebrand-reveal-presentation/1917984b-7ee9-41b1-be51-6bc11c1d70d8/shot_desktop.ebaaf1a11d.webp" width="100%" alt="Brand Rebrand Reveal Presentation built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/ai-agent-startup-landing-page">AI Agent Startup Landing Page</a></b> — <sub>A dark agent-platform landing page where task cards travel a live node graph and steps pin on scroll.</sub></td>
 </tr>
 <tr>
@@ -76,11 +62,25 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ai-agent-startup-landing-page/2c013ac6-12a1-4415-b78c-8d3f8d4f96ab/shot_desktop.e2c69f0e52.webp" width="100%" alt="AI Agent Startup Landing Page built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/physics-gesture-task-workspace">Physics Gesture Task Workspace</a></b> — <sub>Tactile physics-driven task &amp; focus workspace with spring drag-reorder, slingshot complete, Web Audio chimes and ⌘K bar.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/physics-gesture-task-workspace/daad9aad-9a71-4208-8981-fa8786d76bfe/shot_desktop.d532c99591.webp" width="100%" alt="Physics Gesture Task Workspace built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Claude Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/physics-gesture-task-workspace/4a13c527-7533-4a6f-a8db-a38ffec3b132/shot_desktop.2301157bf7.webp" width="100%" alt="Physics Gesture Task Workspace built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/papercraft-3d-landing-page">Papercraft 3D Landing Page</a></b> — <sub>A folded-paper 3D world where a paper plane carries a letter through five scroll stops.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/papercraft-3d-landing-page/cc674c15-e517-4b91-a132-e9bc52b5cc22/shot_desktop.d07ef81f9c.webp" width="100%" alt="Papercraft 3D Landing Page built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Claude Code</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/papercraft-3d-landing-page/8b56f4ae-a43b-4319-8073-e3bea9458b31/shot_desktop.fd16dcc9bc.webp" width="100%" alt="Papercraft 3D Landing Page built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/brand-rebrand-reveal-presentation">Brand Rebrand Reveal Presentation</a></b> — <sub>Swiss-Bauhaus 12-slide brand rebrand reveal deck with interactive before/after split curtain and live token sandbox.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/brand-rebrand-reveal-presentation/b8cf50e4-358f-46a4-a2d3-9d6d22e3976d/shot_desktop.959738fcd2.webp" width="100%" alt="Brand Rebrand Reveal Presentation built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Claude Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/brand-rebrand-reveal-presentation/1917984b-7ee9-41b1-be51-6bc11c1d70d8/shot_desktop.ebaaf1a11d.webp" width="100%" alt="Brand Rebrand Reveal Presentation built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/coastal-real-estate-agency-website">Coastal Real Estate Agency Website</a></b> — <sub>A coastal estate agency site with filterable listings, SVG floor plans and a live mortgage calculator.</sub></td>

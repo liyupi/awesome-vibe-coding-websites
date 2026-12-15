@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- For a teacher moving into instructional design: set BRAND and PIVOT_HEADLINE to the shift, then rewrite the four bridge pairs from classroom practice to curriculum and learning outcomes.
+- For an architect pivoting into product management: keep the spatial systems pillar, point the bridge at roadmapping and specs, and swap the capstone proofs for your own PRDs and prototypes.
+- For a military or operations professional entering analytics: set CORE_THESIS to measurable process wins, then rebuild the prior pillar cards around logistics, planning and stakeholder briefings.
+- For a freelance designer formalizing client work as a resume: use the Capstone Proofs for three client projects, set the filter categories to match them, and keep the ATS sheet single-column.
+
 ## FAQ
+
+### How does the Skill Bridge Mapper on the Career Switcher Skills First Resume work?
+The Career Switcher Skills First Resume pairs four prior-domain mastery cards on the left with four target-role competencies on the right using SVG connector lines. Clicking any pair highlights the active bridge and opens an Evidence Drawer below showing the concrete artifact, the before-and-after translation and a quantified outcome. The four prior pillars and four target competencies are written in the content file, so you replace them with your own domain.
+
+### What is ATS Print Preview mode and how do I save the resume as a PDF?
+The Career Switcher Skills First Resume has a segmented mode switch at the top: Interactive Dossier for the web view and ATS Print Preview for a strict single-column black-on-white sheet. Choose ATS Print Preview, then click Print / Save PDF, which opens your browser's print dialog. The print stylesheet hides the toolbar, mode switch, interactive pills and footer credit, forces black text on white paper and keeps experience blocks from splitting across pages. It targets one to two clean A4 or US Letter pages.
+
+### What should I change first in the Career Switcher Skills First Resume template?
+Start with the five variables: BRAND for your name, PIVOT_HEADLINE for the transition line, LOCATION for city and work preference, EMAIL for the contact address and CORE_THESIS for your two-sentence summary. Then rewrite the four prior-domain pillars and four target competencies in the Skill Bridge Mapper, since those carry the argument that your past work transfers. Capstone proofs and translated roles come after, because they cite the same evidence.
+
+### Can I export the Career Switcher Skills First Resume as plain text for job applications?
+Yes. The sticky action bar includes Copy Markdown CV, which copies a clean plain-text Markdown version of the resume to your clipboard, alongside Copy Email with a copied confirmation. The Markdown export is useful for job boards and application forms that strip formatting, while the ATS Print Preview covers PDF uploads. Both draw from the same content, so you edit your details once and both outputs follow.
+
+### How do I adapt the Capstone Proofs and translated roles for a different career pivot?
+The Capstone Proofs section is filterable across All Proofs, Product Specs, Shipped Prototypes and Analytics, and each card holds a problem, role actions, a quantified outcome badge, method chips and an expandable key-decisions drawer. Replace the three default projects with your own hands-on transition work and keep the problem-to-outcome structure. The Translated Prior Career Experience timeline uses relative durations instead of calendar years, with a toggle between original domain terms and translated impact language, so rewrite each role in the target role's vocabulary.
 
 ### How do I build a career switcher skills first resume template with AI?
 Copy the prompt from this page or run npx vibefather add career-switcher-skills-first-resume, replace [BRAND], [PIVOT_HEADLINE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add career-switcher-skills-
 The Marcus Chen — High School Physics to Data Analyst case was built by MiniMax M4 in MiniMax Code; the Elena Vance — Architect to Product Manager case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Career Switcher Skills First Resume template use?
-Career Switcher Skills First Resume is a single-page website template tailored for career pivot and job search, built with Tailwind CSS, React and Vite and print pdf, interactive filter and dual mode. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Career Switcher Skills First Resume is a single-page website template tailored for career pivot and job search, built with React, Tailwind CSS and Vite and print pdf, interactive filter and dual mode. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Career Switcher Skills First Resume template for a client or a business?
 The Career Switcher Skills First Resume template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -2,7 +2,7 @@
 
 > 
 
-19 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/ppt?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
+20 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/ppt?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types)
 
 <table>
 <tr>
@@ -35,52 +35,52 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/urban-e-cargo-fleet-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/urban-e-cargo-fleet-pitch-deck/7728e98f-2e16-47ca-a2bd-699de0a0f673/shot_desktop.2df86aa562.webp" width="100%" alt="Urban E-Cargo Fleet Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/urban-e-cargo-fleet-pitch-deck">Urban E-Cargo Fleet Pitch Deck</a></b> <sup>PRO</sup><br>
+<sub>Swiss 16:9 swappable-battery e-cargo logistics pitch deck with diesel-van vs micro-hub parcel density SVG and unit-cost modeler.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/urban-e-cargo-fleet-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/urban-e-cargo-fleet-pitch-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/precision-fermentation-bio-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/precision-fermentation-bio-foundry/e1a88149-606d-42cd-8130-c74870b621e1/shot_desktop.eb2eed3986.webp" width="100%" alt="Precision Fermentation Bio-Foundry website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/precision-fermentation-bio-foundry">Precision Fermentation Bio-Foundry</a></b> <sup>PRO</sup><br>
 <sub>Warm scientific 16:9 precision fermentation bio-foundry pitch deck with interactive bioreactor scale cost-parity SVG and offtake modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/precision-fermentation-bio-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/precision-fermentation-bio-foundry/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/autonomous-cargo-airship-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/autonomous-cargo-airship-pitch-deck/389907c1-a62d-4549-9c21-40e7a3f7b82f/shot_desktop.b4aba60028.webp" width="100%" alt="Autonomous Cargo Airship Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/autonomous-cargo-airship-pitch-deck">Autonomous Cargo Airship Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Interactive 16:9 zero-emission heavy-lift cargo airship pitch deck with SVG hull cutaway, payload-range calculator, and speaker notes.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/autonomous-cargo-airship-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/autonomous-cargo-airship-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/quantum-error-correction-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/quantum-error-correction-pitch-deck/a112a8a2-4fc8-485d-b811-fda9413e69f9/shot_desktop.0d2f4e5318.webp" width="100%" alt="Quantum Error-Correction Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/quantum-error-correction-pitch-deck">Quantum Error-Correction Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Scientific-monograph 16:9 fault-tolerant quantum processor deck with live Surface-Code Canvas error-threshold lab and cryostat schematic.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/quantum-error-correction-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/quantum-error-correction-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/precision-agrivoltaic-solar-farm-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/precision-agrivoltaic-solar-farm-deck/f8d1be55-6c27-4390-b9d5-a8de2fe81e00/shot_desktop.f07953fbfb.webp" width="100%" alt="Precision Agrivoltaic Solar Farm Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/precision-agrivoltaic-solar-farm-deck">Precision Agrivoltaic Solar Farm Deck</a></b> <sup>PRO</sup><br>
 <sub>Interactive 16:9 elevated bifacial solar and specialty crop agrivoltaics pitch deck with SVG canopy microclimate lab and yield modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/precision-agrivoltaic-solar-farm-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/precision-agrivoltaic-solar-farm-deck/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/silicon-photonics-optical-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/silicon-photonics-optical-pitch-deck/a9e5c3b3-9e1b-49c5-acbf-f0db3ac52ac1/shot_desktop.00595cd23a.webp" width="100%" alt="Silicon Photonics Optical Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/silicon-photonics-optical-pitch-deck">Silicon Photonics Optical Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Interactive 16:9 co-packaged silicon photonics pitch deck with SVG waveguide die schematic, pJ-per-bit cluster calculator, and notes.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/silicon-photonics-optical-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/silicon-photonics-optical-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/adaptive-reuse-museum-masterplan-deck/0eaed0c6-9b33-42a6-acdf-5fd91c328717/shot_desktop.934cd7585c.webp" width="100%" alt="Adaptive-Reuse Museum Masterplan Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/adaptive-reuse-museum-masterplan-deck">Adaptive-Reuse Museum Masterplan Deck</a></b> <sup>PRO</sup><br>
 <sub>Monolithic travertine 16:9 adaptive-reuse industrial museum competition deck with interactive clerestory lux conservation louver SVG.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/adaptive-reuse-museum-masterplan-deck/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/urban-e-cargo-fleet-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/urban-e-cargo-fleet-pitch-deck/7728e98f-2e16-47ca-a2bd-699de0a0f673/shot_desktop.2df86aa562.webp" width="100%" alt="Urban E-Cargo Fleet Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/urban-e-cargo-fleet-pitch-deck">Urban E-Cargo Fleet Pitch Deck</a></b> <sup>PRO</sup><br>
-<sub>Swiss 16:9 swappable-battery e-cargo logistics pitch deck with diesel-van vs micro-hub parcel density SVG and unit-cost modeler.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/urban-e-cargo-fleet-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/urban-e-cargo-fleet-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/green-hydrogen-steel-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/green-hydrogen-steel-pitch-deck/d80a2c7f-7edc-48ca-b276-59ca9429a704/shot_desktop.6ebdcb6707.webp" width="100%" alt="Green Hydrogen Steel Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
@@ -137,6 +137,12 @@
 <b><a href="../templates/orbital-microgravity-foundry-deck">Orbital Microgravity Foundry Deck</a></b> <sup>PRO</sup><br>
 <sub>Aerospace-monograph 16:9 orbital manufacturing pitch deck with ZBLAN crystal purity lab, capsule cutaway SVG, and rideshare yield modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/orbital-microgravity-foundry-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/orbital-microgravity-foundry-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/brand-identity-system-playbook-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/brand-identity-system-playbook-deck/02678784-3ae8-4ca1-acd8-d3b3b2214f22/shot_desktop.4dfbdf71dc.webp" width="100%" alt="Brand Identity System Playbook Deck website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/brand-identity-system-playbook-deck">Brand Identity System Playbook Deck</a></b> <sup>PRO</sup><br>
+<sub>Neo-Swiss 16:9 brand architecture playbook deck with live Brand Voice Spectrum slider, interactive WCAG contrast matrix, and logo grid.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/brand-identity-system-playbook-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/brand-identity-system-playbook-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

@@ -18,8 +18,8 @@ To adapt it, change the six variables for brand, product, category, price, ship 
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | Page Transitions, Text Animation, Micro-interactions |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Effects | Text Animation, Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + react, + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code |
@@ -70,27 +70,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hardware startup launching a wearable: set BRAND and PRODUCT to your device, rewrite the three feature beats for your claims, and swap the six product shots for renders on black.
-- An agency presenting a rebrand: use PRODUCT_CATEGORY for the service, replace the price slide with a retainer figure, and set CLOSING_WORD to the new tagline.
-- A founder pitching at a demo day: keep the reveal, numbers and price slides, cut the feature beats to your two strongest, and set SHIP_DATE to your pilot date.
-- A product marketer briefing a sales team: change BRAND to the internal team name, retitle the stat card for pipeline figures, and deep link each slide in the agenda.
+- A hardware startup founder: set BRAND to your company, PRODUCT to your device name and PRICE to your launch figure, then swap the six product shots for studio photos on black.
+- A product marketer at a software company: change PRODUCT_CATEGORY to your platform type, rewrite the three feature beats as your key claims, and keep the count-up stat card for your adoption numbers.
+- A small team announcing a consumer appliance: use the air purifier example as a model, replace the coral product images with your own appliance and set SHIP_DATE to your on-sale date.
+- An event or conference organizer: set CLOSING_WORD to your event sign-off, use the deep links as shareable slide URLs for speakers, and turn on timed playback for a hands-off loop between sessions.
 
 ## FAQ
 
-### How do I change the product, price and ship date in the Product Launch Keynote Slides template?
-The Product Launch Keynote Slides template keeps every value in one content file. Set the six variables for brand, product, category, price, ship date and closing word, then rewrite the headlines, labels and paragraphs so they match the new product. The price is counted up from its string, so keep the currency symbol and number in the same shape, and keep the product name and closing word under ten characters so they set huge without breaking.
+### How do I turn this launch keynote into a presentation for my own product?
+Set the six variables in the Product Launch Keynote Slides template: BRAND, PRODUCT, PRODUCT_CATEGORY, PRICE, SHIP_DATE and CLOSING_WORD. Then rewrite the copy in the single content file so each slide speaks to your product, and replace the six product images with your own shots on black. The layout, colors and shared-element motion stay as they are, so the deck keeps its pacing while the content becomes yours.
 
-### What do I need to replace to put my own product on the stage?
-Replace the six product images at the same paths with your own shots on black. The template preloads all six on mount so the shared-element morphs never flash an empty frame, and the product image is one of the elements that glides between slides. Shoot the product free-standing against true black so it rises out of the ultraviolet glow, and keep the framing consistent across the six shots so the scale changes read as one continuous move.
+### Can I present the Product Launch Keynote Slides full screen from a link instead of exporting a deck?
+Yes. The Product Launch Keynote Slides template runs as a static website in a browser tab and includes presenter controls: arrow keys, click zones, swipe on touch screens, fullscreen, a hairline progress bar, an overview grid, optional timed playback and a deep link for every slide. You can open the link, go full screen and present without exporting from a slide tool. Each slide also works on its own through its deep link.
 
-### How do I present the Product Launch Keynote Slides from a link?
-Open the published site in a browser tab and press the fullscreen control. Arrow keys, click zones and swipe on touch screens move the deck forward, a hairline progress bar shows position, and each of the 14 slides has its own deep link so you can jump straight to the reveal, the numbers or the price. Inside a slide, each key press reveals the next line before the deck moves on, which lets you pace the build.
+### What sections and slides does the Product Launch Keynote Slides template include?
+The Product Launch Keynote Slides template is a 14-slide deck: an opening tease, the product reveal, three feature beats, the numbers, price and ship date, then a single closing word. Every slide sits on true black with one idea, oversized type and a spotlit product. Shared elements such as the product image, product name, a stat card and the price glide and reposition between slides, and numbers count up in large tabular figures.
 
-### Can I use the Product Launch Keynote Slides for a client launch?
-Commercial and client use of the Product Launch Keynote Slides template needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. The prompts and DESIGN.md files of free templates are licensed for personal, non-commercial use only.
+### How do I add my own product photos to the keynote?
+Replace the six product images at the same paths the Product Launch Keynote Slides template uses, with your own shots on black. The deck preloads all six images on mount so the shared-element morphs never flash an empty frame. Keep the framing consistent across the images so the product, the stat card and the price read as the same objects moving from slide to slide rather than as unrelated pictures.
 
-### What happens to the animations if someone prefers reduced motion?
-Visitors who ask for reduced motion get plain crossfades and final values. The shared product image, product name, stat card and price stop morphing between slides, the slide change becomes a short opacity crossfade, the counting numbers show their final value immediately, and the build lines appear with opacity only. The slow image drift also stops, so the deck stays readable without motion.
+### Can I use the Product Launch Keynote Slides template for a client launch?
+Commercial and client use of the Product Launch Keynote Slides template needs Pro. The template is a Pro template: the brief, stack and variables are public, the full prompt is available to Pro members, and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client launch falls under Pro.
 
 ### How do I build a product launch keynote slides template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add product-launch-keynote-slides, replace [BRAND], [PRODUCT], [PRODUCT_CATEGORY] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -99,7 +99,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add product-laun
 The Portable home battery case was built by Gemini 4 Neon in Antigravity; the Portable home battery case was built by Claude Opus 5.5 in Claude Code; the Whole-room air purifier case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Product Launch Keynote Slides template use?
-Product Launch Keynote Slides is a single-page website template tailored for product launches, built with Tailwind CSS, React and Motion and page transitions, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Product Launch Keynote Slides is a single-page website template tailored for product launches, built with React, Tailwind CSS and Motion and text animation, page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Product Launch Keynote Slides template free to use?
 Product Launch Keynote Slides is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

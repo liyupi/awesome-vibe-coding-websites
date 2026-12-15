@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance product designer: set PERSON_NAME and ROLE_TAGLINE to your positioning, replace the two playable showcase tiles with your case studies and link the Book-a-Chat slots to your calendar.
-- A creative engineer hunting jobs: keep the career timeline, swap the skill chips for your stack, point the vCard email at your inbox and print the bio sheet as a one-page resume.
-- A solo founder raising a first round: rewrite the manifesto as your product thesis, use the map tile for your base city and turn the quick-pick intro slots into investor, customer and hiring call types.
-- A design studio of one: keep the ChromaGrid and PulseTimer tiles as studio side projects, set CITY_TZ to your studio location and add your GitHub, X and portfolio links to the conversation card.
+- A freelance design engineer: set PERSON_NAME and ROLE_TAGLINE to your craft, swap the two project tiles for your own live mini-widgets and link the vCard to your real email.
+- A job-seeking product designer: replace the career timeline with your roles, keep the Print Bio PDF as a take-home resume and point the Book-a-Chat slots at recruiter intro calls.
+- A solo founder raising a first round: set CITY_TZ to your base, retitle the skill chips to traction and domain strengths, and use the CTA tile for investor intro requests.
+- A creative technologist: keep the playable showcase cards for Web Audio and interaction experiments, edit the Now/Toolbox tile to your current stack and link GitHub and X in the social tile.
 
 ## FAQ
 
-### What comes included in the Tactile Bento Personal Card template?
-The Tactile Bento Personal Card template is a single-page personal hub built as a modular Bento grid. It includes an SVG portrait and bio hero tile, a live city clock and vector map tile, two playable mini-project showcase cards, a career highlights timeline, draggable skill chips, a Book-a-Chat slide-over drawer, a real vCard (.vcf) download, a print bio sheet and an optional sound toggle.
+### What is included in the Tactile Bento Personal Card template?
+The Tactile Bento Personal Card template is a single-page personal hub built from modular Bento tiles: a portrait and bio hero with a live local clock, two playable project showcase cards, a draggable skill chip tile, a career timeline, a vector city map, a working Book-a-Chat drawer, a one-click vCard download and an A4 print bio sheet. It is built with React and Tailwind CSS.
 
-### How do I change the name, role and city in the Bento personal card?
-Set PERSON_NAME to your full name, ROLE_TAGLINE to your positioning line, CITY_TZ to your city and timezone, and HANDLE to your social handle. The prompt keeps all copy in one content file keyed by section, so you can swap the bio, manifesto, project descriptions, timeline roles and skill chips without touching components, then adjust the SVG portrait to match.
+### How do I change the name, role and city on the Bento personal card?
+Set PERSON_NAME, ROLE_TAGLINE, CITY_TZ and HANDLE in the content file the prompt asks the agent to create, then rewrite every headline, paragraph and label to match. The live clock uses CITY_TZ, the vCard download picks up the name, role, email and website, and the print bio sheet uses the same values, so one edit updates all four places.
 
-### Does the Download vCard button actually save a contact file?
-Yes. The Save vCard (.vcf) button in the Tactile Bento Personal Card generates a real vCard 3.0 contact file client-side containing PERSON_NAME, role, email and website, then downloads it and shows an emerald confirmation toast. No backend or external API is involved, so the contact card works on any static host.
+### Does the vCard download and Print Bio PDF actually work?
+Yes. The Save vCard button generates a real vCard 3.0 .vcf file in the browser containing the person's name, role, email and website, then shows an emerald confirmation toast. The Print Bio PDF button opens the browser print dialog against a clean monochrome A4 stylesheet, so the visitor gets a printable mini-resume without a backend or external service.
 
-### Can the Tactile Bento Personal Card be printed as a resume?
-The Tactile Bento Personal Card includes a Print Bio PDF button that calls the browser print dialog and renders a clean monochrome A4 @media print bio sheet. The interactive tiles, sound toggle and drawer are excluded from the printed layout, leaving a crisp mini-resume with your name, role, bio, timeline and contact details.
+### How do I add a wine club signup or booking form to a personal card built with AI?
+The Book-a-Chat slide-over drawer already pre-fills intro slots such as Product Sprint, Design System Audit and Advisory. To collect real signups or bookings, point that drawer's submit action at your own form endpoint and add your fields to the content file. The template ships with no backend, so the form needs a service you control, and the same pattern works for a mailing list.
 
-### Which AI coding agents built the Tactile Bento Personal Card live demos?
-The two live demos of the Tactile Bento Personal Card were built by Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex. The prompt is written so other agents such as Claude Code, Cursor, Windsurf and Gemini CLI can follow it too. You can compare the demos on the page and read the model comparison pages before choosing a tool.
+### Is there a free personal website template I can build with AI for a resume?
+Yes. The Tactile Bento Personal Card is a free template, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can run the prompt in an AI coding agent such as Claude Code, Codex, Cursor or Antigravity, then edit the four variables and the content file. Commercial or client use requires Pro.
 
 ### How do I build a tactile bento personal card website template with AI?
 Copy the prompt from this page or run npx vibefather add tactile-bento-personal-card, replace [PERSON_NAME], [ROLE_TAGLINE], [CITY_TZ] and [HANDLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add tactile-bento-personal-
 The Creative technologist personal card case was built by GPT-6.2 Sol in Codex; the Indie product designer Bento hub case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile Bento Personal Card website template use?
-Tactile Bento Personal Card is a single-page website template tailored for personal branding and job search, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile Bento Personal Card is a single-page website template tailored for personal branding and job search, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Tactile Bento Personal Card website template for a client or a business?
 The Tactile Bento Personal Card website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

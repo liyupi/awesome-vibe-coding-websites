@@ -12,7 +12,7 @@ Quantum Computing Hardware Roadmap Deck is a ten-slide 16:9 deep physics-editori
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md), [Interactive Explainer](../../types/explainer.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A cryogenic engineering lab: set BRAND to your institute, PROCESSOR_NAME to your testbed, and rewrite the cryostat inspector copy around your own dilution refrigerator stages.
-- A deep-tech VC fund: use GATE_FIDELITY as the headline proof point and swap the scaling curve slide for your portfolio thesis on fault-tolerant milestones.
-- A pharmaceutical simulation team: keep the lattice explorer but rewrite the roadmap slides around molecular simulation workloads and error-correction requirements.
-- A quantum systems advisory board: set CHIEF_PHYSICIST to your chair and replace the scaling curve with governance milestones for a national lab partnership.
+- A superconducting QPU startup: set BRAND and PROCESSOR_NAME to your chip, replace GATE_FIDELITY with your measured two-qubit number, and update the scaling curve to your roadmap.
+- A national lab quantum group: name CHIEF_PHYSICIST as your principal investigator and rework the cryostat inspector copy around your dilution refrigerator stages and thermal budgets.
+- A deep-tech venture fund: keep the lattice and cryostat exhibits as due-diligence explainers and rewrite the milestone slides around portfolio companies and market timing.
+- A cryogenic systems supplier: set BRAND to your company, retitle the processor slide as a component spec sheet, and use the thermal stage inspector to show attenuation and cooling power.
 
 ## FAQ
 
-### What is included in the Quantum Computing Hardware Roadmap Deck template?
-The Quantum Computing Hardware Roadmap Deck is a ten-slide 16:9 presentation built for superconducting quantum hardware teams. It includes an interactive SVG Surface-Code Qubit Lattice Explorer that switches between d=3, d=5 and d=7 logical patches, a Dilution Cryostat Thermal Stage Inspector that steps from the 300K room flange to the 15mK mixing chamber, a Logical Qubit Scaling Curve slide, collapsible speaker notes, a toggleable Overview Grid, and a landscape print stylesheet that exports every slide to PDF from the browser.
+### What slides and interactive exhibits does the Quantum Computing Hardware Roadmap Deck include?
+The Quantum Computing Hardware Roadmap Deck is a ten-slide 16:9 presentation. It includes a Surface-Code Qubit Lattice Explorer that switches between d=3, d=5 and d=7 patches and highlights data qubits and X/Z ancilla stabilizers, a Dilution Cryostat Thermal Stage Inspector that steps from 300K down to the 15mK mixing chamber, a Logical Qubit Scaling Curve, and collapsible speaker notes.
 
-### How do I adapt the deck for my own quantum hardware company?
-Set BRAND to your company name, PROCESSOR_NAME to your flagship QPU, CHIEF_PHYSICIST to your lead architect and GATE_FIDELITY to your measured two-qubit fidelity. Then rewrite the headline, paragraph and label copy on each slide to match those values, keeping the same length and tone. All copy sits in one content file keyed by section, so you can swap the text without touching the slide components, layout, colors or motion.
+### How do I present the Quantum Computing Hardware Roadmap Deck and export it to PDF?
+Presenters move through the Quantum Computing Hardware Roadmap Deck with keyboard arrows, the Spacebar, touch swipe, or a toggleable 10-slide Overview Grid, and open speaker notes as needed. To export, use the landscape print stylesheet to send all ten slides to PDF directly from the browser, so you keep a clean 16:9 handout without extra tools.
 
-### How do presenters navigate the slides and use speaker notes during a pitch?
-Presenters move through the Quantum Computing Hardware Roadmap Deck with keyboard arrows, the Spacebar, a touch swipe on tablets, or the toggleable 10-slide Overview Grid for jumping straight to a section. Collapsible Speaker Notes hold the detail you want on hand without showing it on the projected slide. The two interactive exhibits, the qubit lattice explorer and the cryostat stage inspector, respond live during the talk so you can step through d=3, d=5 and d=7 patches or from 300K down to 15mK.
+### Which variables do I change to make the quantum roadmap deck my own?
+The Quantum Computing Hardware Roadmap Deck uses four variables: BRAND for your quantum company name, PROCESSOR_NAME for your flagship QPU, CHIEF_PHYSICIST for the lead architect, and GATE_FIDELITY for the headline two-qubit metric. Set these first, then rewrite every headline, paragraph and label in the content file so the copy matches your values at the same length and tone.
 
-### Can I export the roadmap deck to PDF for investors or lab partners?
-The Quantum Computing Hardware Roadmap Deck ships with a landscape @media print stylesheet, so you can export all ten slides to PDF directly from the browser using the print dialog. The print layout is designed for the 16:9 slide format, which makes the file suitable for sending to deep-tech VC funds or national research lab partners who want to read the roadmap before a meeting. Interactive slides print as their static default state.
+### Who is the Quantum Computing Hardware Roadmap Deck written for?
+The Quantum Computing Hardware Roadmap Deck suits superconducting quantum hardware startups, cryogenic engineering teams and deep-tech research leaders presenting fault-tolerant processor milestones. The intended audiences are deep-tech venture funds, national research lab partners, pharmaceutical simulation teams and quantum systems advisory boards. The tone is rigorous experimental physics rather than science-fiction hype, so the deck reads as credible to technical reviewers.
 
-### Can I use the Quantum Computing Hardware Roadmap Deck for client work or a paid pitch?
-Commercial and client use of the Quantum Computing Hardware Roadmap Deck needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. This template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro.
+### Can I use the Quantum Computing Hardware Roadmap Deck for client or investor work?
+The Quantum Computing Hardware Roadmap Deck is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a quantum computing hardware roadmap deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add quantum-computing-hardware-roadmap-deck, replace [BRAND], [PROCESSOR_NAME], [CHIEF_PHYSICIST] and [GATE_FIDELITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add quantum-comp
 The HelixQ Labs — Superconducting Roadmap case was built by MiniMax M4 in MiniMax Code; the CryoLattice — Fault-Tolerant QPU Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Quantum Computing Hardware Roadmap Deck template use?
-Quantum Computing Hardware Roadmap Deck is a single-page website template tailored for fundraising & pitches and product launches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Quantum Computing Hardware Roadmap Deck is a single-page website template tailored for product launches and fundraising & pitches, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Quantum Computing Hardware Roadmap Deck template free to use?
 Quantum Computing Hardware Roadmap Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

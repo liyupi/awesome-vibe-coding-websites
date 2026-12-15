@@ -12,7 +12,7 @@ A daylight Swiss financial precision console for venture-backed founders and see
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [WebApp SaaS](../../types/webapp-saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Calculator, Interactive Chart, Live Calculator |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A seed-stage founder: set the brand to your company name, replace the sample co-founders and SAFEs with your real cap table, and use the pool toggle to test a 10% post-money refresh before your Series A.
-- An angel syndicate lead: rename the round label to your syndicate's SAFE round, add each member's SAFE amount and cap, and export the CSV to share ownership percentages after the priced round.
-- A startup CFO or fractional finance lead: keep the Swiss console layout, load your client's actual company name and round terms, and save multiple scenario snapshots to compare term sheets side by side.
-- A venture studio or accelerator: rebrand the console for your program, preload a sample portfolio company and use the printable term-sheet summary as a teaching handout for founders learning about dilution.
+- For a seed-stage founder: set the brand and sample company to your startup, then load your actual SAFE caps and discounts to see dilution before the term sheet.
+- For an angel syndicate: rename the round label to your deal, add each member's SAFE amount, and export the CSV cap table to share with the group.
+- For a startup CFO: adjust the pool rule badge to your ESOP refresh target and compare pre-money versus post-money pool shuffle snapshots.
+- For a venture analyst: use the exit simulator range to stress-test 1x non-participating preference outcomes and copy the Markdown summary into an investment memo.
 
 ## FAQ
 
 ### How does the Startup Cap Table & SAFE Modeler calculate post-money SAFE conversions?
-The Startup Cap Table & SAFE Modeler calculates each post-money SAFE's ownership as the SAFE amount divided by its effective cap, which is the lower of the valuation cap and the Series A price after any discount. Stacked SAFEs are applied in sequence, so you see the combined dilution before a priced round. The math runs in a dedicated share-level module, and the results feed the dilution waterfall and exit simulator.
+The Startup Cap Table & SAFE Modeler computes each post-money SAFE's ownership as the SAFE amount divided by its effective cap, taking the lower of the valuation cap and the Series A discounted price. You can stack multiple SAFEs with different caps and discount rates, and the console shows the resulting ownership percentages at share level before any priced round closes.
 
-### What is the option pool shuffle and how do I compare pre-money and post-money pool rules in this template?
-The option pool shuffle is the practice of expanding the option pool before a priced round, which shifts dilution to founders rather than new investors. The Startup Cap Table & SAFE Modeler lets you toggle between pre-money and post-money pool expansion and solves the pool size algebraically so the unallocated pool equals your target percentage after the Series A. The default badge reads 10% Post-Money ESOP Refresh, and you can change it to match your term sheet.
+### What is the option pool shuffle and how do I compare pre-money versus post-money in this template?
+The option pool shuffle is the practice of expanding the employee pool before a priced round, which shifts dilution onto founders. The Startup Cap Table & SAFE Modeler lets you toggle between pre-money and post-money pool expansion, sizes the pool algebraically so the final unallocated percentage hits your target, and shows exactly how each choice changes founder and investor ownership.
 
-### How do I model an exit and see what founders and investors get with a 1x non-participating liquidation preference?
-The Startup Cap Table & SAFE Modeler includes an exit proceeds simulator from $10M to $500M with a 1x non-participating liquidation preference. For each exit value, it compares what preferred holders receive by taking their preference versus converting to common, and shows the resulting payout to founders, SAFE holders and the option pool. You can adjust the exit amount and see the waterfall update instantly.
+### Can I model an exit and see how liquidation preferences affect founder proceeds?
+Yes. The Startup Cap Table & SAFE Modeler includes an Exit Proceeds Simulator covering $10M to $500M with a 1x non-participating liquidation preference. It compares what preferred investors receive by taking their preference versus converting to common, and shows the resulting payout to each founder and SAFE holder across the exit range.
 
-### Can I save different cap table scenarios and export them for a term sheet?
-Yes. The Startup Cap Table & SAFE Modeler saves scenario snapshots in your browser's localStorage so you can compare several funding structures side by side. It also provides a one-click CSV cap table download and a printable term-sheet summary, plus a copy-as-Markdown option. The CSV filename uses your brand slug as a prefix, so you can keep exports organized.
+### How do I save scenarios and export a term-sheet summary from the cap table tool?
+The Startup Cap Table & SAFE Modeler saves scenario snapshots in the browser's localStorage so you can return to a comparison later. It exports a CSV cap table download and a printable term-sheet summary through the browser, and you can copy a Markdown summary for sharing with co-founders or counsel.
 
-### Who is the Startup Cap Table & SAFE Modeler template designed for, and what should I change first?
-The Startup Cap Table & SAFE Modeler template is built for startup founders negotiating seed SAFEs or a Series A, angel syndicates, seed VC analysts and startup CFOs. Start by setting the brand name, the sample company name, the round label and the default pool rule to your own values. Then replace the sample co-founders and SAFEs with your actual cap table before sharing the term-sheet summary.
+### Who is the Startup Cap Table & SAFE Modeler template designed for?
+The Startup Cap Table & SAFE Modeler template suits startup founders negotiating seed SAFEs or a Series A term sheet, angel syndicates, seed VC analysts and startup CFOs. It is a single-page React and Tailwind CSS console built in a daylight Swiss style, with no backend and no external APIs, so the math runs entirely in the browser.
 
 ### How do I build a startup cap table & SAFE modeler website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add startup-cap-table-safe-modeler, replace [BRAND], [BRAND_SLUG], [COMPANY_SAMPLE] and [ROUND_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add startup-cap-
 The CapLedger — Startup Cap Table & SAFE Modeler case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Startup Cap Table & SAFE Modeler website template use?
-Startup Cap Table & SAFE Modeler is a single-page website template tailored for investor and finance tool, built with Tailwind CSS, React and Vite and calculator, interactive chart and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Startup Cap Table & SAFE Modeler is a single-page website template tailored for investor and finance tool, built with React, Tailwind CSS and Vite and calculator, interactive chart and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Startup Cap Table & SAFE Modeler website template free to use?
 Startup Cap Table & SAFE Modeler is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

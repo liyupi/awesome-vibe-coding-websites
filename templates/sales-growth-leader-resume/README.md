@@ -12,7 +12,7 @@ Sales Growth Leader Resume is an executive editorial dual-mode curriculum vitae 
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A Chief Revenue Officer: set CANDIDATE_NAME and HEADLINE to your title, replace ARR_HEADLINE with your scaling milestone, and rewrite the three roles around board-level revenue outcomes.
+- An enterprise account executive: keep the flagship deal playbook drawers but shrink the scoreboard to your own ACV, win rate and largest multi-year contract figures.
+- A startup founder raising a round: reframe HEADLINE as founder and GTM operator, swap the quota chart for pipeline coverage, and keep the advisory roles section for board seats.
+- A revenue operations leader: lean on the RevOps GTM filter, replace deal playbooks with forecasting accuracy and systems projects, and keep the MEDDPICC competencies block.
+
 ## FAQ
+
+### What is the difference between Executive Portfolio Mode and ATS-Safe Print Mode?
+Executive Portfolio Mode is the interactive view: GTM track filter pills, inline SVG ARR scaling and eight-quarter quota attainment charts, and expandable flagship deal playbooks. ATS-Safe Print Mode switches to a single-column black-and-white resume driven by strict print rules, so the PDF exports cleanly for recruiter applicant tracking systems. A segmented control in the sticky top bar switches between the two instantly, and the toolbar is hidden when printing.
+
+### Which variables do I change first to make this resume my own?
+Start with CANDIDATE_NAME, HEADLINE, LOCATION, EMAIL and ARR_HEADLINE in the content file. Those five drive the masthead, the clickable email and the first cell of the four-metric commercial scoreboard. Then rewrite the three leadership roles and their quantified bullets so the ACV lift, sales-cycle compression and deal sizes match your own track record, and update the quota and retention figures in the scoreboard.
+
+### Can I add my own revenue numbers and quota charts to the resume?
+Yes. The ARR scaling and eight-quarter quota attainment charts are inline SVG, so you edit the values behind the bars rather than uploading an image. The four scoreboard cells (ARR_HEADLINE, quota average, net dollar retention, GTM organization size) are plain text. Replace the invented figures such as the ARR milestone, 138% quota average, 124% net dollar retention and 42-person organization with your own real numbers before sending the resume anywhere.
+
+### How do the copy email, copy Markdown CV and print buttons work without a backend?
+All three actions run in the browser. Copy Email puts the address from the EMAIL variable on your clipboard, Copy Markdown CV exports a plain-text version of the resume for pasting into applications or email, and Print / Export PDF opens the browser print dialog against the ATS-safe stylesheet. The template is a static Vite build with no server code and no external APIs, so it can be hosted anywhere that serves static files.
+
+### Is the Sales Growth Leader Resume template free to use for my own job search?
+The Sales Growth Leader Resume template is free, and its prompt plus the DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, which covers your own job search. Commercial or client work, such as building resumes for paying candidates or a recruiting business, needs a VibeFather Pro license. The demo source code comes with Pro.
 
 ### How do I build a sales growth leader resume template with AI?
 Copy the prompt from this page or run npx vibefather add sales-growth-leader-resume, replace [CANDIDATE_NAME], [HEADLINE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add sales-growth-leader-res
 The David Okafor — Enterprise Growth Lead case was built by GLM-5.4 in ZCode; the Rachel Holloway — VP Global Sales case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Sales Growth Leader Resume template use?
-Sales Growth Leader Resume is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Sales Growth Leader Resume is a single-page website template tailored for showcasing work and personal branding, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Sales Growth Leader Resume template for a client or a business?
 The Sales Growth Leader Resume template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

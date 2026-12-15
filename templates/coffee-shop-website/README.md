@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A neighborhood espresso bar: set BRAND and STREET, trim the signature drinks to your espresso and milk drinks, and keep the order-ahead builder for the morning rush.
-- A bakery counter with coffee: keep the visit page hours and block map, swap the menu rows for pastries and loaves, and rewrite the bean story around your bake schedule.
-- A small roastery with a tasting room: set BEAN_ORIGIN to your current lot, use the retail beans section for your bags, and link the pickup form to your Saturday cupping.
-- A mobile coffee cart: set CITY and STREET to your usual pitch, replace the fixed hours with your weekly stops, and simplify the map labels to the streets you park on.
+- A neighborhood bakery counter: set BRAND and CITY, replace the drink list with breads and pastries, and keep the dietary filter chips for gluten-free and dairy-free items.
+- A mobile espresso cart: use STREET for the pitch location, trim the visit page hours to your trading days and point the order-ahead builder at a short pickup window.
+- A small-batch roastery: set BEAN_ORIGIN to your current lot, rewrite the bean story numbers and turn the retail beans section into your bag lineup.
+- A remote-worker cafe: keep the hours table and open-now indicator, and rewrite the getting-here notes to highlight outlets, seating and transit stops nearby.
 
 ## FAQ
 
 ### Is there a free coffee shop website template I can build with AI?
-The Coffee Shop Website template on VibeFather is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build your own cafe site with an AI coding agent at no cost. Commercial or client work needs Pro, which also includes the demo source code.
+Yes. The Coffee Shop Website template on VibeFather is free, with three pages: a home page, a filterable menu and a visit page with order-ahead pickup. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code.
 
-### What does the order-ahead pickup form actually do with my order?
-Nothing leaves the browser. The Coffee Shop Website template's pickup builder stores your drink, size, milk, extras, decaf choice, time slot and name in the browser and shows a printed-ticket-style confirmation. No order is sent anywhere, and the site works as static files. To take real orders you would connect the form to your own ordering system.
+### What does the order-ahead pickup form actually do, and does it send orders anywhere?
+The order-ahead pickup builder on the Coffee Shop Website template walks through drink, size, milk, extras, time slot and name, then shows a printed-ticket-style confirmation. Nothing is submitted: the draft and the ticket are stored in the browser with localStorage, so the site runs as static files. To take real orders you would connect the form to your own ordering or email service.
 
-### How do I change the menu prices and dietary filters for my own cafe?
-Every drink, pastry, bag, price and dietary badge in the Coffee Shop Website template lives in one content file. Edit the 8, 12 and 16 oz prices, the filter chips for dairy-free, gluten-free and decaf, and the pastries and retail beans there. The menu, the map labels and the order builder all read from that same file, so they stay in sync.
+### How do I change the menu prices, dietary filters and cup sizes in the coffee shop template?
+Every drink, pastry, retail bag, price and dietary badge lives in one content file, and the menu page reads from it. Each drink row shows 8, 12 and 16 oz prices with filter chips for dairy-free, gluten-free and decaf. Edit the content file to match your actual menu, and the filter chips and price columns update without touching the layout.
 
-### Can I use this coffee shop template for an espresso bar or bakery instead of a cafe?
-Yes. The Coffee Shop Website template suits any small cafe, espresso bar or bakery counter. Set BRAND, CITY, STREET, FOUNDED and BEAN_ORIGIN, then rewrite the drink cards, the bean story and the menu to match what you sell. The three-page structure, hours table, block map and pickup builder stay the same. An espresso bar in Austin is one of the live demos.
+### Can I turn this coffee shop website template into a bakery or an espresso bar?
+Yes. The Coffee Shop Website template is built around small food counters, so a bakery, espresso bar or cafe works with the same structure. Set BRAND, CITY, STREET, FOUNDED and BEAN_ORIGIN, then rewrite the copy in one content file. The menu, illustrated block map labels and order builder all read from that file, so the sections stay consistent.
 
-### How do I make the open-now indicator and opening hours show my real schedule?
-The Coffee Shop Website template reads the hours table in its content file against the visitor's clock, so the open-now indicator on the visit page follows whatever hours you enter. Set each day's opening and closing times there, and the same table feeds the hours card and the pickup time slots.
+### How do I add a coffee shop website example to my portfolio or show a client before building?
+Two live demos are published on the page: a corner cafe in Portland built with GLM-5.3 in ZCode, and an espresso bar in Austin built with DeepSeek V4.1 Flash in DeepSeek Harness. Both are full three-page builds from the same prompt. Use them to show a client the home page, menu and visit flow before you adapt the variables to their shop.
 
 ### How do I build a coffee shop website template with AI?
 Copy the prompt from this page or run npx vibefather add coffee-shop-website, replace [BRAND], [CITY], [STREET] and [BEAN_ORIGIN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add coffee-shop-website, re
 The Espresso bar in Austin case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Corner cafe in Portland case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Coffee Shop Website template use?
-Coffee Shop Website is a 3-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Coffee Shop Website is a 3-page website template tailored for bookings & reservations and lead generation, built with React, Tailwind CSS and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Coffee Shop Website template for a client or a business?
 The Coffee Shop Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

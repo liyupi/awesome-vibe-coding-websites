@@ -12,7 +12,7 @@ Digital Business Card Vcard Designer is an offline visual-asset workstation buil
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Personal Site](../../types/personal.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Luxury](../../styles/luxury.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance consultant: set [PERSON_NAME] and [ROLE_TITLE] to your own, swap the bio line for your specialty, and pick the foil swatch that matches your logo.
-- A startup founder: set [STUDIO_NAME] to your company, change the QR payload to your website URL, and save one profile per venture in localStorage.
-- A wedding or event planner: use the Swiss Cotton Paper finish, add your booking email to [EMAIL], and export 2x PNGs for printed place cards.
-- A job seeker: set [ROLE_TITLE] to the role you want, keep the embedded MECARD QR payload, and download the .vcf to attach to applications.
+- A freelance consultant: set the name, role and studio fields to your practice, choose Brushed Titanium, and point the QR payload at your booking page.
+- A startup founder raising money: use Swiss Cotton Paper, put the company URL behind the QR code, and export 2x PNGs for the deck.
+- A job seeker: switch the QR payload to embedded MECARD contact, save one profile per target role, and hand out the .vcf after interviews.
+- A design studio partner: set the monogram to your mark, pick Deep Pine Linen, and save a preset per partner so each card keeps its own contact details.
 
 ## FAQ
 
-### How does the Digital Business Card Vcard Designer make a scannable QR code without an internet connection?
-The Digital Business Card Vcard Designer generates the QR matrix locally in TypeScript and draws it as an inline SVG on the back of the card. There is no call to an external QR image service, so the code renders offline and stays sharp at any size. You choose whether the payload is your website URL or an embedded MECARD contact, and the matrix updates as you type.
+### How does the Digital Business Card Vcard Designer generate a real .vcf contact file?
+The Digital Business Card Vcard Designer builds a standards-compliant RFC 6350 vCard from the name, role, studio, email, phone, website, location and bio you enter, then offers a Download .vcf button in the action bar and under the card. The file imports straight into iOS, Android or macOS Contacts. A collapsible inspector shows the raw BEGIN:VCARD to END:VCARD text, and Copy vCard Text gives you the same payload for pasting elsewhere.
 
-### Can I download a real contact file that imports into iPhone or Android contacts?
-Yes. The Digital Business Card Vcard Designer exports a standards-compliant RFC 6350 .vcf file with one click, built from the name, role, studio, email, phone, website, location and bio you enter in the left rail. The file imports directly into iOS, Android or macOS Contacts. A collapsible inspector shows the raw BEGIN:VCARD text so you can check the fields before saving.
+### Can I export the card as images for a pitch deck or email signature?
+Yes. The Digital Business Card Vcard Designer exports matching front and back 2x high-DPI PNG images rendered offline through HTML5 Canvas 2D. Because the fonts are self-hosted and no cross-origin images load, the canvas is not tainted and the export works without a server. Use Export 2x PNG in the top bar, or Export Front 2x PNG and Export Back 2x PNG beneath the card stage.
 
-### What are the four card finishes and can I change the accent color?
-The Digital Business Card Vcard Designer includes four material finishes: Matte Obsidian, Brushed Titanium, Swiss Cotton Paper and Deep Pine Linen. Each crossfades instantly on the 3D card stage. You also get five accent foil swatches, a rounded or sharp architectural corner style, and a monogram initials override, so the front and back faces match your own branding rather than the default Maren Lind card.
+### What do the four card finishes and accent colors change?
+The Digital Business Card Vcard Designer ships four material finishes: Matte Obsidian, Brushed Titanium, Swiss Cotton Paper and Deep Pine Linen. Each swaps the card surface, grain and foil gradient with a crossfade. Five accent foil swatches recolor the monogram and detail lines, and Corner Style toggles between rounded and sharp architectural corners. All of it is procedural vector and canvas work, so no image files need replacing.
 
-### Is the Digital Business Card Vcard Designer free to use for my own personal card?
-The Digital Business Card Vcard Designer is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and run your own card without paying. Commercial use, client work and the demo source code require a VibeFather Pro license. The template runs entirely in the browser with no backend or monthly subscription.
+### Is the QR code on the back of the card generated locally or fetched from an API?
+The QR code is generated locally by a pure TypeScript encoder that turns the live contact URL or embedded MECARD payload into a crisp inline SVG matrix on the card's reverse face. Nothing is fetched from an external QR service, so the card keeps working offline. A QR Payload toggle in the left rail switches between encoding your website URL and embedding the full contact details.
 
-### How do I export the front and back of the card as high-resolution images?
-The Digital Business Card Vcard Designer renders both faces to 2x high-DPI PNG images through HTML5 Canvas 2D, offline and without tainting the canvas. Use Export Front 2x PNG and Export Back 2x PNG under the card stage, or the Export 2x PNG button in the top action bar. The fonts are self-hosted, so the exported images keep the same typography as the live card.
+### How do I save several card versions for different clients or roles?
+The Digital Business Card Vcard Designer keeps saved card profiles in localStorage and lists them in a Saved Card Presets switcher in the top action bar. Edit the identity fields, finish, accent and monogram, save the profile, then switch between them when you change client hats. Each profile keeps its own card faces, QR payload and .vcf output, and everything stays in the browser.
 
 ### How do I build a digital business card vcard designer website template with AI?
 Copy the prompt from this page or run npx vibefather add digital-business-card-vcard-designer, replace [PERSON_NAME], [ROLE_TITLE], [STUDIO_NAME] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the prompt from this page or run npx vibefather add digital-business-card-v
 The Maren Lind — Industrial Design Partner case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Digital Business Card Vcard Designer website template use?
-Digital Business Card Vcard Designer is a single-page website template tailored for personal branding and lead generation, built with Tailwind CSS and React and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Digital Business Card Vcard Designer is a single-page website template tailored for lead generation and personal branding, built with React and Tailwind CSS and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Digital Business Card Vcard Designer website template for a client or a business?
 The Digital Business Card Vcard Designer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

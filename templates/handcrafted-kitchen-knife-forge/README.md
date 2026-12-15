@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A single-bladesmith atelier: set BRAND and MASTER_SMITH to your own name, and trim the blade profiles to the three silhouettes you actually forge.
-- A custom knife shop taking commissions: raise LEAD_TIME to your real queue and point the waitlist estimator at your own intake process.
-- A culinary school or chef training program: keep the waterstone grit guide as a teaching reference and swap the configurator for your course knife set.
-- A knife sharpening and restoration service: adjust SIGNATURE_STEEL to the steels you service and rewrite the forge steps as your restoration process.
+- A single-bladesmith atelier: set BRAND and MASTER_SMITH to your name, swap SIGNATURE_STEEL for your core steel, and rewrite the 4 blade profiles to the shapes you actually forge.
+- A custom knife shop taking commissions: point LEAD_TIME at your real queue, keep the Commission Waitlist estimator, and replace the waterstone guide with your sharpening service notes.
+- A culinary school or chef training program: keep the Rockwell Hardness & Waterstone Grit guide as teaching material and set FORGE_LOCATION to your workshop city.
+- A collector-focused forge: use the 4 real studio photographs as portfolio plates, set BRAND to your house name, and let the configurator show your limited handle woods.
 
 ## FAQ
 
-### What does the Handcrafted Kitchen Knife Forge template include besides the photos?
-The Handcrafted Kitchen Knife Forge template is a single-page site built around four real forge photographs and three interactive tools: a Culinary Blade Profile and Steel-Core Configurator with live orthographic SVG geometry, a Rockwell Hardness and Waterstone Grit Progression guide, and a client-side Commission Waitlist estimator. Saved blade builds persist in the browser via local storage, so a chef can return to a configuration without an account.
+### What does the Handcrafted Kitchen Knife Forge template include for chefs choosing a blade?
+The Handcrafted Kitchen Knife Forge template includes an interactive Culinary Blade Profile & Steel-Core Configurator with live orthographic SVG geometry, so a visitor can pick from 4 blade profiles, 3 steel claddings and 3 handle woods and see the silhouette change. It also has a Rockwell Hardness & Waterstone Grit Progression guide and a client-side Commission Waitlist estimator, all built around 4 real forge photographs.
 
-### How do I change the forge name, bladesmith and steel shown on the knife forge site?
-The Handcrafted Kitchen Knife Forge template is driven by five variables: BRAND, FORGE_LOCATION, MASTER_SMITH, SIGNATURE_STEEL and LEAD_TIME. Set BRAND to your forge name, MASTER_SMITH to the head bladesmith, SIGNATURE_STEEL to your flagship steel specification and LEAD_TIME to your commission queue, then rewrite the headlines and paragraphs in the content file so the copy matches your own atelier rather than the defaults.
+### How do I set up the Commission Waitlist estimator for my own forge lead time?
+Set LEAD_TIME in the Handcrafted Kitchen Knife Forge template to your real queue, such as a seasonal allocation or a number of weeks. The estimator runs client-side, so it calculates and shows the wait without a backend or external API. Pair it with BRAND and MASTER_SMITH so the commission request reads as your atelier rather than the default Kurogane Forge.
 
 ### Can I use the Handcrafted Kitchen Knife Forge template for a client's blacksmith business?
-Commercial and client use of the Handcrafted Kitchen Knife Forge template requires Pro. The full prompt, the brief, stack and variables are shown publicly, and Pro members also get the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a bladesmith site you build for a paying client needs Pro.
+Commercial and client use of the Handcrafted Kitchen Knife Forge template needs Pro. The template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the demo source code comes with Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### What should I edit first in the Handcrafted Kitchen Knife Forge template?
-Start with the content file: replace the four forge photographs with your own studio and workshop shots, then set BRAND, FORGE_LOCATION, MASTER_SMITH, SIGNATURE_STEEL and LEAD_TIME. After that, adjust the four blade profiles, three steel claddings, three handle woods and the waterstone grit specs to match what your forge actually offers, since the configurator and honing guide read directly from those lists.
+### Which variables should a knife maker change first in the Handcrafted Kitchen Knife Forge template?
+Start with BRAND, FORGE_LOCATION, MASTER_SMITH, SIGNATURE_STEEL and LEAD_TIME in the Handcrafted Kitchen Knife Forge template. Those five drive the masthead, hero craft spec pill, forge origin line and commission estimator. Then rewrite the blade profiles, steel claddings, handle woods and waterstone grit specs in the content file so the configurator matches the knives you actually forge.
 
-### How do I run the Handcrafted Kitchen Knife Forge template locally?
-Add the Handcrafted Kitchen Knife Forge template to a project with npx vibefather add handcrafted-kitchen-knife-forge, then install dependencies and start the Vite dev server. The build produces static files in dist/ with no backend or external APIs, so the finished knife forge site can be hosted on any static host. The four photographs are downloaded into the public images folder and referenced by relative paths.
+### Does the Handcrafted Kitchen Knife Forge template save a visitor's blade choices?
+The Handcrafted Kitchen Knife Forge template saves custom blade builds in the browser using local storage, so a visitor who returns on the same device sees their earlier profile, steel and handle selection. Nothing is sent to a server, which means the saved build stays on that device. It suits chefs comparing options before they send a commission request.
 
 ### How do I build a handcrafted kitchen knife forge website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add handcrafted-kitchen-knife-forge, replace [BRAND], [FORGE_LOCATION], [MASTER_SMITH] and [SIGNATURE_STEEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add handcrafted-
 The Anvil & Grain — Bespoke Chef Knives case was built by GLM-5.4 in ZCode; the Kurogane Forge — Hand-Forged Culinary Blades case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Handcrafted Kitchen Knife Forge website template use?
-Handcrafted Kitchen Knife Forge is a single-page website template tailored for commission and craft atelier, built with Tailwind CSS, React and Vite and data viz, interactive configurator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Handcrafted Kitchen Knife Forge is a single-page website template tailored for commission and craft atelier, built with React, Tailwind CSS and Vite and data viz, interactive configurator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Handcrafted Kitchen Knife Forge website template free to use?
 Handcrafted Kitchen Knife Forge is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

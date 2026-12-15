@@ -12,7 +12,7 @@ A single-page launch site for one indie game, painted rather than built. The fir
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Landing Page](../../types/landing-page.md), [Browser Game](../../types/game.md) |
-| Style | [Hand-drawn](../../styles/hand-drawn.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Hand-drawn](../../styles/hand-drawn.md) |
 | Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
@@ -86,27 +86,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo developer launching one atmospheric game: set GAME and STUDIO to your title and handle, swap the three feature beats for your core mechanics and link the wishlist form to your mailing list.
-- A small studio building a reveal page for a story-driven title: set WORLD to your setting, rename the map chips to your regions and replace the generic store buttons with your storefront links.
-- An agency pitching a game client: keep the painted dusk palette, rewrite the hero lines for the client's tone and use the season-only WINDOW label so the page can go live before a date is fixed.
-- A cozy game maker testing a second concept: follow the lantern-keeping demo case, change GAME and WORLD to your tale and soften the three beats toward warmth while keeping the parallax scenes.
+- A solo developer launching one atmospheric game: set GAME and STUDIO, rewrite the three feature beats to your mechanics, and point the wishlist buttons at your real storefront.
+- A cozy narrative studio: use the lantern-keeping demo case, name WORLD after your setting, and keep the season-only WINDOW so the release stays flexible.
+- An agency building a reveal page for a client: swap the paintings for the client's key art, rewrite the map chips as real locations, and wire the email capture to their mailing list.
+- A tabletop or visual novel creator: keep the parallax scenes and map teaser, replace the trailer placeholder with a poster, and use the wishlist close for a playtest signup.
 
 ## FAQ
 
 ### How do I change the game title, studio and world in the Indie Game Launch Page template?
-The Indie Game Launch Page template keeps every user-facing string in one content file: the game title, studio name, world name, release window, hero lines, the three feature beats, map chips and form copy. Set GAME, STUDIO, WORLD and WINDOW to your own values, then rewrite the headlines and paragraphs so the tone still matches the hushed, literary voice the page was written in. The paintings, layout, colors and motion stay as they are.
+The Indie Game Launch Page template keeps every user-facing string in one content file: GAME, STUDIO, WORLD and WINDOW, plus the hero lines, three feature beats, map chips and form copy. Set GAME to your title so it becomes the masthead, page title and wishlist copy, set STUDIO for the credit line, and name your WORLD and season-style WINDOW. Layout, colors, type and motion stay fixed.
 
 ### Can I use the Indie Game Launch Page template for a commercial game launch or a client project?
-The Indie Game Launch Page template is a Pro template. Commercial and client use needs Pro, which also gives you the full prompt and the source code of the demos. The brief, stack and variables are public, so you can read how the page is put together before you decide. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0; this one is not one of those.
+Commercial and client use of the Indie Game Launch Page template needs Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt and the source code of the demos come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### Does the trailer and store button row on the Indie Game Launch Page actually work?
-No. The Indie Game Launch Page template ships an honest trailer placeholder: a painted poster frame with a drawn play glyph, a caption reading TRAILER — PLACEHOLDER, and no video element anywhere. The store row is drawn generic in code as Store A, Store B and Store C with a caption saying they are generic buttons for the demo. Both are meant to be replaced with your real trailer embed and storefront links when you adapt the page.
+### Does the Indie Game Launch Page template include a real trailer video or working store links?
+No. The Indie Game Launch Page template ships an honest trailer placeholder: a painted poster frame, a drawn play glyph and a caption saying no video ships, with no video element anywhere. The store row is three drawn generic buttons labelled Store A, Store B and Store C that anchor to the wishlist section, never to external storefronts. Replace both with your own trailer embed and real store URLs.
 
-### Where does the wishlist signup on the Indie Game Launch Page send email addresses?
-Nowhere. The Indie Game Launch Page template saves the email capture locally in the browser and says so on the page, because the build has no backend, no server code and no external APIs. To collect real wishlist signups you connect the form to your own mailing list or storefront service after generating the page. The wishlist buttons beside the form are part of the same conversion close.
+### How does the wishlist and email signup work on the Indie Game Launch Page template?
+The Indie Game Launch Page template closes on a client-side email capture that saves locally in the browser and says so, beside the wishlist buttons. Nothing is sent to a server, because the build is static with no backend or external APIs. To collect real signups, point the form at your own mailing list service or wishlist platform.
 
-### How does the parallax and painted scene motion behave for visitors who prefer reduced motion?
-The Indie Game Launch Page template stops the parallax drift under prefers-reduced-motion, where each painting renders at a near-static scale, and the ember motes and map dot pulses are disabled too. Pointer parallax runs only on fine pointers, so touch screens keep the scroll drift alone. The four-second settle on the key art and the reveal animations fall back to plain short fades, so the page stays readable without motion.
+### What should I check first when adapting the Indie Game Launch Page template to my own game?
+Start with the paintings. The Indie Game Launch Page template's look depends on one painter's dusk world: deep violet-black, one ember-orange accent, parchment text, figures only as distant silhouettes and no readable text in the art. Swap in your own key art and scene paintings that match that palette, then rewrite the three feature beats and map chips so they describe your world.
 
 ### How do I build an indie game launch page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add indie-game-launch-page, replace [GAME], [STUDIO], [WORLD] and [WINDOW] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -115,7 +115,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add indie-game-l
 The Cozy lantern-keeping game case was built by MiniMax M4 in MiniMax Code; the Indie game launch case was built by GLM-5.4 in ZCode; the Indie game launch case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Cozy lantern-keeping game case was built by Kimi K3.1 Pro in Kimi Code; the Cozy lantern-keeping game case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Indie game launch case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Indie Game Launch Page website template use?
-Indie Game Launch Page is a single-page website template tailored for waitlists & signups and product launches, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Indie Game Launch Page is a single-page website template tailored for product launches and waitlists & signups, built with React, Tailwind CSS and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Indie Game Launch Page website template free to use?
 Indie Game Launch Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

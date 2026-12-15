@@ -11,8 +11,8 @@ A precision dark-hardware Three.js 4-layer printed circuit board inspector and r
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Interactive Explainer](../../types/explainer.md), [Dashboard](../../types/dashboard.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Site type | [Dashboard](../../types/dashboard.md), [Interactive Explainer](../../types/explainer.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A robotics startup: set [BRAND] and [BOARD_MODEL] to your controller board, rename the 10 BOM components to your real parts, and export the spec card for investor decks.
-- An IoT hardware team: use the thermal heatmap and Compute Load slider to explain power budgets to customers, and swap the solder-mask colors to match your product line.
-- An embedded systems educator: keep the stackup explode slider as the lesson focus, relabel L1 to L4 layers in your own words, and use the pinout click-through to teach component roles.
-- A devtool company: set [CITY] to your engineering hub, replace the BOM pricing with your module costs, and link the exported PNG from your docs as a downloadable board summary.
+- A robotics startup: set [BRAND] to your company, [BOARD_MODEL] to your compute board, and swap the ten BOM components for your own SoC, connectors and inductors.
+- An IoT hardware team: keep the thermal heatmap but retune the Compute Load range and component wattages to match your sensor node's real power envelope.
+- An embedded systems course: use the stackup explode slider and clickable pinout diagrams as a teaching aid, relabeling L1 to L4 with your own layer notes.
+- A hardware investor deck: export the fabrication spec card with your board render and BOM table, then drop the PNG into a pitch page or PDF.
 
 ## FAQ
 
-### What can I actually inspect on the 3D PCB Circuit Board Inspector template?
-The 3D PCB Circuit Board Inspector renders a procedural 4-layer board you can orbit in Three.js. You can scrub the 0-100% Stackup Explode slider to separate L1 Signal, L2 Ground Plane, L3 Power Plane and L4 Bottom Copper, toggle the Thermal Heatmap and drag the Compute Load slider from 1W to 18W, click any of the 10 BOM components for pinout, temperature and unit pricing, and switch between 5 solder-mask colors.
+### What can I actually do with the 3D PCB Circuit Board Inspector template?
+The 3D PCB Circuit Board Inspector template gives you an orbitable Three.js circuit board with a QFN microcontroller SoC, USB-C receptacle, power inductors, a crystal oscillator, SMD passives and gold mounting holes. You scrub the 0-100% 4-Layer PCB Stackup Explode Slider to separate L1 Signal, L2 Ground Plane, L3 Power Plane and L4 Bottom Copper, toggle Thermal Heatmap Mode with a live Compute Load slider, click any IC to read its pinout, temperature and BOM unit pricing, switch five solder-mask colors, and export a high-DPI 3D plus BOM Fabrication Spec Card PNG offline.
 
-### How does the thermal heatmap react to the compute load slider?
-The 3D PCB Circuit Board Inspector computes an infrared thermal CanvasTexture from each component's wattage and the live Compute Load slider. Moving the slider between 1W and 18W redraws the heatmap and updates the readout from 28°C to 78°C, so you can show how hotspots shift across the board as the load rises instead of presenting a static diagram.
+### How do I change the brand name and board model on the 3D PCB template?
+Set the [BRAND], [BOARD_MODEL], [BOARD_SPEC] and [CITY] values in the content file, then rewrite every headline, label and silkscreen legend so the copy matches your hardware. The defaults are TraceCore, EdgeCore R4, 4-Layer FR-4 · ENIG Gold · 1.6mm and Austin. The board legend, telemetry bar and exported fabrication card all read from those values, so one edit updates the 3D scene and the PNG spec sheet together.
 
-### Can I export a fabrication spec and BOM card from the inspector?
-Yes. The 3D PCB Circuit Board Inspector exports a 2400x1350 PNG offline that combines the captured 3D board render, the layer stackup callout, the thermal peak readout and a structured BOM table. The export runs in the browser with no backend, so you can hand the card to a hardware investor, a manufacturing partner or a product page without extra tooling.
+### Can I use the 3D PCB Circuit Board Inspector for a client hardware project?
+Commercial and client use of the 3D PCB Circuit Board Inspector requires Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. If you are building a product page for a hardware startup or an investor showcase, use Pro.
 
-### How do I rebrand the PCB inspector for my own hardware company and board?
-The 3D PCB Circuit Board Inspector keeps its copy and defaults in one content file. Set [BRAND], [BOARD_MODEL], [BOARD_SPEC] and [CITY] to your hardware company, board code, stackup summary and engineering city, then rewrite the headlines, silkscreen legends and exported spec sheet to match. The layout, colors, type and motion stay as described, and the 10 BOM components are editable in the same file.
+### How does the thermal heatmap and BOM export work on this PCB inspector?
+Thermal Heatmap Mode is driven by a live Compute Load slider that runs from 1W to 18W and maps to a 28°C to 78°C infrared readout, computed from each component's wattage and thermal resistance. Clicking a component shows its reference designator, pinout diagram, temperature and BOM unit cost. The export button combines the captured 3D render, a layer stackup callout, the thermal peak and a structured BOM table into a 2400x1350 PNG, generated offline with no server.
 
-### Is the 3D PCB Circuit Board Inspector usable for client work or a hardware startup showcase?
-The 3D PCB Circuit Board Inspector is a Pro template. Commercial and client use needs Pro, and Pro members see the full prompt and get the source code of the demos. That fits a robotics or IoT startup that wants an interactive board page for investors or a devtool company showing an embedded product, since you can adapt the brand, board model and BOM before publishing.
+### Which AI coding agent should I use to build a 3D circuit board visualizer?
+The live TraceCore — Edge AI Compute Board R4 demo of the 3D PCB Circuit Board Inspector was built with Claude Fable 5.2 in Claude Code. The prompt is written for an AI coding agent that can run a Vite, React, TypeScript, Tailwind CSS and Three.js project, so agents such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI can follow it. Model comparison pages on VibeFather show which models built which demos.
 
 ### How do I build a 3D PCB circuit board inspector website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-pcb-circuit-board-inspector, replace [BRAND], [BOARD_MODEL], [BOARD_SPEC] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-pcb-circu
 The TraceCore — Edge AI Compute Board R4 case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D PCB Circuit Board Inspector website template use?
-3D PCB Circuit Board Inspector is a single-page website template tailored for teaching & explaining and data & metrics, built with Three.js, Tailwind CSS and React and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D PCB Circuit Board Inspector is a single-page website template tailored for teaching & explaining and data & metrics, built with React, Tailwind CSS and Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D PCB Circuit Board Inspector website template free to use?
 3D PCB Circuit Board Inspector is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

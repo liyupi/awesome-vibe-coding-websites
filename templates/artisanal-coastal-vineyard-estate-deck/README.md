@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique coastal winery: set BRAND and ESTATE_REGION to your estate, then rewrite the terroir map parcels to your own vineyard blocks and elevation figures.
-- A luxury hospitality estate: keep the twilight courtyard photograph, change WINEMAKER to your host, and reframe the allocation calculator as room and tasting reservations.
-- A fine-wine collector club: set RELEASE_LABEL to your allocation release, adjust CASE_ALLOCATION_PRICE, and use the vessel comparator to explain your aging program.
-- An architectural winery pitching investors: swap the four photographs for your cellar build, keep the Vessel Aging Comparator, and add your construction and harvest figures to the speaker notes.
+- A boutique coastal winery: set BRAND and ESTATE_REGION to your estate, then rewrite the terroir map parcels with your own soil types, elevations and yields.
+- A collector wine club: point CASE_ALLOCATION_PRICE at your six-bottle case and rework the allocation calculator around member tiers and tasting invitations.
+- An architectural cellar studio: keep the limestone cellar photography and vessel comparator, swap the vineyard copy for project case studies and hospitality commissions.
+- A luxury coastal estate or hotel: use the twilight courtyard imagery, replace the harvest slides with suites and dining, and keep the booking-focused closing slides.
 
 ## FAQ
 
 ### What slides and interactive exhibits are included in the Artisanal Coastal Vineyard Estate Deck?
-The Artisanal Coastal Vineyard Estate Deck is a ten-slide 16:9 widescreen presentation. It includes a Single-Parcel Terroir & Elevation Map where guests click between Upper Chalk Ridge, Amphora Slope and Sea-Mist Terrace, a Vessel Aging Comparator contrasting terracotta amphora, neutral French oak and concrete egg, and a Collector Allocation Calculator that works out six-bottle case allocations. Four Mediterranean photographs anchor the slides, and collapsible speaker notes sit alongside each one.
+The Artisanal Coastal Vineyard Estate Deck has ten 16:9 slides built around four Mediterranean photographs of coastal terraced vines, a vaulted limestone cellar, a tasting glass on chalk, and a twilight travertine courtyard. Three slides are live exhibits: a Single-Parcel Terroir & Elevation Map with Upper Chalk Ridge, Amphora Slope and Sea-Mist Terrace, a Vessel Aging Comparator for amphora, French oak and concrete egg, and a Collector Allocation Calculator for six-bottle cases and cellar tasting privileges.
 
-### How do I change the vineyard name, winemaker and allocation price in this deck?
-The Artisanal Coastal Vineyard Estate Deck uses five variables: BRAND, WINEMAKER, ESTATE_REGION, RELEASE_LABEL and CASE_ALLOCATION_PRICE. Set BRAND to your estate name, WINEMAKER to your vigneron and title, ESTATE_REGION to your coastal wine region, RELEASE_LABEL to your prospectus label and CASE_ALLOCATION_PRICE to your six-bottle case price. The prompt asks you to rewrite every headline and paragraph to match your new values while keeping the layout, type and motion unchanged.
+### How do I change the estate name, winemaker and allocation price in this vineyard deck?
+The Artisanal Coastal Vineyard Estate Deck runs on five variables: BRAND, WINEMAKER, ESTATE_REGION, RELEASE_LABEL and CASE_ALLOCATION_PRICE. Set BRAND to your estate, WINEMAKER to your vigneron's name and title, ESTATE_REGION to your coastline, RELEASE_LABEL to your prospectus label and CASE_ALLOCATION_PRICE to your six-bottle case price. The prompt asks you to keep all copy, image paths and links in one content file so you can swap them without touching the slides.
 
-### Can I export the Artisanal Coastal Vineyard Estate Deck to PDF for collectors or investors?
-Yes. The Artisanal Coastal Vineyard Estate Deck includes a landscape print stylesheet that exports all ten slides to PDF directly from the browser. Open the deck in your browser and use the print command to save it as a PDF. The landscape format keeps each 16:9 slide on its own page, so the exported file reads as a clean prospectus you can send to collectors, sommelier buyers or hospitality partners.
+### Can I use this vineyard deck to pitch collectors and hospitality partners?
+The Artisanal Coastal Vineyard Estate Deck is written for fine-wine collectors, sommelier buyers, hospitality partners and agricultural estate investors reviewing a coastal vineyard and cellar allocation. It presents terroir provenance, cellar craft and scarce allocation economics, and the allocation calculator turns a pitch into a decision. Commercial and client use of the template needs Pro, which also includes the full prompt and the demo source code.
 
-### How do presenters move through the slides during a tasting or pitch?
-Presenters step through the Artisanal Coastal Vineyard Estate Deck with keyboard arrows or the Spacebar, swipe on touch screens, or open the toggleable Overview Grid to jump to any of the ten slides. Collapsible speaker notes give the presenter talking points without cluttering the projected slide. The interactive exhibits on the terroir map, vessel comparator and allocation calculator are clickable during the live presentation, so the audience can explore parcel data with you.
+### How do I move through the slides and export the deck to PDF?
+Presenters move through the Artisanal Coastal Vineyard Estate Deck with keyboard arrows, the Spacebar, touch swipe, a toggleable 10-slide Overview Grid and collapsible Speaker Notes. A landscape print stylesheet exports all ten slides to PDF straight from the browser, so you can send a copy to collectors or partners who were not in the room without rebuilding the deck in another tool.
 
-### Can I use the Artisanal Coastal Vineyard Estate Deck for a client vineyard or a paid pitch?
-Commercial and client use of the Artisanal Coastal Vineyard Estate Deck requires a Pro membership. The template is a Pro template: its brief, stack and variables are public, and Pro members get the full prompt plus the source code of the demos. Free templates on VibeFather allow personal, non-commercial use only, so a paid estate prospectus or a deck built for a client needs Pro.
+### Which AI coding tools can build a slide deck like this one?
+The Artisanal Coastal Vineyard Estate Deck demos were built by Gemini 4 Neon in Antigravity and by MiniMax M4 in MiniMax Code. You can paste the published prompt into Claude Code, Codex, Cursor, Windsurf, GitHub Copilot or Gemini CLI instead and get the same brief, since the prompt fixes the slides, navigation, print stylesheet and stack. The comparison pages on VibeFather show how the models differ on prompts like this.
 
 ### How do I build an artisanal coastal vineyard estate deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisanal-coastal-vineyard-estate-deck, replace [BRAND], [ESTATE_REGION], [WINEMAKER] and [CASE_ALLOCATION_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add artisanal-co
 The Domaine Mareia — Limestone Cellar Pitch case was built by MiniMax M4 in MiniMax Code; the Tenuta Calce — Coastal Estate Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Artisanal Coastal Vineyard Estate Deck template use?
-Artisanal Coastal Vineyard Estate Deck is a single-page website template tailored for fundraising & pitches and bookings & reservations, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Artisanal Coastal Vineyard Estate Deck is a single-page website template tailored for bookings & reservations and fundraising & pitches, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Artisanal Coastal Vineyard Estate Deck template free to use?
 Artisanal Coastal Vineyard Estate Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

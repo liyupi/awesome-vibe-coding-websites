@@ -12,7 +12,7 @@ Freelancer Agency Client Portal is a self-contained client delivery web applicat
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance product designer: set BRAND to your studio, STUDIO_ROLE to product design, and CLIENT_A and CLIENT_B to two live engagements so prospects see real review pins and invoices.
-- A boutique engineering agency: keep the milestone timeline and files library, but rewrite deliverable names for sprint demos and point invoices at your payment terms.
-- A brand and video production house: swap visual deliverables for cut reviews, use numbered pins on frames, and set CITY for the address printed on invoices.
-- A solo consultant: run one seeded engagement for a current retainer and one for a finished project, so the switcher shows how you handle multiple clients.
+- A solo brand designer: set BRAND to your name, STUDIO_ROLE to brand identity, and replace the CLIENT_A and CLIENT_B engagements with your two live projects and their deliverables.
+- A small web studio: keep both seeded clients, swap the milestone names for discovery, build and launch, and point the invoices table at your own payment terms and statuses.
+- A video production house: set STUDIO_ROLE to video production, change deliverables to cut previews and storyboards, and use the pinned feedback screen for frame-level client notes.
+- A productized service founder: set CLIENT_A and CLIENT_B to sample subscription clients and rewrite the messages panel to show weekly delivery updates instead of one-off project threads.
 
 ## FAQ
 
 ### How do I add a wine club signup to a winery website built with AI?
-The Freelancer Agency Client Portal template does not include a wine club signup form. Its messages, files and invoices are built for client delivery, not ecommerce. To use it for a winery, replace the seeded engagements with tasting-room or allocation projects, then add a signup form to the shared files or messages area so members can join your mailing list.
+The Freelancer Agency Client Portal template is not a winery site, so it has no wine club signup. Its closest feature is the threaded project messages panel, which accepts live replies and saves them in browser localStorage. For a winery you would start from a winery or hospitality template instead, then add a signup form and connect it to your mailing list.
 
-### Can I rebrand the client portal with my own agency name, city and client companies?
-Yes. The Freelancer Agency Client Portal template keeps all studio details in one structured content file, so you change BRAND to your agency name, STUDIO_ROLE to your specialty, CITY for the invoice address, and CLIENT_A and CLIENT_B to your two active client engagements. The layout, colors and interactions stay as described while the copy updates to match.
+### Can clients leave feedback directly on a design preview in this portal?
+Yes. The Freelancer Agency Client Portal template opens visual deliverables on a preview canvas where clients click to place numbered feedback pins, each with a threaded comment. Clients then choose Approve or Request Revisions, and every pin, resolved comment and approval state persists in browser localStorage so the demo keeps its changes until you reset it.
 
-### How do clients leave feedback on a deliverable in this portal?
-Clients open a visual deliverable in the Freelancer Agency Client Portal, click directly onto the preview canvas and place numbered feedback pins with threaded comments. Each deliverable also has one-click Approve or Request Revisions actions. New pins, resolved comments and approvals persist in browser localStorage, so the review state survives a page reload during a demo.
+### How do I rebrand the portal for my own studio and clients?
+Set BRAND to your studio name, STUDIO_ROLE to a short description of your services, CITY to the address printed on invoices, and CLIENT_A and CLIENT_B to the two engagements you want pre-seeded. All studio details, client names, deliverables, invoices and team members live in one structured content file, so you rewrite the copy there without touching components.
 
 ### Can I print or save an invoice as a PDF from the client portal?
-Yes. The Freelancer Agency Client Portal includes an invoices table with payment status filters and a printable invoice view. Clicking Print / Save PDF inside any invoice modal outputs only the crisp formatted invoice sheet on white paper, so clients get a clean document without the surrounding interface.
+The Freelancer Agency Client Portal template includes an invoices table with payment status filters and a clean printable invoice view. Clicking Print / Save PDF inside any invoice opens the browser print dialog, and a print rule outputs only the formatted invoice sheet on white paper, without the sidebar, navigation or surrounding interface.
 
-### How do I reset the demo data after clients have clicked around the portal?
-The Freelancer Agency Client Portal template stores every mutation under a versioned localStorage key and includes a Reset Demo Data action. Use that control to clear new review pins, resolved comments, deliverable approvals, uploaded mock file records and chat messages, returning the portal to its two seeded engagements for a fresh walkthrough.
+### Can I use the Freelancer Agency Client Portal template for paying clients?
+Commercial and client use of the Freelancer Agency Client Portal template needs Pro, which also includes the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. The template itself is a Pro template, so its brief, stack and variables are public while the full prompt is for Pro members.
 
 ### How do I build a freelancer agency client portal website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add freelancer-agency-client-portal, replace [BRAND], [STUDIO_ROLE], [CLIENT_A] and [CLIENT_B] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add freelancer-a
 The Brand & video production house case was built by MiniMax M4 in MiniMax Code; the Design & engineering studio case was built by GPT-6.2 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Freelancer Agency Client Portal website template use?
-Freelancer Agency Client Portal is a single-page website template tailored for data & metrics and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Freelancer Agency Client Portal is a single-page website template tailored for showcasing work and data & metrics, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Freelancer Agency Client Portal website template free to use?
 Freelancer Agency Client Portal is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

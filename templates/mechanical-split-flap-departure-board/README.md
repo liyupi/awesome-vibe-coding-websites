@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A coffee roaster: set [BRAND] to your roastery, rename a preset to your espresso menu, and use Amber flaps for prices and Ivory for drink names.
-- A boutique hotel lobby: point [DEFAULT_STATION] at your welcome message and let Auto-Cycle rotate through arrival times, weather notes and event listings.
-- A design studio wall: set [DEFAULT_FRAME] to match your interior, compose a 6×22 project-status board and launch Fullscreen Kiosk Mode on a mounted screen.
-- A music venue: swap the Midnight Jazz Setlist preset for your own lineup, use Crimson flaps for headliners and save each night's board to localStorage.
+- A railway or transit museum: set [BRAND] to the museum name, [DEFAULT_STATION] to a departures board, and save preset boards for each exhibit hall.
+- A specialty coffee roastery: use the Roastery Espresso Menu preset, rename [BRAND], and compose boards listing drinks and prices in the six-row composer.
+- A recording studio or venue: load the Midnight Jazz Setlist preset, replace the rows with tonight's lineup, and keep kiosk mode open on a lobby screen.
+- An industrial design portfolio: set [DEFAULT_FRAME] to a finish that matches your work, then save custom boards that spell out project names and studio greetings.
 
 ## FAQ
 
-### How do I customize the message on the split-flap board?
-The Mechanical Split Flap Departure Board template includes a board composer where you type any message across 6 rows of 22 columns. You pick a color flap swatch — Amber, Crimson, Emerald, Cobalt or Ivory — and the hinged tiles cascade into place. Six curated presets such as International Departures and Roastery Espresso Menu load instantly, and you can save your own boards to localStorage for later.
+### What animations and sounds does the Mechanical Split Flap Departure Board template include?
+The Mechanical Split Flap Departure Board template animates each of its 132 character tiles as a 3D hinged split-flap drum, stepping through a character reel with a left-to-right wave stagger. Each flip plays a procedural mechanical clatter synthesized with the Web Audio API, unlocked on first click and switchable with a Mute toggle. Six curated presets, including Alpine Night Express and Midnight Jazz Setlist, show the effect immediately.
 
-### Can I use this split-flap board as a fullscreen display in a cafe or studio?
-Yes. The Mechanical Split Flap Departure Board template has a Fullscreen Kiosk Wall Mode that fills the screen with the board and hides the editing controls. Combined with Auto-Cycle Display Mode, it rotates through saved boards on its own, which suits a cafe menu, a studio welcome wall or an event lobby screen running on a mounted display.
+### Can I type my own message on the split-flap board and save it for later?
+Yes. The Mechanical Split Flap Departure Board template includes a custom board composer for 6-row by 22-column messages, with clickable color flap swatches in Amber, Crimson, Emerald, Cobalt and Ivory. You can save favorite boards to localStorage so they reload in the browser, and turn on Auto-Cycle Display Mode to rotate through saved boards. Fullscreen Kiosk Wall Mode presents any board as a wall display.
 
-### Where does the mechanical clatter sound come from?
-The Mechanical Split Flap Departure Board template synthesizes its clatter with the Web Audio API, using filtered noise bursts throttled so 132 flipping tiles produce a railway-station wave without clipping. Audio unlocks cleanly on your first click, and a Mute toggle switches it off. No audio files are downloaded; the sound is generated in the browser.
+### How do I turn the split-flap board into a fullscreen display for a cafe or studio wall?
+Use the Fullscreen Kiosk Wall Mode built into the Mechanical Split Flap Departure Board template. Compose or pick a board, open kiosk mode, and the board fills the screen with its aluminum housing and hinged tiles. For a permanent wall screen, host the static build on any static host and open the kiosk view in the browser. Set Auto-Cycle Display Mode if you want several saved boards to rotate.
 
-### What can I change first to make the board fit my own brand?
-Start with the three variables in the prompt: set [BRAND] to your board or studio name, [DEFAULT_STATION] to the preset title shown on first paint, and [DEFAULT_FRAME] to the aluminum finish you want, such as Matte Anodized Obsidian. Then rewrite the preset names and sample messages in the content file so the board speaks to your venue.
+### Which files do I edit to change the brand name, default board and frame finish?
+The Mechanical Split Flap Departure Board prompt uses three variables: BRAND for the hardware name, DEFAULT_STATION for the board preset loaded on first paint, and DEFAULT_FRAME for the aluminum frame finish. Keep all copy in one content file keyed by section, as the prompt describes, so you can swap headlines, labels and preset titles without touching the animation components.
 
-### Do I need Pro to use the Mechanical Split Flap Departure Board for a client project?
-Yes. The Mechanical Split Flap Departure Board template is a Pro template: commercial and client work needs Pro, and Pro members see the full prompt, the brief, stack and variables plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### Can I use the Mechanical Split Flap Departure Board template for a client project?
+The Mechanical Split Flap Departure Board template is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The page shows the brief, stack and variables publicly, and the full prompt to Pro members.
 
 ### How do I build a mechanical split flap departure board website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-split-flap-departure-board, replace [BRAND], [DEFAULT_STATION] and [DEFAULT_FRAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-s
 The FlapGrid — Mechanical Split-Flap Display Board case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Mechanical Split Flap Departure Board website template use?
-Mechanical Split Flap Departure Board is a single-page website template tailored for display board and interactive demo, built with Tailwind CSS, React and Vite and tactile sound and 3d flip. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mechanical Split Flap Departure Board is a single-page website template tailored for display board and interactive demo, built with React, Tailwind CSS and Vite and tactile sound and 3d flip. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Mechanical Split Flap Departure Board website template free to use?
 Mechanical Split Flap Departure Board is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

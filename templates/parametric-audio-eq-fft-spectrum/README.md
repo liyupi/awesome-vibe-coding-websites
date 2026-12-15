@@ -12,7 +12,7 @@ A tactile studio mastering workstation built entirely on the native Web Audio AP
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Tactile UI](../../types/tactile-ui.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md), [Tactile](../../styles/tactile.md) |
 | Effects | Tactile Sound, Micro-interactions, Canvas Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A podcast production studio: set [BRAND] to your show network, default [CURVE_PRESET] to Broadcast Voice and swap the audition stems for voice-forward demo clips.
-- A mastering engineer's portfolio: use [BRAND_SLUG] for exported preset filenames, feature Vocal Air and Warm Vinyl as signature curves and save client-specific EQ presets in localStorage.
-- A music production school: label [AUDIO_BADGE] with your course DSP spec, set [DEFAULT_STEM] to a teaching beat and use Solo Band to demonstrate each filter type in class.
-- A Web Audio developer's demo page: keep the synthesized Pink Noise stem, rename [BRAND] to your project and use the 5-band BiquadFilter chain as a live reference for your own audio graph.
+- A podcast production studio: set [BRAND] to your show name, default to the Broadcast Voice preset and relabel the stems as voice test clips for clients.
+- A music school teaching EQ: keep the presets, rename [CURVE_PRESET] to your lesson topic and use Solo Band to demonstrate each filter one at a time.
+- A Web Audio developer portfolio: set [AUDIO_BADGE] to your own DSP spec, swap the stems for your synth experiments and link saved curves to your project notes.
+- An indie label mastering page: brand it with [BRAND_SLUG] in preset filenames, load Warm Vinyl by default and let artists audition their tone before booking a session.
 
 ## FAQ
 
-### How do I change the audio stems and EQ presets in the Parametric Audio EQ & FFT Spectrum template?
-The Parametric Audio EQ & FFT Spectrum template ships with synthesized stems such as the Warm Analog Chord Pad, Deep Groove Beat, Acoustic Pluck Riff and Calibrated Pink Noise, plus presets like Vocal Air, Sub Punch, Warm Vinyl, Broadcast Voice and Telephone Lo-Fi. To change them, edit the values behind the [DEFAULT_STEM] and [CURVE_PRESET] variables and the content file, then rebuild with Vite so the labels and default selections match your studio.
+### How does the Parametric Audio EQ & FFT Spectrum template make sound without audio files?
+The Parametric Audio EQ & FFT Spectrum template synthesizes all its audition audio in the browser with the Web Audio API. It builds four stems from oscillators and noise: a Warm Analog Chord Pad, a Deep Groove Beat, an Acoustic Pluck Riff and Calibrated Pink Noise. You press Play, the graph runs through the five BiquadFilterNode bands, and you hear the EQ change in real time. No external audio files are loaded.
 
-### Can I use the Parametric Audio EQ & FFT Spectrum template for a client project or commercial audio tool?
-Commercial and client use of the Parametric Audio EQ & FFT Spectrum template requires a Pro license. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this is a Pro template, so the full prompt and the demo source code come with Pro. That covers building an EQ tool or interactive audio demo for a paying client.
+### Can I save my own EQ curves in the Parametric Audio EQ & FFT Spectrum template?
+Yes. The Parametric Audio EQ & FFT Spectrum template saves custom mastering curves in the browser's localStorage, so your settings survive a page reload on the same device. You can also start from the built-in presets Vocal Air, Sub Punch, Warm Vinyl, Broadcast Voice and Telephone Lo-Fi, drag the five nodes to taste, then store the result as your own curve.
 
-### What can visitors actually do with the 5-band parametric EQ and FFT spectrum analyzer?
-Visitors to the Parametric Audio EQ & FFT Spectrum template press Play to hear synthesized stems, drag five glowing filter nodes across a logarithmic 20Hz–20kHz Canvas, adjust Frequency, Gain and Q-Factor rotary dials, toggle A/B Bypass or Solo Band, load mastering presets and save custom EQ curves in localStorage. The live 60fps FFT spectrum and composite transfer curve reshape in real time as they drag.
+### What do the five draggable nodes and the FFT spectrum actually show in this audio EQ template?
+The Parametric Audio EQ & FFT Spectrum template plots five filter bands over a logarithmic 20Hz–20kHz grid: a Low Shelf, three Parametric Peaking Bells and a High Shelf. Dragging a node sets its frequency and gain, and the mouse wheel adjusts Q. Behind the nodes, a live 60fps FFT analyzer draws the Pre-EQ ghost spectrum and the Post-EQ teal spectrum, with a gold composite transfer curve showing the total EQ shape.
 
-### How do I rename the studio brand and DSP badge in the Parametric Audio EQ & FFT Spectrum template?
-Set the [BRAND] variable to your studio name, [BRAND_SLUG] to your lowercase domain handle for exported preset filenames, and [AUDIO_BADGE] to the DSP spec line in the top rail. The Parametric Audio EQ & FFT Spectrum template keeps copy in one content file, so you rewrite headlines, labels and preset names there without touching the audio engine or Canvas components.
+### How do I rebrand the Parametric Audio EQ & FFT Spectrum template for my own studio or podcast?
+Set BRAND to your studio name, BRAND_SLUG to your domain handle for exported preset filenames, DEFAULT_STEM to the stem label shown on load, CURVE_PRESET to the preset you want selected first and AUDIO_BADGE to your DSP spec line in the top rail. All copy sits in one content file, so you can rewrite the headlines and labels without touching the audio engine or the canvas drawing.
 
-### Does the Parametric Audio EQ & FFT Spectrum template need external audio files or a backend to work?
-No. The Parametric Audio EQ & FFT Spectrum template synthesizes all audition stems directly in the browser with the native Web Audio API, so there are zero external audio files, no backend and no server code. It builds to static files with Vite, which means you can host the EQ lab on any static host and it runs entirely client-side.
+### Can I use the Parametric Audio EQ & FFT Spectrum template for a client project or commercial audio product?
+The Parametric Audio EQ & FFT Spectrum template is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demos. The brief, stack and variables are visible publicly to help you judge fit first. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
 ### How do I build a parametric audio EQ & FFT spectrum website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add parametric-audio-eq-fft-spectrum, replace [BRAND], [BRAND_SLUG], [DEFAULT_STEM] and [CURVE_PRESET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add parametric-a
 The SpectraEQ — 5-Band Parametric Audio & FFT Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Parametric Audio EQ & FFT Spectrum website template use?
-Parametric Audio EQ & FFT Spectrum is a single-page website template tailored for music tool and interactive demo, built with Tailwind CSS, React and Vite and tactile sound, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Parametric Audio EQ & FFT Spectrum is a single-page website template tailored for music tool and interactive demo, built with React, Tailwind CSS and Vite and tactile sound, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Parametric Audio EQ & FFT Spectrum website template free to use?
 Parametric Audio EQ & FFT Spectrum is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

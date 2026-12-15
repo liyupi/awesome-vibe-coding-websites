@@ -66,27 +66,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A sensor startup: set BRAND and PRODUCT to your kit, then swap the six device cards for your sensors and rewrite each room's automation to match what your sensors actually trigger.
-- A renters-focused security brand: keep the cutaway house, rename SIGNATURE_SCENE to Away Mode, and rewrite the bundles and FAQ around no-drilling installation and moving between apartments.
-- An indie maker launching a lighting kit: replace the device glyphs with bulbs and dimmers, set AUDIENCE to design-minded renters, and reword the mini-map pins to show where each light lives.
-- A smart home installer selling to families: set AUDIENCE to first-time homeowners, rewrite the bundles as installation packages, and point the reserve-your-kit email band at your booking list.
+- A sensor startup: set BRAND and PRODUCT to your kit, then rewrite each room's devices and automation so the cutaway house shows your sensors where they actually mount.
+- A renters security brand: point AUDIENCE at renters, rename SIGNATURE_SCENE to Away Mode and swap the bundles for no-drill kits with sample prices.
+- An indie maker launching a lighting set: keep the house and phones, replace the six device cards with bulbs and switches and rewrite the FAQ for installation questions.
+- A home automation installer: use the reserve-your-kit email band as a consultation request, and rewrite the bundles as installation packages for local households.
 
 ## FAQ
 
-### How does the interactive cutaway house on this smart home landing page work?
-The Smart Home Product Landing Page template draws a two-story house with an attached garage as a hand-built SVG. Click or tab the living room, kitchen, bedroom or garage and that room highlights in teal while a card beside it lists the devices inside and the one automation the room runs. Room contents come from a single content file, so the house never needs redrawing.
+### How does the clickable cutaway house on the Smart Home Product Landing Page work?
+The hero of the Smart Home Product Landing Page is a hand-drawn SVG of a two-story house with an attached garage. Clicking or tabbing a room — living, kitchen, bedroom or garage — highlights it in teal and updates the card beside it with that room's devices and the single automation it runs. Room contents come from one content file, so you can change what lives in each room without touching the layout.
 
-### Can I use this template for a product that isn't a smart home kit?
-Yes. The Smart Home Product Landing Page template is built around the BRAND, PRODUCT, AUDIENCE and SIGNATURE_SCENE variables, and the prompt asks the builder to rewrite every headline, device, automation and FAQ to fit. Sensor sets, lighting kits and other small calm consumer devices fit the layout, and the house map can be swapped for another diagram in code.
+### Can I use the Smart Home Product Landing Page template for a client's hardware launch?
+Commercial and client work with the Smart Home Product Landing Page template needs a Pro membership; free templates' prompts and DESIGN.md files are licensed for personal, non-commercial use only. Pro also gives you the full prompt and the source code of the demos, so you can rebrand the page for a client's device kit and ship it as their launch site.
 
-### Do I need photos or a designer to make this landing page look finished?
-No. Every visual in the Smart Home Product Landing Page template is drawn in code: the cutaway house, the mini house map, the device glyphs, the two phone mockups, the logo and the favicon. There are no image files to source, so the page ships as JavaScript, CSS, fonts and a favicon, and nothing needs a photo shoot.
+### What do I change first when adapting this smart home template to my own product?
+Start with the four variables: BRAND, PRODUCT, AUDIENCE and SIGNATURE_SCENE. The prompt asks you to rewrite every headline, device name, automation, bundle and FAQ answer to match, while the house, phone mockups and layout stay as they are. After that, edit the room data in the content file so each room lists your real devices and its one automation.
 
-### How do I change the room devices and the signature automation scene?
-Room contents, device cards, bundles and FAQ answers live in one content file in the Smart Home Product Landing Page template, so you edit the room arrays and the device list rather than components. Set SIGNATURE_SCENE to your own routine name and the second phone plays that scene, checking off four devices in sequence with a replay chip.
+### Does the Smart Home Product Landing Page template use any photographs?
+No. The Smart Home Product Landing Page template draws every visual in code: the cutaway house, the simplified mini map, the device glyphs, the two CSS phone mockups, the logo and the favicon. There are no image files in the build, which keeps the page light and means nothing needs replacing with stock photography when you rebrand it for a different device kit.
 
-### What should I change first when adapting this template for my own brand?
-Start with the four variables: set BRAND to your company name, PRODUCT to the lowercase phrase that completes your brand name, AUDIENCE to who the kit is for, and SIGNATURE_SCENE to your flagship routine. Then rewrite the headlines, device names, sample bundle prices and FAQ in the content file so the house, phones and layout stay as they are.
+### How do the phone mockups and the Leaving Home scene work on this landing page?
+Two CSS phone mockups show the companion app. The second phone plays the signature scene, checking off four devices in sequence with a replay chip, and the scene name is set by the SIGNATURE_SCENE variable. Motion stays gentle — room crossfades, softly popping device pins and scroll reveals — and everything renders still and complete when a visitor has reduced motion turned on.
 
 ### How do I build a smart home product landing page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add smart-home-product-landing-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [SIGNATURE_SCENE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -95,7 +95,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add smart-home-p
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Renters security kit case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Smart home starter kit case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Smart Home Product Landing Page website template use?
-Smart Home Product Landing Page is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Smart Home Product Landing Page is a single-page website template tailored for product launches and lead generation, built with React, Tailwind CSS and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Smart Home Product Landing Page website template free to use?
 Smart Home Product Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

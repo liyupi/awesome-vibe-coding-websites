@@ -91,27 +91,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A slow-travel newsletter: set BRAND to your letter name, WRITER to yourself, and rewrite each of the six entries around your own FOCUS topics with matching coordinates and photos.
-- A photography expedition team: keep the night-atlas look, set JOURNEY to the route, and swap each stop's photo for a large field image with a short caption on the conditions.
-- A wine or food writer's route: set FOCUS to the producers and kitchens you visit, replace the stops with regions, and let the stats strip count the countries crossed.
-- A university field-study journal: set BRAND and WRITER to the program and lead researcher, then use the six stops for field sites with coordinates and short field notes.
+- A slow-travel newsletter: set BRAND to your letter, JOURNEY to your route, and swap the six stops for your own cities, coordinates and stories.
+- An expedition team: use JOURNEY for the route and FOCUS for the science, then replace the stops with field camps and their coordinates.
+- A travel photographer: keep the photo story cards, load your own film-grain images per stop and rewrite each entry around the shot.
+- A sailing journal: set JOURNEY to your crossing, replace the six stops with ports and anchorages, and use the legend to split legs by ocean.
 
 ## FAQ
 
-### How do I change the trip stops, coordinates and photos in the Interactive 3D Globe Travel Journal?
-All six stops, their coordinates, photos and stories live in one content file. Replace the stops, keep the same fields, and the globe, arcs, stats strip and flat map rebuild from that data. Set the journal name, writer, journey and focus variables first so the hero, about section and signup copy match the new trip.
+### How do I change the six stops, coordinates and photos in the Interactive 3D Globe Travel Journal?
+The Interactive 3D Globe Travel Journal keeps the whole trip in one content file. Replace the six stops there with your cities, their real coordinates, photos and short stories, then update the journal name, writer, journey and focus. The globe, the amber route arcs, the stats strip and the flat map all rebuild from that data, so nothing else in the template needs editing.
 
-### How do I adapt the Interactive 3D Globe Travel Journal for a sailing or expedition story instead of an overland trip?
-The template already has a Pacific sailing journal demo built from the same prompt, so the pattern works for sea routes. Set the journey phrase to your voyage, replace the six stops with ports and anchorages and their real coordinates, and rewrite each entry around life on the water. The great-circle arcs and kilometer stats follow the new route data.
+### Can I use the Interactive 3D Globe Travel Journal template for a client's travel site?
+Yes, with Pro. The Interactive 3D Globe Travel Journal is a Pro template: Pro members see the full prompt and get the source code of the demos, which covers commercial and client work. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only, so a paid client project needs Pro.
 
-### Can I use the Interactive 3D Globe Travel Journal for a client project or a commercial travel newsletter?
-Yes, with Pro. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only, while commercial and client work needs Pro. Pro templates show the brief, stack and variables publicly, give Pro members the full prompt, and include the source code of the demos.
+### What does the Interactive 3D Globe Travel Journal template include besides the globe?
+The Interactive 3D Globe Travel Journal is a single page with a hero, six journal entries, photo story cards that open from the pins, a stats strip that works out countries, cities and great-circle kilometers from the route data, a legend that filters arcs by leg of the trip, an about section and a monthly-letter signup. A flat dotted SVG map replaces the globe on phones and for reduced-motion readers.
 
-### What happens to the 3D globe on phones or for readers who prefer reduced motion?
-Three.js is never loaded in those cases. On screens narrower than the desktop breakpoint, or when the reader has reduced motion turned on, the page mounts a flat dotted SVG map instead, with the same amber arcs drawing in as entries scroll into view. The switch also happens live if the reader changes those settings.
+### Do I need to know Three.js to edit the Interactive 3D Globe Travel Journal?
+No. The Interactive 3D Globe Travel Journal is written so you direct an AI coding agent rather than edit shaders yourself. The globe, arcs and map read from the content file, so you change the journal name, the writer, the journey, the focus and the six stops, then ask your agent to rewrite the headlines and stories to match. The Three.js code only needs touching if you want different motion.
 
-### What do the stats strip and legend in the Interactive 3D Globe Travel Journal show?
-The stats strip works out countries, cities and great-circle kilometers from the route data, so the numbers update when you change the stops. The legend filters the arcs by leg of the trip, letting readers view one part of the journey at a time. Both read from the same content file as the globe.
+### How do I turn the Interactive 3D Globe Travel Journal into my own travel newsletter?
+Set BRAND to your newsletter name, WRITER to your name, JOURNEY to a single phrase like your route and duration, and FOCUS to what you write about. Then replace the six stops and their photos and stories, and point the signup section at your mailing list. The Interactive 3D Globe Travel Journal uses invented names by default, so every headline and the about bio should be rewritten for you.
 
 ### How do I build an interactive 3D globe travel journal website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add interactive-3d-globe-travel-journal, replace [BRAND], [WRITER], [JOURNEY] and [FOCUS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -120,7 +120,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add interactive-
 The Pacific sailing journal case was built by MiniMax M4 in MiniMax Code; the Overland travel writer case was built by GLM-5.4 in ZCode; the Overland travel writer case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Pacific sailing journal case was built by Kimi K3.1 Pro in Kimi Code; the Overland travel writer case was built by Claude Opus 5.5 in Cursor; the Pacific sailing journal case was built by Claude Sonnet 5.5 in Cursor; the Overland travel writer case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Interactive 3D Globe Travel Journal website template use?
-Interactive 3D Globe Travel Journal is a single-page website template tailored for personal branding and showcasing work, built with GSAP, Three.js and Tailwind CSS and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interactive 3D Globe Travel Journal is a single-page website template tailored for showcasing work and personal branding, built with GSAP, Tailwind CSS and Three.js and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Interactive 3D Globe Travel Journal website template free to use?
 Interactive 3D Globe Travel Journal is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

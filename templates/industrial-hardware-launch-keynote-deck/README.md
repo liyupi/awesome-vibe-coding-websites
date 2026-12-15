@@ -12,7 +12,7 @@ A precision-engineered 12-slide 16:9 interactive keynote deck crafted for hardwa
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hardware startup founder: set BRAND and PRODUCT_NAME, then replace the benchmark table with your device's weight, runtime, and latency against named competitors.
-- An industrial design studio: keep the craftsmanship split, swap the CNC chamfer callouts for your own tolerances, and update the material swatch specs to your finishes.
-- An acoustic device maker: retune the telemetry simulator defaults for your gain range and battery, and rewrite the closing slide with your press contact.
-- A pre-order product lead: change the edition lineup to your reward tiers and link the closing pre-order slide to your campaign signup.
+- A boutique audio hardware studio: set BRAND to your name and PRODUCT_NAME to your synth or interface, then rewrite the telemetry sliders for your own gain and sample-rate ranges.
+- An industrial design consultancy pitching a client device: keep the craftsmanship and studio process slides, swap the exploded BoM chips for your client's component list and set CONTACT_EMAIL to the studio inbox.
+- A consumer electronics startup preparing a pre-order announcement: replace the edition lineup with your tiers and point the closing slide at your pre-order page instead of press contact.
+- A hardware founder raising a seed round: keep the unit economics waterfall and competitive benchmark table, then rewrite the margin stack with your own BoM and assembly figures.
 
 ## FAQ
 
-### What slides and interactive features are included in the Industrial Hardware Launch Keynote Deck template?
-The Industrial Hardware Launch Keynote Deck template includes 12 focused 16:9 slides: a full-bleed hero reveal, design thesis, unibody craftsmanship split, exploded BoM with clickable callouts, an interactive acoustic and battery telemetry simulator, tactile interface anatomy, studio process, competitive benchmark table, manufacturing readiness, margin stack, edition lineup, and a closing pre-order slide. Navigation includes keyboard, touch swipe, G thumbnail grid, N speaker notes with timer, and F fullscreen.
+### How do I export the Industrial Hardware Launch Keynote Deck to PDF for a press briefing?
+The Industrial Hardware Launch Keynote Deck template ships with print styles that render one crisp 16:9 slide per landscape page, with the navigation arrows, progress bar and slide counter hidden. Open the deck in a browser, choose Print, and save as PDF. Every slide keeps its obsidian background, signal orange accents and studio photographs, so the exported file reads like a finished press document rather than a screenshot dump.
 
-### How does the interactive acoustic and battery telemetry simulator work in the keynote deck?
-The simulator slide in the Industrial Hardware Launch Keynote Deck template has live sliders for Output Gain dB, Sample Rate at 48 or 96kHz, and Spatial DSP mode. Changing them redraws an SVG frequency response curve and updates Battery Runtime hours, Thermal Headroom, and THD+N specs in real time. It is genuinely interactive, so you can show trade-offs during a live hardware presentation instead of static spec tables.
+### What does the interactive acoustic and battery simulator slide actually do?
+Slide 05 of the Industrial Hardware Launch Keynote Deck template is a working simulator, not a static chart. Three controls, Output Gain in dB, Sample Rate at 48 or 96kHz and Spatial DSP mode, redraw an SVG frequency response curve and update Battery Runtime, Thermal Headroom and THD+N figures as you move them. You can present it live during a launch and let the audience see the trade-offs change in real time.
 
-### Can I export the Industrial Hardware Launch Keynote Deck to PDF for a press kit?
-Yes. The Industrial Hardware Launch Keynote Deck template includes strict print CSS that renders one crisp 16:9 slide per landscape page with all navigation chrome hidden. Use your browser print dialog to save as PDF, then attach it to press emails or investor updates. The deck stays a static Vite build with no backend, so the PDF export runs entirely from the browser.
+### Can I change the brand name, product and contact details in the keynote deck?
+Yes. The Industrial Hardware Launch Keynote Deck template is driven by four variables: BRAND, PRODUCT_NAME, TAGLINE and CONTACT_EMAIL. They default to Klangwerk, Field-01 Pocket Synth, a short positioning line and a press address. Set your own values and rewrite the headlines, component callouts and BoM labels to match, since the default copy is written for a fictional audio hardware studio and needs to fit your device.
 
-### How do I customize the Industrial Hardware Launch Keynote Deck for my own hardware product?
-Set BRAND, PRODUCT_NAME, TAGLINE, and CONTACT_EMAIL in the content file, then rewrite every headline and label to match your device. Swap the four studio photographs for your own product shots and update the BoM, tolerance callouts, benchmark table, and edition lineup. The Industrial Hardware Launch Keynote Deck template keeps all copy and image paths in one content file, so you can swap the whole keynote without touching components.
+### What slides come with the Industrial Hardware Launch Keynote Deck template?
+The Industrial Hardware Launch Keynote Deck template contains 12 slides: a full-bleed hero reveal, design thesis, unibody craftsmanship, exploded BoM architecture, the interactive telemetry simulator, tactile interface anatomy, studio process, a competitive benchmark table, manufacturing yield milestones, a margin waterfall, an edition lineup and a closing pre-order and press contact. Each slide keeps presentation whitespace rather than walls of text, so it holds up on a projector.
 
-### Which AI coding agents can build the Industrial Hardware Launch Keynote Deck template?
-The live demos of the Industrial Hardware Launch Keynote Deck template were built by Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex. You can also paste the published prompt into Claude Code, Cursor, GitHub Copilot, Windsurf, or Gemini CLI. The prompt specifies Vite, React, TypeScript, Tailwind CSS, lucide-react, and the four studio images, so any agent that follows a detailed brief can produce the deck.
+### How do I present the keynote deck and move between slides?
+The Industrial Hardware Launch Keynote Deck template supports arrow keys, Space, Home and End for navigation, plus touch swipe and clickable arrows. Press G for a thumbnail overview grid, N for speaker notes with a live timer, and F for fullscreen. A subtle progress bar and slide counter sit at the bottom. That means you can run the deck from a laptop, a clicker or a tablet without extra software.
 
 ### How do I build an industrial hardware launch keynote deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add industrial-hardware-launch-keynote-deck, replace [BRAND], [PRODUCT_NAME], [TAGLINE] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add industrial-h
 The OptikaLab — Rangefinder Launch case was built by GPT-6.2 Sol in Codex; the Klangwerk — Field-01 Keynote case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Industrial Hardware Launch Keynote Deck template use?
-Industrial Hardware Launch Keynote Deck is a single-page website template tailored for product launches and pitch deck, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Industrial Hardware Launch Keynote Deck is a single-page website template tailored for product launches and pitch deck, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Industrial Hardware Launch Keynote Deck template free to use?
 Industrial Hardware Launch Keynote Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

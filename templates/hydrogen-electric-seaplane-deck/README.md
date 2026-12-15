@@ -12,7 +12,7 @@ A crisp Bauhaus-aviation 16:9 interactive web presentation deck crafted for zero
 |---|---|
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
 | Site type | [PPT](../../types/ppt.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A regional electric aircraft startup: set [BRAND] to your company, [AIRCRAFT_SPEC] to your seat count and range, and swap the route corridors for your own coastal markets.
-- An island ferry or hospitality operator: replace the raise badge with your route expansion plan and use the time-saved-versus-ferry chart to pitch faster island connections.
-- A port infrastructure fund: keep the dock turnaround map and cost modeler, and rewrite the slides around terminal investment, charging infrastructure and per-seat economics.
-- A climate aviation accelerator: adapt the deck for a portfolio company by changing the brand, aircraft spec and dock metric, and keep the propulsion blueprint as a technical credibility slide.
+- A hydrogen aviation startup: set BRAND to your company, AIRCRAFT_SPEC to your seating and range, and swap the corridor presets for the archipelagos you plan to serve.
+- A coastal island ferry operator: keep the route map but rewrite the cost modeler to compare your ferry timetable against a seaplane shuttle on time saved.
+- A port infrastructure fund: replace the raise badge with your infrastructure brief and turn the dock turnaround metric into your terminal and charging investment case.
+- A regional airline exploring zero-emission fleets: set the passenger load range to your cabin size and rewrite the propulsion blueprint labels for your chosen powertrain.
 
 ## FAQ
 
-### What is included in the Hydrogen Electric Seaplane Deck template?
-The Hydrogen Electric Seaplane Deck template is a 10-slide 16:9 interactive web presentation for a hydrogen-electric regional seaplane company. It includes an Archipelago Island-Hopping Route and Dock Turnaround Map SVG, an orthographic twin-float wing-strut propulsion blueprint, and a live per-seat-mile operating cost modeler. Keyboard and grid controls, presenter notes, and a vertical slide stack on mobile are built in.
+### What slides and interactive sections are in the Hydrogen Electric Seaplane Deck?
+The Hydrogen Electric Seaplane Deck is a 10-slide 16:9 web presentation for zero-emission regional seaplane makers. It includes an Archipelago Island-Hopping Route & Dock Turnaround Map SVG where you switch coastal corridors and set Passenger Load from 6 to 19 pax, an orthographic Twin-Float Wing-Strut Propulsion Blueprint SVG, and a live Per-Seat-Mile Operating Cost vs Jet-A Turboprop modeler.
 
-### How do I change the brand name and aircraft specs in the seaplane pitch deck?
-Set [BRAND] to your seaplane company name, [BRAND_SLUG] to your domain handle, [AIRCRAFT_SPEC] to your seating, range and emissions line, [RAISE_BADGE] to your investment round, and [DOCK_METRIC] to your harbor turnaround and cost advantage. The template keeps all copy in one content file, so you can rewrite every headline, label and paragraph for your own values without touching the layout.
+### How do the route map and per-seat-mile cost modeler actually work?
+On Slide 04 you choose a coastal corridor such as Nordic Fjord Network, Aegean Island Arc or Pacific Northwest Sound, then adjust Passenger Load between 6 and 19 pax. The Hydrogen Electric Seaplane Deck live-plots Cruising Range in km, the 12-Minute Liquid-H₂ Dock Turnaround and Time Saved vs Ferry. The per-seat-mile modeler compares direct operating cost against a Jet-A turboprop.
 
-### Can I adapt the island-hopping route map and cost modeler for my own coastal corridors?
-Yes. The Archipelago Island-Hopping Route and Dock Turnaround Map SVG lets viewers switch coastal corridors such as Nordic Fjord Network, Aegean Island Arc and Pacific Northwest Sound, and adjust passenger load from 6 to 19 pax. The map live-plots cruising range, 12-minute liquid-H2 dock turnaround and time saved versus ferry, while the per-seat-mile modeler compares operating cost against a Jet-A turboprop.
+### Can I present the Hydrogen Electric Seaplane Deck full screen to investors?
+Yes. The Hydrogen Electric Seaplane Deck locks into a strict 16:9 stage built for a 1440x900 desktop viewport with no overflow. Left and Right arrows, Space, Home and End move between slides, G opens the Slide Overview Grid and N shows Presenter Notes. On a 390x844 phone the same slides stack vertically for reading rather than presenting.
 
-### Who is the Hydrogen Electric Seaplane Deck template designed for?
-The Hydrogen Electric Seaplane Deck template suits founders and teams raising for zero-emission regional aviation: climate aviation investors, island commuter airlines, coastal hospitality fleets and port infrastructure funds. The Bauhaus-aviation styling in Fuselage Alabaster, Aviation Cerulean, Float-Hull Charcoal and Safety Tangerine keeps the deck technical and precise rather than decorative.
+### How do I adapt the Hydrogen Electric Seaplane Deck for my own seaplane startup?
+The Hydrogen Electric Seaplane Deck is driven by four text variables: BRAND for your company name, AIRCRAFT_SPEC for seating, range and emissions, RAISE_BADGE for your investment round, and DOCK_METRIC for your harbor turnaround and noise figures. Set them in the content file, then rewrite every headline, paragraph and label so the copy matches your aircraft and numbers.
 
-### Can I use the Hydrogen Electric Seaplane Deck for a client pitch or commercial project?
-The Hydrogen Electric Seaplane Deck template is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt, the stack and variables, and the source code of the demo. Free templates' prompts and every DESIGN.md are available for personal, non-commercial use under CC BY-NC 4.0, but this deck is not one of the free templates.
+### Can I use the Hydrogen Electric Seaplane Deck for a client pitch?
+Commercial and client use of the Hydrogen Electric Seaplane Deck needs Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a hydrogen electric seaplane deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hydrogen-electric-seaplane-deck, replace [BRAND], [BRAND_SLUG], [AIRCRAFT_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add hydrogen-ele
 The Skagerrak Aero — Hydrogen-Electric Seaplanes case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Hydrogen Electric Seaplane Deck template use?
-Hydrogen Electric Seaplane Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hydrogen Electric Seaplane Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Hydrogen Electric Seaplane Deck template free to use?
 Hydrogen Electric Seaplane Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

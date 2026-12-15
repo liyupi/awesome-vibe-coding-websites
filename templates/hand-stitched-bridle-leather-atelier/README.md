@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A bespoke luggage maker: set BRAND and CITY to your workshop, then swap the configurator silhouettes for your weekender, folio and attaché shapes.
-- An equestrian saddlery: keep the brass hardware lab and tannage options, and rewrite BENCH_NOTE around your saddle fitting and repair lead times.
-- A leathercraft school: use QUEUE_BADGE for course intake dates and turn the patina simulator into a lesson on how vegetable-tanned hides age.
-- A heritage gift studio: set BRAND_SLUG for your email, keep the three-letter monogram drawer, and describe gift wrapping in the bench note.
+- A bespoke luggage maker: set BRAND and CITY to your workshop, then rewrite the configurator silhouettes to your folio cases and attaché shapes.
+- A heritage saddlery: keep the brass hardware lab, swap the hide options for your oak-bark tannages and set BENCH_NOTE to your stitch proof.
+- A menswear gift studio: use the monogram drawer for blind-debossed initials and set QUEUE_BADGE to your holiday commission lead time.
+- An independent leathercraft atelier: point the email contact at your BRAND_SLUG domain and replace the four studio photographs with your own bench shots.
 
 ## FAQ
 
-### What can visitors actually do on the Hand-Stitched Bridle Leather Atelier template?
-Visitors to the Hand-Stitched Bridle Leather Atelier template can use a Bespoke Silhouette, Tannage and Brass Hardware Configurator with a live orthographic bag blueprint, run a Leather Patina Age Simulator from Day 1 Raw to a Year 10 Burnished Honey Glow, and open a Monogram and Bench Commission Allocation Drawer. The page is anchored by four real studio photographs of bridle leather goods, stitching and the workshop bench.
+### What does the Hand-Stitched Bridle Leather Atelier template include besides the photos?
+The Hand-Stitched Bridle Leather Atelier template is a single-page site built around four real leathercraft studio photographs. It includes an interactive Bespoke Silhouette, Tannage and Brass Hardware Configurator with a live orthographic bag blueprint, a Leather Patina Age Simulator that runs from Day 1 Raw to Year 10 Burnished Honey Glow, and a Monogram and Bench Commission Allocation Drawer saved in the browser with localStorage.
 
-### How do I add my own atelier name, city and bench queue to the leather goods template?
-The Hand-Stitched Bridle Leather Atelier template exposes five variables: BRAND for the atelier name, BRAND_SLUG for the email handle, CITY for the workshop origin, BENCH_NOTE for the tanning and stitch proof line, and QUEUE_BADGE for the current bench commission status. Set them in the content file, then rewrite every headline, paragraph and image caption to match your values in the same tone and length.
+### How do I adapt the Hand-Stitched Bridle Leather Atelier template to my own leather workshop?
+Set BRAND to your atelier name, BRAND_SLUG to your domain handle for the email contact, CITY to your workshop town, BENCH_NOTE to your tanning and stitch proof, and QUEUE_BADGE to your current bench queue. Then rewrite every headline, paragraph and label in the single content file so the copy matches your hides, hardware and lead times rather than the default Alder & Bridle wording.
 
-### Can I use the Hand-Stitched Bridle Leather Atelier template for a client's leather brand?
-Client work with the Hand-Stitched Bridle Leather Atelier template requires VibeFather Pro. Pro membership shows the full prompt, gives you the source code of the demos, and covers commercial and client use. The published brief, stack and variables are public, so you can review the structure before upgrading. Free prompts and DESIGN.md files are limited to personal, non-commercial use.
+### Can I use the Hand-Stitched Bridle Leather Atelier template for a client's saddlery or luggage brand?
+Commercial and client work with the Hand-Stitched Bridle Leather Atelier template needs a Pro membership, since free use of prompts and DESIGN.md files is limited to personal, non-commercial projects under CC BY-NC 4.0. Pro also gives you the full prompt and the source code of the demos, so you can hand the finished single-page site to a saddlery or luggage brand.
 
-### Does the bespoke commission drawer save a visitor's leather spec if they close the page?
-Yes. The Monogram and Bench Commission Allocation Drawer in the Hand-Stitched Bridle Leather Atelier template persists the chosen silhouette, tannage, thread colour, brass finish and blind-debossed three-letter monogram in localStorage. There is no backend and no external API, so the saved spec stays in the visitor's browser and returns when they reopen the page on the same device.
+### How does the Patina Age Simulator on the leather atelier template work?
+The Leather Patina Age Simulator on the Hand-Stitched Bridle Leather Atelier template lets a visitor slide from Day 1 Raw to Year 10 Burnished Honey Glow and watch the leather surface shift toward a darker, warmer tone. It runs entirely in the browser with no backend, so the preview responds instantly and nothing is sent to a server.
 
-### How do I run the Hand-Stitched Bridle Leather Atelier template locally and publish it?
-Add the Hand-Stitched Bridle Leather Atelier template to a project with npx vibefather add hand-stitched-bridle-leather-atelier, then run the Vite build to produce static files in dist. The stack is Vite, React, TypeScript and Tailwind CSS, with no server code, so the output can be hosted on any static host. Keep base set to './' so the built page loads its assets by relative path.
+### Can Claude Code or Cursor build the Hand-Stitched Bridle Leather Atelier from the prompt?
+Yes. The Hand-Stitched Bridle Leather Atelier prompt is written for AI coding agents such as Claude Code, Cursor, Codex, Windsurf, Gemini CLI and GitHub Copilot. Paste the prompt into your agent, replace the five variables with your atelier details, and it builds the Vite, React and Tailwind CSS page with the configurator, patina simulator and monogram drawer.
 
 ### How do I build a Hand-Stitched bridle leather atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hand-stitched-bridle-leather-atelier, replace [BRAND], [BRAND_SLUG], [CITY] and [BENCH_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add hand-stitche
 The Moray Leatherworks — Bespoke Travel Goods case was built by GPT-6.2 Sol in Codex; the Alder & Bridle — Oak-Bark Saddlery Atelier case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hand-Stitched Bridle Leather Atelier website template use?
-Hand-Stitched Bridle Leather Atelier is a single-page website template tailored for showcase and luxury craft, built with Tailwind CSS, React and Vite and interactive diagram, micro-interactions and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hand-Stitched Bridle Leather Atelier is a single-page website template tailored for showcase and luxury craft, built with React, Tailwind CSS and Vite and interactive diagram, micro-interactions and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Hand-Stitched Bridle Leather Atelier website template free to use?
 Hand-Stitched Bridle Leather Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

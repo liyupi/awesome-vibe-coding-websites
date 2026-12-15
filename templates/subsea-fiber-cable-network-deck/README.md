@@ -12,7 +12,7 @@ A cinema-grade 16:9 interactive infrastructure pitch deck crafted for subsea tel
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [PPT](../../types/ppt.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Technical](../../styles/technical.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md), [Technical](../../styles/technical.md) |
 | Effects | SVG Data Viz, Interactive Slides |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A trans-oceanic dark-fiber carrier: set [BRAND] to your consortium, [CORRIDOR] to your trunk, and rewrite the Capex and IRU offtake model with your own fiber-pair pricing.
-- A sovereign cloud connectivity fund: replace the AI corridor demand curves with your region's data-sovereignty forecasts and relabel the syndicate allocation slide for your investor group.
-- A subsea cable maintenance contractor: swap the trench resilience matrix for your burial and repair response data, and keep the cross-section inspector to explain armor layers to clients.
-- A telecom infrastructure private equity analyst: use the latency calculator to model several [CAPACITY] and [RTT_MS] scenarios, then duplicate the closing slide for each portfolio company.
+- A regional dark-fiber carrier: set [BRAND] and [CORRIDOR] to your own landing stations, then rewrite the capex and IRU offtake slide around your consortium partners.
+- A sovereign cloud connectivity fund: replace the demand curves with your corridor's AI workload forecasts and adjust [CAPACITY] and [RTT_MS] to the route you are financing.
+- A subsea cable engineering firm: keep the armored cross-section inspector and trench resilience matrix, and relabel the layers and burial depths for your own cable design.
+- A telecom infrastructure startup raising a first round: shorten the syndicate allocation slide into a seed ask and set [ROUTE_KM] to your planned trunk length.
 
 ## FAQ
 
-### What slides are included in the Subsea Fiber Cable Network Deck template?
-The Subsea Fiber Cable Network Deck template contains 9 Bespoke Engineering Slides: an Abyssal Title Cover, a Trans-Oceanic Bathymetric SVG Route Map with clickable landing stations, a Live Optical Hop Latency and Capacity Calculator, an Armored Subsea Cable Cross-Section Inspector, Optical Repeater Power-Feed Economics, a Marine Burial and Trench Resilience Matrix, Sovereign AI Corridor Demand Curves, a Consortium Capex and IRU Offtake Model, and a Syndicate Allocation Closing Slide. Each slide is built for a 16:9 stage with keyboard navigation and speaker notes.
+### How do I change the landing stations and route on the subsea bathymetric map?
+The Subsea Fiber Cable Network Deck draws its trans-oceanic map from the [CORRIDOR] variable, which defaults to Lisbon, Azores, Halifax and Dublin. Set [CORRIDOR] to your own landing stations in the content file and rewrite the map labels and route copy to match. The SVG contour profile and clickable landing-station markers follow the corridor you name, so the deck stays consistent with your actual trunk.
 
-### How do I change the landing stations and route on the bathymetric map?
-The Subsea Fiber Cable Network Deck template draws its route from the [CORRIDOR] variable, which defaults to Lisbon, Azores, Halifax and Dublin. To move the cable, edit the corridor value in the content file and update the matching station labels and coordinates in the SVG map so the clickable landing stations line up with your trunk. The bathymetric depth contours and trench profile should be redrawn to match the new ocean floor.
+### Can I use the Subsea Fiber Cable Network Deck for a client pitch or commercial project?
+Commercial and client use of the Subsea Fiber Cable Network Deck requires Pro. Its brief, stack and variables are public, but the full prompt and the demo source code come with Pro membership. Free prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. If you are presenting a cable thesis to investors on behalf of a client, use Pro.
 
-### Can I use the Subsea Fiber Cable Network Deck for a client pitch?
-Commercial and client use of the Subsea Fiber Cable Network Deck template requires Pro. The template is a Pro template, so its brief, stack and variables are public, while the full prompt and the source code of the demo come with Pro membership. Free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only, so a paid client presentation needs the Pro license.
+### What does the live optical hop latency and capacity calculator actually let me change?
+The Subsea Fiber Cable Network Deck includes an interactive optical hop latency and capacity calculator built around 16 fiber pairs and 480 Tbps. It lets you adjust fiber-pair count, wavelength allocation and IRU term to see how revenue and latency respond. The headline round-trip time comes from the [RTT_MS] variable and the capacity from [CAPACITY], so set both to your own engineering figures before presenting.
 
-### How does the live optical hop latency and capacity calculator work?
-The Subsea Fiber Cable Network Deck template includes an interactive Fiber-Pair, Wavelength and IRU Term simulator that updates revenue and latency figures as you adjust inputs. It is preloaded with 16 fiber pairs and 480 Tbps design capacity, and the headline round-trip time defaults to 52.4 ms across a 7,640 km route. All calculations run in the browser with no backend or external APIs, so you can present offline.
+### How do the speaker notes and slide grid work during a presentation?
+The Subsea Fiber Cable Network Deck runs as a viewport-locked 16:9 stage with keyboard control. Use the left and right arrows or Space to move between the 9 slides, G to open the slide overview grid, N to open the presenter speaker notes drawer, and F for fullscreen. Clickable progress pips also jump between slides, so you can present without a separate remote or slide app.
 
-### What keyboard shortcuts does the Subsea Fiber Cable Network Deck support during a presentation?
-The Subsea Fiber Cable Network Deck template supports arrow keys and Space to move between slides, G to open the 9-slide overview grid, N to open the presenter speaker notes drawer, F for fullscreen, and clickable progress pips. The deck locks to a 16:9 widescreen stage so nothing overflows vertically on a desktop display, and it falls back to a stacked card layout on mobile.
+### Can I build this subsea cable deck with Claude Code or Cursor instead of the model that made the demo?
+Yes. The Subsea Fiber Cable Network Deck prompt is written for any AI coding agent that can scaffold a Vite, React and Tailwind CSS project, including Claude Code, Codex, Cursor, Windsurf, Gemini CLI and Antigravity. The published demo was built with Gemini 4 Neon in Antigravity, but the prompt is tool-agnostic. Paste it into your agent, set the variables, and check the 16:9 layout and keyboard navigation before presenting.
 
 ### How do I build a subsea fiber cable network deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add subsea-fiber-cable-network-deck, replace [BRAND], [CORRIDOR], [CAPACITY] and [ROUTE_KM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add subsea-fiber
 The PelagicNet — North Atlantic Subsea Fiber Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Subsea Fiber Cable Network Deck template use?
-Subsea Fiber Cable Network Deck is a single-page website template tailored for pitch deck and infrastructure, built with Tailwind CSS, React and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Subsea Fiber Cable Network Deck is a single-page website template tailored for pitch deck and infrastructure, built with React, Tailwind CSS and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Subsea Fiber Cable Network Deck template free to use?
 Subsea Fiber Cable Network Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

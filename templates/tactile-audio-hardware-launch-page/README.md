@@ -12,7 +12,7 @@ Tactile Audio Hardware Launch Page is a flagship industrial-minimalist product l
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [Product](../../types/product.md) |
-| Style | [Minimal](../../styles/minimal.md), [Brutalist](../../styles/brutalist.md) |
+| Style | [Brutalist](../../styles/brutalist.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A modular synth startup: set BRAND and PRODUCT_MODEL to your module, retune the three encoder labels to your own controls and point the preorder bar at your batch.
-- A field recorder maker: keep the exploded schematic band but rewrite the acoustic specs for your microphone array and swap the accessory grid for windshields and mounts.
-- An industrial design studio pitching a hardware concept: change the colorway names to your client's finish options and replace the sound presets with your product's demo tones.
-- A consumer electronics founder testing a launch page: set PRICE_USD and BATCH_LABEL to your real preorder terms and rewrite the hero tagline around your device.
+- A boutique guitar pedal maker: set BRAND and PRODUCT_MODEL to your pedal, swap the synth pads for stompbox presets and rename the colorways to your enclosure finishes.
+- A modular synth startup: point PRICE_USD and BATCH_LABEL at your first run, and replace the accessories grid with your own magnetic modules and cables.
+- A field recording gear brand: rewrite HERO_TAGLINE around your recorder, keep the oscilloscope hero, and change the spec bands to your microphone and preamp details.
+- A design studio pitching a hardware concept: use the exploded schematic and colorway switcher as a client presentation, with BRAND set to the client's name.
 
 ## FAQ
 
-### What can visitors actually do on the playable hardware deck in the Tactile Audio Hardware Launch Page?
-Visitors drag three machined rotary encoders for Filter Cutoff, Tape Grit and Reverb Mix, with notched rotation and synthesized Web Audio detent clicks. They can flip latching toggle switches, tap an 8-key synth and percussion strip, and watch a monochrome dot-matrix LCD oscilloscope respond to every gesture. Audio starts only on user interaction, and an always-visible mute toggle keeps the page from auto-playing.
+### Can visitors actually play the synth and hear sound on this audio hardware launch page?
+Yes. The Tactile Audio Hardware Launch Page includes a playable hardware deck built with Web Audio: three draggable rotary encoders for Filter Cutoff, Tape Grit and Reverb Mix, latching toggle switches, and an 8-key synth and percussion strip. Audio starts only when a visitor clicks or taps, and an always-visible mute toggle stays on the page so nothing plays unexpectedly.
 
-### How do I change the brand, model name and price in the Tactile Audio Hardware Launch Page template?
-The Tactile Audio Hardware Launch Page template centralizes its copy and settings in one content file. Set BRAND to your hardware maker, PRODUCT_MODEL to your model code, PRICE_USD to your launch price, BATCH_LABEL to your shipping batch and HERO_TAGLINE to your one-line product statement. Then rewrite the headlines, spec labels and accessory copy to match, keeping the same length and industrial tone.
+### How do I change the brand, model, price and shipping batch on the hardware launch page?
+The Tactile Audio Hardware Launch Page keeps its content in one place and exposes five variables: BRAND, PRODUCT_MODEL, PRICE_USD, BATCH_LABEL and HERO_TAGLINE. Set BRAND to your hardware maker, PRODUCT_MODEL to your model code, PRICE_USD to your launch price, BATCH_LABEL to your run name and HERO_TAGLINE to your one-line product statement. Then rewrite the headlines and section copy to match.
 
-### Can I change the anodized finish colors on the hardware chassis?
-The Tactile Audio Hardware Launch Page template includes an interactive Anodized Colorway Switcher with three finishes: Raw Aluminum, Graphite Matte and Field Orange. Selecting a colorway live-skins the hardware chassis so the whole hero updates. The colorways are stored with the rest of the content, so you can rename the finishes or adjust the palette to match your own product line.
+### What does the Anodized Colorway Switcher do on the Tactile Audio Hardware Launch Page?
+The Anodized Colorway Switcher live-skins the hardware chassis in three finishes: Raw Aluminum, Graphite Matte and Field Orange. Visitors click a finish and the hero deck, knobs and body update in place, so they can see the product in each colorway before ordering. The colorways are defined alongside the rest of the content, so you can rename or restyle them for your own product.
 
-### What sections come below the playable hero on the Tactile Audio Hardware Launch Page?
-Below the hero, the Tactile Audio Hardware Launch Page template includes Precision Acoustic Architecture spec bands with code-drawn exploded schematic diagrams, a Modular Magnetic Accessories grid, the Anodized Colorway Switcher, a Sound Engine Breakdown and a sticky Preorder Configuration Bar with an instant cart summary drawer. It is a single landing page, so all of these sections sit on one scroll.
+### How does the sticky preorder bar and cart drawer work on this product launch template?
+The Tactile Audio Hardware Launch Page has a sticky Preorder Configuration Bar that stays visible as visitors scroll through the spec bands and accessories grid. Choosing a colorway or accessory updates an instant cart summary drawer, giving a running view of the configured order. The template has no backend, so the preorder bar and drawer present the configuration and pricing from your variables; connect them to your own checkout or form to take real orders.
 
-### Can I use the Tactile Audio Hardware Launch Page for a client hardware launch?
-Commercial and client use of the Tactile Audio Hardware Launch Page template requires Pro. Pro members get the full prompt, the DESIGN.md and the source code of the demos, and Pro templates show the brief, stack and variables publicly. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the Tactile Audio Hardware Launch Page for a client's hardware product launch?
+The Tactile Audio Hardware Launch Page is a Pro template. Commercial and client use needs Pro, which also gives members the full prompt and the demo source code. The brief, stack and variables are shown publicly so you can judge the fit first. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
 ### How do I build a tactile audio hardware launch page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tactile-audio-hardware-launch-page, replace [BRAND], [PRODUCT_MODEL], [PRICE_USD] and [HERO_TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add tactile-audi
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Field spatial recorder launch case was built by Kimi K3.1 Pro in Kimi Code; the Portable pocket synth launch case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile Audio Hardware Launch Page website template use?
-Tactile Audio Hardware Launch Page is a single-page website template tailored for showcase and launch, built with Tailwind CSS, React and Webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile Audio Hardware Launch Page is a single-page website template tailored for showcase and launch, built with React, Tailwind CSS and Webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Tactile Audio Hardware Launch Page website template free to use?
 Tactile Audio Hardware Launch Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A developer-tool startup: set BRAND to your API platform, replace the seeded requests with real integration asks and point LATEST_VERSION at your newest SDK release.
-- An indie SaaS founder: trim the category pills to your product areas, seed the roadmap with your next three milestones and write the changelog entries from your own release notes.
-- A product team running a public beta: use Admin Mode to merge duplicate requests weekly, move shipped items across the roadmap and keep the changelog feed current for testers.
-- A design-tool maker: set HUB_SUBTITLE to your feedback invitation, swap the changelog miniature cards for your own feature previews and link shipped requests back to release entries.
+- An indie developer-tool team: set BRAND to your product, replace the seeded requests with your own backlog and point LATEST_VERSION at your current release.
+- A design-tool startup: rewrite the category pills to match your features, swap the changelog UI miniatures for your own shipped screens and keep the duplicate hints.
+- A product manager running a public portal: use Admin Mode to move cards between Planned, In Progress and Shipped as work progresses, then merge duplicates.
+- A founder building trust before launch: keep the roadmap and changelog public, edit HUB_SUBTITLE to explain your process and seed requests that reflect real customer asks.
 
 ## FAQ
 
-### How do I set up the feedback board and roadmap for my own SaaS product?
-The Feedback Roadmap Changelog Hub template uses three variables: set BRAND to your product name, HUB_SUBTITLE to your portal tagline, and LATEST_VERSION to your newest release. The Feedback Board, 3-column roadmap and changelog feed all read from the same seeded content, so replacing the sample feature requests, comments and releases in the content file updates every view at once.
+### How do I add a feature voting board to my SaaS site with AI?
+Start from the Feedback Roadmap Changelog Hub template and set BRAND and HUB_SUBTITLE to your product. The Feedback Board already ships with 10 pre-seeded requests, category and status filters, Top Voted, Trending and Newest sorting, and tactile upvoting that turns electric blue when a visitor votes. Upvotes, comments and new ideas persist in localStorage, so the board works without a backend.
 
-### How does the duplicate-match hint work when someone submits a feature idea?
-The Feedback Roadmap Changelog Hub template's '+ Submit Idea' modal watches the Title field as you type. When words like webhook, dark, slack, SSO or export match existing requests, an amber and blue callout tray lists similar open items with one-click 'Upvote Existing' buttons. This keeps the board clean by steering people to upvote an existing request instead of posting a duplicate.
+### How does the duplicate-match hint work when someone submits an idea?
+Clicking '+ Submit Idea' opens a request composer with a title field, category selector and description. As the visitor types a title, a live tray lists existing requests that match, with one-click 'Upvote Existing' buttons inside the modal. The template ships with 10 pre-seeded requests across Planned, In Progress, Shipped and Under Review, so typing words like webhook, dark, slack, SSO or export surfaces matches immediately.
 
-### What is Admin Mode and what can I moderate with it?
-Admin Mode in the Feedback Roadmap Changelog Hub template reveals an amber inline moderation bar. From there you can change a request's status, edit its category tag, merge duplicate requests and quick-move roadmap cards between Planned, In Progress and Shipped. Status changes update live across the Feedback Board and the 3-column Roadmap, and everything is persisted in localStorage.
+### What does Admin Mode let me change on the roadmap and feedback board?
+Toggling Admin Mode slides down an amber moderation bar and adds inline controls. From there you can change an item's status, edit its category and merge duplicate requests inside the thread drawer, and quick-move cards between the Planned, In Progress and Shipped columns on the roadmap. Status changes update live across both the Feedback Board and the Roadmap and are saved in localStorage.
 
-### Is there a free public roadmap and changelog template I can build with AI?
-Yes. The Feedback Roadmap Changelog Hub template is free, and its prompt is free for personal, non-commercial use under CC BY-NC 4.0. It ships one page with a Feedback Board, a 3-column public roadmap and a visual changelog feed, built on Vite, React, TypeScript and Tailwind CSS. Commercial or client use requires Pro, which also includes the source code of the demos.
+### Can I turn this template into a public changelog for my product releases?
+Yes. The Visual Changelog Feed shows 4 detailed releases led by LATEST_VERSION, each with an emerald version badge, a headline, a code-drawn miniature UI card, New, Improved and Fixed bullet tags, and links to shipped feedback items. Set LATEST_VERSION to your current release, then rewrite each entry's headline and bullets for what actually shipped.
 
-### How do I change the status labels, categories or seeded feature requests?
-The Feedback Roadmap Changelog Hub template keeps all copy in one content file keyed by section. Edit the seeded feature requests to match your product's real backlog, adjust the category filter pills (All, API, Workflows, UI & UX, Billing, Integrations) and change the status labels Planned, In Progress, Shipped and Under Review. The roadmap columns and changelog feed then display your content without touching the layout.
+### Is the Feedback Roadmap Changelog Hub template free to use?
+The Feedback Roadmap Changelog Hub template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also gives you the full prompt and the source code of the demos. The template is one page built with React, Tailwind CSS and TypeScript, and you can add it with the npx vibefather add feedback-roadmap-changelog-hub command.
 
 ### How do I build a feedback roadmap changelog hub website template with AI?
 Copy the prompt from this page or run npx vibefather add feedback-roadmap-changelog-hub, replace [BRAND], [HUB_SUBTITLE] and [LATEST_VERSION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -83,7 +83,7 @@ Copy the prompt from this page or run npx vibefather add feedback-roadmap-change
 The Design tool roadmap & changelog case was built by MiniMax M4 in MiniMax Code; the Developer SaaS product feedback hub case was built by GPT-6.2 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Feedback Roadmap Changelog Hub website template use?
-Feedback Roadmap Changelog Hub is a single-page website template tailored for productivity, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Feedback Roadmap Changelog Hub is a single-page website template tailored for productivity, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Feedback Roadmap Changelog Hub website template for a client or a business?
 The Feedback Roadmap Changelog Hub website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

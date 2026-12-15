@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Nordic cabin maker: set [BRAND] and [REGION] to your factory footprint, swap the three footprints for your real models and update the SVG floorplans and U-values.
-- An off-grid retreat developer: keep the configurator but relabel the systems for your solar, water and pier packages and set [ENTRY_PRICE] to your per-cabin build cost.
-- An independent architect: set [LEAD_ARCHITECT] to your name, replace the photographs with your built work and turn the reservation drawer into a consultation request.
-- A sustainable materials supplier: reuse the joinery macro and material sections to show your spruce, wool felt and charred-cedar finishes, linking each to the configurator options.
+- A Nordic timber cabin maker: set BRAND to your workshop, REGION to your delivery area, and rewrite the material joinery section for your own spruce and wool felt.
+- An off-grid retreat developer: keep the three footprints, set ENTRY_PRICE to your smallest unit, and point the Production Slot Reservation at your sales team.
+- A boutique architect studio: set LEAD_ARCHITECT to the founding partner, replace the photography with your built projects, and keep the SVG floorplans for your own layouts.
+- A glamping operator: use the Fjord Pavilion footprint as the hero, swap the configurator toggles for your site services, and make the reservation drawer a booking enquiry.
 
 ## FAQ
 
-### What does the Modular Timber Prefab Cabin Studio template include?
-The Modular Timber Prefab Cabin Studio template is a one-page architectural showcase with four cabin photographs, a footprint switcher across Studio 24 m², Ridge 42 m² and Fjord Pavilion 68 m², inline SVG floorplans with dimensional callouts and U-values, an off-grid systems and build cost configurator, and a production slot reservation saved in the browser.
+### How does the off-grid configurator work on the Modular Timber Prefab Cabin Studio template?
+The Off-Grid Systems & Pricing Configurator lets a buyer toggle Standing-Seam Solar Roof arrays, Hydronic Air-to-Water Heat Pumps, Rainwater Filtration, Helical Pier Foundations and Scandinavian Wood Stoves. Each toggle recalculates total build investment, off-grid autonomy days and factory lead time. The buyer can then save a numbered Production Slot Reservation in localStorage, so the page turns browsing into a concrete lead without a backend.
 
-### How does the off-grid configurator calculate build investment and autonomy days?
-Visitors toggle options such as Standing-Seam Solar Roof arrays, Hydronic Air-to-Water Heat Pumps, Rainwater Filtration, Helical Pier Foundations and Scandinavian Wood Stoves. The Modular Timber Prefab Cabin Studio configurator recalculates total build investment, off-grid autonomy days and factory lead time as each option changes, then saves a numbered Production Slot Reservation in localStorage so the enquiry survives a page reload.
+### What do the three cabin footprints and SVG floorplans include?
+The Modular Timber Prefab Cabin Studio template presents three footprints: Studio at 24 m², Ridge at 42 m² and Fjord Pavilion at 68 m². Switching between them updates inline SVG architectural floorplans with dimensional callouts, envelope U-values and crane-day installation timelines. The floorplans are vector, so they stay crisp on large screens and can be edited as text in the content file.
 
-### Can I use the Modular Timber Prefab Cabin Studio template for a client project?
-Commercial and client work with the Modular Timber Prefab Cabin Studio template needs Pro. Pro shows the brief, stack and variables publicly, gives Pro members the full prompt, and includes the source code of the demos. The prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can study the structure before upgrading.
+### Can I use the Modular Timber Prefab Cabin Studio template for a client's prefab housing business?
+Yes, with Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. Commercial and client work, including a prefab studio or off-grid hospitality developer site, requires Pro. Pro also gives access to the full prompt and the source code of the demos, so you can rebrand it for the client's factory region and entry price.
 
-### Which variables do I change to rebrand the cabin studio template?
-Set [BRAND] to your studio name, [REGION] to your manufacturing and delivery area, [LEAD_ARCHITECT] to your founding architect, [ENTRY_PRICE] to your Studio 24 m² starting price and [FACTORY_LEAD_TIME] to your factory build window. The prompt asks you to rewrite every headline, paragraph, label and image for your values while keeping layout, type and motion as described.
+### How do I change the brand name, region and starting price in this cabin template?
+The template exposes five variables: BRAND, REGION, ENTRY_PRICE, LEAD_ARCHITECT and FACTORY_LEAD_TIME. Set BRAND to the studio name, REGION to the manufacturing and delivery footprint, ENTRY_PRICE to the Studio 24 m² starting price and FACTORY_LEAD_TIME to the factory build window. The prompt asks you to rewrite every headline, paragraph, label and image reference to match, keeping the same length and tone.
 
-### How do I add a wine club signup or enquiry form to a cabin studio site?
-The Modular Timber Prefab Cabin Studio template already captures intent through the Production Slot Reservation drawer. Point that drawer, or a new enquiry form in the same drawer, at your mailing list or CRM, and keep the numbered reservation and chosen systems summary in the message so your team sees which footprint and off-grid options the buyer configured.
+### Is the Modular Timber Prefab Cabin Studio template good for an off-grid retreat developer?
+The template is written for sustainable prefab housing studios, Nordic timber cabin makers and off-grid hospitality developers. Its configurator, autonomy-days readout and production-slot reservation suit a developer selling low-impact dwellings to landowners. For a retreat operator, keep the cabin footprints and swap the reservation drawer for a site-visit request.
 
 ### How do I build a modular timber prefab cabin studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add modular-timber-prefab-cabin-studio, replace [BRAND], [REGION], [LEAD_ARCHITECT] and [ENTRY_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add modular-timb
 The FjordGrid — Off-Grid Cedar Dwellings case was built by MiniMax M4 in MiniMax Code; the Skoghaus — Nordic Timber Cabins case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Modular Timber Prefab Cabin Studio website template use?
-Modular Timber Prefab Cabin Studio is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Modular Timber Prefab Cabin Studio is a single-page website template tailored for bookings & reservations and lead generation, built with React and Tailwind CSS and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Modular Timber Prefab Cabin Studio website template free to use?
 Modular Timber Prefab Cabin Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

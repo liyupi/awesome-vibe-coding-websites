@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A heirloom seed club: set BRAND and PRODUCT to your seed subscription, make CARGO a packet of seeds and rewrite the five stops as sowing, growing and harvest.
-- A travel company: name TOWN after a real-feeling destination, set CARGO to a postcard and turn the lighthouse sign-up into a trip waitlist form.
-- An indie stationery shop: keep the stamps and stationery section, swap pricing for your product tiers and point PRIMARY_CTA at your newsletter.
-- A course creator: use the five scroll stops as your curriculum stages, set AUDIENCE to your students and make the final stop the enrolment form.
+- An indie delivery club: set BRAND and PRODUCT to your weekly box, make CARGO the parcel, and rewrite the five stops as packing, route, pricing, member notes and sign-up.
+- A stationery or letterpress shop: keep TOWN as your workshop name, swap the stamp sheet for your designs and turn sample letters into customer thank-you notes.
+- A travel product: name TOWN after a real-feeling destination, set CARGO to a postcard and rewrite the hills, bridge and cove stops as itinerary days.
+- A course or newsletter: use AUDIENCE for your readers, set PRIMARY_CTA to subscribe, and replace the pricing stop with your plan comparison as folded paper cards.
 
 ## FAQ
 
-### What is a 3D website template and how does the Papercraft 3D Landing Page use 3D?
-A 3D website template ships a scene and the code that drives it, so you start with a working world instead of a blank canvas. The Papercraft 3D Landing Page renders a cut-paper diorama in WebGL behind the page: a hillside town on the first screen, then a paper plane that flies through five scroll stops, one per section. Everything is drawn in code with no bitmap images.
+### What is the Papercraft 3D Landing Page template and what does it include?
+The Papercraft 3D Landing Page template is a single-page app launch site staged as a cut-paper diorama. It includes a WebGL hillside town in the hero, a paper plane that folds on load, five scroll sections (how it works, stamps and stationery, pricing, sample letters, sign-up) and a static fallback for phones and reduced motion. The page has six variables: TOWN, BRAND, CARGO, PRODUCT, AUDIENCE and PRIMARY_CTA.
 
-### Can I get the Papercraft 3D Landing Page prompt and source code for free?
-The Papercraft 3D Landing Page is a Pro template. Its brief, stack and the six variables are public, and Pro members get the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0; commercial and client work needs Pro.
+### Are there 3D website templates with source code I can build with AI?
+The Papercraft 3D Landing Page template on VibeFather is a 3D website template with source code: the demos are built from a published prompt in Three.js, GSAP and plain TypeScript, and Pro members get the source code of the demos plus the full prompt. The brief, stack and variables are public, so you can see what the build involves before starting.
 
-### How do I turn the Papercraft 3D Landing Page into a landing page for my own app or product?
-Change the six variables first: BRAND, PRODUCT, AUDIENCE, CARGO, TOWN and PRIMARY_CTA. Then rewrite the content file, which holds every word of copy, the stop names, prices, stamps and letters. Keep the five-colour palette so the paper world stays coherent. The default is a slow-mail pen-pal app called Dayfold in a town called Larkhollow, but the same journey works for a delivery club, a travel product or a course.
+### Is there a free 3D website template prompt I can try?
+The Papercraft 3D Landing Page prompt is a Pro template, so the full prompt is available to Pro members; the brief, stack, variables and live demos are public. Free templates on VibeFather have prompts free for personal, non-commercial use under CC BY-NC 4.0, and every DESIGN.md is free to read. Commercial or client work needs Pro.
 
-### What should I change first in the Papercraft 3D Landing Page template?
-Start with the hero: set BRAND and PRODUCT so the headline and sign-up button over the paper town describe your product, and set PRIMARY_CTA to the button label you want in the header, hero and sign-up form. Then rename TOWN and CARGO so the plane carries the right thing. Rewrite the five section stops in the content file last, once the top of the page reads right.
+### How do I turn this papercraft landing page into a launch site for my own product?
+Change the six variables first: set BRAND and PRODUCT, name your TOWN, choose what the plane carries as CARGO, describe AUDIENCE and pick PRIMARY_CTA. Then rewrite the content file for all five stops, including the pricing, stamps and sample letters. Keep the five-colour palette and the scroll journey, since the plane's path and the day-long sky carry the story.
 
-### What happens on the Papercraft 3D Landing Page for visitors without WebGL or with reduced motion?
-The Papercraft 3D Landing Page falls back to illustrated stops drawn as inline SVG for visitors without WebGL or with reduced motion enabled. The same landscape shapes that build the 3D layers also produce the static posters, so the story and the sections stay readable. Phones get a lighter version of the scene with the same five-stop journey.
+### Can I use this template for a client project or a commercial app launch?
+Yes, with Pro. Commercial and client use of VibeFather templates requires Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0. The Papercraft 3D Landing Page template is a Pro template.
 
 ### How do I build a papercraft 3D landing page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add papercraft-3d-landing-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [CARGO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add papercraft-3
 The Slow-mail pen-pal app case was built by Claude Fable 5.2 in Claude Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Heirloom seed club case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Papercraft 3D Landing Page website template use?
-Papercraft 3D Landing Page is a single-page website template tailored for waitlists & signups and product launches, built with GSAP, Three.js and Plain HTML and scroll animation, parallax and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Papercraft 3D Landing Page is a single-page website template tailored for product launches and waitlists & signups, built with GSAP, Plain HTML and Three.js and scroll animation, parallax and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Papercraft 3D Landing Page website template free to use?
 Papercraft 3D Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

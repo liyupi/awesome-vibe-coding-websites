@@ -80,27 +80,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance title designer: set BRAND to your name, DISCIPLINE to film title design, and rewrite the project list so each case study describes a real title sequence and its credits.
-- A lettering artist: keep the giant type hero, set SPECIALTIES to custom lettering and sign painting, and replace the motion stills with project seeds that suit drawn letterforms.
-- A small type-led studio: use a two-word studio name as BRAND, list your team in the credits grid, and set AVAILABILITY to your real booking note.
-- An art director building a personal site: set CITY and DISCIPLINE to your role, then trim the project list to the three or four campaigns you want producers to open first.
+- A freelance title designer: set BRAND to your name, DISCIPLINE to film titles, and rewrite the project list with invented title sequences and festival credits.
+- A small type-led studio: use the studio name as BRAND, expand SPECIALTIES to brand motion and kinetic identity systems, and list client work in the project index.
+- A lettering artist: keep the giant variable type hero, set SPECIALTIES to custom lettering and signage, and swap project stills for your own seeded artwork.
+- An art director building a personal brand: set CITY and AVAILABILITY to your booking note, and rewrite the about page experience and awards to your own roles.
 
 ## FAQ
 
-### How do I change the name and discipline on a kinetic typography portfolio built with AI?
-The Kinetic Typography Portfolio template keeps all copy in one content file, and the name and discipline come from the BRAND and DISCIPLINE values. Set BRAND to your name or studio, about 8 to 14 letters so it reads well as giant type, then set DISCIPLINE to your line of work. The hero lettering, wordmark, page titles and email address all rebuild from those two values.
+### What makes the Kinetic Typography Portfolio different from a normal designer portfolio?
+The Kinetic Typography Portfolio makes lettering the main artwork rather than a header above the work. The designer's name fills the first screen in the Anybody variable font, a studio photograph shows through the letters, and scrolling splits, stretches and re-forms the type. The project index is a stack of giant titles that shift through weight and width on hover, with a preview still following the cursor. It suits motion designers, type animators and title designers who want craft visible immediately.
 
-### What makes the scrolling type animation in this motion designer portfolio work?
-The Kinetic Typography Portfolio animates the Anybody variable font along its width and weight axes. As you scroll the home page, letters split, stretch and re-form, and the display type is driven by GSAP and ScrollTrigger while Lenis smooths the scroll. Hovering a project title moves it through weight and width and shows a small preview still beside the cursor. Under reduced-motion settings all animation stops and the type sits at its resting weights.
+### How do I change the name, city and booking note in the Kinetic Typography Portfolio?
+The Kinetic Typography Portfolio template is driven by five variables: BRAND, DISCIPLINE, CITY, SPECIALTIES and AVAILABILITY. Set BRAND to your name or studio, DISCIPLINE to what you do, CITY to your base, SPECIALTIES to the work you make and AVAILABILITY to your booking note. Because the name is the hero artwork, keep it around 8 to 14 letters so it reads well as giant type. When values differ from the defaults, rewrite the headlines, paragraphs, projects and clients so they fit the new person.
 
-### Can I use the Kinetic Typography Portfolio template for client work?
-Commercial and client use of the Kinetic Typography Portfolio template needs Pro. The template is a Pro template, so the brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro. The free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only.
+### Can I use the Kinetic Typography Portfolio for client work?
+Commercial and client use of the Kinetic Typography Portfolio requires Pro. The template is a Pro template, which means the brief, stack and variables are public and the full prompt and demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. If you are building a portfolio for yourself as a business or for a paying client, use Pro.
 
-### How do I add my own project case studies to this type-led portfolio?
-The Kinetic Typography Portfolio builds every case study from the projects list in its single content file. Each entry carries a slug, title, client, category, role, duration, team, tools, summary, brief, approach, outcome, a quote and a still seed. The case page generates its header, credits grid, stills and next-project link from that list, so adding or reordering projects is a matter of editing the entries.
+### How do I replace the sample projects with my own motion design work?
+The Kinetic Typography Portfolio keeps all copy, the project list and the clients in a single content file. Each project carries a slug, title, client, year, category, role, duration, team, tools, summary, brief, approach, outcome and a quote, plus a still seed and accent colour. Rewrite that list and every page follows: the work index, filters, each case study header, credits grid, code-drawn stills and next-project link. The stills are generated from the seed, so new projects get new artwork without image files.
 
-### What should I change first to make the Kinetic Typography Portfolio my own?
-Start with the five variables: BRAND, DISCIPLINE, CITY, SPECIALTIES and AVAILABILITY. Then rewrite the project list and clients in the content file so they fit your work. The template's default copy is written for a motion designer and type animator in Rotterdam, so headlines, services and project descriptions need to match your discipline. Keep the layout, palette and motion as they are.
+### What happens to the type animations when someone prefers reduced motion?
+Under reduced-motion settings, the Kinetic Typography Portfolio stops all animation and the type sits at its resting weights. Smooth scrolling is skipped entirely in that mode, and the scroll-driven splitting, stretching and re-forming of letters does not run. The pages still render fully from the content file, so visitors see the layout, the project index and the case studies without movement. This keeps the portfolio readable for people who set that preference on their device.
 
 ### How do I build a kinetic typography portfolio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add kinetic-typography-portfolio, replace [BRAND], [DISCIPLINE], [CITY] and [SPECIALTIES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -109,7 +109,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add kinetic-typo
 The Film title designer case was built by MiniMax M4 in MiniMax Code; the Motion designer case was built by GLM-5.4 in ZCode; the Motion designer case was built by Kimi K3.1 Pro in Kimi Code; the Motion designer case was built by Claude Opus 5.5 in Claude Code; the Film title designer case was built by Claude Sonnet 5.5 in Claude Code; the Motion designer case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Kinetic Typography Portfolio website template use?
-Kinetic Typography Portfolio is a 4-page website template tailored for personal branding and showcasing work, built with GSAP, Tailwind CSS and Plain HTML and scroll animation, cursor effects and text animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Kinetic Typography Portfolio is a 4-page website template tailored for showcasing work and personal branding, built with GSAP, Tailwind CSS and Plain HTML and scroll animation, cursor effects and text animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Kinetic Typography Portfolio website template free to use?
 Kinetic Typography Portfolio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

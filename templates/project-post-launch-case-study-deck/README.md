@@ -11,8 +11,8 @@ An 11-slide Swiss-grid project wrap-up, impact review, and promotion case-study 
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Portfolio](../../types/portfolio.md), [SaaS](../../types/saas.md), [Slide Deck](../../types/slides.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Technical](../../styles/technical.md) |
+| Site type | [SaaS](../../types/saas.md), [Portfolio](../../types/portfolio.md), [Slide Deck](../../types/slides.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Technical](../../styles/technical.md) |
 | Effects | Custom SVG, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A staff engineer preparing a promotion packet: set PRESENTER_NAME and HEADLINE_WIN to your launch, then swap the KPI scoreboard rows for your own target versus actual figures.
-- A product manager wrapping a quarterly review: rewrite the milestone timeline trade-offs for your delivery phases and replace the cohort explorer metrics with your pre- and post-launch numbers.
-- A platform team documenting an architecture change: redraw the SVG topology nodes for your services and put the latency saved on each node in the click panels.
-- An engineering manager closing an incident or migration: keep the lessons-learned slide and rewrite the emerald and amber columns to reflect what worked and what you would change.
+- A staff engineer's promotion packet: set PROJECT_NAME to your launch, PRESENTER_NAME to yourself, and rewrite the KPI ledger with your verified before-and-after metrics.
+- A product manager's quarterly review: point ORG_NAME at your team, replace the milestone trade-offs with your own delivery phases, and keep the lessons slide candid.
+- A platform team's migration case study: swap the architecture nodes for your services, relabel the cohort explorer for your user segments, and update the latency wins.
+- An agency portfolio piece: set HEADLINE_WIN to the client outcome, change CONTACT_HANDLE to your booking email, and replace the roadmap with your next engagements.
 
 ## FAQ
 
-### What slides and interactive features are included in the Project Post Launch Case Study Deck?
-The Project Post Launch Case Study Deck has 11 slides: a cover, an executive TL;DR, a baseline problem and goals slide, a Target vs Actual KPI scoreboard, an interactive milestone and trade-off timeline, a clickable SVG architecture diagram, a cohort impact explorer, a feedback matrix, lessons learned, a next-phase roadmap and a Q&A closing. Three slides are interactive, and the deck includes keyboard, swipe and click navigation plus a grid overview, speaker notes with a timer, fullscreen and print to PDF.
+### How do I turn the Project Post Launch Case Study Deck into my own project review?
+The Project Post Launch Case Study Deck keeps all slide copy in one content file, so you replace the five variables first: PROJECT_NAME, ORG_NAME, PRESENTER_NAME, HEADLINE_WIN and CONTACT_HANDLE. Then rewrite the headline, paragraphs, KPI ledger rows and speaker notes to match your real project. Layout, colors, type and motion stay as built. Keep the default fictional names out of anything you present publicly.
+
+### What is included in the Project Post Launch Case Study Deck template?
+The Project Post Launch Case Study Deck template is a single-page, 11-slide interactive deck. It includes a Target vs Actual KPI scoreboard, a clickable five-phase milestone and trade-off timeline, an SVG architecture diagram with clickable nodes, a cohort impact explorer, feedback cards, lessons learned, a next-phase roadmap and a Q&A close. Keyboard, swipe and click navigation, a thumbnail grid, speaker notes with a timer, fullscreen and one-slide-per-page PDF export are built in.
 
 ### How do I export the case study deck as a PDF for a promotion packet?
-The Project Post Launch Case Study Deck includes a Print / Save PDF button in the deck HUD and a dedicated print stylesheet that renders exactly one clean 16:9 slide per page in landscape, with the navigation chrome hidden. Open the deck in a browser, choose Print / Save PDF, and pick your browser's save-as-PDF destination to get a file you can attach to a promotion packet or quarterly review.
+The Project Post Launch Case Study Deck template ships a print stylesheet that renders exactly one clean 16:9 slide per page in landscape, with the deck controls hidden. Use the Print / Save PDF button in the deck header, or print from the browser, and choose your PDF destination. Check the interactive slides before printing, since the timeline, architecture diagram and cohort explorer show their default states on paper.
 
-### Which parts of the deck should I change first for my own project?
-Start with the five variables: set PROJECT_NAME, ORG_NAME, PRESENTER_NAME, HEADLINE_WIN and CONTACT_HANDLE to your own project. Then rewrite the slide copy in the content file, replacing the default checkout metrics, the five milestone trade-offs, the architecture nodes, the cohort numbers and the roadmap phases with your own verified figures and decisions, keeping the same length and tone.
+### Can I edit the KPI numbers and milestones in the case study deck?
+Yes. The Project Post Launch Case Study Deck template stores KPI targets versus actuals, the five delivery phases and their trade-offs, architecture node details and cohort datasets in its content file. Edit those values and the scoreboard pills, timeline panels and SVG charts update. Replace the sample figures with your own verified numbers, and keep the trade-off and lesson slides honest so the review reads as a real post-launch assessment.
 
-### Can I present the Project Post Launch Case Study Deck live, and how does the speaker view work?
-The Project Post Launch Case Study Deck is built for live presenting: arrow keys, Space, Home and End move between slides, touch swipe and click arrows work on tablets, and the G key opens a thumbnail overview grid. The N key opens a speaker notes drawer with a live presentation timer you can start, pause and reset, and F toggles fullscreen.
-
-### Is the Project Post Launch Case Study Deck free to use?
-The Project Post Launch Case Study Deck is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and adapt it for yourself at no cost. Commercial use, client work and the demo source code require Pro, which also unlocks the full prompts for Pro templates.
+### Which kind of team is the Project Post Launch Case Study Deck template made for?
+The Project Post Launch Case Study Deck template suits staff engineers, senior product managers, design leads and engineering managers preparing quarterly impact reviews or promotion packets. Its Swiss grid, restrained density and analytical tone are built for leadership reviews where ownership, hard trade-offs and verified post-launch metrics matter. The default content is fictional sample data, so swap in your own project before presenting.
 
 ### How do I build a project post launch case study deck template with AI?
 Copy the prompt from this page or run npx vibefather add project-post-launch-case-study-deck, replace [PROJECT_NAME], [ORG_NAME], [PRESENTER_NAME] and [HEADLINE_WIN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the prompt from this page or run npx vibefather add project-post-launch-cas
 The Realtime Search Index — Engineering Launch Review case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Project Post Launch Case Study Deck template use?
-Project Post Launch Case Study Deck is a single-page website template tailored for showcasing work and pitch deck, built with Tailwind CSS, React and Vite and custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Project Post Launch Case Study Deck is a single-page website template tailored for showcasing work and pitch deck, built with React, Tailwind CSS and Vite and custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Project Post Launch Case Study Deck template for a client or a business?
 The Project Post Launch Case Study Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

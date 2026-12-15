@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A small-batch pottery studio: set BRAND and STUDIO_REGION to your workshop, swap the six SKUs for your dinnerware lines, and set LEAD_TIME to your real kiln turnaround.
-- A restaurant supply wholesaler: rewrite the glaze swatches as your finishes, adjust the three volume tiers to your case pricing, and point TRADE_EMAIL at your procurement desk.
-- A hospitality procurement team: keep the Quick-Order by SKU matrix, replace the sample trade partner with your house account, and edit the line sheet to match your PO format.
-- A boutique tableware brand: use HERO_HEADLINE for your own trade positioning, replace the studio photography with your catalog shots, and link the quote basket to your order inbox.
+- A small-batch pottery studio: set BRAND to your workshop, STUDIO_REGION to your cities, and swap the six SKUs and glaze swatches for your own case packs and finishes.
+- A restaurant supply distributor: keep the Quick-Order by SKU matrix, replace the ceramics SKUs with your tableware lines, and set LEAD_TIME to your delivery window.
+- A hospitality procurement team demo: use the Mock Trade Account sign-in to show Net-30 terms and the Request-a-Quote basket before a buyer meeting.
+- A boutique wholesale brand: rewrite HERO_HEADLINE for your category, point TRADE_EMAIL at your trade desk, and replace the studio photography with your own product shots.
 
 ## FAQ
 
-### How does the volume case-pack pricing and MOQ work on the B2B Wholesale Catalog Website?
-The B2B Wholesale Catalog Website template shows three volume tiers for each SKU: 1–4 cases, 5–14 cases, and 15 or more cases. Unit and case costs recalculate live as buyers change quantities, and the Quick-Order by SKU matrix validates minimum order quantities before anything is added. The pricing tiers, case-pack counts and MOQs sit in the content file, so you replace them with your own wholesale terms.
+### How does the MOQ tier pricing work in the B2B Wholesale Catalog Website template?
+The B2B Wholesale Catalog Website template gives each of its six stoneware SKUs three volume case-pack tiers: 1–4 cases, 5–14 cases and 15+ cases. Entering a case quantity in the catalog or the Quick-Order by SKU matrix recalculates the unit cost and the full case cost live, so hospitality buyers see the price break before they add anything to the quote basket.
 
-### Can the B2B Wholesale Catalog Website template handle trade accounts and Net-30 terms?
-Yes. The B2B Wholesale Catalog Website template includes a Trade Account Bar where buyers toggle between a Guest Catalog View and a one-click Mock Trade Account sign-in. Signing in as a trade partner unlocks trade pricing, Net-30 invoicing and priority firing allocation, and the choice is remembered in the browser. The sample buyer profile is fictional, so swap in your own account details and terms in the content file.
+### Can I change the brand name, studio region and lead time in the wholesale catalog template?
+Yes. The B2B Wholesale Catalog Website template is driven by five variables: BRAND, STUDIO_REGION, HERO_HEADLINE, LEAD_TIME and TRADE_EMAIL. Set BRAND to your workshop name, STUDIO_REGION to your cities, LEAD_TIME to your firing dispatch window and TRADE_EMAIL to your trade desk address. The prompt asks you to rewrite every headline, paragraph, label and image for your values while keeping the layout, colors, type and motion.
 
-### How do buyers request a quote or submit a purchase order on this wholesale catalog?
-Buyers add cases through the Quick-Order by SKU matrix, then open the slide-over Request-a-Quote basket. The basket shows total pieces, a pallet weight estimate, Net-30 eligibility and a PO submission confirmation. The B2B Wholesale Catalog Website template has no backend, so the confirmation is a front-end step; connect it to your trade desk email or ordering system if you need requests to arrive somewhere.
+### What does the trade account sign-in do on this wholesale catalog website?
+The B2B Wholesale Catalog Website template includes a Trade Account Bar that toggles between Guest Catalog View and a one-click Mock Trade Account sign-in, kept in localStorage. Signing in as a trade partner unlocks 15% trade pricing, Net-30 invoicing and priority kiln firing allocation. The basket then shows Net-30 eligibility and a PO submission confirmation, which is useful for showing restaurant procurement directors how ordering works.
 
-### Can I print or save a wholesale line sheet from the B2B Wholesale Catalog Website template?
-The B2B Wholesale Catalog Website template includes a dedicated Print Line Sheet action backed by a print stylesheet. It produces a clean multi-row specification sheet with navigation hidden, so buyers can save it as a PDF from the browser print dialog. The line sheet pulls the same SKU names, dimensions, case-pack counts and tier pricing shown in the catalog.
+### How do buyers order by SKU and print a line sheet in the B2B Wholesale Catalog Website template?
+The Quick-Order by SKU matrix lets buyers search or filter by codes such as KK-101 and type case quantities into tabular rows, with live MOQ validation and one click to add all cases to the quote basket. The basket slide-over totals pieces and pallet weight, and the Print Line Sheet view produces a clean wholesale specification sheet through a dedicated print stylesheet that hides navigation.
 
-### How do I adapt the B2B Wholesale Catalog Website template to my own ceramics or tableware brand?
-Set BRAND, STUDIO_REGION, HERO_HEADLINE, LEAD_TIME and TRADE_EMAIL to your workshop, then rewrite the collection copy, glaze swatches and the six SKUs with your own dimensions, case packs, MOQs and tier prices. Replace the studio photographs with your own product shots and update the sample trade partner details. All copy and product data live in one content file, so the components stay untouched.
+### Can I use the B2B Wholesale Catalog Website template for a client project or my own ceramics business?
+The B2B Wholesale Catalog Website template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. The template is built for ceramics workshops, hospitality tableware suppliers and boutique wholesale brands.
 
 ### How do I build a B2B wholesale catalog website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add b2b-wholesale-catalog-website, replace [BRAND], [STUDIO_REGION], [HERO_HEADLINE] and [LEAD_TIME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add b2b-wholesal
 The Artisanal stoneware hospitality wholesale case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Nordic porcelain restaurant supply case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the B2B Wholesale Catalog Website template use?
-B2B Wholesale Catalog Website is a single-page website template tailored for promote brand and sell products, built with Tailwind CSS, React and Vite and micro-interactions, print pdf and tabs. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+B2B Wholesale Catalog Website is a single-page website template tailored for promote brand and sell products, built with React, Tailwind CSS and Vite and micro-interactions, print pdf and tabs. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the B2B Wholesale Catalog Website template free to use?
 B2B Wholesale Catalog Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

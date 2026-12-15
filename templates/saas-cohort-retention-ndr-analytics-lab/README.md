@@ -12,7 +12,7 @@ A daylight Swiss executive finance and RevOps analytics console for SaaS founder
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [WebApp](../../types/webapp.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Data Viz, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Series B SaaS finance team: set [BRAND] to your company, [COMPANY_BADGE] to your ARR and segment, and load your own cohort table before the next board meeting.
-- A RevOps consultancy: relabel the segments to match each client's tiers, then use the Copy Board Packet Summary output as the starting point for quarterly retention reviews.
-- A venture investor benchmarking subscription businesses: swap the cohort datasets for portfolio company figures and compare Enterprise against Self-Serve PLG retention side by side.
-- A PLG startup founder: set [DEFAULT_SEGMENT] to Self-Serve PLG so the heatmap opens on signup cohorts, and use the LTV:CAC simulator to test payback assumptions.
+- A venture fund's portfolio review: set BRAND to your fund, load each portfolio company's cohorts as a segment and use the board packet export for partner meetings.
+- A RevOps team's monthly review: set DEFAULT_SEGMENT to Mid-Market, drop in your live cohort rows and use the ARR bridge to explain expansion and churn to sales leadership.
+- A PLG startup's investor update: set COMPANY_BADGE to your ARR figure and PERIOD_LABEL to your cohort window, then export the CSV for your data room.
+- A finance consultant's client deliverable: set BRAND per client, replace the sample cohorts with theirs and hand over the Markdown board summary as the readout.
 
 ## FAQ
 
 ### What does the SaaS Cohort Retention NDR Analytics Lab template actually show on screen?
-The SaaS Cohort Retention NDR Analytics Lab template shows a 12-cohort by 12-month triangular retention heatmap with a decay curve, a monthly ARR bridge waterfall covering new, expansion, contraction and churn, and a live retention sensitivity and LTV:CAC payback what-if simulator. A header pill carries your workspace summary and a period label marks the cohort window.
+The SaaS Cohort Retention NDR Analytics Lab template is a single-page executive finance console. It shows a 12-cohort by 12-month triangular retention heatmap with a decay curve, toggleable between Net Dollar Retention and Logo Retention across All Segments, Enterprise, Mid-Market and Self-Serve PLG. Below that sit a monthly ARR bridge waterfall for New, Expansion, Contraction and Churn, a live retention sensitivity and LTV:CAC payback what-if simulator, and export buttons for a Markdown board packet and cohort CSV.
 
-### How do I change the brand name and workspace figures in this SaaS finance dashboard?
-Set [BRAND] to your company or product name, [COMPANY_BADGE] to your own ARR summary pill such as your segment and ARR figure, [PERIOD_LABEL] to your cohort window wording, and [DEFAULT_SEGMENT] to whichever segment opens first. The template keeps copy in one content file, so you rewrite headlines and labels there without touching the layout.
+### How do I put my own company numbers into the retention heatmap and ARR waterfall?
+The SaaS Cohort Retention NDR Analytics Lab template ships with four deterministic segment cohort datasets written in TypeScript. Replace those arrays with your own monthly cohort rows for All Segments, Enterprise, Mid-Market and Self-Serve PLG, and the heatmap, decay curve, ARR bridge and LTV:CAC simulator recalculate from them. Set BRAND, COMPANY_BADGE and PERIOD_LABEL in the content file to match your workspace before you share the page.
 
-### Can I export the cohort data and a board summary from the analytics console?
-Yes. The SaaS Cohort Retention NDR Analytics Lab template includes one-click Copy Board Packet Summary, which produces Markdown you can paste into a board document, and a Download Cohort CSV export for the retention table. Both generators run client-side in TypeScript, so the numbers come from the datasets loaded in the page rather than from a server.
+### Can I use the LTV:CAC simulator to test retention assumptions before a board meeting?
+Yes. The Retention Sensitivity and LTV:CAC Payback What-If Simulator in the SaaS Cohort Retention NDR Analytics Lab template lets you adjust retention and payback inputs and watch the calculated outputs update live in the browser. You can then use Copy Board Packet Summary to produce a Markdown write-up of the current view and Download Cohort CSV to take the underlying table into your own spreadsheet or deck.
 
-### Which segments can I compare in the retention heatmap?
-The heatmap switches between All Segments, Enterprise, Mid-Market and Self-Serve PLG, and toggles between Net Dollar Retention percentage and Logo Retention percentage. Each segment carries its own cohort dataset, so you can show enterprise durability next to self-serve churn in the same board packet without rebuilding the chart.
+### Who is this SaaS finance console template meant for?
+The SaaS Cohort Retention NDR Analytics Lab template is built for SaaS CEOs, VPs of Finance and CFOs, RevOps directors and venture investors who need to inspect subscription durability. It suits anyone preparing a board packet around net dollar retention, expansion, contraction and churn, or benchmarking B2B cohort health across enterprise, mid-market and self-serve segments. It is a Pro template, so client and commercial use is covered.
 
-### Do I need a backend or database to run this retention and NDR workbench?
-No. The SaaS Cohort Retention NDR Analytics Lab template builds to static files with Vite, and all cohort datasets, ARR waterfall calculations and LTV:CAC sensitivity math run deterministically in the browser. There is no server code and no external API, which makes it straightforward to host as a static site or open locally for a finance review.
+### Do I need a backend or database to run the cohort analytics template?
+No. The SaaS Cohort Retention NDR Analytics Lab template builds to static files with Vite, and all cohort data, ARR waterfall math, LTV:CAC sensitivity calculations and the CSV and Markdown generators run client-side in TypeScript. There is no server code and no external API, so you can host the built output on any static host and load your own cohort numbers directly in the content and data files.
 
 ### How do I build a SaaS cohort retention NDR analytics lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add saas-cohort-retention-ndr-analytics-lab, replace [BRAND], [COMPANY_BADGE], [PERIOD_LABEL] and [DEFAULT_SEGMENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add saas-cohort-
 The CohortLedger — SaaS NDR & Retention Console case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the SaaS Cohort Retention NDR Analytics Lab website template use?
-SaaS Cohort Retention NDR Analytics Lab is a single-page website template tailored for investor and analytics, built with Tailwind CSS, React and Vite and interactive diagram, data viz and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+SaaS Cohort Retention NDR Analytics Lab is a single-page website template tailored for investor and analytics, built with React, Tailwind CSS and Vite and interactive diagram, data viz and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the SaaS Cohort Retention NDR Analytics Lab website template free to use?
 SaaS Cohort Retention NDR Analytics Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

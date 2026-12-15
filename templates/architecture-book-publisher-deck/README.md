@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent art-book imprint: set BRAND to your press, swap SEASON_LIST for your list title and replace the monograph spotlight cards with your own titles and cover craft.
-- An architecture studio commissioning a monograph: use the deck to pitch your own book, set PRINT_CRAFT to your binding and paper and adjust the print-run model to your edition size.
-- A museum bookstore buyer's presentation: keep the distribution badge for your shop count and rewrite the seasonal spreads to show the titles you plan to stock.
-- A print-edition patron campaign: point the collector pre-order modeler at your tier prices and replace the binding visualizer defaults with the stock you have actually quoted.
+- An independent art-press imprint: set [BRAND] to your press, swap the seasonal monograph spreads for your own titles and point the pre-order modeler at your collector tier.
+- A museum bookstore buyer pitch: keep the binding visualizer, set [DIST_BADGE] to the shops you already supply and replace the print-run figures with the edition you are quoting.
+- An architectural studio commissioning a monograph: change [PRINT_CRAFT] to your trim and paper, and use the spine-width readout to settle page count before signing off.
+- A photography or design book publisher: keep the deck structure, replace the architecture spreads with your own catalog images and set [SEASON_LIST] to your list name.
 
 ## FAQ
 
-### What does the interactive binding and paper spec visualizer on Slide 04 actually calculate?
-The Slide 04 Swiss Lay-Flat Binding & Offset Paper GSM Spec Visualizer on the Architecture Book Publisher Deck toggles between Exposed Smyth-Sewn, Quarter-Cloth Hardcover and Japanese Stab Binding, then slides Page Count from 160 to 480 pp and Paper Stock from 115 to 170 gsm. It returns Spine Width in mm, Book Weight in g and Lay-Flat Angle, so a museum bookstore buyer can see how a thinner stock changes the physical book.
+### How does the interactive Swiss binding and paper GSM visualizer work in this architecture book publisher deck?
+Slide 04 of the Architecture Book Publisher Deck is a Swiss Lay-Flat Binding & Offset Paper GSM Spec Visualizer. You toggle between Exposed Smyth-Sewn, Quarter-Cloth Hardcover and Japanese Stab Binding, then slide Page Count from 160 to 480 pp and Paper Stock from 115 to 170 gsm. The SVG recalculates Spine Width in mm, Book Weight in grams and Lay-Flat Angle so buyers see the physical book change as specs move.
 
-### How do I change the publisher name, season and print spec in the Architecture Book Publisher Deck?
-The Architecture Book Publisher Deck keeps all copy in one content file keyed by section, so you replace BRAND, BRAND_SLUG, SEASON_LIST, PRINT_CRAFT and DIST_BADGE there and every headline, label and contact email follows. The defaults are Quarto & Spine, Autumn Edition · Architectural Monographs, Tritone Offset · Exposed Linen Spine · 150 gsm and 58 Museum Bookshops · Editions of 2,500, so rewrite the surrounding paragraphs to match your own press.
+### Can I use the Architecture Book Publisher Deck for a client's publishing catalog or a paid project?
+Commercial and client use of the Architecture Book Publisher Deck requires Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, while the full prompt and the source code of the demos come with Pro membership. A publisher's seasonal catalog built for a paying client falls under Pro.
 
-### Can I use the Architecture Book Publisher Deck for a real publisher's seasonal catalog?
-The Architecture Book Publisher Deck is a Pro template, and commercial and client use needs Pro, so a working press can present a seasonal catalog with it. Pro membership shows the full prompt and comes with the source code of the demos. Before you send it to distributors, replace the invented press details and the print-run model figures with your own quoted costs and edition sizes.
+### What is the print-run economics and collector edition pre-order modeler on this deck?
+The Architecture Book Publisher Deck includes a live Offset Print-Run & Patron Pre-Order Margin Modeler. It lets you show unit economics for a physical monograph run alongside a collector edition pre-order tier, so museum bookstore buyers and print-edition patrons see cost, margin and pre-order figures in the deck itself rather than in a separate spreadsheet. You set the numbers in the content file.
 
-### How does the print-run and collector pre-order modeler work in the Architecture Book Publisher Deck?
-The Architecture Book Publisher Deck includes a live Offset Print-Run & Collector Edition Pre-Order Modeler that turns your run size and pre-order inputs into margin figures on the slide. It runs entirely in the browser with no backend, so the numbers are yours to set. Use it to show distributors and patrons how an edition of 2,500 and a smaller collector run compare before you commit to print.
+### How do I change the publisher name, season title and distribution badge in the Architecture Book Publisher Deck?
+Set [BRAND] to your press name, [BRAND_SLUG] to your domain handle for the trade catalog email, [SEASON_LIST] to your catalog season without calendar years, [PRINT_CRAFT] to your core print spec and [DIST_BADGE] to your bookshop reach. Keep all copy in one content file keyed by section, then rewrite every headline, paragraph and label to match your values while keeping the layout and tone.
 
-### How do I navigate the Architecture Book Publisher Deck during a pitch, and what is the keyboard grid for?
-The Architecture Book Publisher Deck is a 16:9 presentation stage driven by the keyboard: left and right arrows and Space move between the 10 slides, Home and End jump to the first and last, G opens the Slide Overview Grid and N shows Presenter Notes. On a 390x844 phone the slides stack vertically, so the same deck reads as a scrolling catalog page.
+### Which keys navigate the slides in the Architecture Book Publisher Deck, and is there a grid or presenter view?
+The Architecture Book Publisher Deck supports Left and Right arrows, Space, Home and End for moving between the 10 slides. Press G for the Slide Overview Grid and N for Presenter Notes. On a 390x844 mobile viewport the deck stacks vertically instead of running the fixed 16:9 stage. The keyboard controls suit presenting to museum bookstore buyers from a laptop.
 
 ### How do I build an architecture book publisher deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architecture-book-publisher-deck, replace [BRAND], [BRAND_SLUG], [SEASON_LIST] and [PRINT_CRAFT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add architecture
 The Quarto & Spine — Architectural Monograph Press case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Architecture Book Publisher Deck template use?
-Architecture Book Publisher Deck is a single-page website template tailored for pitch deck and media, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Architecture Book Publisher Deck is a single-page website template tailored for pitch deck and media, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Architecture Book Publisher Deck template free to use?
 Architecture Book Publisher Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -98,7 +98,7 @@ Copy the prompt from this page or run npx vibefather add neo-brutalist-blog-and-
 The Writer and illustrator case was built by MiniMax M4 in MiniMax Code; the Writer and illustrator case was built by Claude Opus 5.5 in Cursor; the Food writer and printmaker case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Neo-Brutalist Blog and Portfolio website template use?
-Neo-Brutalist Blog and Portfolio is a 3-page website template tailored for personal branding and showcasing work, built with Plain HTML and scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Neo-Brutalist Blog and Portfolio is a 3-page website template tailored for showcasing work and personal branding, built with Plain HTML and scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Neo-Brutalist Blog and Portfolio website template for a client or a business?
 The Neo-Brutalist Blog and Portfolio website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

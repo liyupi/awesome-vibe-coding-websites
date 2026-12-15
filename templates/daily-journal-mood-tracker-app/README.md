@@ -53,7 +53,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A therapist or coach sharing a reflection tool: set BRAND to your practice name, keep the five moods, and rewrite the twelve prompts around your session themes.
+- A wellness creator building a habit tracker: repurpose the habit tags for your own routines and use the correlation card to show which habits pair with good days.
+- An indie founder shipping a private journal: set GREETING_NAME as a placeholder, adjust DAILY_GOAL_WORDS, and point the JSON export at your own backup instructions.
+- A mobile product designer testing a PWA: keep the zero-bezel shell and 440px desktop column, then swap the botanical mood glyphs for your own icon set.
+
 ## FAQ
+
+### How do I change the mood labels and habits in the Daily Journal Mood Tracker App?
+The Daily Journal Mood Tracker App ships with five botanical mood tokens (Radiant, Grounded, Reflective, Stretched, Weary) and eight habit tags, including Deep Work, Walk and Good Sleep. The prompt keeps all copy in one content file keyed by section, so you can rename moods, add or drop habits and rewrite the reflection prompts without touching layout or motion. Ask your AI agent to update that content file and keep the same tone.
+
+### Where does the Daily Journal Mood Tracker App store journal entries, and can I export them?
+The Daily Journal Mood Tracker App saves every entry to localStorage in the browser, so the journal stays private and works offline with no backend or external API. A JSON Export button in the top header lets you download a backup of your entries, and the Insights tab includes a one-click JSON journal backup export as well. Restoring means writing entries back into the same browser storage.
+
+### What does the 12-week mood heatmap in the Daily Journal Mood Tracker App show?
+The Insights tab of the Daily Journal Mood Tracker App renders a 12-week SVG Mood Mosaic Heatmap of 84 color-coded day tiles. Tapping any tile previews that day's mood, energy level, habit tags and a note snippet, and saving a Today entry updates the latest tile and the Insights counts immediately. Mood distribution bars and top habit-to-mood correlations sit alongside it.
+
+### Can I rename the app and greeting in the Daily Journal Mood Tracker App?
+Yes. The Daily Journal Mood Tracker App exposes four variables: BRAND for the app name, GREETING_NAME for the first name in the quiet daily greeting, DEFAULT_PROMPT for the starter reflection question, and DAILY_GOAL_WORDS for the soft writing target badge. Set them before you generate, then rewrite any headline or label that still references the default values so the copy stays consistent.
+
+### Is the Daily Journal Mood Tracker App prompt free to use?
+The Daily Journal Mood Tracker App prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the source code of the live demos require a VibeFather Pro license. The page shows the brief, stack and variables publicly, and Pro members see the full prompt. Two demos, FolioDay and Sunnote, were built from it with Gemini 4 Neon and MiniMax M4.
 
 ### How do I build a daily journal mood tracker app template with AI?
 Copy the prompt from this page or run npx vibefather add daily-journal-mood-tracker-app, replace [BRAND], [GREETING_NAME], [DAILY_GOAL_WORDS] and [DEFAULT_PROMPT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -62,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add daily-journal-mood-trac
 The Sunnote — Botanical Mood Journal case was built by MiniMax M4 in MiniMax Code; the FolioDay — Mindful Reflection PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Daily Journal Mood Tracker App template use?
-Daily Journal Mood Tracker App is a single-page website template tailored for personal branding and fun & play, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Daily Journal Mood Tracker App is a single-page website template tailored for fun & play and personal branding, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Daily Journal Mood Tracker App template for a client or a business?
 The Daily Journal Mood Tracker App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A medical director moving into industry: set the candidate variables to your own name, title and therapeutic area, then replace the trial matrix rows with your own Phase I to III programs.
-- A clinical operations lead: keep the dossier view and swap the regulatory milestone column for site activation and enrollment metrics that hiring committees ask about.
-- A biotech board advisor: trim the trial ledger and lead with the advisory board credentials and peer-reviewed publications sections to present a governance-focused profile.
-- A life-sciences recruiter: reuse the plain-text ATS export as a formatting reference when submitting candidates to client applicant tracking systems.
+- A medical director moving into industry: set the candidate name and role title, then rewrite the trial matrix rows with your own Phase I-III studies and regulatory milestones.
+- A clinical operations lead: keep the dossier layout, swap the trial matrix for site activation and enrollment metrics, and lead with operational achievements in the summary.
+- A regulatory affairs executive: keep the ATS print view, replace the trial portfolio with submission and approval history, and list advisory board roles under credentials.
+- A biotech board candidate: use the interactive dossier to show program impact summaries and publications, and set the location note to your board travel and mobility.
 
 ## FAQ
 
-### How does the print view of the Biotech Clinical Director ATS Resume template work for job applications?
-The Biotech Clinical Director ATS Resume template includes an ATS Print View mode that lays the same content out as a single-column document with clean headings and bullet lists. A print stylesheet hides the interactive controls so Export PDF, or your browser's print command, produces a one- to two-page executive PDF that recruiter systems can parse.
+### How does the Biotech Clinical Director ATS Resume template keep my resume readable for recruiting software?
+The Biotech Clinical Director ATS Resume template includes a dedicated ATS Print View that lays the resume out as a single-column document with plain headings and bullet lists, so recruiter parsers read the sections in order. A Copy Plain-Text ATS button also produces a clean plain-text version of the resume straight to your clipboard, with a confirmation toast when it is copied.
 
-### What is the Phase I to III clinical trial portfolio matrix and how do I edit it?
-The Phase I to III trial portfolio matrix is a filterable table in the Interactive Dossier view on the Biotech Clinical Director ATS Resume template. It lists therapeutic areas, global site counts, enrollment cohorts and IND, NDA and BLA regulatory milestones. The template ships with no pre-set variables, so you edit the trial rows, filter labels and milestone entries in the content file to match your own programs.
+### What is the Phase I-III clinical trial portfolio matrix and how do I filter it?
+The Phase I-III clinical trial portfolio matrix is the interactive table in the Biotech Clinical Director ATS Resume template. It lists each trial with its therapeutic area, global site count, enrollment cohort and IND/NDA/BLA regulatory milestones. A therapeutic domain filter narrows the table to one area, and each row expands into a program impact summary. You replace the sample rows with your own trials in the content file.
 
-### Can I use the Biotech Clinical Director ATS Resume template for a client or a paid job board?
-The Biotech Clinical Director ATS Resume template is a Pro template, so commercial and client use requires Pro. Pro also gives you the full prompt and the source code of the demos. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, which does not cover client work.
+### Can I export the Biotech Clinical Director ATS Resume as a PDF for job applications?
+Yes. The Biotech Clinical Director ATS Resume template has an Export PDF utility that calls the browser print dialog, and its print stylesheet hides the interactive dossier chrome so the output is a clean one-to-two page executive PDF. Switch to ATS Print View first if you want the single-column layout in the exported file rather than the interactive dossier.
 
-### How do I change the candidate name, role title and therapeutic focus in the template?
-The Biotech Clinical Director ATS Resume template is driven by a small set of variables: candidate name, role title, location and mobility note, professional email, and primary therapeutic area. You set these in the content file, then rewrite the headline, summary, trial rows, publications and advisory board entries so the copy matches the new person rather than the default clinical executive persona.
+### Who is the Biotech Clinical Director ATS Resume template designed for?
+The Biotech Clinical Director ATS Resume template suits clinical development executives: VPs of Clinical Development, Medical Directors, Clinical Operations Leads and similar biotech leadership roles. It is built to show Phase I-III trial leadership, regulatory approval history and peer-reviewed publications to executive search partners, Chief Medical Officers and clinical-stage biopharma boards, in both an interactive dossier and an ATS-safe resume.
 
-### Which AI coding agents can build the Biotech Clinical Director ATS Resume site?
-The Biotech Clinical Director ATS Resume demo was built by Gemini 4 Neon in Antigravity. The published prompt is written for an AI coding agent and works with tools such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI. You can also add the template to a project with the command npx vibefather add biotech-clinical-director-ats-resume.
+### What do I need to change first to make the Biotech Clinical Director ATS Resume my own?
+Start with the variables: set the candidate name, role title, location and mobility note, professional email and primary therapeutic area. The Biotech Clinical Director ATS Resume template keeps all copy in one content file, so you then rewrite the summary, trial matrix rows, leadership chronology and publications for your own career. The layout, ivory and spruce palette and typography stay as they are.
 
 ### How do I build a biotech clinical director ATS resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add biotech-clinical-director-ats-resume, replace [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add biotech-clin
 The Dr. Clara Lindholm, MD PhD — Clinical Development Director case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Biotech Clinical Director ATS Resume template use?
-Biotech Clinical Director ATS Resume is a single-page website template tailored for job search and executive bio, built with Tailwind CSS, React and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Biotech Clinical Director ATS Resume is a single-page website template tailored for job search and executive bio, built with React, Tailwind CSS and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Biotech Clinical Director ATS Resume template free to use?
 Biotech Clinical Director ATS Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

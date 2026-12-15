@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent goldsmith: set BRAND and CITY to your studio, rewrite MATERIAL around your metals and stones, and replace the featured pieces with your current collection.
-- A keepsake and memorial jeweler: keep the engraving field and gift message, and rewrite the collection story and care details around personal remembrances.
-- A bridal jewelry designer: set COLLECTION to your wedding line and use the ring-size guide and gift wrapping as the main path for couples and gift buyers.
-- A small design-led retailer: raise SHIP_FREE to match your own threshold and adjust the announcement bar, cart shipping message and checkout review copy to fit.
+- A goldsmith selling one signature collection: set BRAND and COLLECTION, swap MATERIAL for your own metal and stone story, and keep the ring-size guide.
+- A keepsake and memorial jewelry maker: rewrite engraving and gift message copy, and feature personalized pieces first in the shop grid.
+- A bridal studio: set COLLECTION to your wedding line, adjust SHIP_FREE, and use gift wrapping for bridal party orders.
+- A designer launching a small drop: replace the six studio photographs with your own pieces and set CITY to your studio location.
 
 ## FAQ
 
+### Is there a jewelry store website template I can build with AI?
+Yes. The Jewelry Online Store template on VibeFather is a four-page storefront prompt you hand to an AI coding agent. It includes a campaign home page, a filterable collection page, product pages with sizing and engraving, and a three-step mock checkout. The demos were built by Kimi K3.1 Pro, DeepSeek V4.1 Flash and Gemini 4 Neon, so you can compare how each handled the same brief before starting.
+
 ### How do I add engraving and gift wrapping to a jewelry website built with AI?
-The Jewelry Online Store template already includes both. On each product page, the engraving field adds a personalization charge and shows a live preview, while the gift options add a gift wrap charge per line plus a gift message. The cart drawer recalculates personalization, gift wrap, quantities, shipping and the order total, and persists selections in localStorage. To adapt them, change the engraving and gift wrap labels and copy in the centralized content file.
+The Jewelry Online Store template already includes both. Each product page has an engraving field with a live preview that adds $25, and gift options with a wrapping charge of $8 per line plus a gift message. The cart drawer recalculates personalization, wrapping, quantity, shipping and the order total. To adapt it, change the engraving and gift copy in the centralized content file so the wording matches your studio.
 
-### Can shoppers filter jewelry by metal and stone in this template?
-Yes. The collection page combines metal and stone filters, sorts by price or name, shows live result counts, and recovers from an empty filter combination. The filters read from the same centralized product data, so adding a piece with its metal and stone values makes it appear in the right filter results. You can rename the filter labels or add values in the content file without touching the layout.
+### Can the Jewelry Online Store template take real payments and send orders?
+No. The Jewelry Online Store template is entirely static and its checkout is a labeled mock confirmation. It moves through details, delivery and review but never collects card details, sends an order or takes payment. It suits independent jewelers who want a polished shopping journey and a cart that persists in the browser, and you would connect a real checkout separately if you need one.
 
-### Does the Jewelry Online Store template take real payments or send orders?
-No. Checkout moves through details, delivery and review before producing an explicitly labeled mock confirmation. The template never collects card details, sends an order or takes payment, and everything runs in the browser with no backend. That makes it a complete static shopping journey for showing a collection, but you would connect a real payment and order system separately if you need to sell.
+### How do I change the brand name, city and shipping threshold in the Jewelry Online Store template?
+Set the BRAND, CITY, MATERIAL, COLLECTION and SHIP_FREE variables before you run the prompt. BRAND drives the wordmark, page titles, derived email domain and cart storage keys; CITY appears in the studio story and footer; SHIP_FREE sets the free shipping threshold used in the announcement, cart progress and checkout review. Then rewrite the centralized content file so products, filters and policies follow the same values.
 
-### How do I change the brand name, city and collection in the Jewelry Online Store template?
-Set the BRAND, CITY, COLLECTION and MATERIAL variables to your own values, then rewrite the centralized content file so headlines, product notes, policies and page copy match. The derived email domain, localStorage keys and document titles follow the brand name. The default content is an invented gold-and-silver studio, so replace it with your real studio story, materials and shipping threshold.
-
-### Is there a jewelry store website template I can customize for my own studio?
-The Jewelry Online Store template on VibeFather is a four-page storefront built for independent jewelers and small design-led studios. It includes a campaign home page, a filterable collection, product pages with galleries, ring sizing, engraving and gift options, a persistent cart drawer and a three-step mock checkout. You customize it through the BRAND, CITY, MATERIAL, SHIP_FREE and COLLECTION variables and the centralized content file. Commercial and client use needs Pro.
+### Can I use the Jewelry Online Store template for a client's jewelry shop?
+Commercial and client use of the Jewelry Online Store template needs Pro. The brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. Pro members can adapt the template for a client and change the variables and content file to match the shop.
 
 ### How do I build a jewelry online store template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add jewelry-online-store, replace [BRAND], [CITY], [COLLECTION] and [MATERIAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add jewelry-onli
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Quiet fine jewelry case was built by Kimi K3.1 Pro in Kimi Code; the Warm modern keepsakes case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Jewelry Online Store template use?
-Jewelry Online Store is a 4-page website template tailored for selling online and creative, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Jewelry Online Store is a 4-page website template tailored for selling online and creative, built with React, Tailwind CSS and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Jewelry Online Store template free to use?
 Jewelry Online Store is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -77,52 +77,52 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/handcrafted-classical-guitar-luthier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/handcrafted-classical-guitar-luthier/d59591df-6ed9-443e-8fa3-ccf37745ec39/shot_desktop.5a0039d923.webp" width="100%" alt="Handcrafted Classical Guitar Luthier website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/handcrafted-classical-guitar-luthier">Handcrafted Classical Guitar Luthier</a></b> <sup>PRO</sup><br>
+<sub>Real-photo bespoke classical guitar luthier atelier with tonewood bracing configurator and playable Web Audio nylon strings.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/handcrafted-classical-guitar-luthier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/handcrafted-classical-guitar-luthier/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/audiobook-chapter-player-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/audiobook-chapter-player-mobile-app/5e04fd83-e364-4a95-a8fa-c91900401a6e/shot_desktop.c91ce67aac.webp" width="100%" alt="Audiobook Chapter Player Mobile App website template — live demo built by MiniMax M4 and Kimi K3.1 Pro"></a><br>
 <b><a href="../templates/audiobook-chapter-player-mobile-app">Audiobook Chapter Player Mobile App</a></b><br>
 <sub>Mobile-first audiobook library &amp; chapter player PWA with Web Audio previews, speed/sleep controls, clip bookmarks, and shelves.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/audiobook-chapter-player-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/audiobook-chapter-player-mobile-app/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/artisanal-sourdough-bakery-mill-house/9659af5d-7892-4ce7-89d1-80b1db2a786d/shot_desktop.06974bf10f.webp" width="100%" alt="Artisanal Sourdough Bakery Mill House website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/artisanal-sourdough-bakery-mill-house">Artisanal Sourdough Bakery Mill House</a></b> <sup>PRO</sup><br>
 <sub>Daylight editorial website for a stone-milled grain sourdough bakery with 4 real photos, live oven schedule, and loaf pre-order.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/artisanal-sourdough-bakery-mill-house/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/principal-product-designer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/principal-product-designer-resume/d8466171-dd38-46ea-9604-744fd501dcb9/shot_desktop.77afcb53ae.webp" width="100%" alt="Principal Product Designer Resume website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/principal-product-designer-resume">Principal Product Designer Resume</a></b> <sup>PRO</sup><br>
 <sub>Dual-mode interactive editorial designer resume and clean 1-page ATS print CV with case-study metrics drawer and token inspector.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/principal-product-designer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/principal-product-designer-resume/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/precision-fermentation-bio-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/precision-fermentation-bio-foundry/e1a88149-606d-42cd-8130-c74870b621e1/shot_desktop.eb2eed3986.webp" width="100%" alt="Precision Fermentation Bio-Foundry website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/precision-fermentation-bio-foundry">Precision Fermentation Bio-Foundry</a></b> <sup>PRO</sup><br>
 <sub>Warm scientific 16:9 precision fermentation bio-foundry pitch deck with interactive bioreactor scale cost-parity SVG and offtake modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/precision-fermentation-bio-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/precision-fermentation-bio-foundry/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/bean-to-bar-chocolate-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/bean-to-bar-chocolate-atelier/e57fa0c9-2101-4798-86c8-cca3e0304508/shot_desktop.93c6f269ef.webp" width="100%" alt="Bean-to-Bar Chocolate Atelier website template — live demo built by MiniMax M4, GLM-5.4, GPT-6.2 Sol and Kimi K3.1 Pro"></a><br>
 <b><a href="../templates/bean-to-bar-chocolate-atelier">Bean-to-Bar Chocolate Atelier</a></b> <sup>PRO</sup><br>
 <sub>Single-origin craft chocolate storefront with macro cacao photography, interactive SVG flavor radar, and tasting-flight builder.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/bean-to-bar-chocolate-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/bean-to-bar-chocolate-atelier/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/gongfu-tea-brewing-timer-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/gongfu-tea-brewing-timer-app/f2e06a19-2d34-490e-97dc-98e1af0825d8/shot_desktop.a293f1e678.webp" width="100%" alt="Gongfu Tea Brewing Timer App website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/gongfu-tea-brewing-timer-app">Gongfu Tea Brewing Timer App</a></b> <sup>PRO</sup><br>
 <sub>Zero-bezel ceramic and washi mobile PWA for gongfu tea steeping with leaf-ratio calculator, multi-infusion timer, and bowl chime.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/gongfu-tea-brewing-timer-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/gongfu-tea-brewing-timer-app/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/handcrafted-classical-guitar-luthier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/handcrafted-classical-guitar-luthier/d59591df-6ed9-443e-8fa3-ccf37745ec39/shot_desktop.5a0039d923.webp" width="100%" alt="Handcrafted Classical Guitar Luthier website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/handcrafted-classical-guitar-luthier">Handcrafted Classical Guitar Luthier</a></b> <sup>PRO</sup><br>
-<sub>Real-photo bespoke classical guitar luthier atelier with tonewood bracing configurator and playable Web Audio nylon strings.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/handcrafted-classical-guitar-luthier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/handcrafted-classical-guitar-luthier/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mechanical-morse-telegraph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/mechanical-morse-telegraph-lab/2f897b09-3945-454c-b066-c4d1400ae949/shot_desktop.1b4d7e5a0b.webp" width="100%" alt="Mechanical Morse Telegraph Lab website template — live demo built by Claude Opus 5.5"></a><br>

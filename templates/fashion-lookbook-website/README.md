@@ -12,7 +12,7 @@ A lookbook for an invented fashion label, built like a printed issue: near-monoc
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md), [Landing Page](../../types/landing-page.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Brutalist](../../styles/brutalist.md) |
+| Style | [Editorial](../../styles/editorial.md), [Brutalist](../../styles/brutalist.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
@@ -79,27 +79,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent womenswear label: set BRAND and COLLECTION to your line, replace the five looks per chapter with your own shoot and rewrite the garment credits.
-- A tailoring capsule studio: keep the deep green ACCENT from the second demo, tighten the collection notes into a fabric manifesto and list your own stockists.
-- An editorial photographer's portfolio: keep the sideways chapters but swap the spec card credits for shoot location, stylist and publication details.
-- A fashion design graduate showing a final collection: set SEASON to your show label, use one shoot in hard light and close with invented stockists replaced by your show contacts.
+- An independent womenswear label: set BRAND and COLLECTION to your line, replace the invented stockists with your real stores and rewrite the collection notes as your manifesto.
+- A tailoring capsule: use the deep green ACCENT shown in the second demo, swap the five looks for your jacket and trouser frames, and rewrite credits as cloth mill, cut and finishing.
+- A campaign photographer's portfolio: keep the chapter structure, replace the garment credits with shoot credits and set the campaign film placeholder to your own reel.
+- A seasonal menswear drop: set SEASON to your drop name, change the accent per season, and replace the stockists list with stockists carrying that drop.
 
 ## FAQ
 
-### How does the horizontal scroll work on the Fashion Lookbook Website?
-The Fashion Lookbook Website pins the viewport while you scroll down, and the chapters slide sideways across it. Chapter titles drift slower than the photographs, each frame carries its own inner parallax, and a thin accent line tracks progress. Under prefers-reduced-motion the chapters stack vertically with no pinning, so the issue still reads top to bottom.
+### How does the horizontal scroll work on the Fashion Lookbook Website template?
+The Fashion Lookbook Website template pins a full-height viewport while vertical scroll drives its chapters sideways. Chapter titles drift at a slower rate than the photographs, each frame carries its own inner parallax, and a thin accent line tracks progress through the book. Under prefers-reduced-motion the chapters stack vertically with no pinning and the whole issue still reads.
 
-### Can I change the accent color and label name on the Fashion Lookbook Website?
-Yes. The Fashion Lookbook Website keeps BRAND, ACCENT, SEASON and COLLECTION in one content file, so you set the label name, the season label and the single accent hex in one place and the whole issue re-inks: chapter numbers, progress line, play glyph, links and look tags. The second demo turns the same template into a tailoring capsule in deep green.
+### Can I change the accent color and collection name without touching the code?
+Yes. The Fashion Lookbook Website template keeps the label, collection, season and accent hex in one content file, and the accent is bound as a CSS variable. Change the accent and chapter numbers, the progress line, the play glyph, links and look tags all re-ink. The second demo turns the same issue into a tailoring capsule in deep green.
 
-### What do the look-detail overlays show when I click a photograph?
-Clicking any look in the Fashion Lookbook Website opens a full-screen overlay: the photograph at 3:4 on the left beside a code-drawn spec card of garment credits on the right, listing fabric, cut and finishing, with the look number in the accent color. The credits are invented sample copy, so replace them with your own garment details. Close with the X, Escape or the backdrop.
+### What do the look detail overlays show when a visitor clicks a photograph?
+Clicking any look in the Fashion Lookbook Website opens a full-screen overlay with the photograph at a 3:4 crop beside a code-drawn spec card of garment credits: fabric, cut and finishing, marked as invented sample copy. An accent look number sits above it, and the overlay closes on the X, Escape or a backdrop click.
 
-### Does the Fashion Lookbook Website include a campaign video?
-No. The Fashion Lookbook Website draws the campaign film slot in code as an honest placeholder: a graphite frame with an accent play triangle, the caption CAMPAIGN FILM — PLACEHOLDER and a subline saying no video ships with the demo. Clicking only nudges the glyph. To run real footage you would replace that drawn frame with your own video embed.
+### Does the Fashion Lookbook Website template include a real campaign video?
+No. The Fashion Lookbook Website template draws the campaign film slot in code as a graphite frame with an accent play triangle and the caption CAMPAIGN FILM — PLACEHOLDER, noting that no video ships with the demo. Clicking only nudges the glyph. To show a real film you would add your own video and replace that section.
 
-### How do I use the Fashion Lookbook Website for a client project?
-Commercial and client use of the Fashion Lookbook Website needs Pro, which also gives you the full prompt and the source code of the demos. Free access covers the brief, stack and variables publicly, and free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. Start by swapping BRAND, COLLECTION, SEASON and ACCENT, then replace the photographs and credits.
+### Can I use the Fashion Lookbook Website template for a client's fashion label?
+Commercial and client use of the Fashion Lookbook Website template needs Pro, which also includes the full prompt and the demo source code. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. The template is a Pro one, so its brief, stack and variables are public while the full prompt is for Pro members.
 
 ### How do I build a fashion lookbook website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fashion-lookbook-website, replace [BRAND], [COLLECTION], [SEASON] and [ACCENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -108,7 +108,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add fashion-look
 The Tailoring capsule label case was built by MiniMax M4 in MiniMax Code; the Fashion lookbook case was built by GLM-5.4 in ZCode; the Fashion lookbook case was built by GPT-6.2 Sol in Codex; the Tailoring capsule label case was built by Kimi K3.1 Pro in Kimi Code; the Tailoring capsule label case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Fashion lookbook case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Fashion Lookbook Website template use?
-Fashion Lookbook Website is a single-page website template tailored for showcasing work and product launches, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Fashion Lookbook Website is a single-page website template tailored for product launches and showcasing work, built with React, Tailwind CSS and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Fashion Lookbook Website template free to use?
 Fashion Lookbook Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

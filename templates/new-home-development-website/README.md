@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add new-home-dev
 The Linden Terrace (48 Townhomes) case was built by GPT-6.2 Sol in Codex; the Alder Row (48 Townhomes) case was built by Gemini 4 Neon in Antigravity; the Alder Row (48 Townhomes) case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the New Home Development Website template use?
-New Home Development Website is a single-page website template tailored for lead generation and showcasing work, built with Three.js, Tailwind CSS and React and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+New Home Development Website is a single-page website template tailored for showcasing work and lead generation, built with React, Tailwind CSS and Three.js and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the New Home Development Website template free to use?
 New Home Development Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

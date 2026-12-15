@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A landscape architecture studio: set BRAND to your practice, use CITY for your region, and swap the sauna photographs for garden pavilions and cold-plunge courtyards you have built.
-- A boutique retreat developer: keep the configurator but relabel footprint and heater options as cabin and suite layouts, and point QUEUE_BADGE at your current build slot.
-- A thermal wellness brand: replace TIMBER_NOTE with your material and ritual specification, and use the contrast timer as a guided guest session rather than a sales tool.
-- A prefab cabin maker: set BRAND_SLUG to your domain, rewrite the installed quote copy for your own prefab pricing, and add your electrical and wood-stove specs to the configurator.
+- A cold-plunge and sauna studio in a city: set CITY to your district, swap the forest photography for your pool room, and keep the contrast timer as a booking warm-up.
+- A landscape architecture practice: set BRAND to the studio, change TIMBER_NOTE to your material palette, and use the configurator to show garden pavilion footprints.
+- A boutique retreat developer: set QUEUE_BADGE to your build slots, replace the installed quote figures with your cabin packages, and link the allocation sheet to your sales team.
+- A timber joinery workshop: set BRAND_SLUG to your domain, rewrite the copy around your mortise joinery, and swap the four photographs for your own bench and hearth details.
 
 ## FAQ
 
 ### How does the cabin configurator on the Architectural Cedar Outdoor Sauna Studio template work?
-The Architectural Cedar Outdoor Sauna Studio template includes an interactive configurator where visitors choose cabin footprint, cladding, panoramic glazing and heater kW. Each choice updates a live orthographic floorplan SVG and an installed quote in dollars, so a prospective buyer can see dimensions and cost together before they ever contact the studio. The saved configurations persist in the browser through localStorage.
+The Architectural Cedar Outdoor Sauna Studio template includes an interactive Cabin Footprint, Cladding, Panoramic Glazing and Heater kW configurator. Visitors pick dimensions, cladding, glazing and heater power, and the page redraws a live orthographic floorplan as an SVG and updates an installed quote in dollars. Saved configurations sit in a client-side Site Allocation Sheet kept in localStorage, so a visitor can return to a shortlist of cabins.
 
-### Can I use the Architectural Cedar Outdoor Sauna Studio template for a client project or my own sauna business?
-The Architectural Cedar Outdoor Sauna Studio template is a Pro template on VibeFather, so commercial and client use requires Pro. Pro members see the full prompt, the brief, stack and variables publicly, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### What is the Hot-Cold Contrast Session Timer and can I change the chime?
+The Hot-Cold Contrast Session Timer on the Architectural Cedar Outdoor Sauna Studio template runs a guided hot-then-cold session and plays a copper singing-bowl transition chime between phases, synthesized in the browser with the Web Audio API. To change the chime, adjust the tone in the timer section of the content file. The timer runs entirely in the visitor's browser with no account or backend.
 
-### What should I change first in the Architectural Cedar Outdoor Sauna Studio template?
-Start with the variables: set BRAND to your sauna studio name, BRAND_SLUG to your lowercase domain handle for the inquiry email, CITY to your workshop region, TIMBER_NOTE to your core timber and joinery specification, and QUEUE_BADGE to your current millwork production queue. Then rewrite the headlines, paragraphs and labels for your own studio, keeping the same length, tone and structure.
+### Can I use the Architectural Cedar Outdoor Sauna Studio template for a client sauna or wellness business?
+The Architectural Cedar Outdoor Sauna Studio template is a Pro template, so commercial and client use is covered by Pro membership. Pro members see the full prompt and get the source code of the demos. Free prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. For a client, set BRAND, BRAND_SLUG, CITY, TIMBER_NOTE and QUEUE_BADGE to their studio details and rewrite the copy for their timber and joinery.
 
-### How do I add my own sauna photographs and pricing to the Architectural Cedar Outdoor Sauna Studio template?
-The Architectural Cedar Outdoor Sauna Studio template ships with four hosted real architectural photographs of the charred-cedar pavilion, hinoki bench interior, granite cold-plunge basin and wood-fired hearth. Replace those image paths in the content file with your own project photos, and update the installed quote figures in the configurator so the live floorplan and dollar total match your real prefab dimensions and heater specs.
+### How do I change the brand name, city and timber specification in the sauna studio template?
+The Architectural Cedar Outdoor Sauna Studio template exposes five variables: BRAND, BRAND_SLUG, CITY, TIMBER_NOTE and QUEUE_BADGE. BRAND is the studio name, BRAND_SLUG feeds the inquiry email address, CITY is the workshop region, TIMBER_NOTE is the hero timber and joinery line, and QUEUE_BADGE shows the current millwork production queue. All copy sits in one content file, so you swap values there without touching components.
 
-### What is the hot-cold contrast session timer in the Architectural Cedar Outdoor Sauna Studio template?
-The Architectural Cedar Outdoor Sauna Studio template includes an interactive Hot-Cold Contrast Session Timer that guides visitors through alternating sauna and cold-plunge rounds. It plays a copper singing-bowl transition chime synthesized with the Web Audio API, so the ritual feels calm and tactile without needing any audio files, external APIs or backend. It sits alongside the Site Allocation Sheet saved in localStorage.
+### What should I change first when adapting the sauna template to my own studio?
+Start with the five variables in the content file, then rewrite the hero and section copy for your own timber, joinery and workshop region. The Architectural Cedar Outdoor Sauna Studio template ships with four real architectural photographs, so replace those image files with your own sauna, bench interior, cold-plunge basin and hearth shots, keeping the same relative paths. Check the configurator quotes and the floorplan dimensions against your real prefab options before publishing.
 
 ### How do I build an architectural cedar outdoor sauna studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architectural-cedar-outdoor-sauna-studio, replace [BRAND], [BRAND_SLUG], [CITY] and [TIMBER_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add architectura
 The Sora Timber Baths — Nordic-Hinoki Cabins case was built by GPT-6.2 Sol in Codex; the Kumo & Cedar — Architectural Garden Saunas case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Architectural Cedar Outdoor Sauna Studio website template use?
-Architectural Cedar Outdoor Sauna Studio is a single-page website template tailored for showcase and luxury craft, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Architectural Cedar Outdoor Sauna Studio is a single-page website template tailored for showcase and luxury craft, built with React, Tailwind CSS and Vite and tactile sound, interactive diagram and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Architectural Cedar Outdoor Sauna Studio website template free to use?
 Architectural Cedar Outdoor Sauna Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ A daylight Swiss FinOps modeling console engineered for CTOs, AI product manager
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [WebApp SaaS](../../types/webapp-saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Calculator, Interactive Chart, Live Calculator |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An AI startup pricing a support copilot: set the workload preset to your context size and cache hit rate, then tune the Balanced Flagship tier to your contract rates.
-- A CTO weighing dedicated hardware: adjust the Dedicated 8x GPU Cluster hourly rate and replica count, then read the breakeven curve against your real daily request volume.
-- An AI product manager testing seat economics: set the seat price note to your paid tier and target margin, and watch gross margin as cache hit rate rises.
-- A FinOps lead preparing a budget review: save three workload scenarios for low, expected and peak traffic, then export each CSV Budget sheet for comparison.
+- An AI infrastructure consultancy: set [BRAND] to your firm name and [WORKLOAD_PRESET] to a client agent workload, then save each scenario in localStorage as a shareable breakeven study.
+- A SaaS founder pricing AI tiers: set [SEAT_PRICE] to your paid-user price and target margin, then tune the Prompt Cache Hit Rate slider to find the seat price that holds margin.
+- An ML platform team: set the Dedicated 8× GPU Cluster tier to your reservation rate and replicas, then read the breakeven curve against your projected Requests/User/Day.
+- An AI product manager preparing a budget review: set [WORKLOAD_PRESET] to the launch workload, toggle Async Batch 50% Mode, and export the CSV budget sheet for finance.
 
 ## FAQ
 
-### What does the AI Token Cache FinOps Studio template calculate for me?
-The AI Token Cache FinOps Studio template models monthly LLM spend from Daily Active Users, Requests/User/Day, shared system and RAG prompt tokens, dynamic user tokens, output completion tokens, a prompt cache hit rate from 0% to 95%, and an Async Batch 50% mode. It applies cached-read discounts across four editable generic model tiers and renders a stacked monthly cost breakdown plus a serverless API versus self-hosted GPU breakeven curve.
+### What does the AI Token Cache FinOps Studio template actually calculate?
+The AI Token Cache FinOps Studio template models exact multi-turn LLM spend from Daily Active Users, Requests/User/Day, Shared System/RAG Prompt Tokens, Dynamic User Tokens, Output Completion Tokens and a Prompt Cache Hit Rate between 0% and 95%. It applies cached-read discounts, halves output cost in Async Batch 50% Mode, and solves the daily-request breakeven point between serverless API spend and a dedicated 8× GPU cluster.
 
-### How does the prompt cache hit rate change the cost figures in this FinOps console?
-The prompt cache hit rate splits shared system and RAG prompt tokens into uncached input billed at the full input rate and cached read tokens billed at the input rate reduced by a cached-read discount. Raising the hit rate lowers input cost while output tokens stay priced the same, so the stacked cost chart and the gross margin readout move immediately as you drag the slider.
+### How do I change the model tiers and prompt cache hit rate for my own workload?
+The AI Token Cache FinOps Studio template ships with 4 Editable Generic Model Tiers: Frontier Reasoning, Balanced Flagship, High-Speed Mini and Dedicated 8× GPU Cluster. Edit each tier's input and output rates, then drag the Prompt Cache Hit Rate slider to match your measured cached-read share. The stacked monthly cost SVG and breakeven curve redraw instantly, and you can save the scenario in localStorage.
 
-### Can I save a workload scenario and share the budget with my team?
-Saved workload scenarios persist in the browser through localStorage, so your token assumptions stay in place when you return to the console. Export CSV Budget downloads a budget sheet in one click, and Copy Executive Markdown Table puts the same figures into a table you can paste into a planning document or a message to your team.
+### Can I export the AI token cost numbers into a budget spreadsheet?
+Yes. The AI Token Cache FinOps Studio template has a one-click Export CSV Budget button that downloads the modeled workload as a CSV file, plus a Copy Executive Markdown Table action for pasting a summary into a doc or deck. The exported CSV filename uses the brand slug, so set [BRAND_SLUG] to your own handle before you share the numbers.
 
-### How do I adapt the AI FinOps console to my own startup and model pricing?
-Rename the brand and workload preset in the content file, then edit the four generic model tiers so each input rate, output rate, cached-read discount and GPU reservation cost matches your own contracts. Set the seat price note to your real paid-tier price and target margin, and update the FinOps badge to describe the savings levers you actually model.
+### Who is the AI Token Cache FinOps Studio template built for?
+The AI Token Cache FinOps Studio template is built for AI startup founders, CTOs, FinOps leads and product managers who need to price AI-native SaaS tiers and agent workflows. It suits anyone underwriting LLM unit economics before scaling to production, checking whether prompt caching and async batch pricing protect a target gross margin at a given seat price.
 
-### When does a self-hosted GPU cluster beat serverless API pricing in this template?
-The AI Token Cache FinOps Studio template plots a breakeven volume curve that compares serverless API spend against a dedicated GPU cluster reservation cost, calculated from an hourly rate multiplied across the replicas needed for peak throughput. The intersection shows the daily request volume where self-hosting becomes cheaper, so you can judge whether your workload is above or below that line.
+### How do I adapt the AI Token Cache FinOps Studio template to my own company?
+Set [BRAND] to your console name, [BRAND_SLUG] to your domain handle, and [WORKLOAD_PRESET] to your starting scenario, such as a support copilot with a set context length and cache hit rate. Update [SEAT_PRICE] to your paid-user price and target margin, and change [FINOPS_BADGE] to the capabilities you want shown in the top toolbar.
 
 ### How do I build an AI token cache FinOps studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ai-token-cache-finops-studio, replace [BRAND], [BRAND_SLUG], [WORKLOAD_PRESET] and [SEAT_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ai-token-cac
 The TokenMargin — AI Unit Economics & Prompt Cache Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the AI Token Cache FinOps Studio website template use?
-AI Token Cache FinOps Studio is a single-page website template tailored for finance tool and ai, built with Tailwind CSS, React and Vite and calculator, interactive chart and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+AI Token Cache FinOps Studio is a single-page website template tailored for finance tool and ai, built with React, Tailwind CSS and Vite and calculator, interactive chart and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the AI Token Cache FinOps Studio website template free to use?
 AI Token Cache FinOps Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

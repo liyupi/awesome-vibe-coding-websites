@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A silicon-photonics startup raising a Series A: set [BRAND] and [CHIP_CODE] to your chiplet, and replace the yield tracker milestones with your own tape-out dates.
-- A foundry partner pitching co-packaged optics: keep the waveguide die layout and swap the design-win economics for your process node and customer capacity commitments.
-- A sovereign deep-tech fund presenting an optical interconnect thesis: rewrite the hero spec and simulator copy around your portfolio's power-per-terabit benchmarks.
-- A GPU cloud operator evaluating optical fabrics: keep the cluster power simulator and replace the fundraising slides with procurement and total-cost-of-ownership comparisons.
+- A silicon-photonics startup raising a Series A: set BRAND to your company, CHIP_CODE to your chiplet, and replace the yield tracker with your own tape-out milestones.
+- A foundry partner pitching co-packaged optics: swap HERO_SPEC for your pJ/bit and reach figures, and link the design-win slide to your hyperscaler case studies.
+- A deep-tech VC building an internal thesis deck: keep the simulator and die layout, set ROUND_BADGE to your fund name, and rewrite the economics slide for your portfolio.
+- An optical interconnect hardware team presenting to sovereign funds: change BRAND_SLUG for the contact email and rewrite the cluster scale labels to match your target deployment sizes.
 
 ## FAQ
 
-### What slides and interactive pieces come with the Photonic AI Interconnect Chip Deck template?
-The Photonic AI Interconnect Chip Deck template is a 10-slide 16:9 deck in the Optical Ink, Silicon Wafer Ivory, Laser Magenta and Prism Cyan palette. It includes a Copper SerDes vs Co-Packaged Silicon Photonics cluster power-per-terabit simulator for 8K to 128K GPU clusters, a clickable co-packaged silicon waveguide die layout, a foundry tape-out and yield progression tracker, hyperscaler design-win economics, and a print PDF export.
+### What slides and interactive sections are in the Photonic AI Interconnect Chip Deck?
+The Photonic AI Interconnect Chip Deck is a 10-slide 16:9 Series B deck. It includes a Copper SerDes vs Co-Packaged Silicon Photonics Cluster Power-per-Terabit Simulator that scales 8K–128K GPU clusters, a clickable Co-Packaged Silicon Waveguide Die Layout SVG, a Foundry Tape-Out and Yield Progression Tracker, and hyperscaler design-win economics. A speaker notes timer, overview grid, fullscreen mode and print PDF export are built in.
 
 ### How do I change the company name, chip code and round badge in this semiconductor deck?
-Set the variables [BRAND], [BRAND_SLUG], [CHIP_CODE], [ROUND_BADGE] and [HERO_SPEC] in the deck's content file, then rewrite every headline, paragraph and label that referenced the defaults. The Photonic AI Interconnect Chip Deck template ships with LumenDie, LD-64T Silicon Photonics Chiplet and a Series B optical silicon badge, so swapping them keeps the cleanroom engineering tone while making the deck yours.
+The Photonic AI Interconnect Chip Deck template uses five variables: BRAND for the photonics company name, BRAND_SLUG for the investor contact domain handle, CHIP_CODE for the flagship optical chiplet designation, ROUND_BADGE for the financing round eyebrow, and HERO_SPEC for the headline energy and bandwidth metric. Set each in the content file, then rewrite every headline, label and paragraph to match the new values.
 
-### Can I use the Photonic AI Interconnect Chip Deck for a client pitch or a real fundraise?
-Commercial and client use of the Photonic AI Interconnect Chip Deck requires Pro. The template is listed as Pro, which shows the brief, stack and variables publicly, gives Pro members the full prompt, and includes the source code of the LumenDie demo. Free templates' prompts and every DESIGN.md are for personal, non-commercial use only.
+### Can I use the Photonic AI Interconnect Chip Deck for a client pitch?
+The Photonic AI Interconnect Chip Deck is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. Pro members can see the brief, stack and variables publicly before buying.
 
-### How does the cluster power simulator work in the Photonic AI Interconnect Chip Deck?
-The simulator in the Photonic AI Interconnect Chip Deck compares copper SerDes against co-packaged silicon photonics across a scale from 8K to 128K GPU clusters. As you change the cluster size it recomputes megawatts of power saved, cooling operating expense savings and aggregate fabric bandwidth. Presenters can drive it during a live investor meeting or leave it as a static slide in the print PDF.
+### How do I run the cluster power simulator and die layout in an investor meeting?
+The Photonic AI Interconnect Chip Deck includes full keyboard navigation, so you can move between slides and trigger the interactive diagrams without a mouse. The Cluster Power-per-Terabit Simulator scales from 8K to 128K GPU clusters and computes MW power saved, cooling OpEx savings and aggregate fabric bandwidth live. The waveguide die layout is clickable, and fullscreen mode hides browser chrome.
 
-### What should I edit first to turn this deck into my own optical hardware pitch?
-Start with the five variables in the content file: [BRAND], [BRAND_SLUG], [CHIP_CODE], [ROUND_BADGE] and [HERO_SPEC]. Then replace the waveguide die layout labels, the foundry yield progression milestones and the hyperscaler design-win economics with your own tape-out history and customer pipeline. The Photonic AI Interconnect Chip Deck keeps all copy in one content file so the swap does not touch the interactive components.
+### How do I export the deck to PDF for a data room?
+The Photonic AI Interconnect Chip Deck includes a print stylesheet that outputs all 10 slides at exact 16:9 landscape aspect ratio with a page break after each slide. Use the browser print dialog and choose save as PDF. Interactive HUD elements, modals and speaker notes are hidden in print so the exported file is clean for investor data rooms.
 
 ### How do I build a photonic AI interconnect chip deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add photonic-ai-interconnect-chip-deck, replace [BRAND], [BRAND_SLUG], [CHIP_CODE] and [ROUND_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add photonic-ai-
 The LumenDie — 64T Silicon Photonics Fabric case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Photonic AI Interconnect Chip Deck template use?
-Photonic AI Interconnect Chip Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Photonic AI Interconnect Chip Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Photonic AI Interconnect Chip Deck template free to use?
 Photonic AI Interconnect Chip Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

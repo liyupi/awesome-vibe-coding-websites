@@ -12,7 +12,7 @@ An editorial daylight CFO treasury and multi-currency cashflow forecasting conso
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [WebApp](../../types/webapp.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Data Viz, Simulation, Interactive Table |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -49,7 +49,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A startup CFO: set [ENTITY_NAME] to your legal entity, [TOTAL_CASH_LABEL] to your yield pill and [RUNWAY_TARGET] to your consolidated runway, then adjust the five currency accounts to match your bank sweep setup.
+- An international agency founder: keep USD, EUR and GBP accounts, replace JPY and SGD with your billing currencies, and use the FX slider to show margin impact before invoicing overseas clients.
+- A B2B fintech finance lead: rename the four stress tests to your own scenarios, such as a payment-processor delay, and settle aging-ledger invoices to model weekly settlement timing.
+- A fractional CFO advising several clients: duplicate the console per client, set [BRAND] and [BRAND_SLUG] for each engagement, and export the 13-week CSV as the monthly board pack.
+
 ## FAQ
+
+### What does the Multi-Currency Treasury Cashflow Console template actually show me?
+The Multi-Currency Treasury Cashflow Console template consolidates five operating and Treasury-bill sweep accounts in USD, EUR, GBP, JPY and SGD into one selectable Base Reporting Currency. It shows a 13-week rolling cashflow waterfall with weekly customer inflows, payroll, cloud and tax outflows, and an ending runway line, plus an FX Spot Shock slider, four CFO stress-test scenarios and an aging ledger where you can settle pending AP/AR invoices.
+
+### How does the FX Spot Shock slider change the cashflow forecast?
+The FX Spot Shock slider in the Multi-Currency Treasury Cashflow Console template runs from -10% to +10% and applies an instantaneous currency translation impact across the consolidated accounts. Drag it and the 13-week waterfall and runway readouts update so you can see how a stronger or weaker base currency changes your ending cash position before you commit to a hedging decision.
+
+### Can I export the treasury forecast as a CSV file?
+Yes. The Multi-Currency Treasury Cashflow Console template includes a client-side CSV export that downloads a 13-week treasury forecast reflecting the active Base Reporting Currency, the current FX Spot Shock percentage, the selected stress-test scenario and any invoices you have toggled as settled. The file name uses the brand slug prefix, so it is ready to share with a board or finance team without a backend.
+
+### What are the four CFO scenario stress tests in this template?
+The Multi-Currency Treasury Cashflow Console template ships with four toggleable scenarios: Base Plan, Hiring Surge +6 Eng, Enterprise AR 30d Slip and FX -8% Headwind. Each one adjusts the 13-week waterfall and runway line so a CFO can compare the baseline plan against a hiring expansion, slower enterprise receivables or a currency headwind in the same view.
+
+### Can I use the Multi-Currency Treasury Cashflow Console template for a client finance dashboard?
+Commercial and client use of the Multi-Currency Treasury Cashflow Console template requires a Pro membership, since free template prompts and DESIGN.md files are licensed for personal, non-commercial use only. Pro members get the full prompt, the stack and variables, and the source code of the demos, which is what you need to rebrand the console for a client's entity and currency set.
 
 ### How do I build a Multi-Currency treasury cashflow console website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add multi-currency-treasury-cashflow-console, replace [BRAND], [BRAND_SLUG], [ENTITY_NAME] and [TOTAL_CASH_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -58,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add multi-curren
 The Coffre Treasury — Global Cashflow Desk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Multi-Currency Treasury Cashflow Console website template use?
-Multi-Currency Treasury Cashflow Console is a single-page website template tailored for treasury and finance, built with Tailwind CSS, React and Vite and data viz, simulation and interactive table. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Multi-Currency Treasury Cashflow Console is a single-page website template tailored for treasury and finance, built with React, Tailwind CSS and Vite and data viz, simulation and interactive table. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Multi-Currency Treasury Cashflow Console website template free to use?
 Multi-Currency Treasury Cashflow Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

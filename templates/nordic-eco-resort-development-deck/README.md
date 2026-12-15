@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A geothermal lagoon developer: set BRAND to the lagoon name, SITE_REGION to the volcanic headland and rewrite the masterplan zones for bathing terraces and plant buildings.
+- A timber cabin fund: change HERO_METRIC to your target yield, swap the four photographs for cabin exteriors and relabel the RevPAR simulator for nightly cabin rates.
+- An architectural studio pitching a client: keep the editorial palette, replace the investment slides with design phases and use the masterplan SVG to walk through the site plan.
+- A sustainable tourism operator: set ROUND_LABEL to your funding round, rewrite the tasting pavilion slide as an experience programme and point the contact email at your BRAND_SLUG domain.
+
 ## FAQ
+
+### How do I adapt the Nordic Eco Resort Development Deck for a real hospitality investment round?
+The Nordic Eco Resort Development Deck template is driven by five variables: BRAND, BRAND_SLUG, HERO_METRIC, ROUND_LABEL and SITE_REGION. Set BRAND to the lodge name, SITE_REGION to the actual headland and coordinates, ROUND_LABEL to the round type and HERO_METRIC to your target return. Then rewrite every headline, caption and image reference in the content file so the copy matches your site rather than the default fjord sanctuary.
+
+### What does the interactive Fjord-Island Off-Grid Masterplan slide actually do?
+The Nordic Eco Resort Development Deck template includes a clickable SVG masterplan of the fjord island. Each plotted zone responds to a click so the presenter can jump between the cliffside timber pavilion, geothermal sauna, guest suites and tasting pavilion while the deck stays on one slide. The SVG is drawn in the template's palette and can be redrawn with your own site plan while keeping the same click behaviour.
+
+### How does the RevPAR financial simulator work in this deck?
+The Nordic Eco Resort Development Deck template includes a live hospitality simulator that recalculates revenue per available room as you adjust average daily rate and occupancy. It gives investors a working model on the slide instead of a static table, so you can talk through scenarios during the pitch. The inputs and outputs sit in the content file and the slide, so you can relabel them for your own underwriting.
+
+### Can I export the Nordic Eco Resort Development Deck to PDF for investors?
+Yes. The Nordic Eco Resort Development Deck template ships a print stylesheet that hides the interactive bars, modals and speaker notes and outputs all 10 slides at exact 16:9 landscape dimensions, one slide per page. Use the browser print dialog to save as PDF, and each slide lands on its own page ready to send to a fund or upload to a data room.
+
+### What presentation controls does the Nordic Eco Resort Development Deck include?
+The Nordic Eco Resort Development Deck template includes full keyboard controls for moving between slides, an overview grid for jumping to any slide, a fullscreen mode and a speaker notes timer. Those controls are built for live pitch settings, so you can present from a laptop without extra software. The interactive UI bars are hidden automatically in the printed PDF.
 
 ### How do I build a nordic eco resort development deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add nordic-eco-resort-development-deck, replace [BRAND], [BRAND_SLUG], [SITE_REGION] and [ROUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add nordic-eco-r
 The Vindholmen — Geothermal Archipelago Lodge case was built by GPT-6.2 Sol in Codex; the Skjold Fjord — Off-Grid Eco Sanctuary case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Nordic Eco Resort Development Deck template use?
-Nordic Eco Resort Development Deck is a single-page website template tailored for pitch deck and hospitality, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Nordic Eco Resort Development Deck is a single-page website template tailored for pitch deck and hospitality, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Nordic Eco Resort Development Deck template free to use?
 Nordic Eco Resort Development Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

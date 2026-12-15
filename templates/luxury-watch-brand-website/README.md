@@ -12,7 +12,7 @@ A two-page site for an independent luxury watch brand, in black, steel and one c
 |---|---|
 | Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Parallax, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 2 |
@@ -86,27 +86,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent microbrand: set BRAND to your label and ORIGIN to your workshop town, then swap the three collection lines for your own models and their spec rows.
-- A studio building a flagship for a watch client: keep the macro dial hero and craft scroll, and rewrite the house facts row with the client's real service promise and entry price.
-- A diver or field watch label: keep the configurator and recolor the dial options toward slate and steel, then rewrite the craft steps around water resistance and case finishing.
-- A boutique retailer selling several makers: use the collection grid for your carried lines, point each model page at its own dial and strap options, and route viewing requests to your store's booking.
+- An independent microbrand: set BRAND and ORIGIN to your label and workshop, replace the three model lines with your own references, and point the viewing request at your own studio address.
+- A diver watch maker: keep the macro hero but swap the dress dial for a diver face, add case depth and water resistance to the mono spec rows, and set PRICE_FROM to your entry model.
+- A jewellery atelier adding watches: rename the collection grid to your watch line, keep the champagne accent, and change the appointment cities to the towns where you take private viewings.
+- A watch retailer's launch page: set BRAND to the shop, use the configurator to show dial and strap combinations you stock, and replace the craft steps with your service and authentication promise.
 
 ## FAQ
 
-### How does the dial-and-strap configurator on the Luxury Watch Brand Website work?
-The model page draws the watch entirely in SVG, so choosing a dial option recolors the face and choosing a strap option restyles the band, with the sample price recomputing from the base price plus each option's delta. Three dial options and three strap options ship by default, and both lists live in the content file, so you can add or rename options without touching the drawing.
+### How does the dial-and-strap configurator on the Luxury Watch Brand Website template work?
+The model page draws a watch entirely in SVG and lets visitors pick a dial in charcoal, champagne or slate and a strap in black calf, chestnut calf or steel. Each choice recolors the face or restyles the band, and the sample price recomputes from the base price plus the deltas you set for each option in the content file.
 
 ### Can I use the Luxury Watch Brand Website template for a client's watch brand?
-Client work needs a Pro membership. The Luxury Watch Brand Website template is a Pro template: its brief, stack and variables are public, the full prompt and the demo source code come with Pro, and Pro also covers commercial and client use. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+Yes, with Pro. The Luxury Watch Brand Website template is a Pro template: the brief, stack and variables are public, the full prompt and the demo source code come with Pro, and Pro covers commercial and client work. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only.
 
-### What do I change first in the Luxury Watch Brand Website template?
-Open the single content file and set BRAND, ORIGIN, PRICE_FROM and WARRANTY, then rewrite the headlines and house facts to match. The brand name drives the wordmark and both page titles, the origin town appears in the hero label and footer, and the entry price feeds the hero sub-line, collection card and configurator base. The model names, dial and strap options and boutique cities sit in the same file.
+### What do I need to change first to make this watch template my own brand?
+Start in the single content file: set BRAND to your maker's name, ORIGIN to your workshop town, PRICE_FROM to your entry price and WARRANTY to your service promise. Then rewrite the model lines, dial and strap options, spec rows and boutique cities. Both pages read from that file, so brand, origin, price and promise swap in one place.
 
-### Does the boutique appointment form on the Luxury Watch Brand Website send requests anywhere?
-No. The boutique appointment form, with its select of invented cities, saves to the visitor's local storage only, and the page says so. There is no backend, no server code and no external APIs in the template. To receive real viewing requests you would connect the form to your own mailing list or booking service after building from the prompt.
+### How do I add a wine club signup to a winery website built with AI?
+The Luxury Watch Brand Website template is not a winery site, but its pattern transfers: the boutique appointment form saves to local storage and says so, so a wine club signup would follow the same client-side approach. For a real mailing list you would connect a form service, since the template ships with no backend or external APIs.
 
-### What is the scroll story in the Luxury Watch Brand Website template?
-The craft section steps through the movement part by part as you scroll: mainspring, gear train, escapement and balance wheel. Each step pairs a diagram drawn in code with mono annotation labels on hairline leader lines that draw themselves in, and the balance wheel oscillates softly. Reveals run at 800ms with gentle hero parallax, and visitors who prefer reduced motion get calm static fades instead.
+### What is included in the craft scroll section of the Luxury Watch Brand Website template?
+The craft section steps through four movement parts as you scroll: mainspring, gear train, escapement and balance wheel. Each part has a diagram drawn in code with mono annotation labels whose leader lines draw themselves in. Reveals run at 800ms with a gentle stagger, and prefers-reduced-motion swaps them for plain short fades.
 
 ### How do I build a luxury watch brand website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add luxury-watch-brand-website, replace [BRAND], [ORIGIN], [PRICE_FROM] and [WARRANTY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -115,7 +115,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add luxury-watch
 The Diver watch microbrand case was built by MiniMax M4 in MiniMax Code; the Luxury watch brand case was built by GLM-5.4 in ZCode; the Luxury watch brand case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Diver watch microbrand case was built by Kimi K3.1 Pro in Kimi Code; the Diver watch microbrand case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Luxury watch brand case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Luxury Watch Brand Website template use?
-Luxury Watch Brand Website is a 2-page website template tailored for lead generation and product launches, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Luxury Watch Brand Website is a 2-page website template tailored for product launches and lead generation, built with React, Tailwind CSS and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Luxury Watch Brand Website template free to use?
 Luxury Watch Brand Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

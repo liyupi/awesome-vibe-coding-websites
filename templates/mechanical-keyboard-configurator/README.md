@@ -16,7 +16,7 @@ A build can be saved on the device or shared in a link that reconstructs the sam
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
 | Stack | React 19 + Vite + Vanilla CSS + Three.js |
 | Pages | 1 |
@@ -58,27 +58,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A custom keyboard studio: set BRAND to your workshop, BOARD to your flagship layout and COLORWAY to your signature keycap set, then load your own switch and plate options.
-- A keycap artisan shop: keep the 3D board but replace the catalog with your keycap sets, so the swatches and price differences describe your own materials and finishes.
-- A product design team: use the geometry and finish controls to explore how one small set of parts reads in different combinations before committing to a build.
-- A keyboard retailer: link the itemized local order to your real checkout, and use the comparison sheet to help customers choose between two boards and their differing parts.
+- A small keyboard studio: set BRAND to your workshop name, BOARD to your board family and COLORWAY to your default keycap set, then replace the catalog parts and prices with your own.
+- A keycap maker: keep the 3D board and swap the keycap swatches and material definitions for your own sets, so buyers compare finishes and profiles on the model.
+- A switch vendor: use the typing test as the centerpiece, mapping the linear, tactile and clicky sounds to your switch line and linking each build to your order form.
+- A product designer: use the geometry and finish controls to test how one small set of parts reads across layouts before committing to a production run.
 
 ## FAQ
 
-### How does the switch sound test work in the Mechanical Keyboard Configurator?
-The typing test plays short synthesized envelopes to approximate a linear, tactile or clicky switch as you type. It counts the words and errors in the text you actually enter, so the result reflects your own typing on the selected switch. The sound is generated locally in the browser, not sampled from a recording, and follows whichever switch you pick in the parts inspector.
+### What can visitors actually do on the Mechanical Keyboard Configurator template?
+Visitors to the Mechanical Keyboard Configurator template assemble a mechanical keyboard in 3D, change finish, plate, switch and keycaps with the price difference shown beside each choice, view the board from the side to see the plate and keycap profile, run a typing test to hear a linear, tactile or clicky switch, save a build on the device or share it as a link, compare two builds side by side, and finish with an itemized local order. The first view shows a complete board under studio lights.
 
-### Can visitors save a keyboard build and share it with someone else?
-Yes. A build can be saved on the device, or shared as a link that reconstructs the same choices for whoever opens it. The comparison sheet then puts two boards, their prices and their differing parts side by side. Everything runs in the browser with no backend, so saved builds live locally and shared links carry the configuration rather than an account.
+### How do I make the keyboard configurator match my own brand and product line?
+The Mechanical Keyboard Configurator template keeps its catalog, material definitions and pricing table in one place, so you change your brand with the BRAND variable, the board family with BOARD and the default keycap set with COLORWAY, then update the catalog entries and prices to match your real parts. Rewrite the headlines and labels in the content module for your values so the copy matches the product you sell.
 
-### How do I change the keyboard catalog, materials and prices to match my own products?
-The catalog, material definitions and pricing table are kept in one place, so a keyboard maker can adapt them without touching the rest of the site. Set the BRAND, BOARD and COLORWAY variables to your studio, board family and default keycap set, then rewrite the labels and sample content for your parts, finishes and prices.
+### How does the typing test and switch sound work in the keyboard configurator?
+The typing test in the Mechanical Keyboard Configurator template plays short synthesized sound envelopes for a linear, tactile or clicky switch, so visitors hear how each switch character differs before ordering. The test counts the words and errors in the text actually entered, which gives the sound a purpose beyond a sample. Sound is generated locally, so there are no audio files or external services to host.
 
-### What can I change first to make the Mechanical Keyboard Configurator fit my brand?
-Start with the three variables: BRAND for your studio name, BOARD for the board family shown in the first view, and COLORWAY for the default keycap set. Then update the swatches, plate and switch options in the catalog, and rewrite the headings and labels so they describe your own layouts, materials and prices instead of the default Relay Capworks set.
+### Can I use the Mechanical Keyboard Configurator for a client project or my own shop?
+The Mechanical Keyboard Configurator is a Pro template. Its brief, stack and variables are public, the full prompt and the demo source code come with Pro, and Pro covers commercial and client use. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. The demo is a simulated order with no backend, so a client shop needs its order step connected to a real checkout.
 
-### Can I use the Mechanical Keyboard Configurator for client work or a commercial keyboard store?
-Commercial and client use needs Pro. The Mechanical Keyboard Configurator template shows its brief, stack and variables publicly, and Pro members get the full prompt plus the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a shop selling boards to customers falls under Pro.
+### How do I share or save a keyboard build with someone else?
+The Mechanical Keyboard Configurator template saves a build on the visitor's device and can produce a link that reconstructs the same choices for another visitor. That makes it easy to send a configuration to a friend or return to it later. Because the demo has no backend, saved builds and shared links live in the browser rather than in an account.
 
 ### How do I build a mechanical keyboard configurator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-keyboard-configurator, replace [BRAND], [BOARD] and [COLORWAY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -87,7 +87,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-k
 The Studio keyboard case was built by GPT-6.2 Astra in Codex; the Foundry keyboard case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Mechanical Keyboard Configurator website template use?
-Mechanical Keyboard Configurator is a single-page website template tailored for selling online and creative, built with Three.js and React and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mechanical Keyboard Configurator is a single-page website template tailored for selling online and creative, built with React and Three.js and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Mechanical Keyboard Configurator website template free to use?
 Mechanical Keyboard Configurator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

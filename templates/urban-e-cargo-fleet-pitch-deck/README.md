@@ -12,7 +12,7 @@ A crisp Swiss industrial-mobility 16:9 interactive web presentation deck built f
 |---|---|
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
 | Site type | [PPT](../../types/ppt.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A cargo bike manufacturer: set [BRAND] to your model line, swap the chassis blueprint for your frame specs and change [FLEET_SPEC] to your payload and swap time.
-- A city logistics operator: rewrite the slide 04 comparator with your district density and congestion data, and set [UNIT_EDGE] to your measured cost per drop.
-- A micro-hub network startup: use the battery swap section to present your station footprint, and change [RAISE_BADGE] to your round size and investor type.
-- A green municipal fleet planner: replace the investor framing with public procurement language, and set the modeler to your pilot fleet size and shift patterns.
+- A cargo bike hardware maker: set [BRAND] to your company, [FLEET_SPEC] to your pod weight and swap time, and rework the chassis blueprint labels for your frame.
+- A city logistics operator pitching municipal fleets: keep the density comparator, set [UNIT_EDGE] to your own drop cost and rewrite the micro-hub map for your districts.
+- A climate-focused VC associate preparing a market brief: swap [RAISE_BADGE] for your fund's header and edit the modeler defaults to match published city parcel data.
+- A last-mile delivery startup raising a seed round: set [BRAND_SLUG] for the contact email, replace the unit economics with your pilot numbers and rewrite the presenter notes.
 
 ## FAQ
 
-### What is included in the Urban E-Cargo Fleet Pitch Deck template?
-The Urban E-Cargo Fleet Pitch Deck template is a 10-slide 16:9 interactive web presentation for zero-emission urban logistics fleets. It includes a Diesel Van vs E-Cargo stop-density SVG comparator on slide 04, a 250 kg tilting quad-cargo chassis and swappable container blueprint, a live city fleet unit economics modeler, keyboard and grid navigation, and presenter notes. It is built with Vite, React, TypeScript and Tailwind CSS.
+### What slides and interactive sections does the Urban E-Cargo Fleet Pitch Deck include?
+The Urban E-Cargo Fleet Pitch Deck is a 10-slide 16:9 presentation. It includes a Diesel Van vs E-Cargo stop-density and micro-hub map SVG where you slide District Density and Curb Congestion Level to compare hourly parcels delivered, parking tickets avoided and 45-second battery swap uptime, an orthographic 250 kg tilting quad-cargo chassis and swappable container blueprint, and a live city fleet size, drops per shift and per-parcel unit economics modeler.
 
-### How does the diesel van versus e-cargo comparator work on slide 04?
-On slide 04 of the Urban E-Cargo Fleet Pitch Deck template, you slide District Density in stops per square kilometre and Curb Congestion Level. The SVG then compares hourly parcels delivered, shown as 24 versus 11 stops per hour in the default copy, along with parking tickets avoided and 45-second battery swap uptime. Change the values to match your own city data and fleet assumptions.
+### How do I change the unit economics numbers in the fleet modeler?
+The modeler runs on inputs for city fleet size, drops per shift and per-parcel costs, so you adjust those values and the unit economics recalculate live. Rewrite the supporting headline copy in the single content file so the figures match your own assumptions. The default [UNIT_EDGE] value reads €1.38 per drop versus €2.74 for a diesel van at 24 stops per hour, so replace it with your own numbers.
 
-### Can I change the unit economics numbers in the fleet modeler?
-Yes. The Urban E-Cargo Fleet Pitch Deck template includes a live City Fleet Size, Drops per Shift and Per-Parcel Unit Economics Modeler. Set your own fleet size, drops per shift and cost inputs so the per-parcel math reflects your operation. The default headline uses €1.38 per drop versus €2.74 for a diesel van, which you should replace with your own figures.
+### Can I use this pitch deck for a client or an investor raise?
+Commercial and client use of the Urban E-Cargo Fleet Pitch Deck needs a Pro membership, since it is a Pro template. Pro members see the brief, stack and variables publicly and get the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### Which investors is the Urban E-Cargo Fleet Pitch Deck template written for?
-The Urban E-Cargo Fleet Pitch Deck template is written for urban mobility venture capital firms, European city logistics operators, e-commerce fulfillment directors and green municipal fleet planners. Its goal is to show why weather-protected quad e-cargo bikes paired with 45-second battery swap stations beat diesel vans on speed, drop cost and zero-emission city access.
+### How do I present the deck and move between slides?
+The Urban E-Cargo Fleet Pitch Deck opens as a strict zero-overflow 16:9 stage. Use the Left and Right arrow keys or Space to move between slides, Home and End to jump to the first or last slide, G for the slide overview grid and N for presenter notes. On a 390x844 phone the slides stack vertically instead.
 
-### Can I use the Urban E-Cargo Fleet Pitch Deck for a client or my own startup?
-The Urban E-Cargo Fleet Pitch Deck template is a Pro template. Pro members see the full prompt and get the source code of the demos, which covers commercial and client use. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only. You can install the template with the VibeFather command and edit the brand, fleet specification, raise badge and unit edge variables.
+### What should I change first when adapting this deck to my own fleet brand?
+Start with the [BRAND] and [BRAND_SLUG] variables, then set [FLEET_SPEC] to your vehicle and swap telemetry and [RAISE_BADGE] to your capital raise header. Update [UNIT_EDGE] with your own parcel cost advantage, then rewrite every headline, paragraph and label that referenced the default KargoQuad values so the deck stays consistent.
 
 ### How do I build an urban E-Cargo fleet pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add urban-e-cargo-fleet-pitch-deck, replace [BRAND], [BRAND_SLUG], [FLEET_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add urban-e-carg
 The KargoQuad — Swappable Urban E-Cargo Fleets case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Urban E-Cargo Fleet Pitch Deck template use?
-Urban E-Cargo Fleet Pitch Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Urban E-Cargo Fleet Pitch Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Urban E-Cargo Fleet Pitch Deck template free to use?
 Urban E-Cargo Fleet Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

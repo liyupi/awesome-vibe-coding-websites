@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A single-cultivar matcha mill: set BRAND and SIGNATURE_CULTIVAR to your harvest, replace the four cultivar notes with your own lots and adjust the mill yield figures.
-- A specialty tea shop in Portland or London: set CITY to your street, swap the tasting flight price, and link the tin bag to your mailing list.
-- A chef or pastry kitchen running tea pairings: keep the whisk timer, rewrite the counter flight as a pairing menu and set FOUNDER to your tea lead.
-- A design-minded tea bar opening a second room: use the eight-seat reservation drawer for both locations and update the date slots to your service hours.
+- An independent Portland tea bar: set BRAND and CITY to your room, keep the four-cultivar explorer and swap the hinoki counter copy for your own seat count and flight tiers.
+- A single-cultivar matcha mill: set SIGNATURE_CULTIVAR to your flagship harvest, rewrite the miller notes under FOUNDER, and use the 30g tin subscription drawer as your recurring order form.
+- A chef or pastry studio selling matcha wholesale: keep the sensory radar charts, replace the tasting flight section with a wholesale enquiry block and set TASTING_FLIGHT_PRICE to your sample kit price.
+- A design studio building a hospitality portfolio piece: set BRAND, CITY and FOUNDER to a fictional tea house, then use the editorial photography and scroll animation as the case study layout.
 
 ## FAQ
 
-### What is included in the Artisanal Matcha Tea Tasting Room template?
-The Artisanal Matcha Tea Tasting Room template is a single-page site with four daylight tea photographs, a cultivar explorer for Samidori, Okumidori, Gokou and Asahi, and SVG sensory radar charts for umami, sweetness and astringency. It includes a Usucha and Koicha preparation timer with a 30-second W-stroke guide, a 30g tin subscription bag that saves in the browser, and an eight-seat hinoki counter reservation drawer.
+### What sections and features does the Artisanal Matcha Tea Tasting Room template include?
+The Artisanal Matcha Tea Tasting Room template is a single-page site with four daylight tea photographs, a four-cultivar explorer (Samidori, Okumidori, Gokou, Asahi) with SVG sensory radar charts for umami, sweetness and astringency, a Usucha and Koicha preparation timer with a 30-second W-stroke cadence guide, a persistent tin subscription bag, and an eight-seat hinoki counter reservation drawer for date, flight tier and guest count.
 
-### How do I customize the tea house name, city and head miller in this matcha template?
-The Artisanal Matcha Tea Tasting Room template exposes CITY, BRAND, FOUNDER, SIGNATURE_CULTIVAR and TASTING_FLIGHT_PRICE as prompt variables. Set BRAND to your tea house name, CITY to your city or dual-city atelier, FOUNDER to your head tea miller, SIGNATURE_CULTIVAR to your flagship matcha and TASTING_FLIGHT_PRICE to your per-guest flight price, then rewrite every headline and paragraph so the copy matches your values.
+### How do I change the tea house name, city, miller and tasting flight price?
+The Artisanal Matcha Tea Tasting Room template exposes five prompt variables: BRAND for the tea house name, CITY for the tasting room location, FOUNDER for the head tea miller, SIGNATURE_CULTIVAR for the flagship matcha, and TASTING_FLIGHT_PRICE for the per-guest counter flight. Set them before you run the prompt, then rewrite every headline, paragraph and image caption to match your values, keeping the same length and tone.
 
-### Can I take reservations and sell matcha tins with this template without a backend?
-The Artisanal Matcha Tea Tasting Room template runs statically with no backend and no external APIs. The tin subscription bag stores selections in the browser, and the hinoki counter reservation drawer collects date slot, flight tier and guest count. To take real bookings and payments you connect those forms to your own booking or checkout service before launch.
+### Can I use the Artisanal Matcha Tea Tasting Room template for a client tea business?
+Commercial and client use of the Artisanal Matcha Tea Tasting Room template requires Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, while Pro templates show the brief, stack and variables publicly and the full prompt plus the demo source code to Pro members. Set BRAND, CITY, FOUNDER, SIGNATURE_CULTIVAR and TASTING_FLIGHT_PRICE to the client's details before building.
 
-### Which AI coding agents can build the Artisanal Matcha Tea Tasting Room?
-The two published demos of the Artisanal Matcha Tea Tasting Room were built by Gemini 4 Neon in Antigravity and by MiniMax M4 in MiniMax Code. The prompt is plain text, so you can also paste it into Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. The comparison pages on VibeFather show how those agents handle other templates.
+### How do the cultivar explorer and whisk timer work for visitors?
+The Artisanal Matcha Tea Tasting Room cultivar explorer lets visitors compare four single-cultivar harvests by shade-growth duration, granite mill yield per hour and interactive SVG sensory radar charts for umami, sweetness and astringency. The Usucha and Koicha Preparation Timer lets drinkers toggle water temperature, gram dose and whisking pace, with an animated 30-second W-stroke cadence guide. Both run statically in the browser with no backend.
 
-### How do I use the Artisanal Matcha Tea Tasting Room for a client tea business?
-The Artisanal Matcha Tea Tasting Room prompt is free for personal, non-commercial use under CC BY-NC 4.0, while commercial and client work needs Pro. Pro also gives you the full prompt and the source code of the demos, so you can rebrand the tasting room for a client, adjust the cultivar notes and flight price, and wire the reservation drawer to their booking system.
+### How do I add tin subscriptions and counter reservations to a matcha site built with AI?
+The Artisanal Matcha Tea Tasting Room template already includes both: shoppers configure recurring 30g tin subscriptions in a persistent tea bag drawer, and visitors reserve seats at the eight-seat hinoki counter by choosing a date slot, flight tier and guest count. To adapt them, update the cultivar notes and TASTING_FLIGHT_PRICE, then point the subscription and reservation flows at your own mailing list or booking process, since the site ships with no backend.
 
 ### How do I build an artisanal matcha tea tasting room website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisanal-matcha-tea-tasting-room, replace [BRAND], [CITY], [FOUNDER] and [SIGNATURE_CULTIVAR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add artisanal-ma
 The Kiri & Stone — Uji Tea Counter case was built by MiniMax M4 in MiniMax Code; the Soraen — Kyoto Matcha House case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Artisanal Matcha Tea Tasting Room website template use?
-Artisanal Matcha Tea Tasting Room is a single-page website template tailored for bookings & reservations and selling online, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Artisanal Matcha Tea Tasting Room is a single-page website template tailored for bookings & reservations and selling online, built with React and Tailwind CSS and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Artisanal Matcha Tea Tasting Room website template free to use?
 Artisanal Matcha Tea Tasting Room is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ A razor-sharp Swiss-Bauhaus 12-slide visual rebrand reveal presentation guiding 
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design studio pitching a rebrand: set STUDIO_NAME to your studio, BRAND to the client and TAGLINE to the positioning line you sold, then load your own before/after assets into the split curtain.
-- An in-house design systems team: keep the token sandbox and color ratio slides, rename PRIMARY_COLOR_NAME to your flagship color, and swap the touchpoints for your own product and campaign surfaces.
-- A founder unveiling a startup identity refresh: reduce the rollout slide to your real phases, set BRAND_EMAIL to your address, and use the print-to-PDF export as the leave-behind for investors.
-- A CMO presenting to executives: put the legacy audit signals on slide 2 in your own metrics, set TAGLINE to the new promise, and use speaker notes and the live timer to rehearse the 12-slide run-through.
+- A design agency pitching a rebrand: set BRAND to your client, STUDIO_NAME to your studio, and replace the split-curtain legacy card with their actual old dashboard.
+- An in-house design systems team: point the token sandbox at your real card, mobile header and poster components, and rename PRIMARY_COLOR_NAME to your flagship color.
+- A startup founder unveiling a new identity: use the positioning shift slide for your own from/to statement and the phased rollout checklist for your internal kit, product UI and launch order.
+- A brand consultancy running workshops: rewrite the speaker notes for each of the 12 slides as a facilitation script and use the G overview grid to jump between sections live.
 
 ## FAQ
 
-### What is the Brand Rebrand Reveal Presentation template and who is it for?
-The Brand Rebrand Reveal Presentation is a 12-slide 16:9 presentation template built for brand directors, design agencies, in-house design systems teams, CMOs and founders unveiling a visual identity refresh. It walks an audience from legacy fragmentation through positioning, symbol construction, color ratios and typography to a phased rollout, with two interactive slides: a draggable before/after identity split curtain and a live brand token and surface sandbox.
+### What slides and interactive features are included in the Brand Rebrand Reveal Presentation?
+The Brand Rebrand Reveal Presentation is a 12-slide 16:9 deck covering the title reveal, legacy audit, positioning shift, symbol construction grid, color system, typography specimen, digital surfaces, motion grammar, phased rollout and contact close. Two slides are interactive: a draggable Before/After Identity Split-Curtain with snap pills, and a Live Brand Surface and Token Sandbox that restyles a corporate card, mobile header and transit poster across light, obsidian and ultramarine modes.
 
-### How does the draggable before and after split curtain work in the rebrand deck?
-Slide 5 of the Brand Rebrand Reveal Presentation places the cluttered legacy dashboard and card on the left and the crisp new Swiss architectural card and product UI on the right. Dragging the handle from 0% to 100% reveals one side over the other, and snap pills jump straight to 0%, 50% or 100%. It lets you hold both identities on screen at once and let the audience draw the comparison.
+### How do I present the Brand Rebrand Reveal Presentation to a client or executive team?
+The Brand Rebrand Reveal Presentation includes full presenter controls: arrow, space, home and end keys, swipe navigation, a bottom progress bar, G for the overview grid, N for speaker notes with a live timer, and F for fullscreen. Speaker notes live in the content file so you can rewrite them for your own brand. Use the sandbox and split-curtain slides live during the meeting to show the old and new identity side by side.
 
-### Can I present the rebrand deck fullscreen and export it as a PDF for clients?
-The Brand Rebrand Reveal Presentation includes full presenter controls: arrow, space, Home and End keys, swipe navigation, a bottom progress bar, G for an overview grid, N for speaker notes with a live timer, and F for fullscreen. A dedicated print stylesheet renders all 12 slides one per landscape page, so the print-to-PDF button on the final slide gives you a clean 16:9 PDF to send to clients.
+### Can I export the rebrand deck as a PDF or print it for a brand guidelines handoff?
+Yes. The Brand Rebrand Reveal Presentation ships with a dedicated print stylesheet that renders all 12 slides one per landscape 16:9 page with the presenter controls hidden. Slide 12 also has a Print-to-PDF button. Print from the browser to produce a clean PDF you can send to clients or archive as a static version of the reveal.
 
-### How do I change the brand name, tagline and studio credit in the rebrand presentation?
-Set BRAND to the company unveiling its identity, TAGLINE to the new positioning statement, STUDIO_NAME to the design studio or internal team credited on the cover, BRAND_EMAIL to the brand desk contact and PRIMARY_COLOR_NAME to the flagship color name. The default copy is written for Verve Treasury and Forma Identity Group, so rewrite every headline, paragraph and label for your values while keeping the same length and tone.
+### How do I change the brand name, tagline and colors in the rebrand presentation?
+Set BRAND, TAGLINE, STUDIO_NAME, PRIMARY_COLOR_NAME and BRAND_EMAIL in the content file, then rewrite every headline and label that references the default fictional treasury fintech. The four palette colors, Space Grotesk, Instrument Serif and JetBrains Mono typography and the 12-column grid stay as described. Keep the copy, links and image paths in one content file so the deck can be swapped for another brand later.
 
-### What does the live brand token and surface sandbox on slide 8 do?
-Slide 8 of the Brand Rebrand Reveal Presentation toggles the surface mode between gallery white, studio obsidian and electric ultramarine and switches the accent mode, restyling three code-drawn brand touchpoints side by side: a metal corporate card, a mobile treasury header and a transit out-of-home poster. It shows executives how one token set holds up across physical, product and campaign surfaces in real time.
+### Can I use the Brand Rebrand Reveal Presentation for paid client work?
+The Brand Rebrand Reveal Presentation is a Pro template, so commercial and client use is covered by Pro. Pro members see the full prompt and get the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. For agency work, build the deck once and reuse the content file for each client rebrand.
 
 ### How do I build a brand rebrand reveal presentation website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add brand-rebrand-reveal-presentation, replace [BRAND], [STUDIO_NAME], [TAGLINE] and [PRIMARY_COLOR_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add brand-rebran
 The Kinetix Bio — Identity Refresh case was built by Gemini 4 Neon in Antigravity; the Verve Treasury — Rebrand Reveal case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Brand Rebrand Reveal Presentation website template use?
-Brand Rebrand Reveal Presentation is a single-page website template tailored for showcasing work and product launches, built with Tailwind CSS and React and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Brand Rebrand Reveal Presentation is a single-page website template tailored for product launches and showcasing work, built with React and Tailwind CSS and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Brand Rebrand Reveal Presentation website template free to use?
 Brand Rebrand Reveal Presentation is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

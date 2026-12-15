@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A premium headphone startup: set [BRAND] and [PRODUCT_NAME] to your model, replace the four feature cards with your driver and ANC claims, and point the pre-order form at your own waitlist.
-- A spatial-audio software studio: keep the Nebula and Sound Wave shapes, swap the headset silhouette copy for your plugin suite, and use the color picker to preview your brand palettes.
-- A hardware launch agency: reuse the five-shape scroll structure for a smart speaker or wearable, replacing the spec ledger with your own acoustic or sensor readouts and [BATTERY_SPEC].
-- A product design portfolio: set [BRAND] to your studio, replace the listener reviews with client testimonials, and keep the Globe of Listeners as a visual index of projects.
+- A studio headphone brand: set BRAND and PRODUCT_NAME to your model, swap the spatial-audio spec ledger for your driver and impedance figures, and change the four colorway finishes to your real finishes.
+- A smart speaker startup: keep the Nebula and Sound Wave morphs, replace the headset silhouette copy with room-calibration features, and use the pre-order drawer for a launch waitlist.
+- A spatial-audio software team: rename the editions to subscription tiers, replace the listener reviews with creator testimonials, and link the pricing color picker to your app theme colors.
+- A hardware design portfolio: set BRAND to your studio, keep the Brand Emblem particle shape, and rewrite the feature cards to describe your industrial design process instead of acoustic engineering.
 
 ## FAQ
 
-### How do I change the brand name, product name, price and battery spec in the Particle Morph 3D Landing Page?
-The Particle Morph 3D Landing Page template is driven by four variables: BRAND, PRODUCT_NAME, PRICE and BATTERY_SPEC. Set them in the prompt before you build, or edit them in the single content file where all copy lives. Every headline, CTA and spec readout references those values, so the hero, pricing cards and pre-order flow update together without touching the 3D particle stage.
+### What is the Particle Morph 3D Landing Page template and what does it include?
+The Particle Morph 3D Landing Page template is a one-page product showcase for a spatial-audio headset, built with Vite, React, TypeScript, Tailwind CSS and Three.js. It includes a sticky header, a hero over a Nebula particle cloud, acoustic feature cards, a technical spec ledger, listener reviews, two pricing editions with a live color picker, a five-question FAQ and a local demo pre-order form. Tens of thousands of GPU particles morph across five shapes as visitors scroll.
 
-### What are the five 3D particle shapes on the Particle Morph 3D Landing Page?
-The Particle Morph 3D Landing Page morphs its GPU particles across five procedurally sampled silhouettes tied to scroll sections: Nebula in the hero, Spatial Headset in features, Sound Wave in technical specifications, Globe of Listeners in reviews, and Brand Emblem in pricing, FAQ and pre-order. A bottom-right shape dock lets visitors jump directly to any of the five stages instead of scrolling.
+### How does the particle morph effect work and can I change the shapes or colors?
+The Particle Morph 3D Landing Page template renders roughly 24,000 particles on desktop and 9,000 on mobile through custom shaders in Three.js. The five silhouettes are Nebula, Spatial Headset, Sound Wave, Listener Globe and Brand Emblem, sampled procedurally in code. Colors shift per section between Aurora Teal and Ion Violet, and the Pricing color picker recolors the particle cloud live across four finishes. The shape code lives in the template's particle shape file, so you can adjust the geometry or particle count there.
 
-### How does the live color picker in the pricing section recolor the 3D particles?
-The pricing section of the Particle Morph 3D Landing Page includes a four-finish color picker with Aurora Teal, Ion Violet, Solar Amber and Arctic Pearl. Selecting a finish overrides the shader color of the 3D GPU particle cloud in real time, so the crystalline Brand Emblem and surrounding particles change before a visitor reserves. The chosen colorway is part of the local demo pre-order flow.
+### Can I change the brand name, product name, price and battery headline without rewriting the whole page?
+The Particle Morph 3D Landing Page template exposes four variables: BRAND, PRODUCT_NAME, PRICE and BATTERY_SPEC. The default copy is written for Auralis and the Auralis One headset at $389 with a 48-Hour Spatial Battery. Replace those values in the content file and the headlines, feature cards, spec ledger, pricing cards and pre-order form all follow. The prompt asks for every headline, paragraph and label to be rewritten to match your values while keeping the layout, typography and motion.
 
-### Is the Particle Morph 3D Landing Page free to download and use?
-The Particle Morph 3D Landing Page is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client projects and the source code of the live demos require Pro. The page shows the brief, stack and variables publicly, and Pro members get the full prompt plus the demo source.
+### Is the Particle Morph 3D Landing Page template free to use?
+The Particle Morph 3D Landing Page template is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work needs Pro, which also unlocks the full prompt and the source code of the demos. You can add the template to a project with the VibeFather CLI command npx vibefather add particle-morph-3d-landing-page.
 
-### Does the particle animation respect reduced motion settings on the Particle Morph 3D Landing Page?
-Yes. When a visitor has prefers-reduced-motion enabled, the Particle Morph 3D Landing Page locks each section to its clean static target shape with no continuous morph jitter. The particle cloud still renders the Nebula, Headset, Sound Wave, Globe of Listeners and Brand Emblem, but the scroll-driven morphing and pointer repulsion are suspended so the page stays readable.
+### What should I change first to turn the Particle Morph 3D Landing Page into my own product launch?
+Start with the four variables in the content file: set BRAND and PRODUCT_NAME to your hardware, PRICE to your pre-order figure and BATTERY_SPEC to your headline runtime. Then rewrite the four acoustic feature cards, the spec ledger rows such as driver topology and frequency response, the three listener reviews and the two edition names. The color picker finishes and the pre-order form are local demo behavior, so point them at your own reservation process before launch.
 
 ### How do I build a particle morph 3D landing page website template with AI?
 Copy the prompt from this page or run npx vibefather add particle-morph-3d-landing-page, replace [BRAND], [PRODUCT_NAME], [PRICE] and [BATTERY_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add particle-morph-3d-landi
 The Velvet Arc (Studio Reference Wireless Headset) case was built by GPT-6.2 Sol in Codex; the Auralis One (Spatial Audio Headset) case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Particle Morph 3D Landing Page website template use?
-Particle Morph 3D Landing Page is a single-page website template tailored for product launches and convert leads, built with Three.js, React and Vite and particle morph, scroll 3d, webgl shaders and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Particle Morph 3D Landing Page is a single-page website template tailored for product launches and convert leads, built with React, Three.js and Vite and particle morph, scroll 3d, webgl shaders and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Particle Morph 3D Landing Page website template for a client or a business?
 The Particle Morph 3D Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

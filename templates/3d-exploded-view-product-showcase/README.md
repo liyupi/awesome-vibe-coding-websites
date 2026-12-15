@@ -18,7 +18,7 @@ All product geometry is drawn in code from original primitives and custom gear g
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Landing Page](../../types/landing-page.md), [Interactive Explainer](../../types/explainer.md) |
-| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
+| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md) |
 | Effects | Scroll Animation, 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + React 19 + TypeScript + Vanilla CSS + three + lucide-react |
 | Pages | 1 |
@@ -69,27 +69,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A machine-tool maker: set BRAND and MODEL_ID to your spindle unit, rewrite the part list for bearings, housing and shaft, and keep the section cut for internal cooling paths.
-- A technical educator: set PRODUCT to a teaching mechanism, set AUDIENCE to students, and rewrite the engineering notes as short explanations of each part's function.
-- A robotics startup: replace the gearbox assembly with joint, motor and encoder components, point PRIMARY_CTA at the exploded view, and keep the specification table for torque figures.
-- An audio hardware brand: follow the coaxial speaker-driver case, set PRODUCT to your driver, and rewrite the part data for magnet, voice coil and diaphragm.
+- An industrial pump maker: set PRODUCT to your pump, rewrite the part data for impeller, seals and casing, and keep the six-second assembly transport as the main proof of build quality.
+- A technical educator: use AUDIENCE to name students, shorten the engineering notes into teaching captions, and let the section cut show internal clearances during a lesson.
+- A product designer pitching a new mechanism: set MODEL_ID to your prototype code and replace the application rows with target use cases and test conditions.
+- An audio hardware brand: follow the coaxial driver demo, swap the gearbox parts for cone, magnet and voice coil, and label dimensions in the specification table.
 
 ## FAQ
 
-### How do I swap the gearbox for my own product in the 3D Exploded View Product Showcase?
-The 3D Exploded View Product Showcase builds its geometry in code from original primitives, so changing the product means rewriting the procedural assembly, part data, exploded offsets, engineering captions, specifications and applications in the single content file, then setting BRAND, PRODUCT, AUDIENCE, MODEL_ID and PRIMARY_CTA. The layout, five-stage scroll explosion, selection, transparency, section cut and six-second playback stay as they are.
+### How does the scroll-driven exploded view work in the 3D Exploded View Product Showcase?
+The 3D Exploded View Product Showcase pins a Three.js assembly while a five-stage scroll sequence opens the housing, releases the shafts, separates the helical gear pair and resolves into a labeled exploded assembly. Every mesh position and label is derived from one shared keyframe state, so scrolling, part selection and playback stay in agreement. Visitors can pause the sequence and take manual control at any point.
 
-### Can the 3D Exploded View Product Showcase explain a product to people who are not engineers?
-The 3D Exploded View Product Showcase is written for technical buyers and mechanical design engineers, but the interaction does the explaining: visitors rotate the assembly, make the housing transparent, apply a section cut and select a part to read its material, dimensions and function. For a less technical audience, set AUDIENCE to a plainer phrase and rewrite the engineering notes and captions in the content file to drop jargon while keeping the specification table.
+### Can I use the 3D Exploded View Product Showcase for a product other than a gearbox?
+Yes. The 3D Exploded View Product Showcase is built to be re-pointed at another mechanical assembly: set BRAND, PRODUCT, AUDIENCE, MODEL_ID and PRIMARY_CTA, then rewrite the part data and copy in the single content file. The demo built with DeepSeek V4.1 Flash already shows a coaxial audio driver using the same interaction model, and the prompt asks for a product that separates into six to ten meaningful components.
 
-### What can visitors actually do with the 3D model on the 3D Exploded View Product Showcase?
-On the 3D Exploded View Product Showcase, a five-stage scroll sequence opens the housing, releases the shafts, separates the gear pair and resolves into a labeled exploded assembly. Visitors can orbit the model, toggle housing transparency, apply a live clipping plane, select components to read material, dimensions and function, and use a six-second transport control to reverse the explosion into a complete assembly with pause, restart and progress.
+### What interactive controls does the 3D Exploded View Product Showcase give visitors?
+Visitors to the 3D Exploded View Product Showcase can orbit the model, make the housing transparent, apply a live clipping plane for a section cut, and select a component to read its material, dimensions and function. A six-second transport control reverses the exploded state back into a complete assembly, with pause, restart, progress and a return to scroll control. All controls have accessible labels and 44px touch targets.
 
-### What happens on the 3D Exploded View Product Showcase if a visitor's browser cannot render WebGL?
-The 3D Exploded View Product Showcase includes a static inline SVG technical drawing as a no-WebGL fallback, so the part list and specification table stay readable even when the interactive scene cannot run. The template also respects reduced-motion settings by removing idle movement and automatic playback while keeping instant state changes and manual controls available, and it pauses rendering when the scene is outside the viewport.
+### Do I need a 3D model file or CAD export to use this template?
+No. The 3D Exploded View Product Showcase draws all product geometry in code from original Three.js primitives and custom gear geometry, so there are no image, model, HDRI or texture downloads. Metallic reflections come from a procedural environment instead of a downloaded HDRI. That keeps the site static and self-contained, and means you describe the parts in the content file rather than importing an asset.
 
-### How do I publish the 3D Exploded View Product Showcase and can I use it for a client?
-The 3D Exploded View Product Showcase is a Pro template: the brief, stack and variables are public, the full prompt and demo source code come with Pro, and the build emits static files that can be hosted anywhere. Commercial and client use requires Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### What happens on the 3D Exploded View Product Showcase if a browser cannot run WebGL?
+The 3D Exploded View Product Showcase falls back to a static inline SVG technical drawing, and the part list and specification table remain fully usable. The page also respects reduced-motion settings by removing idle movement and automatic playback while keeping instant state changes and manual controls. A print stylesheet makes the specification table readable on paper.
 
 ### How do I build a 3D exploded view product showcase website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-exploded-view-product-showcase, replace [BRAND], [PRODUCT], [AUDIENCE] and [PRIMARY_CTA] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -98,7 +98,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-exploded-
 The Kestrel Precision Optics case was built by Gemini 4 Neon in Antigravity; the Industrial helical gearbox case was built by Kimi K3.1 Pro in Kimi Code; the Coaxial audio driver case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Exploded View Product Showcase website template use?
-3D Exploded View Product Showcase is a single-page website template tailored for teaching & explaining and product launches, built with Three.js and React and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Exploded View Product Showcase is a single-page website template tailored for product launches and teaching & explaining, built with React and Three.js and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Exploded View Product Showcase website template free to use?
 3D Exploded View Product Showcase is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

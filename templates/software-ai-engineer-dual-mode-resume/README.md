@@ -12,7 +12,7 @@ Software AI Engineer Dual Mode Resume is built for full-stack engineers, systems
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Personal Site](../../types/personal.md), [Resume & CV](../../types/resume.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add software-ai-engineer-du
 The Staff frontend & platform engineer case was built by MiniMax M4 in MiniMax Code; the Senior AI systems engineer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Software AI Engineer Dual Mode Resume template use?
-Software AI Engineer Dual Mode Resume is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Software AI Engineer Dual Mode Resume is a single-page website template tailored for showcasing work and personal branding, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Software AI Engineer Dual Mode Resume template for a client or a business?
 The Software AI Engineer Dual Mode Resume template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

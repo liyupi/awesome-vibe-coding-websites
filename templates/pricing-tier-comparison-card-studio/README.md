@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie developer-tool team: set [BRAND] to your product, load the Developer API preset and rewrite the feature rows for your rate limits and support tiers.
-- A product marketer preparing a launch: choose the Launch OG 1200x630 format, use Obsidian Pro Dark and export a 2x PNG for the announcement post.
-- A technical writer documenting plans: pick the Docs Embed 1200x760 format, set Annual billing and use check and cross rows to show what each plan includes.
-- An AI workspace startup: start from the AI Workspace preset, edit three tiers with a highlight badge on the middle plan and save the card to the localStorage shelf.
+- An indie SaaS founder: set [BRAND] to your product name, load your closest industry preset, then rewrite each tier's CTA and feature rows for your own plans.
+- A product marketer shipping launch posts: use the Launch OG 1200×630 format, pick Obsidian Pro Dark, and export a card sized for the announcement header.
+- A developer-tool team writing docs: choose Docs Embed 1200×760 and Swiss Daylight Paper, then keep feature rows short so the comparison reads cleanly inside a README.
+- A freelance designer serving SaaS clients: save one card per client to the localStorage shelf, set [BRAND_SLUG] per client so exported filenames stay separate.
 
 ## FAQ
 
-### How do I export a pricing tier comparison card as a PNG or SVG?
-The Pricing Tier Comparison Card Studio template exports through two buttons in the studio. The SVG download produces a standalone vector file, and the PNG export renders at 2x Retina resolution through HTML5 Canvas. Both use the same deterministic SVG generator, so the live preview, the .svg file and the 2x .png match. Filenames use the BRAND_SLUG prefix, and you pick the aspect format before exporting.
+### What export sizes and formats does the Pricing Tier Comparison Card Studio produce?
+The Pricing Tier Comparison Card Studio exports standalone vector SVG files and 2x Retina PNG files rendered through HTML5 Canvas, and both match the live preview. Three aspect formats are built in: Slide Deck at 1600×900, Launch OG at 1200×630 for social cards, and Docs Embed at 1200×760. Exported files use your brand slug as the filename prefix, so a card saved as tiercraft lands as tiercraft.png or tiercraft.svg.
 
-### What aspect ratios can I export for a pitch deck, an OG image or docs?
-The Pricing Tier Comparison Card Studio template offers 3 export aspect formats: Slide Deck at 1600x900, Launch OG at 1200x630 and Docs Embed at 1200x760, all at 2x. Slide Deck suits a pitch deck, Launch OG fits a launch post or social card, and Docs Embed sits in documentation pages. Switching format recalculates the column widths for 2, 3 or 4 tiers.
+### How do I set up a two-tier versus four-tier pricing comparison in the studio?
+The Pricing Tier Comparison Card Studio renders 2 to 4 pricing tiers and recalculates exact column widths for whichever count you choose, so two-tier and four-tier cards both stay balanced. Pick your tier count first, then fill each column with a name, price, CTA label and feature rows. Keep feature rows identical across tiers so the check and cross marks line up and buyers can scan one row across all columns.
 
-### Can I show monthly and annual pricing with a discount preview on the same card?
-Yes. The Pricing Tier Comparison Card Studio template lets you edit 2 to 4 pricing tiers and preview Monthly or Annual billing, including strikethrough prices for the discounted cadence. Each tier also carries a highlight badge, a CTA label and check or cross feature rows. The currency symbol and tabular numerals stay aligned across columns in every theme.
+### Can I preview monthly versus annual billing discounts on the pricing card?
+Yes. The Pricing Tier Comparison Card Studio includes a Monthly and Annual billing toggle with a discount preview, and the annual view shows the original monthly price struck through next to the new figure. Currency symbols and prices use tabular numerals, so changing a number does not shift the column width. Switch the toggle before exporting and the SVG and PNG both capture the cadence you left on screen.
 
-### Are there ready-made pricing presets I can start from instead of a blank card?
-The Pricing Tier Comparison Card Studio template ships with 6 curated industry presets: Developer API, AI Workspace, Design Studio, Cloud Security, Creator Club and Object Storage. Loading a preset fills the tiers, feature rows and CTA labels so you can adjust wording and prices rather than design from scratch. You can also save your own cards to the localStorage Saved Pricing Cards shelf.
+### What are the industry presets and themes, and where are my saved pricing cards stored?
+Six industry presets fill the card in one click: Developer API, AI Workspace, Design Studio, Cloud Security, Creator Club and Object Storage. Five studio themes set the look: Swiss Daylight Paper, Obsidian Pro Dark, Warm Monograph Cream, Slate Enterprise and Forest Ledger. Custom cards you save go to your browser's localStorage, so the saved shelf lives on that device and browser only and is not synced or uploaded anywhere.
 
-### Can I use the Pricing Tier Comparison Card Studio template for client work?
-The Pricing Tier Comparison Card Studio template is a Pro template. Pro membership covers commercial and client use and includes the source code of the demos. The full prompt is visible to Pro members, while the brief, stack and variables are shown publicly. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only.
+### Can I use the Pricing Tier Comparison Card Studio for client pricing decks?
+Commercial and client work with the Pricing Tier Comparison Card Studio needs a Pro membership, which also unlocks the full prompt and the demo source code. The published brief, stack and variables are visible to everyone, while free use of prompts and DESIGN.md files covers personal, non-commercial projects only. Because the studio runs fully offline in the browser with no backend, client pricing data never leaves the machine you export from.
 
 ### How do I build a pricing tier comparison card studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add pricing-tier-comparison-card-studio, replace [BRAND], [BRAND_SLUG], [SAMPLE_HEADING] and [SAMPLE_SUBTITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add pricing-tier
 The TierCraft — SaaS Pricing Card PNG Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Pricing Tier Comparison Card Studio website template use?
-Pricing Tier Comparison Card Studio is a single-page website template tailored for marketing and design tool, built with Tailwind CSS, React and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Pricing Tier Comparison Card Studio is a single-page website template tailored for marketing and design tool, built with React, Tailwind CSS and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Pricing Tier Comparison Card Studio website template free to use?
 Pricing Tier Comparison Card Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

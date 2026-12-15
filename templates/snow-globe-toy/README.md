@@ -19,7 +19,7 @@ This template suits creators, designers, educators, and developers who want a sm
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Interactive Toy](../../types/toy.md) |
 | Style | [Playful](../../styles/playful.md), [Glass](../../styles/glass.md), [Minimal](../../styles/minimal.md) |
-| Effects | Generative / Canvas, Drag & Physics, 3D / WebGL |
+| Effects | Drag & Physics, Generative / Canvas, 3D / WebGL |
 | Stack | Vite 5 + React 18 + TypeScript + Vanilla CSS + three + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -70,27 +70,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A winter gift shop: set BRAND to the store, rename the scenes after your collections, and swap BASE_MESSAGE for a seasonal greeting customers can personalize.
-- A children's book author: use the storybook demo as a model, set SCENE_SET to places from the book, and write the helper copy for young readers and parents.
-- A design studio's holiday card: keep the cabin scene, set COLLECTION_NAME to your studio name, and let visitors leave a short message on the plaque.
-- A classroom demo: set AUDIENCE to students, use the lighthouse and city scenes to talk about procedural geometry, and point HEADLINE at the lesson.
+- A winter gift shop: set BRAND to the shop, COLLECTION_NAME to a seasonal keepsake line, and BASE_MESSAGE to a short greeting customers can edit before sharing.
+- A storybook illustrator: use SCENE_SET to name three illustrated worlds, set HEADLINE to the book title, and point BASE_MESSAGE at a dedication line for young readers.
+- A design studio's seasonal card: set BRAND and COLLECTION_NAME to the studio, write the helper copy for clients, and keep the cabin, lighthouse and city scenes as the three card variants.
+- A classroom activity: set AUDIENCE to students, keep the plain-language help text, and use the scene selector and message field to show how a small 3D scene is assembled.
 
 ## FAQ
 
-### How do I change the message on the snow globe's brass plaque?
-Type into the short text field and the plaque on the front of the walnut base redraws immediately, in Fraunces over brushed brass. The field is limited to 28 characters, so keep wishes short. The starting text comes from the BASE_MESSAGE variable, which you set in the content file before you build.
+### Is there a free 3D snow globe website template I can build with AI?
+Yes. The Snow Globe Toy template on VibeFather is free, and its prompt is free for personal, non-commercial use under CC BY-NC 4.0. It builds a single-page Three.js snow globe with a cabin, a lighthouse and a city scene. Commercial or client work needs Pro, and the source code of the demos comes with Pro.
 
-### Can I rename the three scenes in the Snow Globe Toy?
-Yes. The SCENE_SET variable is split on commas into exactly three trimmed names and mapped to the cabin, lighthouse and city worlds in that order. So you could call them the lodge, the beacon and the downtown. The geometry stays the same; only the display names change.
+### How does the snow globe shake work without a motion sensor?
+The Snow Globe Toy stirs the snow three ways: dragging the globe in quick arcs, pressing Shake globe, and enabling phone tilt. Drag and the Shake globe button use pointer and touch input, so no sensor is needed. Tilt is offered only when DeviceOrientationEvent is available, and the sensor permission is requested only from the Enable tilt button, never automatically.
 
-### Does the snow globe need a motion sensor to work?
-No. Visitors can drag the globe in quick arcs or press Shake globe, and tilt is offered only as an extra button that appears on touch devices that support orientation events. Sensor permission is requested only from that button, never automatically, and denied sensors leave drag and button play intact.
+### Can I put my own message on the snow globe base?
+Yes. A short text field on the Snow Globe Toy page redraws the brass plaque on the front of the walnut base as you type, limited to 28 characters. The starting message comes from the BASE_MESSAGE variable, so you can ship a default greeting and still let each visitor leave their own.
 
-### What happens if a visitor's browser can't display 3D graphics?
-The Snow Globe Toy template draws an inline SVG snow globe fallback when WebGL fails to start. The fallback keeps scene selection, message editing and a CSS flake burst usable, so the page still does something. Visitors who prefer reduced motion start with settled snow and get a restrained flurry only when they press Shake globe.
+### What are the three snow globe scenes and can I rename them?
+The Snow Globe Toy contains three procedural miniature worlds: a timber cabin with fir trees and a fence, a lighthouse on angular rocks, and an original city of narrow towers. Their display names come in order from the SCENE_SET variable, which is split into three comma-separated names and mapped to cabin, lighthouse and city.
 
-### Is there a free 3D snow globe template I can build with AI?
-The Snow Globe Toy is a free template on VibeFather and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code. You can add it with the command npx vibefather add snow-globe-toy.
+### How do I turn the Snow Globe Toy into a gift for a specific person or brand?
+Set BRAND, AUDIENCE, HEADLINE, COLLECTION_NAME and BASE_MESSAGE in the content file, then rewrite the welcome and helper copy for that audience. The alternate case in the live demos shows the same renderer with different content. The scene selector, shake controls, plaque editing and the drawn WebGL fallback stay as they are.
 
 ### How do I build a snow globe toy website template with AI?
 Copy the prompt from this page or run npx vibefather add snow-globe-toy, replace [BRAND], [COLLECTION_NAME], [HEADLINE] and [BASE_MESSAGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -99,7 +99,7 @@ Copy the prompt from this page or run npx vibefather add snow-globe-toy, replace
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Fireside winter keepsake case was built by Kimi K3.1 Pro in Kimi Code; the Storybook snow wishes case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Snow Globe Toy website template use?
-Snow Globe Toy is a single-page website template tailored for fun & play and creative, built with Three.js and React and generative / canvas, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Snow Globe Toy is a single-page website template tailored for fun & play and creative, built with React and Three.js and drag & physics, generative / canvas and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Snow Globe Toy website template for a client or a business?
 The Snow Globe Toy website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

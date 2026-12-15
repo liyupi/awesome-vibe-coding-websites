@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique Eurorack maker: set BRAND to your skiff name, name DEFAULT_PATCH after your flagship voice, and rewrite module labels to match your hardware lineup.
-- A sound design teacher: keep the 6 modules but rename presets to lesson names and use the oscilloscope to show how patching changes a waveform live.
-- A synthwave artist's promo page: set DEFAULT_BPM to your track tempo, choose a preset that matches the single, and point the footer link to your release.
-- A creative coding portfolio: keep the patch bay and oscilloscope, swap the module copy for notes on how each Web Audio node is wired and what it demonstrates.
+- A boutique Eurorack maker: set BRAND to your skiff name, DEFAULT_PATCH to a signature patch and DEFAULT_BPM to your demo tempo, then link the footer to your shop.
+- A sound design course: keep the 6 modules, rename the presets to lesson names and use the oscilloscope as a visual aid for teaching signal flow.
+- A synth YouTube channel: set BRAND to your channel, load your go-to patch as DEFAULT_PATCH and use the 1-octave keyboard for live jams on camera.
+- A music tech portfolio: set BRAND to your studio name, choose a preset that fits your style and save custom patches to show your routing work.
 
 ## FAQ
 
-### How do the patch cables work in the Modular Patch Cable Synth Lab template?
-The Modular Patch Cable Synth Lab template lets you connect jacks two ways: click a source jack then click a destination, or drag from one jack to another. Each connection draws a drooping catenary SVG cable over the faceplate, and clicking a cable unplugs it. The live patch list drives the Web Audio routing, so adding or removing a cable changes the sound and the oscilloscope in real time.
+### How do the patch cables on the Modular Patch Cable Synth Lab actually change the sound?
+The Modular Patch Cable Synth Lab template routes real Web Audio nodes, so each cable you plug in rewires the signal path between the Dual VCO, Resonant Low-Pass VCF, Multi-Wave LFO, ADSR Envelope Generator, 8-Step Sequencer and Stereo Tape Delay. You can click a source jack then a destination jack, or drag from one jack to another, and the oscilloscope and audio update as the patch changes.
 
-### Can I save my own patches in the Modular Patch Cable Synth Lab?
-Yes. The Modular Patch Cable Synth Lab template saves custom patches to localStorage in the browser, so your cable routes and knob positions come back when you reopen the page. It also ships with 5 instant patched presets — Berlin Arpeggio, Acid 303 Squelch, Ambient Drift Drone, FM Metallic Bell and Dub Chord Pulse — which re-route real cables across the faceplate when selected.
+### What presets come with the Modular Patch Cable Synth Lab template?
+The Modular Patch Cable Synth Lab template ships with 5 instant patched presets: Berlin Arpeggio, Acid 303 Squelch, Ambient Drift Drone, FM Metallic Bell and Dub Chord Pulse. Loading a preset re-routes the visible cables across the faceplate and updates the sound, so you can hear how a patch is built before saving your own. The starting preset is set by the DEFAULT_PATCH variable.
 
-### What can I change in the Modular Patch Cable Synth Lab template before publishing?
-The Modular Patch Cable Synth Lab template exposes four variables: BRAND for the skiff name, DEFAULT_PATCH for the preset loaded on first view, DEFAULT_BPM for the sequencer clock label, and CREDIT for the footer link. The prompt keeps all copy in one content file, so you can rewrite headlines, labels and module text for your own synth brand without touching the audio engine or layout.
+### Can I save my own synth patches in the Modular Patch Cable Synth Lab?
+Yes. The Modular Patch Cable Synth Lab template saves custom patches to localStorage in the browser, so your cable routing and knob positions stay available on the same device. There is no backend or account system, so patches do not sync between devices. You can also adjust cable translucency and use the 1-octave keyboard mapped to the Z through M keys while you build a patch.
 
-### Do I need a backend or external API to run the Modular Patch Cable Synth Lab?
-No. The Modular Patch Cable Synth Lab template builds to static files with Vite and runs entirely in the browser through the Web Audio API. There is no backend, no server code and no external API. Audio starts after a click-to-unlock step, which browsers require before sound can play. You can host the built output on any static host.
+### How do I change the brand name and starting tempo in the Modular Patch Cable Synth Lab?
+The Modular Patch Cable Synth Lab template uses three variables: BRAND for the skiff name, DEFAULT_PATCH for the preset loaded on first view and DEFAULT_BPM for the sequencer tempo label. Set them to your own values and rewrite the headlines and labels to match. All copy lives in one content file, so you can swap wording without touching the audio routing or cable rendering.
 
-### Can I use the Modular Patch Cable Synth Lab template for a commercial music project?
-Commercial and client use of the Modular Patch Cable Synth Lab template needs Pro. Pro members see the full prompt and get the source code of the demos; the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The demo was built by Gemini 4 Neon in Antigravity.
+### Can I use the Modular Patch Cable Synth Lab template for a client project or commercial synth demo?
+The Modular Patch Cable Synth Lab template is a Pro template. Commercial and client use needs Pro, and Pro members get the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The Pro page shows the brief, stack and variables publicly before you decide.
 
 ### How do I build a modular patch cable synth lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add modular-patch-cable-synth-lab, replace [BRAND], [DEFAULT_PATCH] and [DEFAULT_BPM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add modular-patc
 The PatchSkiff — Interactive Eurorack Modular Synth case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Modular Patch Cable Synth Lab website template use?
-Modular Patch Cable Synth Lab is a single-page website template tailored for interactive lab and interactive demo, built with Tailwind CSS, React and Vite and tactile sound and audio. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Modular Patch Cable Synth Lab is a single-page website template tailored for interactive lab and interactive demo, built with React, Tailwind CSS and Vite and tactile sound and audio. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Modular Patch Cable Synth Lab website template free to use?
 Modular Patch Cable Synth Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo YouTube educator: set [CHANNEL_NAME] to your channel, [DEFAULT_BADGE] to your series tag, and [DEFAULT_METRIC] to the before-and-after number your best videos lead with.
-- A podcast network: use the 1:1 Podcast Cover format, set [BRAND] to the network name, and save one preset per show so every cover shares the same badge and type treatment.
-- An indie SaaS founder: point [BRAND] at your product, set [DEFAULT_HEADLINE] to your launch claim, and export 1200x630 OG banners for changelog and pricing page shares.
-- A developer advocate: pick the Terminal Code Reveal style, set [DEFAULT_METRIC] to a benchmark delta, and upload a framed cutout of the speaker for conference talk thumbnails.
+- A YouTube educator: set BRAND to your channel studio, DEFAULT_HEADLINE to a lesson hook, and DEFAULT_METRIC to a before/after benchmark you can defend.
+- A podcast host: switch to the 1:1 cover format, set CHANNEL_NAME to your show, and upload a framed cutout photo for each episode.
+- An indie SaaS founder: use the OG banner format for launch pages, setting DEFAULT_BADGE to your release label and the metric pill to your traction number.
+- A developer advocate: pick the Terminal Code Reveal style, set DEFAULT_HEADLINE to a technical claim, and save presets per conference talk.
 
 ## FAQ
 
-### What sizes and formats can I export from the Video Thumbnail Banner Studio?
-The Video Thumbnail Banner Studio exports three formats: a 1280x720 16:9 video thumbnail, a 1200x1200 1:1 podcast cover, and a 1200x630 Open Graph social banner. You switch between them with the format pills in the top creator bar, and the Export Crisp PNG button renders your artwork at 2x high-DPI through HTML5 Canvas. The exported PNG matches the live preview pixel for pixel.
+### What formats can the Video Thumbnail Banner Studio export?
+The Video Thumbnail Banner Studio exports three formats: a 16:9 video thumbnail at 1280x720, a 1:1 podcast cover at 1200x1200, and a 1200x630 Open Graph banner for social sharing. Each one renders through HTML5 Canvas at 2x high-DPI, so the downloaded PNG matches the on-screen preview exactly and works fully offline in the browser.
 
-### Can the Video Thumbnail Banner Studio make thumbnails without an internet connection?
-Yes. The Video Thumbnail Banner Studio runs entirely in the browser with no backend and no external APIs. Fonts are bundled, photos you upload are read locally through FileReader, saved presets live in localStorage, and the PNG export uses HTML5 Canvas without tainting it. Once the page has loaded, you can keep designing and exporting offline.
+### How do I make a YouTube thumbnail with an AI coding agent?
+Start from the Video Thumbnail Banner Studio prompt, which builds a split-screen editor with six high-CTR layout styles, six color themes and live headline, badge and metric-pill editing. Set BRAND, CHANNEL_NAME, DEFAULT_BADGE, DEFAULT_HEADLINE and DEFAULT_METRIC to your own values, then pick the 16:9 format and export a crisp PNG. The default geometric visual anchor means the artboard looks finished without any upload.
 
-### What are the six thumbnail styles in the Video Thumbnail Banner Studio?
-The Video Thumbnail Banner Studio offers six high-CTR layout styles: Split Metric Versus, Editorial Bold Type, Terminal Code Reveal, Neon Gradient Card, Documentary Band, and Studio Minimal. Each style is combined with a choice of six curated color themes, so you can keep a consistent look across a channel or test different directions for the same headline before you commit.
+### Can I upload my own photo to the thumbnail studio?
+Yes. The Video Thumbnail Banner Studio includes an optional local photo dropzone that reads your image in the browser with FileReader, with no server involved. You can toggle a circular or framed cutout, or blend it into the background, and the canvas export keeps it clean. Without an upload, the studio falls back to a crisp code-drawn geometric anchor.
 
-### How do I save a thumbnail design and reuse it later in the Video Thumbnail Banner Studio?
-The Video Thumbnail Banner Studio keeps a preset library in your browser through localStorage. The saved presets drawer opens pre-seeded with four starter designs, and you can add your own once a headline, badge, metric pill, and style are set. Presets stay on that browser and device, so the studio is suited to a single creator working on their own machine rather than a shared team account.
+### What is the safe-zone overlay in the Video Thumbnail Banner Studio?
+The safe-zone grid toggle draws guides on the preview showing where a video platform's duration pill and title crop sit, so you can keep text and faces clear of them. It appears only in the studio preview and is never baked into the exported PNG. The studio also has a feed context preview that shows the thumbnail at small card size.
 
-### How do I add my own photo to a thumbnail in the Video Thumbnail Banner Studio?
-The Video Thumbnail Banner Studio has an optional local photo upload dropzone in the left art-direction rail. It reads the image through FileReader, never uploading it anywhere, and lets you toggle between a circular cutout, a framed cutout, or a background blend. If you skip the upload, the studio draws a crisp geometric or UI visual anchor so the preview still looks finished on load.
+### How does the Video Thumbnail Banner Studio save my designs?
+The Video Thumbnail Banner Studio keeps a preset library in localStorage, pre-seeded with four starter designs. You can save your own banners and reopen them from the slide-over presets drawer, and the top bar shows a running count. Everything stays in your browser, so presets survive a reload but are local to that device and browser.
 
 ### How do I build a video thumbnail banner studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add video-thumbnail-banner-studio, replace [BRAND], [CHANNEL_NAME], [DEFAULT_BADGE] and [DEFAULT_HEADLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add video-thumbn
 The Thumbforge — Indie SaaS OG Kit case was built by MiniMax M4 in MiniMax Code; the Framehook — Creator Thumbnail Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Video Thumbnail Banner Studio website template use?
-Video Thumbnail Banner Studio is a single-page website template tailored for product launches and creator tools, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Video Thumbnail Banner Studio is a single-page website template tailored for product launches and creator tools, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Video Thumbnail Banner Studio website template free to use?
 Video Thumbnail Banner Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

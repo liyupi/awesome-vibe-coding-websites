@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A footwear startup: set [BRAND] and [PRODUCT] to your shoe, rewrite the specification copy for your sole and upper, and keep the angle buttons for inspection.
-- A running apparel label: swap the studio and construction images for your own product photography, then adjust [WEIGHT_G] and [PRICE] and the colorway summary to match.
-- A product design studio: reuse the procedural model and angle controls to present a different physical object, rewriting the cushioning and drop sections as your own construction notes.
-- A concept shop or pop-up: keep the local bag and size finder as a demo preview, and rewrite the launch story and countdown text for your drop without implying real stock.
+- A footwear startup: set BRAND and PRODUCT to your first silhouette, rewrite the cushioning and drop copy for your spec sheet, and swap the studio images for your own samples.
+- A running club or race organiser: keep the angle controls, point the colorway at club colors, and rework the bag section into a kit pre-order interest form.
+- A product designer's portfolio: use the 3D stage to present a concept shoe, replace the size finder with a construction breakdown and keep the countdown off.
+- An outdoor gear brand: rename the shoe to a trail model, update WEIGHT_G and stack height, and change the volt midsole material to match your palette.
 
 ## FAQ
 
 ### How does the 3D shoe rotation work on the Running Shoe Product Launch Page?
-The Running Shoe Product Launch Page builds an original procedural running shoe in three.js and rotates it as you scroll through a tall product stage. Side, Front, Heel and Top buttons set the same four views without a scroll gesture, and pointer drag lets you turn the shoe by hand. A Follow scroll toggle pauses the scroll control while you drag, and reduced-motion mode switches to static angle views.
+The Running Shoe Product Launch Page builds an original shoe model in three.js that turns through side, front, heel and top views as you scroll the 180vh product stage. Four angle buttons give the same views without a scroll gesture, and pointer drag works too, pausing scroll control until you turn Follow scroll back on. Reduced-motion mode swaps to static angles.
 
-### Is the shoe on the Running Shoe Product Launch Page a real product?
-The shoe on the Running Shoe Product Launch Page is an invented concept, not a recreation of an existing design. It has a squared toe, a two-arch sole, an exposed lace bridge and oval side vents, all built from original geometry. The photographic assets show the fictional shoe in a studio, in construction detail and on a runner's lower legs. Specifications such as weight are illustrative, and the page is a product concept demo.
+### Can I use the Running Shoe Product Launch Page for a real shoe or a client project?
+Commercial and client use of the Running Shoe Product Launch Page needs Pro, which also includes the full prompt and the demo source code. The shoe itself is an invented product, not a recreation of an existing design, so you would swap in your own brand, product name, price and weight and replace the studio photography with your own assets.
 
-### Can the Running Shoe Product Launch Page take real orders or payments?
-No. The Running Shoe Product Launch Page never pretends to accept an order or payment. The colorway control changes the model materials and the selection summary, the size finder uses foot length and a transparent size table to suggest a starting point, and a local bag records your chosen size and quantity with an accurate total. The countdown is a browser-only demonstration that expires honestly and can be replayed.
+### What do I change first to make the Running Shoe Product Launch Page my own product?
+Start with the four variables: BRAND, PRODUCT, PRICE and WEIGHT_G. All product text and values live in one content module, so changing those values means rewriting every headline, label, alt text and confirmation that mentions them. After that, replace the photographic assets and adjust the colorway materials so the model matches your shoe.
 
-### What can I change on the Running Shoe Product Launch Page for my own shoe brand?
-The Running Shoe Product Launch Page is driven by four variables: BRAND, PRODUCT, WEIGHT_G and PRICE. All product text, specifications and values come from one content module, so changing those variables rewrites the headlines, labels, alt text and confirmation copy in one place. The alternate demo shows a different fictional brand, product, specifications and launch story while keeping the original shoe architecture and bold electric-blue and volt layout.
+### Does the size finder or bag on the Running Shoe Product Launch Page take real orders?
+No. The size finder uses foot length and a transparent size table to suggest a starting point, and the bag records your chosen size and quantity with an accurate total, but it never accepts an order or payment. The countdown is a browser-only demonstration that starts from a relative duration and can be replayed without showing a calendar date.
 
-### Can I use the Running Shoe Product Launch Page for client work or a commercial product?
-The Running Shoe Product Launch Page is a Pro template. Its brief, stack and variables are public, and Pro members get the full prompt and the source code of the demos. Commercial and client use requires Pro, while free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The page itself is a single-page launch site built with Vite, React, TypeScript, Vanilla CSS and three.
+### Which AI tools built the Running Shoe Product Launch Page demos?
+Three live demos of the Running Shoe Product Launch Page were built from the same prompt: an everyday road runner by GPT-6.1 Sol in Codex, a city training shoe by GLM-5.3 in ZCode, and Gemini 4 Neon in Antigravity. You can open each demo on the page and compare how the angle controls, colorway and layout came out before choosing your own agent.
 
 ### How do I build a running shoe product launch page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add running-shoe-product-launch-page, replace [BRAND], [PRODUCT], [WEIGHT_G] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

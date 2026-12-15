@@ -12,7 +12,7 @@ This is a twelve-slide investor pitch built as a website instead of a slide file
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + react, + @tailwindcss/container-queries + motion |
 | Pages | 2 |
@@ -75,27 +75,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For a pre-seed founder: set ROUND to your smaller raise, cut the traction slide to early pilots and rewrite the market chart around your first segment.
-- For an accelerator cohort: keep the twelve-slide order as a demo-day structure, shorten target times per slide and swap the ask slide for a mentor and hiring request.
-- For a developer advocate's conference talk: set BRAND to your project, replace financials with an adoption chart and use the presenter notes as your speaking script.
-- For a vineyard irrigation startup: set PRODUCT to your hardware and software, rebuild the market circles around acres served and keep the closing contact as a mailto link.
+- A pre-seed founder: set BRAND, PRODUCT, AUDIENCE and ROUND to your company, then replace the freight-audit traction and financial charts with your own sample numbers.
+- An accelerator cohort: keep the twelve-slide order, set CONTACT_EMAIL to the program inbox and rewrite the team and ask slides for each demo day.
+- A developer advocate giving a conference talk: keep the dark editorial look, swap the market and competition slides for benchmark and adoption charts, and put the talk title in PRODUCT.
+- An indie hacker raising a small round: set ROUND to your amount, trim the team slide to founders and link the closing slide to your contact email.
 
 ## FAQ
 
-### How do I turn a Startup Pitch Deck Website into my own company's seed deck?
-Set BRAND, PRODUCT, AUDIENCE, ROUND and CONTACT_EMAIL in the single content file, then rewrite the twelve slide headlines, chart data and speaker notes around your own numbers. The slide order stays as it is: title, problem, solution, product, market size, business model, traction, competition, go-to-market, team, financials, the ask and a closing contact slide. Keep the sample figures labeled as illustrative until you replace them.
+### How do I present the Startup Pitch Deck Website live with speaker notes and a timer?
+The Startup Pitch Deck Website template includes a presenter mode. Press P and a second window opens with the current slide, the next slide, your speaker notes, a timer you can pause and reset, and a clock. It stays in step with the audience window without a server, so you can put the presenter window on your laptop and the deck on the projector.
 
-### Can I send an investor a link that opens straight on the traction slide?
-Yes. Every slide in the Startup Pitch Deck Website template has its own hash link from #/1 to #/12, so you can send someone directly to the traction, market or ask slide instead of the title. The dot rail, arrow keys, space, mouse wheel and swipe all move between slides, and pressing O opens a grid of all twelve so a reader can jump anywhere.
+### Can I send an investor a link that opens directly on the traction or market slide?
+Yes. Every slide in the Startup Pitch Deck Website template has its own hash link from #/1 to #/12, so you can send an investor straight to the traction, market size or ask slide. The dot rail on the right edge and the overview grid, opened with O, let anyone jump between slides once they are on the page.
 
-### How does the presenter view work when I pitch live?
-Pressing P opens a presenter window with the current and next slide, speaker notes, a timer you can pause and reset, and a clock. It stays in step with the audience window through BroadcastChannel with no server involved, so you can put the deck on a projector and keep notes on your laptop. Each slide also carries a target time in the content file for rehearsing.
+### How do I turn the Startup Pitch Deck Website into a PDF for a data room?
+Print the Startup Pitch Deck Website template from the browser and it outputs one landscape slide per page on a light background, with every chart drawn in its final state. Save the print dialog to PDF and you have a deck for a data room. The on-screen version stays dark and animated; only the printed output switches to the light theme.
 
-### Can I print the pitch deck as a PDF for a data room?
-Printing the Startup Pitch Deck Website template gives one landscape slide per page on a light background, with every chart drawn in its final state, so you can save it as a PDF and send it alongside the link. The dark on-screen styling switches to the light print theme automatically. Charts that animate on screen appear complete and static in the printed version.
+### What should I change first to make the pitch deck about my own startup?
+Start with the five variables in the Startup Pitch Deck Website template: BRAND, PRODUCT, AUDIENCE, ROUND and CONTACT_EMAIL. Then rewrite the slide copy, chart data and speaker notes in the single content file, which holds all twelve slides. The default company is an invented freight-audit startup and every figure is labeled as illustrative sample data, so replace those numbers with your own.
 
-### What should I change first in the Startup Pitch Deck Website template?
-Start with the five variables: the startup name, the one-line product description, the audience phrase, the round you are raising and the contact email. Then replace the invented freight-audit company's slide copy, chart data and speaker notes with your own. The market circles, revenue line, bars and counting headline numbers all read from the same content file, so updating the data updates the charts.
+### Can I use the Startup Pitch Deck Website template for client work or an accelerator cohort?
+The Startup Pitch Deck Website template is a Pro template. Pro unlocks the full prompt, the publicly listed brief, stack and variables, and the source code of the demos, and it covers commercial and client use. Free prompts and every DESIGN.md are for personal, non-commercial use under CC BY-NC 4.0. Founders, accelerator cohorts and developer advocates giving talks are the audiences the deck is written for.
 
 ### How do I build a startup pitch deck website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add startup-pitch-deck-website, replace [BRAND], [PRODUCT], [AUDIENCE] and [ROUND] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -104,7 +104,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add startup-pitc
 The Freight audit startup case was built by Gemini 4 Neon in Antigravity; the Freight audit startup case was built by Kimi K3.1 Pro in Kimi Code; the Freight audit startup case was built by Claude Opus 5.5 in Claude Code; the Vineyard irrigation startup case was built by Claude Sonnet 5.5 in Claude Code; the Freight audit startup case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Startup Pitch Deck Website template use?
-Startup Pitch Deck Website is a 2-page website template tailored for fundraising & pitches, built with Tailwind CSS, React and Motion and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Startup Pitch Deck Website is a 2-page website template tailored for fundraising & pitches, built with React, Tailwind CSS and Motion and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Startup Pitch Deck Website template free to use?
 Startup Pitch Deck Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

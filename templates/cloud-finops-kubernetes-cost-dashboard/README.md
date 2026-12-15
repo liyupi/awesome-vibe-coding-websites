@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A platform engineering team: set ORG_NAME and CLUSTER_NAME to your real organization and production cluster, then replace the sample namespaces with your own workloads.
+- A cloud FinOps consultancy: set BRAND to the client-facing product name and MONTHLY_BASE to the client's baseline bill before walking them through the savings queue.
+- An SRE lead preparing a budget review: keep the burn-rate curve and right-sizing sliders, and rewrite the waste actions to match the commitments you plan to propose.
+- A multi-region cloud operations group: set ENV_REGION to the cluster summary you monitor and adjust the namespace list so the treemap reflects each region's spend.
+
 ## FAQ
+
+### What does the Cloud FinOps Kubernetes Cost Dashboard template include?
+The Cloud FinOps Kubernetes Cost Dashboard template is a single-page B2B console with an interactive SVG treemap of cluster and namespace cost versus waste, a right-sizing and spot or reserved commitment simulator with live sliders, a 30-day actual-versus-optimized burn-rate curve, and a waste elimination queue with one-click Simulate Apply. It ships with pre-populated namespaces, waste actions and burn telemetry, and saves applied optimizations and slider presets in localStorage.
+
+### How do I customize the cluster name, organization and monthly spend in this FinOps dashboard?
+The Cloud FinOps Kubernetes Cost Dashboard template exposes five variables: BRAND for the product name, ORG_NAME for the left rail header, CLUSTER_NAME for the cluster switcher, ENV_REGION for the header pill, and MONTHLY_BASE for the baseline monthly bill. Change them in the content file, then rewrite the headlines, labels and sample namespaces to match. The layout, colors and interactions stay as designed.
+
+### Can I use this Kubernetes cost dashboard template for a client project?
+Commercial and client use of the Cloud FinOps Kubernetes Cost Dashboard template requires Pro. Pro shows the brief, stack and variables publicly and gives Pro members the full prompt, and the source code of the demos comes with Pro. The free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+
+### Which AI coding agents can build this FinOps console from the prompt?
+The Cloud FinOps Kubernetes Cost Dashboard template has two live demos: KubeLedger built with Gemini 4 Neon in Antigravity, and SpendMesh built with GPT-6.2 Sol in Codex. The prompt is written for any coding agent that can run a Vite and React project, including Claude Code, Cursor, Windsurf and GitHub Copilot. Comparison pages on VibeFather show how each model handled the same prompt.
+
+### How do the right-sizing and spot sliders calculate savings in the demo?
+The Cloud FinOps Kubernetes Cost Dashboard template pre-computes cluster right-sizing math in its content file, so moving the Right-Sizing, Spot Mix and Savings Commitment sliders recalculates projected annual savings and cluster efficiency from that data. No cloud credentials or external APIs are involved. Slider presets and any Simulate Apply actions persist in the browser through localStorage.
 
 ### How do I build a cloud FinOps kubernetes cost dashboard template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cloud-finops-kubernetes-cost-dashboard, replace [BRAND], [CLUSTER_NAME], [ORG_NAME] and [MONTHLY_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add cloud-finops
 The SpendMesh — Multi-Region K8s Cloud Ops case was built by GPT-6.2 Sol in Codex; the KubeLedger — Cluster FinOps Optimizer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Cloud FinOps Kubernetes Cost Dashboard template use?
-Cloud FinOps Kubernetes Cost Dashboard is a single-page website template tailored for finops and cloud cost, built with Tailwind CSS, React and Vite and data viz, interactive treemap and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Cloud FinOps Kubernetes Cost Dashboard is a single-page website template tailored for finops and cloud cost, built with React, Tailwind CSS and Vite and data viz, interactive treemap and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Cloud FinOps Kubernetes Cost Dashboard template free to use?
 Cloud FinOps Kubernetes Cost Dashboard is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

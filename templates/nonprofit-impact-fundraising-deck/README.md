@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For a marine conservation trust: set ORG_NAME and REGION to your coastline, then swap the mangrove hectares and sapling figures on the impact scoreboard for your own verified restoration numbers.
-- For a family foundation: keep the grant calculator but adjust the preset amounts and conversion multipliers to match your average grant size and the cost per hectare in your region.
-- For a climate philanthropy advisor: rewrite the donor tier columns to your own partnership levels and link the closing pledge slide to your DONOR_EMAIL for direct inquiries.
-- For a community land trust: replace the steward spotlight portraits and quotes with your own local leads, and update the three-year roadmap phases to your own milestones.
+- A marine conservation trust: set ORG_NAME and REGION to your coastline, then rewrite the crisis cards and KPI tiles with your own restoration figures and survival rates.
+- A community foundation: keep the donor tiers but rename them to your grant levels and point DONOR_EMAIL at your partnerships inbox for pledge follow-up.
+- A climate philanthropy advisor: adjust the grant calculator multipliers and fund-allocation slices to your audited budget before presenting to family foundations.
+- A watershed nonprofit just starting out: replace the three-year roadmap phases with your own seed bank and endowment milestones, and swap the photography for your field sites.
 
 ## FAQ
 
-### What slides are included in the Nonprofit Impact Fundraising Deck template?
-The Nonprofit Impact Fundraising Deck template is an 11-slide presentation covering a cover slide, the coastal crisis, the community-led restoration model, an impact scoreboard, an interactive grant impact calculator, a transparent fund-allocation donut chart, field verification and science, community steward spotlights, a three-year watershed roadmap, donor partnership tiers and a closing pledge slide. Each slide is composed for a 16:9 frame with warm coastal photography and restrained typography.
+### What is included in the Nonprofit Impact Fundraising Deck template?
+The Nonprofit Impact Fundraising Deck template is a single-page, 11-slide 16:9 browser presentation for a coastal reforestation nonprofit. It includes a cover, coastal crisis and restoration model slides, an impact scoreboard, an interactive grant impact calculator, an SVG fund-allocation donut chart with audited line items, field science indicators, community steward spotlights, a three-year watershed roadmap, donor partnership tiers and a closing pledge slide, plus keyboard controls, a thumbnail grid, speaker notes with a timer and a print stylesheet that exports one slide per PDF page.
 
-### How does the grant impact calculator on the fundraising deck work?
-The Interactive Grant Impact Calculator on the Nonprofit Impact Fundraising Deck template lets a donor slide a grant amount from $5,000 to $250,000 or click the Village Nursery, Estuary Corridor or Basin Anchor presets. It recalculates restored hectares, native saplings planted, steward work-days funded and households buffered live on the slide, so a philanthropy director can see what a specific grant would fund before committing.
+### How do I change the nonprofit name, region and fundraising goal in the deck?
+Set the ORG_NAME, REGION, DECK_TITLE, CAMPAIGN_GOAL and DONOR_EMAIL variables in the template's content file. The default copy is written for Tideward Collective in the Indo-Pacific Tidal Estuaries with a $3.6M Coastal Fund, so when your values differ, rewrite every headline, paragraph, label and image reference to match. Layout, colors, type and motion stay as described, and the deck's calculator, chart and roadmap keep their structure.
 
-### Can I print or save the fundraising deck as a PDF for donors?
-Yes. The Nonprofit Impact Fundraising Deck template includes a dedicated print stylesheet that outputs one clean 16:9 slide per page with the presentation controls, progress bar and speaker notes hidden. Use the Print / Save PDF button in the top bar to export a donor-ready file. The interactive calculator and donut chart appear in their default state in the printed version, so set the values you want shown before exporting.
+### How does the interactive grant impact calculator work on the fundraising deck?
+The grant impact calculator lets a donor slide a grant amount from $5,000 to $250,000 or click the Village Nursery, Estuary Corridor or Basin Anchor presets. It then recalculates restored coastal hectares, native saplings planted, steward work-days funded and households buffered live on the slide. The conversion multipliers live in the content file, so you can adjust them to your own restoration ratios before presenting to institutional donors.
 
-### What variables do I need to change to make this deck about my own nonprofit?
-The Nonprofit Impact Fundraising Deck template exposes ORG_NAME, REGION, DECK_TITLE, CAMPAIGN_GOAL and DONOR_EMAIL. Set your organization name, the restoration basin you operate in, a six-to-ten word cover headline, your target campaign amount and the donor partnerships email. The brief asks you to rewrite every headline, paragraph, label and image to match your values while keeping the layout, colors, type and motion as described.
+### Can I export the Nonprofit Impact Fundraising Deck as a PDF for donors?
+Yes. The Nonprofit Impact Fundraising Deck template includes a dedicated print stylesheet, and the Print / Save PDF control in the presentation bar uses it to print exactly one clean 16:9 slide per page with the interface chrome hidden. The result is a tidy donor handout or board pack. Speaker notes and the on-screen controls are not printed, so the PDF reads as a finished fundraising document.
 
 ### Is the Nonprofit Impact Fundraising Deck template free to use?
-The Nonprofit Impact Fundraising Deck template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, client work and the demo source code require Pro, which shows the full prompt to Pro members. The live demos were built by Kimi K3.1 Pro in Kimi Code and MiniMax M4 in MiniMax Code, and you can compare those models on the comparison pages.
+The Nonprofit Impact Fundraising Deck template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial and client work, such as building a deck for a foundation or agency client, needs Pro, which also gives access to the full prompt and the demo source code. The live demos were built by Kimi K3.1 Pro and MiniMax M4.
 
 ### How do I build a nonprofit impact fundraising deck template with AI?
 Copy the prompt from this page or run npx vibefather add nonprofit-impact-fundraising-deck, replace [ORG_NAME], [REGION], [DECK_TITLE] and [CAMPAIGN_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add nonprofit-impact-fundra
 The Kelpwatch Alliance — Blue Carbon Impact Deck case was built by MiniMax M4 in MiniMax Code; the Tideward Collective — Coastal Restoration Deck case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Nonprofit Impact Fundraising Deck template use?
-Nonprofit Impact Fundraising Deck is a single-page website template tailored for pitch deck and raise funds, built with Tailwind CSS, React and Vite and custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Nonprofit Impact Fundraising Deck is a single-page website template tailored for pitch deck and raise funds, built with React, Tailwind CSS and Vite and custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Nonprofit Impact Fundraising Deck template for a client or a business?
 The Nonprofit Impact Fundraising Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

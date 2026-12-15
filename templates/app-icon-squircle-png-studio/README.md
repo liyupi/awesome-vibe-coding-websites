@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie iOS developer shipping a first app: set [BRAND] to your studio name, load a starter preset, and export the 1024px PNG for App Store Connect and the SVG for in-app use.
-- A SaaS founder naming a new product: use monogram mode with your initials, choose Frosted Glass Prism, and export the 16px favicon alongside the full-size icon.
-- A browser extension builder: pick the Sharp Square mask, set [DEFAULT_MONOGRAM] to the extension's letter, and proof the 16px favicon on light wallpaper before exporting.
-- A product designer making a client icon set: save several material variations in the icon slots, adjust the light-angle dial per variation, and export each as PNG and SVG.
+- An indie iOS developer: set [BRAND] to your studio name, [DEFAULT_MONOGRAM] to your initials and [BRAND_SLUG] to your handle so exported PNG and SVG files arrive correctly named.
+- A SaaS founder launching a product: load a Swiss Flat material preset, pick a geometric symbol from the 20 vector marks and proof it in the Live Context Proofing Strip before exporting.
+- A browser extension builder: keep the 16px favicon proof on the light and dark wallpaper in view while adjusting inner shadow, then export the standalone SVG for the extension manifest.
+- A product design team: save several material and light-angle variations into localStorage slots, then hand the chosen 1024px PNG and SVG to engineering as the final launcher asset.
 
 ## FAQ
 
-### What file formats can I download from the App Icon & Squircle PNG Studio?
-The App Icon & Squircle PNG Studio exports a genuine 1024x1024 PNG, a 512x512 PNG and a standalone SVG file, all generated in the browser. The SVG and the PNG come from the same deterministic renderer, so the vector file and the rasterized app icon match exactly. Every export runs offline with no server round trip, which suits App Store and macOS icon submission.
+### What does the App Icon & Squircle PNG Studio template actually export?
+The App Icon & Squircle PNG Studio template exports a 1024x1024 PNG, a 512x512 PNG and a standalone SVG file, all generated in the browser with no server involved. The SVG and the PNGs come from the same icon renderer, so the vector download and the raster exports match. Exported filenames use the [BRAND_SLUG] variable, so set it to your own handle before you download anything.
 
-### How do the squircle mask options differ in the App Icon & Squircle PNG Studio?
-The App Icon & Squircle PNG Studio offers four mask shapes: iOS Squircle, macOS Tile, Circle Adaptive and Sharp Square. Each mask is drawn as a continuous-curvature superellipse path, so the corners stay smooth at large sizes and at 16px. Switch the mask to preview how the same glyph and material read on an iOS home screen versus a macOS Dock before you export.
+### How do I make an iOS squircle app icon with AI instead of drawing one by hand?
+Start from the App Icon & Squircle PNG Studio prompt in an AI coding agent and you get a working studio rather than a single image. The squircle mask engine offers iOS Squircle, macOS Tile, Circle Adaptive and Sharp Square shapes, and you pick a material such as Matte Ceramic, Anodized Brushed Metal, Frosted Glass Prism, Deep Obsidian Specular or Swiss Flat, then adjust the light-angle dial and download the 1024px PNG.
 
-### Can I check how my icon looks in a Dock, on a home screen and as a favicon before exporting?
-Yes. The Live Context Proofing Strip in the App Icon & Squircle PNG Studio shows the master 1024px icon next to a 64px macOS Dock size, a mobile home screen grid and a 16px browser favicon, each against light and dark wallpaper. You can judge legibility at small sizes and adjust the glyph, monogram or inner shadow before downloading the PNG or SVG.
+### Can I check how my icon looks in the macOS Dock and at favicon size before exporting?
+Yes. The App Icon & Squircle PNG Studio template includes a Live Context Proofing Strip that shows the master 1024px icon next to a macOS Dock preview at 64px, a mobile grid and a 16px browser favicon on both light and dark wallpaper. That lets you catch thin strokes or low-contrast marks at small sizes before you commit to a 1024px PNG or SVG export.
 
-### How do I make a monogram app icon instead of a geometric symbol?
-The App Icon & Squircle PNG Studio includes a monogram mode with one or two characters, optical padding and inner shadow sliders. Type your initials, set the padding so the letters sit visually centered inside the squircle, then add a subtle inner shadow for depth. You can also pick from 20 bespoke geometric vector symbols and the 8 curated starter presets if you prefer a mark.
+### How do I put my own letters or symbol into the icon?
+The App Icon & Squircle PNG Studio template offers 20 geometric vector symbols or a monogram of one to two characters, with optical padding and inner shadow sliders to position the mark inside the squircle. Set the [DEFAULT_MONOGRAM] variable to your initials so the studio opens on your own mark, then tune the padding until the glyph sits visually centered rather than mathematically centered.
 
-### Do saved icon variations stay after I close the browser?
-Saved icon slots in the App Icon & Squircle PNG Studio are stored in localStorage, so your variations remain in the same browser on the same device after you close the tab. They are not synced to an account or across devices. Export the PNG and SVG files you want to keep, since clearing browser data removes the saved slots.
+### Does the icon studio save my work between sessions?
+The App Icon & Squircle PNG Studio template keeps saved icon variations in localStorage in your browser, so named slots survive a page reload on the same device. It also ships with 8 one-click curated starter presets, and the [DEFAULT_PRESET] variable sets which one loads on startup. Because storage is local, exports are the way to move an icon to another machine or hand it to a developer.
 
 ### How do I build an app icon & squircle PNG studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add app-icon-squircle-png-studio, replace [BRAND], [BRAND_SLUG], [DEFAULT_MONOGRAM] and [DEFAULT_PRESET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add app-icon-squ
 The SquircleCraft — 1024px App Icon & Favicon Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the App Icon & Squircle PNG Studio website template use?
-App Icon & Squircle PNG Studio is a single-page website template tailored for branding and design tool, built with Tailwind CSS, React and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+App Icon & Squircle PNG Studio is a single-page website template tailored for branding and design tool, built with React, Tailwind CSS and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the App Icon & Squircle PNG Studio website template free to use?
 App Icon & Squircle PNG Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

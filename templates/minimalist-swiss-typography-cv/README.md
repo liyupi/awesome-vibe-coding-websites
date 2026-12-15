@@ -12,7 +12,7 @@ A museum-grade International Typographic Style online curriculum vitae engineere
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design director: set BRAND and ROLE_TITLE to your name and title, then rewrite the selected works index with your systems and editorial projects and keep the Swiss accent red.
-- A staff architect: use the Nadia Lindholm demo as a guide, swap the experience chronology for studio tenures and replace the metric diagrams with building or masterplan outcomes.
-- A product strategist: keep the Compact one-page density for recruiter review, and use the Detailed two-page mode to list publications and speaking entries under the capabilities matrix.
-- A senior engineer: set LOCATION and CONTACT_EMAIL to your base and inbox, then change the accent swatch to International Ultramarine and list engineering systems in the works filter.
+- An architect moving into a principal role: set BRAND and ROLE_TITLE to your practice title, then replace the selected works index with built projects and their square-metre outcomes.
+- A product strategist targeting senior in-house roles: keep the tabular career figures in the masthead, rewrite the executive summary around measurable product outcomes, and filter selected works by Systems.
+- A design studio founder presenting a personal CV: point CONTACT_EMAIL at the studio address, use the Detailed 2-Page density for publications, and switch the accent to Forest Viridian.
+- A staff engineer applying to international remote roles: set LOCATION to your city and timezone, keep the availability status dot, and list speaking entries under Recognition in Detailed mode.
 
 ## FAQ
 
-### How do I make my Swiss typography CV print as a clean ATS-friendly PDF?
-The Minimalist Swiss Typography CV template includes a dedicated print stylesheet that switches to pure black ink on white A4 or US Letter paper with 12mm margins and prevents mid-role page breaks. Click the Print / Save PDF button in the sticky utility bar, choose your browser's Save as PDF option, and the Compact density setting prints one page while Detailed prints two balanced pages.
+### How do I turn the Swiss CV template into a resume I can actually send as a PDF?
+The Minimalist Swiss Typography CV template ships with a Print / Save PDF button in its sticky utility bar that calls the browser print dialog. Choose Compact 1-Page for a single A4 or US Letter sheet or Detailed 2-Page for the longer version, then save as PDF. The print stylesheet hides the utility bar and filter pills, prints black on white with 12mm margins and keeps each role from splitting across pages.
 
-### What can I change in the Minimalist Swiss Typography CV template to make it my own?
-The Minimalist Swiss Typography CV template centralizes personal data in one content file, so you replace BRAND, ROLE_TITLE, LOCATION and CONTACT_EMAIL, then edit your experience chronology, selected works, capabilities matrix, education and recognition entries. The four Swiss accent swatches, the Compact versus Detailed density toggle and the dark or paper contrast mode stay as designed, so you only rewrite copy and links.
+### What do I need to change in the Minimalist Swiss Typography CV before it is mine?
+Set the four variables first: BRAND to your full name, ROLE_TITLE to your professional headline, LOCATION to your city and timezone, and CONTACT_EMAIL to your address. Then edit the single content file where experience, selected works, capabilities, education and publications live, so the whole career history can be swapped in about two minutes without touching the layout.
 
-### Can I use the Minimalist Swiss Typography CV template for client work or a commercial job application?
-Commercial and client use of the Minimalist Swiss Typography CV template requires Pro. Pro members see the brief, stack and variables publicly and receive the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, so a personal job search is covered by that license.
+### Can I change the red accent color on the Swiss CV template?
+The Minimalist Swiss Typography CV template includes four Swiss pigment swatches in its utility bar: Signal Red, International Ultramarine, Forest Viridian and Pure Monochrome. Clicking a swatch switches the structural accent live across the masthead, rules, filter pills and metric diagrams. The print stylesheet still prints black ink on white paper, so the accent stays a screen decision rather than a print one.
 
-### Which AI coding tools built the live demos of the Minimalist Swiss Typography CV?
-The live demos of the Minimalist Swiss Typography CV template were built by MiniMax M4 in MiniMax Code, GPT-6.2 Sol in Codex, and Gemini 4 Neon in Antigravity. Each demo shows a different candidate: Lukas Weber as a Swiss design CV, Nadia Lindholm as a staff architect CV, and a third variant from Gemini 4 Neon. You can compare how each model handled the same prompt on the template page.
+### Who is the Minimalist Swiss Typography CV template designed for?
+The Minimalist Swiss Typography CV template suits design directors, staff engineers, product architects, brand strategists and other senior creatives who want an authoritative web resume. Its 12-column grid, grotesque type, tabular career figures and filterable selected works index reward candidates with a substantial body of work, while the ATS-friendly print CSS keeps the exported PDF readable by applicant tracking systems.
 
-### How do I add my own projects and filter them by discipline in the Swiss CV template?
-The Minimalist Swiss Typography CV template includes a Selected Works and Systems Index with discipline pills for All, Systems, Editorial and Engineering. Add each project to the content file with its discipline label, an SVG metric diagram and an outcome, and the filter pills will sort them live. Keep the same short, factual tone as the default entries so the grid stays even.
+### Can I use the Minimalist Swiss Typography CV template for client work?
+The Minimalist Swiss Typography CV template is a Pro template. Commercial and client use, including building resumes for other people, needs Pro, which also gives you the full prompt and the source code of the demos. Every DESIGN.md and the prompts of free templates are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a minimalist swiss typography CV website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add minimalist-swiss-typography-cv, replace [BRAND], [ROLE_TITLE], [LOCATION] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add minimalist-s
 The Lukas Weber — Swiss Design CV case was built by MiniMax M4 in MiniMax Code; the Nadia Lindholm — Staff Architect CV case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Minimalist Swiss Typography CV website template use?
-Minimalist Swiss Typography CV is a single-page website template tailored for personal branding and job search, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Minimalist Swiss Typography CV is a single-page website template tailored for personal branding and job search, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Minimalist Swiss Typography CV website template free to use?
 Minimalist Swiss Typography CV is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

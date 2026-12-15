@@ -11,7 +11,7 @@ Product Manager Case Study Resume is a flagship dual-mode career showcase design
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Portfolio](../../types/portfolio.md), [SaaS](../../types/saas.md), [Resume & CV](../../types/resume.md) |
+| Site type | [SaaS](../../types/saas.md), [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A growth PM in B2B SaaS: set PRIMARY_KPI to your ARR or activation result, then rewrite the three case studies around funnel, pricing and retention work.
-- A principal PM moving into developer platforms: change ROLE_TITLE and CURRENT_COMPANY, and swap the wireframes for API onboarding and dashboard flows.
-- A product coach building a personal site: keep the case study modals as teaching examples and point the recruiter contact block at your booking link.
-- A career switcher from design to product: set ROLE_TITLE to your target PM title and use the before/after wireframes to show design judgment.
+- A Staff PM moving into fintech: set PRIMARY_KPI to your activation or revenue outcome, then rewrite the three case studies around payments, risk and growth launches.
+- A Principal PM at a developer platform: change ROLE_TITLE and CURRENT_COMPANY, and swap the case studies for API adoption, onboarding and pricing decisions.
+- An executive recruiter building a candidate showcase: keep the editorial hero, replace the endorsements with client quotes and point the recruiter contact block to your inbox.
+- A growth-focused Lead PM: keep the Before/After wireframe slider, rewrite each case study's Hypothesis and Verified Metric Lift with your own experiment results.
 
 ## FAQ
 
-### How do the interactive before/after case study wireframes work for a product manager resume?
-Each of the three Product Case Study cards on the Product Manager Case Study Resume template shows a code-drawn wireframe thumbnail. Clicking a card opens a deep-dive modal with Problem, Hypothesis, a draggable Before/After UX wireframe comparison drawn in SVG, Launch Trade-offs and Verified Metric Lift. Recruiters drag the slider to see the redesign, then read the metric that followed.
+### What is a Product Manager Case Study Resume and what does this template include?
+The Product Manager Case Study Resume template is a dual-mode career showcase for Senior, Lead, Staff and Principal Product Managers. It includes an editorial hero with a custom SVG portrait and executive KPI bar, a four-role career timeline, three clickable Product Case Study cards with wireframe thumbnails, deep-dive modals covering Problem, Hypothesis, a draggable Before/After wireframe comparison, Launch Trade-offs and Verified Metric Lift, plus product philosophy principles, competency clusters, stakeholder endorsements and a recruiter contact block.
 
-### How do I make sure my product manager resume prints as a clean ATS-friendly PDF?
-The Product Manager Case Study Resume template includes a working ATS Print Preview toggle and a Print / Save PDF action. Both switch the page into a monochrome A4 layout of one to two pages, built for applicant tracking systems and hiring committee packets. Open the preview first, check the page breaks, then print or save as PDF from the browser.
+### How do I turn the case study resume into an ATS-friendly PDF?
+The Product Manager Case Study Resume template has a working ATS Print Preview toggle and a Print / Save PDF action. Both switch the page into a crisp monochrome one-to-two page A4 layout built for applicant tracking systems and hiring committee packets, rendered from the same content as the interactive web view. Set your browser's print destination to Save as PDF with A4 paper and default margins before exporting.
 
-### What should I change first to turn this into my own product manager resume?
-Start with the five variables: set PERSON_NAME, ROLE_TITLE, LOCATION, PRIMARY_KPI and CURRENT_COMPANY to your own details. Then replace the four career timeline roles, the three case studies with your own Problem, Hypothesis, wireframes, trade-offs and metric lift, the product philosophy principles and the stakeholder endorsements. All copy sits in one content file, so you can swap it without touching the layout.
+### How do I add my own product case studies and before/after wireframes?
+All persona details, KPIs, the four career timeline roles and the three deep-dive case studies live in one content file, so you edit the structured Problem, Hypothesis, Before/After wireframe specs, Trade-offs and Metric Lift entries there. Each case study card opens a modal, and the Before/After comparison is drawn in SVG and drags horizontally, so your wireframe descriptions become the interactive slider without touching the layout.
 
-### Can I use the Product Manager Case Study Resume template for client work or a coaching client?
-Commercial and client use of the Product Manager Case Study Resume template requires Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Who is the Product Manager Case Study Resume template suited for?
+The Product Manager Case Study Resume template is aimed at hiring managers, VP and CPO product leaders and executive recruiters evaluating Senior, Staff and Principal Product Managers. It suits PMs who want to prove measurable business outcomes and product judgment in one link rather than a flat list of responsibilities, and who also need a clean ATS resume PDF. The default persona is a fictional Staff Product Manager in activation and monetization.
 
-### Who is the Product Manager Case Study Resume template designed for?
-The Product Manager Case Study Resume template targets Senior, Staff and Principal Product Managers, plus the hiring managers, VP and CPO leaders and executive recruiters who review them. It suits candidates who want to prove measurable outcomes and product judgment in a single link, while still producing a plain A4 resume PDF from the same page.
+### What should I change first after adding the Product Manager Case Study Resume template?
+Start with the five variables: set PERSON_NAME, ROLE_TITLE, LOCATION, CURRENT_COMPANY and PRIMARY_KPI to your own details, since the hero, portrait caption and impact telemetry all read from them. Then rewrite the career timeline roles and the three case studies in the content file, and update every headline and paragraph written for the default persona so the tone and structure stay but the facts are yours.
 
 ### How do I build a product manager case study resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add product-manager-case-study-resume, replace [PERSON_NAME], [ROLE_TITLE], [LOCATION] and [PRIMARY_KPI] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add product-mana
 The Principal PM developer platform resume case was built by MiniMax M4 in MiniMax Code; the Staff PM fintech & growth resume case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Product Manager Case Study Resume template use?
-Product Manager Case Study Resume is a single-page website template tailored for case study and job search, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Product Manager Case Study Resume is a single-page website template tailored for case study and job search, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Product Manager Case Study Resume template free to use?
 Product Manager Case Study Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

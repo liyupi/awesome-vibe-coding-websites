@@ -12,7 +12,7 @@ A living brand book for a fictional company, built so that a team could publish 
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Docs](../../types/docs.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 11 |
@@ -61,27 +61,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design studio publishing a client's brand book: set BRAND and VERSION to the client, replace the mark path and rewrite the colour, type and voice rules for that identity.
-- A startup's first design system: keep the component previews and downloads page, swap the palette swatches for your product tokens and point the type scale at your font stack.
-- A marketing team documenting voice: keep the tone slider and do and don't pairs, rewrite the examples for your product's language and link the templates page to your campaign assets.
-- A freelance brand designer delivering handover: change BRAND to the client, replace the logo lockups and misuse examples, and export the colour JSON and CSS variables as the handover pack.
+- A design studio publishing its own brand: set BRAND and TAGLINE to the studio, swap the mark for your path, and replace the voice pairs with your own do and don't lines.
+- A clinic software team: keep the scheduling tagline, rewrite the colour and type sections around your product palette, and point the downloads page at the tokens your engineers use.
+- An in-house brand team at a larger company: fill the component previews with your real buttons and inputs and set VERSION to your current release label.
+- A freelance designer delivering a brand book to a client: replace the logo path, rewrite every rule for the client's tone, and hand over the JSON and CSS downloads as the deliverable.
 
 ## FAQ
 
-### What does the Brand Guidelines Website template include?
-The Brand Guidelines Website template is a living brand book with 11 pages: overview, logo, colour, type, icons, imagery, motion, voice, components, templates and downloads. It covers lockups, clear space and misuse examples, copyable colour swatches with live contrast ratings, editable type specimens, playable easing curves, do and don't voice pairs and component previews with code. A sidebar and search jump straight to any rule.
+### Can I use the Brand Guidelines Website template for a client project?
+Commercial and client use of the Brand Guidelines Website template needs Pro, which also covers the source code of the demos. Pro members see the brief, stack and variables publicly and the full prompt in full. The free tier covers personal, non-commercial use of prompts and every DESIGN.md under CC BY-NC 4.0. A brand book you publish for a client sits on the Pro side of that line.
 
-### Can I download the logo, colours and type scale from the brand book?
-Yes. The downloads page of the Brand Guidelines Website template produces real files in the browser: the logo as SVG and PNG, colour tokens as JSON and the type scale as CSS variables. The colour system also gives every swatch a copy button, so a designer or developer can paste a value straight into a project without asking for the brand file.
+### How do I put my own logo and brand name into the Brand Guidelines Website?
+Set BRAND, TAGLINE and VERSION in the content file, then replace the mark with your own SVG path. The Brand Guidelines Website template draws the logo in code rather than loading an image, so the lockups, clear space, minimum sizes and misuse examples all follow your path. The downloads page then exports your mark as SVG and PNG and names the files from your brand slug.
 
-### How do I make a brand identity website for my own company with AI?
-Start from the Brand Guidelines Website prompt and set the BRAND, TAGLINE and VERSION variables to your company. Replace the mark with your own SVG path, then rewrite the copy in the content file for your colours, type, voice and motion rules. The layout, deep blue and electric yellow palette and micro-interactions stay as described, so the book looks finished while you fill in your rules.
+### What can visitors download from the Brand Guidelines Website template?
+The downloads page of the Brand Guidelines Website template produces real files in the browser: the logo as SVG and PNG, colour tokens as JSON and the type scale as CSS variables. Nothing is generated on a server, so the files come from the page itself. That makes the brand book useful to engineers, who can drop the tokens and type variables straight into a project.
 
-### Is there a branding template example I can use for a client project?
-The Brand Guidelines Website template is a Pro template, so commercial and client use is covered by Pro. Pro members get the full prompt and the source code of the demos. You can publish the book under a client's name by changing BRAND, TAGLINE and VERSION, then swapping the mark and rules in the content file. Free templates are for personal, non-commercial use only.
+### How does the colour contrast check work in the Brand Guidelines Website template?
+Every swatch in the Brand Guidelines Website template has a copy button and a contrast rating calculated live from the hex values using the WCAG formula. Change a colour and the rating updates, so a designer can test a pairing before committing to it. The colour section also carries an anchor, so search can jump straight to the contrast rule and flash it.
 
-### How does the search work in the Brand Guidelines Website template?
-The Brand Guidelines Website template builds a search index from its content file, covering every section and subsection with its title, keywords and route. Typing a rule such as clear space, contrast or easing jumps to that subsection and flashes it. This is what lets a team find a rule in seconds instead of scrolling the whole book.
+### How do I make a brand identity website with this template?
+Start with the Brand Guidelines Website template and rewrite the content file for your company: the logo path, the palette, the type scale, the voice pairs and the component previews. The sidebar, search, light and dark modes and the motion demos stay as built. Three live demos show the same brief filled with different brands, including Osier, Larchwood and Gemini 4 Neon.
 
 ### How do I build a brand guidelines website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add brand-guidelines-website, replace [BRAND], [TAGLINE] and [VERSION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -90,7 +90,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add brand-guidel
 The Osier brand book case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Larchwood brand book case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Brand Guidelines Website template use?
-Brand Guidelines Website is a 11-page website template tailored for teaching & explaining and developer tools, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Brand Guidelines Website is a 11-page website template tailored for teaching & explaining and developer tools, built with React, Tailwind CSS and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Brand Guidelines Website template free to use?
 Brand Guidelines Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

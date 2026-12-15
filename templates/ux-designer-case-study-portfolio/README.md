@@ -70,27 +70,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A UX researcher moving into product design: set BRAND and DISCIPLINE to your name and role, then rewrite the three projects around studies you led and the decisions that followed.
-- An independent designer pitching small studios: keep the project index concise, set AVAILABILITY to your current capacity and point CONTACT_EMAIL at the inquiry form.
-- A design job seeker with one strong project: set PROJECT_SET to that industry, expand its case study with research notes and wireframes, and keep the other entries shorter.
-- A climate or education product designer: use the alternate content set, then rename every project, interface label and outcome to match your own work.
+- A UX researcher moving into product design: set BRAND and DISCIPLINE to your name and research background, then reframe each case study around the studies and decisions you led.
+- An independent product designer: set PROJECT_SET to your client industries, replace the sample outcomes with real project results, and link the inquiry form to your email.
+- A design job seeker: keep the three-project index, swap in your strongest work, and set AVAILABILITY to the roles or start dates you want hiring managers to see.
+- A small design studio: set BRAND to the studio name, keep the process-led case studies, and use the contact page brief flow to collect project inquiries.
 
 ## FAQ
 
-### What do the UX case study examples in this portfolio template actually include?
-The UX Designer Case Study Portfolio template includes three fictional projects, each with a long-form case study covering the problem, research notes, design decisions, low-fidelity wireframes, interface changes and labeled illustrative outcomes. Artifacts are drawn with HTML, CSS and SVG rather than screenshots, so browser frames, wireframes and the draggable before-and-after comparison stay crisp and editable. A concise project index links to each case study, and the default content follows a product designer through healthcare and financial tools.
+### What do UX design portfolio case study examples look like in this template?
+The UX Designer Case Study Portfolio template shows three long-form case studies, each with a problem statement, research notes, wireframes, interface changes and labeled outcomes. Artifacts are drawn with HTML, CSS and SVG rather than screenshots, so interface frames and annotations stay editable. A draggable before-and-after comparison and selectable wireframe views let a reviewer explore the evidence instead of scrolling past finished screens.
 
-### Can I use this UX design portfolio case study template for client work or a paid portfolio build?
-The UX Designer Case Study Portfolio template is a Pro template. Pro access covers commercial and client use, and it gives you the full prompt, the public brief, stack and variables, and the source code of the demos. Free template prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use under CC BY-NC 4.0. If you are building a portfolio for a paying client, use Pro.
+### How do I add a wine club signup to a winery website built with AI?
+The UX Designer Case Study Portfolio is not a winery template and has no wine club signup. A winery site built with an AI agent would need a membership form, a mailing list field and an events or tasting section. The closest pattern here is the contact page, which prepares a project brief locally instead of sending data to a server, so a signup would need a form endpoint added separately.
 
-### How do I turn these UX case study examples into my own portfolio projects?
-Set BRAND to your name, DISCIPLINE to your role, PROJECT_SET to the industries you have worked in, and LOCATION, CONTACT_EMAIL and AVAILABILITY to your details. Then rewrite the project names, research notes, interface labels and outcomes in the content file so they describe your real work. The template's narrative framework keeps the same structure from problem through research and decisions to outcomes, which makes it practical to draft a first portfolio from scratch as well as to replace sample work.
+### Where do I change the designer name, discipline and project set in this portfolio?
+The UX Designer Case Study Portfolio template keeps BRAND, DISCIPLINE, PROJECT_SET, LOCATION, CONTACT_EMAIL and AVAILABILITY in one content file, so the designer name, role, industries, home base, email and availability note change together. All headlines, project narratives, research notes, interface labels and metrics sit in the same place. If PROJECT_SET changes from healthcare and financial tools, rewrite every project and outcome to match.
 
-### Does the case study page show how a designer thinks, or just finished screens?
-The UX Designer Case Study Portfolio template is built to show process rather than only finished visuals. Each case study has room for the problem, research, decisions, wireframes, interface changes and outcomes, with annotated browser frames and selectable wireframe views. Reading progress and restrained scroll reveals help a hiring manager move through the evidence. The default projects and outcomes are clearly labeled as fictional sample content, so replace them with your own work and real results.
+### Can I use this UX portfolio template for client work or a job search?
+The UX Designer Case Study Portfolio template is a Pro template, so commercial and client use needs Pro. Pro members see the full prompt, the brief, stack and variables, and get the source code of the demos. Designers preparing for a job search can use it the same way, replacing the fictional sample projects with their own case studies and outcomes before sharing the site.
 
-### Which AI coding tools can build this UX design portfolio case study template?
-The two live demos of the UX Designer Case Study Portfolio template were built by Kimi K3.1 Pro in Kimi Code and DeepSeek V4.1 Flash in DeepSeek Harness. The published prompt is written for an AI coding agent and uses Vite, React, TypeScript, Tailwind CSS and Motion, so agents such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI can follow it. You can add the template to a project with npx vibefather add ux-designer-case-study-portfolio.
+### How do I replace the sample healthcare and financial projects with my own case studies?
+Replace the default fictional projects in the content file with your own problem, research, wireframes, decisions and outcomes, keeping the same structure per case study. The case-study page reads a project query parameter, so each project keeps its own address and the first project shows when no parameter is given. The alternate climate and education values show the same layout working for a different project set.
 
 ### How do I build an UX designer case study portfolio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ux-designer-case-study-portfolio, replace [BRAND], [DISCIPLINE], [PROJECT_SET] and [LOCATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -99,7 +99,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ux-designer-
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Healthcare UX portfolio case was built by Kimi K3.1 Pro in Kimi Code; the Climate UX portfolio case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the UX Designer Case Study Portfolio website template use?
-UX Designer Case Study Portfolio is a 4-page website template tailored for personal branding and showcasing work, built with Tailwind CSS, React and Motion and scroll animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+UX Designer Case Study Portfolio is a 4-page website template tailored for showcasing work and personal branding, built with React, Tailwind CSS and Motion and scroll animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the UX Designer Case Study Portfolio website template free to use?
 UX Designer Case Study Portfolio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

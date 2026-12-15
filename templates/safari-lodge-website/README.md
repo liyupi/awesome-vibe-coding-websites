@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A tented camp in a private conservancy: set BRAND and REGION, list your canvas suites in the gallery and adjust the green, shoulder and dry season rates to your own calendar.
-- A photo-safari outfit: keep the day timeline but swap the experience cards for photography hides, golden-hour drives and editing-deck sessions, with the inquiry form asking for camera kit.
-- A wilderness retreat for small groups: lower SUITES to your room count, rewrite the conservancy strip around your land-care work and price the experience cards as add-ons.
-- A lodge studio building for clients: duplicate the content file per lodge, change BRAND, REGION, SUITES and RATE_FROM, and keep the parallax and timeline motion identical across builds.
+- A tented camp in a private conservancy: set BRAND and REGION to your camp and conservancy, then rewrite the suites gallery around your own tent names and dawn-to-lantern light.
+- A photo-safari outfit: keep the layout and swap the experience cards for hides, golden-hour drives and photography tuition, with RATE_FROM set to your per-person nightly rate.
+- A wilderness retreat for small groups: reduce SUITES to your tent count, replace the community visit card with a guided walking programme, and point the inquiry form at your booking inbox.
+- A lodge group with several properties: duplicate the page per camp, change BRAND, REGION and RATE_FROM in each content file, and let the seasonal rates table carry that camp's green, shoulder and dry season figures.
 
 ## FAQ
 
-### How do I add a wine club signup to a winery website built with AI?
-The Safari Lodge Website template is built for safari lodges, not wineries, and its inquiry form collects season, nights, party size and a note rather than a mailing list. To adapt it for a winery, replace the inquiry fields in the content file with name, email and wine club interest, and keep the local-storage note so visitors know nothing is sent to a server. The suites gallery and seasonal rates table translate naturally to tasting flights and harvest-season pricing.
-
 ### What sections does the Safari Lodge Website template include?
-The Safari Lodge Website template is a single page with a full-bleed golden-hour hero carrying the starting rate, an editorial strip on the lodge's role in its conservancy, a suites gallery of tented suites at dawn and dusk, a vertical day-at-the-lodge timeline from dawn drive to night drive, experience cards for drives, walking safaris, birding and a community visit, a seasonal rates table for green, shoulder and dry season, and a client-side inquiry form.
+The Safari Lodge Website template is a single page that runs one stay end to end: a full-bleed golden-hour savanna hero with the lodge on a river bend, an editorial strip on the lodge's role in its conservancy, a suites gallery of canvas tents at dawn and lantern light, a vertical day-at-the-lodge timeline from dawn drive to night drive, experience cards for drives, walking safaris, birding and a community visit, a seasonal rates table for green, shoulder and dry season, and an inquiry form that collects season, nights and party size.
 
-### How do I change the lodge name, conservancy and starting rate in the Safari Lodge Website template?
-Open the template's content file and set BRAND to your lodge name, REGION to your conservancy, SUITES to your suite count and RATE_FROM to your high-season starting rate. The wordmark, page title, hero sub-line, intro strip and dry-season rates column all read from those values, so one edit updates the whole page. Rewrite the surrounding copy at the same length and tone if your details differ from the defaults.
+### How do I change the lodge name, conservancy, suite count and starting rate?
+The Safari Lodge Website template keeps every user-facing string in one content file, so you swap the lodge name, conservancy, suite count and starting rate in a single place. The variables are BRAND for the wordmark and contact email, REGION for the conservancy, SUITES for the tented suite promise and RATE_FROM for the nightly rate shown under the hero buttons and in the dry season column. Rewrite the surrounding copy to match your values at the same length and tone.
 
-### Can I use the Safari Lodge Website template for a client's lodge or tented camp?
-Client and commercial use of the Safari Lodge Website template requires VibeFather Pro. The template page shows the brief, stack and variables publicly, while the full prompt and the source code of the demos come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client build needs Pro before you hand anything over.
+### Where do inquiries from the Safari Lodge Website form go?
+Inquiries on the Safari Lodge Website template save to the visitor's local storage only, and the form says so on the page. Nothing is sent to a server, so no one at the lodge receives the message. To take real bookings, connect the form fields for season, nights, party size and note to your own booking system or email service, or keep the form as a sample and link to an external reservation page.
 
-### Is there a safari lodge web design template I can build with AI?
-Yes. The Safari Lodge Website template on VibeFather is a published prompt for a single-page luxury safari lodge site, with a charcoal ground, ochre and olive accents, warm grain, Fraunces display type and slow parallax and scroll reveals that honor reduced-motion settings. Three live demos show the layout, including a photography-first safari lodge variation, and you can add the template to a project with the VibeFather command line.
+### Can I use the Safari Lodge Website template for a client's lodge site?
+Commercial and client use of the Safari Lodge Website template needs Pro. The template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Every site the template produces is in English.
+
+### How does the Safari Lodge Website template handle the day-at-the-lodge timeline and motion?
+The Safari Lodge Website template draws the day as a vertical rail with five ochre dots for dawn drive, brunch on the deck, siesta, sundowners and night drive. Each dot fills as its stop crosses 45 percent of the viewport, once per stop. The rest of the motion is slow and restrained: hero parallax, 700ms reveals and a gentle hover lift, all honoring prefers-reduced-motion with plain fades. The warm grain overlay sits above every section.
 
 ### How do I build a safari lodge website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add safari-lodge-website, replace [BRAND], [REGION], [SUITES] and [RATE_FROM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add safari-lodge
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Photo safari lodge case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Safari lodge case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Safari Lodge Website template use?
-Safari Lodge Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Safari Lodge Website is a single-page website template tailored for bookings & reservations and lead generation, built with React, Tailwind CSS and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Safari Lodge Website template free to use?
 Safari Lodge Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

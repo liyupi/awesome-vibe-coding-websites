@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hand-blown glass studio: set BRAND to your workshop, replace the alabaster and brass swatches with your own glass colors, and point the tear-sheets at your sconce dimensions.
-- A hospitality lighting specifier: keep the Kelvin Lab, rewrite the hero line for hotel and restaurant projects, and use the project schedule to collect choices per venue.
-- A bespoke brass foundry: set STUDIO_CITY to your workshop town, swap the material inspector for your patina finishes, and set CONTACT_EMAIL to your trade desk.
-- A residential interior architect: rename the collection filters to the fixture types you specify, load your own photos, and use the consultation drawer to book client showroom visits.
+- A hospitality lighting specifier: set BRAND to your studio, keep the Kelvin lab for restaurant and hotel mood boards, and link the consultation drawer to your project intake.
+- A residential interior architect: swap the four Nano Banana photos for your own sconce and pendant shots, then rename the material swatches to the stones you actually specify.
+- A sculptural lighting foundry: use the trade configurator to quote your own fixture models, finishes and drop lengths, and print the tear-sheet modal as your specification sheet.
+- A gallery or museum lighting consultant: keep the 2200K to 4000K lab as a daylight and warm-gallery reference, and rewrite HERO_HEADLINE for your conservation-focused practice.
 
 ## FAQ
 
-### What does the Kelvin Dimming Lab actually let a visitor do?
-The Kelvin Dimming Lab on the Bespoke Architectural Lighting Atelier template pairs a rotary-style temperature slider with a dimming intensity slider. Visitors move between 2200K candle, 2700K warm gallery, 3000K museum and 4000K daylight, and between 5% and 100% intensity, while a wall-wash stage shifts glow hue, bloom, shadow softness, lumen readout and wattage live. It helps specifiers see a fixture's atmosphere before booking.
+### What is the Kelvin Dimming and Shadow Atmosphere lab on this lighting website?
+The Bespoke Architectural Lighting Atelier template includes an interactive 2200K to 4000K Kelvin Dimming and Wall-Wash Atmosphere lab. A rotary-style temperature slider moves between 2200K Candle, 2700K Warm Gallery, 3000K Museum and 4000K Daylight, while a dimming slider runs from 5% to 100%. Both shift the glow hue, bloom, lumen readout, wattage and shadow softness of a wall-wash luminaire stage in real time.
 
-### How do the trade spec tear-sheets work for architects?
-Each luminaire in the collection carries a Trade Spec Tear-Sheet modal with an SVG dimensional elevation drawing, UL and CE photometric metrics, and a one-click Print Tear-Sheet button. The Bespoke Architectural Lighting Atelier template keeps those specs in one content file, so you replace the sample figures with your own fixture dimensions and photometric data before sending the page to architects.
+### How does the trade fixture configurator and printable spec tear-sheet work?
+The Bespoke Architectural Lighting Atelier template pairs a custom fixture configurator with printable trade tear-sheets. Visitors choose Fixture Model, Metal Finish, Diffuser Stone or Glass, and Suspension Drop Length in centimetres, and trade pricing and lead time update live. Each luminaire typology also opens a Trade Spec Tear-Sheet modal with an SVG dimensional elevation drawing, UL and CE photometric metrics, and a one-click print button. Saved configurations persist in the browser.
 
 ### Can I use the Bespoke Architectural Lighting Atelier template for a client lighting studio?
-Commercial and client work needs Pro. Pro members get the full prompt, the source code of the demos and the published brief, stack and variables for the Bespoke Architectural Lighting Atelier template. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a lighting foundry building its own trade site should be on Pro.
+Commercial and client use of the Bespoke Architectural Lighting Atelier template needs a Pro membership. The template's brief, stack and variables are shown publicly, and Pro members get the full prompt plus the source code of the demos. Free prompts and every DESIGN.md stay available for personal, non-commercial use only. Set BRAND, STUDIO_CITY, CONTACT_EMAIL and HERO_HEADLINE to the studio you are building for.
 
-### What should I change first in the Bespoke Architectural Lighting Atelier template?
-Start with the four variables: set BRAND to your foundry name, STUDIO_CITY to your city label, HERO_HEADLINE to a short poetic luminaire line and CONTACT_EMAIL to your trade inbox. Then swap the sample luminaire catalog, photometric specs, Kelvin curve data and material swatches for your own. The layout, twilight palette and motion stay as described.
+### What do I need to change first to make this lighting template my own brand?
+Start with the four variables in the Bespoke Architectural Lighting Atelier template: BRAND, STUDIO_CITY, CONTACT_EMAIL and HERO_HEADLINE. The default copy is written for Lumen & Stone in Milan and Antwerp, so rewrite every headline, paragraph and label to match your foundry, then replace the four Nano Banana luminaire photographs with your own fixtures. The prompt asks you to keep all copy and image paths in one content file so the text and images can be swapped later without touching components.
 
-### Does the fixture configurator save a specifier's choices?
-The Custom Fixture Configurator on the Bespoke Architectural Lighting Atelier template lets a visitor set fixture model, metal finish, diffuser stone or glass, and suspension drop length in centimetres, with lead time and trade pricing updating live. A Save to Project Schedule action keeps the selection in localStorage, and the showroom consultation drawer is also persisted, so a specifier can return to the same browser and find the schedule.
+### Which AI coding tools and models can build this architectural lighting site?
+The two live demos of the Bespoke Architectural Lighting Atelier template were built by Gemini 4 Neon in Antigravity and by MiniMax M4 in MiniMax Code. The prompt is written for any AI coding agent that follows a detailed brief, including Claude Code, Codex, Cursor, Windsurf and Gemini CLI. The stack is Vite with React, TypeScript and Tailwind CSS, and the build produces static files with no backend or external APIs.
 
 ### How do I build a bespoke architectural lighting atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-architectural-lighting-atelier, replace [BRAND], [STUDIO_CITY], [HERO_HEADLINE] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-arch
 The Solaia Brass — Antwerp Luminaires case was built by MiniMax M4 in MiniMax Code; the Lumen & Stone — Alabaster Foundry case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Bespoke Architectural Lighting Atelier website template use?
-Bespoke Architectural Lighting Atelier is a single-page website template tailored for brand showcase and interior design, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Bespoke Architectural Lighting Atelier is a single-page website template tailored for brand showcase and interior design, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Bespoke Architectural Lighting Atelier website template free to use?
 Bespoke Architectural Lighting Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

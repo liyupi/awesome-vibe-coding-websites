@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An internal platform team: set BRAND to your console name, DEFAULT_DOMAIN to your production apex and load your real SPF, DKIM and DMARC records into the lint panel.
-- A managed DNS provider: rename the workbench after your service, keep the 12-PoP matrix and preload the four cutover scenarios as onboarding examples for new customers.
-- A DevOps consultancy: set DEFAULT_DOMAIN to a client migration domain and use the Blue/Green scenario as a shared review surface during cutover calls.
-- A cloud architecture trainer: keep the Apex CNAME and Email Hardening scenarios and rewrite the headlines as lesson steps for a DNS troubleshooting workshop.
+- A managed DNS provider: set BRAND to your resolver name, DEFAULT_DOMAIN to a customer sample zone, and preload the Email Deliverability Hardening scenario as the default view.
+- An SRE team preparing a migration: set DEFAULT_DOMAIN to the domain being moved and DEFAULT_NS to the new nameserver, then keep the Blue/Green Cutover scenario as the shared pre-flight check.
+- A cloud consultancy: rename BRAND to your practice, swap the sample records for a client zone, and use the exported BIND zone file and dig +trace commands in handover documents.
+- A developer-tools educator: set BRAND to your course name, keep the Apex CNAME Loop Error scenario as a teaching example, and rewrite the headlines to walk students through each lint diagnostic.
 
 ## FAQ
 
-### What can I actually check in the DNS Propagation Record Inspector before a domain cutover?
-The DNS Propagation Record Inspector traces a four-stage recursive resolution from stub resolver to root, TLD and authoritative nameserver, then lints the zone records for A, AAAA, CNAME, MX, TXT, CAA, SRV, SPF, DKIM and DMARC. It flags more than ten SPF DNS lookups, CNAME records at the apex, missing v=DMARC1 policies and mismatched TTLs, and shows a 12-PoP propagation matrix with TTL countdowns.
+### What can I actually do in the DNS Propagation Record Inspector template?
+The DNS Propagation Record Inspector template is a browser workbench for tracing and fixing DNS. You step through a 4-stage recursive resolution from stub to root to TLD to authoritative nameserver, edit BIND records such as A, AAAA, CNAME, MX, TXT, CAA, SRV, SPF, DKIM and DMARC with live linting, watch a 12-PoP propagation and TTL cutover matrix, and export a zone file or dig +trace command.
 
-### How do I make the DNS inspector show my own domain instead of the sample one?
-Set the DEFAULT_DOMAIN variable to the domain you are migrating and DEFAULT_NS to its authoritative nameserver, then replace the pre-loaded sample zone records with your real A, MX, TXT and DMARC entries. The recursive hop waterfall, lint panel and 12-PoP matrix read from those records, so the trace and the propagation countdowns update to match your zone file.
+### How does the SPF and DMARC linting in this DNS inspector work?
+The DNS Propagation Record Inspector template checks records as you type. It counts SPF DNS lookups against the RFC 7208 ten-lookup cap, flags missing v=DMARC1 policies and malformed DMARC tags, catches CNAME records placed at the apex, and warns about mismatched TTLs. Problems appear as vermilion diagnostics next to the offending record so you can correct the zone before a cutover.
 
-### Can I use the DNS Propagation Record Inspector for client work or as an internal SRE tool?
-Commercial and client use of the DNS Propagation Record Inspector needs Pro. Pro shows the brief, stack and variables publicly and gives members the full prompt plus the source code of the demo. The published prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can read the structure before deciding.
+### Can I use the DNS Propagation Record Inspector for client work or a paid internal tool?
+Commercial and client use of the DNS Propagation Record Inspector template needs Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only.
 
-### Which scenarios does the DNS inspector simulate for debugging a botched migration?
-The DNS Propagation Record Inspector ships with four diagnostic scenarios: Zero-Downtime Blue/Green Cutover, Apex CNAME Loop Error, Email Deliverability Hardening and Multi-Region Failover. Each one loads a zone state you can inspect hop by hop, so you can see how a stale TTL, an apex CNAME or a missing DMARC policy surfaces in the trace and the propagation matrix before it reaches production.
+### Which diagnostic scenarios are preloaded in the DNS Propagation Record Inspector?
+The DNS Propagation Record Inspector template ships with 4 realistic diagnostic scenarios: Zero-Downtime Blue/Green Cutover, Apex CNAME Loop Error, Email Deliverability Hardening and Multi-Region Failover. Each scenario loads sample records for the default domain edge.northstarops.io and nameserver ns1.northstar-dns.net so the trace waterfall, lint panel and PoP matrix are populated on first paint.
 
-### Does the DNS inspector export records I can paste into a real zone file or terminal?
-The DNS Propagation Record Inspector exports copyable BIND zone files and dig +trace commands built from whatever records you have edited in the workbench. Nothing is sent to a server: the parser, validator and propagation simulator run entirely in the browser on static files, so the exported records are yours to paste into your DNS provider or hand to a teammate for review.
+### How do I rebrand the DNS Propagation Record Inspector for my own domain and team?
+Set BRAND to your console name, DEFAULT_DOMAIN to the domain you inspect and DEFAULT_NS to your authoritative nameserver. The published prompt keeps copy, image paths and links in one content file, so you rewrite headlines and labels for your values while the Swiss daylight layout, emerald propagated badges and amber stale-TTL alerts stay as described. You can also edit the sample zone records to match your real zone.
 
 ### How do I build a DNS propagation record inspector website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add dns-propagation-record-inspector, replace [BRAND], [DEFAULT_DOMAIN] and [DEFAULT_NS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add dns-propagat
 The ZoneTrace — DNS Propagation & Record Inspector case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the DNS Propagation Record Inspector website template use?
-DNS Propagation Record Inspector is a single-page website template tailored for devtools and diagnostics, built with Tailwind CSS, React and Vite and svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+DNS Propagation Record Inspector is a single-page website template tailored for devtools and diagnostics, built with React, Tailwind CSS and Vite and svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the DNS Propagation Record Inspector website template free to use?
 DNS Propagation Record Inspector is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

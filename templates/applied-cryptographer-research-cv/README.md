@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A post-quantum cryptography PhD candidate: set [SPECIALTY] to lattice and code-based schemes, and replace the benchmark matrix with thesis experiment timings.
-- A protocol security engineer moving into research: set [ROLE_TITLE] to security researcher and swap the publications index for audit reports and disclosed findings.
-- An MPC infrastructure startup founder: keep the dossier view, set [CANDIDATE_NAME] to your own, and list the audited open-source crates instead of academic papers.
-- An academic search committee template: set [CANDIDATE_NAME] to the candidate, keep the ATS Print View for the committee packet, and trim the interactive matrix to published results.
+- For a PhD candidate in cryptography: set the candidate name, role title and specialty to your thesis areas, then swap the sample benchmark rows for results from your own papers.
+- For a protocol security engineer leaving academia: keep the dossier view, rewrite the research statement around audited constant-time systems work and link the open-source crates to your repositories.
+- For a post-quantum researcher applying to search committees: use the ATS Print View as the submitted CV and trim the publications ledger to peer-reviewed entries only.
+- For a deep-tech R&D founder: set the role title to founder and researcher, and use the benchmark matrix to show your protocol's prover and verifier figures.
 
 ## FAQ
 
-### What is the Applied Cryptographer Research CV template and who is it for?
-The Applied Cryptographer Research CV template is a one-page dual-mode researcher dossier built for zero-knowledge proof, multi-party computation and post-quantum cryptography researchers. It combines an interactive research view with a proof-system benchmark matrix and a filterable publications index with one-click BibTeX copy, plus a single-column academic ATS print view. It suits cryptography labs, protocol security teams, academic search committees and deep-tech research founders reading the page.
+### What is the difference between the Interactive Dossier view and the ATS Print View?
+The Applied Cryptographer Research CV template opens in an Interactive Dossier view with a proof-system benchmark matrix and a filterable publications ledger with one-click BibTeX copy. A top mode switch flips it to an ATS Print View, a single-column academic CV that prints cleanly to a 1–2 page PDF through print styles that hide the interactive bars. Both views share the same content, so you edit the copy once.
 
-### How do I turn the Applied Cryptographer Research CV into my own CV?
-Set the variables in the prompt: [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION], [EMAIL] and [SPECIALTY]. Then rewrite every headline, paragraph and label in the content file for your own research, since the sample copy is written for Dr. Henrik Lindstrom. Replace the invented SNARK, STARK and Lattice benchmark rows and the sample publications with your own results and papers, keeping the same structure and tone.
+### How do I replace the sample cryptographer with my own name and research areas?
+The Applied Cryptographer Research CV template keeps its copy in one content file keyed by section. Set the candidate name, role title, location, email and specialty variables to your own, then rewrite every headline, paragraph and label to match, keeping the same length and tone. The layout, ivory and indigo colours, serif headings and motion stay as designed, so the dossier and print CV both update from the same edit.
 
-### How does the print ATS CV view work in this template?
-The ATS Print View is a single-column linear academic CV that hides the interactive bars through print CSS, so exporting to PDF gives a clean one to two page document. It also includes a Copy Plain-Text ATS button that puts a plain-text version of the CV on your clipboard for pasting into application forms. Switch modes with the top control before printing.
+### Can I copy a plain-text version of the CV for job application forms?
+Yes. The Applied Cryptographer Research CV template includes a Copy Plain-Text ATS button that places a linear text version of the CV on your clipboard with a confirmation toast, so you can paste it into application forms and recruiter portals. A separate Copy PGP Fingerprint button copies the fingerprint shown in the dossier, and Export PDF prints the single-column ATS view.
 
-### Can I use the Applied Cryptographer Research CV template for client work?
-Commercial and client use of the Applied Cryptographer Research CV template requires Pro. The template is a Pro template, which means the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates on VibeFather cover personal, non-commercial use only under CC BY-NC 4.0.
+### What does the proof-system benchmark matrix show?
+The Interactive Dossier view of the Applied Cryptographer Research CV template includes a benchmark matrix comparing prover time, proof byte size and verifier milliseconds across invented SNARK, STARK and lattice constructions. The numbers are sample data for the fictional researcher, so replace them with your own measured results or with figures from your published papers before sharing the page.
 
-### What should I change first in the Applied Cryptographer Research CV template?
-Start with the five variables, because the candidate name, role title, location, email and specialty feed the header and research statement. Then replace the proof-system benchmark matrix rows with your own prover time, proof size and verifier figures, and swap the publications index entries for your peer-reviewed papers. Finally check the ATS Print View so the PDF fits one to two pages.
+### Can I use the Applied Cryptographer Research CV template for client work or a paid job application?
+Commercial and client use of the Applied Cryptographer Research CV template needs Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build an applied cryptographer research CV website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add applied-cryptographer-research-cv, replace [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add applied-cryp
 The Dr. Henrik Lindstrom — Principal Applied Cryptographer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Applied Cryptographer Research CV website template use?
-Applied Cryptographer Research CV is a single-page website template tailored for academic cv and job search, built with Tailwind CSS, React and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Applied Cryptographer Research CV is a single-page website template tailored for academic cv and job search, built with React, Tailwind CSS and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Applied Cryptographer Research CV website template free to use?
 Applied Cryptographer Research CV is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

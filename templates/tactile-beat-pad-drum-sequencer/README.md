@@ -12,7 +12,7 @@ Tactile Beat Pad Drum Sequencer is an industrial hardware-inspired browser groov
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Personal Site](../../types/personal.md), [Interactive Toy](../../types/toy.md) |
-| Style | [Retro](../../styles/retro.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Retro](../../styles/retro.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Tactile Sound, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A synth maker showing a new desktop unit: set BRAND and MODEL_CODE to the product, and use the sequencer as a playable demo on the launch page.
-- A music educator teaching rhythm: set DEFAULT_PRESET to a simple groove, label the six tracks for students, and share URL patterns as exercises.
-- A creative coder's portfolio: keep the hardware chassis, set BRAND to your studio name, and link the Share Pattern button to your project write-up.
-- A podcast or label site: restyle the ACCENT_COLOR_NAME to your palette and embed the groovebox as an interactive toy beside your episode or release list.
+- A music school or beatmaking class: set BRAND to your studio name and DEFAULT_PRESET to a teaching groove so students start with a pattern that shows syncopation.
+- A synth hardware maker: use MODEL_CODE as a product badge and swap the preset bank for patterns that show off each voice in your instrument.
+- A creative technologist's portfolio: point the Share Pattern link at your own write-up and keep the oscilloscope as the live piece visitors play with.
+- A podcast or radio show: set the accent to your brand color and preload a preset that matches the music bed you use in episodes.
 
 ## FAQ
 
-### How do I change the sounds in the Tactile Beat Pad Drum Sequencer?
-The Tactile Beat Pad Drum Sequencer synthesizes all six voices in code with the Web Audio API, so you change sounds by editing the oscillators, noise buffers, gain envelopes and filters for the Kick, Snare, Closed Hat, Clap, Sub Bass and Warm Chord channels. The Master Filter Cutoff and Warmth slider shapes the tone across the kit without touching any code.
+### Does the Tactile Beat Pad Drum Sequencer need any audio files or a backend?
+No. The Tactile Beat Pad Drum Sequencer synthesizes all six voices — Kick, Snare, Closed Hat, Clap, Sub Bass and Warm Chord — with the browser's native Web Audio API, so there are no MP3 or WAV files to host and nothing runs on a server. The build produces static files, and audio only starts after a click or keypress so browsers do not block it.
 
-### Can I share a beat I made with the Tactile Beat Pad Drum Sequencer?
-Yes. The Tactile Beat Pad Drum Sequencer encodes your pattern into the browser URL hash, and the Share Pattern button copies that link with a confirmation toast. Anyone who opens the link hears the same groove, because the sequencer reads the hash and falls back to the default preset if the link is malformed. No backend or account is involved.
+### How do I share a beat pattern I made with someone else?
+The Tactile Beat Pad Drum Sequencer has a Share Pattern button in the top transport bay. It encodes your current 16-step pattern into the page URL hash and copies the link, with a confirmation toast when it is done. Anyone who opens that link sees the same groove loaded, and a malformed hash is ignored so the default preset loads instead.
 
-### Is the Tactile Beat Pad Drum Sequencer free to use?
-The Tactile Beat Pad Drum Sequencer is a free template: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs a VibeFather Pro license, which also covers the source code of the demos. You can install it with the npx vibefather add command.
+### Can I change the brand name, model code and LED color on the groovebox?
+Yes. The template exposes four variables: BRAND for the hardware name, MODEL_CODE for the silkscreen badge, DEFAULT_PRESET for the groove that loads on startup, and ACCENT_COLOR_NAME for the LED hue. Changing them means rewriting the headlines, labels and readouts to match, so the chassis copy stays consistent with your invented product name.
 
-### What are the genre presets in the Tactile Beat Pad Drum Sequencer?
-The Tactile Beat Pad Drum Sequencer ships with four preset switches: Lo-Fi Dust, Detroit House, Boom-Bap and Electro. Each loads a distinct six-track 16-step pattern into the grid, and Lo-Fi Dust is the startup groove set by the DEFAULT_PRESET variable. You can also clear the grid or randomize a new pattern from the transport keys.
+### What genre presets and tempo controls come with the beat pad?
+The Tactile Beat Pad Drum Sequencer ships four preset switches — Lo-Fi Dust, Detroit House, Boom-Bap and Electro — each loading a distinct six-track pattern. Rotary controls set tempo from 70 to 160 BPM and swing from 0 to 65 percent, and a master filter slider shapes the tone through a BiquadFilterNode. A Randomize key generates new patterns and Clear empties the grid.
 
-### How do I rebrand the Tactile Beat Pad Drum Sequencer as my own hardware?
-Set BRAND to your product name, MODEL_CODE to the chassis silkscreen badge, DEFAULT_PRESET to the groove you want on load, and ACCENT_COLOR_NAME to your LED hue, then rewrite the labels and readouts to match. The template keeps copy in a single content file so you can swap the branding without touching the sequencer layout or audio engine.
+### Is the Tactile Beat Pad Drum Sequencer free to use for a personal project?
+The Tactile Beat Pad Drum Sequencer is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build your own groovebox for yourself. Commercial use, client work and the demo source code need a VibeFather Pro license. The demos were built by Gemini 4 Neon in Antigravity and GLM-5.4 in ZCode.
 
 ### How do I build a tactile beat pad drum sequencer website template with AI?
 Copy the prompt from this page or run npx vibefather add tactile-beat-pad-drum-sequencer, replace [BRAND], [MODEL_CODE], [DEFAULT_PRESET] and [ACCENT_COLOR_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add tactile-beat-pad-drum-s
 The Pulsebox 16 — Analog Synth Sequencer case was built by GLM-5.4 in ZCode; the Klangwerk MK-4 — Desktop Groovebox case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile Beat Pad Drum Sequencer website template use?
-Tactile Beat Pad Drum Sequencer is a single-page website template tailored for fun & play and showcasing work, built with Tailwind CSS and React and tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile Beat Pad Drum Sequencer is a single-page website template tailored for showcasing work and fun & play, built with React and Tailwind CSS and tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Tactile Beat Pad Drum Sequencer website template for a client or a business?
 The Tactile Beat Pad Drum Sequencer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A travel collective: set [BRAND] to your group's name, make [FEED_THEME] trip dispatches, and swap the six photos and captions for field notes from your routes.
-- A food publication: use [BRAND] as the masthead, set [FEED_THEME] to seasonal kitchen stories, and rewrite the profile bio and empty states for your editors.
-- A maker journal: point [AUDIENCE] at hobbyist woodworkers, change [ACCENT] to a workshop tone, and replace the creator profile grid with your finished pieces.
-- A creative community prototype: keep the feed structure, set [FEED_THEME] to member spotlights, and link the profile grid to each contributor's selected story.
+- A travel collective: set BRAND to your group, FEED_THEME to field notes from the road, and replace the six photographs with portrait shots from member trips.
+- A food publication: point FEED_THEME at seasonal kitchen stories, rewrite captions as short recipe moments, and warm ACCENT to match your masthead.
+- A maker journal: use AUDIENCE for hobbyist craftspeople, swap the stories for workshop process shots, and keep the comment drawer for reader questions.
+- A design studio prototype: keep the default saffron accent, set BRAND to the studio name, and use the feed as an interactive concept to show clients.
 
 ## FAQ
 
-### How do I make a short video feed website with AI if I don't have actual video files?
-The Short Video Feed App template turns six locally hosted portrait photographs into cinematic scenes using slow pans, timed captions and optional browser-generated sound, so no video files or media backend are needed. Ask your AI coding agent to build from the published prompt, then replace the six image paths and captions in the single content file. The result builds to static files you can host anywhere.
+### How do I change the brand, accent color and feed theme in the Short Video Feed App?
+The Short Video Feed App template keeps its variables in one content file: set BRAND to your publication name, ACCENT to a hex color for active states, progress and the Follow button, AUDIENCE to who the feed is for, and FEED_THEME to the editorial line the six stories follow. Rewrite captions, bio and empty states to match the new theme at the same length and tone, then swap the six photographs for your own portrait images.
 
-### What can I change in the Short Video Feed App template to make it match my brand?
-The Short Video Feed App template exposes four variables: BRAND sets the wordmark, profile name, document title and derived handle; FEED_THEME sets the editorial theme and rewrites captions, bios and empty states; AUDIENCE sets the voice; and ACCENT is a hex color applied to active states, progress, focused controls and the Follow button. All copy and sample data live in one content file.
+### Does the Short Video Feed App play real video files?
+No. The Short Video Feed App template uses six locally hosted portrait photographs instead of video files, and turns each one into a cinematic scene with slow pans, timed captions and optional browser-generated ambient sound. There is no media backend and no external API, so the whole app builds to static files and ships quickly. To change the content, replace the six images and their captions in the content file.
 
-### Do the likes, comments, saves and follows in the Short Video Feed App actually persist?
-The Short Video Feed App stores likes, saves, follows and comments you add in the browser under one versioned local key, with safe parsing and a graceful fallback. Nothing is sent to a server, so the state is per browser and per device. Sharing copies a link using the clipboard with a local confirmation toast rather than posting to a live service.
-
-### Can I use the Short Video Feed App for a client project or commercial publication?
-Commercial and client use of the Short Video Feed App requires Pro. The template is a Pro template: its brief, stack and variables are public, while the full prompt is available to Pro members and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### What do the like, comment, save, follow and share buttons actually do in this template?
+Every control in the Short Video Feed App has a real local behavior. Likes, saves, follows and comments you add persist in the browser under one versioned storage key, the comment drawer slides in with seeded conversation, and sharing copies the story link to the clipboard with a confirmation toast. Nothing is sent to a server, so the state is per browser and resets if storage is cleared.
 
 ### How do visitors move between stories in the Short Video Feed App?
-The Short Video Feed App moves exactly one story at a time by swipe, mouse wheel or arrow key, and a compact action rail sits alongside the feed. A following view and creator profile reuse the same content model, and the profile grid returns visitors to any selected story. Mobile turns the portrait stage into a full-bleed, thumb-friendly feed.
+Visitors move one story at a time by swiping, scrolling the wheel or pressing the arrow keys, and the feed snaps to the next scene. A following view and a creator profile reuse the same content model, and the profile grid links back to any selected story. The template also accepts a story parameter in the URL and opens that story, defaulting to the first one.
+
+### Can I use the Short Video Feed App template for a client project or a commercial launch?
+Commercial and client use of the Short Video Feed App template needs Pro. The template's page shows the brief, stack and variables publicly, while the full prompt and the source code of the demos come with Pro membership. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a short video feed app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add short-video-feed-app, replace [BRAND], [FEED_THEME], [AUDIENCE] and [ACCENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add short-video-
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Slow craft stories case was built by Kimi K3.1 Pro in Kimi Code; the Weekend maker journal case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Short Video Feed App template use?
-Short Video Feed App is a 3-page website template tailored for fun & play and showcasing work, built with Tailwind CSS, React and Motion and page transitions, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Short Video Feed App is a 3-page website template tailored for showcasing work and fun & play, built with React, Tailwind CSS and Motion and page transitions, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Short Video Feed App template free to use?
 Short Video Feed App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

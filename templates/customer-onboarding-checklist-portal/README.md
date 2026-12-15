@@ -12,7 +12,7 @@ Customer Onboarding Checklist Portal is a calm, executive-ready B2B mutual actio
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md) |
+| Style | [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -48,7 +48,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A SaaS customer success team: set VENDOR_BRAND and CLIENT_NAME to the live account, rename the four phases to match your implementation stages, and assign owners to each task.
+- An implementation consultancy: change CSM_NAME to your lead and rewrite the Resource Vault previews as your security, data import and API handover documents.
+- An enterprise account manager: replace TARGET_LAUNCH_NOTE with your go-live window and use CSM Admin Mode to flag blocked client tasks and log internal notes.
+- A developer tools startup: keep the CSV Import Schema and Webhook Quickstart previews, and rewrite the phase tasks around API keys, sandbox access and production cutover.
+
 ## FAQ
+
+### How does the Go-Live Readiness ring update when I check off onboarding tasks?
+The Customer Onboarding Checklist Portal recalculates the SVG progress ring every time a milestone is checked. The ring shows the completion percentage and milestone count, and it animates to the new value. Each check-off also appends an entry to the Activity Feed. Because state is saved in localStorage, the ring keeps its value when you reload the page, with no backend involved.
+
+### What does CSM Admin Mode unlock compared to the Client Portal View?
+CSM Admin Mode in the Customer Onboarding Checklist Portal adds inline task creation with an Add Task to Phase form, a Flag Blocked toggle on each task, and internal implementation notes that clients do not see in the Client Portal View. The header toggle switches between the two views. Added tasks and blocked flags persist in localStorage, so the mutual action plan stays current across sessions.
+
+### What is included in the Shared Resource Vault and can I replace the documents?
+The Shared Resource Vault holds three clickable preview modals: a Security and SOC2 Architecture Summary, a CSV Import Column Schema with a Copy CSV Header button, and a Webhook and API Quickstart. The Customer Onboarding Checklist Portal draws these preview sheets in code, so you rewrite their copy for your own security, import and API documentation rather than uploading files.
+
+### Can I put my own company name and client name on the onboarding portal?
+Yes. The Customer Onboarding Checklist Portal is driven by variables: VENDOR_BRAND for your SaaS company, CLIENT_NAME for the onboarding customer, CSM_NAME for the implementation lead, and TARGET_LAUNCH_NOTE for the go-live countdown label. The default copy is written for RelayPath and Helios Logistics, so rewrite every headline, task and label for your own names, keeping the same tone and length.
+
+### Is there a free customer onboarding checklist template I can build with AI?
+Yes. The Customer Onboarding Checklist Portal is a free template on VibeFather, and its prompt is free for personal, non-commercial use under CC BY-NC 4.0. You can add it to a project with the VibeFather command and run the prompt in an AI coding agent. Commercial or client work needs a Pro license, which also includes the demo source code.
 
 ### How do I build a customer onboarding checklist portal website template with AI?
 Copy the prompt from this page or run npx vibefather add customer-onboarding-checklist-portal, replace [VENDOR_BRAND], [CLIENT_NAME], [CSM_NAME] and [TARGET_LAUNCH_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -57,7 +79,7 @@ Copy the prompt from this page or run npx vibefather add customer-onboarding-che
 The RelayPath — Enterprise Go-Live Portal case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Customer Onboarding Checklist Portal website template use?
-Customer Onboarding Checklist Portal is a single-page website template tailored for teaching & explaining and lead generation, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Customer Onboarding Checklist Portal is a single-page website template tailored for teaching & explaining and lead generation, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Customer Onboarding Checklist Portal website template for a client or a business?
 The Customer Onboarding Checklist Portal website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

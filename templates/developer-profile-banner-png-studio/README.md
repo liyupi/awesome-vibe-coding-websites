@@ -12,7 +12,7 @@ A zero-clutter offline visual-asset studio engineered for software developers, o
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Clean](../../styles/clean.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
 | Effects | Canvas Export, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- Open-source maintainers: set the name to your project lead, use the handle line for the repo URL, and build stack pills from your actual dependencies.
-- Indie founders on X: choose the 1500x500 header, switch on the avatar safe zone, and keep the role headline to one short product claim.
-- DevRel teams: preload saved banner slots for each speaker, swap themes per event, and export SVG so print decks stay sharp.
-- Design-minded engineers: pick Warm Terracotta Monograph with Swiss Hairlines, then trim the pill list to three badges for a quieter banner.
+- An open-source maintainer: set [BRAND] to your project name, use [SAMPLE_NAME] and [SAMPLE_ROLE] for your maintainer line, and list your core libraries as stack pills.
+- A DevRel creator: keep the X header size, set the availability dot to open-to-speaking, and swap the handle line for your newsletter and event links.
+- A technical founder: choose the Emerald FinOps Mesh theme, put the company name in [BRAND] and your product stack in the pill builder for LinkedIn covers.
+- A freelance engineer: use the Warm Terracotta Monograph theme for a GitHub README banner and set the handle to your portfolio domain and contact address.
 
 ## FAQ
 
-### How do I make a GitHub README banner with an AI coding agent?
-Start from the Developer Profile Banner PNG Studio prompt and give it to an AI coding agent such as Claude Code, Codex or Cursor. The agent builds a single-page studio where you type your name, role headline and handle, pick a canvas preset like GitHub README at 1280x320, choose a theme and background motif, add tech-stack pills, then download a 2x PNG or a standalone SVG. Everything renders in the browser with no backend.
+### What can I actually make with the Developer Profile Banner PNG Studio template?
+The Developer Profile Banner PNG Studio template makes three banner sizes: GitHub README banners at 1280x320, X profile headers at 1500x500 and LinkedIn covers at 1584x396. You edit the name, role headline, handle and availability status dot, pick one of five themes such as Swiss Editorial Paper or Obsidian Terminal Grid, choose a geometric background motif and add tech-stack pills, then export a 2x PNG or a vector SVG.
 
-### What sizes and formats can I export from the Developer Profile Banner PNG Studio?
-The Developer Profile Banner PNG Studio exports three canvas presets: GitHub README at 1280x320, X profile header at 1500x500 and LinkedIn cover at 1584x396. Each can be downloaded as a 2x Retina PNG rendered through HTML5 Canvas, or as a standalone vector SVG. Both files come from the same renderer, so the live preview and the downloads match pixel for pixel.
+### How do I add or reorder the tech-stack badges on my developer banner?
+The Developer Profile Banner PNG Studio template includes a Tech-Stack Pill Builder with add, remove and reorder controls. Type each technology you want shown, arrange the pills in the order they should appear on the banner, and the live preview updates as you go. The final order carries straight into both the 2x PNG export and the standalone SVG file.
+
+### Does the banner studio show where my profile photo will cover the header?
+Yes. The Developer Profile Banner PNG Studio template has a toggleable Profile Avatar Safe-Zone Overlay that marks where the circular avatar overlaps the bottom-left of X and LinkedIn headers. The overlay is a guide only and is never baked into the exported PNG or SVG, so you can place your name and handle where the photo will not hide them.
+
+### Are my banner designs saved if I close the browser tab?
+Saved banner presets in the Developer Profile Banner PNG Studio template are kept in browser localStorage, so they stay on the same device and browser after you close the tab. The template runs entirely client-side with no backend or external APIs, so nothing is uploaded. Download the PNG or SVG for anything you want to keep beyond that browser.
 
 ### Can I use the Developer Profile Banner PNG Studio for client work?
-Commercial and client use of the Developer Profile Banner PNG Studio needs Pro. The template is a Pro template: its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Free prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
-
-### What can I customize on the banner before exporting?
-The Developer Profile Banner PNG Studio exposes editable name, role headline and handle fields, an availability status dot, five architectural themes such as Swiss Editorial Paper and Obsidian Terminal Grid, and five background motifs including Dot Matrix, Isometric Grid and Orbital Rings. A tech-stack pill builder lets you add, remove and reorder badges, and saved banner slots keep presets in your browser's localStorage.
-
-### Does the banner studio show where the profile avatar will cover the image?
-Yes. The Developer Profile Banner PNG Studio includes a toggleable profile avatar safe-zone overlay that marks the circular avatar overlap at the bottom-left of X and LinkedIn headers. The overlay is a guide only and is never baked into the exported PNG or SVG, so you can place your name and handle where they stay visible after upload.
+Commercial and client use of the Developer Profile Banner PNG Studio template needs Pro. The published brief, stack and variables are visible to everyone, but the full prompt and the demo source code come with Pro membership. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
 ### How do I build a developer profile banner PNG studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add developer-profile-banner-png-studio, replace [BRAND], [BRAND_SLUG], [SAMPLE_NAME] and [SAMPLE_ROLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add developer-pr
 The HeaderForge — Developer Profile Banner PNG Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Developer Profile Banner PNG Studio website template use?
-Developer Profile Banner PNG Studio is a single-page website template tailored for developer profile and design tool, built with Tailwind CSS, React and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Developer Profile Banner PNG Studio is a single-page website template tailored for developer profile and design tool, built with React, Tailwind CSS and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Developer Profile Banner PNG Studio website template free to use?
 Developer Profile Banner PNG Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ Group Expense Split Bill App is a tactile, zero-bezel mobile-first group expense
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Mobile App](../../types/mobile-app.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md) |
+| Style | [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -48,7 +48,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A housemate group: set [DEFAULT_TRIP] to your flat name, rename categories to Rent, Utilities and Groceries, and make [CURRENT_USER] the person who tracks shared bills.
+- A dinner host or supper club: use [BRAND] as your table name, keep Dining and Tickets categories, and record each guest's share through the Exact split mode.
+- A small travel agency or retreat organizer: set [CURRENCY_SYMBOL] to your market, create one group per departure, and use Copy Settlement Summary to send clients a plain-text plan.
+- An indie fintech builder: keep the default Evenly name, swap the sample trips for your own test groups, and restyle the brand-teal action color to match your product.
+
 ## FAQ
+
+### How does the Group Expense Split Bill App simplify who owes whom?
+The Group Expense Split Bill App runs a deterministic minimum-transfer debt simplification algorithm. It calculates each friend's exact net balance, then matches creditors and debtors greedily to reduce tangled IOUs into the fewest possible settlement transfers, shown as plain lines like "Maya pays Kenji $48.50". Tapping Mark Settled records the payment and zeroes that transfer immediately.
+
+### What split modes does the Add Expense sheet support for group bills?
+The Add Expense sheet in the Group Expense Split Bill App offers three split modes: Equal Split, Exact Dollar Amounts, and Percentage Shares. Equal divides cents fairly across selected participants, Exact shows a live remaining-to-allocate counter, and Percent validates that shares sum to 100 percent before saving. All math runs in integer cents to avoid floating-point drift.
+
+### Can I run several group trips like a ski cabin and a city break in one app?
+Yes. The Group Expense Split Bill App includes a group trip switcher pill in the header, with the default Kyoto Autumn Trip and a second Tahoe Ski Cabin group, plus a New Group modal. Each group keeps its own expense feed, member balances and settlement plan, all persisted in the browser via localStorage, so switching trips does not mix ledgers.
+
+### Is the Group Expense Split Bill App template free to use?
+The Group Expense Split Bill App is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and the live demo is public. Commercial or client use needs a VibeFather Pro license, which also gives you the source code of the demos. You can add the template to a project with the VibeFather CLI.
+
+### What does the Insights tab show about group spending?
+The Insights tab in the Group Expense Split Bill App renders a custom SVG Category Spend donut chart and a horizontal Per-Person Paid versus Fair Share bar chart. Categories cover Dining, Lodging, Transit, Groceries and Tickets. Both charts update from the same localStorage expense data, so they reflect every group you switch to without any external service.
 
 ### How do I build a group expense split bill app template with AI?
 Copy the prompt from this page or run npx vibefather add group-expense-split-bill-app, replace [BRAND], [DEFAULT_TRIP], [CURRENCY_SYMBOL] and [CURRENT_USER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -57,7 +79,7 @@ Copy the prompt from this page or run npx vibefather add group-expense-split-bil
 The Evenly — Group Trip & Bill Split PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Group Expense Split Bill App template use?
-Group Expense Split Bill App is a single-page website template tailored for data & metrics and fun & play, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Group Expense Split Bill App is a single-page website template tailored for fun & play and data & metrics, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Group Expense Split Bill App template for a client or a business?
 The Group Expense Split Bill App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

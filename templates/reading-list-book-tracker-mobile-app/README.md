@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A book club organizer: set BRAND to your club name and FAVORITE_SHELF to the current read, then replace the sample quotes with passages your members submit each month.
+- A nonfiction researcher: use READER_NAME for your own name, keep the margin-note quote drawer for source excerpts and set YEARLY_GOAL to the number of research books you plan to finish.
+- A school reading program: set BRAND to the class library, change FAVORITE_SHELF to a grade-level shelf and adjust YEARLY_GOAL and DAILY_TARGET to match the students' reading targets.
+- A personal gift app: set BRAND and READER_NAME for the recipient, pre-fill the shelves with books they already own and set DAILY_TARGET to their usual reading time.
+
 ## FAQ
+
+### Is the Reading List Book Tracker Mobile App template free to use?
+The Reading List Book Tracker Mobile App template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and the live demos are public. Commercial or client work needs Pro, which also includes the full prompt and the demo source code. You can install it with the npx vibefather add command.
+
+### How do I change the reading goal, reader name and shelves in the book tracker?
+The Reading List Book Tracker Mobile App template uses five variables: BRAND, READER_NAME, YEARLY_GOAL, DAILY_TARGET and FAVORITE_SHELF. Set BRAND to your app name and READER_NAME to the reader's first name, then set YEARLY_GOAL to your annual book target and DAILY_TARGET to your daily reading cadence. FAVORITE_SHELF becomes a custom shelf. The goal ring on the Stats view can also be adjusted live.
+
+### Where does the book tracker store my books and quotes without a backend?
+The Reading List Book Tracker Mobile App template keeps all books, page progress, reading sessions, quotes and the annual goal in localStorage in the browser. There is no backend, no external book-cover API and no CDN. The Stats view includes an Export Library JSON backup button so you can save a copy of your library and move it between devices.
+
+### How do I log reading pages and finish a book in the tracker?
+On the Reading Desk of the Reading List Book Tracker Mobile App template, each Currently Reading book has a quick +15 pp button and a Log Session drawer with a slider for pages and reading minutes. When a logged session reaches the total page count, the book moves to the Finished shelf automatically and a small celebration toast appears. The goal ring animates as pages are logged.
+
+### Can I add my own books and quotes to the Reading List Book Tracker Mobile App template?
+Yes. The Reading List Book Tracker Mobile App template ships with 12 fictional books and 6 saved passages, all stored in one content file. The + Add Book button opens a creation drawer that saves new titles to localStorage, and the + Save Passage form links a quote to any book with a page citation and topic tag. Book details let you set status, a 1–5 star rating and page progress.
 
 ### How do I build a reading list book tracker mobile app template with AI?
 Copy the prompt from this page or run npx vibefather add reading-list-book-tracker-mobile-app, replace [BRAND], [READER_NAME], [YEARLY_GOAL] and [FAVORITE_SHELF] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add reading-list-book-track
 The Marginalia — Nonfiction Research Library case was built by MiniMax M4 in MiniMax Code; the FolioShelf — Personal Reading Companion case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Reading List Book Tracker Mobile App template use?
-Reading List Book Tracker Mobile App is a single-page website template tailored for reading and personal tracker, built with Tailwind CSS, React and Vite and responsive pwa, data viz and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Reading List Book Tracker Mobile App is a single-page website template tailored for reading and personal tracker, built with React, Tailwind CSS and Vite and responsive pwa, data viz and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Reading List Book Tracker Mobile App template for a client or a business?
 The Reading List Book Tracker Mobile App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -12,7 +12,7 @@ A daylight Swiss precision developer workbench for inspecting, filtering, and st
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [WebApp](../../types/webapp.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Data Viz, Live Preview, Code Editor |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An AI streaming team: set [BRAND] to your gateway, [ENDPOINT] to your token stream, and keep the LLM Token SSE Stream as the default scenario for prompt and completion frames.
-- A fintech market-data group: rename the brand, point [ENDPOINT] at your feed, and load Order-Book L2 Market Ticks so jitter and burst tests match your tick traffic.
-- An IoT platform engineer: swap the endpoint and protocol tag, then use IoT Telemetry Heartbeats to review heartbeat intervals and reconnect gaps across device fleets.
-- A multiplayer game studio: set the brand and endpoint, default to Multiplayer CRDT State Patches, and use the diff inspector to review state deltas between consecutive frames.
+- An AI streaming team: set [BRAND] to your inference platform, [ENDPOINT] to your token stream, and keep the LLM token SSE scenario as the default feed.
+- A fintech market-data group: rename [PROTOCOL_TAG] to your feed protocol and default [DEFAULT_SCENARIO] to order-book L2 ticks for latency review.
+- An IoT platform vendor: swap the telemetry heartbeat payload for your device schema and relabel the jitter chart around sensor message intervals.
+- A multiplayer game studio: default to the CRDT state patch scenario and rewrite the outbound composer placeholders for your sync messages.
 
 ## FAQ
 
 ### What can I actually inspect in the WebSocket Event Stream Debugger template?
-The WebSocket Event Stream Debugger template gives you a virtualized Frame Ledger with direction and topic filters plus JSONPath search, a Structured JSON Tree and Consecutive Frame Diff Inspector on the right, and an outbound Message Composer. A live SVG chart tracks throughput in messages per second and inter-frame p50 and p99 jitter. One click downloads the capture as NDJSON or copies a replay script.
+The WebSocket Event Stream Debugger template shows a virtualized Frame Ledger with direction and topic filters plus JSONPath search, a structured JSON tree with a consecutive-frame diff inspector, an outbound message composer, and a live SVG spark-chart of throughput in messages per second alongside p50 and p99 inter-frame jitter. Four simulated scenarios ship with it: LLM token SSE stream, order-book L2 market ticks, IoT telemetry heartbeats, and multiplayer CRDT state patches.
 
-### How do I connect the debugger to my own WebSocket or SSE endpoint?
-Set the [ENDPOINT] variable to your WebSocket URL and [PROTOCOL_TAG] to the protocols you speak. The template is a front-end workbench with no backend and no external APIs, so the Live WS and SSE Stream Bench streams from a deterministic built-in simulator rather than a real socket. Use the four scenarios to study frame shapes, then wire the composer and ledger to your own transport.
+### How do I point the debugger at my own WebSocket or SSE endpoint instead of the simulated stream?
+Set [ENDPOINT] to your WebSocket or SSE URL and [PROTOCOL_TAG] to the protocols you speak, then rewrite the connection bar copy in the content file. The Real-Time Protocol Stream Simulator is deterministic and runs locally, so replacing it means wiring the frame ledger to your live socket and keeping the same frame shape the filters, JSON tree and jitter chart expect.
 
-### Which stream scenarios does the simulator include and how do I switch them?
-The Real-Time Protocol Stream Simulator ships four scenarios: LLM Token SSE Stream, Order-Book L2 Market Ticks, IoT Telemetry Heartbeats, and Multiplayer CRDT State Patches. [DEFAULT_SCENARIO] picks the one loaded on start, and the scenario control swaps between them. Each has Play, Pause, Inject Burst for 50 frames, and Disconnect-Reconnect so you can watch reconnect gaps and burst handling.
+### Can I export a captured stream or replay it later?
+The WebSocket Event Stream Debugger template includes one-click Download NDJSON and Copy Replay Script. NDJSON gives you one JSON frame per line for the current capture, which you can load into other tooling or diff again later. The replay script copies the captured frames as a script you can paste back into the bench to reproduce the session without reconnecting to a live source.
 
-### How do I export a capture or replay it later?
-The WebSocket Event Stream Debugger template exports the current Frame Ledger as NDJSON with one click, which keeps every frame as a single JSON line for replay or diffing in other tools. Copy Replay Script puts a script on your clipboard that reproduces the session. Both work locally in the browser, so nothing leaves the page and no account or server is involved.
+### What do the four stream scenarios simulate, and can I add my own?
+The WebSocket Event Stream Debugger template ships with an LLM token SSE stream, an order-book L2 market tick feed, IoT telemetry heartbeats, and multiplayer CRDT state patches, each with Play, Pause, Inject Burst and Disconnect-Reconnect controls. You can add a scenario by defining its frame generator and payload shape in the content file, then listing it alongside the existing presets.
 
-### Can I use the WebSocket Event Stream Debugger template for client work?
-Commercial and client use of the WebSocket Event Stream Debugger template needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### Does the WebSocket Event Stream Debugger template need a backend or send my frames anywhere?
+No. The WebSocket Event Stream Debugger template builds to static files and runs entirely in the browser, with no backend, no server code and no external APIs. The stream simulator is deterministic and local, so frames, diffs, jitter figures and NDJSON exports stay on your machine. That also means the shipped demo cannot connect to a real remote socket until you add that connection yourself.
 
 ### How do I build a WebSocket event stream debugger website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add websocket-event-stream-debugger, replace [BRAND], [ENDPOINT], [PROTOCOL_TAG] and [DEFAULT_SCENARIO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add websocket-ev
 The SocketLens — Live WS & SSE Stream Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the WebSocket Event Stream Debugger website template use?
-WebSocket Event Stream Debugger is a single-page website template tailored for devtools and analytics, built with Tailwind CSS, React and Vite and data viz, live preview and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+WebSocket Event Stream Debugger is a single-page website template tailored for devtools and analytics, built with React, Tailwind CSS and Vite and data viz, live preview and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the WebSocket Event Stream Debugger website template free to use?
 WebSocket Event Stream Debugger is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

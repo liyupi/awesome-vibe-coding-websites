@@ -12,7 +12,7 @@ Interactive Color Palette Contrast Lab is a precision Swiss-style color engineer
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [SaaS](../../types/saas.md), [Interactive Toy](../../types/toy.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md) |
+| Style | [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design-system team: set [BRAND] to your library name and [DEFAULT_PALETTE_NAME] to your core ramp, then export the Tailwind theme object straight into your tokens.
-- An accessibility consultant: keep the WCAG matrix and CVD toggle, set [SPECIMEN_PRODUCT] to the client's product name, and use the pair inspector in audits.
-- A frontend course: start students at [DEFAULT_HUE] on a neutral ramp and have them fix failing pairs until the matrix shows AA across the specimen.
-- A brand studio: load the Vermilion Ink or Forest Sage starter, adjust Peak Chroma to your brand intensity, and save each client palette in localStorage.
+- A design-system team at a product company: set the lab name to your system, load your brand hue as the default, and export tokens straight into your component library.
+- A frontend developer building an accessible dashboard: keep the UI specimen, rename the product to your app, and check every button and alert state in the CVD modes.
+- A design instructor teaching accessibility: start from a curated preset, walk students through the contrast matrix filters, and have them export CSS variables as the exercise.
+- A freelance brand designer pitching a palette: rename the starter ramp after the client, tune hue and chroma, then download the JSON tokens as part of the handoff.
 
 ## FAQ
 
-### How does the Interactive Color Palette Contrast Lab check WCAG contrast?
-The Interactive Color Palette Contrast Lab builds an interactive NxN matrix that tests every key step, from White and 50 through 950 to Black, as foreground against background using the W3C relative luminance formula. Each cell shows the exact ratio plus AAA, AA or Large-Text badges, and you can filter to Show All, Passing AA at 4.5 or Passing AAA at 7.0.
+### How does the Interactive Color Palette Contrast Lab check WCAG compliance?
+The Interactive Color Palette Contrast Lab builds an NxN contrast matrix from the 11-step OKLCH ramp plus white and black, and calculates every foreground/background pair with the W3C relative luminance formula. Each cell shows the exact ratio and an AAA, AA, or Large-Text badge, and you can filter the grid to show only pairs passing AA at 4.5 or AAA at 7.0. Clicking a cell pins that pair into the readability inspector with Normal 16px, Bold 18px and UI Border 3:1 results.
 
-### Can I export the palette as CSS variables, a Tailwind theme or design tokens?
-Yes. Once a palette passes your checks, the Interactive Color Palette Contrast Lab offers three export tabs: CSS custom properties, a Tailwind CSS theme object and design-token JSON. Each snippet has one-click copy and a file download for .css or .json, and everything runs offline because the lab has no backend or external APIs.
+### What does the color vision deficiency simulator change in the lab?
+The CVD toggle in the Interactive Color Palette Contrast Lab switches the whole workspace between Normal, Protanopia, Deuteranopia, Tritanopia and Mono, using RGB matrix transforms. Both the 11-step swatch strip and the live UI specimen with buttons, alerts, badges and metric cards update in real time, so you can see whether your palette still separates states for viewers with color vision deficiency before you export anything.
 
-### What does the color vision deficiency simulator show in this template?
-The Interactive Color Palette Contrast Lab has a real-time CVD toggle for Normal, Protanopia, Deuteranopia, Tritanopia and Mono. Switching modes re-renders both the 11-step swatch strip and a live UI specimen with buttons, alerts, badges, an input field and a stat card, so you can see whether your palette and components stay readable for those viewers.
+### How do I export my palette as CSS variables, a Tailwind theme or design tokens?
+The Interactive Color Palette Contrast Lab has three export tabs: CSS custom properties, a Tailwind CSS theme object and design-token JSON. Each tab shows clean syntax with a one-click copy button and a file download for .css or .json. Export runs entirely in the browser, so nothing is sent to a server, and saved palettes stay in localStorage on the same device.
 
-### How do the OKLCH sliders and the 11-step ramp work?
-The Interactive Color Palette Contrast Lab generates an 11-step perceptual ramp from 50 to 950, with each swatch showing its hex, its OKLCH lightness, chroma and hue readout, and a white or black contrast pill. Sliders for Base Hue, Peak Chroma, Lightness Contrast Spread and Warm/Cool Hue Shift update the ramp and a live SVG lightness-chroma curve as you drag.
+### Can I rename the lab and change the starter palette in the prompt?
+Yes. The Interactive Color Palette Contrast Lab prompt exposes four variables: the lab name, the starter palette name, the default OKLCH hue from 0 to 360, and the product name shown inside the live UI specimen. Set them to your own values and rewrite the headings and labels to match, so the studio reads as your tool or your design system rather than the default ChromaGrid setup.
 
-### Is the Interactive Color Palette Contrast Lab free to use?
-The Interactive Color Palette Contrast Lab is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and commercial or client work needs a Pro license. The live demo was built by Gemini 4 Neon in Antigravity, and you can add the template to a project with the VibeFather CLI.
+### Is the Interactive Color Palette Contrast Lab free to use for personal projects?
+The Interactive Color Palette Contrast Lab prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial work, client projects and anything you sell need a VibeFather Pro license, which also unlocks the full prompt for Pro templates and the source code of the demos. The live demo built by Gemini 4 Neon in Antigravity is public to try.
 
 ### How do I build an interactive color palette contrast lab website template with AI?
 Copy the prompt from this page or run npx vibefather add interactive-color-palette-contrast-lab, replace [BRAND], [DEFAULT_PALETTE_NAME], [DEFAULT_HUE] and [SPECIMEN_PRODUCT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the prompt from this page or run npx vibefather add interactive-color-palet
 The ChromaGrid — OKLCH Token Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Interactive Color Palette Contrast Lab website template use?
-Interactive Color Palette Contrast Lab is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS and React and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interactive Color Palette Contrast Lab is a single-page website template tailored for showcasing work and teaching & explaining, built with React and Tailwind CSS and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Interactive Color Palette Contrast Lab website template for a client or a business?
 The Interactive Color Palette Contrast Lab website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -12,7 +12,7 @@ A daylight Swiss AI engineering workbench built for LLM application developers d
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [WebApp SaaS](../../types/webapp-saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Live Preview, Interactive Chart |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An AI platform team: set the brand to your product, load your own API docs as the corpus and set the default query to a real support question.
-- A search relevance engineer: swap the clinical trial sample for your help-centre articles and use the Top-K bar to tune overlap before shipping.
-- A technical founder: preload your pricing and billing policy, then show investors where naive chunking splits a refund clause in half.
-- A developer educator: replace the sample corpora with a lesson document and set the query to a concept students usually search for.
+- An internal search team: set [DOC_CORPUS] to your product documentation and [DEFAULT_QUERY] to a real support question to compare chunking strategies before shipping.
+- A clinical informatics group: load a trial protocol as the corpus, keep the sentence-aware splitter, and use the context budget bar to check how many chunks fit your model window.
+- A technical founder tuning a RAG prototype: set [BRAND] and [BRAND_SLUG] to your tool name, then export the JSON pipeline config to hand to your backend team.
+- A developer-education publisher: swap the corpus for a tutorial on embeddings and set [EMBED_SPEC] to describe your scoring method for readers following along.
 
 ## FAQ
 
 ### How does the RAG Chunking & Retrieval Sandbox split documents into chunks?
-The RAG Chunking & Retrieval Sandbox runs three real client-side splitters inside the browser: Fixed Token Window, Sentence-Boundary Aware and Markdown Section Recursive. Each one tracks exact character ranges and overlap indices, then draws every chunk boundary and overlapping token band inline in the editable document. You can switch strategy and see the same corpus sliced differently, which is the fastest way to spot a fixed window cutting a key sentence in half.
+The RAG Chunking & Retrieval Sandbox runs three client-side chunkers on your editable document: Fixed Token Window, Sentence-Boundary Aware, and Markdown Section Recursive. Each splitter tracks exact character ranges and overlap bands, so you can see where a fixed window cuts a sentence in half and compare it with sentence or heading-based splits. All chunking happens in the browser with no backend calls.
 
-### How does the retrieval ranking work without a backend or API key?
-The RAG Chunking & Retrieval Sandbox scores chunks with a genuine TF-IDF and n-gram cosine similarity engine plus BM25 hybrid scoring, all computed client-side. Type any query into the input and the generated chunks re-rank live, with a Top-K cutoff and context budget bar showing what would actually fit in your prompt. No server, no external API and no key are needed, so the sandbox runs as static files.
+### How does the retrieval ranking work in this RAG sandbox template?
+The RAG Chunking & Retrieval Sandbox scores generated chunks against your query with a real client-side TF-IDF and normalized cosine similarity engine, combined with BM25 lexical scoring in a hybrid rank. Results update live as you type a query or change chunk settings, and the Top-K cutoff and context budget bar show how many chunks fit your retrieval window. No external embedding API is called.
 
-### What does the 2D semantic cluster scatter show me about my chunks?
-The 2D Semantic Cluster Projection is an SVG plot of every chunk's position relative to your query, built from similarity projection coordinates. Chunks closer to the query marker are the ones the retrieval engine ranks higher, so you can see clusters of near-duplicate chunks, isolated outliers and overlap bands pulling neighbours together. It is a visual check on ranking, not a replacement for reading the Top-K list.
+### Can I save my chunking experiments and export the pipeline configuration?
+The RAG Chunking & Retrieval Sandbox saves experiment snapshots to localStorage so you can return to a chunking strategy and query later in the same browser. A one-click JSON Pipeline Config export downloads the current chunk size, overlap, strategy and retrieval settings, and the exported filename uses the brand slug from the template variables.
 
-### Can I save experiments and export the chunking pipeline configuration?
-The RAG Chunking & Retrieval Sandbox saves experiment snapshots to localStorage, so you can return to a previous corpus, strategy, overlap setting and query. A one-click JSON Pipeline Config export writes out the current chunking setup for use elsewhere, and the exported filename uses the brand slug. Both features run in the browser, so saved experiments stay on that device.
+### What does the 2D semantic cluster scatter show in the RAG sandbox?
+The RAG Chunking & Retrieval Sandbox plots every chunk and your query as points on an interactive 2D semantic cluster projection SVG. Points near the query represent chunks with higher similarity scores, so you can see whether a chunking strategy groups related passages together or scatters them. The scatter is drawn client-side from the same similarity math used for Top-K ranking.
 
-### How do I adapt the RAG sandbox to my own document corpus and query?
-Set the brand name, the preloaded corpus title and the default query in the prompt variables, then replace the three sample corpora with your own text. The RAG Chunking & Retrieval Sandbox ships with Distributed Systems Architecture, Clinical Trial Protocol and B2B SaaS Billing Policy samples you can overwrite, and the engine badge can name your scoring setup. Keep the copy in one content file so the swap does not touch components.
+### How do I adapt the RAG Chunking & Retrieval Sandbox for my own document corpus?
+The RAG Chunking & Retrieval Sandbox ships with three editable sample corpora: Distributed Systems Architecture, Clinical Trial Protocol and B2B SaaS Billing Policy. Replace the preloaded document title with your own corpus, set the default query to a question your users actually ask, and update the brand name, slug and engine badge in the content file. The chunkers and retrieval engine then run on your text without code changes.
 
 ### How do I build a RAG chunking & retrieval sandbox website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add rag-chunking-retrieval-sandbox, replace [BRAND], [BRAND_SLUG], [DOC_CORPUS] and [DEFAULT_QUERY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add rag-chunking
 The ChunkLab — RAG Chunking & Vector Retrieval Sandbox case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the RAG Chunking & Retrieval Sandbox website template use?
-RAG Chunking & Retrieval Sandbox is a single-page website template tailored for ai tool and ai, built with Tailwind CSS, React and Vite and live preview and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+RAG Chunking & Retrieval Sandbox is a single-page website template tailored for ai tool and ai, built with React, Tailwind CSS and Vite and live preview and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the RAG Chunking & Retrieval Sandbox website template free to use?
 RAG Chunking & Retrieval Sandbox is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

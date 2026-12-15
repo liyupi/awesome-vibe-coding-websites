@@ -49,7 +49,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- An SRE team running webhook delivery: set PRIMARY_QUEUE to your webhook queue, replace the dead-letter stack traces with your own failure samples, and set CLUSTER_ID to your region.
+- A data platform team scheduling ETL pipelines: set DEFAULT_CRON to your nightly batch expression, rename the four sample queues to your pipeline stages, and adjust WORKER_COUNT to your pool size.
+- A platform startup demoing its job scheduler: set BRAND to your product name and swap the twelve sample jobs for realistic payloads from your own API so prospects see familiar data.
+- A solo backend developer learning cron syntax: keep the default five-field builder, try expressions in the Cron Builder, and use the next-eight run list to verify schedules before deploying them.
+
 ## FAQ
+
+### How does the visual cron builder in the Distributed Job Queue Cron Scheduler UI template work?
+The Distributed Job Queue Cron Scheduler UI template includes a five-field visual Cron Expression Builder written in TypeScript. You enter a cron string, and it computes a plain-English translation plus the next eight upcoming execution timestamps, shown with weekday, HH:MM UTC and a relative delta such as In 12m. It runs entirely in the browser with no backend or external API calls.
+
+### Can I retry failed jobs and inspect dead-letter payloads in this queue console?
+Yes. The Distributed Job Queue Cron Scheduler UI template includes a multi-queue workbench with Active, Delayed, Completed and Failed Dead-Letter tabs. From the dead-letter desk you can retry a single job or retry all dead-letter jobs, trigger a run immediately, pause or resume a queue, and open formatted JSON payloads and stack traces. Retries, triggers and pauses persist in localStorage.
+
+### What should I change first to make this job queue dashboard match my own infrastructure?
+Start with the five variables in the prompt: set BRAND to your orchestrator name, CLUSTER_ID to your worker cluster identifier, PRIMARY_QUEUE to your main queue slug, DEFAULT_CRON to the schedule you actually run, and WORKER_COUNT to your real concurrency label. Then replace the four sample queues and twelve sample jobs in the content file with your own queue names, payloads and stack traces.
+
+### Can I use the Distributed Job Queue Cron Scheduler UI template for a client project or a commercial product?
+Commercial and client use requires Pro. Pro templates show the brief, stack and variables publicly, and Pro members get the full prompt and the source code of the demos. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. The Distributed Job Queue Cron Scheduler UI template is a Pro template.
+
+### Does the Distributed Job Queue Cron Scheduler UI template need a backend or real queue connection?
+No. The Distributed Job Queue Cron Scheduler UI template is a static Vite build that produces files in dist with no server code and no external APIs. All queue state, retries, pauses and cron schedules are simulated and saved to localStorage in the browser. To connect real workers you would add your own API layer on top of the interface.
 
 ### How do I build a distributed job queue cron scheduler UI website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add distributed-job-queue-cron-scheduler-ui, replace [BRAND], [CLUSTER_ID], [PRIMARY_QUEUE] and [DEFAULT_CRON] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -58,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add distributed-
 The QueuePulse — Worker & Cron Control Plane case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Distributed Job Queue Cron Scheduler UI website template use?
-Distributed Job Queue Cron Scheduler UI is a single-page website template tailored for devtools and job queue, built with Tailwind CSS, React and Vite and data viz, interactive parser and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Distributed Job Queue Cron Scheduler UI is a single-page website template tailored for devtools and job queue, built with React, Tailwind CSS and Vite and data viz, interactive parser and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Distributed Job Queue Cron Scheduler UI website template free to use?
 Distributed Job Queue Cron Scheduler UI is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ A razor-sharp daylight Swiss offline creative studio for crafting pixel-accurate
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Live Preview, Export PNG |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An open-source maintainer: set the brand to your project name, use the Changelog theme, and put the release version in the eyebrow line before exporting the PNG.
-- A newsletter writer: choose the Minimalist Essay Folio theme, set the handle to your publication domain, and use the metric line for your subscriber or issue number.
-- A SaaS launch team: pick Gradient Mesh Launch, put the feature name in the headline and the launch date wording in the eyebrow, then check the X and LinkedIn unfurls.
-- A developer-relations writer: use Obsidian Terminal Release, set the handle to your docs domain, and export the SVG so the card can be re-rendered at other sizes later.
+- An indie SaaS founder: set BRAND to your product, DEFAULT_TITLE to your launch headline and DEFAULT_HANDLE to your domain, then export a Gradient Mesh Launch card for the announcement.
+- An open-source maintainer: keep the Open-Source Changelog theme, set DEFAULT_EYEBROW to your release tag and DEFAULT_HANDLE to the repo domain, and export SVG for the release post.
+- A developer-relations writer: use the Obsidian Terminal Release card with your newsletter handle, check the iMessage and Slack unfurls, and export the 2x PNG for the blog header.
+- A Substack or blog author: pick Minimalist Essay Folio, set DEFAULT_TITLE to the essay title and DEFAULT_HANDLE to your publication domain, and copy the og:image meta snippet into the post.
 
 ## FAQ
 
-### How do I make a 1200x630 OpenGraph preview image without design software?
-The OpenGraph Social Preview Banner Studio template builds the card inside the browser. You type your headline, eyebrow, author handle and metric into the studio, pick one of six card themes, and the live canvas updates instantly at 1200x630. Export a 2x PNG at 2400x1260, a 1x PNG, or a vector SVG, all rendered locally with no backend or external API.
+### How do I make a 1200x630 OpenGraph image without design software?
+The OpenGraph Social Preview Banner Studio template is a browser-based card maker that renders a 1200x630 banner directly on a canvas. You type your title, eyebrow, handle and metrics into the studio panel, choose one of six card themes, and export a 1x PNG, 2x Retina PNG at 2400x1260, or a vector SVG. No design software, account or backend API is involved.
 
-### Can I see how my social card will look on X, Slack and LinkedIn before I post it?
-Yes. The OpenGraph Social Preview Banner Studio template includes a live unfurl simulator that shows the same card cropped inside X, Slack, LinkedIn and iMessage link previews. Each platform crops differently, so the simulator lets you check that your headline, eyebrow and handle survive the crop before you export the PNG and publish the meta tag.
+### What do the six card themes look like and when should I use each?
+The OpenGraph Social Preview Banner Studio template ships with Swiss Editorial Paper, Obsidian Terminal Release, Architectural Bento Grid, Gradient Mesh Launch, Minimalist Essay Folio and Open-Source Changelog. Use Swiss Editorial Paper for blog essays, Obsidian Terminal Release for developer changelogs, Architectural Bento Grid for feature roundups, Gradient Mesh Launch for product launches, Minimalist Essay Folio for long-form writing and Open-Source Changelog for release notes.
 
-### What can I customize on the social preview cards?
-The OpenGraph Social Preview Banner Studio template exposes the headline, eyebrow tag, author or domain handle and a metric line, plus six card themes: Swiss Editorial Paper, Obsidian Terminal Release, Architectural Bento Grid, Gradient Mesh Launch, Minimalist Essay Folio and Open-Source Changelog. Six starter presets fill in a working card immediately, and every change redraws the live canvas at full size.
+### How does the live unfurl simulator show how my link will crop on X, Slack, LinkedIn and iMessage?
+The OpenGraph Social Preview Banner Studio template includes a live unfurl simulator that renders your current card inside realistic X, Slack, LinkedIn and iMessage link-card frames. It shows the crop and framing each platform applies to a 1200x630 image, so you can adjust your headline, eyebrow and footer domain before exporting. The simulator runs entirely in the browser alongside the studio canvas.
 
-### How do I get the og:image meta tag for my page after exporting?
-The OpenGraph Social Preview Banner Studio template has a Copy HTML action that places a meta property og:image snippet on your clipboard, ready to paste into your page head. Export the PNG first, upload it to your site so it has a public URL, then swap the placeholder path in the snippet for that URL. The SVG export is useful when you want to re-render the card at other sizes later.
+### Can I edit the OpenGraph Social Preview Banner Studio template for my own brand and defaults?
+Yes. The OpenGraph Social Preview Banner Studio prompt exposes BRAND, DEFAULT_TITLE, DEFAULT_EYEBROW and DEFAULT_HANDLE as variables, so you can preload it with your studio name, starter headline, badge text and domain. The copy for every headline, label and paragraph is written for the default values, so rewrite those too when your brand differs. The live demo was built from the prompt by Gemini 4 Neon in Antigravity.
 
-### Who is the OpenGraph Social Preview Banner Studio template built for?
-The OpenGraph Social Preview Banner Studio template suits indie SaaS founders, open-source maintainers, developer-relations writers, blog and newsletter authors, and product marketers announcing a release. It replaces a round trip through image editing software: you set the headline and handle, choose a theme, check the unfurl crops, and download the PNG and meta tag from one page.
+### Can I use the OpenGraph Social Preview Banner Studio template for client work or commercial projects?
+Commercial and client use of the OpenGraph Social Preview Banner Studio template needs VibeFather Pro. The Pro tier shows the full prompt to members and includes the source code of the demos, so you can adapt the studio for a client's brand and deploy it as their own internal card tool. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
 ### How do I build an OpenGraph social preview banner studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add opengraph-social-preview-banner-studio, replace [BRAND], [DEFAULT_TITLE], [DEFAULT_EYEBROW] and [DEFAULT_HANDLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add opengraph-so
 The CardForge OG — Social Preview Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the OpenGraph Social Preview Banner Studio website template use?
-OpenGraph Social Preview Banner Studio is a single-page website template tailored for devtools and creative tool, built with Tailwind CSS, React, Vite and Canvas and live preview and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+OpenGraph Social Preview Banner Studio is a single-page website template tailored for devtools and creative tool, built with React, Tailwind CSS, Vite and Canvas and live preview and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the OpenGraph Social Preview Banner Studio website template free to use?
 OpenGraph Social Preview Banner Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

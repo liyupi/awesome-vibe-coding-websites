@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique production company pitching a slate: set BRAND to your studio, FILM_TITLE to the lead project, and rewrite slide 12 around your own CONTACT_EMAIL for financier screenings.
-- A first-time writer-director: keep the visual statement and color script slides, swap the invented credits on slide 11 for your real short films and festival history.
-- A documentary team seeking grant funding: reframe the budget tier pill, replace the three-act spine with a research and access plan, and rework the waterfall sliders for grant and broadcast pre-sales.
-- A cinematographer building a personal lookbook: set DIRECTOR_NAME to yourself, replace the cast archetypes on slide 6 with two character studies from your own reel.
+- A boutique production company: set BRAND to your studio name, BUDGET_TIER to your slate range, and rewrite the pedigree slide with your own producing credits.
+- A documentary director: keep the color script and camera notes, swap the three-act spine for a research and access plan, and replace the casting slide with subject profiles.
+- A cinematographer pitching a reel: set DIRECTOR_NAME to your own name, lean on the lens and aspect ratio slide, and point CONTACT_EMAIL at your agent.
+- A film school graduate with a first feature: lower the budget slider range in the simulator to your real number and rewrite the comparables as small festival breakouts.
 
 ## FAQ
 
-### How does the financing and recoupment waterfall simulator on this pitch deck work?
-The Independent Film Director Pitch Deck includes a live financing simulator on slide 9. Four sliders set Total Budget from $2M to $12M, Regional Tax Rebate from 20% to 40%, Foreign Pre-Sales from 15% to 45%, and the projected festival or streaming acquisition multiple from 1.2x to 3.5x. As you move them, the deck recalculates Equity Needed, the Recoupment Corridor, Net Equity Profit and Investor IRR, and redraws the animated SVG financing-stack waterfall.
+### How does the financing and recoupment waterfall simulator work in this pitch deck?
+The Independent Film Director Pitch Deck includes a live financing slide with sliders for Total Budget from $2M to $12M, Regional Tax Rebate from 20% to 40%, Foreign Pre-Sales from 15% to 45%, and a Projected Festival or Streaming Acquisition Multiple from 1.2x to 3.5x. Moving any slider recalculates Equity Needed, the Recoupment Corridor, Net Equity Profit and Investor IRR, and redraws an animated SVG financing-stack waterfall, so you can walk financiers through scenarios in the room.
 
-### Can I export the director's treatment deck as a PDF for financiers?
-Yes. The Independent Film Director Pitch Deck ships with dedicated print styles that set a 16:9 page size and hide the on-screen controls, so printing or saving to PDF from the browser produces exactly one clean widescreen slide per page. That gives you a shareable PDF version of all 12 slides, including the color script, camera notes and financing simulator as they appear on screen.
+### Can I export the film pitch deck to PDF for financiers or sales agents?
+Yes. The Independent Film Director Pitch Deck ships with dedicated print styles set to a 16:9 page size, so printing or saving to PDF produces exactly one clean widescreen slide per page with the navigation controls and progress rail hidden. That gives you a shareable treatment and financing lookbook for financiers, sales agents and cast without rebuilding the deck in another tool.
 
-### What are the keyboard and presenter shortcuts in the film pitch deck?
-The Independent Film Director Pitch Deck supports Left and Right arrows, Space, Home and End for moving between the 12 slides, plus touch swipe on phones and tablets. G opens a thumbnail overview grid, N shows presenter notes with a live timer, and F switches to fullscreen. A tungsten-amber progress rail and a 01/12 counter sit along the bottom during the presentation.
+### What should I change first when adapting this director's treatment deck to my own film?
+Start with the five variables: BRAND for your production studio, FILM_TITLE, DIRECTOR_NAME, BUDGET_TIER for the budget and format pill, and CONTACT_EMAIL for the closing screening contact. Then rewrite the logline, the three-act spine, the visual statement, the color-script swatches and the casting archetypes for your project, keeping the same length and tone. The four cinema photographs and the charcoal and tungsten amber palette stay as described.
 
-### How do I change the film title, director name and budget tier in the template?
-Set FILM_TITLE, DIRECTOR_NAME, BUDGET_TIER, BRAND and CONTACT_EMAIL in the deck's single content file, then rewrite every headline, caption and label that mentions them so the copy stays consistent. The default values are the fictional Nocturne Pictures production of After the Last Ferry directed by Mina Harada at a $4.8M feature budget. The four Nano Banana cinema stills and the layout, colors and motion stay as designed.
+### What keyboard and presenter controls does the Independent Film Director Pitch Deck include?
+The Independent Film Director Pitch Deck supports Left and Right arrows plus Space to move between slides, Home and End to jump to the first or last, G for a thumbnail overview grid, N for presenter notes with a live timer, and F for fullscreen. Touch swipe works on phones and tablets, and a tungsten-amber progress rail with an 01/12 counter sits at the bottom of every slide during a pitch.
 
-### Can I use this pitch deck template for a client project or a real film financing round?
-The Independent Film Director Pitch Deck is a Pro template. Its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership, which also covers commercial and client use. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. The deck's cast, comparable titles and credits are invented placeholders, so replace them with your own production details.
+### Can I use this Independent Film Director Pitch Deck for a client production company?
+Commercial and client use of the Independent Film Director Pitch Deck needs Pro, which is also how the template is published: Pro members see the full prompt and get the source code of the demos. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use. With Pro you can pitch under a client's production banner and hand the deck over as part of the engagement.
 
 ### How do I build an independent film director pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add independent-film-director-pitch-deck, replace [BRAND], [FILM_TITLE], [DIRECTOR_NAME] and [BUDGET_TIER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add independent-
 The Silvergate — Winter Harbor Pitch case was built by GLM-5.4 in ZCode; the Nocturne — After the Last Ferry case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Independent Film Director Pitch Deck template use?
-Independent Film Director Pitch Deck is a single-page website template tailored for fundraising & pitches and pitch deck, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Independent Film Director Pitch Deck is a single-page website template tailored for fundraising & pitches and pitch deck, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Independent Film Director Pitch Deck template free to use?
 Independent Film Director Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

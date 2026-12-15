@@ -12,7 +12,7 @@ A commercial-utility browser studio built for founders, technical writers, analy
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A SaaS marketing team: set [BRAND] to your product, replace the starter rows with your own latency or conversion figures and use the Before/After Delta Split layout for launch posts.
-- A technical newsletter writer: keep the Swiss Paper palette, edit the kicker and source footnote for each issue, and export 4:5 cards for LinkedIn alongside the article.
-- An indie founder pitching investors: switch to the 4-Up Executive Metric Grid, enter your traction numbers and export 16:9 slides for the deck.
-- A developer tools analyst: use the Multi-Column Feature Matrix to compare plans or runtimes, rename the unit suffix and save each comparison as a preset.
+- A SaaS marketing team: set BRAND to your product, swap the starter rows for your own pricing tiers and use the Feature Matrix layout for launch comparisons.
+- A technical writer or newsletter author: set DEFAULT_SOURCE to your test methodology, use the Before/After Delta Split layout and export 16:9 SVG cards for articles.
+- A startup founder preparing a deck: load your funding or growth metrics into the Metric Grid layout and export 4:5 PNG cards for LinkedIn.
+- An independent analyst: rename BRAND to your research desk, keep the Swiss Paper palette and publish benchmark bars with a clear source footnote on every card.
 
 ## FAQ
 
-### How do I export a chart card as a PNG or SVG from the Comparison Infographic Chart Studio?
-The Comparison Infographic Chart Studio has two export buttons in its top action bar. Export 2x PNG renders the live infographic card at twice the resolution through an offscreen HTML5 Canvas, and Export SVG downloads a clean standalone vector file. Both work entirely in the browser with bundled fonts, so no upload or server is involved and the card you see on the artboard is what gets saved.
+### What infographic layouts can I make with the Comparison Infographic Chart Studio?
+The Comparison Infographic Chart Studio includes four switchable layouts: Horizontal Benchmark Bars, Before/After Delta Split, Multi-Column Feature Matrix, and 4-Up Executive Metric Grid. You pick a layout from the pills in the top action bar and the card on the artboard redraws instantly, so you can compare the same benchmark data across all four before exporting.
 
-### Can I change the data rows and headline in the infographic before exporting?
-Yes. The left editor rail of the Comparison Infographic Chart Studio holds editable kicker, card headline, subtitle, source footnote, unit suffix and live data rows you can add, edit, reorder or delete. The right artboard redraws on every keystroke, so you can swap the starter benchmark numbers for your own figures, change the headline, and export as soon as the card reads correctly.
+### Can I export an infographic as a high-resolution PNG or SVG?
+Yes. The Comparison Infographic Chart Studio exports a genuine 2x high-DPI PNG rendered through an offscreen HTML5 Canvas, plus a clean standalone vector .svg file. Both exports run fully offline in the browser with bundled fonts, so you get crisp cards for X, LinkedIn, pitch decks and reports without uploading your data anywhere.
 
-### Which layouts and aspect ratios does the Comparison Infographic Chart Studio offer?
-The Comparison Infographic Chart Studio switches between four infographic layouts: Horizontal Benchmark Bars, Before/After Delta Split, Multi-Column Feature Matrix and 4-Up Executive Metric Grid. Each layout renders at 16:9 for X and slides, 4:5 for LinkedIn, or 1:1 square. Four editorial palettes (Swiss Paper, Obsidian Dev, Ledger Parchment and Botanical Slate) restyle the whole card without touching the data.
+### How do I change the colors, headline and data rows on a chart card?
+Use the left Live Data & Style Editor rail. It holds four editorial palettes (Swiss Paper, Obsidian Dev, Ledger Parchment, Botanical Slate), editable kicker, headline, subtitle and source footnote, a highlight-winner toggle, a unit suffix for ms, %, x or $, and add, edit, reorder and delete controls for each data row. Every change redraws the artboard as you type.
 
-### Does the Comparison Infographic Chart Studio save my charts between sessions?
-The Comparison Infographic Chart Studio keeps saved chart presets in localStorage through a slide-over Saved Charts drawer. It starts with three distinct starter infographics: an API Latency Benchmark, a Before/After Conversion Lift and a Plan Feature Matrix. Anything you add to the drawer stays in that browser, so it is best for quick reuse on the same machine rather than sharing presets across a team.
+### Can I save several infographics and come back to them later?
+The Comparison Infographic Chart Studio saves chart presets in your browser through localStorage. The slide-over Saved Charts drawer comes pre-seeded with three starter infographics — an API latency benchmark, a before/after conversion lift and a plan feature matrix — and you can add your own and reopen them in the same browser session or later.
 
-### Can I use the Comparison Infographic Chart Studio for client work and commercial posts?
-Commercial and client use of the Comparison Infographic Chart Studio needs Pro, which also unlocks the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The exported PNG and SVG cards are yours to publish, but check that the benchmark numbers and source footnote you enter are accurate before posting.
+### What can I change in the prompt to make the studio fit my own brand?
+Five variables drive the default content: BRAND for the studio name, DEFAULT_KICKER for the uppercase data category label, DEFAULT_TITLE for the headline, DEFAULT_SOURCE for the methodology footnote, and STUDIO_EMAIL for the support contact. Change those in the prompt before you run it, and rewrite the sample copy so it matches your brand and the benchmarks you actually publish.
 
 ### How do I build a comparison infographic chart studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add comparison-infographic-chart-studio, replace [BRAND], [DEFAULT_KICKER], [DEFAULT_TITLE] and [DEFAULT_SOURCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add comparison-i
 The Chartpress — Benchmark Cards case was built by MiniMax M4 in MiniMax Code; the Dataframe — SaaS Growth Visuals case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Comparison Infographic Chart Studio website template use?
-Comparison Infographic Chart Studio is a single-page website template tailored for data & metrics and product launches, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Comparison Infographic Chart Studio is a single-page website template tailored for product launches and data & metrics, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Comparison Infographic Chart Studio website template free to use?
 Comparison Infographic Chart Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

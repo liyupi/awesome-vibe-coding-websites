@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A natural-dye scarf studio: set [BRAND] to your label, swap the three dyestuffs for your plant palette and link the swatch folio to your order form.
-- An architectural drapery workshop: keep the silk weave options, retitle the collection plates as acoustic panel fabrics and lead with the per-meter price.
-- A museum textile conservation lab: rename the vat protocol to your dye research, keep the CIELAB curve and use the swatch folio for study samples.
-- A couture atelier sourcing hand-dyed yardage: change the hero headline to your house, set [DYE_VALLEY] to your region and point the swatch desk email at your studio.
+- A natural-dye scarf studio: set BRAND and DYE_VALLEY, rename the three dyestuffs to your plant palette, and keep the dip slider for showing colour depth.
+- An interior drapery house: raise SILK_BASE to your per-meter rate, swap the collection plates for your own fabric close-ups, and keep the swatch folio as the sample request path.
+- A museum textile conservation studio: rewrite the vat protocol section as your dye and documentation process, and use the chromatic studio to show colour change across mordants.
+- A couture fabric supplier: replace the courtyard hero and the collection plates with your own silk images, and point DYE_EMAIL at your sales desk for yardage enquiries.
 
 ## FAQ
 
-### How does the Living Vat Immersion and Mordant Chromatic Studio work?
-The Botanical Indigo Silk Atelier studio lets a visitor pick one of three botanical dyestuffs, one of three silk weaves, an immersion dip count from 1 to 12, and a mordant bath, then renders a live SVG swatch progression strip and a CIELAB lightness and chroma curve. Each recipe can be added to a swatch folio that persists in localStorage.
+### How does the Living Vat Immersion & Mordant Chromatic Studio work?
+The studio lets you pick one of three botanical dyestuffs, one of three silk weaves and one of three mordant baths, then drag an immersion dip slider from 1 to 12. As you change those inputs, the page redraws a multi-dip swatch progression strip and a CIELAB lightness and chroma curve, and shows the matching momme weight, vat oxidation cycles and per-meter dyeing rate. You can save any recipe to the Swatch Folio.
 
-### Can I use the Botanical Indigo Silk Atelier template for a client's textile studio?
-The Botanical Indigo Silk Atelier is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the demo source code. Free templates' prompts and all DESIGN.md files are licensed for personal, non-commercial use only, so a paid client project needs Pro access.
+### What can a textile designer change in this template without touching the layout?
+The Botanical Indigo Silk Atelier template keeps its copy and brand values in one content file, so you can set BRAND, DYE_VALLEY, HERO_HEADLINE, SILK_BASE and DYE_EMAIL and rewrite the section text around them. The three dyestuffs, three silk weaves, three mordants and their dip ramps and CIELAB curves also live in that same content file, so you can adjust the swatch ranges to your own dye recipes.
 
-### What do I need to change first to make this template my own dye house?
-Set the brand name, dye-house valley, hero headline, starting silk price per meter and swatch desk email in the variables, then rewrite every headline, paragraph and label to match. Keep the three dyestuffs, three silk weaves, three mordants and the 1 to 12 dip slider intact so the chromatic studio still renders correctly.
+### Can I use the Botanical Indigo Silk Atelier for a client's atelier or studio site?
+Yes, with Pro. The Botanical Indigo Silk Atelier is a Pro template: its brief, stack and variables are public, the full prompt and the demo source code come with Pro, and commercial or client work requires Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How do I turn the swatch folio into real sample requests?
-The swatch folio saves recipes in localStorage on the visitor's browser. To capture leads, connect the folio's save action to your own form or mailing list endpoint and point the swatch desk email at your inbox. The template ships with no backend, so the handoff to real sample requests is something you add.
+### Which sections does the Botanical Indigo Silk Atelier page include?
+The single-page Botanical Indigo Silk Atelier includes a sunlit courtyard hero with billowing indigo-to-ivory silk panels, the Living Vat Immersion & Mordant Chromatic Studio with its Swatch Folio drawer, a three-plate Natural Chromatic Silk Collection, a Living Fermentation Vat & Botanical Harvest Protocol, and an Architectural Drapery & Sample Swatch Desk that leads to a yardage enquiry.
 
-### Which businesses suit the Botanical Indigo Silk Atelier template?
-The Botanical Indigo Silk Atelier suits interior textile directors, couture ateliers, museum conservationists and architectural drapery studios. It is built for a natural-dye silk atelier selling custom yardage and sample swatches, and the three-plate collection, vat protocol and swatch desk sections fit any small dye house or textile studio.
+### How do I turn the swatch studio into a real sample request form?
+The Swatch Folio stores saved recipes in the browser via localStorage, so it is a record for the visitor rather than a message to you. To collect real requests, point the sample desk action at your own form or mail link and set DYE_EMAIL to the address that should receive it, then mention in the desk copy that saved folios can be sent along with the enquiry.
 
 ### How do I build a botanical indigo silk atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add botanical-indigo-silk-atelier, replace [BRAND], [DYE_VALLEY], [HERO_HEADLINE] and [SILK_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add botanical-in
 The Vat & Gossamer — Indigo Silk case was built by GLM-5.4 in ZCode; the Sukumo & Weave — Botanical Silk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Botanical Indigo Silk Atelier website template use?
-Botanical Indigo Silk Atelier is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Botanical Indigo Silk Atelier is a single-page website template tailored for showcasing work and lead generation, built with React and Tailwind CSS and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Botanical Indigo Silk Atelier website template free to use?
 Botanical Indigo Silk Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

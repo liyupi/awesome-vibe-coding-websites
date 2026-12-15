@@ -12,7 +12,7 @@ A fast, keyboard-friendly B2B customer support inbox and SLA ticketing workspace
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md), [WebApp SaaS](../../types/webapp-saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An internal IT service desk: set [BRAND] to your company, swap the SaaS tickets for hardware and access requests, and rename the queue filters to match your intake process.
-- A customer success team at a subscription business: edit the customer context sidebar to show plan tier, MRR and renewal dates, and link past tickets to your account notes.
-- A technical account management desk: replace the canned macros with escalation scripts and the KB snippets with runbook links for your engineering handoffs.
-- A support lead building a training demo: keep the sample tickets, adjust [AGENT_NAME] and [SLA_TARGET_MIN], and use the analytics view to walk new agents through SLA and CSAT reporting.
+- An internal IT service desk: set BRAND to your department, TEAM_NAME to IT Support, and rewrite the nine tickets as VPN, laptop and access-request issues.
+- A customer success team: keep the customer context sidebar and plan tier, and swap the canned macros for onboarding and renewal check-in replies.
+- A managed service provider: use AGENT_NAME per technician, tighten SLA_TARGET_MIN, and relabel the queue views to match your client escalation tiers.
+- A technical account manager: turn the past tickets list into account history and rewrite the knowledge-base snippets as product troubleshooting articles.
 
 ## FAQ
 
-### How do public replies and internal notes work in the Help Desk Ticketing App?
-The Help Desk Ticketing App composer has a Public Reply tab and an Internal Note tab. Public replies appear as white customer-facing bubbles in the thread; internal notes appear as amber agent-only bubbles. Both are saved to localStorage, so the thread keeps your replies and notes after a reload. Use the tab toggle before sending so the customer never sees an internal note.
+### What is a help desk ticketing app and what does the Help Desk Ticketing App template include?
+The Help Desk Ticketing App template is a single-page B2B support inbox and SLA ticketing workspace. It opens into a three-pane layout with SLA queue views, a ticket list, a live conversation thread, a Public Reply versus Internal Note composer, clickable Canned Response Macros and Knowledge-Base Snippet inserters, live assignee, priority, status and tag controls, a customer context sidebar with plan tier and past tickets, and a CSAT and first-response analytics dashboard.
 
-### Can I insert canned responses and knowledge-base snippets while answering a ticket?
-Yes. The Help Desk Ticketing App composer includes a Macros dropdown with pre-written troubleshooting responses and a KB Snippet picker with short help-article references. Clicking either inserts the text into the active composer tab, where you can edit it before sending. Both lists live in the template's content file, so you can replace the canned responses and snippets with your own support team's wording.
+### Can I use the Help Desk Ticketing App template for a client project or commercial product?
+Commercial and client use of the Help Desk Ticketing App template requires Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0. The Help Desk Ticketing App is a Pro template, so its brief, stack and variables are shown publicly while the full prompt is available to Pro members, and the source code of the demos comes with Pro.
 
-### What does the CSAT and SLA analytics view show in the Help Desk Ticketing App?
-The Help Desk Ticketing App analytics view shows a KPI strip with Median First Response, SLA Compliance and CSAT, plus SVG Daily Ticket Volume and Response-Time bar charts. Resolved tickets update the counts in localStorage. The numbers shown are sample data from the template, so replace them with your own support metrics before showing the dashboard to a team.
+### How do I change the brand name, team label, agent name and SLA target in the help desk template?
+Set four variables in the Help Desk Ticketing App prompt: BRAND for the help desk product name, TEAM_NAME for the support team label, AGENT_NAME for the signed-in agent, and SLA_TARGET_MIN for the urgent first-response SLA badge. The defaults are RelayDesk, Enterprise Support Ops, Samira Haddad and a 15-minute SLA. If your values differ, rewrite every headline, paragraph and label that references them in the same tone and structure.
 
-### How do I adapt the Help Desk Ticketing App for my own support team?
-Set the template variables: BRAND for your help desk product name, TEAM_NAME for the support team label, AGENT_NAME for the signed-in agent, and SLA_TARGET_MIN for the urgent first-response badge. Then replace the sample tickets, canned macros, KB snippets, customer profiles and analytics figures in the content file with your own. The 3-pane layout and Public Reply versus Internal Note behavior stay the same.
+### Does the Help Desk Ticketing App save replies and ticket changes without a backend?
+The Help Desk Ticketing App template has no backend, no server code and no external APIs. Replies, internal notes, status and assignee updates, and resolved tickets persist in the browser's localStorage, so the workspace keeps its state offline on one device. The same storage holds the analytics data behind the CSAT and first-response dashboard. For a shared team inbox across agents you would need to connect your own data source.
 
-### Can I use the Help Desk Ticketing App for client work or a commercial product?
-The Help Desk Ticketing App is a Pro template. Commercial and client use requires Pro membership, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. The template shows the brief, stack and variables publicly, with the complete prompt available to Pro members.
+### How do I add a wine club signup to a winery website built with AI?
+The Help Desk Ticketing App template does not include a wine club signup, so it is not the right starting point for a winery site. Its composer, customer context sidebar and canned macro inserters are built for B2B support teams replying to tickets, not for collecting mailing list members. Choose a template whose sections include a signup form and link that form to your mailing list.
 
 ### How do I build a help desk ticketing app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add help-desk-ticketing-app, replace [BRAND], [TEAM_NAME], [AGENT_NAME] and [SLA_TARGET_MIN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add help-desk-ti
 The TriageFlow — DevTools Support Hub case was built by MiniMax M4 in MiniMax Code; the RelayDesk — Enterprise SLA Inbox case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Help Desk Ticketing App template use?
-Help Desk Ticketing App is a single-page website template tailored for productivity and customer support, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Help Desk Ticketing App is a single-page website template tailored for productivity and customer support, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Help Desk Ticketing App template free to use?
 Help Desk Ticketing App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

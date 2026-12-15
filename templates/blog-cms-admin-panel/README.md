@@ -12,7 +12,7 @@ Blog CMS Admin Panel is a calm, publication-grade headless content management wo
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Blog](../../types/blog.md), [Dashboard](../../types/dashboard.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A developer-relations team: set BRAND to your engineering blog, PRIMARY_TOPIC to your platform, and seed the Article Pipeline with release notes and tutorials tagged by product area.
-- An indie newsletter writer: use CHIEF_EDITOR as your byline, set PUBLICATION_DOMAIN to your newsletter site, and schedule issues through the Editorial Calendar Queue.
-- A design studio's journal: point BRAND at the studio, make PRIMARY_TOPIC case studies, and use the SEO inspector to tune titles and share cards for each project write-up.
-- A multi-author digital magazine: add each contributor in the author directory, tag articles by section, and export finished pieces as Markdown with frontmatter for your static site.
+- A developer-relations team: set BRAND to your engineering blog, PRIMARY_TOPIC to platform updates, and use the scheduling queue to plan release notes alongside long-form posts.
+- An indie newsletter writer: point PUBLICATION_DOMAIN at your newsletter site, set CHIEF_EDITOR to yourself, and export Markdown with frontmatter for your sending workflow.
+- A startup content team: set BRAND to the company publication, add each writer as an author, and filter the Article Pipeline by author to review drafts before scheduling.
+- A digital magazine: set PRIMARY_TOPIC to your beat, build out the tag directory for sections, and use the SEO inspector to tune titles and meta descriptions per article.
 
 ## FAQ
 
-### How do I add a new article to the Blog CMS Admin Panel and schedule it for later?
-The Blog CMS Admin Panel creates articles in the Split-Pane Markdown Authoring Studio, where the formatting toolbar inserts headings, pull quotes, callouts and fenced code blocks while the Reader Preview renders the result beside it. To schedule rather than publish, move the post onto the Editorial Calendar Queue instead of publishing immediately. The Article Pipeline then filters it under Scheduled status, alongside Published and Draft, so you can see what is waiting and what has already gone live.
+### How do I write and format an article in the Blog CMS Admin Panel?
+The Blog CMS Admin Panel opens a Split-Pane Markdown Authoring Studio: you type Markdown on one side and a live Reader Preview renders editorial typography on the other. A formatting toolbar inserts headings, bold and italic styles, pull quotes, inline callouts and fenced code blocks, so you can draft without memorising syntax. The SEO and Distribution Inspector sits beside the editor and updates as you write.
 
-### Does the Blog CMS Admin Panel check SEO before I publish an article?
-Yes. The collapsible SEO & Distribution Inspector in the Blog CMS Admin Panel checks title and meta-description character ranges with live status bars, lets you edit the URL slug, and computes word count and reading time. It also shows an instant Search Result preview and a Social Share Card preview, so you can see how the article will look in search and when shared. Everything updates as you type in the Markdown studio.
+### How does the live SEO score and social share preview work in the Blog CMS Admin Panel?
+The collapsible SEO & Distribution Inspector in the Blog CMS Admin Panel checks title and meta-description character ranges with live status bars, lets you edit the URL slug, and computes word count and reading time. It also shows an instant Search Result preview and a Social Share Card preview, so you can see how a post will appear before publishing. Everything updates as you type in the authoring studio.
 
-### Where is the content stored, and can I export it as Markdown?
-The Blog CMS Admin Panel persists all articles, authors and tags in localStorage in the browser, with no backend, server code or external APIs. You can export any article as clean Markdown with YAML frontmatter, which makes it easy to move posts into a static site generator or a Git-based publishing workflow. Because storage is local, clearing browser data removes the posts, so export anything you want to keep.
+### Can I schedule blog posts and manage authors and tags in the Blog CMS Admin Panel?
+Yes. The Blog CMS Admin Panel includes an Editorial Calendar Queue where you schedule upcoming articles, and an Article Pipeline you can filter by Published, Draft or Scheduled status, topic tag, author and search query. Authors and tags are managed in their own directory, so multi-author publications can keep attribution and topic structure tidy before a post goes live.
 
-### Can I use the Blog CMS Admin Panel for a client's publication or a commercial blog?
-The Blog CMS Admin Panel is a Pro template, so commercial and client use requires Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but Pro templates show the brief, stack and variables publicly and the full prompt plus the demo source code to Pro members. That makes the Pro version the right choice for agency work or a paid publication.
+### Where is the Blog CMS Admin Panel content stored, and does it need a backend?
+The Blog CMS Admin Panel persists drafts, scheduled posts, authors and tags in localStorage with no backend, server code or external APIs. You can export clean Markdown with YAML frontmatter for any article, which suits headless setups where the admin panel is a writing workstation and a separate static site generator or publishing pipeline consumes the Markdown.
 
-### What should I change first to make the Blog CMS Admin Panel fit my publication?
-Start with the four variables: set BRAND to your publication name, PUBLICATION_DOMAIN to your live blog domain, CHIEF_EDITOR to the default editor account and PRIMARY_TOPIC to your editorial focus. The SEO inspector and slug preview use the domain, so it should be correct before you write. Then rewrite the starter articles and headlines for your subject, keeping the same tone and structure, and keep the copy in one content file so it can be swapped later.
+### How do I customise the Blog CMS Admin Panel for my publication?
+Set BRAND to your publication or CMS name, PUBLICATION_DOMAIN to your live blog domain, CHIEF_EDITOR to the default editor account and PRIMARY_TOPIC to your editorial focus. The template ships with starter articles written for the default values, so rewrite every headline, paragraph, label and image for your own topics, keeping the layout, colours, type and motion as described.
 
 ### How do I build a blog CMS admin panel website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add blog-cms-admin-panel, replace [BRAND], [PUBLICATION_DOMAIN], [CHIEF_EDITOR] and [PRIMARY_TOPIC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add blog-cms-adm
 The Inkline Dispatch — Dev Blog Admin case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Blog CMS Admin Panel website template use?
-Blog CMS Admin Panel is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Blog CMS Admin Panel is a single-page website template tailored for showcasing work and personal branding, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Blog CMS Admin Panel website template free to use?
 Blog CMS Admin Panel is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -11,8 +11,8 @@ Tactile SaaS Landing Page is a Bencho-inspired marketing site built for AI produ
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
+| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
 | Effects | Drag & Physics, Tactile Sound, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design-tool startup: set BRAND to your product, rewrite the hero workflow preview around your canvas, and relabel the pricing slider seats to editor and viewer counts.
-- An audio software team: keep the Web Audio clicks on by default, set PRODUCT_CATEGORY to mastering or mixing, and swap the feature deck for your plugin capabilities.
-- A developer platform: point the waitlist form at your early-access list, change AUDIENCE to backend teams, and rewrite the FAQ around API limits and onboarding.
-- A solo founder launching an AI tool: set CITY to your base, shorten the feature deck to three cards, and use the pricing slider to show a single flat plan.
+- A developer tool startup: set BRAND to your CLI name, BRAND_SLUG to your package slug, and rewrite the workflow preview card to show your own install-and-run steps.
+- A design systems team: set PRODUCT_CATEGORY to your component library, swap the draggable feature deck for token, theming and accessibility capabilities, and point the waitlist at internal beta signups.
+- An audio or music software maker: keep the synthesized Web Audio clicks, set AUDIENCE to producers and sound designers, and rewrite the pricing slider detents around seat counts and usage tiers.
+- A solo founder launching an AI product: set CITY to your base, cut the testimonials to real early quotes, and reword the FAQ accordion around your launch timeline and onboarding.
 
 ## FAQ
 
-### How do I change the brand name and product category in the Tactile SaaS Landing Page?
-The Tactile SaaS Landing Page template keeps all brand copy in one typed content module, driven by five variables: BRAND, BRAND_SLUG, PRODUCT_CATEGORY, AUDIENCE and CITY. Set BRAND to your product name, PRODUCT_CATEGORY to what the tool does, AUDIENCE to who it serves and CITY to your studio location, then rewrite every headline, paragraph and label to match. Layout, colors, type and motion stay as they are.
+### How does the tactile sound work on the Tactile SaaS Landing Page, and can visitors turn it off?
+The Tactile SaaS Landing Page synthesizes every click, slider detent tick and completion chime in the browser with the Web Audio API, so there are no audio files to host. Sound unlocks after the visitor's first pointer interaction and follows a sound toggle in the floating navigation pill that persists in localStorage. Visitors can mute everything from that pill at any time.
 
-### How does the Web Audio click and tick sound work on this SaaS landing page?
-The Tactile SaaS Landing Page synthesizes every sound in the browser with the Web Audio API: mechanical clicks, slider detent ticks and completion chimes are generated from oscillators and filtered noise bursts, with no external audio files. Sound unlocks after the first user gesture and obeys a global toggle in the morphing island navigation, with the setting persisted so returning visitors keep their choice.
+### What can I change first to make the Tactile SaaS Landing Page fit my own product?
+Start with the five variables: BRAND, BRAND_SLUG, PRODUCT_CATEGORY, AUDIENCE and CITY. They feed the headline, navigation, pricing tiers, waitlist form and footer. All copy, workflow presets, testimonials, pricing tiers and FAQ items sit in one typed content module, so you rewrite the text there and the layout, colors and motion stay as designed.
 
-### Can I use the Tactile SaaS Landing Page for a client project?
-The Tactile SaaS Landing Page is a Pro template, so commercial and client work is covered by Pro membership. Pro shows the brief, stack and variables publicly and gives members the full prompt plus the source code of the demos. Free templates and every DESIGN.md are licensed for personal, non-commercial use only, so any paid client launch should go through Pro.
+### Can I use the Tactile SaaS Landing Page for a client project or a paid product launch?
+Yes, with Pro. The Tactile SaaS Landing Page is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so commercial and client work needs Pro.
 
-### What should I change first in the Tactile SaaS Landing Page before launching?
-Start with the content module: set BRAND, BRAND_SLUG, PRODUCT_CATEGORY, AUDIENCE and CITY, then replace the hero headline, the workflow preview steps, the feature card deck, the pricing tiers and the FAQ with your own. Point the local waitlist form at your mailing list, then check the pricing slider detents and the drag deck on a phone before you ship.
+### How do the draggable feature cards and pricing slider behave on a phone?
+The draggable spring-physics feature deck responds to touch drags as well as pointer drags, so visitors can fling or step through capabilities with a thumb. The pricing slider snaps across tactile detents and updates cost in real time, and the floating navigation pill morphs open on tap to expose quick jumps, the theme switch and the sound toggle.
 
-### How do I turn the waitlist form into a real signup for my product?
-The Tactile SaaS Landing Page ships a local waitlist form with no backend, so the fields and confirmation copy live in the content module and the submit handler is a stub. Connect it to your email tool or form endpoint, keep the same field labels and success message, and leave the FAQ accordion and pricing slider untouched so the conversion flow stays as designed.
+### Does the Tactile SaaS Landing Page include a waitlist form, and where do signups go?
+The Tactile SaaS Landing Page includes a local waitlist form near the FAQ accordion that captures early-access interest. The template is a static Vite build with no backend and no external APIs, so the form handles state locally. To collect real signups, point the form at your own mailing list or form service after you generate the site.
 
 ### How do I build a tactile SaaS landing page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tactile-saas-landing-page, replace [BRAND], [BRAND_SLUG], [PRODUCT_CATEGORY] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add tactile-saas
 The Collaborative audio mastering tool case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the AI design workflow tool case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile SaaS Landing Page website template use?
-Tactile SaaS Landing Page is a single-page website template tailored for waitlists & signups and product launches, built with Tailwind CSS, React and Motion and drag & physics, tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile SaaS Landing Page is a single-page website template tailored for product launches and waitlists & signups, built with React, Tailwind CSS and Motion and drag & physics, tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Tactile SaaS Landing Page website template free to use?
 Tactile SaaS Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A family-run Speyside distillery: set BRAND to your house name, rewrite ROUND_BADGE for your funding round, and replace the four studio photographs with your own stillhouse and rickhouse shots.
-- A private cask syndicate: keep the Angel's Share simulator, set BRAND_SLUG to your society handle, and rewrite the cask society slide around your founding member tiers and allocation terms.
-- A luxury hospitality group: use the deck to pitch a visitor centre and tasting experience, changing TERROIR_NOTE to your location and HERO_METRIC to your projected visitor margin.
-- A heritage spirits investor memo: keep the 4-Cask Flavor Radar and overview grid, set ROUND_BADGE to your equity round, and rewrite the financial slides with your own cask inventory figures.
+- A new craft distillery raising its first cask round: set BRAND to your house name, ROUND_BADGE to your raise, and TERROIR_NOTE to your water source and barley.
+- A private cask club selling founding memberships: point the angel's share simulator at your own maturation assumptions and rewrite the hero metric for your barrel count.
+- A family office evaluating spirits assets: keep the cask yield model and flavor radar, but replace the visitor-center slides with your portfolio and exit notes.
+- A heritage hotel group adding a whisky visitor experience: swap the distillery photography for your property and rewrite the slides around tours, tastings and room packages.
 
 ## FAQ
 
-### What is included in the Alpine Single-Malt Whisky House Deck template?
-The Alpine Single-Malt Whisky House Deck template is a 10-slide 16:9 pitch deck for an alpine single-malt distillery and private cask club. It includes four real distillery photographs, an interactive 4-Cask Maturation Spirit Flavor Radar, a live Angel's Share and Investor Bottle-Yield Simulator, speaker notes with a timer, an overview grid, fullscreen mode, keyboard controls and single-slide-per-page print PDF export.
+### How do I change the brand name and investment round on the Alpine Single-Malt Whisky House Deck?
+The Alpine Single-Malt Whisky House Deck template keeps its copy in one content file, so you edit the BRAND, BRAND_SLUG, ROUND_BADGE, TERROIR_NOTE and HERO_METRIC values there and the headlines, labels, footer contact and hero figures update across all 10 slides. Rewrite any paragraph that names the old distillery so the tone and length stay the same.
 
-### How do I adapt the whisky deck for my own distillery or cask investment round?
-Set the five variables in the content file: BRAND for your distillery name, BRAND_SLUG for the cask society email handle, ROUND_BADGE for the investment memo eyebrow, TERROIR_NOTE for your elevation and distillation proof, and HERO_METRIC for your lead cask asset figure. Then rewrite every headline, paragraph and label for your values, and swap the four photographs for your own stillhouse, rickhouse, water source and dram.
+### What does the interactive cask flavor radar and angel's share simulator actually show?
+The Alpine Single-Malt Whisky House Deck template includes an interactive 4-Cask Spirit Flavor Radar drawn as SVG and a live Private Cask Angel's Share and Investor Bottle-Yield Simulator. Visitors switch between casks to compare the flavour profile and adjust maturation assumptions to see how evaporation and final bottle yield move, which supports the cask-investment argument in the deck.
 
-### How does the cask yield simulator work on the whisky pitch deck?
-The Private Cask Angel's Share and Investor Bottle-Yield Simulator lets you adjust cask parameters and see the angel's share loss and remaining investor bottle yield update live. It is built into the deck as a React component with no backend, so the figures are calculated in the browser. Replace the default assumptions with your own maturation rates and bottling figures before presenting.
+### Can I present the whisky deck fullscreen and export it as a PDF?
+The Alpine Single-Malt Whisky House Deck template supports fullscreen mode, full keyboard controls, a speaker notes timer and an overview grid for jumping between slides. A print stylesheet exports all 10 slides one per page at exact 16:9 landscape, so you can save a PDF from the browser for investor sends without rebuilding the layout.
 
-### Can I use the Alpine Single-Malt Whisky House Deck for a client presentation?
-The Alpine Single-Malt Whisky House Deck template is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this deck is not in that free group.
+### What photography comes with the whisky distillery deck and can I swap in my own?
+The Alpine Single-Malt Whisky House Deck template ships with four atmospheric real photographs: copper swan-neck pot stills in a timber-and-stone stillhouse, a vaulted oak rickhouse, a glacial mountain stream beside barley fields, and an amber dram with charred oak staves. Replace them in the images folder with your own distillery photography and keep the relative paths in the content file.
 
-### Which AI coding tools were used to build the whisky distillery deck demos?
-Two live demos of the Alpine Single-Malt Whisky House Deck template were built from the same published prompt: Cairnvale Distillery — Alpine Single Malt by Gemini 4 Neon in Antigravity, and Glenmora House — Founding Cask Society by GPT-6.2 Sol in Codex. You can open both demos on the page and run the prompt in Claude Code, Cursor, Windsurf, GitHub Copilot or Gemini CLI.
+### Can I use the Alpine Single-Malt Whisky House Deck for a client or a paid investor pitch?
+The Alpine Single-Malt Whisky House Deck template is a Pro template. Its brief, stack and variables are public, the full prompt and demo source code come with Pro membership, and commercial or client use needs Pro. The free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
 ### How do I build an alpine Single-Malt whisky house deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add alpine-single-malt-whisky-house-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [TERROIR_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add alpine-singl
 The Glenmora House — Founding Cask Society case was built by GPT-6.2 Sol in Codex; the Cairnvale Distillery — Alpine Single Malt case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Alpine Single-Malt Whisky House Deck template use?
-Alpine Single-Malt Whisky House Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Alpine Single-Malt Whisky House Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Alpine Single-Malt Whisky House Deck template free to use?
 Alpine Single-Malt Whisky House Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -18,7 +18,7 @@ Everything is drawn from original Three.js primitives, instanced blade geometry,
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
-| Style | [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md) |
 | Effects | Scroll Animation, 3D / WebGL, Micro-interactions |
 | Stack | Vite 6 + React 19 + TypeScript + Vanilla CSS + three + lucide-react |
 | Pages | 1 |
@@ -69,27 +69,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university aerospace department: set BRAND to your lab name, ENGINE to your teaching turbofan, and AUDIENCE to first-year mechanical engineering students.
-- A science museum exhibit team: keep the turbofan, set PRIMARY_CTA to Start the tour, and point the stage guides at a kiosk-friendly touch layout.
-- A technical content creator: set BRAND to your channel, ENGINE to a turboprop, and rewrite the quiz to match your audience's level.
-- An aviation training provider: set MODEL_ID to your course engine code, AUDIENCE to maintenance trainees, and adjust the stage captions to your syllabus.
+- A university thermodynamics lecturer: set BRAND to your department, ENGINE to a turbofan, AUDIENCE to first-year students, and rewrite the quiz questions to match your syllabus.
+- A science museum exhibit team: keep the throttle lab as a hands-on station, set PRIMARY_CTA to Start the tour, and rewrite the stage guides for a general public audience.
+- An aviation channel or newsletter: set BRAND to your publication and MODEL_ID to an invented designation, then swap the lesson recap for a link to your longer video.
+- A technical training provider for maintenance staff: change ENGINE to a turboprop, rewrite the five cutaway states around your service manual stages, and use the knowledge check as a refresher.
 
 ## FAQ
 
-### How does the Jet Engine Interactive Explainer show how air moves through a turbofan?
-The Jet Engine Interactive Explainer makes airflow visible with three particle streams: cool bypass particles around the core, a separate core stream through the compressor and combustor, and heated exhaust leaving the turbine. As you scroll, the nacelle and core casings open in five states, and the throttle lab ties particle velocity to the same control that spins the rotors, so visitors can see how each stage contributes to thrust.
+### What does the Jet Engine Interactive Explainer actually show on the page?
+The Jet Engine Interactive Explainer is a single page built around an original Three.js turbofan. A large rotating engine and working throttle open the page, followed by five scroll-driven cutaway states: complete engine, fan and bypass, compressor, combustor, and turbine with exhaust. Cool bypass particles and a separate core stream show the two airflow paths, and a throttle lab, four stage guides and a short knowledge check turn the page into a lesson.
 
-### Can I use the Jet Engine Interactive Explainer template to teach a different engine, like a turboprop?
-Yes. The Jet Engine Interactive Explainer template is built so that changing the ENGINE variable redesigns the procedural engine architecture, stage data, captions, guide, and quiz while keeping the layout, interaction model, and visual system. The published demos include both a high-bypass turbofan and a turboprop engine, so the same structure can explain another air-breathing machine with four meaningful teaching stages.
+### Can I use the Jet Engine Interactive Explainer for a different engine, like a turboprop?
+Yes. The Jet Engine Interactive Explainer template has five variables: BRAND, ENGINE, AUDIENCE, MODEL_ID and PRIMARY_CTA. Change ENGINE and the prompt asks the agent to redesign the procedural engine architecture, stage data, captions, guide and quiz to fit the new subject while keeping the layout, interaction model and visual system. One of the live demos is a turboprop engine, so the same structure has already been used for another engine type.
 
-### What can I change in the Jet Engine Interactive Explainer template without editing code?
-The Jet Engine Interactive Explainer template exposes five variables: BRAND, ENGINE, AUDIENCE, MODEL_ID, and PRIMARY_CTA. Setting BRAND changes the header, lesson copy, and footer, ENGINE and MODEL_ID change the subject and technical labels, AUDIENCE adjusts the hero wording, and PRIMARY_CTA renames the button that enters the scroll tour. All copy lives in one content file so the text can be swapped later without touching components.
+### How does the throttle change the engine in the Jet Engine Interactive Explainer?
+The throttle in the Jet Engine Interactive Explainer drives one shared engine state. At throttle 0 all rotors and particles stop; at throttle 1 the N1 fan, low-pressure compressor and low-pressure turbine rotate at 4.8 radians per second while the N2 high-pressure compressor and turbine rotate at 12.5 radians per second. Values interpolate linearly between those endpoints, and the 2.6:1 relationship is labelled as a visual teaching ratio rather than measured RPM. Particle velocity follows the same throttle value.
 
-### Does the Jet Engine Interactive Explainer work if a visitor's browser cannot run WebGL?
-The Jet Engine Interactive Explainer template includes an original inline SVG longitudinal cutaway as a no-WebGL fallback, showing intake, fan, compressor, combustor, turbine, bypass duct, exhaust, and stage labels. All controls still update the HTML readouts when WebGL is unavailable, and the template respects reduced-motion settings by stopping continuous rotor and particle movement while keeping instant cutaway states, manual controls, quiz feedback, and explanatory content.
+### What happens if a visitor's browser does not support WebGL?
+The Jet Engine Interactive Explainer template includes an original inline SVG longitudinal cutaway as a no-WebGL fallback, with the intake, fan, compressor, combustor, turbine, bypass duct, exhaust and stage labels. All controls still update the HTML readouts when WebGL is unavailable. The page also supports reduced motion by stopping continuous rotor and particle movement while keeping instant cutaway states, manual controls, quiz feedback and every explanation.
 
-### What does the throttle lab and knowledge check add to the Jet Engine Interactive Explainer?
-The throttle lab in the Jet Engine Interactive Explainer brings rotation, airflow, and explanatory readouts into one synchronized control. At throttle 0 all rotors and particles stop; at throttle 1 the fan, low-pressure compressor, and low-pressure turbine turn at 4.8 radians per second while the high-pressure compressor and turbine turn at 12.5 radians per second, labeled as a visual teaching ratio rather than measured RPM. A short knowledge check and four stage guides turn the page into a usable lesson.
+### Can I use the Jet Engine Interactive Explainer for client work or a paid course?
+The Jet Engine Interactive Explainer is a Pro template. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but commercial and client use needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. You can add the template to a project with npx vibefather add jet-engine-interactive-explainer.
 
 ### How do I build a jet engine interactive explainer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add jet-engine-interactive-explainer, replace [BRAND], [ENGINE], [AUDIENCE] and [PRIMARY_CTA] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -98,7 +98,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add jet-engine-i
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the High-bypass turbofan case was built by Kimi K3.1 Pro in Kimi Code; the Turboprop engine case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Jet Engine Interactive Explainer website template use?
-Jet Engine Interactive Explainer is a single-page website template tailored for teaching & explaining and education, built with Three.js and React and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Jet Engine Interactive Explainer is a single-page website template tailored for teaching & explaining and education, built with React and Three.js and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Jet Engine Interactive Explainer website template free to use?
 Jet Engine Interactive Explainer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -63,24 +63,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/optical-prism-ray-optics-lab/db99a7f1-56a5-4a1c-b597-1b56da98306c/shot_desktop.a9ed4d7992.webp" width="100%" alt="Optical Prism Ray Optics Lab website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/optical-prism-ray-optics-lab">Optical Prism Ray Optics Lab</a></b> <sup>PRO</sup><br>
+<sub>Interactive darkroom optical bench with real Snell law refraction, Cauchy rainbow dispersion, draggable prisms, and spectrometer.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/optical-prism-ray-optics-lab/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/staff-compiler-engineer-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/staff-compiler-engineer-ats-resume/d519d062-aee3-4f9e-b564-bec6702434a6/shot_desktop.76a8aa9593.webp" width="100%" alt="Staff Compiler Engineer ATS Resume website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/staff-compiler-engineer-ats-resume">Staff Compiler Engineer ATS Resume</a></b> <sup>PRO</sup><br>
 <sub>Dual-mode interactive compiler and MLIR/JIT systems engineer dossier with IR pass speedup visualizer and print-clean ATS resume.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/staff-compiler-engineer-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/staff-compiler-engineer-ats-resume/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/kubernetes-pod-scheduling-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/kubernetes-pod-scheduling-simulator/189a3528-94bb-4dee-b2c1-b33cd22c2b1f/shot_desktop.0bf7aba2ee.webp" width="100%" alt="Kubernetes Pod Scheduling Simulator website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/kubernetes-pod-scheduling-simulator">Kubernetes Pod Scheduling Simulator</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss cluster scheduling workbench visualizing live pod bin-packing, node taints, anti-affinity, drain cascades, and YAML export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/kubernetes-pod-scheduling-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/kubernetes-pod-scheduling-simulator/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/optical-prism-ray-optics-lab/db99a7f1-56a5-4a1c-b597-1b56da98306c/shot_desktop.a9ed4d7992.webp" width="100%" alt="Optical Prism Ray Optics Lab website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/optical-prism-ray-optics-lab">Optical Prism Ray Optics Lab</a></b> <sup>PRO</sup><br>
-<sub>Interactive darkroom optical bench with real Snell law refraction, Cauchy rainbow dispersion, draggable prisms, and spectrometer.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/optical-prism-ray-optics-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/autonomous-cargo-airship-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/autonomous-cargo-airship-pitch-deck/389907c1-a62d-4549-9c21-40e7a3f7b82f/shot_desktop.b4aba60028.webp" width="100%" alt="Autonomous Cargo Airship Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>

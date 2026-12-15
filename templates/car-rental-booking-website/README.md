@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A city car-share startup: set BRAND and CITY to your service area, rewrite AUDIENCE for commuters, and replace the fleet list with your compact and electric vehicles.
-- A campervan and road-trip rental: keep the search and checkout flow, swap the vehicle content for vans and add protection plans covering long-distance travel.
-- A luxury and classic car hire: set BRAND_PROMISE to your service standard, use the editorial photography and detail view for premium models, and adjust rates and extras.
-- A tourism operator adding rentals: point CITY and hero copy at your destination, list guided-tour add-ons as extras, and link the confirmation to your booking inbox.
+- A city car-share startup: set BRAND and CITY to your launch market, trim the fleet to compact classes and rewrite BRAND_PROMISE around short local trips.
+- A family campervan renter: replace the generic vehicles with van types, adjust seat and transmission filters, and rewrite protection plans around long-road coverage.
+- An airport rental desk: set CITY to your airport region, keep the date search defaults, and edit location guidance and policies to match your pickup counter.
+- A travel agency reselling rentals: set AUDIENCE to your clients, keep the mock checkout as a quote builder, and replace reviews and copy with your own service promise.
 
 ## FAQ
 
-### How does the booking flow work in the Car Rental Booking Website template?
-The Car Rental Booking Website template runs a search-first homepage where visitors pick a location and dates, then move to a filterable results view with controls for class, seats, transmission, price and sorting. Choosing a vehicle opens a detail view with protection plans and extras, and a three-step checkout validates driver and demo payment details before producing a local confirmation. Every price updates immediately as dates, protection and extras change.
+### How do I change the rental brand, city and audience on the Car Rental Booking Website template?
+The Car Rental Booking Website template exposes four variables: BRAND, CITY, AUDIENCE and BRAND_PROMISE. Set BRAND to your rental company name, CITY to your main pickup region, AUDIENCE to a lowercase phrase describing your travelers, and BRAND_PROMISE to a short promise used as the hero eyebrow and closing line. Then rewrite the variable-dependent headlines, paragraphs and labels in the content file so the copy stays coherent with your values.
 
-### Can I use the Car Rental Booking Website template for a real rental business with live reservations?
-The Car Rental Booking Website template is a front-end experience only: no accounts, payment processing, APIs or reservation backend are included, and the checkout is an explicitly simulated reservation. It suits a rental operator or travel startup that wants a realistic booking interface to show, test or build on. Connecting real availability and payments would be your own development work on top of the template.
+### How do I add my own fleet, rates and rental policies to the Car Rental Booking Website?
+Fleet data, rates, copy, reviews and policies live in one content file in the Car Rental Booking Website template. Replace the generic vehicles with your classes, add each vehicle's rate and specifications, and update protection plans, extras, fees, tax and policy text. The results filters, vehicle detail view and checkout read from that same source, so prices recalculate immediately once your rates are in place.
 
-### How do I change the brand, city and fleet details in the Car Rental Booking Website template?
-Set the four variables in the Car Rental Booking Website template: BRAND for the rental name, CITY for the primary service area, AUDIENCE for the travelers the copy addresses, and BRAND_PROMISE for the hero promise. Fleet data, rates, extras, protection plans, reviews, policies and FAQ live in one content file, so you replace vehicles and prices there without touching the interface components.
+### Does the Car Rental Booking Website template take real payments or connect to a booking backend?
+No. The Car Rental Booking Website template is fully static and produces a clearly labeled mock reservation with no accounts, payment processing, APIs or reservation backend. Driver and demo payment fields are validated in the browser, non-sensitive booking state survives page refreshes, and card values stay only in memory. To take real bookings you would connect the confirmation step to your own reservation system.
 
-### Does the Car Rental Booking Website template keep a visitor's booking if they refresh the page?
-The Car Rental Booking Website template saves non-sensitive booking state, such as search details, filters, selected vehicle, extras and protection, to session storage, so it survives a page refresh. Card number, expiry and security-code values stay only in component memory and are never persisted. The stored state is cleared when the browser session ends.
+### Can I use the Car Rental Booking Website template for a client's rental business?
+Yes, with Pro. The Car Rental Booking Website template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the demo source code comes with Pro. Commercial and client use requires Pro, while free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### Can I use the Car Rental Booking Website template for client work?
-The Car Rental Booking Website template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public on the page. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### Which parts of the Car Rental Booking Website should I customize first?
+Start with the four variables, then the content file. Set BRAND, CITY, AUDIENCE and BRAND_PROMISE so the hero, search defaults and confirmation match your business. Next replace the fleet entries with your vehicle classes, rates and specifications, then update protection plans, extras, fees and policies. Finally swap the bundled vehicle images and hero scene for your own photography.
 
 ### How do I build a car rental booking website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add car-rental-booking-website, replace [BRAND], [CITY], [AUDIENCE] and [BRAND_PROMISE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add car-rental-b
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Pacific Northwest drives case was built by Kimi K3.1 Pro in Kimi Code; the Texas city escapes case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Car Rental Booking Website template use?
-Car Rental Booking Website is a 5-page website template tailored for bookings & reservations and travel, built with Tailwind CSS, React and Motion and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Car Rental Booking Website is a 5-page website template tailored for bookings & reservations and travel, built with React, Tailwind CSS and Motion and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Car Rental Booking Website template free to use?
 Car Rental Booking Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

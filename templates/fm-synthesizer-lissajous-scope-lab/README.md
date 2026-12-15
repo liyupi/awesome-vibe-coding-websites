@@ -12,7 +12,7 @@ A deeply tactile Japanese laboratory-instrument 2-Operator FM Synthesizer powere
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Tactile UI](../../types/tactile-ui.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md), [Tactile](../../styles/tactile.md) |
 | Effects | Tactile Sound, Micro-interactions, Canvas Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A sound-design school: set BRAND to your course name, keep the six FM presets as starting points and use the Lissajous scope to show students how ratio changes alter timbre.
-- A synth plugin maker: set DEFAULT_PATCH to your flagship preset and SCOPE_BADGE to your product spec, then link the footer to your plugin download page.
-- An electronic music producer: set BRAND_SLUG to your artist handle, save your signature patches in localStorage and export the patch JSON to share with collaborators.
-- A Web Audio workshop: set PLAY_HINT to your exercise instruction and use Arpeggiator Hold so attendees hear the FM engine while they study the waveform and Lissajous displays.
+- A synth plugin maker: set BRAND to your instrument name, DEFAULT_PATCH to your flagship sound and SCOPE_BADGE to your product spec line, then link the demo from your store page.
+- A sound-design teacher: rewrite PLAY_HINT as a lesson prompt and keep the six presets as listening examples so students hear how ratio changes reshape the Lissajous figure.
+- An electronic music artist: set BRAND to your project name and DEFAULT_PATCH to a signature patch, then save your own presets in localStorage as a shareable performance bench.
+- A Web Audio developer portfolio: set BRAND_SLUG to your handle for exported patch files and use the waveform and Lissajous scopes as the centrepiece of a DSP case study.
 
 ## FAQ
 
-### How does the Lissajous oscilloscope in the FM Synthesizer Lissajous Scope Lab react to the synth controls?
-The FM Synthesizer Lissajous Scope Lab plots the carrier against the modulator in real time on an X-Y phosphor canvas, so the shape changes as you turn the Modulator Ratio dial from 0.5× to 12× and sweep the Modulation Index from 0 to 12. Simple integer ratios draw stable loops, while fine detune and non-integer ratios twist the knot into denser geometric figures. A second canvas shows the time-domain waveform.
+### How does the FM Synthesizer Lissajous Scope Lab make FM synthesis visible?
+The FM Synthesizer Lissajous Scope Lab plots two live Canvas displays from the same Web Audio signal: a time-domain waveform scope and an X-Y Lissajous oscilloscope comparing the carrier against the modulator. Sweep the Modulator Ratio between 0.5x and 12x or raise the Modulation Index from 0 to 12 and the Lissajous knot twists into new harmonic geometry while the sound changes with it.
 
-### Can I play the FM synthesizer with my computer keyboard instead of clicking the piano keys?
-Yes. The FM Synthesizer Lissajous Scope Lab maps the physical QWERTY row A, W, S, E, D, F, T, G, Y, H, U, J, K to a two-octave C3–C5 keyboard, and the same keys work alongside clickable piano keys. If you want to tweak knobs hands-free, enable Arpeggiator Hold and the patch plays itself while you adjust the ratio, modulation index and envelopes.
+### Can I play the FM Synthesizer Lissajous Scope Lab without a MIDI keyboard?
+Yes. The FM Synthesizer Lissajous Scope Lab is played with clickable two-octave piano keys from C3 to C5, with physical computer keys mapped across A, W, S, E, D, F, T, G, Y, H, U, J and K, or hands-free with the Arpeggiator Hold button. No MIDI hardware, backend or external API is needed; the synthesis engine runs entirely in the browser through the native Web Audio API.
 
-### What FM presets ship with the FM Synthesizer Lissajous Scope Lab template?
-The template includes six FM patches: Glass Electric Tine, Bronze Tubular Bell, Wood Marimba, Warm FM Bass, Analog Brass Swell and Crystalline Pad. Each one sets the carrier-to-modulator ratio, modulation index and both ADSR envelopes, so switching presets changes both the sound and the Lissajous figure on screen. The default patch is 01 · Glass Electric Tine at a 1:7 carrier-to-modulator ratio.
+### What presets and patches come with the FM Synthesizer Lissajous Scope Lab?
+The FM Synthesizer Lissajous Scope Lab loads with the Glass Electric Tine patch and includes six FM presets: Glass Electric Tine, Bronze Tubular Bell, Wood Marimba, Warm FM Bass, Analog Brass Swell and Crystalline Pad. You can shape the carrier and modulator ADSR envelopes, ratio, fine detune, harmonic snap and modulation index, then save custom patches in the browser's localStorage for later sessions.
 
-### Can I save my own FM patches in the FM Synthesizer Lissajous Scope Lab?
-Custom patches in the FM Synthesizer Lissajous Scope Lab are saved in the browser's localStorage, so they stay on the device and browser you used. There is no account or backend, and the template ships as static files. The brand slug is used in the exported patch JSON filename, so set it to your own handle if you plan to share patch files.
+### How do I rebrand the FM Synthesizer Lissajous Scope Lab for my own synth project?
+Set BRAND to your synth name, BRAND_SLUG to your lowercase handle for exported patch filenames, DEFAULT_PATCH to the patch the lab opens with, SCOPE_BADGE to your top-panel telemetry line and PLAY_HINT to the keyboard instruction strip. The prompt keeps all copy in one content file, so you can rewrite the headlines and labels for your brand without touching the FM engine or the scope drawing.
 
-### What should I change first to make the FM Synthesizer Lissajous Scope Lab my own instrument?
-Start with the content variables: set BRAND to your synth name, BRAND_SLUG to your lowercase handle, DEFAULT_PATCH to the patch you want loaded on arrival, SCOPE_BADGE to your spec line and PLAY_HINT to your keyboard instruction. Then rewrite the headlines and labels in the content file to match. The FM engine, Lissajous plotting and keyboard mapping stay as built.
+### Can I use the FM Synthesizer Lissajous Scope Lab for a commercial music tool or client project?
+The FM Synthesizer Lissajous Scope Lab is a Pro template. Its brief, stack and variables are public, but the full prompt and the demo source code come with Pro membership, which is what commercial and client use requires. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so check your plan before shipping a paid synth.
 
 ### How do I build a FM synthesizer lissajous scope lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fm-synthesizer-lissajous-scope-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_PATCH] and [SCOPE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add fm-synthesiz
 The LissaFM — 2-Op FM Synth & Oscilloscope Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the FM Synthesizer Lissajous Scope Lab website template use?
-FM Synthesizer Lissajous Scope Lab is a single-page website template tailored for music tool and interactive demo, built with Tailwind CSS, React and Vite and tactile sound, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+FM Synthesizer Lissajous Scope Lab is a single-page website template tailored for music tool and interactive demo, built with React, Tailwind CSS and Vite and tactile sound, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the FM Synthesizer Lissajous Scope Lab website template free to use?
 FM Synthesizer Lissajous Scope Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

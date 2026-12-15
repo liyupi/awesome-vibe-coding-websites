@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie iOS developer: set SAMPLE_APP to your app, upload five real screenshots per slide and set BRAND_SLUG so exported 2x PNGs carry your app name.
-- A mobile growth marketer: use the EN, JA, DE and ES preview lengths to plan translated store copy and export a full five-slide panoramic sheet per language.
-- A design studio pitching app launches: set BRAND to the studio name, pick DEFAULT_PALETTE to match each client and swap headlines and badges per slide.
-- A smart home or fitness app founder: choose the Smart Home or Trail Fitness procedural UI theme for early slides, then replace with uploads before launch.
+- An indie iOS developer shipping a first app: set SAMPLE_APP to your app, upload your real store screenshots into the five slides, and export the panoramic sheet at 2x.
+- A mobile growth marketer running paid installs: change DEFAULT_PALETTE to your campaign colors and rewrite each slide headline around one benefit for ad creative.
+- A design studio producing launch kits for clients: set BRAND and BRAND_SLUG per client, swap the device poses between Flat Hero and Isometric Tilt, and hand over the exported PNGs.
+- A localization lead preparing a multi-market listing: use the EN, JA, DE and ES preview lengths to test longer headlines, then replace the copy with translated text before export.
 
 ## FAQ
 
-### Can I upload my own app screenshots into the App Store Screenshot Mockup Studio template?
-Yes. Each of the five slides in the App Store Screenshot Mockup Studio accepts an uploaded PNG or JPG from the user's own app, replacing the built-in procedural screen. If no upload is made, the slide keeps one of the five built-in procedural app UI themes: Fintech Wallet, AI Voice Notes, Trail Fitness, Smart Home or Audio Player.
+### Can I upload my own app screenshots instead of using the built-in app UI themes?
+Yes. Each of the five slides in the App Store Screenshot Mockup Studio accepts an uploaded PNG or JPG screenshot, or you can pick one of the five built-in procedural app UI themes: Fintech Wallet, AI Voice Notes, Trail Fitness, Smart Home and Audio Player. Uploaded images sit inside the frameless glass phone silhouette for that slide, so you can mix real product screens with the sample themes across the panorama.
 
-### How does the 2x PNG export work in the App Store Screenshot Mockup Studio template?
-The App Store Screenshot Mockup Studio template exports through an HTML5 Canvas renderer that draws the active slide or the full five-slide panoramic sheet at 2x resolution, including the mesh backdrop, headlines, badges, floating pill callout and phone silhouette. Export runs offline in the browser with no backend and no external API, and the filename is prefixed by BRAND_SLUG.
+### What resolution are the exported App Store screenshots and what format do I get?
+The App Store Screenshot Mockup Studio exports 2x high-resolution PNG files through an HTML5 Canvas renderer that runs entirely in the browser. The header shows the export spec variable, which defaults to a 6.7-inch display label, and you can export either the active slide on its own or the full five-slide panoramic showcase sheet. Files are named with the brand slug prefix you set, and nothing is uploaded to a server.
 
-### What are the device poses and backdrop themes in the App Store Screenshot Mockup Studio template?
-The App Store Screenshot Mockup Studio template offers four device poses: Flat Hero, Isometric Tilt, Dual Overlap and Magnified Feature Loupe. Backdrops are cross-slide mesh and editorial themes that run continuously across the five 6.7-inch vertical slides, with the initial theme set by DEFAULT_PALETTE, which defaults to Electric Cobalt and Coral.
+### How do I change the five slides to show my own app instead of the sample app?
+Set the SAMPLE_APP variable to your app name and rewrite the headlines, subtitles and badges on each slide directly in the live editor. The App Store Screenshot Mockup Studio preloads a five-slide campaign for Noma Wealth, so the fastest path is to keep the structure and swap the copy, then replace the procedural screens with your uploaded screenshots. Update BRAND and BRAND_SLUG so the studio and exported file names carry your own name.
 
-### Can I preview how my store screenshots look in other languages?
-Yes. The App Store Screenshot Mockup Studio template includes EN, JA, DE and ES localization preview lengths, so headlines and subtitles can be checked for longer translated copy before export. The previews change text length only; every site built from the template is in English, and the copy, labels and links live in one content file for swapping later.
+### Can I preview how my screenshot headlines will look in other languages?
+Yes. The App Store Screenshot Mockup Studio includes an EN, JA, DE and ES localization preview toggle that lengthens or shortens the headline and subtitle copy to approximate those languages. It is a length check, not a translation, so you still paste your localized text in yourself. Use it to spot headlines that wrap badly on the 6.7-inch vertical slides before you export.
 
-### How do I rebrand the App Store Screenshot Mockup Studio template for my own app studio?
-Set BRAND to your studio name, BRAND_SLUG to the export filename prefix, SAMPLE_APP to the app shown on first load and DEFAULT_PALETTE to your starting backdrop theme, then rewrite the headlines, labels and sample slide copy for your own launch. EXPORT_SPEC labels the resolution pill in the header, and the template keeps all copy in one content file so it can be replaced without touching components.
+### Can I use the App Store Screenshot Mockup Studio for client app launches?
+Commercial and client work needs a Pro plan, and the App Store Screenshot Mockup Studio is a Pro template. Pro members see the full prompt and get the source code of the demos, so you can rebrand the studio per client through the BRAND, BRAND_SLUG and DEFAULT_PALETTE variables. The prompt and DESIGN.md files are free for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build an app store screenshot mockup studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add app-store-screenshot-mockup-studio, replace [BRAND], [BRAND_SLUG], [SAMPLE_APP] and [DEFAULT_PALETTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add app-store-sc
 The ScreenCraft — Mobile Launch Kit Builder case was built by GPT-6.2 Sol in Codex; the LaunchStrip — Panoramic Store Shot Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the App Store Screenshot Mockup Studio website template use?
-App Store Screenshot Mockup Studio is a single-page website template tailored for app launch and marketing assets, built with Tailwind CSS, React, Vite and Canvas and export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+App Store Screenshot Mockup Studio is a single-page website template tailored for app launch and marketing assets, built with React, Tailwind CSS, Vite and Canvas and export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the App Store Screenshot Mockup Studio website template free to use?
 App Store Screenshot Mockup Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Nordic greenhouse operator: set BRAND to your farm, ROUND_BADGE to your raise, and swap the four photographs for your own glasshouse interior, harvest close-ups and snowy exterior.
-- A project-finance lender pitch: keep the unit-economics simulator and rewrite AG_THESIS and HERO_METRIC around your CapEx payback and EBITDA figures for each module.
-- A grocery retail supply partner: replace the crop explorer's four crops with the produce lines you contract year-round and adjust offtake assumptions in the simulator.
-- An agriculture VC screening a deal: use the overview grid and speaker notes to walk partners through the failed dark-farm contrast and the sunlit hybrid thesis slide by slide.
+- A controlled-environment agriculture startup: set BRAND to your farm, ROUND_BADGE to your raise and swap the crop explorer for your own four crops and yields.
+- A project-finance lender or infrastructure fund: replace AG_THESIS with your investment criteria and tune the CapEx and offtake simulator to your glasshouse module costs.
+- A grocery retail supply-chain partner: set HERO_METRIC to your year-round volume proof and rewrite the harvest photographs for your own produce crates and greens.
+- A Nordic greenhouse developer: keep the sunlit glasshouse photography, change BRAND_SLUG to your domain and update the speaker notes with your construction timeline.
 
 ## FAQ
 
-### What slides and sections are included in the Vertical Hydroponic Greenhouse Farm Deck template?
-The Vertical Hydroponic Greenhouse Farm Deck template is a 10-slide 16:9 pitch deck. It pairs four real architectural and harvest photographs with an interactive 4-Crop Yield and Resource Efficiency Explorer, a live Glasshouse Module CapEx and Retail Offtake EBITDA simulator, speaker notes with a timer, an overview grid, fullscreen mode and single-slide-per-page print export. All copy, image paths and links sit in one content file so you can swap them without touching components.
+### What is included in the Vertical Hydroponic Greenhouse Farm Deck template?
+The Vertical Hydroponic Greenhouse Farm Deck template is a 10-slide 16:9 pitch deck for a sunlit vertical hydroponic greenhouse company. It includes four real architectural and harvest photographs, an interactive 4-Crop Yield and Resource Efficiency Explorer, a live Glasshouse Module CapEx and Retail Offtake EBITDA simulator, speaker notes with a timer, an overview grid, fullscreen mode, keyboard shortcuts and single-slide-per-page print PDF export.
 
-### How do I change the company name, round badge and hero metrics in this greenhouse pitch deck?
-The Vertical Hydroponic Greenhouse Farm Deck template runs on five variables: BRAND, BRAND_SLUG, ROUND_BADGE, AG_THESIS and HERO_METRIC. Set BRAND to your greenhouse company, ROUND_BADGE to your financing round, AG_THESIS to your efficiency claim and HERO_METRIC to your lead unit-economics proof. BRAND_SLUG feeds the investor contact email. When your values differ from the defaults, rewrite every headline, paragraph and label to match, keeping the same length and tone.
+### How do I change the brand name and financing round on the greenhouse deck?
+Set the BRAND variable to your greenhouse company name, ROUND_BADGE to your financing round and AG_THESIS to your energy and harvest efficiency thesis. The HERO_METRIC variable holds your lead unit-economics proof, and BRAND_SLUG feeds the investor contact email. The template keeps all copy in one content file, so you can swap these values and rewrite the headlines and paragraphs to match without touching the layout.
 
-### Can I use the Vertical Hydroponic Greenhouse Farm Deck for a client or an investor raise?
-Commercial and client use of the Vertical Hydroponic Greenhouse Farm Deck template requires Pro, and Pro also gives you the full prompt and the source code of the demos. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only. The template is built for climate infrastructure funds, sustainable agriculture VCs, grocery retail supply-chain partners and project-finance lenders, so a client deck for an agriculture raise fits its intended use.
+### Can I use the Vertical Hydroponic Greenhouse Farm Deck for a client pitch?
+Commercial and client use of the Vertical Hydroponic Greenhouse Farm Deck requires Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, and the full prompt plus the source code of the demos come with Pro membership.
 
-### How do the interactive crop yield explorer and unit-economics simulator work?
-The Vertical Hydroponic Greenhouse Farm Deck template includes an interactive 4-Crop Yield and Resource Efficiency Explorer drawn as SVG, plus a live Glasshouse Module CapEx and Retail Offtake EBITDA simulator. Both are driven by the deck's own figures and respond to input rather than playing as static images. You adjust the underlying numbers in the content file to match your own crop mix, capital costs and retail offtake assumptions, and the visuals follow.
+### How does the crop yield explorer and unit-economics simulator work?
+The Vertical Hydroponic Greenhouse Farm Deck template includes an interactive 4-Crop Yield and Resource Efficiency Explorer SVG that lets viewers compare crop output and resource use, plus a live Glasshouse Module CapEx and Retail Offtake EBITDA Financial Simulator. Both are built into the deck as interactive diagrams, so you can adjust the figures during a pitch and walk investors through the unit economics.
 
-### How do I export the greenhouse deck to PDF or present it fullscreen?
-The Vertical Hydroponic Greenhouse Farm Deck template supports fullscreen mode, keyboard shortcuts and an overview grid for navigating slides during a presentation. A dedicated print stylesheet hides the interactive controls and speaker notes, then prints all 10 slides at exact 16:9 landscape with a page break after each, so one slide lands per page. Use your browser's print dialog and save as PDF to get the deck file.
+### Which AI coding tools can build the Vertical Hydroponic Greenhouse Farm Deck?
+The live demos of the Vertical Hydroponic Greenhouse Farm Deck were built with Gemini 4 Neon in Antigravity and with GPT-6.2 Sol in Codex. You can run the published prompt in Claude Code, Cursor, GitHub Copilot, Windsurf or Gemini CLI as well. The template uses Vite, React, TypeScript and Tailwind CSS, and builds to static files with no backend or external APIs.
 
 ### How do I build a vertical hydroponic greenhouse farm deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add vertical-hydroponic-greenhouse-farm-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [AG_THESIS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add vertical-hyd
 The SolVekst Agro — Sunlit Vertical Glasshouses case was built by GPT-6.2 Sol in Codex; the VerdantGlass Farms — Nordic Hybrid Greenhouses case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Vertical Hydroponic Greenhouse Farm Deck template use?
-Vertical Hydroponic Greenhouse Farm Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Vertical Hydroponic Greenhouse Farm Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Vertical Hydroponic Greenhouse Farm Deck template free to use?
 Vertical Hydroponic Greenhouse Farm Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

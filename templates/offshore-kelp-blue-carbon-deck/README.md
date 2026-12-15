@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A marine climate startup: set [BRAND] to your company name, [OCEAN_SITE] to your pilot site coordinates, and [RAISE_BADGE] to your funding round, then update the IRR modeler with your own revenue assumptions.
-- A blue-carbon project developer: replace the default yield metric with your verified sequestration rate and adjust the bathymetric explorer to match your farm's upwelling depth range and array size.
-- An ocean infrastructure fund: customize the dual-revenue modeler to reflect your investment thesis and use the presenter notes to add your own commentary on the tension-leg mooring blueprint.
-- A sustainable agriculture partner: highlight the biostimulant revenue stream by editing the IRR modeler inputs and rewriting the biostimulant slide to focus on your crop yield trials and distribution agreements.
+- An offshore seaweed carbon-removal startup: set [BRAND] and [OCEAN_SITE] to your lease coordinates, then replace the yield metric with your own harvest and sequestration figures.
+- A marine climate infrastructure fund: keep the 10-slide chart structure, rewrite the raise badge for your facility and use the IRR modeler to frame portfolio economics.
+- A corporate CDR buyer briefing: reframe the deck around offtake terms, keep slide 04's depth explorer to show site-specific sequestration, and shorten the biostimulant revenue section.
+- An agricultural biostimulant partner: lead with the dual-revenue modeler, set the brand to your kelp supplier and adjust the harvest metric to the volumes you can contract.
 
 ## FAQ
 
-### What is included in the Offshore Kelp Blue-Carbon Deck template?
-The Offshore Kelp Blue-Carbon Deck template is a 16:9 interactive presentation with 10 slides styled as a hydrographic chart. It includes an interactive Bathymetric Nutrient-Upwelling and Biomass Depth Explorer, a submerged tension-leg mooring and autonomous harvester blueprint, and a dual-revenue carbon credit and biostimulant IRR modeler. The deck supports keyboard shortcuts for navigation, an overview grid, and presenter notes.
+### What slides and interactive parts are in the Offshore Kelp Blue-Carbon Deck?
+The Offshore Kelp Blue-Carbon Deck is a 10-slide 16:9 presentation. It includes a Bathymetric Nutrient-Upwelling and Biomass Depth Explorer on slide 04, where Upwelling Depth from 150m to 450m, Array Hectares and Growth Cycle recalculate Nitrate Flux, Wet Biomass Harvest and Verified CO2 Sequestered. It also has a submerged tension-leg mooring and autonomous harvester blueprint, plus a dual-revenue blue-carbon offtake and biostimulant IRR modeler.
 
-### How do I customize the Offshore Kelp Blue-Carbon Deck for my own offshore kelp farm?
-Replace the variables in the prompt with your own values: set [BRAND] to your company name, [OCEAN_SITE] to your marine coordinates and depth, [RAISE_BADGE] to your capital raise, and [YIELD_METRIC] to your headline biomass and carbon figures. The copy in the pages and sections is written for the default values, so rewrite every headline, paragraph, label, and image to match your brand while keeping the layout, colors, type, and motion as described.
+### How do I present the Offshore Kelp Blue-Carbon Deck to investors?
+The Offshore Kelp Blue-Carbon Deck runs as a keyboard-driven 16:9 stage. Use Left and Right arrows or Space to move between slides, Home and End to jump to the first or last, G for the slide overview grid and N for presenter notes. On a 390x844 phone the slides stack vertically instead of shrinking, so you can scroll through the same deck.
 
-### Which AI tools can build the Offshore Kelp Blue-Carbon Deck?
-The live demo of the Offshore Kelp Blue-Carbon Deck was built with Gemini 4 Neon in Antigravity. You can also use other AI coding agents such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf, or Gemini CLI to generate the deck from the prompt. The template page lists the stack and variables publicly, and the full prompt is available to Pro members.
+### Can I change the upwelling depth and see the carbon numbers update?
+Yes. On slide 04 of the Offshore Kelp Blue-Carbon Deck you set Upwelling Depth between 150m and 450m, plus Array Hectares and Growth Cycle, and the explorer live-calculates Nitrate Flux in µmol/L, Wet Biomass Harvest in t/ha and Verified CO2 Sequestered in tCO2e. Those inputs are the ones to adjust first when the deck is shown to a different site or fund.
 
-### Can I use the Offshore Kelp Blue-Carbon Deck for a client presentation?
-Commercial and client use of the Offshore Kelp Blue-Carbon Deck requires a Pro subscription. The template is a Pro template, so its full prompt and the source code of the demos come with Pro membership. Free templates and all DESIGN.md files are for personal, non-commercial use under CC BY-NC 4.0, but this deck is not free.
+### What does the IRR modeler in the deck calculate?
+The Offshore Kelp Blue-Carbon Deck includes a dual-revenue IRR modeler that combines blue-carbon offtake and agricultural biostimulant sales. It is built to show institutional unit economics for an offshore kelp farm, so a climate infrastructure investor can see both revenue lines side by side rather than a single carbon price. The modeler is part of the deck, not a separate spreadsheet.
 
-### What should I check first after generating the Offshore Kelp Blue-Carbon Deck with an AI agent?
-First, verify that the 16:9 presentation stage locks correctly at a desktop viewport and that keyboard navigation works with the left and right arrows, space bar, home, end, G for the overview grid, and N for presenter notes. Then test the interactive Bathymetric Nutrient-Upwelling Explorer and the IRR modeler to ensure the live calculations respond to your inputs. Finally, confirm the vertical slide stack on mobile displays properly.
+### What do I need to change to use this deck for my own kelp farm?
+The Offshore Kelp Blue-Carbon Deck is written for the default values PelagicFrond, Faroe–Shetland Shelf at 59°N and 320m depth, a Series A Climate Facility raise badge and 165 t/ha wet kelp with 42 tCO2e per hectare per cycle. Swap those for your brand, ocean site, raise badge and yield metric, then rewrite every headline and label to match. Keep the layout, colors and type as described.
 
 ### How do I build an offshore kelp Blue-Carbon deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add offshore-kelp-blue-carbon-deck, replace [BRAND], [BRAND_SLUG], [OCEAN_SITE] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add offshore-kel
 The PelagicFrond — Offshore Kelp Blue-Carbon Farm case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Offshore Kelp Blue-Carbon Deck template use?
-Offshore Kelp Blue-Carbon Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Offshore Kelp Blue-Carbon Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Offshore Kelp Blue-Carbon Deck template free to use?
 Offshore Kelp Blue-Carbon Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

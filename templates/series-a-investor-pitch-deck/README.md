@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A seed-stage developer tools founder: set BRAND and CATEGORY, replace the ARR slider defaults with your current run rate, and rewrite the market slide for your category.
-- An autonomous robotics startup raising a first institutional round: swap the product architecture layers for your fleet stack and set RAISE_AMOUNT to your target round.
-- A repeat founder preparing partner meetings: keep the 12-slide structure, rewrite the team bios and use-of-funds chart, and edit speaker notes into your own talking points.
-- A venture-backed operator pitching a new business line: change HQ_CITY and CURRENT_ARR, replace the cohort curve with your retention data, and adjust hiring pace defaults.
+- A developer infrastructure startup: set BRAND and CATEGORY to your runtime, replace the architecture walkthrough layers with your own system diagram and update CURRENT_ARR.
+- An autonomous robotics fleet platform: rewrite the product walkthrough for hardware deployment, swap the cohort table for fleet utilization and adjust the use-of-funds chart toward manufacturing.
+- A seed-stage founder raising a smaller round: change RAISE_AMOUNT, shorten the traction slide and keep the interactive ARR slider to show a credible three-year path.
+- A technical founder pitching enterprise buyers: replace the competitive matrix axes with procurement criteria and rewrite speaker notes for a buyer meeting rather than a venture partner meeting.
 
 ## FAQ
 
-### What slides are included in the Series A Investor Pitch Deck?
-The Series A Investor Pitch Deck template ships 12 slides: a vision hook, market inflection, pain quantification, an interactive product architecture walkthrough, an animated cohort retention curve, a live 3-year ARR and runway projection slider, go-to-market unit economics, a competitive positioning matrix, founding team credentials, use-of-funds allocation and a closing fundraising ask. Every slide's copy, metrics and speaker notes live in one content module.
-
 ### How does the interactive ARR and runway slider work during an investor meeting?
-On the financial projection slide, founders drag sliders for monthly net new ARR growth and hiring pace, and the projected 36-month ARR, burn multiple and cash runway recalculate immediately in custom SVG charts. The Series A Investor Pitch Deck template keeps the default driver model in its content module, so you can set your own starting assumptions before the meeting and still adjust them live during Q&A.
+On Slide 6 of the Series A Investor Pitch Deck, founders drag two sliders for monthly net new ARR growth and hiring pace. Projected 36-month ARR, burn multiple and cash runway recalculate immediately in custom SVG charts, so you can answer live partner questions about a slower hiring plan or a faster growth curve without leaving the presentation.
 
-### Can I present the Series A Investor Pitch Deck in front of investors without a browser toolbar showing?
-Yes. The Series A Investor Pitch Deck template supports arrow-key, spacebar, click and swipe navigation, an F-key fullscreen toggle, a G-key thumbnail grid for jumping to any of the 12 slides, and an N-key speaker notes drawer with a live pitch timer. A bottom progress scrubber shows where you are. All of it runs in the browser with no backend or external APIs.
+### Can I print the Series A Investor Pitch Deck to PDF as an investor leave-behind?
+Yes. The Series A Investor Pitch Deck ships with a dedicated landscape print stylesheet that exports exactly one 16:9 slide per page to PDF, hides presenter controls and speaker notes, and preserves the obsidian and brushed gold background colors. Founders can hand partners a clean leave-behind that matches the live deck without rebuilding slides in another tool.
 
-### Can I print the pitch deck to PDF as an investor leave-behind?
-The Series A Investor Pitch Deck template includes a dedicated landscape print stylesheet that exports exactly one 16:9 slide per page to PDF, with background colors preserved and presenter controls and speaker notes hidden. That gives you a clean leave-behind from the same content you presented, rather than a separate file to maintain.
+### Is there an investor pitch deck template I can use without Google Slides or PowerPoint?
+The Series A Investor Pitch Deck template is a browser-based React presentation, not a Google Slides or PowerPoint file. You edit all twelve slides, metrics, cohort tables, team bios and funding targets in one typed content module, then run the project locally or deploy the static build. It runs in any modern browser and exports to PDF for partners who expect a document.
 
-### What do I need to change first to make the pitch deck about my startup?
-Start with the five variables in the content module: BRAND, CATEGORY, HQ_CITY, CURRENT_ARR and RAISE_AMOUNT. Then rewrite the slide copy, cohort tables, financial driver defaults, team bios and speaker notes for your own numbers and story. The Series A Investor Pitch Deck template is built so layout, colors and motion stay as designed while every headline and figure is replaced.
+### What should I change first in the Series A Investor Pitch Deck to fit my startup?
+Start with the five variables: BRAND, HQ_CITY, CATEGORY, CURRENT_ARR and RAISE_AMOUNT. Then rewrite the traction figures, cohort retention table, financial driver defaults, team bios and use-of-funds allocation so every headline and chart matches your company. The template's copy is written for a default startup, so keep the same length and tone while replacing each number and claim.
+
+### What presenter controls does the Series A Investor Pitch Deck include for live Q&A?
+The Series A Investor Pitch Deck supports arrow-key, spacebar, click and swipe navigation, a bottom progress scrubber, a G-key thumbnail grid for jumping to any of the twelve slides, an N-key speaker notes drawer with a live pitch timer, and an F-key fullscreen toggle. These controls let founders answer a partner's question by jumping straight to the relevant slide and back.
 
 ### How do I build a series a investor pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add series-a-investor-pitch-deck, replace [BRAND], [CATEGORY], [RAISE_AMOUNT] and [CURRENT_ARR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add series-a-inv
 The Autonomous robotics fleet platform case was built by MiniMax M4 in MiniMax Code; the Developer infrastructure startup case was built by Gemini 4 Neon in Antigravity; the Developer infrastructure startup case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Series A Investor Pitch Deck template use?
-Series A Investor Pitch Deck is a single-page website template tailored for data & metrics and fundraising & pitches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Series A Investor Pitch Deck is a single-page website template tailored for data & metrics and fundraising & pitches, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Series A Investor Pitch Deck template free to use?
 Series A Investor Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

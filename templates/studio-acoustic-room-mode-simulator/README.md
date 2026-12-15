@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A home-studio builder: set the brand to your room name, enter your real length, width and height, then audition each axial mode before buying bass traps.
-- A podcast studio: rename the subtitle to your production room, set the default dimensions to your booth, and use the heatmap to place the host microphone away from pressure peaks.
-- An acoustics consultant: brand the simulator with your practice name and use the bass-trap toggles during client calls to show RT60 improvement from corner treatment.
-- A hi-fi dealer: set the brand to your listening room, enter common room sizes, and let customers hear the resonant frequencies their own space will produce.
+- A podcast studio builder: set [BRAND] to your room name, enter your real [DEFAULT_L] and [DEFAULT_W], and use the heatmap to place the host mic away from bass buildup.
+- A home-cinema installer: rename [SUBTITLE] to subwoofer placement lab, set the room dimensions, and use the bass-trap toggles to show clients how corner treatment changes RT60.
+- A hi-fi dealer: brand the simulator as your listening-room service, set the demo room size, and invite customers to drag the listening position before booking a consultation.
+- An acoustics educator: keep the physics intact, rewrite the copy for a classroom, and use the frequency comb and audible tones to demonstrate axial, tangential and oblique modes.
 
 ## FAQ
 
 ### How does the Studio Acoustic Room Mode Simulator calculate room modes?
-The Studio Acoustic Room Mode Simulator computes exact rectangular Helmholtz modal frequencies from the room's length, width and height using f = c/2 * sqrt((p/L)^2 + (q/W)^2 + (r/H)^2) with the speed of sound at 343 m/s. It classifies each mode as axial, tangential or oblique, plots them on a clickable 30–300 Hz frequency comb, and grades the room against the Schroeder frequency and Bolt-Area criteria.
+The Studio Acoustic Room Mode Simulator computes exact rectangular Helmholtz room modes with the formula f = c/2 * sqrt((p/L)^2 + (q/W)^2 + (r/H)^2), using the speed of sound at 343 m/s. Length, width and height come from the interactive controls in meters or feet, and each mode is classified as axial, tangential or oblique before being plotted on the 30–300 Hz frequency comb.
 
-### Can I hear the resonant frequencies my room produces?
-Yes. The Studio Acoustic Room Mode Simulator uses the Web Audio API to play exact resonant Hz tones plus a low-end sweep, with a soft-ramped sine generator and gain capped at 0.25 so tones fade in and out cleanly without clicks. Click any mode on the frequency comb to audition that frequency on your speakers or headphones and hear where bass builds up.
+### Can I hear the resonant frequencies the simulator finds?
+Yes. The Studio Acoustic Room Mode Simulator plays exact resonant Hz hums through the Web Audio API, so you can audition the frequency you see on the comb on your own speakers or headphones. The tone generator uses a soft ramp with gain capped at 0.25 and clean fade-in and fade-out, which prevents clicks at the start and end of playback.
 
-### What does the standing-wave pressure heatmap show and how do I use the bass traps?
-The Studio Acoustic Room Mode Simulator renders a 2D top-down standing-wave pressure heatmap built from the cos(p*pi*x/L)*cos(q*pi*y/W) pressure field, so you can see exactly where low-frequency energy accumulates. Drag the listening position to test seats, and toggle corner bass traps to watch Sabine RT60 absorption math and the Schroeder frequency respond as treatment is added.
+### What do the pressure heatmap and bass-trap toggles show me?
+The Studio Acoustic Room Mode Simulator renders a live 2D top-down standing-wave pressure heatmap using cos(p*pi*x/L)*cos(q*pi*y/W), so you can see where bass builds up in the room. You drag the listening position to test a seat, and the corner bass-trap RT60 treatment toggles show how absorption changes the decay time and the Schroeder frequency grading.
 
-### Can I enter my room dimensions in feet instead of meters?
-The Studio Acoustic Room Mode Simulator accepts room dimensions in meters or feet through its interactive Length × Width × Height controls. The defaults are 4.8 m length and 3.6 m width, with length adjustable between 2.4 and 10.0 meters and width between 2.0 and 8.0 meters. Switch units and the mode calculations and frequency comb update to match your actual room.
+### How do I adapt the Studio Acoustic Room Mode Simulator for my own studio brand?
+Set [BRAND] to your studio or product name and [SUBTITLE] to the faceplate line you want engraved, then change [DEFAULT_L] and [DEFAULT_W] to your room's length and width in meters. The template keeps all copy in one content file keyed by section, so headlines, labels and paragraphs can be rewritten for your brand without touching the layout or the acoustics math.
 
-### How do I rebrand the simulator for my own studio or acoustics business?
-The Studio Acoustic Room Mode Simulator keeps its copy, image paths and links in one content file keyed by section, so you can swap the brand name, subtitle and default room dimensions without touching components. Set the brand to your studio or product name, rewrite the subtitle as your own specification line, and adjust the default length and width to a typical room you treat.
+### Do I need Pro to use the Studio Acoustic Room Mode Simulator for client work?
+Yes. The Studio Acoustic Room Mode Simulator is a Pro template: its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Commercial and client use needs Pro, whereas free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
 ### How do I build a studio acoustic room mode simulator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add studio-acoustic-room-mode-simulator, replace [BRAND], [SUBTITLE], [DEFAULT_L] and [DEFAULT_W] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add studio-acous
 The ModeScope A-300 — Studio Acoustics Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Studio Acoustic Room Mode Simulator website template use?
-Studio Acoustic Room Mode Simulator is a single-page website template tailored for creative tool and interactive demo, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram and data viz. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Studio Acoustic Room Mode Simulator is a single-page website template tailored for creative tool and interactive demo, built with React, Tailwind CSS and Vite and tactile sound, interactive diagram and data viz. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Studio Acoustic Room Mode Simulator website template free to use?
 Studio Acoustic Room Mode Simulator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

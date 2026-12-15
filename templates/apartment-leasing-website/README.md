@@ -70,27 +70,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent landlord with one walk-up: set BRAND and PROPERTY_TYPE to your building, reduce the inventory to your actual units, and keep the tour form pointed at your email.
-- A leasing team for a loft conversion: use the waterfront loft demo as a starting point, rewrite amenities for studio and live-work spaces, and set STARTING_RENT to your lowest loft.
-- A property manager handling several small communities: duplicate the content file per building, change LOCATION and neighborhood copy, and link each page from a shared leasing email.
-- A marketer launching a new residential development: swap the six architectural images for your own shoot, set TOUR_HOURS to your open-house schedule, and filter plans by move-in date.
+- An independent landlord with a single building: set BRAND and LOCATION to your address, trim the inventory to your real units and point LEASING_EMAIL at your inbox.
+- A loft conversion or warehouse residence: change PROPERTY_TYPE to describe the building, rewrite the interiors copy and swap the architectural photographs for your own shoot.
+- A small rental community with a leasing team: set TOUR_HOURS to your office hours, adjust STARTING_RENT and use the in-person and video tour options for scheduled viewings.
+- A property marketer testing a new residence launch: keep the four floor plans, rename them for your layouts and rewrite the neighborhood section for the surrounding area.
 
 ## FAQ
 
-### How do I adapt the Apartment Leasing Website template to my own building?
-Set the six variables first: BRAND, PROPERTY_TYPE, LOCATION, STARTING_RENT, TOUR_HOURS and LEASING_EMAIL. Then rewrite the property copy, inventory, amenities, neighborhood items and contact details in the single content file so the four floor plans and eight units match your real rents and move-in timing. The layout, colors, type and motion stay as designed, so you only replace words, numbers and images.
+### How does the floor-plan finder on the Apartment Leasing Website template work?
+The floor-plan finder filters four layouts and eight concrete units by bedrooms, maximum rent and desired move-in date. Plan cards summarize size, price and availability, then link to the matching rows in the availability table. Empty states appear when no unit matches. All inventory lives in one content file, so you update the four plans and eight units there and the filters, cards and table follow.
 
-### How does the floor-plan finder on the Apartment Leasing Website work?
-The floor-plan finder filters four layouts and eight concrete units by bedrooms, maximum rent and desired move-in date. Plan cards show size, price and availability, and each card connects to the matching rows in the availability table. Availability is stored as day offsets from the visitor's local date, so the move-in filter and the tour calendar both stay current without a backend or database.
+### Can renters book a tour through the Apartment Leasing Website template?
+Yes. Visitors carry a selected unit into the tour form, choose an in-person or video tour, and receive an on-device confirmation without a backend. Tour availability comes from the TOUR_HOURS variable, which defaults to daily hours on the sample property. The form is client-side only, so enquiries are confirmed in the browser and no message is sent to your leasing inbox.
 
-### Is there a free apartment rental website template I can build with AI?
-The Apartment Leasing Website is a Pro template on VibeFather, so its full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but commercial or client work needs Pro. The page shows the brief, stack and variables publicly so you can judge the fit before upgrading.
+### How do I change the rent, location and branding on the Apartment Leasing Website template?
+Set BRAND, PROPERTY_TYPE, LOCATION, STARTING_RENT, TOUR_HOURS and LEASING_EMAIL to your own values, then rewrite the headlines, paragraphs, labels and image paths for your building. Property copy, inventory, amenities and contact details sit in one content file keyed by section, so you can swap the whole property without touching the layout, colors, type or motion. Keep the inventory figures consistent with STARTING_RENT.
 
-### Can I use the Apartment Leasing Website template for a client's rental property?
-Yes, with Pro. Commercial and client use of the Apartment Leasing Website requires a Pro membership, which unlocks the full prompt and the source code of the demos. You can then change the brand, location, rents, inventory and leasing email for each client and keep the same layout and interactions. Free personal use does not cover paid client projects.
+### Is there an apartment rental website template I can use for my own building?
+The Apartment Leasing Website template on VibeFather is built for exactly that: independent landlords, leasing teams and property managers presenting real inventory. It ships as a single-page site with a hero, floor-plan discovery, unit availability, interiors, amenities, neighborhood context and a tour request. You adapt it by editing the six variables and the content file for your building, loft residence or small rental community.
 
-### How do tour requests work on the Apartment Leasing Website without a backend?
-Visitors carry a selected unit into the tour form, choose an in-person or video tour, and get an on-device confirmation. The form runs entirely in the browser with no server code or external APIs, so nothing is submitted anywhere. To receive real requests, connect the form to your own mailing list or booking tool, or point visitors to the LEASING_EMAIL address instead.
+### What should I check before publishing the Apartment Leasing Website template for real renters?
+Replace the demo-data notes and invented property details with your own, since availability is stored as day offsets from the visitor's local date and formatted in US English. Confirm the eight units, their rents and move-in timing match your real inventory, and that the tour form routes enquiries the way your leasing team expects. Check the mobile inventory cards, keyboard controls and reduced-motion behavior before going live.
 
 ### How do I build an apartment leasing website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add apartment-leasing-website, replace [BRAND], [PROPERTY_TYPE], [LOCATION] and [STARTING_RENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -99,7 +99,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add apartment-le
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Courtyard apartment residences case was built by Kimi K3.1 Pro in Kimi Code; the Waterfront loft residences case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Apartment Leasing Website template use?
-Apartment Leasing Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Apartment Leasing Website is a single-page website template tailored for bookings & reservations and lead generation, built with React, Tailwind CSS and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Apartment Leasing Website template free to use?
 Apartment Leasing Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ A luxury consumer hardware flagship in obsidian velvet, brushed slate, burnished
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
-| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Custom SVG, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A fitness wearable startup: set BRAND and MODEL_NAME to your band or ring, swap the three finishes for your colorways and point the preorder bag at your launch waitlist.
-- An industrial design studio: keep the macro hero and sensor cross-section, replace the biometric profiles with your prototype's spec sheets and link owner reviews to case studies.
-- A luxury accessories label adding a smart ring: use the Champagne Gold finish as the default, raise STARTING_PRICE and rewrite the comparison matrix against your existing jewelry line.
-- A sleep-tracking health brand: relabel the Sleep, Readiness and Recovery profiles to your own metrics and set SUPPORT_EMAIL to your concierge address for sizing questions.
+- For a fitness wearable startup: set BRAND and MODEL_NAME to your ring, rewrite HERO_HEADLINE around training load, and point the telemetry simulator at your own metrics.
+- For an industrial design studio: keep the three finishes but swap the macro photos for your own product renders and change the sensor explorer copy to your hardware architecture.
+- For a luxury jewellery brand adding a smart ring: set STARTING_PRICE to your entry model and replace owner reviews with quotes from your fitting appointments.
+- For a wellness clinic or sleep coach: keep the Sleep, Readiness and Recovery profiles, change SUPPORT_EMAIL to your concierge address, and link the preorder bag to your booking form.
 
 ## FAQ
 
-### How do I change the finishes, sizes and price in the ring configurator?
-The Smart Wearable Ring Brand Store template keeps the three titanium finishes, ring sizes 6 to 13, sizing kit option, care plan and prices in one content file. Edit the finish names, their studio photographs and price strings there, then set STARTING_PRICE to your base finish. The configurator, the slide-over preorder bag and the hardware comparison matrix all read from those same entries, so one edit updates every section.
+### What comes with the Smart Wearable Ring Brand Store template?
+The Smart Wearable Ring Brand Store template is a single-page storefront with a full-bleed macro hero, an interactive finish and sizing configurator, a slide-over preorder bag saved in the browser, an optical sensor explorer with Sleep, Readiness and Recovery telemetry simulation, a battery comparison ledger, a hardware comparison matrix and owner reviews. Pro members see the full prompt and get the demo source code.
 
-### Can I use this smart ring store template for a client project or a real product launch?
-The Smart Wearable Ring Brand Store template is a Pro template, so commercial and client use is covered by Pro membership. Pro members see the full prompt, the brief, stack and variables, and get the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, which is why a paid client launch needs Pro.
+### How do I change the ring finishes and prices in the configurator?
+The configurator ships with three titanium finishes: Brushed Titanium, Stealth Obsidian and Champagne Gold, each with its own studio photograph and price. To change them, edit the finish entries in the content file the prompt sets up, keeping the same structure, and swap the matching images in the public images folder. Set STARTING_PRICE to your base price so the hero and configurator agree.
 
-### What do I need to change first to make this ring store my own brand?
-Start with the five variables: set BRAND, MODEL_NAME, HERO_HEADLINE, STARTING_PRICE and SUPPORT_EMAIL to your own values. Then replace the six generated macro photographs in the images folder with your own ring shots, and rewrite the finish names, sensor node specs, biometric day profiles, battery comparison rows and owner reviews to match your hardware. The layout, colors and motion stay as designed.
+### Can I use this template for a client's wearable hardware launch?
+Yes, with Pro. The prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, while commercial and client work needs Pro. Pro also gives you the full prompt and the demo source code, so you can rebrand the store for a client's ring or wellness wearable and hand over a static build.
 
-### How does the sensor explorer and biometric telemetry simulator work?
-The Smart Wearable Ring Brand Store template includes an interactive cross-section SVG of the ring that highlights the infrared PPG, skin-temperature and 3-axis accelerometer nodes. Beside it, a toggle switches between Sleep, Readiness and Recovery day profiles and animates a biometric timeline for each. The sensor specs and the three day profiles live in the content file, so you can relabel the nodes and adjust the sample telemetry to describe your own sensor array.
+### How do I add a sizing kit option or change the ring sizes?
+The configurator already lets shoppers pick sizes 6 to 13 or choose to receive a free sizing kit first. To change the range or the kit wording, edit the sizing entries in the content file and update the guide copy next to them. Keep the preorder bag in sync by checking that each size and kit option carries the right label and price.
 
-### Where do preorders go, and does the cart save between visits?
-The preorder bag in the Smart Wearable Ring Brand Store template is stored in the browser's localStorage, so a visitor's selected finish, size, sizing kit choice and care plan survive a page reload. There is no backend and no payment integration: the template is a static Vite build, so you connect the bag to your own checkout, preorder form or email capture before taking real orders.
+### Where can I host a Smart Wearable Ring Brand Store site built from this prompt?
+The Smart Wearable Ring Brand Store template builds to static files in a dist folder with Vite, with no backend, server code or external APIs. That means you can host the finished site on any static host that serves HTML, CSS and JavaScript. Preorders are stored in the browser through localStorage, so connect your own checkout or order form if you need real payments.
 
 ### How do I build a smart wearable ring brand store template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add smart-wearable-ring-brand-store, replace [BRAND], [MODEL_NAME], [HERO_HEADLINE] and [STARTING_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add smart-wearab
 The Karoa Titanium Smart Ring Store case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Sora Ceramic Biometric Ring Store case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Smart Wearable Ring Brand Store template use?
-Smart Wearable Ring Brand Store is a single-page website template tailored for product launches and sell products, built with Tailwind CSS, React and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Smart Wearable Ring Brand Store is a single-page website template tailored for product launches and sell products, built with React, Tailwind CSS and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Smart Wearable Ring Brand Store template free to use?
 Smart Wearable Ring Brand Store is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

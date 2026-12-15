@@ -12,7 +12,7 @@ A commanding foundry-monograph 16:9 interactive web presentation deck crafted fo
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [PPT](../../types/ppt.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A green ammonia or hydrogen project developer: set BRAND to your venture, change MILL_SPEC to your electrolyzer capacity and swap the CO₂ waterfall labels for your own process stages.
-- An infrastructure or climate equity fund: keep the modeler, relabel RAISE_BADGE as your fund thesis and replace OFFTAKE_METRIC with your portfolio's contracted offtake figures.
-- An automotive OEM steel buyer: adjust the deck to argue for low-carbon steel supply, using the tariff modeler to show cost exposure under CBAM rather than IRR.
-- A wind-turbine tower manufacturer: reframe the slides around your own steel demand and green-premium economics, changing MILL_SPEC and the offtake proof to your fabrication volumes.
+- A green ammonia or hydrogen electrolyser developer: set BRAND and MILL_SPEC to your plant capacity, and rework the waterfall stages around electrolysis and synthesis instead of pelletizing.
+- A sovereign green bank or infrastructure fund: keep the tariff and IRR modeler, set RAISE_BADGE to your facility name, and rewrite the offtake slide around public co-investment.
+- A wind-turbine tower or rail manufacturer buying low-carbon steel: set OFFTAKE_METRIC to your contracted volumes and reframe the deck as a procurement case for green steel supply.
+- A decarbonization consultant pitching a steel client: set BRAND to the client's mill, replace the raise badge with a mandate label, and keep the blast-furnace versus H₂-DRI comparison as the core argument.
 
 ## FAQ
 
-### What slides and interactive parts does the Green Hydrogen Steel Pitch Deck include?
-The Green Hydrogen Steel Pitch Deck is a 10-slide 16:9 web presentation for green-hydrogen direct-reduction and electric-arc furnace steelmaking projects. It pairs foundry-monograph typography with keyboard and grid navigation, an interactive Blast-Furnace vs H₂-DRI CO₂-per-Ton Waterfall SVG on Slide 04, an orthographic hydrogen shaft-furnace cutaway, and a live Annual Mill Tonnage, Carbon-Border Tariff and Automotive Green-Premium IRR modeler.
+### What is the interactive CO2 waterfall on slide 04 of the Green Hydrogen Steel Pitch Deck?
+Slide 04 of the Green Hydrogen Steel Pitch Deck is a Blast-Furnace vs H₂-DRI CO₂-per-Ton Waterfall with a shaft furnace cutaway SVG. It breaks the comparison into ore pelletizing, electrolysis and electric-arc melting, showing a coal-fired blast furnace at 1.94 tCO₂/t against renewable hydrogen shaft reduction at 0.08 tCO₂/t. The chart is interactive, so an investor can step through each stage during the presentation rather than reading a static table.
 
-### How does the CO₂ waterfall compare a blast furnace with hydrogen direct reduction?
-The Slide 04 waterfall steps through ore pelletizing, electrolysis and EAF melting to show coal-fired blast furnace output at 1.94 tCO₂/t against renewable hydrogen shaft reduction at 0.08 tCO₂/t. You can hover and step through each stage of the Green Hydrogen Steel Pitch Deck to see where the emissions drop, which makes the decarbonization case concrete for infrastructure funds, automotive steel buyers and green banks.
+### How does the Carbon-Border Tariff and IRR modeler in this pitch deck work?
+The Green Hydrogen Steel Pitch Deck includes a live modeler where you set annual mill tonnage, a carbon-border tariff in euros per tonne of CO₂, and an automotive green premium, and it recalculates project IRR as you change them. It turns the tariff-advantaged argument into numbers an infrastructure or climate equity fund can test on the spot, instead of leaving bankability to a footnote in the appendix.
 
-### Can I change the mill name, capacity and raise badge in this deck?
-Yes. The Green Hydrogen Steel Pitch Deck is driven by five variables: BRAND for the mill name, BRAND_SLUG for the domain handle used in the project finance email, MILL_SPEC for annual capacity and carbon intensity, RAISE_BADGE for the financing pill, and OFFTAKE_METRIC for contracted demand. Set your own values and rewrite every headline, paragraph and label to match, keeping the same length, tone and structure.
+### How do I present the Green Hydrogen Steel Pitch Deck and move between slides?
+The Green Hydrogen Steel Pitch Deck runs as a 16:9 stage with keyboard navigation: Left and Right arrows or Space to move, Home and End to jump, G to open the Slide Overview Grid and N for Presenter Notes. It is built for a 1440x900 desktop and stacks vertically on a 390x844 phone, so you can rehearse on a laptop and still send the link to an offtake buyer who opens it on mobile.
 
-### How do I present the Green Hydrogen Steel Pitch Deck live or share it with investors?
-The Green Hydrogen Steel Pitch Deck runs in the browser with Left, Right, Space, Home and End keys for slide control, G for the slide overview grid and N for presenter notes. Build the static files and host them anywhere, or open the deck directly from your laptop during an investor call. On a 390x844 phone the slides stack vertically so recipients can scroll through on their own.
+### Can I use the Green Hydrogen Steel Pitch Deck for a client's fundraising round?
+The Green Hydrogen Steel Pitch Deck is a Pro template, so commercial and client use is covered by Pro, including the source code of the demo. The full prompt is visible to Pro members, while the brief, stack and variables are public. A consultant or fractional CFO can therefore rebuild it for a steel or hydrogen client under Pro terms rather than starting a deck from an empty chat.
 
-### What do I need to use the Green Hydrogen Steel Pitch Deck for a client project?
-The Green Hydrogen Steel Pitch Deck is a Pro template. Its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Commercial and client use, including pitching a real steel or hydrogen project to investors, requires Pro; the free prompts and all DESIGN.md files are licensed for personal, non-commercial use only.
+### What should I change first in the Green Hydrogen Steel Pitch Deck for my own project?
+Start with the five variables: set BRAND to your mill name, BRAND_SLUG for the project finance email, MILL_SPEC for annual capacity and carbon intensity, RAISE_BADGE for the financing brief, and OFFTAKE_METRIC for contracted demand. Then rewrite every headline and paragraph for your own numbers, since the default copy is written for NordFerrum at 1.8 Mt/yr H₂-DRI plus EAF and 68% multi-year offtake.
 
 ### How do I build a green hydrogen steel pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add green-hydrogen-steel-pitch-deck, replace [BRAND], [BRAND_SLUG], [MILL_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add green-hydrog
 The NordFerrum — Green Hydrogen DRI Steelworks case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Green Hydrogen Steel Pitch Deck template use?
-Green Hydrogen Steel Pitch Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Green Hydrogen Steel Pitch Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Green Hydrogen Steel Pitch Deck template free to use?
 Green Hydrogen Steel Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

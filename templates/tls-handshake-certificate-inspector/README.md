@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For an internal platform team: set the brand to your engineering portal, default host to your API gateway, and keep the mTLS scenario as the onboarding walkthrough for service owners.
-- For a security training course: keep the broken intermediate and SAN mismatch scenarios as exercises and rewrite the scorecard copy to explain each failure in plain language for students.
-- For a certificate monitoring vendor: set the default host to your own demo domain and swap the posture scorecard wording for the checks your product runs on customer endpoints.
-- For a conference talk on TLS 1.3: set the brand to the talk name, default cipher to the suite you present, and use the step-back and play controls to walk the audience through each flight live.
+- A platform engineering team's internal runbook: set BRAND to your console name, DEFAULT_HOST to your API endpoint, and keep the Missing Intermediate Chain Break scenario as the first one shown.
+- A security training course: use the Mutual TLS Client Auth scenario to teach client certificates, and rewrite each flight's field labels into lesson steps for students.
+- A DevOps consultancy's audit demo: set DEFAULT_HOST to a prospect's staging host, swap the scorecard copy for your audit language, and link the OpenSSL commands into your report.
+- A developer tools documentation site: replace the five scenarios with your own product's connection failures and point the certificate nodes at your gateway's chain.
 
 ## FAQ
 
-### What does the TLS Handshake Certificate Inspector template actually show?
-The TLS Handshake Certificate Inspector template is a single-page security console that steps through a TLS 1.3 1-RTT handshake flight by flight, from ClientHello with an X25519 KeyShare through ServerHello, EncryptedExtensions, Certificate and CertificateVerify, Finished and encrypted application data. It also draws a three-tier X.509 trust chain of leaf certificate, intermediate CA and root anchor, and lets you click any flight or node to read cipher suites, SAN rules, OCSP stapling health and SCT logs.
+### What can I actually inspect in the TLS Handshake Certificate Inspector template?
+The TLS Handshake Certificate Inspector template walks through a TLS 1.3 1-RTT handshake flight by flight, from ClientHello and X25519 KeyShare through ServerHello, EncryptedExtensions, Certificate and CertificateVerify, Finished, and encrypted application data. Each flight and each node in the three-tier X.509 chain (leaf, intermediate CA, root anchor) is clickable, showing negotiated cipher suites, KeyShare groups, SAN wildcard rules, OCSP stapling health and SCT logs.
 
-### How do I change the inspected hostname and cipher suite in the TLS inspector?
-The template ships with four variables: brand name, default host, default cipher and the credit line. Set the default host to the hostname you debug and the default cipher to the suite you want shown in the negotiated session badge, then rewrite every headline, label and paragraph that mentions the old values. The prompt asks you to keep all copy in one content file so you can swap values without touching components. The five diagnostic scenarios and the generated openssl s_client commands follow the host you set.
+### How do I change the inspected hostname, brand and cipher suite?
+The template exposes three variables: BRAND for the console name, DEFAULT_HOST for the inspected hostname (api.veridianmesh.dev by default) and DEFAULT_CIPHER for the negotiated cipher shown in the session badge. Set them in your content file, then rewrite the headlines and labels that mention the defaults so they match your values while keeping the same length, tone and structure.
 
-### Can the TLS inspector simulate a broken certificate chain or a hostname mismatch?
-The TLS Handshake Certificate Inspector template includes five curated diagnostic scenarios: a modern TLS 1.3 Grade A+ session, a legacy TLS 1.2 2-RTT handshake, a SAN hostname mismatch fault, a missing intermediate chain break and mutual TLS client authentication. Selecting a scenario drives the handshake playback, the trust chain view and the security posture scorecard, so you can show what a broken intermediate looks like next to a clean chain and copy the matching openssl s_client verification command.
+### Which scenarios does the certificate chain debugger simulate?
+The TLS Handshake Certificate Inspector template ships with five curated diagnostic scenarios: Modern TLS 1.3 Grade A+, Legacy TLS 1.2 2-RTT Overhead, SAN Hostname Mismatch Fault, Missing Intermediate Chain Break and Mutual TLS mTLS Client Auth. Switching scenarios updates the handshake flights, the certificate chain state and the security posture scorecard, so you can show what a broken intermediate or a hostname mismatch looks like next to a clean session.
 
-### Can I use the TLS Handshake Certificate Inspector template for client work or an internal security tool?
-The TLS Handshake Certificate Inspector template is a Pro template. Its brief, stack and variables are public, while the full prompt and the source code of the demo come with Pro membership. Free templates on VibeFather are licensed for personal, non-commercial use, so commercial use, client work and internal tools need Pro. The site itself is static, with no backend and no external APIs, so you can host the built files wherever your team keeps internal pages.
+### Can I use the TLS Handshake Certificate Inspector template for client work?
+Commercial and client use of the TLS Handshake Certificate Inspector template needs a Pro membership, and the template itself is a Pro template. Pro members see the full prompt and get the source code of the demos; the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How do I add my own certificate scenario to the TLS inspector?
-Ask your AI coding agent to extend the TLS engine with another scenario in the same shape as the existing five: the handshake flights, the three certificate nodes, the negotiated cipher, the SAN entries, the OCSP status and the posture scorecard result. Keep certificate validity labels relative, such as valid with days remaining or expired days ago, because the template never renders calendar years. Then point the openssl s_client command generation at the new host so the copied command matches the scenario.
+### Does the template generate OpenSSL commands I can run against my own servers?
+The TLS Handshake Certificate Inspector template generates tailored openssl s_client verification commands from the active scenario and host, with a copy button. They are written for the simulated host, so replace the hostname and port with your own before running them. The site itself is a static build with no backend and makes no external calls, so the commands are the only part that touches a real server.
 
 ### How do I build a TLS handshake certificate inspector website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tls-handshake-certificate-inspector, replace [BRAND], [DEFAULT_HOST] and [DEFAULT_CIPHER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add tls-handshak
 The CipherTrace — TLS 1.3 Handshake & X.509 Inspector case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the TLS Handshake Certificate Inspector website template use?
-TLS Handshake Certificate Inspector is a single-page website template tailored for security and developer tools, built with Tailwind CSS, React and Vite and svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+TLS Handshake Certificate Inspector is a single-page website template tailored for security and developer tools, built with React, Tailwind CSS and Vite and svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the TLS Handshake Certificate Inspector website template free to use?
 TLS Handshake Certificate Inspector is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

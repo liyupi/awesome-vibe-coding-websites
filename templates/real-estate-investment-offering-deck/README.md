@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A private equity sponsor raising a fund: set BRAND and OFFERING_SIZE to your vehicle, then rewrite the capital stack and sponsor track record slides with your own figures.
-- A family office presenting a single-asset acquisition: set PROJECT and DISTRICT to the property, and replace the unit mix ledger with your rent roll and lease schedule.
-- An architectural developer pitching a heritage conversion: swap the six photographs for your own renderings and reword the timeline phases for your construction schedule.
-- A capital-raising team replacing PowerPoint: keep the IRR sensitivity slide, update the three sliders to your underwriting assumptions, and link CONTACT_EMAIL to your investor inbox.
+- A family office raising for a single asset: set BRAND and PROJECT, then replace the capital stack and rent roll with your own figures and keep the illustrative labels.
+- A boutique developer pitching a heritage conversion: rewrite the timeline and unit mix around your building, and swap the six photographs for your own site imagery.
+- A sponsor preparing a data room: use the print PDF mode to export all 12 slides as a single document for investors who review offline.
+- A capital-raising team updating an existing deck: change only the sensitivity calculator ranges to match your underwriting and leave the layout intact.
 
 ## FAQ
 
-### What is included in the Real Estate Investment Offering Deck template?
-The Real Estate Investment Offering Deck template is a 12-slide 16:9 web presentation for a mixed-use urban redevelopment offering. It includes six architectural photographs, a capital stack waterfall, a unit mix and rent roll ledger, a timeline, sponsor track record, speaker notes, and a live IRR and Cash-on-Cash sensitivity calculator on Slide 08 where viewers adjust exit cap rate, stabilized occupancy and annual rent growth. All figures are labeled illustrative sample figures.
+### What slides and sections are included in the Real Estate Investment Offering Deck template?
+The Real Estate Investment Offering Deck template is a 12-slide 16:9 presentation covering a mixed-use offering: a twilight hero slide with deal highlights, capital stack waterfall, unit mix and rent roll ledger, development timeline, sponsor track record, and a live IRR and Cash-on-Cash sensitivity calculator. Speaker notes sit behind the N key, and the G key opens a thumbnail grid of all 12 slides.
 
-### How do investors adjust the IRR and Cash-on-Cash model in the deck?
-On Slide 08 of the Real Estate Investment Offering Deck, investors move three sliders: Exit Cap Rate from 4.5% to 6.5%, Stabilized Occupancy from 88% to 98%, and Annual Rent Growth from 2.0% to 5.5%. Projected Net IRR, Equity Multiple, 5-Year Cash Flow SVG bars and Base, Upside and Downside scenarios recalculate instantly. The model runs in the browser with no backend, so you can present it live or share the built site.
+### How does the interactive IRR and Cash-on-Cash sensitivity calculator work?
+The Real Estate Investment Offering Deck template's Slide 08 lets investors drag sliders for Exit Cap Rate (4.5% to 6.5%), Stabilized Occupancy (88% to 98%) and Annual Rent Growth (2.0% to 5.5%). Projected Net IRR, Equity Multiple, five-year cash flow bars and Base, Upside and Downside scenarios recalculate instantly. The default figures are illustrative sample numbers, so replace them with your own model before showing the deck.
 
-### Can I export the Real Estate Investment Offering Deck as a PDF for investors?
-Yes. The Real Estate Investment Offering Deck template includes dedicated print styling that renders exactly one clean 16:9 landscape slide per page, with presenter controls hidden, so you can export a crisp PDF from the browser. The on-screen keyboard shortcuts, thumbnail grid and speaker notes drawer remain available in the live web version and are excluded from the printed output.
+### Can I export the deck as a PDF for investors who prefer a document?
+Yes. The Real Estate Investment Offering Deck template includes a dedicated print stylesheet that renders all 12 slides at 16:9 landscape, one slide per page, with the presenter controls hidden. Use your browser's print command and save as PDF to send a clean document to investors who want to read the offering offline.
 
-### What should I change first in the Real Estate Investment Offering Deck template?
-Start with the five variables: BRAND for your sponsor firm, PROJECT for the property name, DISTRICT for the neighborhood, OFFERING_SIZE for total capitalization, and CONTACT_EMAIL for investor relations. Then rewrite the headlines, slide copy, unit mix rent roll, capital stack numbers, timeline phases and speaker notes so they match your actual offering, keeping the tone and structure. All copy sits in one content file for easy swapping.
+### What should I change first when adapting this deck to my own property offering?
+Start with the five variables: BRAND for your sponsor firm, PROJECT for the property name, DISTRICT for the neighborhood, OFFERING_SIZE for total capitalization, and CONTACT_EMAIL for investor relations. Then rewrite the deal highlights, capital stack, unit mix and rent roll in the content file, and replace the six architectural photographs with images of your own site.
 
-### Are the return figures in the Real Estate Investment Offering Deck real or illustrative?
-The figures in the Real Estate Investment Offering Deck template are illustrative sample figures, not investment projections or performance claims. The default deck shows a Target Net IRR of 18.4%, an Equity Multiple of 2.15x and a 42-Month Horizon, all clearly marked as illustrative. Replace them with your own numbers and keep the illustrative labeling so investors understand the model is a demonstration.
+### How do I present the Real Estate Investment Offering Deck in a live investor meeting?
+Open the Real Estate Investment Offering Deck template and present straight from the browser. Arrow keys, Space, Home and End move between slides, and touch swipe works on a tablet. Press G for the 12-slide thumbnail grid, N for speaker notes with a live timer, and F for fullscreen. The bottom presenter HUD stays out of the way until you need it.
 
 ### How do I build a real estate investment offering deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add real-estate-investment-offering-deck, replace [BRAND], [PROJECT], [DISTRICT] and [OFFERING_SIZE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add real-estate-
 The Riverside heritage warehouse conversion case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Harbor North urban redevelopment case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Real Estate Investment Offering Deck template use?
-Real Estate Investment Offering Deck is a single-page website template tailored for data & metrics and pitch deck, built with Tailwind CSS, React and Vite and custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Real Estate Investment Offering Deck is a single-page website template tailored for data & metrics and pitch deck, built with React, Tailwind CSS and Vite and custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Real Estate Investment Offering Deck template free to use?
 Real Estate Investment Offering Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

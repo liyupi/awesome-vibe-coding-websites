@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A single nibmeister working alone: set NIBMEISTER to your own name and title, and let the configurator's lead time carry your real waiting list.
-- A hand-turned pen workshop in a new city: set CITY and BRAND to your workshop, then rewrite the four photographs and ink palette for your own bench.
-- An archival stationery house adding bespoke commissions: keep the ink gallery, raise BASE_COMMISSION_PRICE for your tier, and relabel the flagship model as your house pen.
-- A calligrapher selling tuned nibs: lean on the grind simulator to show each grind, and set the configurator's nib grind options to the grinds you actually offer.
+- A single-nibmeister studio: set BRAND and NIBMEISTER to your own name, point FLAGSHIP_MODEL at your signature pen, and keep the grind simulator as your portfolio.
+- A calligraphy supply shop: swap the archival ink palette for your ink line and link the Commission Bag to a custom order form instead of a numbered slot.
+- An architecture practice selling desk instruments: change the body materials to your own finishes and rewrite the configurator labels for studio commissions.
+- A stationery gift brand: raise BASE_COMMISSION_PRICE to your entry pen, rename the flagship model, and use the ink swatch gallery for seasonal gift sets.
 
 ## FAQ
 
-### How does the nib grind simulator work on the Bespoke Mechanical Fountain Pen Atelier site?
-The Live HTML5 Canvas Nib Grind Simulator lets visitors draw directly on textured paper and see realistic calligraphic line variation. They pick a grind — Extra-Fine at 0.28mm, Fine at 0.38mm, Medium at 0.55mm, Cursive Italic at 1.1mm or Architect — plus an archival ink, and stroke width responds to drawing velocity. Preset script replay shows finished letterforms, and a clear-sheet reset starts a fresh page.
+### What does the Live Canvas Nib Grind Simulator actually let a visitor do?
+The Bespoke Mechanical Fountain Pen Atelier template includes a Live HTML5 Canvas Nib Grind Simulator where visitors draw on textured paper and see realistic calligraphic line variation. They can switch between Extra-Fine (0.28mm), Fine (0.38mm), Medium (0.55mm), Cursive Italic (1.1mm) and Architect grinds, choose archival inks, replay preset scripts, and reset the sheet. Stroke width responds to drawing velocity.
 
-### What can customers configure in the Bespoke Pen Configurator?
-The Bespoke Pen Configurator assembles a custom writing instrument from four choices: body material (Tamenuri Urushi, Matte Ebonite or Raw Milled Brass), filling mechanism (Piston or Eyedropper), clip finish, and hand-tuned nib grind. Weight balance and lead time update live as selections change, and the finished commission can be added to the persistent Commission Bag, which keeps its contents in the browser through localStorage.
+### How does the Bespoke Pen Configurator work and what can a collector choose?
+In the Bespoke Mechanical Fountain Pen Atelier template, the Bespoke Pen Configurator lets a collector pick body material (Tamenuri Urushi, Matte Ebonite or Raw Milled Brass), filling mechanism (Piston or Eyedropper), clip finish and a hand-tuned nib grind. Weight balance and lead time update live as choices change, and the finished commission can be added to the persistent Commission Bag.
 
-### Which variables do I change to make this pen atelier template my own workshop?
-The Bespoke Mechanical Fountain Pen Atelier template exposes five prompt variables: BRAND for the atelier name, CITY for the workshop location, NIBMEISTER for the master craftsman and title, FLAGSHIP_MODEL for the hero pen, and BASE_COMMISSION_PRICE for the starting commission price. Change those and the AI agent rewrites every headline, paragraph, label and image reference to match, keeping the layout, type and motion.
+### How do I change the atelier name, city, nibmeister and flagship pen in this template?
+The Bespoke Mechanical Fountain Pen Atelier template exposes CITY, BRAND, NIBMEISTER, FLAGSHIP_MODEL and BASE_COMMISSION_PRICE as prompt variables. Set them before you generate, then rewrite every headline, paragraph and image caption to match your own atelier. The prompt asks you to keep copy, image paths and links in one content file so the wording can be swapped later without touching components.
 
-### Can I use this template to sell pens for my stationery business or a client?
-Commercial and client use of the Bespoke Mechanical Fountain Pen Atelier requires Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. The site itself is a static storefront with no backend, so orders and payments still need your own checkout.
+### Can I use the Bespoke Mechanical Fountain Pen Atelier template for a client's pen shop?
+Client and commercial use of the Bespoke Mechanical Fountain Pen Atelier template requires Pro. The template is a Pro template, so its brief, stack and variables are shown publicly and the full prompt and demo source code come with Pro membership. Free templates' prompts and all DESIGN.md files are licensed for personal, non-commercial use only.
 
-### Where can I host the pen atelier site and does it need a server?
-The Bespoke Mechanical Fountain Pen Atelier builds to static files with Vite, React, TypeScript and Tailwind CSS, so it deploys to any static host and runs without a server or external APIs. The nib simulator, configurator and Commission Bag all run in the browser. Fonts are self-hosted, and the whole site is a single page, so there is no routing or database to configure.
+### Where does the Commission Bag store a visitor's saved pens, and does it need a server?
+The Commission Bag in the Bespoke Mechanical Fountain Pen Atelier template persists in the browser's localStorage, so a visitor's saved configurations survive a page reload without an account. The site builds to static files and deploys anywhere with no backend, server code or external APIs. There is no cross-device sync, so a bag is tied to that one browser.
 
 ### How do I build a bespoke mechanical fountain pen atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-mechanical-fountain-pen-atelier, replace [BRAND], [CITY], [NIBMEISTER] and [FLAGSHIP_MODEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-mech
 The Atelier Vellum — Zurich Nibmakers case was built by MiniMax M4 in MiniMax Code; the Kuroda & Brass — Bespoke Pen Foundry case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Bespoke Mechanical Fountain Pen Atelier website template use?
-Bespoke Mechanical Fountain Pen Atelier is a single-page website template tailored for showcasing work and selling online, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Bespoke Mechanical Fountain Pen Atelier is a single-page website template tailored for showcasing work and selling online, built with React and Tailwind CSS and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Bespoke Mechanical Fountain Pen Atelier website template free to use?
 Bespoke Mechanical Fountain Pen Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

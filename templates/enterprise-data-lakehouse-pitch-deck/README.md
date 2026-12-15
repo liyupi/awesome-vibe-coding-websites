@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A data infrastructure startup raising a Series B: set BRAND and ROUND_LABEL to your company and round, then replace ENGINE_NAME and HERO_METRIC with your own benchmark.
+- A cloud cost consultancy pitching warehouse migrations: keep the TCO calculator but relabel its defaults to match your client's legacy warehouse spend and migration timeline.
+- A platform engineering team presenting internally: swap the investor framing for an architecture review and point the decoupling schematic at your own storage and compute services.
+- A founder preparing a partner deck: change BRAND_SLUG for the contact email and SQL snippet, and rewrite the simulator copy for your target query volumes.
+
 ## FAQ
+
+### What interactive slides are included in the Enterprise Data Lakehouse Pitch Deck template?
+The Enterprise Data Lakehouse Pitch Deck template includes three interactive slides: a Live Query Latency and Scan-Cost Simulator that runs from 10TB to 500TB, a Clickable Storage-Compute Decoupling Architecture Schematic, and a Legacy Warehouse Migration TCO Calculator. The deck also adds keyboard controls, a speaker notes timer, an overview grid, fullscreen mode and single-slide-per-page PDF export.
+
+### How do I change the brand name and hero metric in the lakehouse pitch deck?
+Set BRAND, BRAND_SLUG, ENGINE_NAME, ROUND_LABEL and HERO_METRIC in the template's content file. The default values are StrataLake, stratalake, StrataVec Rust Execution Engine, Series B Open-Table Data Infrastructure and 5.8x Faster BI Queries with 64% Lower TCO. After changing the variables, rewrite every headline, paragraph and label that references them so the deck stays consistent.
+
+### Can I use this investor deck template for a client presentation?
+Commercial and client use of the Enterprise Data Lakehouse Pitch Deck requires Pro. Pro members get the full prompt and the source code of the demos, which is what you need to rebrand the deck for a client and export the slides. The public brief, stack and variables are visible to everyone, but the prompt itself is available to Pro members.
+
+### How do I export the pitch deck to PDF or present it fullscreen?
+The Enterprise Data Lakehouse Pitch Deck template includes a print stylesheet that hides interactive bars, modals and speaker notes and renders all slides at exact 16:9 landscape dimensions with a page break after each slide. Use the browser's print dialog to save a single-slide-per-page PDF, and use the built-in fullscreen mode and keyboard controls when presenting live.
+
+### Which AI tools can build the Enterprise Data Lakehouse Pitch Deck?
+The live demos of the Enterprise Data Lakehouse Pitch Deck were built by Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex. You can run the same published prompt in Claude Code, Cursor, Windsurf, GitHub Copilot or Gemini CLI, since the deck is a static Vite and React build with no backend or external APIs.
 
 ### How do I build an enterprise data lakehouse pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add enterprise-data-lakehouse-pitch-deck, replace [BRAND], [BRAND_SLUG], [ENGINE_NAME] and [ROUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add enterprise-d
 The GlacierSQL — Petabyte Streaming Engine case was built by GPT-6.2 Sol in Codex; the StrataLake — Vectorized Open Lakehouse case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Enterprise Data Lakehouse Pitch Deck template use?
-Enterprise Data Lakehouse Pitch Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Enterprise Data Lakehouse Pitch Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Enterprise Data Lakehouse Pitch Deck template free to use?
 Enterprise Data Lakehouse Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

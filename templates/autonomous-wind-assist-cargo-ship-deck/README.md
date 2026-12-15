@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A maritime infrastructure fund: set BRAND to your fund name, replace ROUND_BADGE with your fund size and swap HERO_METRIC for portfolio fleet savings.
-- A green shipping lender: keep the EU ETS IRR Simulator but rewrite VESSEL_SPEC around financed retrofit packages and the charter economics your borrowers present.
-- A naval architecture studio: use the wing-sail hull elevations as a portfolio piece, setting BRAND to the studio and HERO_METRIC to a project-specific fuel cut.
-- A commodity charterer's sustainability team: repurpose the Wind-Routing Map corridors for your own trade lanes and set HERO_METRIC to annual CO2 avoided across chartered tonnage.
+- A green ammonia bunkering startup: set [BRAND] to your fuel brand, swap the wing-sail elevations for terminal layouts and relabel the IRR simulator for fuel supply contracts.
+- A port authority decarbonization team: keep the wind-routing map, change sea corridors to your harbour approaches and replace charter IRR inputs with berth emission budgets.
+- A maritime infrastructure fund analyst: set [ROUND_BADGE] to your fund thesis, use the comparator to contrast retrofit versus newbuild CapEx and add your own portfolio vessel specs.
+- A naval architecture studio pitching clients: replace [VESSEL_SPEC] with your hull and rig design, swap the hero metric for model-test savings and use the deck as a client proposal.
 
 ## FAQ
 
-### What slides and interactive tools are included in the Autonomous Wind-Assist Cargo Ship Deck?
-The Autonomous Wind-Assist Cargo Ship Deck template is a 10-slide 16:9 pitch deck with naval-architecture hull elevations and three interactive pieces: a Transoceanic Wind-Routing Map SVG that switches across three sea corridors to show wind savings, reefing angle and CO2 avoided; a 3-Wing Aerodynamic Lift vs Bunker Burn Comparator; and a live Fleet Charter Fuel and EU ETS Carbon-Penalty IRR Simulator. It also includes an overview grid, speaker notes timer, fullscreen mode and print PDF export.
+### What is included in the Autonomous Wind-Assist Cargo Ship Deck template?
+The Autonomous Wind-Assist Cargo Ship Deck template is a 10-slide 16:9 pitch deck in Admiralty Deep Navy, Nautical Chart Ivory, Signal Buoy Vermilion and North-Atlantic Seafoam. It includes naval-architecture wing-sail hull elevations, an interactive Transoceanic Wind-Routing Map switching across three sea corridors, a 3-Wing Aerodynamic Lift vs Bunker Burn Comparator, a Fleet Charter Fuel and EU ETS Carbon-Penalty IRR Simulator, speaker notes timer, overview grid, fullscreen mode and single-slide-per-page print PDF export.
 
-### How do I change the company name, funding round and vessel specs in this pitch deck?
-The Autonomous Wind-Assist Cargo Ship Deck template keeps its copy in one content file keyed by section, so you replace the variables there: BRAND for the company name, BRAND_SLUG for the domain handle used in the investor contact email, ROUND_BADGE for the financing round eyebrow, VESSEL_SPEC for the lead wing-sail spec and HERO_METRIC for the headline charter savings. After swapping values, rewrite every headline, paragraph and label to match them, keeping the same length and tone.
+### How do I change the brand name, financing round and vessel specs in this deck?
+The Autonomous Wind-Assist Cargo Ship Deck template uses five variables: [BRAND] for the company name, [BRAND_SLUG] for the investor contact email, [ROUND_BADGE] for the financing eyebrow, [VESSEL_SPEC] for the lead wing-sail spec and [HERO_METRIC] for the charter savings proof. Set them in the content file, then rewrite every headline, paragraph and label that references the old values so the deck reads consistently.
 
-### Can I use the Autonomous Wind-Assist Cargo Ship Deck for a client pitch or investor roadshow?
-Commercial and client use of the Autonomous Wind-Assist Cargo Ship Deck template requires Pro. The template page shows the brief, stack and variables publicly, while the full prompt and the source code of the demos come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, so an investor roadshow for a company would fall under Pro.
+### What does the interactive wind-routing map and IRR simulator actually show investors?
+The Transoceanic Wind-Routing Map in the Autonomous Wind-Assist Cargo Ship Deck template lets you switch across three major sea corridors to inspect wind savings, reefing angle and CO2 avoided. The Fleet Charter Fuel and EU ETS Carbon-Penalty IRR Simulator turns charter fuel burn and carbon-penalty inputs into a live project IRR, so investors can see how tightening EU ETS and IMO rules affect payback on a wing-sail retrofit.
 
-### How does the EU ETS carbon-penalty IRR simulator work in this deck?
-The live Fleet Charter Fuel and EU ETS Carbon-Penalty IRR Simulator is an interactive slide in the Autonomous Wind-Assist Cargo Ship Deck template that models charter economics under tightening EU ETS and IMO carbon rules. It pairs the wind-route savings from the Transoceanic Wind-Routing Map with bunker burn and carbon penalties to show payback on retrofit or newbuild CapEx. All charts are deterministic inline SVG with no backend or external APIs.
+### Can I export the Autonomous Wind-Assist Cargo Ship Deck as a PDF for an investor meeting?
+Yes. The Autonomous Wind-Assist Cargo Ship Deck template includes a dedicated print stylesheet that hides interactive HUD elements, modals and speaker notes, and prints all 10 slides at exact 16:9 landscape aspect ratio with a page break after each slide. Use the browser print dialog to save a single-slide-per-page PDF for sending to maritime funds or charterers.
 
-### How do I export the Autonomous Wind-Assist Cargo Ship Deck as a PDF for a meeting?
-The Autonomous Wind-Assist Cargo Ship Deck template includes a dedicated print stylesheet that hides the interactive HUD, modals and speaker notes, and prints all 10 slides at exact 16:9 landscape aspect ratio with a page break after each slide. Build the site with npm run build, open the static output in a browser and use the browser's print-to-PDF option to get a single-slide-per-page deck for sending to investors.
+### What should I change first to make this deck fit my own maritime climate startup?
+Start with the five variables: set [BRAND] and [BRAND_SLUG], update [ROUND_BADGE] to your actual financing round, replace [VESSEL_SPEC] with your wing-sail dimensions and fuel-cut figure, and set [HERO_METRIC] to your own charter savings number. Then rewrite the copy on each slide and adjust the wind-routing corridors and IRR inputs to match your routes and charter economics.
 
 ### How do I build an autonomous Wind-Assist cargo ship deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add autonomous-wind-assist-cargo-ship-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [VESSEL_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add autonomous-w
 The Borealis Sail — Rigid-Wing Ocean Freight case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Autonomous Wind-Assist Cargo Ship Deck template use?
-Autonomous Wind-Assist Cargo Ship Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Autonomous Wind-Assist Cargo Ship Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Autonomous Wind-Assist Cargo Ship Deck template free to use?
 Autonomous Wind-Assist Cargo Ship Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

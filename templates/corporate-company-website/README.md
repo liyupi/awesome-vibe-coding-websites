@@ -74,27 +74,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A diversified industrial group: set BRAND, TICKER, HQ_CITY and CEO_NAME, then rewrite the three division deep-dives for your own business lines and tonnage figures.
-- An energy storage or infrastructure developer: keep the global presence map and regional office cards, and replace the division metrics with your project pipeline and megawatt-hour capacities.
-- A publicly listed manufacturer: use the Investor Relations view as the anchor, swap the quarterly table for your reporting periods and link the report cards to your own PDFs.
-- A sustainability-led utility: foreground the Sustainability commitments view, adjust the SVG progress rings to your targets and add your own newsroom articles on grid and rail projects.
+- An infrastructure fund: set BRAND, TICKER and HQ_CITY, replace the three divisions with your portfolio sectors, and repoint the Investor Relations chart and quarterly table to your fund's sample series.
+- A regional utility group: use the global presence map's regional office cards for your service territories and rename the contact routing options to Customer Service, Procurement, Media and Careers.
+- An advanced manufacturing group: keep the by-the-numbers band for tonnage and capacity figures, swap the Sustainability progress rings for your own targets, and set CEO_NAME for the Leadership grid.
+- A trade association: replace the division deep-dives with member programmes, use the filterable Newsroom for policy updates, and route contact inquiries to Membership, Press, Events and Careers.
 
 ## FAQ
 
-### How do I set up the investor relations section of a corporate website built with AI?
-The Corporate Company Website template includes a dedicated Investor Relations view with an interactive SVG share-price chart, timeframe toggles, a quarterly results table, downloadable report summary cards and an investor events schedule. Enter your own figures in the content file, and keep the explicit illustrative sample data badges on every chart, table and financial KPI so readers know the numbers are placeholders.
+### What is a company profile template like the Corporate Company Website template?
+The Corporate Company Website template is a multi-page enterprise site for a diversified industrial group, with an executive overview, three division deep-dives, an animated by-the-numbers band, an SVG global presence map, an Investor Relations route, Sustainability progress rings, a filterable Newsroom, Leadership and Careers, and a Contact form that routes by inquiry type. It ships with six pages and four variables: BRAND, TICKER, HQ_CITY and CEO_NAME.
 
-### What is a company profile template and how does this corporate site work as one?
-A company profile template gives you the standard structure for presenting a business: who it is, what it does, its numbers and its people. The Corporate Company Website template covers that with an executive overview, three business division deep-dives, a by-the-numbers performance band, a global presence map with regional office cards, a leadership grid and a careers teaser, all organized as hash-routed views.
+### How do I change the financial figures in the Investor Relations section to real numbers?
+The Investor Relations route keeps its share-price series, quarterly table, report cards and events schedule in one corporate data file keyed from BRAND, TICKER, HQ_CITY and CEO_NAME. Replace the illustrative sample values there with your own figures and keep the sample-data badges only where the numbers are still illustrative. The chart and table read from the same source, so one edit updates both.
 
 ### Can I use the Corporate Company Website template for a client's company site?
-Commercial and client use of the Corporate Company Website template needs Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt and the source code of the demos come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+Commercial and client use of the Corporate Company Website template needs Pro. Pro shows the brief, stack and variables publicly and gives members the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The template is a Pro template, so the full prompt is available to Pro members.
 
-### Which variables do I change first to make the corporate template my own company?
-Start with the four variables: BRAND for the group name, TICKER for the exchange symbol, HQ_CITY for the headquarters city and CEO_NAME for the chief executive. The default copy is written for Valken Industrial Group, so rewrite each headline, paragraph, label and image reference to match your values while keeping the same length, tone and structure.
+### How do I adapt the Corporate Company Website to a business with different divisions?
+Set BRAND, TICKER, HQ_CITY and CEO_NAME first, then rewrite the three division deep-dives, the by-the-numbers band and the global presence map for your own business lines and regional offices. The contact form's routing options (Investor Relations, Commercial Procurement, Media, Careers) can be renamed to your inquiry types. Keep the dusk architectural photography and the navy, teal, warm white and copper palette so the site stays cohesive.
 
-### How does the contact form route investor, media and careers inquiries on this corporate site?
-The Corporate Company Website template's Contact view routes submissions dynamically by inquiry type: Investor Relations, Commercial Procurement, Media and Careers. Each choice leads to its own confirmation state, so a journalist and a procurement lead see different responses. The form runs locally with no backend, so connect it to your own inbox or form service before going live.
+### Where can I see corporate website examples built from this template?
+The Corporate Company Website page lists five live demos built from the same prompt, including a Swiss industrial rail and energy group and a Dutch materials and grid storage group. They were built with Gemini 4 Neon in Antigravity, GPT-6.2 Sol in Codex, MiniMax M4 in MiniMax Code, Kimi K3.1 Pro in Kimi Code and GLM-5.4 in ZCode, so you can compare how each tool handled the same brief.
 
 ### How do I build a corporate company website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add corporate-company-website, replace [BRAND], [TICKER], [HQ_CITY] and [CEO_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -103,7 +103,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add corporate-co
 The Swiss industrial rail & energy group case was built by MiniMax M4 in MiniMax Code; the Swiss industrial rail & energy group case was built by GLM-5.4 in ZCode; the Dutch materials & grid storage group case was built by GPT-6.2 Sol in Codex; the Swiss industrial rail & energy group case was built by Gemini 4 Neon in Antigravity; the Swiss industrial rail & energy group case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Corporate Company Website template use?
-Corporate Company Website is a 6-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Corporate Company Website is a 6-page website template tailored for showcasing work and lead generation, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Corporate Company Website template free to use?
 Corporate Company Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

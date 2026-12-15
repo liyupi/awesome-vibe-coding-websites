@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For an indie perfume house: set BRAND to your label, ORIGIN_CITY to your atelier town, and rewrite the margin simulator around your own DTC and wholesale split.
-- For a department-store fragrance buyer pitch: keep the Olfactory Pyramid Explorer, swap ROUND_LABEL for the retail season, and rewrite slides around shelf placement and sell-through.
-- For a beauty venture fund raising round: set HERO_METRIC to your unit economics, replace the botanical still life with your ingredient sourcing photo, and adjust the margin simulator inputs.
-- For a retail real-estate partner: refocus the flagship boutique counter photography and rewrite the expansion slides around lease terms and city rollout order.
+- An indie perfumer launching a first collection: set BRAND to the house name, ORIGIN_CITY to your atelier, and rewrite the four photo captions around your own ingredients.
+- A department-store fragrance buyer pitch: keep the margin simulator but relabel the wholesale channel to match your retailer's terms and shelf-space plan.
+- A beauty venture fund partner: change ROUND_LABEL to your fund stage and HERO_METRIC to the repeat-purchase figure you can defend in diligence.
+- A flagship retail real-estate partner: swap the limestone boutique slide for your target location photos and adjust the direct-channel margin assumptions.
 
 ## FAQ
 
 ### What slides and interactive features are included in the Specialty Fragrance Maison Launch Deck?
-The Specialty Fragrance Maison Launch Deck is a single-page deck of 10 slides in 16:9 format. It includes an interactive Olfactory Pyramid Note Explorer, a live Flagship vs Wholesale Gross Margin Simulator, full keyboard controls, a speaker notes timer, an overview grid, fullscreen mode, and single-slide-per-page PDF export. Four studio photographs carry the visual tone.
+The Specialty Fragrance Maison Launch Deck is a 10-slide 16:9 presentation built around four studio photographs of a fluted glass flacon, botanical resin still life, limestone boutique counter and apothecary scent organ. It includes an Olfactory Pyramid Note Explorer, a Flagship vs Wholesale Gross Margin Simulator, full keyboard controls, a speaker notes timer, an overview grid, fullscreen mode and single-slide-per-page PDF export.
 
-### How do I change the brand name, city and funding stage in the deck?
-The Specialty Fragrance Maison Launch Deck is driven by five variables: BRAND, BRAND_SLUG, HERO_METRIC, ORIGIN_CITY and ROUND_LABEL. Set them in the content file, then rewrite every headline, paragraph, label and image caption to match, keeping the same length and tone. BRAND_SLUG feeds the contact email, and HERO_METRIC anchors the cover proof.
+### How do I change the fragrance house name and margin figures in this launch deck?
+The Specialty Fragrance Maison Launch Deck keeps its copy in one content file, so you edit the variables there: BRAND for the perfume house name, BRAND_SLUG for the contact email handle, ORIGIN_CITY for the atelier heritage line, ROUND_LABEL for the confidential deck badge and HERO_METRIC for the unit-economics proof on the cover. Rewrite every headline, paragraph, label and image reference to match your values, keeping the same length and tone.
 
-### Can I use the Specialty Fragrance Maison Launch Deck for a client pitch or investor meeting?
-Commercial and client use of the Specialty Fragrance Maison Launch Deck requires Pro. Pro templates show the brief, stack and variables publicly, while the full prompt and the demo source code come with Pro membership. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the Specialty Fragrance Maison Launch Deck for a client pitch or investor presentation?
+The Specialty Fragrance Maison Launch Deck is a Pro template. Commercial and client use, including pitching investors or retail partners, needs Pro, and Pro members also get the full prompt and the demo source code. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only. The deck runs as static files with no backend, so you can present it from a laptop or host it.
 
-### How do I export the fragrance launch deck to PDF for a buyer meeting?
-The Specialty Fragrance Maison Launch Deck includes a print stylesheet that hides the interactive bars, modals and speaker notes, then outputs all 10 slides at exact 16:9 landscape dimensions with a page break after each slide. Use your browser's print dialog and save as PDF to get one slide per page.
+### How does the Olfactory Pyramid Note Explorer work for scent buyers?
+The Olfactory Pyramid Note Explorer in the Specialty Fragrance Maison Launch Deck is an interactive diagram of top, heart and base notes, so department-store fragrance buyers can click through the botanical formulation rather than read a static list. It sits alongside the Flagship vs Wholesale Gross Margin Simulator, which lets retail and real-estate partners adjust the split between direct and wholesale channels and see the margin change live.
 
-### Which AI coding tools built the live demos of the Specialty Fragrance Maison Launch Deck?
-Two live demos of the Specialty Fragrance Maison Launch Deck were built from the same prompt: Maison Solis — Botanical Haute Parfumerie by Gemini 4 Neon in Antigravity, and Atelier Orin — Rare Resin Extrait House by GLM-5.4 in ZCode. You can open both and compare how each agent handled the deck before choosing a tool for your own build.
+### Which AI coding agents built the live demos of the Specialty Fragrance Maison Launch Deck?
+Two live demos of the Specialty Fragrance Maison Launch Deck were built from the published prompt: Maison Solis by Gemini 4 Neon in Antigravity, and Atelier Orin by GLM-5.4 in ZCode. You can open both from the template page and compare how each agent handled the 16:9 slides, the interactive note explorer and the margin simulator. The prompt also works with agents such as Claude Code, Codex, Cursor, Windsurf and Gemini CLI.
 
 ### How do I build a specialty fragrance maison launch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add specialty-fragrance-maison-launch-deck, replace [BRAND], [BRAND_SLUG], [ORIGIN_CITY] and [ROUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add specialty-fr
 The Atelier Orin — Rare Resin Extrait House case was built by GLM-5.4 in ZCode; the Maison Solis — Botanical Haute Parfumerie case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Specialty Fragrance Maison Launch Deck template use?
-Specialty Fragrance Maison Launch Deck is a single-page website template tailored for pitch deck and brand launch, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Specialty Fragrance Maison Launch Deck is a single-page website template tailored for pitch deck and brand launch, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Specialty Fragrance Maison Launch Deck template free to use?
 Specialty Fragrance Maison Launch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

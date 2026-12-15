@@ -11,8 +11,8 @@ A precision dark developer cloud and edge-compute platform in deep obsidian char
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Technical](../../styles/technical.md) |
+| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md), [Technical](../../styles/technical.md) |
 | Effects | Scroll Animation, Custom SVG, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A serverless edge runtime startup: set BRAND to your platform, point CLI_CMD at your deploy binary, and replace the four pillar snippets with your runtime, database and storage commands.
-- A managed Postgres vendor: keep the pricing calculator but relabel the pillars around database branching, and swap the docs quickstart tabs for connection strings and migration steps.
-- A DevOps platform for enterprise teams: set EDGE_POPS to your region count, rewrite the hero headline around compliance and uptime, and link STATUS_EMAIL to your support desk.
-- A developer tool launch page: keep the CLI simulator and latency map, then replace the cold-start benchmark chart with your own measured build and response times.
+- A serverless edge runtime startup: set BRAND and EDGE_POPS to your network, then rewrite the four pillar tabs around your compute, database, storage and queue products.
+- A managed Postgres vendor: keep the pricing calculator, swap the vCPU and RAM sliders for database tier options and point the docs quickstart tab at your branching workflow.
+- A DevOps platform for platform teams: set CLI_CMD to your real deploy command and rebuild the deploy simulator steps to match your build pipeline stages.
+- An infrastructure consultancy selling audits: replace the cold-start benchmark chart with your own measurement methodology and route STATUS_EMAIL to your sales inbox.
 
 ## FAQ
 
-### What interactive demos does the Cloud Hosting Edge Platform Website template include?
-The Cloud Hosting Edge Platform Website template pairs a Deploy CLI Simulator with an interactive SVG Global Edge-Region Latency Map that shows 18 clickable PoP nodes. It also includes four core infrastructure pillar tabs with copyable CLI and SDK snippets, a monthly pricing calculator with vCPU, RAM, storage and bandwidth sliders, a 90-day uptime strip with incident tooltips, cold-start benchmark charts and tabbed docs quickstart.
+### What interactive demos are included in the Cloud Hosting Edge Platform Website template?
+The Cloud Hosting Edge Platform Website template ships with a Deploy CLI Simulator that switches between TypeScript, Rust and Python runtimes and replays build-to-global-edge steps, an SVG global edge-region latency map with 18 clickable PoP nodes showing simulated p50 and p99 figures, four infrastructure pillar tabs with copyable CLI and SDK snippets, a monthly pricing calculator driven by vCPU, RAM, storage and bandwidth sliders, a 90-day uptime strip with incident tooltips, cold-start benchmark charts and a tabbed quickstart docs panel.
 
-### How do I change the brand name, CLI command and edge region count on this template?
-Set BRAND to your platform name, CLI_CMD to your deploy command, EDGE_POPS to your region count headline, HERO_HEADLINE to your main promise and STATUS_EMAIL to your engineering contact. The default values are Vektor Edge, vk deploy --global, 42 Edge Regions and a headline about deploying within 18ms. Rewrite the surrounding copy to match your values while keeping the layout and tone.
+### How do I change the pricing calculator rates and presets for my own cloud platform?
+The Cloud Hosting Edge Platform Website template keeps pricing unit rates, the Free, Pro and Scale preset toggles and all itemized calculator copy in one content file keyed by section. Rewrite the vCPU, RAM, object storage and bandwidth rates there to match your own plans, then adjust the preset values so each toggle lands on a realistic configuration. The sliders and live totals keep working without touching the layout or the components.
 
-### Can I use the Cloud Hosting Edge Platform Website template for a client project?
-Commercial and client use of the Cloud Hosting Edge Platform Website template needs Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, but this is a Pro template: the brief, stack and variables are public, the full prompt is for Pro members, and Pro also includes the source code of the demos.
+### Can I use the Cloud Hosting Edge Platform Website template for a client's developer tools project?
+Commercial and client work with the Cloud Hosting Edge Platform Website template requires Pro. The brief, stack and variables are public, the full prompt and the source code of the demos come with Pro membership, and free prompts and every DESIGN.md are licensed for personal, non-commercial use only. Once you have Pro, you can rebrand the site for a client and hand over the built static files.
 
-### How do I make the pricing calculator match my own cloud rates?
-The pricing calculator is driven by unit rates kept in the content file. Change the per-vCPU, per-GB RAM, per-TB storage and per-TB bandwidth rates there, then update the Free, Pro and Scale preset toggles so each preset sets slider values that produce your real monthly totals. The itemized breakdown updates live from those numbers.
+### Which variables do I set first when rebranding the Cloud Hosting Edge Platform Website template?
+Start with BRAND, HERO_HEADLINE and EDGE_POPS in the Cloud Hosting Edge Platform Website template, because those three appear in the hero, the latency map badge and the footer. Then set CLI_CMD so the deploy simulator and pillar snippets show your real command, and STATUS_EMAIL for the engineering contact. After that, rewrite every headline and paragraph that referenced the defaults so the copy stays consistent with your brand.
 
-### Which AI coding agents built the Cloud Hosting Edge Platform Website demos?
-The live demos on the Cloud Hosting Edge Platform Website template page were built by Kimi K3.1 Pro in Kimi Code, MiniMax M4 in MiniMax Code, and Gemini 4 Neon in Antigravity. Each demo came from the same published prompt, so you can compare how different agents interpreted the deploy simulator, latency map and pricing calculator before choosing a tool for your own build.
+### How do I host the Cloud Hosting Edge Platform Website template and connect the workspace modal?
+The Cloud Hosting Edge Platform Website template builds to static files in a dist folder with no backend, server code or external APIs, so you can upload the output to any static host. The Developer Workspace Launch modal saves its state in the browser's localStorage, which means it remembers a visitor's choice on their own device only. If you need real signups, point the modal's action at your own form endpoint.
 
 ### How do I build a cloud hosting edge platform website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cloud-hosting-edge-platform-website, replace [BRAND], [CLI_CMD], [EDGE_POPS] and [HERO_HEADLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add cloud-hostin
 The StrataMesh — Distributed Runtime Cloud case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Vektor Edge — Global Edge Compute Cloud case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Cloud Hosting Edge Platform Website template use?
-Cloud Hosting Edge Platform Website is a single-page website template tailored for product launches and developer tools, built with Tailwind CSS, React and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Cloud Hosting Edge Platform Website is a single-page website template tailored for product launches and developer tools, built with React, Tailwind CSS and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Cloud Hosting Edge Platform Website template free to use?
 Cloud Hosting Edge Platform Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A surf school on a named beach: set BRAND to the school, DEFAULT_BREAK to your main break, and rewrite the Optimal Window copy around lesson times.
-- A sea kayak guiding company: keep the tide curve and compass, replace the swell scorecard labels with paddling windows and swap the break list for launch points.
-- A cold-water swim club: set DEFAULT_REGION to your bay, use the water temperature and lunar dial as the daily briefing, and log swims in the session notes.
-- A tidal foraging guide: rename the six breaks to flat and rockpool spots, keep the m/ft toggle, and use the session log for catch notes.
+- A surf school on a named beach: set the brand and default break to your beach, then rewrite the six breaks as your lesson spots and link the session log to your booking page.
+- A sea-kayak guiding outfit: keep the tide curve and slack markers, rename the swell scorecard to paddling conditions, and set the coast subtitle to your launch point.
+- A tidal foraging or wild-swimming group: swap the break names for your coves, keep the lunar spring and neap dial, and use the session log for trip notes.
+- A harbour sailing club: replace the surf-focused scorecard labels with wind and tide windows for dinghy launches, and set the default region to your harbour coordinates.
 
 ## FAQ
 
-### How does the scrubbable tide curve in the Coastal Tide Swell Planner App work?
-The Coastal Tide Swell Planner App renders a 24-hour harmonic tide curve as an SVG built from two cosine terms, so the line rises and falls like a real tidal day. You drag a pointer or finger along the curve to read the water height in metres or feet at that minute, whether the tide is rising or falling and at what rate, plus the High and Low slack markers and the dawn and dusk golden bands.
+### How does the scrubbable tide curve work in the Coastal Tide Swell Planner App?
+The Coastal Tide Swell Planner App draws a harmonic tide curve for a full day as an SVG built from two cosine terms, so the line rises and falls like a real coast. You drag a finger or pointer along it to read the water height in metres or feet at any minute, plus whether the tide is rising or falling, the flow rate, and the high and low slack markers.
 
-### Can I change the breaks, brand name and coast in the Coastal Tide Swell Planner App?
-Yes. The Coastal Tide Swell Planner App prompt exposes three variables: BRAND for the app name, DEFAULT_BREAK for the spot loaded first, and DEFAULT_REGION for the coordinate subtitle. The six fictional coastal breaks and all headlines sit in one content file, so you replace the default names with your own breaks and rewrite the copy to match, keeping the layout, colours and motion as described.
+### What does the swell and offshore wind scorecard tell me?
+The scorecard in the Coastal Tide Swell Planner App pairs the tide window with primary swell period, a directional compass arrow, wind speed and water temperature, then shows an Optimal Window pill for the cleanest stretch of the day. It is a single glance at whether the surf, swim or paddle lines up with the tide rather than four separate checks.
 
-### Does the Coastal Tide Swell Planner App save sessions without a signal?
-The Coastal Tide Swell Planner App stores its coastal session log in the browser's localStorage, so notes and favourites stay on the device without a backend or external API. That suits a headland or beach with weak reception. The tide and swell figures are computed locally from deterministic harmonic curves rather than fetched live, so nothing breaks when the connection drops.
+### Can I use the Coastal Tide Swell Planner App for sea kayaking or cold-water swimming, not just surfing?
+Yes. The Coastal Tide Swell Planner App was written for surfers, sea kayakers, tidal foragers and cold-water swimmers, so the tide height, rising or falling state and slack markers carry the planning weight. You can rename the breaks and the brand to your own stretch of coast and keep the same layout, curve and session log.
 
-### What is the swell and wind scorecard in the Coastal Tide Swell Planner App?
-The Coastal Tide Swell Planner App pairs the tide curve with a swell and offshore wind quality scorecard showing primary swell period, a directional compass arrow, wind speed, water temperature and an Optimal Window pill for the cleanest stretch of the day. A lunar spring and neap coefficient dial sits alongside it, so you can judge tide range against the moon phase before picking a window.
+### How do I change the coastal breaks and default location in this template?
+Set the brand, default break and coast subtitle in the content file, then rewrite the six fictional coastal breaks with your own spots and their harmonic curve values. The tide curve, compass scorecard and lunar dial read from those entries, so every label and headline that mentions the default break should be rewritten to match.
 
-### Can I use the Coastal Tide Swell Planner App for a client project or a surf shop?
-The Coastal Tide Swell Planner App is a Pro template. Pro members see the full prompt, stack and variables publicly and get the demo source code, and commercial or client use needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The demo was built with Gemini 4 Neon in Antigravity, and you can rebuild it in Claude Code, Codex, Cursor or Windsurf.
+### Does the Coastal Tide Swell Planner App save sessions without a connection?
+The Coastal Session Log stores entries in the browser's local storage, so notes and favourites stay on the device and remain readable offline. There is no backend and no external API, which means nothing syncs between devices and clearing browser data removes the log. The tide and swell figures are computed in the app rather than fetched.
 
 ### How do I build a coastal tide swell planner app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add coastal-tide-swell-planner-app, replace [BRAND], [DEFAULT_BREAK] and [DEFAULT_REGION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add coastal-tide
 The TideGlass — Coastal Tide & Swell Planner PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Coastal Tide Swell Planner App template use?
-Coastal Tide Swell Planner App is a single-page website template tailored for utility and outdoors, built with Tailwind CSS, React and Vite and svg data viz and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Coastal Tide Swell Planner App is a single-page website template tailored for utility and outdoors, built with React, Tailwind CSS and Vite and svg data viz and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Coastal Tide Swell Planner App template free to use?
 Coastal Tide Swell Planner App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

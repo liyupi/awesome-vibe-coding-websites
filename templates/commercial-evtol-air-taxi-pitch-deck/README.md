@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An urban air mobility operator: set BRAND to your service name, edit the five vertiport routes to your real city-to-airport corridors and adjust the turnaround simulator to your charging schedule.
-- A cargo drone startup: keep the aerospace layout, change AIRCRAFT_CODE to your cargo airframe and rewrite the seat-mile model as cost per kilogram delivered.
-- An airport authority or vertiport developer: reframe the certification tracker as your infrastructure approval stages and the route map as planned landing sites.
-- A battery or powertrain supplier: use the deck to pitch airline and airframe partners, swapping the unit economics slide for fast-charge cycle data and payload trade-offs.
+- A regional air-mobility startup: set BRAND to your operator, AIRCRAFT_CODE to your vehicle and rewrite the certification tracker stages for your regulator.
+- An airport authority pitching vertiport infrastructure: swap the corridor routes for your city pairs and replace the seat-mile model with terminal and landing-fee economics.
+- A battery or rotor supplier raising a round: keep the turnaround simulator, change HERO_SPEC to your component spec and reframe the acoustic chart around your noise data.
+- A deep-tech fund preparing an internal sector brief: replace the round badge with your thesis title and use the certification tracker to map the regulatory landscape.
 
 ## FAQ
 
-### What slides and interactive tools are included in the Commercial eVTOL Air Taxi Pitch Deck template?
-The Commercial eVTOL Air Taxi Pitch Deck template is a 10-slide 16:9 deck with an interactive Metro Vertiport Corridor Map where you click five city-to-airport routes to compare ground traffic against a nine-minute electric flight, a live Aircraft Range, Payload and Battery Fast-Charge Turnaround Simulator that computes daily sorties and per-airframe annual EBITDA, an Acoustic 45 dBA Noise Footprint chart against twin-turbine helicopters, a 5-Stage Type Certification Tracker and a Unit Economics per Seat-Mile model.
+### What slides and interactive sections come with the Commercial eVTOL Air Taxi Pitch Deck?
+The Commercial eVTOL Air Taxi Pitch Deck is a 10-slide 16:9 deck with an interactive Metro Vertiport Corridor Map, a live Aircraft Range / Payload / Battery Fast-Charge Turnaround Simulator, an Acoustic 45 dBA Noise Footprint comparison against twin-turbine helicopters, a 5-Stage Type Certification Tracker and a Unit Economics per Seat-Mile model. It also includes speaker notes, an overview grid, fullscreen mode and print-to-PDF export.
 
-### How do I change the aircraft name, round badge and flight specs in this eVTOL deck?
-The Commercial eVTOL Air Taxi Pitch Deck template is driven by five variables: BRAND for your company name, BRAND_SLUG for the investor contact email domain, AIRCRAFT_CODE for the flagship aircraft designation, ROUND_BADGE for the financing round eyebrow and HERO_SPEC for the lead flight callout. Replace them in the content file, then rewrite every headline, label and paragraph that quotes the defaults so the deck reads consistently for your own aircraft and round.
+### How does the vertiport route map and turnaround simulator work in this deck?
+The Metro Vertiport Corridor Map lets you click 5 city-to-airport routes to compare ground traffic time against a 9-minute electric flight. The Aircraft Range / Payload / Battery Fast-Charge Turnaround Simulator computes daily sorties and per-airframe annual EBITDA from the range, payload and charge-time inputs, so investors can see how utilization drives the unit economics.
 
-### Can I use the Commercial eVTOL Air Taxi Pitch Deck template for a real investor raise or a client?
-The Commercial eVTOL Air Taxi Pitch Deck template is a Pro template, so commercial and client use require Pro. Pro members see the full prompt and get the source code of the demos. The brief, stack and variables are public. Every DESIGN.md and free template prompt is licensed for personal, non-commercial use under CC BY-NC 4.0, which does not cover pitching to investors or building for a client.
+### Can I use the eVTOL pitch deck for a client or commercial fundraising?
+Commercial and client use of the Commercial eVTOL Air Taxi Pitch Deck needs Pro. The template shows its brief, stack and variables publicly, and Pro members get the full prompt plus the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How do I export the eVTOL pitch deck to PDF for an investor meeting?
-The Commercial eVTOL Air Taxi Pitch Deck template includes a print stylesheet that hides the interactive HUD, modals and speaker notes and outputs all slides at exact 16:9 landscape aspect ratio, one slide per page with page breaks. Use your browser's print dialog and save as PDF. The interactive vertiport map and turnaround simulator stay on screen for live presenting; the print version shows the slide content.
+### How do I change the aircraft name, round badge and brand in the eVTOL deck?
+Set BRAND, BRAND_SLUG, AIRCRAFT_CODE, ROUND_BADGE and HERO_SPEC in the content file, then rewrite every headline, paragraph and label that references the default AeroVert VX-400 and Series C values. The layout, colors, typography and motion stay as described, so the deck keeps its aerospace-editorial structure while showing your own aircraft and round.
 
-### How do I present the deck live, with keyboard navigation and speaker notes?
-The Commercial eVTOL Air Taxi Pitch Deck template supports full keyboard navigation, a speaker notes timer, an overview grid and a fullscreen mode. Open the deck in a browser, go fullscreen and move between slides with the keyboard. Use the overview grid to jump to the certification tracker or unit economics slide during questions, and the notes timer to keep the raise presentation on schedule.
+### Which AI coding tools can build this eVTOL investor deck prompt?
+The live demo of the Commercial eVTOL Air Taxi Pitch Deck was built with Gemini 4 Neon in Antigravity. The prompt is written for any AI coding agent that can run a Vite, React and Tailwind CSS project, including Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI. Comparison pages on VibeFather show how different models handled the same prompts.
 
 ### How do I build a commercial eVTOL air taxi pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add commercial-evtol-air-taxi-pitch-deck, replace [BRAND], [BRAND_SLUG], [AIRCRAFT_CODE] and [ROUND_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add commercial-e
 The AeroVert VX-4 — Electric Air Taxi Series C case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Commercial eVTOL Air Taxi Pitch Deck template use?
-Commercial eVTOL Air Taxi Pitch Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Commercial eVTOL Air Taxi Pitch Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Commercial eVTOL Air Taxi Pitch Deck template free to use?
 Commercial eVTOL Air Taxi Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

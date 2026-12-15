@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent coastal brokerage: set BRAND and TOWN, replace the ten listings with your own stock and point the valuation form at your email inbox.
-- A holiday-home specialist: keep the town guide and neighbourhood map, and rewrite the listing descriptions around second-home buyers and short stays.
-- A property developer selling one scheme: swap the ten listings for the units in your development and use the SVG floor plans for each unit type.
-- A lakeside or harbour-town agency: change TOWN and REGION, redraw the SVG neighbourhood map around your waterfront and update the market stats.
+- A holiday-home specialist: set BRAND and TOWN to your resort area, swap the listings for weekly rentals and change the mortgage calculator label to a booking enquiry.
+- A property developer selling one scheme: keep the detail page for each unit type, replace the neighbourhood map with your site plan and turn the valuation form into a register-interest form.
+- An independent agent covering several villages: set REGION to your county, add neighbourhoods to the town guide and use the agent monograms for your own team.
+- A lakeside or countryside brokerage: change TOWN and the harbour photograph, rewrite the four neighbourhood descriptions and keep the filterable listings and sold-homes strip as they are.
 
 ## FAQ
 
-### How do the listing filters and the shareable filtered URLs work on the Coastal Real Estate Agency Website?
-The Coastal Real Estate Agency Website listings page has filter chips, selects, a sort menu and a show-sold toggle. Every filter writes to the URL, so a filtered view can be bookmarked or sent to a buyer and will open the same way. The home page also has a compact search bar for type, bedrooms and maximum price. All of this runs in the browser with no backend.
+### What does the Coastal Real Estate Agency Website template include for property listings?
+The Coastal Real Estate Agency Website template has a listings page with ten homes, filter chips and selects for type, bedrooms and maximum price, a sort menu and a show-sold toggle. Every filter writes to the URL, so a filtered view can be bookmarked or shared. Each home opens its own detail page with a photo grid, key-facts table, SVG floor plan and neighbourhood map.
 
-### How do I change the town, agency name, region and currency in the Coastal Real Estate Agency Website template?
-The Coastal Real Estate Agency Website template uses four variables: BRAND, TOWN, REGION and CURRENCY. Set them once, then rewrite the copy, listing names, streets and neighbourhoods in the single content file so they fit your town. Areas stay in sq ft when the currency is $ and switch to m² for other currencies. Photos, floor plans and map coordinates live in that same file.
+### How do I change the town, agency name and currency in the Coastal Real Estate Agency Website template?
+The Coastal Real Estate Agency Website template sets TOWN, BRAND, REGION and CURRENCY as variables. Change them, then edit the single content file that holds every listing, price and line of copy. The template's own instructions say to rewrite every headline, listing name, street and neighbourhood so the copy fits the new values while keeping the same structure and number of items.
 
-### What does the mortgage calculator and viewing-request form actually do on the Coastal Real Estate Agency Website?
-The Coastal Real Estate Agency Website mortgage calculator updates as you type, so buyers can see how a price translates into monthly figures. The viewing-request form validates in the browser and shows a confirmation without sending anything, because the site has no backend. To receive real requests you need to connect the form to your own email service or form handler.
+### Can I use the Coastal Real Estate Agency Website template for client work?
+Commercial and client use of the Coastal Real Estate Agency Website template needs Pro. The template is a Pro template, so its brief, stack and variables are public and the full prompt is available to Pro members, along with the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### Can I use the Coastal Real Estate Agency Website template for a client's estate agency?
-Yes, with Pro. The Coastal Real Estate Agency Website template is a Pro template: the brief, stack and variables are public, the full prompt is for Pro members, and the source code of the demos comes with Pro. Commercial and client use needs Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### How does the mortgage calculator and viewing request work on the Coastal Real Estate Agency Website template?
+The Coastal Real Estate Agency Website template puts a mortgage calculator on each listing detail page that updates as you type. The viewing-request form validates in the browser and shows a confirmation without sending anything, because the site has no backend. Valuation requests on the home page work the same way, so you connect them to your own form service or inbox.
 
-### What should I change first in the Coastal Real Estate Agency Website template to make it my own?
-Start with the four variables: set BRAND to your agency name, TOWN to the seaside town you cover, REGION to your coast and CURRENCY to your symbol. Then edit the content file that holds every listing, price, agent and line of copy, including the photos, SVG floor plans and map coordinates. The look and layout stay as designed.
+### What should I check first after building the Coastal Real Estate Agency Website?
+Start with the content file in the Coastal Real Estate Agency Website template: replace the ten invented homes, their prices, photos, floor plans and map coordinates with your own. Then check the filter chips and sort menu on the listings page, open a detail page to confirm the lightbox and calculator, and test the valuation and viewing forms on a phone.
 
 ### How do I build a coastal real estate agency website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add coastal-real-estate-agency-website, replace [BRAND], [TOWN], [REGION] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add coastal-real
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Coastal estate agency case was built by Claude Opus 5.5 in Cursor; the Lakeside village agency case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Coastal Real Estate Agency Website template use?
-Coastal Real Estate Agency Website is a 3-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Coastal Real Estate Agency Website is a 3-page website template tailored for bookings & reservations and lead generation, built with React and Tailwind CSS and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Coastal Real Estate Agency Website template free to use?
 Coastal Real Estate Agency Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ City Tourism Guide Website is a magazine-bright destination guide for a fictiona
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
+| Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
 | Effects | Scroll Animation, Marquee, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A regional tourism board: set BRAND to your destination, rewrite KNOWN_FOR and AUDIENCE, and replace the six photos with local street, market and landmark shots.
-- A city magazine: keep the editorial Fraunces headlines, swap the four color blocks to your city's districts, and use the itineraries section for weekend features.
-- A surf-town guide: follow the alternate demo, set KNOWN_FOR to breaks and tides, and rewrite the Do block around lessons, board hire and dawn sessions.
-- A travel creator's city hub: set BRAND to the city you cover, rewrite the stops in your own voice, and point the footer link to your newsletter.
+- A regional tourism board: set BRAND to your county, rewrite KNOWN_FOR for local landmarks, and swap the four stop blocks for your own eat, see, do and relax picks.
+- A city magazine launching a visitor guide: keep the editorial Fraunces headlines, replace the neighborhood cards with your districts, and label the events marquee with seasons only.
+- A travel creator covering one surf town: use the alternate case as a starting point, set AUDIENCE to surfers and families, and rewrite the itineraries around tides and breaks.
+- A boutique hotel or guesthouse: set BRAND to the property's town, keep the trip planner as a guest shortlist, and rewrite the one, two and three-day itineraries around your concierge recommendations.
 
 ## FAQ
 
-### How does the trip shortlist on the City Tourism Guide Website work, and does it need a login?
-The City Tourism Guide Website saves stops in the visitor's own browser through localStorage, so no account or backend is needed. Tapping the Plus button on any stop flips it to a Check and adds it to a shortlist that docks at the bottom of the screen. The drawer groups saved stops by category, and the header Shortlist pill appears with a coral count badge once the first stop is saved.
+### Is there a free city tourism guide website template I can build with AI?
+The City Tourism Guide Website template on VibeFather is free. Its published prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and run the guide for yourself. Commercial or client use needs Pro, which also gives you the source code of the demos. The page includes a live coastal city demo and a surf-town variant.
 
-### What are the four variables I need to change to make this city guide my own?
-The City Tourism Guide Website adapts through four variables: BRAND for the city name, KNOWN_FOR for what the city is famous for, AUDIENCE for who visits, and SIGNATURE_EVENT for the headline seasonal event. All copy lives in one content file, so rewriting those values and the stops, neighborhoods, itineraries and events in that file rewrites the whole guide without touching the layout.
+### How do the trip shortlist and saved stops work on the City Tourism Guide Website?
+The City Tourism Guide Website saves stops in the browser with localStorage under the key trip-shortlist.v1. Every stop row has a Plus button that flips to a Check with a small pop and a toast reading Saved to your shortlist. A shortlist pill appears in the header with a coral count badge, and a drawer docks to the bottom of the screen and groups saved stops by category.
 
-### How do I add a wine club signup or mailing list form to a city guide built with this template?
-The City Tourism Guide Website has no backend or form handling, so a signup form is something you add rather than configure. Place it in the footer or below the itineraries, style it with the Cream card surface and 4px input radius, and point it at your own mailing list service. The events marquee and shortlist drawer show where a secondary call to action fits without breaking the magazine rhythm.
+### What do I change first to make the City Tourism Guide Website about my own city?
+Start with the four variables: BRAND for the city name, KNOWN_FOR for what it is famous for, AUDIENCE for who visits, and SIGNATURE_EVENT for its headline seasonal event. All copy lives in one content file, so rewriting the stops, neighborhoods, itineraries and events there updates the whole guide. The block copy is written for the default coastal city, so rewrite every headline and one-liner to fit your place.
 
-### Can I change the color-coded Eat, See, Do and Relax blocks to match my city's brand colors?
-The City Tourism Guide Website defines its palette as tokens: Paper, Cream, Ink, Coral, Teal and Sunflower. The Eat block uses Coral, See uses Teal, Do uses Sunflower and Relax uses Ink with Cream text. Changing those tokens in the Tailwind configuration recolors the blocks, marquee band, itinerary number circles and map dots together, so the guide stays consistent.
+### Can I edit the City Tourism Guide Website prompt before giving it to Claude Code or Cursor?
+Yes. The published prompt is written to be edited: replace the BRAND, KNOWN_FOR, AUDIENCE and SIGNATURE_EVENT values with your own, then hand the full prompt to an AI coding agent such as Claude Code, Codex, Cursor or Windsurf. The demos were built by GLM-5.3 in ZCode and DeepSeek V4.1 Flash in DeepSeek Harness, and the model comparison pages show how different agents handled the same brief.
 
-### What should I change first after generating the City Tourism Guide Website, and what should I watch out for?
-Start with the four variables and the content file, since every headline, stop, neighborhood, itinerary and event is written for the default coastal city. Replace the six photos with your own warm-grade street, market, lighthouse, harbor, cove and plaza shots, and keep events as season labels rather than dates so the guide stays evergreen. Check the shortlist drawer and mobile menu after your edits.
+### Does the City Tourism Guide Website need a backend or a database to run?
+No. The City Tourism Guide Website builds to static files with Vite and React, with no backend, server code or external APIs. The shortlist runs on React state plus localStorage, so saved stops stay in the visitor's own browser and nothing is sent anywhere. You can host the built files on any static host, and the guide keeps working without accounts or a database.
 
 ### How do I build a city tourism guide website template with AI?
 Copy the prompt from this page or run npx vibefather add city-tourism-guide-website, replace [BRAND], [KNOWN_FOR], [AUDIENCE] and [SIGNATURE_EVENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add city-tourism-guide-webs
 The Surf-town city guide case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Coastal city guide case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the City Tourism Guide Website template use?
-City Tourism Guide Website is a single-page website template tailored for trip planning, built with Tailwind CSS, React and Motion and scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+City Tourism Guide Website is a single-page website template tailored for trip planning, built with React, Tailwind CSS and Motion and scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the City Tourism Guide Website template for a client or a business?
 The City Tourism Guide Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

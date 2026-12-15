@@ -18,8 +18,8 @@ To adapt it, change the school, lesson title, course label, instructor and audie
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md), [Interactive Explainer](../../types/explainer.md) |
-| Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
-| Effects | Page Transitions, Drag & Physics, Micro-interactions |
+| Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
+| Effects | Drag & Physics, Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + codemirror + @codemirror/view + @codemirror/state |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code |
@@ -69,27 +69,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university statistics lecturer: set BRAND to your department, LESSON_TITLE to your session, and rewrite the stepper diagrams to walk through a mean or a distribution.
-- A coding bootcamp instructor: keep the live code slide, swap the starter code for your own exercise, and set AUDIENCE to the cohort starting this week.
-- A corporate data workshop lead: change COURSE_LABEL to your workshop name and rewrite the quizzes as checks on spreadsheet or query basics.
-- A freelance tutor: set INSTRUCTOR to your name, swap the portrait for your own photo, and rewrite the recap slide with your booking link.
+- A bootcamp instructor: set BRAND to your school, LESSON_TITLE to your session, and rewrite the code slide's starter JavaScript for the language concept you teach.
+- A statistics teacher: keep the deck structure, change AUDIENCE to your class, and rewrite the concept diagrams and quiz answers around mean, median and spread.
+- A workshop lead at a company: set COURSE_LABEL to your internal training track and replace the instructor portrait with the facilitator's photo.
+- A course creator selling recorded lessons: use the slide URLs as chapter links in a lesson plan and set INSTRUCTOR to your own name.
 
 ## FAQ
 
-### How do I add a quiz question to an AI-built lesson deck?
-The Interactive Lesson Slides template drives every slide from one typed content file, and the multiple-choice quiz is one of its slide types. Add a new quiz slide there with the question, the options, the correct answer and a short explanation. The deck reveals the answer and explanation when a learner clicks, and the running score in the outline updates. Keep the twelve slides and their order if you want the same look.
+### How do the quizzes and checks in the Interactive Lesson Slides template work?
+The Interactive Lesson Slides template builds feedback into the deck itself. Multiple-choice slides reveal the answer and a short explanation the moment a learner clicks an option, and a running score follows them through the outline to the recap. A drag-to-reorder check and a fill-in-the-blank check test recall in two other ways. All answers stay in the learner's browser through localStorage, so nothing is sent to a server.
 
-### Can the live code slide run JavaScript safely during a lesson?
-Yes. The Interactive Lesson Slides template runs learner code in a sandboxed iframe with no network access, so errors and endless loops stay contained. When a learner presses Run, the console shows logged output, and if the code has not finished after three seconds the deck stops it and shows a timeout message. Edited code stays in the learner's browser, not on a server.
+### Can learners run code inside the lesson deck, and is it safe?
+Yes. The live code slide pairs a CodeMirror editor with a console that runs JavaScript in a sandboxed iframe with no network access, so errors and endless loops stay contained. If a run has not finished after 3000 ms, the iframe is removed and a timeout message appears. The template ships with twelve slides on a sample sorting lesson, and the starter code is plain JavaScript that logs its results.
 
-### Do I need a backend to host an interactive lesson deck?
-No. The Interactive Lesson Slides template builds to static files and has no server code or external APIs. Answers, edited code and pen marks stay in the learner's browser through local storage, and each slide has its own URL like #/slide/7 that you can drop into a chat or lesson plan. Any static host works, and browser back and forward move between slides.
+### Can I link someone straight to one slide in the deck?
+Every slide in the Interactive Lesson Slides template has its own URL, such as #/slide/7, so you can drop it into a chat or a lesson plan. The hash is the single source of truth, and browser back and forward work as expected. An empty or out-of-range hash is corrected to the first slide or the nearest valid one. A copy-link button in the control bar gives you the current slide's address.
 
-### How do I change the lesson topic to something other than sorting?
-Set the school, lesson title, course label, instructor and audience at the top of the content file, then have your AI agent rewrite the teaching content for the new topic. The Interactive Lesson Slides template keeps twelve slides and seven slide types in the same order, so a statistics session or a data workshop keeps the same chalk-green board, diagrams and code slide. The starter code must stay runnable JavaScript that logs its results.
+### How do I turn the Interactive Lesson Slides template into my own lesson?
+Change the variables first: BRAND, LESSON_TITLE, COURSE_LABEL, INSTRUCTOR and AUDIENCE. Then have your AI coding agent rewrite the single content file with your teaching copy, starter code, check answers and explanations. Keep the twelve slides, their types and their order, and the layout stays the same. A statistics session or a data workshop keeps the same chalk-green look, and you can swap the instructor portrait for your own photo.
 
-### Can learners draw on the slides and link to a specific slide?
-The Interactive Lesson Slides template includes drawing tools in the control bar below the stage, with pen marks that stay in the learner's browser. Every slide has its own URL, and the copy-link button puts that address on the clipboard so you can send one slide rather than the whole deck. On phones the outline becomes a drawer and the code panes stack, so the same links work on a smaller screen.
+### Is the Interactive Lesson Slides template free, and can I use it for paid teaching?
+The Interactive Lesson Slides template is free to use for personal, non-commercial purposes, including its prompt and DESIGN.md under CC BY-NC 4.0. Commercial use, such as a paid course or client workshop, needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and source code of the demos comes with Pro. The template is one page and builds to static files with no backend.
 
 ### How do I build an interactive lesson slides template with AI?
 Copy the prompt from this page or run npx vibefather add interactive-lesson-slides, replace [BRAND], [LESSON_TITLE], [COURSE_LABEL] and [INSTRUCTOR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -98,7 +98,7 @@ Copy the prompt from this page or run npx vibefather add interactive-lesson-slid
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Sorting lesson for beginners case was built by Claude Opus 5.5 in Claude Code; the Statistics session for teens case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Interactive Lesson Slides template use?
-Interactive Lesson Slides is a single-page website template tailored for teaching & explaining and education, built with Tailwind CSS and React and page transitions, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interactive Lesson Slides is a single-page website template tailored for teaching & explaining and education, built with React and Tailwind CSS and drag & physics, page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Interactive Lesson Slides template for a client or a business?
 The Interactive Lesson Slides template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

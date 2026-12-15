@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A wellness operator pitching a thermal spa: set BRAND to your springs name, swap the four architectural plates for your own photography and adjust the day-pass pricing in the simulator.
-- A family office underwriting a desert resort: keep the masterplan SVG but relabel the five vessels to your own circuit and set HERO_METRIC to your target IRR.
-- An architect presenting a rammed-earth hospitality concept: replace the guest suite and courtyard images, then rewrite the site note for your acreage and pavilion count.
-- A boutique hotel founder raising a first round: set ROUND_BADGE to your round, shorten the simulator to suite ADR only and add your contact handle through BRAND_SLUG.
+- A desert wellness resort developer: set BRAND to your property name, SITE_NOTE to your acreage and pavilion count, and HERO_METRIC to your target ADR and IRR.
+- A hospitality private equity fund: keep the RevPAR simulator but relabel the round badge for your fund and rewrite the slides around your own acquisition thesis.
+- An architectural studio pitching a thermal bathhouse: swap the four photographs for your own built or render plates and set SITE_NOTE to the project geology.
+- A family office backing a canyon retreat: change BRAND_SLUG to your contact domain and adjust the day-pass yield inputs to your membership pricing.
 
 ## FAQ
 
 ### What is included in the Desert Thermal Bathhouse Retreat Deck template?
-The Desert Thermal Bathhouse Retreat Deck template is a 10-slide 16:9 investor deck for a desert thermal bathhouse and sanctuary development. It includes four real architectural photographs, an interactive 5-Vessel Hydro-Circuit Sanctuary Masterplan SVG, a live Suite ADR and Thermal Day-Pass yield simulator, full keyboard navigation, speaker notes with a timer, an overview grid, fullscreen mode and single-slide-per-page print PDF export.
+The Desert Thermal Bathhouse Retreat Deck template includes 10 slides in 16:9 landscape format, four real architectural photographs of a rammed-earth desert bathhouse, an interactive 5-Vessel Hydro-Circuit Sanctuary Masterplan diagram, and a live Suite ADR and Thermal Day-Pass Yield Simulator. It also has keyboard navigation, speaker notes with a timer, an overview grid, fullscreen mode, and print-to-PDF export that puts one slide per page.
 
-### How do I change the numbers in the ADR and day-pass yield simulator?
-Open the content file and update the simulator inputs, then set HERO_METRIC to match the headline figure you want on the cover. The simulator responds live as you adjust suite ADR, day-pass pricing and occupancy, so check that the off-peak assumptions still read as disciplined hospitality underwriting before you present the deck to a fund.
+### How do I change the brand name and investment figures in the deck?
+The Desert Thermal Bathhouse Retreat Deck template uses five variables: BRAND for the sanctuary name, BRAND_SLUG for the email handle, ROUND_BADGE for the investment memo eyebrow, SITE_NOTE for the site geology and pavilion count, and HERO_METRIC for the lead ADR and IRR figure. Replace them in the content file, then rewrite every headline, label and image caption that referenced the defaults so the copy stays consistent.
 
-### Can I use this deck for a real investor raise or a client project?
-The Desert Thermal Bathhouse Retreat Deck template is a Pro template, so commercial and client use requires Pro. Pro members see the brief, stack and variables publicly and get the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### Can I use the Desert Thermal Bathhouse Retreat Deck for a client or investor presentation?
+The Desert Thermal Bathhouse Retreat Deck is a Pro template. Commercial and client use, including presenting it to investors or adapting it for a paying client, requires Pro membership. Free templates' prompts and every DESIGN.md are for personal, non-commercial use only. Pro members get the full prompt and the source code of the demos, which is what you need to customize the deck for a real development round.
 
-### What should I change first to make this deck my own sanctuary?
-Set BRAND, BRAND_SLUG, ROUND_BADGE, SITE_NOTE and HERO_METRIC first, because those five variables drive the cover, the eyebrow, the site subtitle and the lead financial proof. Then rewrite every headline, paragraph, label and image caption in the content file for your own site geology, pavilion count and target returns, keeping the same length and tone.
+### How does the financial simulator on the bathhouse deck work?
+The Desert Thermal Bathhouse Retreat Deck includes a live Suite ADR and Thermal Day-Pass Yield Financial Simulator. You adjust inputs such as suite average daily rate and thermal day-pass pricing, and the model shows the resulting revenue per available room. It runs entirely in the browser with no backend, so you can walk investors through different occupancy and rate scenarios directly from the deck.
 
-### How do I export the deck as a PDF for a data room?
-The Desert Thermal Bathhouse Retreat Deck template ships with a dedicated print stylesheet that hides the interactive HUD, modals and speaker notes and prints all 10 slides at exact 16:9 landscape ratio with a page break after each slide. Use your browser's print dialog and choose save as PDF to produce a single-slide-per-page file.
+### Can I export the Desert Thermal Bathhouse Retreat Deck to PDF for an investor meeting?
+Yes. The Desert Thermal Bathhouse Retreat Deck template includes a dedicated print stylesheet that hides the interactive controls, modals and speaker notes, and prints all 10 slides at exact 16:9 landscape aspect ratio with a page break after each slide. Use your browser's print dialog and save as PDF to produce a clean handout for investor meetings.
 
 ### How do I build a desert thermal bathhouse retreat deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add desert-thermal-bathhouse-retreat-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [SITE_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add desert-therm
 The Kestrel Canyon Thermae — Desert Wellness Retreat case was built by GPT-6.2 Sol in Codex; the Solara Mesa Baths — Thermal Sanctuary Fund case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Desert Thermal Bathhouse Retreat Deck template use?
-Desert Thermal Bathhouse Retreat Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Desert Thermal Bathhouse Retreat Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Desert Thermal Bathhouse Retreat Deck template free to use?
 Desert Thermal Bathhouse Retreat Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

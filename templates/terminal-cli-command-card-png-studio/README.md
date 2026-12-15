@@ -12,7 +12,7 @@ A daylight Swiss offline creative studio for CLI authors, open-source maintainer
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Live Preview, Export PNG |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An open-source maintainer: set [BRAND] to your project name, [DEFAULT_CMD] to your install command, and [WINDOW_TITLE] to your shell prompt for README hero cards.
-- A DevRel team at an infrastructure startup: use the 6 CLI presets as launch-thread templates, then swap in your own command output and pick the Nordic Frost palette for a consistent series.
-- A technical blogger: keep the Editorial Matte backdrop and Warm Paper Mono palette, replace the log lines with a before-and-after debugging session, and export SVG for crisp inline images.
-- A CLI tool maker preparing documentation: set [BADGE_NOTE] to your version badge, use the Blueprint Grid frame, and export 2x PNGs for each subcommand page in your docs.
+- An open-source maintainer: set [BRAND] to your project name, [DEFAULT_CMD] to your install command, and export a 2x PNG for the README hero.
+- A DevRel team: use [WINDOW_TITLE] for the product name, paste real deploy logs into the ANSI editor, and pick Ghost Alabaster with Editorial Matte for launch threads.
+- An infrastructure startup founder: rename [BRAND] to the company, set [BADGE_NOTE] to your release tag, and export SVG cards for documentation pages.
+- A technical blogger: keep the Midnight Indigo palette, swap the starter command for the tutorial step, and copy the Markdown snippet into each post.
 
 ## FAQ
 
-### What does the Terminal CLI Command Card PNG Studio template actually make?
-The Terminal CLI Command Card PNG Studio template is a single-page offline studio that turns a command line and its output into a finished terminal window graphic. You pick one of 6 terminal palettes, choose window chrome and a backdrop frame, edit ANSI-colored command and log lines, then export a 2x Retina PNG, a 1x PNG or a standalone SVG. It is built for README heroes, documentation and launch threads.
+### Can an AI coding agent build a terminal screenshot generator that exports PNG and SVG?
+Yes. The Terminal CLI Command Card PNG Studio template is one published prompt that an AI coding agent turns into a working offline studio: you type or paste command and log lines into a structured ANSI-colored editor, pick a palette and window chrome, then download a 2x Retina PNG, a 1x PNG or a standalone vector SVG. The demo was built by Gemini 4 Neon in Antigravity, and the same prompt works with Claude Code, Codex, Cursor, Windsurf or Gemini CLI.
 
-### How do I export a terminal screenshot as a Retina PNG or SVG without a backend?
-The Terminal CLI Command Card PNG Studio template renders the terminal graphic through a Canvas and SVG renderer that runs entirely in the browser, so no backend is involved. From the export controls you download a 2x Retina PNG, a 1x PNG or a standalone vector SVG, and the exported files match the live drafting stage. There is also a Copy Markdown README snippet action for pasting into docs.
+### What do the six terminal color themes and three window chrome options look like?
+The Terminal CLI Command Card PNG Studio template ships six handcrafted terminal palettes: Midnight Indigo, Warm Paper Mono, Obsidian Amber, Nordic Frost, Emerald Matrix and Ghost Alabaster. Window chrome comes in three styles: macOS Dots, Minimal Tiling Bar and Frameless Pure. You also choose an outer backdrop frame from Mesh Gradient, Blueprint Grid and Editorial Matte, so a dark terminal can sit on a light Swiss workbench surface for README heroes and documentation.
 
-### Can I change the terminal colors, window style and background frame before exporting?
-Yes. The Terminal CLI Command Card PNG Studio template ships 6 handcrafted terminal palettes including Midnight Indigo, Warm Paper Mono, Obsidian Amber, Nordic Frost, Emerald Matrix and Ghost Alabaster. You also choose among 3 window chrome options (macOS Dots, Minimal Tiling Bar, Frameless Pure) and 3 outer backdrop frames (Mesh Gradient, Blueprint Grid, Editorial Matte), then edit the ANSI-colored command and log lines.
+### How do I put my own command and log output into the terminal card?
+The Terminal CLI Command Card PNG Studio template opens with a starter command and titlebar, then gives you a structured ANSI-Colored Command & Log Line Editor for real output. Replace the starter command, set the window title, and color each line by role so errors, warnings and success states read at a glance. Six DevTool CLI presets give you a starting layout for common install, build and deploy output before you edit.
 
-### What are the DevTool CLI presets and can I start from my own command?
-The Terminal CLI Command Card PNG Studio template includes 6 instant DevTool CLI presets that load a ready-made command and log layout so you can see the card format quickly. You can replace the starter command and window title with your own values, and the command line editor lets you set ANSI colors per line. The [DEFAULT_CMD] and [WINDOW_TITLE] values control the initial terminal content.
+### Does the exported PNG stay sharp on Retina screens and in documentation pages?
+The Terminal CLI Command Card PNG Studio template renders through a deterministic Canvas and SVG dual renderer, so the 2x Retina PNG, the 1x PNG and the standalone SVG match the live drafting stage pixel for pixel. Everything runs offline in the browser with no backend or external API, and the Copy Markdown README snippet button gives you a ready image embed for your documentation or launch thread.
 
-### Can I use the Terminal CLI Command Card PNG Studio template for client work or commercial launch graphics?
-The Terminal CLI Command Card PNG Studio template is a Pro template. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0; commercial and client use needs Pro.
+### Can I use the Terminal CLI Command Card PNG Studio for client work or a product launch?
+The Terminal CLI Command Card PNG Studio template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0; commercial and client use, including launch graphics for a company, needs Pro. You can add it to a project with the npx vibefather add command.
 
 ### How do I build a terminal CLI command card PNG studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add terminal-cli-command-card-png-studio, replace [BRAND], [DEFAULT_CMD], [WINDOW_TITLE] and [BADGE_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add terminal-cli
 The ShellFrame — CLI Demo PNG Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Terminal CLI Command Card PNG Studio website template use?
-Terminal CLI Command Card PNG Studio is a single-page website template tailored for devtools and marketing, built with Tailwind CSS, React, Vite and Canvas and live preview and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Terminal CLI Command Card PNG Studio is a single-page website template tailored for devtools and marketing, built with React, Tailwind CSS, Vite and Canvas and live preview and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Terminal CLI Command Card PNG Studio website template free to use?
 Terminal CLI Command Card PNG Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

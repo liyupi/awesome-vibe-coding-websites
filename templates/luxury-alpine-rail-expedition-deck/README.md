@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique river cruise operator: set [BRAND] and [ROUTE_TITLE] to your waterway itinerary, swap the four alpine photographs for ship and cabin shots, and relabel the elevation explorer stops as port calls.
-- A private jet charter advisor: keep the Suite Class & Seasonal Charter Calculator, rename cabins to aircraft categories, and set [BASE_FARE] to your per-leg charter rate for UHNW client decks.
-- A heritage hotel group raising capital: use [FOUNDER] for your managing director, rewrite the deck copy for your property portfolio, and present the ten slides in the boardroom with Speaker Notes expanded.
-- A luxury tour operator selling agent-ready prospectuses: keep the landscape PDF export, replace the route title and summit station photography, and send the exported deck to travel advisors as a leave-behind.
+- A heritage rail operator: set BRAND to your line, ROUTE_TITLE to your signature corridor, and swap the four photographs for your own carriages and stations.
+- A boutique hotel group: keep the Suite Class and Seasonal Charter Calculator, rename the cabin tiers to your room categories and seasons to your rate calendar.
+- A private travel advisor: set FOUNDER to the advisor's name, BASE_FARE to the per-guest charter fare, and rewrite the excursion notes for your own itinerary stops.
+- An experiential tourism founder raising funds: set EDITION_LABEL to your investor prospectus label and replace the route stops with your own multi-day journey.
 
 ## FAQ
 
-### Can I edit the Luxury Alpine Rail Expedition Deck copy for my own rail brand and route?
-Yes. The Luxury Alpine Rail Expedition Deck keeps all copy, image paths and links in one content file, so you can swap the brand, route title, managing director, base fare and edition label without touching layout or motion. Set [BRAND] to your operator, [ROUTE_TITLE] to your corridor, [FOUNDER] to your lead, [BASE_FARE] to your per-guest fare and [EDITION_LABEL] to your prospectus kicker.
+### What is included in the Luxury Alpine Rail Expedition Deck template?
+The Luxury Alpine Rail Expedition Deck template is a ten-slide 16:9 widescreen presentation with four cinema-grade alpine rail photographs, keyboard arrow, Spacebar and touch swipe navigation, a full 10-slide Overview Grid and collapsible speaker notes. Two live exhibits sit inside the deck: an interactive SVG Alpine Elevation Profile and Route Stop Explorer, and a Suite Class and Seasonal Charter Calculator. A landscape print stylesheet exports all ten slides to PDF from the browser.
 
 ### How does the Alpine Elevation Profile and Route Stop Explorer work in the deck?
-The Luxury Alpine Rail Expedition Deck includes an interactive SVG slide that plots altitude from a 408m valley departure to a 2,253m glacier summit pass and down to a 201m lakeside arrival. Each stop carries clickable culinary and excursion notes, so presenters can walk investors through the route stop by stop during a live pitch rather than reading a static map.
+The Alpine Elevation Profile and Route Stop Explorer is an interactive SVG slide that plots the journey altitude from a 408m valley departure up to the 2,253m glacier summit pass and down to a 201m lakeside arrival. Each route stop is clickable and opens culinary and excursion notes for that stop. Presenters can walk investors through the climb, the pass and the descent stop by stop during a live pitch.
 
-### What does the Suite Class and Seasonal Charter Calculator compare?
-The Luxury Alpine Rail Expedition Deck calculator compares Grand Panorama Suites, Heritage Sleepers and Private Carriage Buyouts across Winter Snow, Spring Thaw and Autumn Gold seasons. Presenters can switch cabins and seasons live in the browser to show how charter pricing shifts, which keeps unit economics concrete during hospitality investor and private travel advisor conversations.
+### Can I change the fares and seasons in the Suite Class and Seasonal Charter Calculator?
+Yes. The Suite Class and Seasonal Charter Calculator compares Grand Panorama Suites, Heritage Sleepers and Private Carriage Buyouts across Winter Snow, Spring Thaw and Autumn Gold seasons. Set BASE_FARE to your per-guest starting journey fare, then rewrite the calculator copy for your own cabin classes and season names. All deck copy sits in one content file so you can swap figures without touching the layout or the interactive components.
 
-### How do I present the Luxury Alpine Rail Expedition Deck and export it to PDF?
-The Luxury Alpine Rail Expedition Deck runs in the browser with keyboard arrows, Spacebar, touch swipe and a full 10-slide Overview Grid, plus collapsible Speaker Notes for the presenter. A landscape print stylesheet exports all ten slides to PDF directly from the browser, so you can send a prospectus copy to investors without extra software or a backend.
+### How do I export the Luxury Alpine Rail Expedition Deck to PDF?
+The Luxury Alpine Rail Expedition Deck template includes a landscape print stylesheet, so you export all ten slides to PDF directly from the browser using the print command. No extra tool or backend is needed. Check that your browser is set to landscape and that background graphics are enabled before saving, so the photography, elevation chart and calculator tables print at full width.
 
-### Can I use the Luxury Alpine Rail Expedition Deck for a client pitch or commercial travel venture?
-The Luxury Alpine Rail Expedition Deck is a Pro template, so commercial and client use requires Pro access. Pro shows the brief, stack and variables publicly and gives members the full prompt plus the source code of the demos. Free templates and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0; this deck is not one of the free ones.
+### Who is the Luxury Alpine Rail Expedition Deck template designed for?
+The Luxury Alpine Rail Expedition Deck template suits luxury travel ventures, heritage rail operators, boutique hospitality groups and experiential tourism founders pitching a flagship mountain journey. It is written for hospitality investors, private travel advisors, luxury tour operators and charter clients reviewing a multi-day panoramic rail concept. Founders and designers can direct an AI coding agent to rewrite the BRAND, ROUTE_TITLE, FOUNDER and EDITION_LABEL variables for their own venture.
 
 ### How do I build a luxury alpine rail expedition deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add luxury-alpine-rail-expedition-deck, replace [BRAND], [ROUTE_TITLE], [FOUNDER] and [BASE_FARE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add luxury-alpin
 The Nordkamm Express — Trans-Alpine Charter case was built by MiniMax M4 in MiniMax Code; the Valmont Line — Alpine Grand Tour Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Luxury Alpine Rail Expedition Deck template use?
-Luxury Alpine Rail Expedition Deck is a single-page website template tailored for fundraising & pitches and bookings & reservations, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Luxury Alpine Rail Expedition Deck is a single-page website template tailored for bookings & reservations and fundraising & pitches, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Luxury Alpine Rail Expedition Deck template free to use?
 Luxury Alpine Rail Expedition Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

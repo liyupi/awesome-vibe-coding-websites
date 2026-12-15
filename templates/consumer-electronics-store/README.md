@@ -61,27 +61,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A refurbished phone and laptop reseller: set STORE_NAME to your shop, swap the invented series for your grading tiers and make the spec table list battery health and warranty length.
-- A camera and audio specialist: keep the Optic and Acoustic categories, replace the phone and laptop tiles with lenses and headphones, and use the compare table for sensor and driver specs.
-- An e-commerce team prototyping a storefront: keep the mock checkout and tracking flow, point the protection-plan toggle at your own care package, and test the spec filters with your real catalog.
-- A smart home brand: rename the Echo-free Acoustic series to your own product family, set SUPPORT_EMAIL to your help desk, and turn the deals page into bundle offers for hubs and sensors.
+- A refurbished phone and laptop seller: set STORE_NAME to your shop, keep the spec filters and compare table, and replace the invented series names with your own grading tiers.
+- A camera and audio specialist: keep the mega menu but narrow categories to Cameras and Audio, and use the screen and driver size filters for lens and speaker specs.
+- A smart home installer: set TAGLINE to your service promise, swap the studio gallery for installed-room photos, and point SUPPORT_EMAIL at your booking inbox.
+- An e-commerce team prototyping a storefront: use the mock checkout and seeded tracking codes to demo the full order flow internally before wiring a real backend.
 
 ## FAQ
 
-### How do I change the store name, tagline and support email in the Consumer Electronics Store template?
-The Consumer Electronics Store template uses three variables: STORE_NAME, TAGLINE and SUPPORT_EMAIL. Set them in the content file the prompt asks you to keep, then rewrite every headline, paragraph, label and image reference so the copy matches your store. The default values are VoltGrid Hardware, Engineered Essentials. Zero Brand Markup. and support@voltgrid.example.
+### How do the spec filters and three-device compare work in the Consumer Electronics Store template?
+The Consumer Electronics Store template's catalog page combines an expandable mega menu with filters for Category, Price Ceiling, Series Name, Screen or Driver Size, Minimum Battery Hours and Finish Color, and each product has a '+ Compare' pin. Pinning up to three products opens the compare route, a side-by-side table that highlights best-in-class specs and includes quick Add to Cart buttons.
 
-### Can the Consumer Electronics Store template compare more than three products at once?
-The Consumer Electronics Store template compares up to three products side by side on its compare page. Shoppers pin devices with the '+ Compare' control on the catalog, and the comparison table highlights best-in-class specs with quick Add to Cart buttons. If you need a wider comparison, change the limit in the prompt before generating and check the table still reads well on a phone.
+### Can I add a protection plan to the cart and does the mock checkout create a real order code?
+Yes. The Consumer Electronics Store template's slide-over cart drawer has per-item toggles for a 2-Year Care+ Protection Plan, and the product page offers the same plan as an optional checkbox. The three-step mock checkout (Shipping, Delivery Speed, Review and Place Demo Order) is clearly labelled as taking no real payment, and placing an order generates a trackable code that appears on the tracking page alongside the two seeded sample orders.
 
-### How does the mock checkout and order tracking work in the Consumer Electronics Store template?
-The Consumer Electronics Store template runs a three-step mock checkout: Shipping, Delivery Speed, then Review and Place Demo Order, clearly labelled as no real payment. Placing an order creates a real trackable order code stored in the browser, and the tracking page is pre-seeded with two sample order IDs plus any new mock order, each shown on a four-stage fulfillment stepper.
+### How do I change the store name, tagline and support email in this electronics template?
+The Consumer Electronics Store template exposes three variables: STORE_NAME, TAGLINE and SUPPORT_EMAIL. Replace their default values, then rewrite every headline, paragraph, label and image description to match, keeping the same length, tone and structure. The prompt asks you to keep all copy, image paths and links in one content file so you can swap the store's identity later without touching the page components.
 
-### Where do the product photos in the Consumer Electronics Store template come from?
-The Consumer Electronics Store template ships with five brand-free studio photos of invented devices, bundled locally and documented in an assets file. Every device belongs to one of five invented series and is shot in the same light-grey studio setup with no logos or readable text. Replace the image files with your own product photography and update the image paths in the content file.
+### Can I use the Consumer Electronics Store template for a client's online shop?
+The Consumer Electronics Store template is a Pro template, so commercial and client work needs Pro access. Pro shows the brief, stack and variables publicly and gives members the full prompt and the demo source code. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client build should start from Pro.
 
-### Can I use the Consumer Electronics Store template for a client electronics shop?
-Commercial and client use of the Consumer Electronics Store template needs Pro. Pro shows the full prompt to members and includes the source code of the demos, so you can adapt the mega menu, spec filters, protection-plan cart and mock checkout for a client. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Where do the product photos come from and can I replace them with my own devices?
+The Consumer Electronics Store template ships with five brand-free studio product photos bundled locally, described in its ASSETS.md, showing invented hardware with no logos or readable text. To sell your own devices, replace those images and update each product's gallery, then adjust the spec table, variant options and finish swatches so the details match the real hardware you stock.
 
 ### How do I build a consumer electronics store template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add consumer-electronics-store, replace [STORE_NAME], [TAGLINE] and [SUPPORT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -90,7 +90,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add consumer-ele
 The Kinetik Goods case was built by GPT-6.2 Sol in Codex; the VoltGrid Hardware case was built by Gemini 4 Neon in Antigravity; the VoltGrid Hardware case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Consumer Electronics Store template use?
-Consumer Electronics Store is a 7-page website template tailored for compare and sell products, built with Tailwind CSS, React and Typescript and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Consumer Electronics Store is a 7-page website template tailored for compare and sell products, built with React, Tailwind CSS and Typescript and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Consumer Electronics Store template free to use?
 Consumer Electronics Store is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

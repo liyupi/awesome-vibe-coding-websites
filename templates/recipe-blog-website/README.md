@@ -53,27 +53,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A sourdough baking blog: set COOK to your name and ANGLE to your baking focus, then swap the sample recipes for your loaves and keep the step timers for proof and bake times.
-- A small meal-kit or farm-shop site: set COOK to the business, replace the recipes with your boxes or produce, and point the subscribe line at your own mailing list.
-- A personal food writer's portfolio: keep the about-the-cook block, rewrite each recipe story in your voice, and use the print view as a downloadable recipe sheet for readers.
-- A dietitian or nutrition coach: set ANGLE to your approach, use the diet chips for your categories, and rewrite the ingredient lists and method steps to match your guidance.
+- A sourdough baker: set COOK to your name and ANGLE to slow fermentation, then swap the five recipes for loaves with long step timers and gram-precise ingredients.
+- A meal-prep creator: keep the course and diet chips, replace the recipes with weekly batch plans, and use the ingredient checklist as a shopping list across each plan.
+- A small cooking school: point the about block at your classes, use the subscribe line for class announcements, and print recipe sheets as handouts for students.
+- A family recipe archive: set COOK to the family name, rewrite each story as a memory, and use the print view to make keepsake recipe cards.
 
 ## FAQ
 
-### Is there a free food blog website template I can build with an AI coding agent?
-The Recipe Blog Website template on VibeFather is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build a food blog for yourself at no cost. Commercial or client work needs Pro. The prompt asks an AI coding agent to build a two-page recipe blog with course and diet filters, a servings scaler, step timers and a print view.
+### Is there a free food blog website template I can build with AI?
+The Recipe Blog Website template on VibeFather is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build your own food blog without paying. Commercial and client use needs Pro, which also unlocks the full prompt and the demo source code.
 
-### What does the Recipe Blog Website template include for readers cooking a recipe?
-Each recipe page has a hero photo, a servings stepper from 1 to 12 that recalculates every ingredient quantity live, an ingredient checklist that stays ticked per recipe in the browser, and a step-by-step method where any step with minutes can run its own start, pause and reset timer. A print button outputs the recipe as one clean sheet with ingredients in two columns.
+### How do the servings scaler and ingredient checklist work on a recipe page?
+The Recipe Blog Website template has a servings stepper from 1 to 12 that recalculates every ingredient quantity live, rounding grams, spoons and countable items sensibly. Each ingredient row can be ticked off, and the ticks persist per recipe in the browser. Step timers sit beside method steps and count down in minutes and seconds.
 
-### How do I make the recipe blog my own with a different cook and angle?
-The Recipe Blog Website template is rewritten by two variables: COOK, the invented cook's name, and ANGLE, one lowercase phrase naming the blog's angle. Set them and the wordmark, hero line, about block, footer, email address and each recipe's story follow. The default copy is written for June Halloran and weeknight cooking, so rewrite the sample recipes in the content file to match.
+### How do I change the cook name and the blog angle in the Recipe Blog Website template?
+Two variables drive the whole blog: COOK sets the invented cook's name used in the wordmark, about block, footer and email, and ANGLE sets the lowercase phrase for the blog's angle. Swapping them rewrites the hero line, the about block and each recipe story, so the copy fits your own kitchen voice.
 
-### Can I filter recipes by course and diet on the home page?
-Yes. The home page of the Recipe Blog Website template shows a lead recipe card above a grid of five recipe cards with course and diet chips. Course chips cover mains, pasta, salads and baking, and diet tags sit on each card with times and difficulty dots. The chips narrow the grid in the browser, so visitors can find a weeknight main or a vegetarian dish quickly.
+### What should I change first to make this recipe blog my own?
+Start in the single content file: replace the five recipes with your own dishes, keeping each one's slug, course, diet tags, time, difficulty, serves, story, ingredients and steps. Then set COOK and ANGLE, swap the five food photographs and the cook portrait, and check the print view still fits one clean sheet.
 
-### How does the servings scaler handle awkward amounts like eggs?
-The servings scaler on the Recipe Blog Website template moves in steps from 1 to 12 and recomputes every ingredient through a rounding rule: grams and ml round to whole numbers, spoons to halves, and countable items like eggs to whole numbers, so you never see a fraction of an egg. Fractional-impossible items round up with a short highlight on the count.
+### Does the Recipe Blog Website template have a print view for recipes?
+Yes. The Recipe Blog Website template includes a print stylesheet and a print button in the recipe header. Printing hides the header, filters, timers, scaler and footer, and outputs one clean sheet with the title, meta line, ingredients in two columns and numbered steps, with 15mm page margins.
 
 ### How do I build a recipe blog website template with AI?
 Copy the prompt from this page or run npx vibefather add recipe-blog-website, replace [COOK] and [ANGLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -82,7 +82,7 @@ Copy the prompt from this page or run npx vibefather add recipe-blog-website, re
 The Sourdough baking blog case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Weeknight home cooking blog case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Recipe Blog Website template use?
-Recipe Blog Website is a 2-page website template tailored for personal branding and publish content, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Recipe Blog Website is a 2-page website template tailored for personal branding and publish content, built with React, Tailwind CSS and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Recipe Blog Website template for a client or a business?
 The Recipe Blog Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

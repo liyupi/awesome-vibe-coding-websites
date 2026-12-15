@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A live-coding educator: set [BRAND] to your workshop name, keep the 6-track Euclidean engine, and use the JSON export as a teaching artifact for rhythm distribution.
-- A synth hardware brand: set [MODEL_CODE] and [STUDIO_TAG] to your product's faceplate text, and use the presets as demo patterns for a new drum machine.
-- A sound design studio: set [DEFAULT_BPM] to your house tempo, rename the 6 tracks in the content file to your session roles, and export MIDI stems into client projects.
-- A creative technology portfolio: set [BRAND] to your studio name and rewrite the brief copy as a case study around the oscilloscope and polygon sequencer.
+- A modular synth brand: set BRAND to your product line, MODEL_CODE to the module name, and swap the six presets for rhythms that showcase your hardware.
+- A music production school: keep the sequencer, rewrite the faceplate copy for a lesson, and use the JSON export so students can save and share patterns.
+- A live electronic act: set DEFAULT_BPM to your set tempo and tune the six voices to match the drums and bass in your performance.
+- A creative coding workshop: use the concentric polygon view as a teaching aid for Bjorklund's algorithm, then have students export MIDI into a DAW.
 
 ## FAQ
 
-### Can I use the Euclidean Polymeter Groove Sequencer template for a client project or commercial release?
-Commercial and client use of the Euclidean Polymeter Groove Sequencer template requires Pro. The full prompt, the brief, stack and variables are shown publicly, but source code of the demo comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
+### How does the Euclidean rhythm sequencer actually generate drum patterns?
+The Euclidean Polymeter Groove Sequencer template uses Bjorklund's algorithm, E(k, n), to spread K hits as evenly as possible across N steps on each of its 6 tracks. Every track has its own Steps, Hits, Rotation and Probability controls, so the six rings drift in and out of phase as polymeters. You set the numbers and the concentric polygons redraw the pattern live.
 
-### How does the Euclidean rhythm sequencer actually generate patterns?
-The Euclidean Polymeter Groove Sequencer uses Bjorklund's algorithm to distribute K hits across N steps per track, with an independent rotation offset R. Each of the 6 tracks has its own Steps N, Hits K, Rotation R, Probability percentage and mute or solo state, so the concentric SVG polygons show six interlocking polymeter rhythms at once.
+### Can I export the patterns I make to a DAW as MIDI?
+Yes. The Euclidean Polymeter Groove Sequencer template includes a one-click offline Standard MIDI File encoder written in TypeScript, so you can download a real binary .mid file that opens in any DAW. It also exports the pattern as JSON. The MIDI export works entirely in the browser with no server or external API involved.
 
-### Does the Euclidean Polymeter Groove Sequencer need any audio samples or external files?
-No. The Euclidean Polymeter Groove Sequencer synthesizes all 6 voices entirely through the Web Audio API, with no external WAV or MP3 files and no backend or external APIs. The drum and acid bass sounds are analog-modeled in the browser, and the whole instrument runs 100 percent locally.
+### How do I change the brand name, model badge and starting tempo?
+The Euclidean Polymeter Groove Sequencer template is driven by four variables: BRAND for the groovebox name, MODEL_CODE for the engraved faceplate subtitle, STUDIO_TAG for the chassis spec line, and DEFAULT_BPM for the starting tempo between 70 and 175. Set them in the prompt before you build, or edit the content file afterwards and rewrite the copy to match.
 
-### Can I export the patterns I make into my DAW?
-Yes. The Euclidean Polymeter Groove Sequencer includes one-click offline export to a real binary Standard MIDI (.mid) file, plus JSON pattern export. The MIDI encoder is written in pure TypeScript and produces a file you can drag into any DAW, so patterns you sketch in the browser can become part of a full arrangement.
+### Does the groovebox need any audio files or a backend to make sound?
+No. The Euclidean Polymeter Groove Sequencer template synthesizes all six analog-modeled drum and acid bass voices directly with the Web Audio API, so there are no WAV or MP3 files to host. A sample-accurate lookahead scheduler runs 25ms ticks with 100ms scheduleAheadTime. Everything runs locally in the browser, and the build outputs static files with no server code.
 
-### What do I change first to make this groovebox my own?
-Start with the variables: set [BRAND] to your instrument name, [MODEL_CODE] for the engraved faceplate subtitle, [DEFAULT_BPM] for the starting tempo between 70 and 175 BPM, and [STUDIO_TAG] for the chassis spec line. All copy, image paths and links live in one content file, so you can swap the wording without touching components.
+### Can I use this template for a client project or a commercial release?
+The Euclidean Polymeter Groove Sequencer is a Pro template. Commercial and client use needs Pro, and Pro membership also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0.
 
 ### How do I build an euclidean polymeter groove sequencer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add euclidean-polymeter-groove-sequencer, replace [BRAND], [MODEL_CODE], [DEFAULT_BPM] and [STUDIO_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add euclidean-po
 The Polygroove EP-6 — Euclidean Rhythm Machine case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Euclidean Polymeter Groove Sequencer website template use?
-Euclidean Polymeter Groove Sequencer is a single-page website template tailored for creative tool and interactive demo, built with Tailwind CSS, React, Vite and Canvas and tactile sound and interactive diagram. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Euclidean Polymeter Groove Sequencer is a single-page website template tailored for creative tool and interactive demo, built with React, Tailwind CSS, Vite and Canvas and tactile sound and interactive diagram. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Euclidean Polymeter Groove Sequencer website template free to use?
 Euclidean Polymeter Groove Sequencer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

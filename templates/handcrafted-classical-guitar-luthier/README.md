@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A violin maker's atelier: set BRAND and WORKSHOP_LOC to your bench, then swap the guitar blueprint for a violin outline and the tonewood options for your spruce and maple plates.
-- A classical guitar conservatory: keep the playable nylon-string synth as a practice demo, replace the commission sheet with lesson enquiry details and set QUEUE_WAIT to your term intake.
-- A tonewood supplier: rename SIGNATURE_BUILD to your stocked sets, use the configurator to show Spruce versus Cedar response, and point the allocation form at sample requests.
-- A guitar repair and restoration studio: keep the workshop photography and gallery wall, rewrite MASTER_LUTHIER as your restorer, and replace the commission queue with a repair intake note.
+- A solo classical guitar maker: set BRAND and MASTER_LUTHIER to your name, SIGNATURE_BUILD to your flagship spruce and rosewood spec, and swap the four photographs for your own bench and rosette.
+- A small guitar atelier taking commissions: raise QUEUE_WAIT to your real bench lead time and reword the Commission Bench Allocation sheet around your deposit and consultation steps.
+- A conservatory or music school guitar program: keep the Web Audio string player and configurator as a teaching demo, and change the gallery copy to describe your instrument collection.
+- An acoustic instrument repair shop: reframe the configurator as a restoration spec sheet and rewrite the bracing section around repairs, setups and soundboard work for clients.
 
 ## FAQ
 
-### What does the tonewood and fan-bracing configurator actually change on the guitar luthier site?
-The Tonewood, Fan-Bracing & Scale-Length Configurator redraws a live orthographic guitar blueprint SVG as the visitor picks soundboard wood, bracing pattern and scale length. Choosing Spruce or Western Red Cedar also shifts the brightness of the playable Web Audio nylon-string synth, so the specification is heard as well as seen before a commission request is sent.
+### Can I hear what the guitar sounds like before commissioning one on the Handcrafted Classical Guitar Luthier template?
+Yes. The Handcrafted Classical Guitar Luthier template includes a playable six-string nylon synthesizer built with the Web Audio API. It plays the open strings E2, A2, D3, G3, B3 and E4 plus an arpeggio preview button, and the pluck tone shifts with your choices: Spruce reads brighter and Western Red Cedar reads warmer. It is a browser sketch of string warmth, not a recording of a finished instrument.
 
-### Can visitors really play the nylon-string guitar in the browser?
-Yes. The Handcrafted Classical Guitar Luthier template synthesizes six nylon strings, open E2-A2-D3-G3-B3-E4, with the Web Audio API and adds an arpeggio preview button. No audio files or external services are needed, and the decay and filter cutoff respond to the selected soundboard tonewood and bracing pattern, so Spruce reads brighter and Cedar warmer.
+### How does the tonewood and fan-bracing configurator work on this luthier website?
+The Tonewood, Fan-Bracing and Scale-Length Configurator on the Handcrafted Classical Guitar Luthier template lets a visitor pick a soundboard wood, a fan-bracing pattern and a scale length, then redraws a live orthographic guitar blueprint as an SVG. The same selections feed the nylon-string synthesizer, so the blueprint and the sound change together. It gives guitarists a way to spec a commission without reading a spec sheet.
 
-### How does the commission waitlist work without a backend?
-The Commission Bench Allocation reservation is stored in the browser with localStorage, so a visitor who reserves a bench slot sees the same allocation on return to that device. Nothing is sent to a server, which keeps the site a static build but means reservations stay local. Point the form at your own mailing list or booking tool if you need real submissions.
+### How do I add a commission waitlist or bench reservation to a guitar luthier site built with AI?
+The Handcrafted Classical Guitar Luthier template ships with a Commission Bench Allocation reservation form that saves entries in the visitor's browser through localStorage. To use it for real bookings, point the form at your own inbox or booking service and set QUEUE_WAIT to your actual lead time, such as your bench waitlist. The localStorage copy stays useful as a working preview of the flow.
 
-### Which parts of the luthier site do I edit first for my own workshop?
-Start with the five variables: BRAND, WORKSHOP_LOC, MASTER_LUTHIER, SIGNATURE_BUILD and QUEUE_WAIT. These drive the masthead, hero craft specification and allocation sheet. Then replace the four workshop photographs with your own bench, rosette macro, braced soundboard and gallery wall shots, and rewrite the headlines and paragraphs to match, keeping the same length and tone.
+### What should I change first when adapting the Handcrafted Classical Guitar Luthier template to my own workshop?
+Start with the five variables: BRAND for your workshop name, WORKSHOP_LOC for your location and annual output, MASTER_LUTHIER for the maker, SIGNATURE_BUILD for your flagship tonewood specification, and QUEUE_WAIT for your commission lead time. Then rewrite the headlines and section copy to match, and replace the four studio photographs with your own bench, rosette, bracing and gallery shots.
 
-### Can I use the Handcrafted Classical Guitar Luthier template for a client's workshop site?
-Commercial and client work needs Pro. The Handcrafted Classical Guitar Luthier template is a Pro template, so its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the Handcrafted Classical Guitar Luthier template for a client's luthier or guitar shop website?
+Commercial and client work needs Pro. The Handcrafted Classical Guitar Luthier template is a Pro template: its brief, stack and variables are public, the full prompt is open to Pro members, and Pro also covers source code and commercial use. Free templates' prompts and every DESIGN.md are for personal, non-commercial use only. Each site is built in English.
 
 ### How do I build a handcrafted classical guitar luthier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add handcrafted-classical-guitar-luthier, replace [BRAND], [WORKSHOP_LOC], [MASTER_LUTHIER] and [SIGNATURE_BUILD] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add handcrafted-
 The Serrano Luthiery — Bespoke Concert Instruments case was built by GLM-5.4 in ZCode; the Taller Valen — Concert Classical Guitars case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Handcrafted Classical Guitar Luthier website template use?
-Handcrafted Classical Guitar Luthier is a single-page website template tailored for commission and craft atelier, built with Tailwind CSS, React and Vite and tactile sound, interactive configurator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Handcrafted Classical Guitar Luthier is a single-page website template tailored for commission and craft atelier, built with React, Tailwind CSS and Vite and tactile sound, interactive configurator and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Handcrafted Classical Guitar Luthier website template free to use?
 Handcrafted Classical Guitar Luthier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

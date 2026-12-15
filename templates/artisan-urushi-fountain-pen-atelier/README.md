@@ -68,27 +68,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A bespoke nib meister: set [BRAND] to your workshop, keep the grind and flow options, and point the dossier quote at your own tuning rates.
-- A Kyoto urushi lacquer workshop: set [ATELIER_CITY] to your studio, swap the three gallery plates for your own curing barrels and lacquer recipes.
-- An heirloom stationery house: change [HERO_HEADLINE] to your house line and replace the pen imagery with your writing sets and presentation boxes.
-- A small-batch ebonite turner: set [PEN_BASE] to your entry commission and rewrite the craft protocol stages to match your turning and curing process.
+- A Kyoto nib meister: keep the studio, set BRAND and ATELIER_CITY to your bench, and replace the four grind profiles with the grinds you actually offer.
+- An heirloom stationery house: swap the three presentation editions for your boxed writing sets and set PEN_BASE to your entry commission.
+- A lacquer workshop selling small runs: use the craft protocol section to show your curing stages and point ATELIER_EMAIL at your order desk.
+- A pen collector building a personal showcase: set HERO_HEADLINE to your own collection line and save studio selections to the dossier as your wishlist.
 
 ## FAQ
 
-### What is the Nib Grind & Urushi Layer Studio and what does it actually do?
-The Nib Grind & Urushi Layer Studio is the interactive centerpiece of the Artisan Urushi Fountain Pen Atelier template. A visitor picks a nib grind (Extra-Fine, Medium-Fine, Architect or Cursive Italic), an urushi finish (Aka-Tamenuri, Kuro-Roiro or Ao-Tamenuri) and an ink flow setting, and the page renders a live SVG diagram of the nib tipping contact plus a vertical-versus-horizontal stroke-width calligraphy preview. Coat count, dry barrel weight, muro curing weeks and a bespoke commission quote update with the selection.
+### How does the Nib Grind and Urushi Layer Studio work on the Artisan Urushi Fountain Pen Atelier template?
+The studio lets a visitor pick a nib grind (Extra-Fine, Medium-Fine, Architect or Cursive Italic), an urushi finish (Aka-Tamenuri, Kuro-Roiro or Ao-Tamenuri) and an ink flow setting. It then draws a live SVG nib-tipping diagram and a downstroke-versus-cross-stroke calligraphy sample, and saves the choice with the coat count, barrel weight, curing weeks and commission quote into a Collector Pen Dossier kept in localStorage.
 
-### How does the Collector Pen Dossier save a visitor's choices?
-The Collector Pen Dossier is a slide-over drawer that records each configuration a visitor builds in the Nib Grind & Urushi Layer Studio. Selections persist in the browser's localStorage, so a returning visitor finds their saved grinds, finishes, flow tuning and quote still in the drawer. The template has no backend, so the dossier stays on the visitor's own device and is meant to be paired with the Private Nib-Tuning & Commission Inquiry Band for actual enquiries.
+### Can I use the Artisan Urushi Fountain Pen Atelier prompt for a real pen atelier or a client's workshop brand?
+The Artisan Urushi Fountain Pen Atelier is a Pro template. Its brief, stack and variables are public, the full prompt and the demo source code come with Pro, and commercial or client use needs Pro. Free prompts and DESIGN.md files on VibeFather are for personal, non-commercial use only. Set BRAND, ATELIER_CITY, HERO_HEADLINE, PEN_BASE and ATELIER_EMAIL to the real atelier before publishing.
 
-### Can I change the brand name, atelier city and starting commission price?
-Yes. The Artisan Urushi Fountain Pen Atelier template is driven by variables: [BRAND] sets the atelier name, [ATELIER_CITY] sets the workshop location, [HERO_HEADLINE] sets the hero line, [PEN_BASE] sets the starting commission figure and [ATELIER_EMAIL] sets the commission desk address. The published brief asks you to rewrite every headline, paragraph, label and image to match your own values while keeping the layout, colors, type and motion as described.
+### What should I change first in the Artisan Urushi Fountain Pen Atelier template to make it my own?
+Start with the five variables: BRAND for the atelier name, ATELIER_CITY for the workshop location, HERO_HEADLINE for the opening line, PEN_BASE for the starting commission price and ATELIER_EMAIL for the commission desk address. Then rewrite the hero, the three presentation editions, the four craft protocol stages and the nib profiles so they match your own lacquer recipes and grinding options.
 
-### Can I use the Artisan Urushi Fountain Pen Atelier template for a client's pen business?
-Commercial and client use of the Artisan Urushi Fountain Pen Atelier template requires Pro. Pro templates publish the brief, stack and variables publicly, but the full prompt and the source code of the demos come with Pro membership. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a bespoke pen atelier site you build for a paying client needs the Pro route.
+### Which AI coding tools can build the Artisan Urushi Fountain Pen Atelier template?
+The published prompt has been run in several agents. The demos on the page were built with GLM-5.4 in ZCode, Gemini 4 Neon in Antigravity, Kimi K3.1 Pro in Kimi Code and GPT-6.2 Sol in Codex. You can paste the same prompt into Claude Code, Cursor, Windsurf, GitHub Copilot or Gemini CLI, or add the template with the vibefather add command and edit it from there.
 
-### What sections does the Artisan Urushi Fountain Pen Atelier page include?
-The Artisan Urushi Fountain Pen Atelier is a single landing page with a raw-linen hero around an uncapped aka-tamenuri pen, the interactive Nib Grind & Urushi Layer Studio, a three-plate gallery covering muro curing barrels, a dovetailed paulownia presentation box and an architectural writing desk, an Ebonite Turning & Muro Curing craft protocol with bench and gold-nib macro photography, and a Private Nib-Tuning & Commission Inquiry Band.
+### Where do commission inquiries go on the Artisan Urushi Fountain Pen Atelier template?
+The page ends with a Private Nib-Tuning and Commission Inquiry band that points to the atelier email set in ATELIER_EMAIL, which defaults to a placeholder address. There is no backend, so the inquiry is an email link rather than a stored form. Replace the placeholder with your real commission desk address and keep the Collector Pen Dossier as the place where visitors save their studio selections.
 
 ### How do I build an artisan urushi fountain pen atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisan-urushi-fountain-pen-atelier, replace [BRAND], [ATELIER_CITY], [HERO_HEADLINE] and [PEN_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add artisan-urus
 The Kuro & Urushi — Lacquer Pens case was built by GLM-5.4 in ZCode; the Kuro & Urushi — Lacquer Pens case was built by GPT-6.2 Sol in Codex; the Muro & Ebonite — Kyoto Pens case was built by Gemini 4 Neon in Antigravity; the Kuro & Urushi — Lacquer Pens case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Artisan Urushi Fountain Pen Atelier website template use?
-Artisan Urushi Fountain Pen Atelier is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Artisan Urushi Fountain Pen Atelier is a single-page website template tailored for showcasing work and lead generation, built with React and Tailwind CSS and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Artisan Urushi Fountain Pen Atelier website template free to use?
 Artisan Urushi Fountain Pen Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

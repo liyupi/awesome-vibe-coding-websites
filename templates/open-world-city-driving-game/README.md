@@ -74,27 +74,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A local bakery or flower shop: set BRAND to the shop name, ERRAND to your product, and rewrite the three porch destinations as your regular customers or market stalls.
-- A city tourism board: set DISTRICT to a real neighborhood name, keep the walking and driving loop, and use the porch run to point players at landmarks instead of shops.
-- A game jam or student project: keep the Amber Row Club defaults, rename RACE_NAME to your event, and use the saved best lap as a simple local leaderboard on one device.
-- A car club or driving school: set BRAND to the club, keep the six pool cars and arcade steering, and rewrite the help lines and signs to explain the borrowing rules.
+- A neighborhood car club: set BRAND to your club name, DISTRICT to your streets, and keep the mint-striped pool cars and porch deliveries as the club's evening ritual.
+- A night flower market: set BRAND to the market, ERRAND to flower crates, DISTRICT to Orchid Blocks, and let the dusk-to-night lighting carry the stall run.
+- A city tourism board: rename RACE_NAME to a landmark lap, set DISTRICT to your downtown, and use the six gates as a walking-and-driving tour of local sights.
+- An indie game portfolio piece: keep the default Amber Row Club world, tune TAGLINE to your studio voice, and publish the static build as a playable demo link.
 
 ## FAQ
 
-### What can you actually do in the Open World City Driving Game?
-Open World City Driving Game drops you into a small low-poly district at dusk where you walk the sidewalks, borrow any of six mint-striped pool cars, and take on two errands. You can carry bakery boxes from the club to three shops on a porch run, or drive the Lantern Lap, a six-gate time trial around the outer streets with a par of 52 seconds. A north-up minimap and an evening clock keep the grid readable as the sky moves from lilac dusk to deep night.
+### What do you actually do in the Open World City Driving Game template?
+The Open World City Driving Game template drops the player into a small low-poly city grid at dusk. You walk the sidewalks, borrow any of the six mint-striped pool cars, and pick an errand: carry bakery boxes to three shop porches, or run the Lantern Lap, six gates around the outer streets with a par of 52 seconds. A minimap, evening clock and street lamps keep the grid readable while the sky shifts from lilac dusk to deep night.
 
-### How do I rename the car club, district and race in the Open World City Driving Game template?
-Five variables control the naming: BRAND sets the club or market name on the title card and clubhouse sign, DISTRICT sets the neighborhood, ERRAND sets the lowercase cargo for the porch run, RACE_NAME sets the six-gate lap, and TAGLINE sets the one-sentence deck under the club name. Shop signs, street labels and small props follow that text, while roads, car handling, missions and lighting stay fixed. The night flower market demo shows how far the names can shift.
+### How do I rename the club, district, cargo and race in the Open World City Driving Game?
+The Open World City Driving Game template exposes five variables: BRAND for the club name, DISTRICT for the neighborhood, ERRAND for the porch-run cargo, RACE_NAME for the six-gate lap, and TAGLINE for the line under the club name. Change them and shop signs, street labels and small props follow the new text, while the roads, car handling, missions and lighting stay fixed. The prompt includes a second name set, a night flower market, as a worked example.
 
-### Is there a free 3D driving game template I can build with AI?
-The Open World City Driving Game template is a Pro template on VibeFather, so its full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and commercial or client work needs Pro. The page shows the brief, stack and variables publicly so you can judge the fit before upgrading.
+### Can I ship the Open World City Driving Game as a static site with no server?
+Yes. The Open World City Driving Game template builds to static files with npm run build, so it can sit on any static host with no backend, no account and no downloaded city model. The only saved state is your porch best points, best lap seconds and mute setting, stored locally in the browser. Everything else, including the district, traffic and lighting, is generated in the page when it loads.
 
-### Can I use the Open World City Driving Game for a client project?
-Yes, with Pro. Commercial and client use of VibeFather templates requires Pro membership, which also gives you the full prompt and the source code of the demos. You can rename the club, district, cargo, race and tagline for the client's brand, but the roads, car handling, missions and lighting stay as built. The template ships as static files, so you can hand over a build without a server or account.
+### What controls does the Open World City Driving Game use on a phone versus a keyboard?
+On a desk the Open World City Driving Game uses the keyboard to walk, drive, enter and leave cars, and use doors. On a phone it shows a left stick plus gas, brake and action buttons that can be held together. Pause, help and a sound toggle that starts muted are available in both cases, and reduced motion stops the title camera drift and extra pulses while driving itself stays direct.
 
-### How do I host the Open World City Driving Game and does it need a backend?
-The Open World City Driving Game template builds to static files with Vite and needs no server, account or downloaded city model, so any static host works. Best porch points, best lap seconds and the mute setting persist in the browser's localStorage under a key built from the brand name. The game runs in the browser on a desk or a phone, with keyboard controls on desktop and an on-screen stick plus gas, brake and action buttons on mobile.
+### What should I change first after installing the Open World City Driving Game template?
+Start with the five variables in the content file: set BRAND to your club or market name, DISTRICT to your invented neighborhood, ERRAND to your cargo, RACE_NAME to your lap and TAGLINE to your one-line deck. Then rewrite the shop signs, street labels and board sentences so they match the new names. Keep the coordinates, speeds, colors and gates as they are, because the roads and missions are fixed.
 
 ### How do I build an open world city driving game template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add open-world-city-driving-game, replace [BRAND], [DISTRICT], [ERRAND] and [RACE_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -103,7 +103,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add open-world-c
 The Night flower market case was built by MiniMax M4 in MiniMax Code; the Reed Wharf Car Club case was built by Kimi K3.1 Pro in Kimi Code; the Reed Wharf Car Club case was built by Grok 4.7 in Grok Build; the Night flower market case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Open World City Driving Game template use?
-Open World City Driving Game is a single-page website template tailored for fun & play, built with Three.js and Plain HTML and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Open World City Driving Game is a single-page website template tailored for fun & play, built with Plain HTML and Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Open World City Driving Game template free to use?
 Open World City Driving Game is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -74,27 +74,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hobby supply shop: set BRAND to your store name, point FEATURED_COLLECTION at your starter kits, and replace the catalog with your own products and stock levels.
-- An outdoor gear retailer: set AUDIENCE to hikers and campers, rewrite category descriptions and recommendations for trail gear, and keep the variant and coupon behavior as is.
-- A stationery maker: set CURRENCY to your local currency, swap the studio photography for your paper goods, and use the flash sale for a seasonal bundle.
-- A small retail team testing a storefront: keep the sample catalog to demo search, coupons and multi-store carts to stakeholders before committing to a real checkout.
+- A craft supply marketplace: set BRAND to your shop name and FEATURED_COLLECTION to a seasonal maker collection, then swap the catalog for yarn, paper and tools with size and color variants.
+- An outdoor gear co-op: point AUDIENCE at hikers and campers, rewrite recommendations for trail and camp gear, and group cart lines by each member store's shipping terms.
+- A stationery and desk goods store: use the coupon panels for bundle offers, retheme product photography to paper and pens, and keep the variant picker for notebook sizes and ink colors.
+- A hobby and model shop: set CURRENCY to your local currency, replace the flash sale with a kit-of-the-week story, and rewrite photo reviews for builders and collectors.
 
 ## FAQ
 
-### How do coupons and carts work across stores in the Marketplace Shopping App template?
-The Marketplace Shopping App template keeps one shared marketplace state, so a claimed coupon travels from the storefront into the cart. Each store in the cart gets its own subtotal, coupon eligibility check, discount and shipping line, and the order total is the sum of those. Cart lines and claimed coupons are saved in the browser, and stored quantities are checked against current stock when the page loads.
+### How does the multi-store cart work in the Marketplace Shopping App template?
+The Marketplace Shopping App template groups cart lines by store, so each seller gets its own subtotal, coupon eligibility check, discount and shipping calculation before the shopper reviews the simulated order. Color and size selections resolve to one SKU with its own stock level, and quantities cannot exceed availability. Cart lines and claimed coupons persist in the browser, so a shopper can close the tab and return to the same basket.
 
-### Can I use the Marketplace Shopping App template for a client project?
-Commercial and client use of the Marketplace Shopping App template requires Pro. Pro members get the full prompt, the brief, stack and variables, and the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client build needs Pro before you start.
+### Can I use the Marketplace Shopping App template for a real shop with payments?
+No. The Marketplace Shopping App template ships as a static site with local assets and browser persistence, and checkout is an explicit simulation rather than a payment flow. It is built for showing a complete discovery-to-cart experience on sample data. To take real orders you would need to connect the cart to your own payment and order system, and commercial or client use of the template requires Pro.
 
-### How do I change the products, stores and currency in the Marketplace Shopping App template?
-Every product, store, category, coupon, review and navigation label lives in one content file, so the catalog is swapped in a single place. Set BRAND, TAGLINE, AUDIENCE, FEATURED_COLLECTION and CURRENCY there too, and rewrite the headlines and section copy for the new values. Prices use the chosen currency with integer minor units, so totals and discounts stay correct.
+### What do I need to change first to make the marketplace template my own brand?
+Start with the content variables in the Marketplace Shopping App template: set BRAND to your marketplace name, TAGLINE to your storefront promise, AUDIENCE to who you are selling to, CURRENCY to your display currency, and FEATURED_COLLECTION to the collection that drives the flash sale and discovery story. Then replace the sample products, stores, categories, coupons and reviews so the catalog matches your own sellers.
 
-### Is there a multi-store marketplace template I can build with AI?
-Yes. The Marketplace Shopping App template is a multi-store marketplace built from one published prompt, with a discovery storefront, a product detail view and a seller-grouped cart. Shoppers search with suggestion chips, browse categories, follow a flash sale, claim coupons and pick exact variants. Four live demos were built from it by Kimi K3.1 Pro, DeepSeek V4.1 Flash, MiniMax M4 and GLM-5.4.
+### How do the coupons and flash sale work in the Marketplace Shopping App template?
+Claimed coupons travel from the storefront into the cart in the Marketplace Shopping App template, where each store checks eligibility and applies its own discount line. The flash sale is tied to the featured collection and shows a countdown, with products, prices and promotions all held in the content file. Everything runs locally on sample data, so no backend or external API is involved.
 
-### How do variant stock and cart quantities behave in the Marketplace Shopping App template?
-Color and size selections in the Marketplace Shopping App template resolve to one SKU with its own stock level. Quantity controls stop at the available stock, so a shopper cannot add more than is listed, and the same check runs on saved cart contents at load. Checkout is an explicit simulation against sample data, not a real payment flow.
+### Can I adapt the Marketplace Shopping App template for outdoor gear or hobby supplies instead of home goods?
+Yes. The Marketplace Shopping App template keeps the same commerce behavior while the layout moves from home and lifestyle goods to outdoor gear, stationery or hobby supplies. Change BRAND, AUDIENCE and FEATURED_COLLECTION, then rewrite the catalog, category descriptions, recommendations and promotional copy in the content file. The warm ivory, plum, teal and raspberry palette and the Bricolage Grotesque and Inter type pairing stay as designed.
 
 ### How do I build a marketplace shopping app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add marketplace-shopping-app, replace [BRAND], [TAGLINE], [AUDIENCE] and [FEATURED_COLLECTION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -103,7 +103,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add marketplace-
 The Outdoor and travel case was built by MiniMax M4 in MiniMax Code; the Home and lifestyle case was built by GLM-5.4 in ZCode; the Home and lifestyle case was built by Kimi K3.1 Pro in Kimi Code; the Outdoor and travel case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Marketplace Shopping App template use?
-Marketplace Shopping App is a 3-page website template tailored for selling online, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Marketplace Shopping App is a 3-page website template tailored for selling online, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Marketplace Shopping App template free to use?
 Marketplace Shopping App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

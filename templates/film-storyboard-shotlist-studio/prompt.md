@@ -1,0 +1,37 @@
+# Film Storyboard Shotlist Studio
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+Build an authentic, ultra-tactile Commercial Film Storyboard, Set Blocking & Animatic Shotlist Studio for [BRAND] preloaded with '[PROJECT_TITLE]' ('[ASPECT_FORMAT]', '[DIRECTOR_UNIT]'). Styled like a cinematographer's dark-room slate and storyboard table (`#101215` viewing-room obsidian, `#191C22` slate cards, `#F4F1EA` warm storyboard card paper, `#EAB308` director's clapper amber, `#38BDF8` optical lens FOV cyan, `#F43F5E` camera movement arrow coral), it unites four tightly coupled pre-production tools: (1) **Visual Storyboard Composer & Interactive Frame Sketcher** — edit 6–8 sequenced commercial shots per treatment (with richly composed procedural vector cinematography illustrations already drawn on every frame so frame 1 looks like a real Cannes commercial director's treatment!), draw freehand graphite/amber/cyan annotations or stamp camera pan/dolly/actor arrows directly onto the active frame canvas, toggle Framing Overlays (`2.39:1 Anamorphic`, `16:9`, `9:16`, `Rule of Thirds`, `Golden Spiral`, `Action Safe`), and edit Shot Metadata (Shot Type `WS/MS/CU/ECU/OTS`, Lens `24/35/50/85/135mm`, Movement `Dolly In/Crane/Steadicam/Handheld/Static`, Duration sec, Action Note, Dialogue/SFX Cue); (2) **Synchronized 2D Top-Down Camera & Lighting Blocking Floorplan** — interactive calibrated overhead set grid where directors drag the **Camera Icon** (dynamically casting a geometrically accurate optical **FOV Cone** whose angle widens/narrows live as you switch `24mm` ↔ `135mm`!), drag **Key / Fill / Rim / Practical Lights** (with soft Kelvin tungsten/daylight beam cones), drag **Talent Marks (A/B)** and **Dolly Track Endpoints**; (3) **Interactive Animatic Playback & Storyboard Strip Timeline** — play through the entire sequenced commercial spot at real shot durations (`00:00.0 → 00:30.0`) inside a clean theater letterbox player displaying live storyboard frames, active lens/movement slate HUD, synchronized dialogue/SFX subtitle banner, and click-to-scrub proportional duration strip; and (4) **Master Shotlist Table & Print-Ready Director's Call-Sheet** — sortable/filterable production table grouped by Setup/Lens/Lighting with total runtime & estimated shoot hours, plus 4 complete multi-shot treatments (Night Grand-Tourer 30s Spot, Brutalist Architecture Trailer, Mechanical Horology Macro Film, Nordic Coastal Documentary), 50-step Undo/Redo, and true offline exports (**2x Storyboard Contact-Sheet PNG**, **Blocking Diagram SVG**, JSON production save/load, and **`@media print` Director's Storyboard & Shotlist Call-Sheet PDF**).
+
+- Audience: Film directors, directors of photography, creative agencies, commercial producers, indie filmmakers, and motion designers.
+- Goal: Deliver an extraordinarily authentic director's pre-production suite combining visual storyboard craft, optical top-down camera blocking, and playable animatic pacing.
+- Tone: Cinematographer's dark-room craft: warm storyboard-paper contrast against dark slate chrome, crisp anamorphic framing, authentic optical nomenclature.
+
+## Stack
+- Framework: Vite 5 + React 18 + TypeScript
+- Styling: Tailwind CSS 3.4
+- Libraries: lucide-react (ISC), @fontsource/space-grotesk (OFL-1.1), @fontsource/inter (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './' and build: { sourcemap: false }.
+  - Bundle pure-Latin @fontsource/space-grotesk (500, 600, 700), @fontsource/inter (400, 500, 600), and @fontsource/jetbrains-mono (400, 500) locally in src/main.tsx.
+  - Architect 14+ modular TypeScript files across src/engine/ (storyboardTypes.ts, opticsMath.ts computing true horizontal FOV angle `2 * atan(sensorWidth / (2 * focalLength))` for 35mm full-frame 24/35/50/85/135mm lenses & total runtime/shoot-day estimator, vectorFrames.ts rich multi-layer procedural SVG cinematography art scenes for every preset shot so boards look genuinely hand-illustrated in moody graphite/charcoal/amber tones!), src/presets/ (treatments.ts with 4 complete 6–8 shot commercial film treatments with authentic blocking coordinates, lighting setups, dialogue/SFX cues & zero calendar dates), src/store/ (boardStore.ts with 50-step undo/redo & localStorage), src/components/ (TopBar.tsx, FrameEditorStage.tsx with interactive SVG/Canvas freehand sketch + arrow stamp layer & aspect guides, TopDownBlockingFloorplan.tsx draggable camera/lights/talent with accurate FOV cone, AnimaticPlayerView.tsx, ShotlistTableView.tsx, TimelineStrip.tsx, ShotInspectorRail.tsx), and src/exporters/ (exportStoryboard.ts).
+  - Open directly in `Director Split View`: prominent 2.39:1 Active Storyboard Frame with subtle charcoal/amber cinema art + Rule-of-Thirds overlay on the left-center, synchronized Top-Down Camera/Lighting Blocking Floorplan right beside it, Shot/Lens Inspector on the right, and the horizontal proportional Animatic Storyboard Strip docked across the bottom with a bold `▶ Play Animatic` button!
+  - Implement full offline exports: 2x Storyboard Contact-Sheet `.png` (rendering 3×2 grid of framed shots with shot numbers, lens specs, durations & action notes via Canvas2D!), Top-Down Set Blocking `.svg`, JSON production file save/load, and `@media print` Director's Shotlist & Call-Sheet PDF.
+  - Verify thoroughly in Playwright at 1440x900, 1920x1080, 390x844 mobile, and prefers-reduced-motion across all 4 film treatments, sketching on a frame, dragging the Camera & switching `24mm → 85mm` on the Blocking Floorplan, playing the Animatic, Shotlist Table view, and PNG/PDF exports with zero console errors.
+
+## Variables
+- [BRAND] — Pre-production studio name (default: "FrameDeck"). Invented filmmaking storyboard tool name
+- [PROJECT_TITLE] — Default film treatment (default: "Nocturne GT — 30s Commercial"). Initial loaded commercial film title
+- [ASPECT_FORMAT] — Cinema aspect & fps badge (default: "2.39:1 Anamorphic · 24 fps"). Format & frame-rate badge
+- [DIRECTOR_UNIT] — Production unit label (default: "Unit A · Pre-Production"). Production slate label (no calendar dates)
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/film-storyboard-shotlist-studio in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/film-storyboard-shotlist-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/film-storyboard-shotlist-studio · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

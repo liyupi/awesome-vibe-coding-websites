@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A chef-founder opening a tasting-menu counter: set BRAND and CHEF_NAME, then replace the nine-course arc with your own seasonal menu and pacing.
-- A boutique hospitality group pitching a second venue: keep the unit economics simulator and swap the capital allocation waterfall for your build-out budget.
-- A sommelier-led wine bar with food: rewrite the cellar and pairing slide around your glassware program and zero-proof list, and adjust the pairing attach rate.
-- A culinary concept developer raising from private investors: change CONTACT_EMAIL and the offering structure slide to match your raise, then export the deck to PDF.
+- A chef-founder opening a tasting-menu room: set BRAND to the restaurant name, CITY_LOCATION to the neighborhood, and SEAT_COUNT to your real counter capacity so the simulator starts from honest numbers.
+- A boutique hospitality group pitching a second venue: keep the capital allocation and offering structure slides, and rewrite the leadership slide for your beverage director and general manager.
+- A sommelier-led wine bar: reframe slide 06 around your by-the-glass program, adjust the pairing attach rate slider range, and replace the cellar photograph with your own glassware shot.
+- A culinary consultant building a concept deck for a client: set CONTACT_EMAIL to the client's investor relations address and rewrite the milestones slide for their pre-opening phases.
 
 ## FAQ
 
-### How does the Seat-Turn & Unit Economics simulator on the Fine Dining Culinary Concept Deck work?
-The Fine Dining Culinary Concept Deck includes a live slide where you drag sliders for counter seats, tasting price, pairing attach rate and service nights per week. Annual gross revenue, prime cost, annual EBITDA and investor payback months recalculate as you move them, and a stacked bar chart redraws the revenue mix. Presenters can adjust assumptions during an investor conversation instead of showing a fixed table.
+### How does the interactive unit economics simulator in the Fine Dining Culinary Concept Deck work?
+Slide 07 of the Fine Dining Culinary Concept Deck has live sliders for counter seats (10 to 20), tasting price ($180 to $320), pairing attach rate (40% to 85%) and service nights per week (4 to 6). Moving them recalculates annual gross revenue, prime cost percentage, annual EBITDA and investor payback months, and redraws a stacked bar showing the revenue mix. Set the defaults in the content file to match your own concept before you pitch.
+
+### What do I need to change to turn this deck into my own restaurant's investor pitch?
+Replace the five variables in the content file: BRAND, CITY_LOCATION, CHEF_NAME, SEAT_COUNT and CONTACT_EMAIL. Then rewrite the copy on all 12 slides to match your concept, swap the four culinary photographs for your own, and set the simulator defaults to your real seat count, tasting price, pairing attach rate and service nights. Keep the layout, palette and keyboard navigation as they are.
+
+### Can I export the Fine Dining Culinary Concept Deck as a PDF for investors?
+Yes. The Fine Dining Culinary Concept Deck includes print styles that output exactly one clean 16:9 slide per page, with the navigation controls and progress rail hidden. Use your browser's print dialog and save as PDF. The 12 slides come out in order at 16 by 9 inches, so you can email the deck to investors or hand it out as a leave-behind after a private tasting.
+
+### What keyboard and presenter controls does the Fine Dining Culinary Concept Deck include?
+The Fine Dining Culinary Concept Deck supports Left and Right arrows, Space, Home and End for slide movement, plus touch swipe on phones and tablets. Press G for a thumbnail grid of all 12 slides, N for speaker notes with a live timer, and F for fullscreen. A bottom progress rail shows where you are. That makes it usable on a laptop in a meeting or on a tablet at the pass.
 
 ### Can I use the Fine Dining Culinary Concept Deck for a client's restaurant pitch?
-The Fine Dining Culinary Concept Deck is a Pro template, so client work and commercial use are covered by Pro access. Pro unlocks the full prompt and the source code of the demos, which means you can rebrand it for a restaurant client, change the financial defaults and host the exported build. The free DESIGN.md and free template prompts are licensed for personal, non-commercial use only.
-
-### How do I turn the Fine Dining Culinary Concept Deck into a PDF I can send to investors?
-The Fine Dining Culinary Concept Deck is built for print: its print styles set a 16:9 page size and place exactly one slide per page with the navigation controls hidden. Open the built site in a browser, choose print, and save as PDF. The result is a clean slide-per-page document you can email to investors or attach to a fundraising memo.
-
-### What do I need to change first in the Fine Dining Culinary Concept Deck to match my restaurant?
-Start with the five variables: set BRAND to your restaurant name, CHEF_NAME to your chef-founder, SEAT_COUNT to your counter capacity, CITY_LOCATION to your neighborhood and city, and CONTACT_EMAIL to your investor contact. Then rewrite the tasting-menu progression, the sourcing network and the capital allocation figures so they match your real build-out. All copy sits in one content file, so the swaps stay contained.
-
-### Does the Fine Dining Culinary Concept Deck include speaker notes and a presentation timer?
-The Fine Dining Culinary Concept Deck includes a speaker notes panel with a live timer, opened during a pitch with the N key. You can jump between slides with the arrow keys, Space, Home and End, swipe on a touch screen, open the G thumbnail grid to jump to any slide, and press F for fullscreen. A bottom progress rail shows where you are in the 12 slides.
+The Fine Dining Culinary Concept Deck is a Pro template, so commercial and client work needs a Pro membership. Pro members see the full prompt and get the source code of the demos, which is what you need to rebrand the deck for a client's venue and rebuild it. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only.
 
 ### How do I build a fine dining culinary concept deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fine-dining-culinary-concept-deck, replace [BRAND], [CITY_LOCATION], [CHEF_NAME] and [SEAT_COUNT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add fine-dining-
 The Soraia Table — Coastal Kaiseki Deck case was built by MiniMax M4 in MiniMax Code; the Hearth & Marrow — Tasting Room Pitch case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Fine Dining Culinary Concept Deck template use?
-Fine Dining Culinary Concept Deck is a single-page website template tailored for fundraising & pitches and pitch deck, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Fine Dining Culinary Concept Deck is a single-page website template tailored for fundraising & pitches and pitch deck, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Fine Dining Culinary Concept Deck template free to use?
 Fine Dining Culinary Concept Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

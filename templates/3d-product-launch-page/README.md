@@ -18,7 +18,7 @@ To adapt the page, change the brand, product name, product type, price, ship win
 |---|---|
 | Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Text Animation, 3D / WebGL |
 | Stack | Vite 5 + TypeScript + three.js + Vanilla CSS + three + gsap + lenis |
 | Pages | 1 |
@@ -82,27 +82,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A small hardware startup: set BRAND and PRODUCT_NAME to your device, use PRICE and SHIP_WINDOW for the preorder block, and rewrite the four chapters around your product's real use cases.
-- A crowdfunding campaign: point AUDIENCE at your backers, replace the spec sheet rows with campaign figures, and reshape the lamp constants into your reward product.
-- A product designer launching a reading lamp: keep the Focus and Night chapters, swap Warm and Rhythm for your own light modes, and change the color stops to your finishes.
-- A grow-light maker: set PRODUCT_TYPE to indoor grow light, reshape the lamp into a bar fixture, and rewrite the spec sheet around spectrum and coverage.
+- A hardware startup launching a first device: set BRAND and PRODUCT_NAME, rewrite the four chapters around your own features, and put your real preorder price and SHIP_WINDOW in the hero and preorder block.
+- A crowdfunding campaign for a desk accessory: swap the lamp constants into your object, keep the spec sheet hairline rows, and use the live readout to show a number that matters to backers.
+- An industrial design studio pitching a concept: set AUDIENCE to the client's buyers, rewrite each chapter as a design decision, and let the color shifts carry the mood instead of photos.
+- A maker selling a small run of lamps: change PRODUCT_TYPE to your fixture, adjust the color stops to your finish options, and replace the preorder copy with your reservation terms.
 
 ## FAQ
 
-### How do I change the lamp on the 3D Product Launch Page into a different product?
-The lamp on the 3D Product Launch Page is built in three.js from short, commented constants, so you reshape it by editing the geometry values rather than replacing a model file. You can turn the desk lamp into a grow light, a studio key light or a reading lamp, then adjust the color stops to match. The layout and scroll choreography stay as they are.
+### What can I change on the 3D Product Launch Page without touching the 3D scene?
+The 3D Product Launch Page keeps all copy and variable values in one content file. Change BRAND, PRODUCT_NAME, PRODUCT_TYPE, PRICE, SHIP_WINDOW and AUDIENCE there, then rewrite the hero line, the four feature chapters, the spec sheet rows and the preorder block to match. The lamp geometry, camera poses and layout stay as they are unless you want to edit the scene.
 
-### What can I customize on the Lumen Drift launch page before publishing?
-The 3D Product Launch Page keeps all copy and variables in one content file: BRAND, PRODUCT_NAME, PRODUCT_TYPE, PRICE, SHIP_WINDOW and AUDIENCE. Change those six values, then rewrite the four chapter texts (Focus, Warm, Night, Rhythm), the spec sheet rows and the preorder block to fit your product. The layout, type, colors and scroll motion stay as described.
+### Can I turn the 3D lamp into a different product, like a grow light or a reading lamp?
+Yes. The 3D Product Launch Page builds its lamp procedurally in three.js from primitives, with no model files or textures, and the geometry and color stops are short commented constants. Reshaping it into a grow light, a studio key light or a reading lamp does not change the layout. One live demo already renders an indoor grow light instead of a desk lamp.
 
-### Can I use the 3D Product Launch Page for a client project or a crowdfunding campaign?
-The 3D Product Launch Page is a Pro template: commercial and client use needs Pro, which also gives you the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are for personal, non-commercial use only. Small hardware teams, crowdfunding campaigns and product designers are the intended audience for the preorder page.
+### How does the lamp animation work as visitors scroll?
+The 3D Product Launch Page uses a keyframe table where each section has a lamp pose, a camera position and a light color. GSAP ScrollTrigger interpolates between them while Lenis adds inertial scrolling. As the visitor moves through the four chapters, the lamp turns on its base, bends at both hinges and tilts its head, and its light shifts between cool white, amber and violet.
 
-### How does the lamp move and change color as I scroll the launch page?
-The 3D Product Launch Page uses a keyframe table where each section has a pose, a camera position and a light color. GSAP ScrollTrigger interpolates between those keyframes as you scroll through the four chapters, and Lenis provides the inertial scrolling. The lamp turns on its base, bends at both hinges and tilts its head, while the light shifts between cool white, amber and violet.
+### What is included with the 3D Product Launch Page template?
+The 3D Product Launch Page is a Pro template, so it shows the brief, stack and variables publicly and gives Pro members the full prompt plus the source code of the demos. The page itself is a single landing page: a hero, four feature chapters, a spec sheet and a preorder call to action, all built with Vite, TypeScript, three.js, GSAP and Lenis.
 
-### What happens to the 3D animation when a visitor has reduced motion turned on?
-With reduced motion enabled, the 3D Product Launch Page skips the scroll animation and jumps to each pose instead. Visitors still see the lamp in the correct position and color for every chapter, along with the copy, spec sheet and preorder block. The live readout in the corner and the UI accents that follow the lamp's light color remain in place.
+### How do I adapt the 3D Product Launch Page for a crowdfunding campaign?
+Set BRAND, PRODUCT_NAME, PRODUCT_TYPE, PRICE, SHIP_WINDOW and AUDIENCE in the content file, then rewrite the chapter copy so each of the four chapters shows a different use of the product. Keep the spec sheet concrete, since backers read it closely, and point the preorder block at your campaign. The preorder UI is static, so connect it to your own signup or checkout.
 
 ### How do I build a 3D product launch page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-product-launch-page, replace [BRAND], [PRODUCT_NAME], [PRODUCT_TYPE] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -111,7 +111,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-product-l
 The Smart desk lamp case was built by MiniMax M4 in MiniMax Code; the Smart desk lamp case was built by GLM-5.4 in ZCode; the Indoor grow light case was built by Gemini 4 Carbon in Cursor; the Smart desk lamp case was built by Kimi K3.1 Pro in Kimi Code; the Smart desk lamp case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Product Launch Page website template use?
-3D Product Launch Page is a single-page website template tailored for product launches, built with GSAP, Three.js and Plain HTML and scroll animation, text animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Product Launch Page is a single-page website template tailored for product launches, built with GSAP, Plain HTML and Three.js and scroll animation, text animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Product Launch Page website template free to use?
 3D Product Launch Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

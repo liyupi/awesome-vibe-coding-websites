@@ -12,7 +12,7 @@ Feature Release Announcement Card Studio is an offline visual-asset workstation 
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Bold](../../styles/bold.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md), [Bold](../../styles/bold.md) |
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A developer-tool startup: set BRAND to your product, DEFAULT_VERSION to your release tag, and pick the Terminal CLI frame for shipping notes.
-- An indie hacker launching a side project: use the 4:5 portrait card with the Warm Sunset backdrop and one feature highlight per post.
-- A product marketer running a changelog: save a preset per sprint, swap the Speed Benchmark labels to your own before-and-after metric, and export for the feed.
-- A dev advocate writing release threads: fill three feature bullets, copy the highlights as Markdown, and pair the exported 16:9 card with the post.
+- A developer-tool startup shipping weekly: set BRAND and DEFAULT_VERSION to your product and release number, then pick the Terminal CLI frame for deploy-heavy notes.
+- An indie hacker launching on social feeds: use the 4:5 Portrait Feed ratio, a Warm Sunset Gradient backdrop and the Speed Benchmark frame to lead with a before and after metric.
+- A product marketer writing changelog digests: keep the Editorial Light preset, swap the three feature highlights for your shipped items and copy them out with Copy Highlights Markdown.
+- A dev advocate presenting at a meetup: choose the Midnight Slate Blueprint backdrop with the Browser UI frame and set DEFAULT_HANDLE to your docs or release notes URL.
 
 ## FAQ
 
-### How does the Feature Release Announcement Card Studio export a 2x PNG without a server?
-The Feature Release Announcement Card Studio draws the full card onto an offscreen HTML5 Canvas 2D at double the preview size, then downloads the result as a PNG. Every backdrop gradient, grid line, mockup frame and text block is drawn procedurally with self-hosted fonts, so no external images are loaded and the canvas stays untainted. The export runs entirely in the browser and works offline.
+### How do I export a 2x PNG release card from the Feature Release Announcement Card Studio?
+Set the version pill, headline, feature highlights, backdrop and mockup frame in the left editor rail, then click Export 2x PNG in the top toolbar or the stage action bar. The studio redraws the whole card onto a high-DPI HTML5 Canvas 2D at 1600 x 900 for 16:9 or 1080 x 1350 for 4:5 and downloads the file directly, with no server call and no watermark.
 
-### What can I customize on the release card before exporting it?
-The Feature Release Announcement Card Studio exposes the product brand, version pill, headline, footer URL and three feature highlight bullets in the left editor rail. You also pick a mockup frame (Browser UI, Terminal CLI or Speed Benchmark), one of six studio backdrops, a brand accent color, and toggle grid texture or subtle glow. Aspect ratio switches between 16:9 widescreen and 4:5 portrait, and the artboard updates live.
+### What can I change in the card before I export it?
+The Feature Release Announcement Card Studio exposes the product brand, version pill, headline, footer URL, three feature highlight bullets, six studio backdrops, brand accent color swatches, grid texture and glow toggles, and three code-drawn mockup frames: Browser UI, Terminal CLI and Speed Benchmark. The prompt variables BRAND, DEFAULT_VERSION, DEFAULT_HEADLINE and DEFAULT_HANDLE set the starter values your AI agent writes into the template.
 
-### Is there a free AI template for making SaaS changelog and launch graphics?
-Yes. The Feature Release Announcement Card Studio is a free template on VibeFather, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can build it with an AI coding agent and export as many 2x PNG release cards as you like. Commercial or client work needs a VibeFather Pro license.
+### Is the Feature Release Announcement Card Studio template free to use?
+The Feature Release Announcement Card Studio prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial work, client projects and the demo source code need a VibeFather Pro license. You can add the template to a project with npx vibefather add feature-release-announcement-card-studio and run it locally with npm install.
 
-### How do I change the default product name and version badge in the studio?
-The Feature Release Announcement Card Studio ships with prompt variables for BRAND, DEFAULT_VERSION, DEFAULT_HEADLINE and DEFAULT_HANDLE. Set them before or after building: the defaults are OrbitShip, v2.4 SHIP LOG, Zero-Config Preview Environments and orbitship.io/releases. Rewrite the starter presets and any copy that references the old values so the Major Launch, CLI Speed Drop and Editorial Light presets match your product.
+### How do I keep my release card branding consistent across sprints?
+Save your configured card with the Save Preset button and it persists in localStorage, then reload it in one click from the saved release presets strip below the live stage. The studio also ships three built-in starter presets, Major Launch, CLI Speed Drop and Editorial Light, so a team can settle on one backdrop, accent color and mockup frame and reuse it for every changelog post.
 
-### Can I save my release card designs and reuse them for the next feature drop?
-The Feature Release Announcement Card Studio keeps saved announcement presets in localStorage, shown in a strip below the live artboard. Save a configuration once, then reload it in one click for the next sprint and delete drafts you no longer need. This keeps version pills, accent colors and backdrops consistent across releases, though presets live in that browser rather than a shared account.
+### Can I switch the release card between a wide changelog image and a portrait social post?
+Yes. The segmented aspect ratio toggle in the top toolbar switches between 16:9 Social / Changelog at 1600 x 900 and 4:5 Portrait Feed at 1080 x 1350, and the stage redraws the card instantly with a dimension readout. The exported 2x PNG matches whichever ratio is active, so one card configuration covers both a changelog embed and a portrait feed post.
 
 ### How do I build a feature release announcement card studio website template with AI?
 Copy the prompt from this page or run npx vibefather add feature-release-announcement-card-studio, replace [BRAND], [DEFAULT_VERSION], [DEFAULT_HEADLINE] and [DEFAULT_HANDLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add feature-release-announc
 The VectorPulse — Changelog Graphic Maker case was built by GLM-5.4 in ZCode; the OrbitShip — Release Card Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Feature Release Announcement Card Studio website template use?
-Feature Release Announcement Card Studio is a single-page website template tailored for personal branding and product launches, built with Tailwind CSS and React and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Feature Release Announcement Card Studio is a single-page website template tailored for product launches and personal branding, built with React and Tailwind CSS and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Feature Release Announcement Card Studio website template for a client or a business?
 The Feature Release Announcement Card Studio website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

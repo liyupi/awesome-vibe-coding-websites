@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo fasting coach: set BRAND to your practice name, keep the 16:8 Lean protocol as the default, and rewrite the stage copy to match your own program's language.
-- A circadian health newsletter: use the 13h Circadian preset as DEFAULT_PROTOCOL and point the STREAK_BADGE at your community's current challenge.
-- A hydration-first wellness app: raise HYDRATION_GOAL to your target, keep the electrolyte glass tracker prominent, and adjust the amber eating window color to your brand.
-- A founder-focused focus routine: rename the metabolic stages around daytime mental clarity and set the default window to match a working day's eating schedule.
+- A circadian health coach: set BRAND to your practice name, make 13h Circadian the DEFAULT_PROTOCOL, and rewrite the Stages tab copy around daylight alignment for clients.
+- A wellness startup founder: set BRAND and BRAND_SLUG to your app, set HYDRATION_GOAL to your electrolyte target, and keep the 14-day bar chart as the History tab.
+- A personal trainer adding a fasting companion: set DEFAULT_PROTOCOL to 16:8 Lean, tune STREAK_BADGE to your challenge name, and point the water tracker at your group goal.
+- A clinical nutrition educator: set BRAND to your program, use 18:6 Deep as the default window, and rewrite the metabolic milestone labels in plain teaching language.
 
 ## FAQ
 
-### How does the fasting window tracker know which metabolic phase I'm in?
-The Circadian Fasting Window Tracker compares the live elapsed time of your current fast against four milestones: 0–4h Digestive Rest, 4–12h Glycogen Draw, 12–16h Fat Oxidation, and 16h+ Cellular Renewal. The metabolic progress ring shows elapsed hours and minutes plus the remaining window countdown, and the stage label updates as your fast crosses each threshold, so you always see where you are without doing the math.
+### How does the Circadian Metabolic Progress Ring work in the Circadian Fasting Window Tracker?
+The Circadian Fasting Window Tracker shows a live ring that counts elapsed fasting hours and minutes against your active window, with the remaining countdown beside it. As time passes, the ring moves through four metabolic milestones: 0–4h Digestive Rest, 4–12h Glycogen Draw, 12–16h Fat Oxidation and 16h+ Cellular Renewal. You start or end a fast with one tap, and the ring updates every second from real timestamp differences.
 
-### Can I change the fasting protocol or start time after I begin a fast?
-Yes. The Circadian Fasting Window Tracker includes four preset protocols — 13h Circadian, 16:8 Lean, 18:6 Deep, and 20:4 Extended — and an editable start time. You can switch the active protocol or adjust when the fast began, and the ring, countdown and metabolic milestones recalculate from the new timestamps. Start Fast and End Fast are single-tap controls, and your state is saved in localStorage so it survives a page reload.
+### Can I change the fasting protocol from 16:8 to 18:6 or 20:4?
+Yes. The Circadian Fasting Window Tracker includes four preset protocols: 13h Circadian, 16:8 Lean, 18:6 Deep and 20:4 Extended. Pick a preset and the metabolic ring, remaining countdown and milestone labels adjust to that window length. The default protocol comes from the DEFAULT_PROTOCOL variable, which you set to your own ratio and start-to-end times when you build the template.
 
-### Does the water and electrolyte tracker count toward my hydration goal?
-The electrolyte and water glass tracker logs each glass with one tap and shows your progress against the daily hydration target set in the HYDRATION_GOAL variable, which defaults to 8 Glasses · Zero-Calorie Electrolytes. The tracker is a simple counter rather than a nutrition calculator, so it records how many glasses you have logged today and resets with your day, keeping the app focused on fasting windows and hydration rather than detailed food logging.
+### How do I track water and electrolytes in this fasting app template?
+The Circadian Fasting Window Tracker has a one-tap Electrolyte and Water Glass Tracker. Each tap logs a glass, and the widget subtitle comes from the HYDRATION_GOAL variable, set by default to 8 Glasses · Zero-Calorie Electrolytes. Change that variable to your own daily target and wording. Logged glasses and fast history are saved in the browser with localStorage, so the app keeps state between visits without a backend.
 
-### Where is my fasting history stored, and will I lose it if I close the app?
-The Circadian Fasting Window Tracker stores your fast state, start time, protocol and the 14-day fasting duration bar chart in your browser's localStorage under a key prefixed with the BRAND_SLUG value. Closing the tab or reloading the page keeps your data on that device and browser. Because there is no backend or account system, history does not sync between devices, and clearing site data in your browser will remove the stored fasts.
+### Can I use the Circadian Fasting Window Tracker template for a client's wellness app?
+Commercial and client use of the Circadian Fasting Window Tracker requires Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and Pro includes the source code of the demos. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only. With Pro, set the BRAND, BRAND_SLUG, DEFAULT_PROTOCOL, HYDRATION_GOAL and STREAK_BADGE variables to your client's app.
 
-### Can I use the Circadian Fasting Window Tracker for a client's wellness brand?
-Commercial and client use of the Circadian Fasting Window Tracker requires Pro. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. For a client build, set BRAND and BRAND_SLUG to their name and handle so their localStorage keys and copy are their own.
+### What should I change first when adapting the Circadian Fasting Window Tracker?
+Start with the BRAND and BRAND_SLUG variables so the app name and localStorage key prefix match your product, then set DEFAULT_PROTOCOL to the fasting ratio and start-to-end times you want active on first load. Update HYDRATION_GOAL and STREAK_BADGE to your own hydration target and streak wording, and rewrite the Timer, Stages and History tab copy to match. Keep the layout, colors and motion as described.
 
 ### How do I build a circadian fasting window tracker website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add circadian-fasting-window-tracker, replace [BRAND], [BRAND_SLUG], [DEFAULT_PROTOCOL] and [HYDRATION_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add circadian-fa
 The SolFast — Circadian Fasting & Hydration PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Circadian Fasting Window Tracker website template use?
-Circadian Fasting Window Tracker is a single-page website template tailored for habit tracker and health, built with Tailwind CSS, React and Vite and micro-interactions, local storage and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Circadian Fasting Window Tracker is a single-page website template tailored for habit tracker and health, built with React, Tailwind CSS and Vite and micro-interactions, local storage and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Circadian Fasting Window Tracker website template free to use?
 Circadian Fasting Window Tracker is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -15,8 +15,8 @@ The default content follows Nookline, a client approval workspace for creative s
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 4 + motion + lucide-react |
 | Pages | 1 |
@@ -66,27 +66,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A fintech onboarding tool: set BRAND to your platform, rewrite the nine tour steps around account setup and verification, and point PRIMARY_CTA at a demo request.
-- An indie analytics product: keep the chapter tabs but swap the sample projects for your dashboards, and rewrite tooltips to explain each chart and filter.
-- A B2B scheduling SaaS: change PRODUCT to scheduling, replace the approval workflow with booking steps, and set PRIMARY_CTA to a free trial signup.
-- A property-care service: follow the alternate residential case, rename chapters to service visits and reports, and rewrite sample data for maintenance jobs.
+- A project management SaaS: set PRODUCT to task tracking, rename the three chapters to planning, execution and review, and rewrite the nine steps and tooltips around your real board.
+- An indie analytics tool: keep the ink canvas, swap the sample projects for dashboards, and point the hotspots at charts, filters and saved reports your audience recognizes.
+- A property care service: follow the alternate residential case, set AUDIENCE to homeowners, and rewrite the workflow chapters around booking, inspection and follow-up.
+- A product marketer's launch page: use the chapter completion panels for feature announcements and set PRIMARY_CTA to a demo request that opens the local dialog.
 
 ## FAQ
 
-### What is the Interactive Product Tour Page template and what does it include?
-The Interactive Product Tour Page template is a single-page SaaS site built around a working, code-drawn product demo. It includes a split hero with a guided workspace, three chapter tabs covering nine steps, anchored hotspots, masked spotlights, tooltips, progress controls, optional autoplay, and a conversion prompt after each chapter. Below the tour sit chapter cards, a decision-trail feature section, practical FAQs, and a final call to action.
+### How does the interactive product tour work for a visitor?
+The Interactive Product Tour Page template places a complete code-drawn workspace beside the hero copy. Visitors move through three chapter tabs and nine focused steps, each anchored to a hotspot on the interface with a short tooltip, a masked spotlight and progress controls. They can click, tap or use the keyboard, let autoplay run, or jump straight to the chapter they care about, then respond to a conversion prompt after every chapter.
 
-### How do I change the Nookline demo content to my own SaaS product?
-Set the four variables BRAND, PRODUCT, AUDIENCE, and PRIMARY_CTA in the prompt to your own values, then rewrite every interface label, tour step, sample project, tooltip, and call to action to match your workflow. All visitor-facing strings are centralized in one content file, so you can swap copy without touching the tour logic or the code-drawn application scenes.
+### Can I change the product and workflow the tour demonstrates?
+Yes. The Interactive Product Tour Page template centralizes everything in four variables: BRAND, PRODUCT, AUDIENCE and PRIMARY_CTA. The default content follows Nookline, a client approval workspace for creative studios, and the interface labels, chapter steps, sample projects and calls to action are all kept in one content file so you can rewrite them for your own product without touching the layout, colors, type or motion.
 
-### Can I use the Interactive Product Tour Page template for a client project?
-Commercial and client use of the Interactive Product Tour Page template requires Pro. Pro members see the full prompt, the brief, stack, and variables publicly, and receive the source code of the demos. The free DESIGN.md files and free templates' prompts are licensed for personal, non-commercial use only.
+### What should I change first to adapt the tour to my SaaS product?
+Start with the four variables, then rewrite the three chapters and nine steps so each step points at a real element of your product's workflow. Update the interface labels and sample projects inside the code-drawn app so the demo matches what prospects will see after signup, and keep the tooltips short. The decision-trail feature section, FAQs and final call to action should follow the same product language.
 
-### Which AI coding tools can build the Interactive Product Tour Page?
-The Interactive Product Tour Page demos were built by Kimi K3.1 Pro in Kimi Code and by DeepSeek V4.1 Flash in DeepSeek Harness. You can also paste the published prompt into Claude Code, Codex, Cursor, GitHub Copilot, Windsurf, or Gemini CLI. The prompt specifies Vite, React, TypeScript, Tailwind CSS, Motion, and Lucide icons, and asks for a static build with no backend.
+### Does the tour require a backend or external services?
+No. The Interactive Product Tour Page template is a static build with no backend, no server code and no external APIs. The conversion dialog is a native dialog element with labelled fields, Escape dismissal and a local success state, and form values are not transmitted or persisted. Fonts and every other asset are kept local, so the page can be hosted as static files from the build output.
 
-### How does the guided tour work for visitors using touch or keyboard?
-The Interactive Product Tour Page template supports mouse, touch, and keyboard interaction across all nine steps. Visitors can move through the three chapter tabs manually or turn on optional autoplay, and each chapter ends with a recap and a conversion prompt. On mobile, the guidance moves below the interface so the demo stays readable instead of shrinking into a tiny desktop mockup.
+### Can I use the Interactive Product Tour Page for client work?
+The Interactive Product Tour Page template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only, so repositioning this tour for a paying client needs the Pro license.
 
 ### How do I build an interactive product tour page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add interactive-product-tour-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [PRIMARY_CTA] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -95,7 +95,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add interactive-
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Creative client approvals case was built by Kimi K3.1 Pro in Kimi Code; the Residential property care case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Interactive Product Tour Page website template use?
-Interactive Product Tour Page is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interactive Product Tour Page is a single-page website template tailored for product launches and lead generation, built with React, Tailwind CSS and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Interactive Product Tour Page website template free to use?
 Interactive Product Tour Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

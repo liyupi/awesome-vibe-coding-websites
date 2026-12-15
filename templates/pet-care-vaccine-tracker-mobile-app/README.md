@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A veterinary clinic: set [PRIMARY_VET] and [EMERGENCY_PHONE] to your practice, then rewrite the vaccine ledger around your own core and preventive care schedule.
-- A pet-sitting service: keep the multi-pet switcher and daily checklist, and turn the editable care notes into sitter handover notes for each client household.
-- A pet wellness subscription brand: set [BRAND] and [SUPPORT_EMAIL] to your company, and swap the studio portraits for your own product and pet photography.
-- A multi-pet household: set [HOUSEHOLD_NAME] to your family label, replace the three sample pets with your own, and add weigh-ins so the SVG weight chart tracks each animal.
+- A solo pet parent: set HOUSEHOLD_NAME to your own household, keep one pet in the switcher and trim the vaccine ledger to your clinic's schedule.
+- A veterinary clinic: set PRIMARY_VET and EMERGENCY_PHONE to your practice, rewrite the reminder labels for your vaccine protocol and point SUPPORT_EMAIL at your front desk.
+- A pet-care subscription brand: set BRAND to your service, rename the Daily routines to your delivery and walk offerings, and use the care notes for sitter handoffs.
+- A multi-pet foster household: add each foster through the Add Pet modal, use allergy tags for diet needs and keep sitter notes current for handovers.
 
 ## FAQ
 
-### Can I use the Pet Care Vaccine Tracker Mobile App for a real pet-care business or a client project?
-The Pet Care Vaccine Tracker Mobile App template is a free template, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work, such as a pet wellness startup or a vet companion app, needs Pro, which also includes the demo source code. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members.
+### How do I change the pets, vaccines and vet details in the Pet Care Vaccine Tracker Mobile App?
+The Pet Care Vaccine Tracker Mobile App keeps all copy and sample data in one content file, so you swap the three starter pets (Milo, Nori, Pippa), their vaccine and flea records, weight histories and daily routines in one place. Set BRAND, HOUSEHOLD_NAME, PRIMARY_VET, EMERGENCY_PHONE and SUPPORT_EMAIL to your own values, then rewrite every headline and label to match. Keep the same length and tone so the layout holds.
 
-### How do I change the pet names, vet clinic and emergency phone in the Pet Care Vaccine Tracker Mobile App?
-Edit the variables in the Pet Care Vaccine Tracker Mobile App prompt before you hand it to an agent: BRAND for the app name, HOUSEHOLD_NAME for the greeting label, PRIMARY_VET for the clinic shown on the emergency vet card, EMERGENCY_PHONE for the 24-hour number, and SUPPORT_EMAIL for the support address. The sample pets Milo, Nori and Pippa are fictional profiles you can keep or replace in the content file.
+### Is there a free pet care app template I can build with AI?
+Yes. The Pet Care Vaccine Tracker Mobile App is a free template on VibeFather: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and two live demos built from it are public. Commercial or client work needs Pro, which also gives you the full prompt and the demo source code. The app itself is a single-page PWA with no backend, so it runs as static files.
 
-### Where is pet health data stored in the Pet Care Vaccine Tracker Mobile App template?
-The Pet Care Vaccine Tracker Mobile App template keeps all records in the browser's localStorage, with no backend, server code or external APIs. Vaccine and flea records, weight histories, daily checklists, the emergency vet card and care notes persist on the device between visits. That suits a personal tracker or a demo; for records shared across several devices or people, you would need to add a data layer yourself.
+### How does the multi-pet switcher and vaccine reminder work in this pet health app template?
+The Pet Care Vaccine Tracker Mobile App shows an avatar pill bar in the header, and tapping a pet crossfades the whole app to that pet's records. The Health view lists core vaccines, flea and tick, heartworm and dental checks with one-tap Mark Done, which moves the record to completed and updates its last-given interval. An Add Health Record drawer lets you log new entries, and everything is saved in localStorage.
 
-### How do I add another pet or a new vaccine record to the Pet Care Vaccine Tracker Mobile App?
-The Pet Care Vaccine Tracker Mobile App template ships with three pets and an Add Pet modal on the Pets tab that creates a profile and adds it to the multi-pet switcher immediately. On the Health view, the Add Health Record drawer adds a vaccine or preventive care entry, and each ledger row has a Mark Done action that moves the status and updates the last-given interval.
+### Can I use this template for a pet wellness startup or a veterinary clinic app instead of a personal tracker?
+Yes. The Pet Care Vaccine Tracker Mobile App suits pet wellness startups, veterinary companion apps and pet-care subscription brands. Set BRAND to your product name, PRIMARY_VET to the clinic you want shown, EMERGENCY_PHONE to your 24-hour line and SUPPORT_EMAIL to your support address. Then rewrite the greeting, pet names and care notes for your audience. Commercial use requires Pro.
 
-### What should I change first after building the Pet Care Vaccine Tracker Mobile App template?
-Start with the five variables: BRAND, HOUSEHOLD_NAME, PRIMARY_VET, EMERGENCY_PHONE and SUPPORT_EMAIL, then rewrite the headlines, labels and copy that refer to the default pets so they match your own household or brand. After that, review the vaccine ledger categories and daily routine items, since those are the lists most pet owners will edit for their own animals.
+### What should I change first in the Pet Care Vaccine Tracker Mobile App, and how do the weight chart and daily checklist save data?
+Start with the five variables and the three sample pets, then check the Home spotlight and Health ledger on a narrow screen. The weight chart is an SVG curve plotted from the last six weigh-ins against a healthy range band, and the inline Log New Weight input updates the line live. The Daily tab checklist, Reset Today button and care notes all persist to localStorage, so no server is involved.
 
 ### How do I build a pet care vaccine tracker mobile app template with AI?
 Copy the prompt from this page or run npx vibefather add pet-care-vaccine-tracker-mobile-app, replace [BRAND], [HOUSEHOLD_NAME], [PRIMARY_VET] and [EMERGENCY_PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add pet-care-vaccine-tracke
 The KindredPaws — Household Pet Wellness PWA case was built by MiniMax M4 in MiniMax Code; the PawLedger — Multi-Pet Vaccine & Care App case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Pet Care Vaccine Tracker Mobile App template use?
-Pet Care Vaccine Tracker Mobile App is a single-page website template tailored for track habits and manage data, built with Tailwind CSS, React and Vite and custom svg, micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Pet Care Vaccine Tracker Mobile App is a single-page website template tailored for track habits and manage data, built with React, Tailwind CSS and Vite and custom svg, micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Pet Care Vaccine Tracker Mobile App template for a client or a business?
 The Pet Care Vaccine Tracker Mobile App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

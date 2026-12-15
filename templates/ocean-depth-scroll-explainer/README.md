@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A science centre: set BRAND to your institution, rewrite ZONES for your exhibit depths and point VISIT_LINE at your address, opening hours and ticket price.
-- A school geography teacher: set SUBJECT to the atmosphere or ocean layers, shorten ZONES to three and replace the chapters with lesson facts for ages 9 to 14.
-- A documentary filmmaker: set TITLE to your expedition name and SUBJECT to a trench, then swap the NOAA plates for stills from your dive footage.
-- A museum exhibit designer: keep the four default zones, set BRAND to the gallery and change VISIT_LINE to the room, floor and opening times visitors need.
+- A science centre for school classes: set BRAND and VISIT_LINE to your venue, keep four zones and rewrite each chapter with one plain fact per zone.
+- A geology museum: set SUBJECT to rock strata, replace the ocean zones with named layers and depths, and rewrite the plates as your own field photographs.
+- A science writer's long read: set TITLE to your article name, use three zones for a shorter dive and point VISIT_LINE to the book or newsletter.
+- An atmosphere explainer: set SUBJECT to the atmosphere, rename the zones by altitude in ZONES and keep the gauge as the live height readout.
 
 ## FAQ
 
-### How do I change the ocean zones and depth ranges in the Ocean Depth Scroll Explainer?
-The Ocean Depth Scroll Explainer template reads its zones from the ZONES variable, a comma-separated list of names and depth ranges in metres. Edit that list to between three and six contiguous zones starting at 0, and the depth gauge, colour stops, chapter pacing and creature positions all recompute from it. Each zone needs two chapters written to match.
+### How do I change the zones and depths in the Ocean Depth Scroll Explainer?
+The Ocean Depth Scroll Explainer reads its zones from the ZONES variable, written as a list of names with metre ranges, such as Sunlight 0–200, Twilight 200–1000. You can use three to six zones as long as they are contiguous and the first starts at 0. The depth gauge, colour stops, chapter placement and creature positions are all computed from that list, so changing it updates the whole dive without touching the layout.
 
-### Can I use the Ocean Depth Scroll Explainer for a subject other than the ocean?
-The Ocean Depth Scroll Explainer template is built for any subject that comes in layers, so you can point it at the atmosphere, rock strata or another descent. Change the SUBJECT phrase, the TITLE and the ZONES list, then rewrite every chapter and label for the new subject. The scroll mechanics, canvas creatures and gauge stay as designed.
+### Can I use the Ocean Depth Scroll Explainer for a museum exhibit about something other than the ocean?
+The Ocean Depth Scroll Explainer suits any subject that comes in layers, such as the atmosphere or rock strata. Set SUBJECT to the phrase used inside sentences, rewrite the zone names and depth ranges in ZONES, and rewrite the two chapters per zone in the content file. The scroll mapping, background interpolation, gauge readouts and canvas creatures stay as they are, so the same structure carries a different story.
 
 ### What do I need to change first in the Ocean Depth Scroll Explainer template?
-Start with the five variables: BRAND, TITLE, ZONES, SUBJECT and VISIT_LINE. All copy lives in one content file, so swap the brand name, the dive title, the zone list, the subject phrase and the practical visit line there. Then rewrite the two chapters per zone and the framed photograph captions to match your organisation and audience.
+Start with the five variables: BRAND sets the name shown top-left, in the intro and in the title; TITLE is the two-to-four-word dive title with its last word in italic; SUBJECT is the lower-case phrase used in sentences; ZONES sets the depth ranges; VISIT_LINE holds the practical place, hours and price. Then rewrite the chapters, plate captions and credits in the single content file so every line matches your subject.
 
-### Do I need a backend or photo library to run the Ocean Depth Scroll Explainer?
-No backend is needed. The Ocean Depth Scroll Explainer template builds to static files and has no server code, external APIs or audio. It ships with six public-domain NOAA photographs used as framed plates in the first three zones, and you can replace them with your own images using the same file names.
+### How does the depth gauge work in the Ocean Depth Scroll Explainer?
+The Ocean Depth Scroll Explainer maps scroll position to depth, giving every zone an equal share of the scroll and running depth linearly inside each share. A fixed gauge on the right shows the live metre readout, the current zone name, the light level, pressure and temperature, all calculated from the zone list. The background colour is interpolated by depth from sunlit cyan to near-black, so the gauge and the page always agree.
 
-### Can I use the Ocean Depth Scroll Explainer template for a client project?
-The Ocean Depth Scroll Explainer template is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos; the brief, stack and variables are public. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the Ocean Depth Scroll Explainer for client work?
+The Ocean Depth Scroll Explainer is a Pro template, so commercial and client use needs Pro. Pro shows the brief, stack and variables publicly and gives members the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The live demos were built by Claude Opus 5.5, Claude Sonnet 5.5 and Gemini 4 Neon.
 
 ### How do I build an ocean depth scroll explainer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ocean-depth-scroll-explainer, replace [BRAND], [TITLE], [SUBJECT] and [ZONES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

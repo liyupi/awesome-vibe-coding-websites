@@ -81,27 +81,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university acoustics lab: set BRAND to your department, DEVICE to your research instrument and NOISE_SOURCE to the interference it removes, then rewrite the four chapters around your method.
-- A hearing-protection manufacturer: set DEVICE to your earmuffs, NOISE_SOURCE to factory machinery and use the earcup cut-away to walk buyers through each part with numbered callouts.
-- A science museum exhibit page: set READER to visiting families, ISSUE_LABEL to the exhibition name and keep the phase slider as the hands-on moment visitors try before their visit.
-- A physics teacher's lesson page: set BRAND to your course, DEVICE to wave interference and swap the quiz questions for your own four checks with instant feedback.
+- A hearing-protection manufacturer: set DEVICE to your earmuffs, NOISE_SOURCE to factory floor drone, and rewrite chapter three around your own earcup parts.
+- A physics teacher: set BRAND to your department, READER to students, and keep the phase lab as a lesson on wave interference.
+- A museum outreach team: set ISSUE_LABEL to your exhibit name and DEVICE to the soundproofing in your listening room.
+- A hardware startup: set BRAND to your company, DEVICE to your product and NOISE_SOURCE to the noise it removes, then link the quiz to your mailing list.
 
 ## FAQ
 
-### How do I adapt the Interactive Science Explainer to explain a different device or technology?
-The Interactive Science Explainer template keeps every visible string in one content file, with five variables at the top: BRAND, DEVICE, READER, ISSUE_LABEL and NOISE_SOURCE. Set DEVICE to the technology you want to explain and NOISE_SOURCE to the steady sound it cancels, then rewrite the chapter copy so the four parts still read as sense, compute, play and check. Keep the four-chapter structure, the phase lab and the four-question quiz.
+### How do I change the Interactive Science Explainer to explain a different technology?
+The Interactive Science Explainer keeps all visible strings in one content file, with the publication name, device, noise source, reader and issue label defined as variables at the top. Set DEVICE to your product or concept and NOISE_SOURCE to the steady sound it cancels, then rewrite the four chapter headlines and paragraphs so they read naturally for the new subject. The structure stays the same: sense, compute, play, check.
 
-### What sections and interactive figures does the Interactive Science Explainer include?
-The Interactive Science Explainer template is a single page with a masthead, a hero with a drifting Canvas 2D sound wave, four scrollytelling chapters and a quiz. Chapter one explains a sound wave, chapter two is the phase lab where readers drag a coral anti-noise wave or a 0° to 360° slider, chapter three is an inline SVG earcup cut-away that builds up part by part, and chapter four is an animated SVG bar chart of active versus passive cancellation by frequency.
+### What interactive parts does the Interactive Science Explainer template include?
+The Interactive Science Explainer template includes a sticky Canvas 2D wave in chapter one, a phase lab in chapter two where readers drag a coral anti-noise wave or move a 0° to 360° slider and watch the summed line flatten at 180°, an inline SVG earcup cut-away that builds up part by part in chapter three, an animated SVG frequency chart in chapter four and a four-question quiz with instant feedback at the end.
 
-### How does the phase slider and the live readout work in the Interactive Science Explainer?
-In the Interactive Science Explainer template the reader drags either the coral anti-noise wave or a slider from 0° to 360°, and the summed line flattens at 180°. A live readout shows how loud the result is, so the reader proves the idea to themselves rather than reading a formula. Teal always marks the noise and coral always marks the anti-noise, which keeps the meaning clear as the figure changes.
+### Can I use the Interactive Science Explainer for a museum exhibit or classroom lesson?
+The Interactive Science Explainer suits museum and outreach teams, teachers and science writers who want to teach one idea well rather than list features. Set BRAND to your institution, READER to your audience and ISSUE_LABEL to your exhibit or lesson label. The quiz gives instant feedback, the phase slider lets visitors prove the idea themselves, and the page needs no audio, microphone or images, so it runs as a single static page.
 
-### Can I use the Interactive Science Explainer for a classroom, museum or outreach page?
-The Interactive Science Explainer template suits science writers, teachers, museum and outreach teams, and hardware startups explaining their technology. The calm magazine layout, figure numbers, italic captions and instant-feedback quiz fit a teaching page where one idea should click. Everything is drawn in Canvas 2D or inline SVG, with no photos, audio or microphone access, so there are no image licenses to track.
+### Does the Interactive Science Explainer work without animation or for readers who prefer reduced motion?
+The Interactive Science Explainer respects reduced-motion settings. In reduced-motion mode the waves stay still and the scrollytelling steps switch without animation, and every control still works, including the phase slider and the quiz. The Canvas 2D figures only run animation frames while they are on screen, so the page stays quiet when a figure is out of view.
 
-### Does the Interactive Science Explainer respect reduced-motion settings?
-The Interactive Science Explainer template includes a reduced-motion mode: the waves stay still and the scrollytelling steps switch without animation, while every control still works. The phase slider, the earcup callouts and the quiz remain usable. The template also runs canvas animation only while a figure is on screen, so the page stays quiet when the reader scrolls past.
+### Can I use the Interactive Science Explainer template for a client project?
+The Interactive Science Explainer is a Pro template. Its brief, stack and variables are shown publicly, and Pro members get the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, while commercial and client work needs Pro. All sites built from the template are in English.
 
 ### How do I build an interactive science explainer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add interactive-science-explainer, replace [BRAND], [DEVICE], [NOISE_SOURCE] and [READER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

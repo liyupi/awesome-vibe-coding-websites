@@ -12,7 +12,7 @@ A single-page sales page for an online course: a hero with the promise over a dr
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
+| Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A lettering teacher: set COURSE and TOPIC to your hand-lettering class, rewrite the six modules as tools, strokes and a final piece, and swap the results for student work photos.
-- A photography workshop host: keep the curriculum accordion and guarantee, change the modules to camera, light and editing, and replace the instructor story with your own teaching path.
-- A spreadsheet-skills trainer for office teams: retitle the modules around formulas, dashboards and reporting, and set the pricing toggle to your full and payment-plan figures.
-- A career-switcher bootcamp run by one mentor: use the instructor story and thirty-day guarantee as written, and rewrite the FAQ to answer scheduling, prerequisites and time commitment.
+- A lettering teacher: set the course name to your workshop, rewrite the six modules as alphabet, spacing and layout lessons, and swap the sample results for your own student stories.
+- A photography instructor: replace the workspace imagery with camera and darkroom shots, change the topic to shooting in manual, and rewrite the FAQ around gear and prerequisites.
+- A spreadsheet trainer: keep the accordion but rename modules to formulas, pivot tables and dashboards, and set the price and three-payment plan to your own figures.
+- A career-switcher bootcamp: use the instructor story for your own path, rewrite the outcomes strip as job-ready skills, and link Enroll to your application form.
 
 ## FAQ
 
-### How do I change the course name, topic, instructor and price on this sales page?
-The Online Course Sales Page template reads every string from one content file, so you edit four variables there: COURSE, TOPIC, INSTRUCTOR and PRICE. The template ships with the invented Tiny Games Workshop, Theo Marsh and a $149 price. Change those and the header enroll button, hero promise, curriculum, results, pricing card and final call to action all follow. Rewrite the paragraphs to match your topic at the same length and tone.
+### How do I change the course name, topic and price in the Online Course Sales Page template?
+The Online Course Sales Page template keeps every string in one content file: the course name, topic, instructor, price, modules, lessons, run times, results, plans, inclusions and FAQ answers. Swap those values and the hero promise, curriculum, results, pricing card, sticky Enroll button and final call to action all update from the same source. The three-payment plan recalculates from your full price, with the total shown plainly.
 
-### How does the full-pay versus three-payment toggle work on the pricing section?
-The Online Course Sales Page template keeps one plan state shared by the pricing card, the sticky header button and the final call to action, so all three show the same figure. At the default $149 price the three-pay plan is 3 × $55 for $165 total, stated plainly. If you set a different price, the plan prices recompute in the content file as round thirds plus $16 with the total shown. The choice is remembered in the browser.
+### Can I use the Online Course Sales Page template for a course that isn't about making games?
+Yes. The default content sells an invented tiny-games workshop, but the anatomy suits any skill course: lettering, photography, spreadsheets, cooking. Change the course name, topic, instructor and price, then rewrite the six module titles and lessons for your subject. The outcomes strip, three result stories, payment plans and eight FAQ answers read true for any beginner course once you replace the sample figures and wording.
 
-### Can I use this template to sell a course for clients or my own business?
-Commercial and client use of the Online Course Sales Page template needs Pro. The brief, stack and variables are public, the full prompt and the demo source code come with Pro membership, and free prompts and every DESIGN.md are licensed for personal, non-commercial use only. The page itself is a static front end: nothing is submitted anywhere, so you connect enrollment and payment to your own checkout.
+### What does the video frame in the hero actually play?
+The Online Course Sales Page template shows a drawn video frame with a poster image, a play affordance and a duration badge. Clicking play opens an honest placeholder modal that says the video is a placeholder, not a real trailer. To use it, replace the poster image and point the modal at your own hosted video or embed. Nothing is submitted anywhere and the page runs entirely in the browser.
 
-### What does the video frame in the hero actually play, and how do I replace it with my own course trailer?
-The Online Course Sales Page hero shows a drawn video frame with a poster, a play affordance and a duration badge, and clicking it opens an honest placeholder modal rather than a real video. To use your own trailer, replace the poster image in the content file and point the modal at your hosted video. The instructor note in the modal is written as a short message from the teacher, so rewrite it in your instructor's voice.
+### How do the payment plan toggle and the guarantee work on the Online Course Sales Page?
+The pricing section offers a full-pay versus three-payment toggle. The chosen plan is remembered in the browser and the same plan price appears in the pricing card, the sticky header Enroll button and the final call to action. Below pricing sits a plain-language 30-day guarantee written in the instructor's voice. Edit both in the content file; the toggle math is computed there, so changing the full price updates the three-payment figures and total.
 
-### How honest are the sample results and outcome figures, and what should I change before publishing?
-The Online Course Sales Page labels its outcome strip and three student-result stories as sample figures, and the copy avoids income claims. Before publishing, replace those numbers with real outcomes from your own students, or keep them marked as samples. The curriculum accordion, results, payment plans and eight-question FAQ all read from the content file, so swap the invented tiny-games material for your own modules, lesson run times and answers.
+### Can I sell a real course with the Online Course Sales Page template, and what do I need to add?
+The Online Course Sales Page template is a front-end sales page only: it has no checkout, no backend and no payment processing, and nothing is submitted anywhere. To sell a real course, keep the page as your sales argument and connect the Enroll buttons to your own checkout or course platform. Commercial and client use needs Pro, which also includes the source code of the demos.
 
 ### How do I build an online course sales page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add online-course-sales-page, replace [COURSE], [TOPIC], [INSTRUCTOR] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add online-cours
 The 2D game making course case was built by Gemini 4 Neon in Antigravity; the 2D game making course case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Online Course Sales Page website template use?
-Online Course Sales Page is a single-page website template tailored for selling online and education, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Online Course Sales Page is a single-page website template tailored for selling online and education, built with React, Tailwind CSS and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Online Course Sales Page website template free to use?
 Online Course Sales Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

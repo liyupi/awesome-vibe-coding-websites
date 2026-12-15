@@ -12,7 +12,7 @@ A razor-sharp 12-slide 16:9 Scandinavian electric mobility product launch and Se
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A cargo bike startup: set BRAND and MODEL_NAME to your line, then swap the belt-drive teardown for a cargo rack and child-seat callout slide.
-- A climate-tech investor briefing: keep the unit economics and capital allocation slides, and set RAISE_TARGET to your round and CONTACT_EMAIL to your deal inbox.
-- A Nordic city mobility office: set CITY_HUB to your city, replace the pre-order funnel with a bike-share pilot slide and keep the range simulator.
-- A direct-to-consumer scooter brand: change the model name and assist levels, then rewrite the competitive matrix axes for scooter weight and service intervals.
+- A cargo e-bike startup: set MODEL_NAME to your cargo frame, keep the belt-drive teardown slide, and rewrite the unit economics for higher hardware cost and fleet buyers.
+- A climate-tech fund raising a mobility vehicle: set RAISE_TARGET to your fund size, replace the pre-order funnel with portfolio metrics, and keep the capital allocation slide.
+- A Nordic bike-share operator: set CITY_HUB to your launch city, swap the direct-to-rider slide for station density, and keep the range simulator for rider education.
+- A hardware studio pitching a connected commuter scooter: keep the cockpit telemetry slide, relabel Assist Levels for your modes, and rewrite the CO2 savings for your vehicle class.
 
 ## FAQ
 
-### What is included in the Electric Commuter Bicycle Launch Deck template?
-The Electric Commuter Bicycle Launch Deck template is a 12-slide 16:9 presentation built with Vite, React, TypeScript and Tailwind CSS. It includes four original Nano Banana photographs, an interactive City Range & Assist Telemetry Simulator, unit economics, a competitive positioning matrix, keyboard and touch controls, a thumbnail grid, speaker notes with a timer, fullscreen mode and a print stylesheet that exports one slide per page as a PDF.
+### How does the City Range & Assist Telemetry Simulator work in the Electric Commuter Bicycle Launch Deck?
+The City Range & Assist Telemetry Simulator on slide 05 of the Electric Commuter Bicycle Launch Deck is genuinely interactive. Viewers pick an Assist Level (Eco, City or Boost), set Average Hill Grade from 0% to 8%, and move Rider+Cargo Mass between 65 and 115kg. The deck recalculates Real-World City Range, Average Commute Speed, Charge Cycles per Week and Annual CO2 Saved versus a compact car, and redraws the SVG range-curve bars live.
 
-### Can I use the Electric Commuter Bicycle Launch Deck for a client pitch or a paid project?
-The Electric Commuter Bicycle Launch Deck template is a Pro template. Commercial and client use requires Pro, which also unlocks the full prompt and the source code of the live demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this deck is not one of the free ones.
+### Can I use the Electric Commuter Bicycle Launch Deck for a client pitch or a paid investor briefing?
+Commercial and client use of the Electric Commuter Bicycle Launch Deck needs a Pro plan. The template is a Pro template: its brief, stack and variables are public, the full prompt and the demo source code come with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this launch deck is not one of those.
 
-### How does the interactive City Range & Assist Telemetry Simulator work?
-The City Range & Assist Telemetry Simulator on slide five recalculates real-world city range, average commute speed, charge cycles per week and annual CO2 saved versus a compact car as you change three selectors: assist level (Eco, City or Boost), average hill grade from 0% to 8%, and rider plus cargo mass from 65 to 115 kg. Live SVG range-curve bars update with each change, and the formulas sit in the central content file.
+### What do I need to change first to make the Electric Commuter Bicycle Launch Deck my own brand?
+Start with the five variables: BRAND, MODEL_NAME, CITY_HUB, RAISE_TARGET and CONTACT_EMAIL. Then rewrite every headline, paragraph, label and image reference in the single content file the prompt asks for, keeping the same length, tone and structure. The default copy is written for Vind Mobility and the Strata S1, so unit economics, hub names and the closing briefing email all need your numbers.
 
-### What should I change first after adding the Electric Commuter Bicycle Launch Deck?
-Set the five variables first: BRAND, MODEL_NAME, CITY_HUB, RAISE_TARGET and CONTACT_EMAIL. Then rewrite every headline, paragraph, label and image reference for your own brand in the central content file, keeping the same length, tone and structure. The default copy is written for Vind Mobility and the Strata S1, so the simulator callouts, unit economics and closing contact slide all need your figures.
+### How do I export the Electric Commuter Bicycle Launch Deck to PDF for investors?
+The Electric Commuter Bicycle Launch Deck ships an @media print stylesheet with @page set to 16in by 9in and zero margin, so printing from the browser produces exactly one clean 16:9 slide per page with the controls hidden. Use your browser's print dialog and save as PDF. The on-screen controls, amber progress rail and thumbnail grid do not appear in the printed file.
 
-### Can I export the Electric Commuter Bicycle Launch Deck as a PDF?
-Yes. The Electric Commuter Bicycle Launch Deck template includes a dedicated print stylesheet that prints exactly one clean 16:9 slide per page with the presentation controls hidden, so you can save the full deck as a PDF from the browser. The four photographs are downloaded into the project rather than hotlinked, so they print with the slides.
+### What presentation controls does the Electric Commuter Bicycle Launch Deck include for live presenting?
+The Electric Commuter Bicycle Launch Deck runs as a full presentation: Left, Right, Space, Home and End on the keyboard, touch swipe on tablets, G for a thumbnail grid, N for speaker notes with a live timer, and F for fullscreen. A subtle amber progress rail and a 01/12 slide counter stay visible. The whole deck is 12 slides at 16:9 with four original studio and architectural photographs.
 
 ### How do I build an electric commuter bicycle launch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add electric-commuter-bicycle-launch-deck, replace [BRAND], [MODEL_NAME], [CITY_HUB] and [RAISE_TARGET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add electric-com
 The Vind Mobility — Strata S1 Deck case was built by MiniMax M4 in MiniMax Code; the Kors Cycle — Cargo Commuter Pitch case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Electric Commuter Bicycle Launch Deck template use?
-Electric Commuter Bicycle Launch Deck is a single-page website template tailored for fundraising & pitches and product launches, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Electric Commuter Bicycle Launch Deck is a single-page website template tailored for product launches and fundraising & pitches, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Electric Commuter Bicycle Launch Deck template free to use?
 Electric Commuter Bicycle Launch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

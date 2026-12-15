@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A maritime VSAT carrier: set BRAND to your network name, swap HERO_METRIC for your ocean route latency figures, and retitle the ARR simulator for terminal subscriptions.
-- A sovereign space infrastructure fund: keep the orbital schematics, change ROUND_BADGE to your fund vehicle, and replace the carrier LOIs slide with your portfolio coverage map.
-- An aviation connectivity startup: set ORBIT_SPEC to your antenna and link budget, and rewrite the latency explorer labels for passenger Wi-Fi routes.
-- A university space lab spinning out: use BRAND_SLUG for your contact email, replace the ARR simulator with grant and payload revenue, and keep the 100 Gbps mesh diagram.
+- An early-stage launch startup: set BRAND to your company, replace the Series B badge with your round, and swap the orbital shell spec for your launch cadence.
+- A maritime connectivity carrier: keep the latency explorer but rewrite HERO_METRIC around your shipping-route coverage and change the ARR simulator to your terminal pricing.
+- A sovereign space infrastructure fund: change BRAND_SLUG to your fund handle, reframe the mesh topology as a regional constellation, and adjust CapEx inputs to public procurement figures.
+- A university aerospace lab: set ORBIT_SPEC to your research orbit, replace the ARR simulator with grant funding milestones, and use the deck for a program review.
 
 ## FAQ
 
-### What slides and interactive pieces come in the Low-Earth Optical Satellite Mesh Deck?
-The Low-Earth Optical Satellite Mesh Deck is a 10-slide 16:9 aerospace Series B pitch deck. It includes bespoke orbital constellation schematics, an interactive LEO Orbital Shell Altitude (340–1,200 km) and Vacuum-Laser vs Subsea Fiber Latency Explorer SVG, a 100 Gbps OISL Mesh Topology diagram, and a live Constellation CapEx and Enterprise Terminal ARR Financial Simulator. It also has keyboard navigation, a speaker notes timer, an overview grid, fullscreen mode, and single-slide-per-page print PDF export.
+### What slides and interactive pieces are included in the Low-Earth Optical Satellite Mesh Deck template?
+The Low-Earth Optical Satellite Mesh Deck template is a 10-slide 16:9 aerospace Series B deck. It includes an interactive LEO Orbital Shell Altitude and Vacuum-Laser vs Subsea Fiber Latency Explorer SVG, a 100 Gbps OISL Mesh Topology diagram, and a live Constellation CapEx and Enterprise Terminal ARR Financial Simulator. It also has keyboard navigation, a speaker notes timer, an overview grid, fullscreen mode, and single-slide-per-page print PDF export.
 
-### How do I change the company name and round details in this pitch deck?
-The Low-Earth Optical Satellite Mesh Deck uses five variables: BRAND for the satellite company name, BRAND_SLUG for the IR contact email handle, ROUND_BADGE for the financing eyebrow, ORBIT_SPEC for the orbital shell and laser link subtitle, and HERO_METRIC for the lead latency and commercial proof. Set these in the content file, then rewrite every headline, paragraph and label that references the old values so the deck stays consistent.
+### How do I change the brand name, round badge and hero metric in the Low-Earth Optical Satellite Mesh Deck?
+The Low-Earth Optical Satellite Mesh Deck template uses variables for BRAND, BRAND_SLUG, ROUND_BADGE, ORBIT_SPEC and HERO_METRIC. Replace those values in the content file, then rewrite every headline, paragraph and label that mentions the default HeliosLink Orbit figures so the copy stays consistent. The layout, Deep Space Obsidian palette, type and motion should stay as described.
 
-### Can I use the Low-Earth Optical Satellite Mesh Deck for a real investor raise?
-The Low-Earth Optical Satellite Mesh Deck is a Pro template, so commercial use is covered. Pro templates show the brief, stack and variables publicly, and Pro members get the full prompt and the source code of the demos. You can adapt the slides, latency explorer and ARR simulator for your own aerospace raise. The sample figures are placeholders, so replace them with your own verified numbers before sharing the deck.
+### How does the latency explorer in the Low-Earth Optical Satellite Mesh Deck compare laser links with subsea fiber?
+The Low-Earth Optical Satellite Mesh Deck template includes an interactive SVG latency explorer covering LEO orbital shell altitudes from 340 to 1,200 km. It compares vacuum laser routing against subsea fiber so investors can see how orbital altitude affects round-trip time. You set the shell altitude range and the comparison values in the content file to match your own constellation design.
 
-### How does the interactive latency explorer compare laser links with subsea fiber?
-The Low-Earth Optical Satellite Mesh Deck includes an interactive SVG that plots LEO Orbital Shell Altitude between 340 and 1,200 km against vacuum-laser and subsea fiber latency. You drag the altitude control and the chart updates the comparison, so investors can see how orbital height changes round-trip time against glass cables. The chart is drawn in inline SVG, so it prints cleanly and needs no external data feed.
+### Can I export the Low-Earth Optical Satellite Mesh Deck as a PDF for an investor meeting?
+The Low-Earth Optical Satellite Mesh Deck template includes a dedicated print stylesheet that hides interactive HUD elements, modals and speaker notes. It prints all 10 slides at exact 16:9 landscape aspect ratio with a page break after each slide, so you get one slide per page. Use the browser print dialog to save the deck as a PDF.
 
-### Which AI coding agent should I use to build this deck, and can I export it to PDF?
-The live HeliosLink Orbit demo of the Low-Earth Optical Satellite Mesh Deck was built with Gemini 4 Neon in Antigravity, but the prompt also works with Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. The deck ships a print stylesheet that hides the interactive HUD, modals and speaker notes, and prints all 10 slides at exact 16:9 landscape with one slide per page for PDF export.
+### Can I use the Low-Earth Optical Satellite Mesh Deck for a client pitch or a paid fundraising project?
+The Low-Earth Optical Satellite Mesh Deck template is a Pro template on VibeFather. Commercial and client use requires Pro, which also gives you the full prompt and the demo source code. The DESIGN.md files are free for personal, non-commercial use under CC BY-NC 4.0, but a client-facing investor deck needs Pro.
 
 ### How do I build a Low-Earth optical satellite mesh deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add low-earth-optical-satellite-mesh-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [ORBIT_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add low-earth-op
 The HeliosLink Orbit — 100G Laser Mesh Network case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Low-Earth Optical Satellite Mesh Deck template use?
-Low-Earth Optical Satellite Mesh Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Low-Earth Optical Satellite Mesh Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Low-Earth Optical Satellite Mesh Deck template free to use?
 Low-Earth Optical Satellite Mesh Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

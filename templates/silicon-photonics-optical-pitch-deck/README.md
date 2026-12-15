@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A photonic chip startup: set BRAND to your company, LINK_SPEED and ENERGY_EFF to your measured figures, and ROUND_SIZE to your live round on the closing slide.
-- A hyperscale datacenter architect: keep the copper-versus-optics calculator and rewrite the power wall slide around your own rack-to-rack reach and cluster sizes.
-- A sovereign semiconductor fund: replace the design-win funnel stages with your portfolio or program milestones and keep the wafer yield map as the technical anchor.
-- A foundry partnership lead: set REACH_M to your qualified span, swap the tape-out phases for your qualification steps, and use the die cutaway to explain each process layer.
+- A photonic interconnect startup: set the brand to your company, put your chiplet bandwidth and pJ-per-bit figures in the cover, and replace the die cutaway labels with your own device names.
+- A datacenter optics vendor: keep the megawatt and OPEX calculator but set the lane speeds and accelerator ranges to the clusters your buyers actually run.
+- A semiconductor foundry partner: reframe the wafer yield map and tape-out phases around your 300mm CMOS process and qualification milestones.
+- A deep-tech venture fund: swap the syndicate closing slide for your fund thesis and use the design-win funnel to show the pipeline you are evaluating.
 
 ## FAQ
 
-### What does the Silicon Photonics Optical Pitch Deck template include for investors?
-The Silicon Photonics Optical Pitch Deck template is a 9-slide 16:9 presentation for co-packaged silicon photonics and optical AI interconnect startups. It covers the optical wafer cover, the copper interconnect power wall at 1.6 Tbps, an interactive die cutaway, a live AI cluster megawatt and OPEX calculator, 300mm CMOS foundry compatibility, eye-diagram signal integrity, a hyperscale design-win funnel, tape-out phases and a Series B closing slide. Speaker notes and a 9-slide grid overview are built in.
+### What slides and interactive parts are included in the Silicon Photonics Optical Pitch Deck?
+The Silicon Photonics Optical Pitch Deck includes 9 slides: an optical wafer cover, the copper interconnect power wall, a clickable co-packaged silicon photonics die cutaway, a live AI cluster megawatt and OPEX savings calculator, a 300mm CMOS foundry compatibility and wafer yield map, eye-diagram signal integrity telemetry, a hyperscale design-win funnel, tape-out and qualification phases, and a Series B syndicate closing slide. The die cutaway lets you click the CW laser array, silicon nitride waveguide, microring modulator and detachable fiber coupler.
 
-### How do the interactive die cutaway and cluster calculator work in the pitch deck?
-The Silicon Photonics Optical Pitch Deck template draws the co-packaged die in SVG with clickable parts: the CW Laser Array, Silicon Nitride Waveguide, Microring Modulator and Detachable Fiber Coupler each respond to a click. The cluster calculator lets you scale from 8K to 128K accelerators and 800G to 3.2T optical lanes, then compares Copper against Co-Packaged Optics on megawatts and OPEX. Both run in the browser with no backend.
+### How does the AI cluster megawatt and OPEX calculator work in this pitch deck?
+The calculator in the Silicon Photonics Optical Pitch Deck lets you scale from 8K to 128K accelerators and choose 800G to 3.2T optical lanes, then compares copper against co-packaged optics on cluster power and operating cost. You set the scale with the on-screen controls during a live investor meeting, so the savings respond to the cluster size your audience cares about instead of sitting in a static chart.
 
-### Can I present the Silicon Photonics Optical Pitch Deck from the keyboard during a live investor meeting?
-Yes. The Silicon Photonics Optical Pitch Deck template supports ArrowLeft and ArrowRight to move between slides, Space to advance, G for the 9-slide overview grid, N for the speaker notes drawer, F for fullscreen, and clickable progress pips. The stage is locked to 1440x900 with no vertical overflow, so slides stay on screen in a widescreen room. On a 390x844 phone the slides stack as vertical cards.
+### How do I present the Silicon Photonics Optical Pitch Deck fullscreen with speaker notes?
+The Silicon Photonics Optical Pitch Deck runs as a viewport-locked 16:9 stage at 1440 by 900 with no vertical overflow. Use the left and right arrows or Space to move between slides, G to open the 9-slide overview grid, N to open the speaker notes drawer, F for fullscreen, and the progress pips to jump to a slide. On a 390 by 844 phone the slides stack as vertical cards.
 
-### How do I change the company name, link speed and funding round in this template?
-The Silicon Photonics Optical Pitch Deck template uses five variables: BRAND for the company name, LINK_SPEED for chiplet bandwidth, ENERGY_EFF for pJ per bit, REACH_M for optical reach and ROUND_SIZE for the round label. Set them in the content file, then rewrite every headline, paragraph and label that mentions the defaults, such as 1.6 Tbps per chiplet, 2.1 pJ per bit, 300 m single-mode and $75M Series B, so the copy matches your numbers.
+### Can I use the Silicon Photonics Optical Pitch Deck for a client fundraising deck?
+Commercial and client use of the Silicon Photonics Optical Pitch Deck needs Pro, which also provides the full prompt and the source code of the demos. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. For a client deck, set the brand and round variables to their company and swap the copy in the content file for their wafer, bandwidth and efficiency figures.
 
-### Can I use the Silicon Photonics Optical Pitch Deck for a client or a funded startup?
-The Silicon Photonics Optical Pitch Deck template is a Pro template. Its brief, stack and variables are public, the full prompt is available to Pro members, and Pro includes the source code of the demos for commercial and client work. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0. You can add the template to a project with npx vibefather add silicon-photonics-optical-pitch-deck.
+### What should I change first in the Silicon Photonics Optical Pitch Deck for my own startup?
+Start with the variables: set the brand name, the chiplet bandwidth, the energy per bit, the optical reach and the funding round label, then rewrite every headline, paragraph and label that quotes the old numbers. The default copy is written for LumenDie at 1.6 Tbps per chiplet, 2.1 pJ per bit and 300 m single-mode reach, so the copper power wall, calculator and closing slide all need matching figures.
 
 ### How do I build a silicon photonics optical pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add silicon-photonics-optical-pitch-deck, replace [BRAND], [LINK_SPEED], [ENERGY_EFF] and [REACH_M] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add silicon-phot
 The LumenDie — Co-Packaged Silicon Photonics Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Silicon Photonics Optical Pitch Deck template use?
-Silicon Photonics Optical Pitch Deck is a single-page website template tailored for pitch deck and hardware, built with Tailwind CSS, React and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Silicon Photonics Optical Pitch Deck is a single-page website template tailored for pitch deck and hardware, built with React, Tailwind CSS and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Silicon Photonics Optical Pitch Deck template free to use?
 Silicon Photonics Optical Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

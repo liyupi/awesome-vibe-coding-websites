@@ -12,7 +12,7 @@ Certification Exam Mock Test App is a focused, distraction-free zero-bezel mobil
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md), [Mobile App](../../types/mobile-app.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -53,7 +53,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A coding bootcamp: set BRAND to your school, EXAM_TRACK to your internal assessment, and swap the 20 questions for your curriculum scenarios with rationales written by instructors.
+- An edtech founder: keep the four domains but rename them to your product's skill areas, set PASS_THRESHOLD to your readiness bar, and shorten TIMED_DURATION for quick practice sessions.
+- A cloud team lead: use the template as an internal readiness check, replacing questions with your architecture standards and linking the Retry Missed Questions drill to onboarding.
+- A solo certification candidate: set BRAND and EXAM_TRACK to your target exam, then work through Study Mode domain filters and track the readiness ring across saved attempts.
+
 ## FAQ
+
+### How do I add my own exam questions to the Certification Exam Mock Test App?
+The Certification Exam Mock Test App ships with 20 original questions across Security & IAM, Distributed Networking, High-Availability Storage, and Cost & Observability. To use your own, replace the question set in the content file with your stems, four options, correct answer, domain tag and rationale for each. Keep the same structure so the runner, flag grid and Domain Mastery bars keep working, then update EXAM_TRACK to name your certification.
+
+### Can I change the passing score and the timed exam length?
+Yes. The Certification Exam Mock Test App exposes two variables for this: PASS_THRESHOLD sets the pass mark shown on the launch card and compared against on the Diagnostic Score Report, and TIMED_DURATION sets the countdown for Timed Exam Mode. Change both in the content file and rewrite any copy that mentions the old values, so the readiness verdict and timer stay consistent.
+
+### What does the Diagnostic Score Report show after I submit an exam?
+Submitting an attempt in the Certification Exam Mock Test App opens a Diagnostic Report with a Pass/Fail verdict against your PASS_THRESHOLD, total score percentage, time taken, and inline SVG Domain Mastery bars for the four exam domains that highlight your weakest area. A Review All Answers bank filters by All, Incorrect or Flagged, showing the stem, your choice, the correct choice and the rationale. You can then launch a Retry Missed Questions drill.
+
+### Does the Certification Exam Mock Test App save my attempts if I close the browser?
+Yes. The Certification Exam Mock Test App saves full attempt history in localStorage, so the Readiness tab keeps plotting recent attempts with overall accuracy after you close the tab. Because it is browser storage, history stays on that device and browser; clearing site data removes it. There is no backend or account, so attempts do not sync between devices.
+
+### Is the Certification Exam Mock Test App free to use for a bootcamp or training cohort?
+The Certification Exam Mock Test App prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Running it for a paid bootcamp, cohort training platform or any commercial offering needs a VibeFather Pro license, which also gives you the full prompt and the demo source code. Commercial use covers client work and internal business tools.
 
 ### How do I build a certification exam mock test app template with AI?
 Copy the prompt from this page or run npx vibefather add certification-exam-mock-test-app, replace [BRAND], [EXAM_TRACK], [PASS_THRESHOLD] and [TIMED_DURATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -62,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add certification-exam-mock
 The DrillCraft — Systems Security Exam Prep case was built by MiniMax M4 in MiniMax Code; the CertPulse — Cloud Architect Mock Exam case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Certification Exam Mock Test App template use?
-Certification Exam Mock Test App is a single-page website template tailored for teaching & explaining and data & metrics, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Certification Exam Mock Test App is a single-page website template tailored for teaching & explaining and data & metrics, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Certification Exam Mock Test App template for a client or a business?
 The Certification Exam Mock Test App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -12,7 +12,7 @@ Climate Grid Battery Storage Pitch Deck is a ten-slide 16:9 industrial Nordic cl
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md), [Interactive Explainer](../../types/explainer.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A utility-scale BESS developer: set BRAND and PROJECT_TITLE to your substation project, then replace the IRR explorer defaults with your own CapEx and contracted revenue assumptions.
-- A climate infrastructure fund: keep the IRR Economics Explorer but rewrite the fund thesis slides around your portfolio and set REGION to your target transmission territory.
-- A renewable microgrid operator: change the dispatch simulator's three operating days to match your site's solar and wind profile, and adjust the arbitrage spread labels.
-- A grid-flexibility startup founder: set FOUNDER to your CEO, TARGET_IRR to your headline return, and rewrite the speaker notes for a first institutional investor meeting.
+- A BESS developer raising a first fund: set BRAND and REGION to your market, then replace the three dispatch days with your own contracted and merchant operating scenarios.
+- A climate infrastructure fund: use PROJECT_TITLE for your portfolio asset, keep the IRR explorer to compare 50, 200 and 500 MWh projects, and rewrite speaker notes for your investment committee.
+- A microgrid operator pitching a regional utility: set REGION to the transmission territory, adjust TARGET_IRR, and swap the 24-hour simulator days for your islanded and grid-connected operating modes.
+- A project-finance advisor: set FOUNDER to the client executive, rename the Overview Grid slides to your due-diligence sections, and export the deck to PDF for the lender pack.
 
 ## FAQ
 
-### What interactive slides are included in the Climate Grid Battery Storage Pitch Deck?
-The Climate Grid Battery Storage Pitch Deck includes two interactive boardroom slides. The 24-Hour Grid Dispatch and Peak-Shaving SVG Simulator switches between Sunny Summer Surplus, Calm Winter Peak, and Storm Frequency Reserve operating days, live-updating battery State-of-Charge curves, MW charge and discharge bars, and the $/MWh energy arbitrage spread. The Deployment Scale and IRR Economics Explorer compares 50 MWh, 200 MWh, and 500 MWh substation projects, recalculating CapEx, curtailed renewable GWh rescued, CO2 abated, and 15-year levered IRR instantly.
+### What is included in the Climate Grid Battery Storage Pitch Deck template?
+The Climate Grid Battery Storage Pitch Deck template is a ten-slide 16:9 presentation built with Vite, React, TypeScript and Tailwind CSS. It includes keyboard, Spacebar and touch swipe navigation, a toggleable 10-slide Overview Grid, collapsible speaker notes, an interactive 24-Hour Grid Dispatch and Peak-Shaving simulator, a Deployment Scale and IRR Economics Explorer, and a landscape print stylesheet that exports all ten slides to PDF from the browser.
 
-### How do I change the company name, founder and target IRR in this pitch deck template?
-The Climate Grid Battery Storage Pitch Deck template uses five variables: BRAND, PROJECT_TITLE, REGION, FOUNDER, and TARGET_IRR. Set BRAND to your energy infrastructure company, PROJECT_TITLE to your flagship storage deployment, REGION to your grid market, FOUNDER to your executive lead, and TARGET_IRR to your projected equity return. The default copy is written for NordVolt Grid and Henrik Solberg, so rewrite every headline, paragraph, and label to match your own values.
+### How does the interactive 24-hour grid dispatch simulator work?
+The 24-Hour Grid Dispatch and Peak-Shaving simulator on the Climate Grid Battery Storage Pitch Deck switches between three operating days: Sunny Summer Surplus, Calm Winter Peak and Storm Frequency Reserve. Choosing a day live-updates the battery state-of-charge curve, the MW charge and discharge bars, and the $/MWh energy arbitrage spread, so you can show investors how the battery earns across different grid conditions during the pitch.
 
-### Can I export the Climate Grid Battery Storage Pitch Deck to PDF?
-Yes. The Climate Grid Battery Storage Pitch Deck includes a landscape print stylesheet that exports all ten slides to PDF directly from the browser. Open the deck, use your browser's print command, and choose the PDF option. The print layout keeps the 16:9 slide format, so the exported file is ready to send to investors or grid authorities without a separate design tool.
+### Can I change the IRR and project size in the battery storage deck?
+Yes. The Deployment Scale and IRR Economics Explorer compares 50 MWh, 200 MWh and 500 MWh substation projects and recalculates CapEx, curtailed renewable GWh rescued, CO2 abated and 15-year levered IRR when you switch scale. Set TARGET_IRR to your headline equity return and PROJECT_TITLE to your flagship deployment, then rewrite the surrounding copy so the deck stays consistent with your numbers.
 
-### How do I navigate the slides during a live investor presentation?
-The Climate Grid Battery Storage Pitch Deck supports keyboard arrows, the Spacebar, and touch swipe to move through all ten slides. A toggleable 10-slide Overview Grid lets you jump to any slide, and collapsible Speaker Notes keep your talking points on screen without cluttering the slide. The deck runs in the browser with no backend, so you can present from a laptop or tablet.
+### How do I customize the Climate Grid Battery Storage Pitch Deck for my own company?
+Replace the five variables: BRAND with your energy infrastructure company, PROJECT_TITLE with your flagship storage deployment, REGION with your target grid market, FOUNDER with your executive lead and TARGET_IRR with your projected return. The prompt keeps all copy in one content file keyed by section, so you can rewrite every headline, paragraph and label for your company without touching the layout, colors, type or motion.
 
-### Can I use the Climate Grid Battery Storage Pitch Deck for a client fundraising project?
-Commercial and client use of the Climate Grid Battery Storage Pitch Deck requires Pro. Pro templates show the brief, stack, and variables publicly, and the full prompt plus the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. For a client pitch, use the Pro version and replace the variables with the client's brand and project details.
+### Can I use the Climate Grid Battery Storage Pitch Deck for client work or an investor raise?
+The Climate Grid Battery Storage Pitch Deck template is a Pro template. Commercial and client use, including an investor raise, needs Pro, and the source code of the demos comes with Pro. The template page shows the brief, stack and variables publicly, while the full prompt is available to Pro members. Free templates' prompts and every DESIGN.md are for personal, non-commercial use only.
 
 ### How do I build a climate grid battery storage pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add climate-grid-battery-storage-pitch-deck, replace [BRAND], [PROJECT_TITLE], [REGION] and [FOUNDER] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add climate-grid
 The FjordCell Energy — Baltic Storage Fund case was built by MiniMax M4 in MiniMax Code; the NordVolt Grid — 200 MWh BESS Proposal case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Climate Grid Battery Storage Pitch Deck template use?
-Climate Grid Battery Storage Pitch Deck is a single-page website template tailored for data & metrics and fundraising & pitches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Climate Grid Battery Storage Pitch Deck is a single-page website template tailored for data & metrics and fundraising & pitches, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Climate Grid Battery Storage Pitch Deck template free to use?
 Climate Grid Battery Storage Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

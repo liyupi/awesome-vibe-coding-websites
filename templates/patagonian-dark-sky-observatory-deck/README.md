@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A high-altitude stargazing lodge: set BRAND to your property, LATITUDE to your coordinates and Bortle class, and swap the four photographs for your own pavilion and night-sky plates.
-- An eco-tourism developer raising for a remote site: use RAISE_TARGET for your SPV label, rewrite the rate modeler seasons for your climate, and keep the floor-plan slide for your pavilion layout.
-- An astrotourism operator pitching travel partners: change SITE_NOTE to your clear-night count and cabin inventory, and rewrite the deck copy around guided observing sessions and residency packages.
-- A hospitality investor preparing a committee review: keep the 16:9 keyboard navigation, replace the brand and coordinates with the target asset, and adapt the rate modeler to the property's actual ADR bands.
+- A high-altitude stargazing lodge: set BRAND to your property name, LATITUDE to your coordinates and sky class, and SITE_NOTE to your clear-night count and room inventory.
+- An astrotourism investor pitch: set RAISE_TARGET to your capital raise label, keep the seasonal ADR and IRR modeler, and rewrite the four photo captions for your site.
+- A dark-sky conservation nonprofit: set BRAND to your organization, swap the raise badge for a funding goal, and use the sky dome simulator to explain light pollution.
+- A luxury travel operator: set BRAND_SLUG to your domain for the contact email, replace the pavilion floor plan with your cabin layout, and rewrite the slides for your itinerary.
 
 ## FAQ
 
-### How do I add a seasonal rate and occupancy model to a dark-sky lodge pitch deck built with AI?
-The Patagonian Dark-Sky Observatory Deck includes a live Seasonal Lodge ADR / Occupancy & IRR Modeler as one of its slides. You change the inputs in the deck's content file, then the modeler recalculates average daily rate, occupancy and internal rate of return in the browser. Set your own season labels and rate bands in the same file so the numbers match your property.
+### What is included in the Patagonian Dark-Sky Observatory Deck template?
+The Patagonian Dark-Sky Observatory Deck template is a 10-slide 16:9 presentation built with React, Tailwind CSS and Vite. It includes four original Patagonian observatory and eco-lodge photographs, keyboard and click navigation, a printable slide overview grid, a presenter notes toggle, an interactive Canvas Bortle-1 sky dome simulator, an architectural pavilion floor-plan SVG and a live seasonal ADR and IRR hospitality modeler.
 
-### Can Claude Code or Codex build a real-photo astrotourism investor deck from a prompt?
-Yes. The Patagonian Dark-Sky Observatory Deck prompt is written for AI coding agents such as Claude Code, Codex, Cursor, Windsurf, Gemini CLI and Antigravity. It asks the agent to download four hosted Patagonian observatory photographs, set up a 16:9 locked viewport, build the Canvas sky dome simulator and the rate modeler, and keep all copy in one content file. The two live demos were built with Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex.
+### How do I change the lodge name, coordinates and raise target in the deck?
+Set the five variables in the content file: BRAND for the lodge name, BRAND_SLUG for the domain handle used in the investor contact email, LATITUDE for the coordinate telemetry line, RAISE_TARGET for the capital raise badge and SITE_NOTE for the clear-nights and pavilion inventory metric. The prompt asks you to rewrite every headline, paragraph, label and image caption to match your own values while keeping the same tone and structure.
 
-### What does the interactive sky dome simulator in this observatory deck actually show?
-The Patagonian Dark-Sky Observatory Deck includes a Canvas Bortle-1 Atmospheric Seeing & Southern Sky Dome Simulator. It renders a southern-hemisphere sky dome with seeing conditions and light-pollution levels tied to the deck's Bortle Class 1 site. You can use it during a pitch to show why the Andean steppe location supports clear-night astronomy, then move on to the floor-plan slide and the rate modeler.
+### Can I use the Patagonian Dark-Sky Observatory Deck template for a client pitch?
+Yes, with Pro. The Patagonian Dark-Sky Observatory Deck is a Pro template, so commercial and client use is covered, and Pro members see the full prompt and receive the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0.
 
-### How do I change the lodge name, coordinates and raise target in this pitch deck template?
-The Patagonian Dark-Sky Observatory Deck uses five variables: BRAND, BRAND_SLUG, LATITUDE, SITE_NOTE and RAISE_TARGET. Replace them in the deck's content file with your lodge name, your astronomical coordinates and sky class, your clear-night and pavilion count, and your capital raise label. Then rewrite every headline, paragraph and image caption to match, keeping the same length and tone as the originals.
+### How does the interactive sky dome simulator work in this astrotourism deck?
+The simulator is a Canvas animation that models Bortle-1 atmospheric seeing and the southern sky dome, so presenters can show sky clarity conditions during the pitch. It runs entirely in the browser with no backend or external APIs. You can adjust its labels and copy in the content file to match your site's latitude and sky class.
 
-### Can I use this Patagonian observatory deck for a client pitch or a commercial hospitality project?
-Commercial and client use of the Patagonian Dark-Sky Observatory Deck needs Pro. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only. Every site the deck produces is in English.
+### Which AI coding tools built the live demos of the Patagonian Dark-Sky Observatory Deck?
+The two live demos were built by Gemini 4 Neon in Antigravity, producing the Australis 48°S version, and by GPT-6.2 Sol in Codex, producing the Aysén Zenith version. You can open both from the page and compare how each agent handled the same published prompt. The template also works with other agents such as Claude Code, Cursor, GitHub Copilot, Windsurf and Gemini CLI.
 
 ### How do I build a patagonian Dark-Sky observatory deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add patagonian-dark-sky-observatory-deck, replace [BRAND], [BRAND_SLUG], [LATITUDE] and [RAISE_TARGET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add patagonian-d
 The Aysén Zenith — Andean Astrotourism Sanctuary case was built by GPT-6.2 Sol in Codex; the Australis 48°S — Dark-Sky Observatory Lodge case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Patagonian Dark-Sky Observatory Deck template use?
-Patagonian Dark-Sky Observatory Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and canvas animation, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Patagonian Dark-Sky Observatory Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and canvas animation, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Patagonian Dark-Sky Observatory Deck template free to use?
 Patagonian Dark-Sky Observatory Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

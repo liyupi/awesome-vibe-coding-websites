@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A motion design studio: set [BRAND] to your name, [CITY] to your two offices and rewrite the Selected Work cards around your reel and audio projects.
-- A brand consultancy: keep the fluid hero but replace the Awards list with client sectors and swap the Process Timeline steps for your discovery-to-launch phases.
-- A solo creative developer: set [CONTACT_EMAIL] to your inbox, trim the Services grid to your three offerings and link each case drawer to a live project URL.
-- An interactive museum or gallery: set [STUDIO_TAGLINE] to your exhibition line, turn the case cards into current shows and point the contact block at your visitor desk.
+- A motion design studio: set BRAND to your name, swap the four case cards for your reel projects, and point CONTACT_EMAIL at your new business inbox.
+- A creative technology consultancy: keep the fluid hero, rewrite Services around prototyping and WebGL builds, and use the Process Timeline for discovery to launch.
+- An independent creative developer: set CITY to your base, trim Awards to real recognitions, and link the Contact block to your booking form.
+- A brand and audio lab: follow the SOLSTICE MOTION demo, replace the case previews with sound-reactive scenes and set STUDIO_TAGLINE to your positioning line.
 
 ## FAQ
 
-### What does the fluid hero actually do when someone moves their cursor across the page?
-The Fluid Simulation Agency Website template runs a real-time WebGL fluid simulation across the full viewport. Cursor movement and touch drags stir glowing electric dyes beneath the cutout [BRAND] wordmark, and clicks trigger radial splashes. The simulation is seeded with multi-color swirls on the first frame, so the hero is never empty, and a floating Fluid Settings chip lets visitors pick a palette, adjust dye intensity, toggle bloom or switch on low-power mode.
+### How does the live WebGL fluid hero on the Fluid Simulation Agency Website template actually work?
+The Fluid Simulation Agency Website template renders a full-viewport real-time WebGL fluid simulation behind the studio wordmark. Moving the cursor or dragging a finger stirs glowing dyes, and clicking triggers a splash. The simulation is seeded with multi-color swirls on the first frame so the hero is never black, and it pauses when scrolled off screen to save resources.
 
-### How do I change the studio name, city and tagline in this template?
-The Fluid Simulation Agency Website template keeps four variables: [BRAND] for the studio wordmark, [CITY] for the location pair in the header and contact block, [STUDIO_TAGLINE] for the one-line hero statement and [CONTACT_EMAIL] for the inquiry address. All studio copy and project data sit in one content file keyed by section, so you swap those values and rewrite the headlines and paragraphs to match, keeping the same length and tone.
+### Can I change the studio name, city and tagline in the fluid hero without editing the code?
+Yes. The Fluid Simulation Agency Website template keeps its copy in one content file, and four variables drive the identity: BRAND sets the short uppercase wordmark cut out over the fluid, CITY fills the header telemetry and contact block, STUDIO_TAGLINE is the hero statement, and CONTACT_EMAIL is the inquiry address. Change those values and rewrite the section copy to match.
 
-### What happens to the fluid effect on a phone or for visitors who prefer reduced motion?
-The Fluid Simulation Agency Website template pauses the simulation when the hero scrolls off screen, and it falls back to a slow-moving radial gradient whenever WebGL is unavailable, low-power mode is on or the visitor's system prefers reduced motion. That fallback keeps the page readable and calm on older phones and for people who have asked their device to limit animation, while the rest of the sections stay in place.
+### What happens on low-power devices or when a visitor prefers reduced motion?
+The Fluid Simulation Agency Website template shows a clean slow-moving gradient fallback instead of the simulation whenever WebGL is unavailable, low-power mode is switched on, or the visitor's system asks for reduced motion. Low-power mode is one of the controls in the floating Fluid Settings chip, alongside the palette selector, dye intensity slider and bloom toggle.
 
-### Can I use the Fluid Simulation Agency Website prompt for a client project?
-Commercial and client work with the Fluid Simulation Agency Website template needs Pro. Pro members see the full prompt, the stack and the variables publicly, and the source code of the demos comes with Pro. The published DESIGN.md files and free templates' prompts are licensed for personal, non-commercial use only, so plan a Pro membership before you hand a built site to a paying client.
+### What sections and interactions does the Fluid Simulation Agency Website template include besides the hero?
+Below the fluid hero, the Fluid Simulation Agency Website template has Selected Work with four interactive case cards, code-animated previews and a detail drawer, then Services, a Process Timeline, Awards and Contact. Scrolling shifts the active fluid palette smoothly per section, so the dye colors change as visitors move through the page.
 
-### How do I add my own case studies to the Selected Work section?
-The Fluid Simulation Agency Website template ships with four interactive case cards, each with a code-drawn animated preview and a detail drawer. Replace the project entries in the content file with your own titles, descriptions and links, and keep the previews as generated Canvas or SVG animation or point them at your own visuals. The fluid palette shifts per section as visitors scroll, so check each new card against the active dye colors.
+### Can I use the Fluid Simulation Agency Website template for a client project?
+The Fluid Simulation Agency Website template is a Pro template. Commercial and client use needs Pro, which also gives you the full prompt, the source code of the demos and the published brief, stack and variables. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
 ### How do I build a fluid simulation agency website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fluid-simulation-agency-website, replace [BRAND], [CITY], [STUDIO_TAGLINE] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

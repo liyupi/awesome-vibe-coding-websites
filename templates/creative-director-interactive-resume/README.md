@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An executive brand lead: set PERSON_NAME, ROLE_TITLE and CURRENT_STUDIO, then swap the four timeline chapters for your rebrand roles and their campaign metrics.
-- A design director moving in-house: keep the Swiss masthead, replace the specimen sheets in each Campaign Impact Drawer with your in-house identity systems and team leadership numbers.
-- An agency founder pitching to CMOs: point the Executive Inquiry modal at your studio contact and rewrite the awards index around client work rather than personal honours.
-- A creative recruiter building a candidate microsite: use the variables for the candidate, trim the timeline to their strongest roles, and export the ATS PDF for board packets.
+- An executive brand lead: set ROLE_TITLE to your brand systems title, swap the campaign drawers for brand transformation programs and keep the A4 print view for board packets.
+- A design director at a studio: point CURRENT_STUDIO at your studio, replace the awards index with studio honors and rewrite the leadership matrix around team and craft.
+- A freelance creative consultant: use LOCATION to list the cities you serve, turn the inquiry modal into a project brief form and keep the timeline to flagship client engagements.
+- An art director moving into leadership: set YEARS_EXP to your span, populate the four timeline chapters with promotions and keep the code-drawn specimens as your portfolio proof.
 
 ## FAQ
 
-### How do I make my creative director resume printable as an ATS-friendly PDF?
-The Creative Director Interactive Resume template ships with an ATS Print Preview toggle and a monochrome A4 print stylesheet. Open the toggle, then print or save as PDF from the browser; the web masthead, specimen cards and drawers drop away and a clean one-to-two page resume takes their place. Both the web view and the print view read from the same content file, so you edit your career history once.
+### How do I turn the Creative Director Interactive Resume into an ATS-friendly PDF?
+The Creative Director Interactive Resume template includes a dedicated monochrome A4 print stylesheet and an 'ATS Print Preview' toggle. Open the resume in a browser, switch to ATS Print mode, then use the browser's print dialog to save as a one- to two-page PDF. The print view strips the editorial masthead, slide-over drawers and color, leaving a clean chronological document that applicant tracking systems can parse.
 
-### What does the slide-over Campaign Impact Drawer show for each role?
-Each of the four career timeline chapters opens a slide-over Campaign Impact Drawer. The drawer holds code-drawn brand-identity specimen sheets such as grid systems, colour plates and typography lockups, plus campaign reach metrics and press credits for that role. You replace the specimens and metrics in the content file, so each drawer carries your own flagship work rather than placeholder visuals.
+### What goes inside the slide-over Campaign Impact Drawer on each role?
+Each of the four career timeline chapters in the Creative Director Interactive Resume opens a slide-over Campaign Impact Drawer. The drawer holds code-drawn brand-identity specimen sheets such as grid systems, color plates and typography lockups, plus campaign reach metrics and press credits. All drawer content lives in the central content file, so you can swap the specimens and metrics for your own flagship rebrands without touching the layout.
 
-### Where do I put my name, title, location and years of experience in this template?
-The Creative Director Interactive Resume template uses five variables: PERSON_NAME, ROLE_TITLE, LOCATION, YEARS_EXP and CURRENT_STUDIO. They feed the masthead, the portrait pairing and the print header. Set them in the prompt before you generate the site, or edit the content file afterwards. If your values differ from the defaults, rewrite the surrounding headlines and paragraphs to match your own career, keeping the same length and tone.
+### Can I use the Creative Director Interactive Resume for client work or a design studio site?
+The Creative Director Interactive Resume is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. A design studio adapting the template for a founder's personal brand would need Pro.
 
-### Can I use this resume template for client work or my own job hunt?
-The Creative Director Interactive Resume is a Pro template. Pro gives you the full prompt, the source code of the demos and commercial use, so you can adapt it for your own job hunt or for a client. The brief, stack and variables are public; the prompt and demo source come with Pro membership. Free templates and every DESIGN.md are licensed for personal, non-commercial use only.
+### Which variables do I change first to make this resume my own?
+Start with the five variables in the Creative Director Interactive Resume: PERSON_NAME, ROLE_TITLE, LOCATION, YEARS_EXP and CURRENT_STUDIO. These drive the masthead, timeline and print view. Then rewrite the biography, leadership KPIs, four career chapters, six awards and three craft domains in the content file, keeping the same length and tone as the default copy.
 
-### What should I change first after generating the Creative Director Interactive Resume?
-Start with the five variables, then replace the four timeline chapters and their Campaign Impact Drawers with your own roles, specimens and metrics. Update the six awards in the International Awards Index and the three craft domains in the Leadership & Craft Matrix. Check the Executive Inquiry modal links to your real contact, and run the ATS Print Preview to confirm the PDF fits one or two A4 pages.
+### How do I adapt the Creative Director Interactive Resume for an executive brand lead rather than a creative director?
+Set ROLE_TITLE to the executive brand lead title, adjust CURRENT_STUDIO and rewrite the biography and leadership matrix around brand systems, governance and team scale. The Creative Director Interactive Resume's four timeline chapters and Campaign Impact Drawers can hold brand transformation programs instead of agency campaigns, and the awards index accepts industry honors. Keep the Swiss editorial layout and A4 print stylesheet unchanged.
 
 ### How do I build a creative director interactive resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add creative-director-interactive-resume, replace [PERSON_NAME], [ROLE_TITLE], [LOCATION] and [YEARS_EXP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add creative-dir
 The Editorial design VP resume case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Swiss brand creative director CV case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Creative Director Interactive Resume template use?
-Creative Director Interactive Resume is a single-page website template tailored for showcase and job search, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Creative Director Interactive Resume is a single-page website template tailored for showcase and job search, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Creative Director Interactive Resume template free to use?
 Creative Director Interactive Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

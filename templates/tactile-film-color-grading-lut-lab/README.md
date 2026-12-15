@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A post house: set BRAND to your studio name and CONSOLE_MODEL to your suite, then use DEFAULT_STOCK to match the film look you sell most.
+- A camera or lens brand: swap the five procedural test plates for footage shot on your gear and keep the scopes as a technical demo.
+- A film school: set PIPELINE_BADGE to your course pipeline and use the Before/After wipe to teach lift, gamma and gain side by side.
+- A photographer's portfolio: load portrait plates, tune the Grain and Halation faders to your style, and export graded PNGs for client previews.
+
 ## FAQ
+
+### What can I actually do in the Tactile Film Color Grading LUT Lab?
+The Tactile Film Color Grading LUT Lab is a browser-based grading desk. You load one of five procedural cinema test plates or drag in a local JPEG, PNG or WebP, then grade with three rotary Lift, Gamma and Gain color wheels, analog emulsion stock presets, and faders for Exposure, Contrast, Saturation, Halation, Film Grain and Vignette. Live RGB Parade and Luminance Histogram scopes update as you work, and a draggable Before/After wipe compares the grade against the original.
+
+### Can the LUT lab export a real .cube file and graded images?
+Yes. The Tactile Film Color Grading LUT Lab generates a valid 17x17x17 .cube 3D LUT as a downloadable text file, plus a 2x graded PNG export. Everything runs client-side on HTML5 Canvas, so no upload or backend is involved. The BRAND_SLUG variable sets the filename prefix on both downloads, so set it to your studio or product name before you publish.
+
+### Who is the Tactile Film Color Grading LUT Lab template designed for?
+The Tactile Film Color Grading LUT Lab suits colorists, indie filmmakers, photographers and creative technologists who want a grading surface that feels like hardware rather than a web form. The darkroom styling, phosphor-green scopes and tungsten accents are written for a broadcast DI suite tone, so it fits a post-production studio, a camera or lens brand, or a filmmaker's portfolio tool page.
+
+### How do I rebrand the LUT lab for my own studio or product?
+Change five variables: BRAND for the grading tool name, BRAND_SLUG for export filenames, CONSOLE_MODEL for the engraved faceplate label, DEFAULT_STOCK for the film emulsion active on load, and PIPELINE_BADGE for the monospace telemetry readout. Then rewrite the headlines and labels in the single content file so the copy matches your values, keeping the same tone and structure.
+
+### What should I check before using the LUT lab with clients?
+Commercial and client use of the Tactile Film Color Grading LUT Lab needs Pro, which also provides the full prompt and the demo source code. Free use covers personal, non-commercial projects, and every DESIGN.md is free to read. Before client work, test drag-and-drop loading with your own photos, confirm the .cube file opens in your grading software, and check the color wheels and faders on a touchscreen.
 
 ### How do I build a tactile film color grading LUT lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tactile-film-color-grading-lut-lab, replace [BRAND], [BRAND_SLUG], [CONSOLE_MODEL] and [DEFAULT_STOCK] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add tactile-film
 The Halide Lab — Analog Emulsion & LUT Bench case was built by GPT-6.2 Sol in Codex; the ChromaDeck 35 — Cinema Grading Console case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile Film Color Grading LUT Lab website template use?
-Tactile Film Color Grading LUT Lab is a single-page website template tailored for color grading and creative tool, built with Tailwind CSS, React, Vite and Canvas and export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile Film Color Grading LUT Lab is a single-page website template tailored for color grading and creative tool, built with React, Tailwind CSS, Vite and Canvas and export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Tactile Film Color Grading LUT Lab website template free to use?
 Tactile Film Color Grading LUT Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

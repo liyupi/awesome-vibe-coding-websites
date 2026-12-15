@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A small-batch coastal distillery: set BRAND and ISLAND, rename the six botanicals to your own harvest, and point the tour scheduler at your tasting room calendar.
-- A luxury hotel or restaurant group: swap the core expressions gallery for signature house pours and use the cocktail serves section to show your bar menu.
-- An artisanal beverage founder testing a new spirit: keep the Blend Lab, rewrite the tide-harvest calendar as your release roadmap and use the label export as a pre-order teaser.
-- A culinary studio or drinks educator: turn the cocktail serves into a class menu and set CONTACT_EMAIL to your workshop booking address.
+- A new craft distillery: set BRAND and ISLAND to your location, FOUNDER_STILL to your still, and rewrite the three core expressions for your first releases.
+- A coastal hotel with a gin bar: keep the tide calendar as a seasonal menu, replace tour booking with table reservations and link the Blend Lab to your bar list.
+- A botanical liqueur maker: swap the six gin botanicals for your own fruit and herb infusions, and relabel the flavor wheel axes to match your product.
+- A drinks studio running brand workshops: use the Blend Lab as a tasting exercise, letting guests export labelled blend cards from your hosted page.
 
 ## FAQ
 
-### What is the Copper Still Botanical Blend Lab and how does it work?
-The Copper Still Botanical Blend Lab is the interactive centerpiece of the Island Gin Distillery Website template. Visitors add or drag six coastal botanicals, including Wild Juniper, Sugar Kelp and Pink Peppercorn, into an animated SVG copper pot still. The rising vapor changes color and a five-axis flavor wheel covering Citrus, Salinity, Floral, Spice and Pine recalculates in real time. Visitors can name their batch and export a custom apothecary bottle label card.
+### What is the Copper Still Botanical Blend Lab on the Island Gin Distillery Website?
+The Copper Still Botanical Blend Lab is an interactive section where visitors add or drag six coastal botanicals, including Wild Juniper, Sugar Kelp and Pink Peppercorn, into an animated SVG copper pot still. The vapor color shifts as they combine ingredients, a five-axis flavor wheel recalculates in real time, and visitors can name their batch and export a custom bottle label card.
+
+### How do I add tour booking to a distillery website built with AI?
+The Island Gin Distillery Website template includes a Tasting Room Tour Booking scheduler that saves reservations in the visitor's browser through localStorage. To use it for your distillery, set the tour slots in the content file to your real tasting room times and point the booking confirmation to your CONTACT_EMAIL so staff receive enquiries.
 
 ### Can I use the Island Gin Distillery Website template for a client's distillery brand?
-Yes, with a Pro membership. The Island Gin Distillery Website template is a Pro template, so its full prompt and the source code of the demos come with Pro, and commercial or client work requires Pro. Free templates on VibeFather allow personal, non-commercial use only. For a client distillery, set the BRAND, ISLAND, FOUNDER_STILL and CONTACT_EMAIL variables to the client's details and rewrite the copy for their botanicals and releases.
+Yes, with a Pro licence. The Island Gin Distillery Website is a Pro template, so commercial and client work requires Pro access, which also provides the full prompt and the demo source code. Free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only.
 
-### How do I change the distillery name, island and headline in the template?
-The Island Gin Distillery Website template keeps its copy in one content file, keyed by section, so you change five variables: BRAND for the distillery name, ISLAND for the coastal location, HERO_HEADLINE for the editorial headline, FOUNDER_STILL for the copper still designation and CONTACT_EMAIL for the tasting room email. When your values differ from the defaults, rewrite every headline, paragraph, label and image to match, keeping the same length, tone and structure.
+### What should I change first in the Island Gin Distillery Website template?
+Start with the variables: set BRAND to your distillery name, ISLAND to your coastal location, HERO_HEADLINE to your own short poetic line, FOUNDER_STILL to your still's designation and CONTACT_EMAIL to your tasting room address. Then rewrite the three core expressions, six botanicals, tide-harvest releases and cocktail serves so the copy and photography match your own spirits.
 
-### Does the tour booking form save appointments anywhere?
-The Tasting Room Tour Booking scheduler on the Island Gin Distillery Website template persists bookings in the browser's localStorage. That means a visitor's chosen tour slot stays saved on their own device, but there is no backend, server code or external API, so bookings are not sent to an inbox or shared between visitors. For live reservations, connect the booking step to your own scheduling or email service after generating the site.
-
-### What can I customize in the tide-harvest calendar and cocktail serves?
-The Island Gin Distillery Website template includes a Seasonal Tide-Harvest Release Calendar with four releases and four Crafted Cocktail Serves with a toggleable garnish and ratio view. All of this copy, along with the three core expressions and six botanicals with their five-axis flavor vectors, lives in the content file, so you can swap in your own release names, serve recipes and botanical flavor profiles without touching the layout, colors, type or motion.
+### How do I adapt the gin distillery template for a rum or whisky brand?
+The Island Gin Distillery Website template is built around coastal botanicals, but the content file holds all copy, flavor vectors and images in one place. Replace the six botanicals with your own ingredients, rename the Copper Still Blend Lab, change the flavor wheel axes to suit your spirit and swap the core expressions and cocktail serves for your bottles and recipes.
 
 ### How do I build an island gin distillery website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add island-gin-distillery-website, replace [BRAND], [ISLAND], [HERO_HEADLINE] and [FOUNDER_STILL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add island-gin-d
 The Fjordside Nordic botanical distillery case was built by GLM-5.4 in ZCode; the Cairnhead Isle botanical distillery case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Island Gin Distillery Website template use?
-Island Gin Distillery Website is a single-page website template tailored for promote brand and sell products, built with Tailwind CSS, React and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Island Gin Distillery Website is a single-page website template tailored for promote brand and sell products, built with React, Tailwind CSS and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Island Gin Distillery Website template free to use?
 Island Gin Distillery Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

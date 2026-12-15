@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A regional boutique carrier: set BRAND and HOME_HUB to your base, replace the four flagship routes and fares with your own network, and keep the seat map.
-- A luxury travel agency: rename the cabin classes to your own service tiers, swap the destination photographs for your itineraries, and point CONCIERGE_EMAIL at your desk.
-- A private jet charter: keep the search and seat selector, replace the fare matrix with charter availability and rewrite the add-ons as catering and ground transfer options.
-- A hospitality group with a flight desk: set HERO_HEADLINE to your property promise, link the boarding pass flow to your guest arrival details, and brand the print ticket.
+- A regional boutique carrier: set BRAND and HOME_HUB to your base, then replace the four flagship routes and their photographs with your own network and destination imagery.
+- A luxury travel agency: keep the fare matrix and seat map, but swap the flight itineraries for curated packages and point CONCIERGE_EMAIL at your advisors' inbox.
+- A private aviation broker: relabel cabin classes as jet categories, edit the add-ons to catering and ground transfer, and rewrite the hero headline for charter travel.
+- A hospitality group with a flight desk: use the booking flow for guest arrivals, link the boarding pass to your property check-in details, and set BRAND to the hotel collection.
 
 ## FAQ
 
-### What is included in the Flight Search Booking Website template?
-The Flight Search Booking Website template is a single-page boutique airline booking flagship with round-trip, one-way and multi-city search, a seven-day flexible fare matrix, filters for stops, departure window and cabin class, an interactive SVG cabin seat map, dining and baggage add-ons, passenger checkout and a printable digital boarding pass. It ships with six aviation and destination photographs and sample itineraries, fares and seat data.
+### What does the Flight Search Booking Website template actually include?
+The Flight Search Booking Website template is a single-page boutique airline flagship with round-trip, one-way and multi-city search, a 7-day flexible fare matrix you click to recalculate fares, filterable flight results, an interactive SVG cabin seat map, baggage and dining add-ons, and a printable boarding pass. Six golden-hour aviation and destination photographs anchor the layout, and bookings persist in the browser between visits.
 
-### How do I change the airline name, hub and flight code in the booking template?
-Set BRAND to your airline name, HOME_HUB to your hub city and IATA code, CARRIER_CODE to your two-letter flight prefix, HERO_HEADLINE to your own travel line and CONCIERGE_EMAIL to your travel desk address. All five variables sit in one content file, so you can swap them without touching the layout, colors or motion. Rewrite the sample copy to match your new values.
+### How do I change the airline name, hub and headline in this template?
+Set BRAND to your airline name, HOME_HUB to your hub city and IATA code, HERO_HEADLINE to your own poised travel line, CARRIER_CODE to your two-letter flight prefix and CONCIERGE_EMAIL to your travel desk address. The four flagship routes, photographs, fare matrix prices and flight itineraries live in the same content file, so rewrite those to match your network and tone.
 
-### Can I use the Flight Search Booking Website template for a client project?
-Yes, with Pro. The Flight Search Booking Website template is a Pro template: commercial and client use needs Pro, which also gives you the full prompt and the source code of the demos. The published brief, stack and variables are visible to everyone, so you can read the scope before deciding. Free prompts and DESIGN.md files are limited to personal, non-commercial use.
+### Can I use the Flight Search Booking Website template for a client's airline or travel brand?
+Commercial and client use of the Flight Search Booking Website template requires Pro, which also unlocks the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0. The template page shows the brief, stack and variables publicly, so you can review the scope before committing to a client project.
 
-### How does the seat map and boarding pass work in this flight booking template?
-The Flight Search Booking Website template draws an A321-style fuselage as an SVG cabin diagram with clickable lie-flat Signature Business seats and Essential Main seats. Each seat shows pitch, window or aisle tag and occupied status, and selecting an upgrade updates the fare delta. Checkout produces a digital boarding pass with an SVG barcode, gate, seat and boarding group, plus a print rule that prints only the ticket.
+### How does the seat map and boarding pass work without a backend?
+The Flight Search Booking Website template runs entirely in the browser: the SVG seat map marks Signature Business and Essential Main seats as occupied or open, shows seat pitch and a live upgrade fare delta, and the boarding pass generator renders a crisp SVG barcode with gate, seat and boarding group. Saved bookings are stored in localStorage, so there is no server, no external API and no passenger data leaving the device.
 
-### Can I host the flight search website without a backend?
-The Flight Search Booking Website template builds to static files with Vite and has no backend, server code or external APIs. Search results, fares, seat occupancy and add-ons come from sample data in one content file, and bookings persist in the browser through localStorage. You can host the built output on any static host, and the printable boarding pass works in the browser without a server.
+### Which AI tools built the Flight Search Booking Website demos?
+Three live demos were built from the same published prompt: a European boutique airline booking by GPT-6.2 Sol in Codex, a Nordic archipelago boutique carrier by GLM-5.4 in ZCode, and a Gemini 4 Neon version in Antigravity. You can open each demo to see how the same brief renders, and the model comparison pages on VibeFather cover the tools in more detail.
 
 ### How do I build a flight search booking website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add flight-search-booking-website, replace [BRAND], [HOME_HUB], [HERO_HEADLINE] and [CARRIER_CODE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add flight-searc
 The Nordic archipelago boutique carrier case was built by GLM-5.4 in ZCode; the European boutique airline booking case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Flight Search Booking Website template use?
-Flight Search Booking Website is a single-page website template tailored for book appointments and sell products, built with Tailwind CSS, React and Vite and custom svg, micro-interactions and tabs. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Flight Search Booking Website is a single-page website template tailored for book appointments and sell products, built with React, Tailwind CSS and Vite and custom svg, micro-interactions and tabs. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Flight Search Booking Website template free to use?
 Flight Search Booking Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

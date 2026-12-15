@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A basalt mineralization startup raising Series B: set BRAND to your company, ROUND_BADGE to your round, and CDR_THESIS to your capture chemistry.
-- A corporate net-zero buyer evaluating CDR: adjust the CDR Offtake Tonnage and 45Q IRR simulator to your contract volumes and tax credit assumptions.
-- A climate infrastructure fund: rewrite the FOAK-to-NOAK cost curve labels for your portfolio company's module scale and pre-sold tonnes.
-- A sovereign transition lender: set HERO_METRIC to your target cost and signed tonnes, and swap the geology cross-sections for your project site.
+- A basalt mineralization startup: set BRAND to your company, BRAND_SLUG to your domain, and rewrite CDR_THESIS for your enhanced weathering process.
+- A direct-air capture hardware firm: keep the contactor schematic but replace the mineralization cross-sections with your sorbent module diagrams and HERO_METRIC.
+- A carbon removal offtake broker: use the CDR Offtake Tonnage & 45Q IRR Simulator as the centerpiece and rewrite ROUND_BADGE for your portfolio.
+- A climate infrastructure fund: repurpose the deck as a portfolio review by swapping the cost curve for your fund's FOAK-to-NOAK benchmarks and offtake book.
 
 ## FAQ
 
-### What slides and interactive pieces come with the Direct Air Carbon Mineralization Deck template?
-The Direct Air Carbon Mineralization Deck template is a 10-slide 16:9 pitch deck for a direct-air capture and basalt mineralization company. It includes geological mineralization cross-sections, a Direct-Air Contactor and Basalt Injection Cycle Schematic, an interactive FOAK-to-NOAK Carbon Removal Cost Curve moving from $620/t to $135/t CO2, and a live Corporate CDR Offtake Tonnage and 45Q Project IRR financial simulator. Keyboard shortcuts, a speaker notes timer, an overview grid, fullscreen mode and single-slide-per-page print PDF export are built in.
+### What slides and interactive pieces come in the Direct Air Carbon Mineralization Deck?
+The Direct Air Carbon Mineralization Deck is a 10-slide 16:9 pitch deck. It includes geological mineralization cross-sections, a FOAK-to-NOAK Carbon Removal Cost Curve SVG that moves from $620/t to $135/t CO2, a Direct-Air Contactor & Basalt Injection Cycle Schematic, and a live Corporate CDR Offtake Tonnage & 45Q Project IRR Financial Simulator. It also has keyboard shortcuts, a speaker notes timer, an overview grid, fullscreen mode and a single-slide-per-page print PDF export.
 
-### Can I use the Direct Air Carbon Mineralization Deck for a client or an investor roadshow?
-The Direct Air Carbon Mineralization Deck template is a Pro template. Commercial and client use, including an investor roadshow, requires Pro, which also gives you the full prompt and the source code of the demos. The public page shows the brief, stack and variables, but the complete prompt is available to Pro members. Free templates and every DESIGN.md are licensed for personal, non-commercial use only.
+### How do I adapt the deck for a different carbon removal company or chemistry?
+The Direct Air Carbon Mineralization Deck is built around five variables: BRAND, BRAND_SLUG, ROUND_BADGE, CDR_THESIS and HERO_METRIC. Set BRAND to your company name, BRAND_SLUG to your domain handle for the investor contact email, ROUND_BADGE to your financing round, CDR_THESIS to your capture and storage chemistry, and HERO_METRIC to your lead cost and pre-sold tonnes. Then rewrite every headline, paragraph and label in the content file to match, keeping the same length and tone.
 
-### How do I change the brand, round badge and CDR numbers in the deck?
-The Direct Air Carbon Mineralization Deck template keeps its copy in one content file keyed by section. Set BRAND to your company name, BRAND_SLUG to your domain handle for the investor contact email, ROUND_BADGE to your financing round, CDR_THESIS to your capture and storage chemistry, and HERO_METRIC to your lead cost and pre-sold tonnes. Rewrite every headline, paragraph and label to match those values, keeping the same length, tone and structure.
+### Can I use this climate pitch deck template for a client or a commercial raise?
+The Direct Air Carbon Mineralization Deck is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### How does the interactive Carbon Removal Cost Curve work in this deck?
-The Direct Air Carbon Mineralization Deck template draws a FOAK-to-NOAK Carbon Removal Cost Curve as inline SVG, moving from $620/t to $135/t CO2 as the company scales from first-of-a-kind to nth-of-a-kind modules. The curve is interactive, so you can step through the cost-down points during a presentation. Pair it with the Corporate CDR Offtake Tonnage and 45Q Project IRR simulator to show how signed offtakes change project returns.
+### How does the interactive $/tCO2 cost curve and CDR offtake IRR simulator work?
+The Direct Air Carbon Mineralization Deck includes an interactive FOAK-to-NOAK Carbon Removal Cost Curve SVG and a live Corporate CDR Offtake Tonnage & 45Q Project IRR Financial Simulator. Both are built as deterministic inline SVG and React state, with no backend or external APIs, so you can present different offtake tonnages and see the project IRR update during a pitch.
 
-### Can I export the Direct Air Carbon Mineralization Deck to PDF for an investor pack?
-The Direct Air Carbon Mineralization Deck template includes a dedicated print stylesheet that hides the interactive controls, modals and speaker notes, and prints all 10 slides at exact 16:9 landscape aspect ratio with a page break after each slide. Use your browser's print dialog and choose save as PDF to produce a single-slide-per-page investor pack. The deck runs as static files with no backend, so you can also host it on any static host.
+### Can I export the Direct Air Carbon Mineralization Deck to PDF for an investor meeting?
+Yes. The Direct Air Carbon Mineralization Deck includes a dedicated print stylesheet that hides the interactive HUD, modals and speaker notes, and prints all 10 slides at exact 16:9 landscape aspect ratio with one slide per page. Use your browser's print dialog to save the deck as a PDF for investor meetings or data rooms.
 
 ### How do I build a direct air carbon mineralization deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add direct-air-carbon-mineralization-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [CDR_THESIS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add direct-air-c
 The LithoLock Carbon — Permanent Basalt CDR case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Direct Air Carbon Mineralization Deck template use?
-Direct Air Carbon Mineralization Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Direct Air Carbon Mineralization Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Direct Air Carbon Mineralization Deck template free to use?
 Direct Air Carbon Mineralization Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

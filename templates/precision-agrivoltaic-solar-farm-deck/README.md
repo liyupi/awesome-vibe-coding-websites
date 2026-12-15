@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For a community solar developer: set BRAND to your cooperative, replace the hectare calculator crops with local produce and link FUND_TARGET to your community bond raise.
-- For an agricultural land trust: keep the lease and PPA slide, rewrite the rollout phases around your land parcels, and swap the yield modeler for grazing and pasture figures.
-- For a climate-tech accelerator demo day: trim the deck to the cover, the canopy SVG and the closing slide, then set FUND_TARGET to your accelerator cohort label.
-- For a family office evaluating dual-use farmland: keep the water retention and soil carbon telemetry slide and adjust WATER_SAVE and CANOPY_HEIGHT to the farm's real measurements.
+- A family-owned vineyard: set BRAND to your estate, point the yield calculator at Vineyards, and rewrite the water slide with your own irrigation figures.
+- A rural land trust: keep the lease and PPA slide, set FUND_TARGET to your raise, and replace the rollout phases with your own site pipeline.
+- A berry orchard developer: set LAND_EFF and WATER_SAVE to your measured results and swap the pasture comparison for your berry crop economics.
+- An infrastructure fund analyst: use the canopy SVG to walk investors through tracker tilt and shade, then close on the syndicate slide with your own target.
 
 ## FAQ
 
-### What slides and interactive elements are included in the Precision Agrivoltaic Solar Farm Deck?
-The Precision Agrivoltaic Solar Farm Deck runs 9 slides: a sunlit botanical cover, the rural land-use and water stress crisis, an interactive dual-use solar canopy microclimate SVG, a live dual-yield hectare revenue calculator, autonomous tractor clearance engineering, water retention and soil carbon telemetry, landowner lease and PPA structure, multi-site rollout phases, and an infrastructure fund closing slide. The canopy SVG lets viewers scrub sun elevation and tracker tilt to see crop shade, canopy cooling, irrigation reduction and bifacial energy gain.
+### What slides and interactive parts does the Precision Agrivoltaic Solar Farm Deck include?
+The Precision Agrivoltaic Solar Farm Deck is a 9-slide 16:9 presentation: a Sunlit Botanical Cover, the Rural Land-Use and Water Stress Crisis, an Interactive Dual-Use Solar Canopy Microclimate SVG, a Live Dual-Yield Hectare Revenue Calculator, Autonomous Tractor Clearance Engineering, Water Retention and Soil Carbon Telemetry, Rural Landowner Lease and PPA Structure, Multi-Site Rollout Phases, and an Infrastructure Fund Closing Slide.
 
-### How does the dual-yield hectare revenue calculator in the agrivoltaic deck work?
-The live dual-yield hectare calculator compares mono-crop farming, utility solar and agrivoltaics side by side across four land types: berry orchards, vineyards, leafy greens and pastures. You pick a land use and the slide updates revenue figures per hectare so investors can see the combined crop and electricity return. The numbers are sample values in the template content, so replace them with your own project economics before presenting to a fund.
+### How does the interactive solar canopy and yield calculator work in this agrivoltaics deck?
+On the canopy slide you scrub Sun Elevation and Tracker Tilt to see live PAR crop shade, canopy cooling, irrigation reduction and the bifacial albedo energy boost. The dual-yield slide compares Mono-Crop, Utility Solar and Agrivoltaics across Berry Orchards, Vineyards, Leafy Greens and Pastures, so you can show per-hectare revenue for each land use as you present.
 
-### How do I present the Precision Agrivoltaic Solar Farm Deck live and use the keyboard shortcuts?
-The Precision Agrivoltaic Solar Farm Deck is built as a viewport-locked 16:9 presentation engine at 1440x900 with no inner scrollbars. Use ArrowLeft and ArrowRight or Space to move between slides, G to open the 9-slide overview grid, N to pull up the speaker notes drawer, F for fullscreen, and click the progress pips to jump. The layout also stacks into presentation cards at 390x844 for mobile viewing.
+### Can I present the Precision Agrivoltaic Solar Farm Deck fullscreen with keyboard controls?
+The Precision Agrivoltaic Solar Farm Deck runs as a viewport-locked 16:9 stage with keyboard controls: arrow keys and Space move between slides, G opens a 9-slide overview grid, N opens a speaker notes drawer, and F goes fullscreen. Clickable progress pips let you jump to any slide, and the deck is built to fit a 1440×900 screen without inner scrollbars.
 
-### Can I use the Precision Agrivoltaic Solar Farm Deck for a client pitch or commercial project?
-Commercial and client use of the Precision Agrivoltaic Solar Farm Deck requires Pro. Pro members get the full prompt, the design brief, stack and variables, and the source code of the demo. The published brief, stack and variables are visible to everyone, but the complete prompt is reserved for Pro members. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only.
+### How do I change the brand, water savings and fund target in the agrivoltaic deck?
+The Precision Agrivoltaic Solar Farm Deck is driven by four variables: BRAND for your developer name, LAND_EFF for your land productivity metric, WATER_SAVE for your irrigation reduction figure, CANOPY_HEIGHT for your structure clearance, and FUND_TARGET for the closing syndicate slide. Set them in the content file, then rewrite every headline and label that quotes the default values so the copy matches your project.
 
-### What should I change first in the Precision Agrivoltaic Solar Farm Deck to fit my own solar farm project?
-Start with the five variables: set BRAND to your agrivoltaic developer name, LAND_EFF to your combined land productivity metric, WATER_SAVE to your irrigation reduction figure, CANOPY_HEIGHT to your structure clearance, and FUND_TARGET to your raise label. Then rewrite the slide headlines, the calculator assumptions and the canopy SVG labels to match your project. All copy and links sit in one content file, so you can swap them without touching the layout or components.
+### Can I use the Precision Agrivoltaic Solar Farm Deck for a client or investor pitch?
+Commercial and client use of the Precision Agrivoltaic Solar Farm Deck needs a Pro membership, which also gives you the full prompt and the source code of the demo. The template shows its brief, stack and variables publicly. You can present it to climate funds, land trusts, PPA buyers and family offices once you have set the variables and rewritten the copy for your own project.
 
 ### How do I build a precision agrivoltaic solar farm deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add precision-agrivoltaic-solar-farm-deck, replace [BRAND], [LAND_EFF], [WATER_SAVE] and [CANOPY_HEIGHT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add precision-ag
 The HelioGrove — Dual-Use Agrivoltaic Solar Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Precision Agrivoltaic Solar Farm Deck template use?
-Precision Agrivoltaic Solar Farm Deck is a single-page website template tailored for pitch deck and climate tech, built with Tailwind CSS, React and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Precision Agrivoltaic Solar Farm Deck is a single-page website template tailored for pitch deck and climate tech, built with React, Tailwind CSS and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Precision Agrivoltaic Solar Farm Deck template free to use?
 Precision Agrivoltaic Solar Farm Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

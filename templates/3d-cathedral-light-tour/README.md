@@ -69,27 +69,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university architecture course: set BRAND to your department, BUILDING_NAME to a teaching case, and rewrite the six stops as vocabulary lessons for first-year students.
-- A museum exhibit page: point AUDIENCE at general visitors, keep the light presets, and link PRIMARY_CTA to your gallery's architecture display.
-- A lighting design studio: set ARCHITECTURE to your own reference interior and use the floor-projection diagram to explain how window height shapes daylight.
-- A heritage trust or preservation group: use BUILDING_NAME for a study model, keep field notes as glossary entries, and set PRIMARY_CTA to your open-day signup.
+- A university architecture course: set BRAND to your department, AUDIENCE to first-year students, and rewrite the six stops as a guided vocabulary lesson on vaults and light.
+- A museum exhibition page: use BUILDING_NAME for an invented pavilion, keep the light presets, and link PRIMARY_CTA to the gallery's visit information.
+- A Modernist case study: switch ARCHITECTURE to Modernist, replace the stained glass with concrete and strip windows, and rewrite the field notes for that geometry.
+- A portfolio piece for a lighting designer: set BRAND to your studio, change PRIMARY_CTA to a contact label, and keep the time slider as the main demonstration.
 
 ## FAQ
 
-### What can visitors actually do inside the 3D Cathedral Light Tour?
-Visitors start at a threshold view, then move through six scroll-linked stops inside a procedural Gothic nave: clustered columns, pointed arches, ribbed vaults, clerestory windows and the apse, each with a short caption. A time-of-day slider moves the sun and changes stained-glass glow and colored floor projections. Visitors can pause at any stop, look around with first-person controls, or jump to a stop from the field notes.
+### How does the time-of-day slider change the light in the 3D Cathedral Light Tour?
+The time-of-day slider in the 3D Cathedral Light Tour runs from early morning to evening and moves the sun angle, ambient light, stained-glass glow and the colored projections on the stone floor together. Each preset in the light diagram sets the same shared state, so the nave, the glass and the floor shapes stay in step. Visitors can pause at any of the six stops and drag the slider to compare how the same window casts different light.
 
-### How does the time-of-day slider change the light in the cathedral?
-The time-of-day slider runs from early morning to evening in fifteen-minute steps and drives one shared light model. It moves the sun's elevation and azimuth, changes sun and ambient intensity, brightens the stained glass, and lengthens or shortens the colored floor projections, which stretch up to 32 meters when the sun is low. Warm dawn and dusk tones stay in place while noon stays bright rather than blue.
+### Is there a free 3D architecture tour template I can build with AI?
+Yes. The 3D Cathedral Light Tour is a free template on VibeFather: its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and you can run the prompt in an AI coding agent to rebuild the procedural nave yourself. Commercial or client work needs Pro. The live demos were built by Kimi K3.1 Pro in Kimi Code, DeepSeek V4.1 Flash in DeepSeek Harness and Gemini 4 Neon in Antigravity.
 
-### Is there a free 3D architecture explainer template I can build with AI?
-The 3D Cathedral Light Tour is a free template on VibeFather. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and study it yourself. Commercial or client work needs Pro, which also unlocks the full prompt and the source code of the demos. The template is a single page built with Vite, TypeScript, Three.js and vanilla CSS.
+### What can I change with the five variables in the 3D Cathedral Light Tour?
+The 3D Cathedral Light Tour exposes five variables: BRAND sets the atlas or exhibit name, BUILDING_NAME names the fictional building, ARCHITECTURE sets the style of the procedural geometry and explanations, AUDIENCE is the lowercase audience phrase used in the intro, and PRIMARY_CTA labels the button that starts the tour. Changing them rewrites the resolved copy and stop data in one content file, and the prompt asks the agent to redesign the geometry and explanations to match.
 
-### Can I change the cathedral to a different building or architectural style?
-Yes. Five variables control the result: BRAND, BUILDING_NAME, ARCHITECTURE, AUDIENCE and PRIMARY_CTA. Change ARCHITECTURE and BUILDING_NAME and the AI agent redesigns the procedural geometry, materials, glass patterns, dimensions and all six stop explanations to match. The live demos include a Modernist cathedral case alongside the default Gothic one, so you can see how far the structure shifts. The tour, lighting controls and field notes stay in place.
+### What happens if a visitor's browser cannot run WebGL on the cathedral tour?
+The 3D Cathedral Light Tour ships an inline SVG nave illustration as its no-WebGL fallback. It highlights the current stop and shows a simplified colored floor projection driven by the same time input, and all captions, field notes, presets and navigation stay usable without a canvas. Visitors never see a blank scene or a browser alert, so the tour still explains the architecture on older devices.
 
-### What happens if a visitor's browser doesn't support WebGL?
-The 3D Cathedral Light Tour ships an inline SVG illustration of the nave as a fallback when WebGL is unavailable. The current stop stays highlighted, and the simplified floor projection still responds to the same time-of-day input. Captions, field notes, light presets and navigation all keep working without the canvas. Visitors never see a blank scene or a browser alert. Reduced-motion preferences and mobile controls are also handled.
+### How do I turn the cathedral tour into an exhibit for a museum or a different building?
+Set BUILDING_NAME to your fictional building and ARCHITECTURE to its style, then rewrite the six stops, dimensions, glass patterns and field notes in the content file so they describe that building rather than a Gothic nave. The prompt keeps the six-stop route, editorial layout, lighting controls and field-note structure but asks the agent to redesign the procedural geometry and explanations. Keep the building invented and avoid naming a real cathedral.
 
 ### How do I build a 3D cathedral light tour website template with AI?
 Copy the prompt from this page or run npx vibefather add 3d-cathedral-light-tour, replace [BRAND], [BUILDING_NAME], [ARCHITECTURE] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

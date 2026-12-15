@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A meditation app maker: set BRAND to your studio name, rename DEFAULT_SCENE to a breathing preset and relabel the six faders for body-scan, rain and drone layers.
-- A podcast producer: use CHASSIS_SPEC for your show name, keep the Library Soft Murmur and Vinyl Hearth Crackle channels and save a spoken-word focus mix as the default scene.
-- A music hardware brand: put your product name in BRAND, rewrite the AUDIO_BADGE to your engine label and tune the amber VU styling to match your device's faceplate.
-- A coworking space: set DEFAULT_SCENE to a low-key office mix, relabel the presets for morning, deep work and wind-down, and point the footer credit link to your own site.
+- A meditation app studio: set BRAND to your product name, make DEFAULT_SCENE the calmest preset, and rename the six channels to match your guided sessions.
+- A musician selling focus tools: keep the procedural channels, change CHASSIS_SPEC to your edition name, and link the footer to your release page.
+- A coworking space: rebrand the mixer as a room ambience console, set DEFAULT_SCENE to Library Soft Murmur, and save presets for each zone.
+- A hardware audio brand: use the brushed-silver chassis look for a product microsite, set CHASSIS_SPEC to your model number, and describe the Master Warmth filter as your tone control.
 
 ## FAQ
 
 ### How does the Tactile Ambient Soundscape Field Mixer make sounds without any audio files?
-The Tactile Ambient Soundscape Field Mixer synthesizes all six channels live in the browser with the Web Audio API. Noise buffers, resonant filters and slow LFOs generate Rain on Tin Roof, Pine Forest Wind, Vinyl Hearth Crackle, Distant Harbor Waves, Library Soft Murmur and a 40Hz Binaural Focus Hum. No samples are downloaded, so the mixer runs fully offline after the page loads.
+The Tactile Ambient Soundscape Field Mixer synthesizes every sound in the browser with the Web Audio API. It builds real-time noise buffers shaped by resonant filters and slow LFOs for Rain on Tin Roof, Pine Forest Wind, Vinyl Hearth Crackle, Distant Harbor Waves, Library Soft Murmur and a 40Hz Binaural Focus Hum. Nothing is downloaded, so the mixer runs fully offline with zero external audio samples.
 
-### Can I change the brand name and default scene on the field mixer template?
-Yes. The prompt exposes variables for the hardware name, the localStorage preset key, the engraved chassis spec, the scene that loads first and the engine badge label. Set BRAND to your mixer name, CHASSIS_SPEC to your bezel text and DEFAULT_SCENE to the preset you want active on load, then rewrite the headlines and labels to match.
+### What do the VU meters and Master Warmth knob do on this soundscape mixer?
+The animated dual-needle Stereo VU Meter is driven by live AnalyserNode telemetry, so the needles move with the actual output of your mix. The Master Warmth Low-Pass rotary knob filters the whole mix, softening harsh highs as you turn it. Six machined vertical channel faders with Mute/Solo switches and LED peak ladders control each of the six procedural channels.
 
-### What do the VU meters and Master Warmth knob actually do on this soundscape mixer?
-The dual-needle stereo VU meter is an animated SVG driven by live AnalyserNode telemetry from the mixed output, so the needles move with the audio you hear. The Master Warmth rotary knob is a low-pass filter on the master bus; turning it down softens the highs across every channel at once. Both are visual and audible controls, not decoration.
+### Can I save my own ambient mix and set a fade-out timer for sleep or focus?
+Yes. The Tactile Ambient Soundscape Field Mixer includes five one-click Focus Scene Presets and localStorage custom mix saves, so your fader positions return when you reload. A gradual Sleep/Focus Fade-Out Timer lowers the mix over time instead of cutting it off. Saved mixes are stored in your browser under the brand slug you set, with fielddeck as the default.
 
-### Does the field mixer save my custom sound mix between visits?
-The Tactile Ambient Soundscape Field Mixer saves custom mixes in the browser with localStorage, keyed by the BRAND_SLUG variable. Five one-click Focus Scene Presets give you a starting point, and you can adjust the six vertical faders, Mute and Solo switches and the Master Warmth knob, then save the result. Saved mixes stay in that browser only, not on a server.
+### What should I change first to make this field mixer template my own?
+Start with the variables in the prompt: set BRAND to your mixer name, CHASSIS_SPEC to the engraved nameplate text, DEFAULT_SCENE to the preset that should load first, and AUDIO_BADGE to your engine label. The default brand is FieldDeck F6. Then rewrite the headlines and labels in the content file so the copy matches your brand rather than the sample values.
 
-### Can I use the Tactile Ambient Soundscape Field Mixer template for a client project?
-Commercial and client use requires Pro. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates on VibeFather are for personal, non-commercial use under CC BY-NC 4.0, but this one is not in that group.
+### Can I use the Tactile Ambient Soundscape Field Mixer for a client project?
+The Tactile Ambient Soundscape Field Mixer is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demo. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this one is not in that free group.
 
 ### How do I build a tactile ambient soundscape field mixer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tactile-ambient-soundscape-field-mixer, replace [BRAND], [BRAND_SLUG], [CHASSIS_SPEC] and [DEFAULT_SCENE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add tactile-ambi
 The FieldDeck F6 — Procedural Soundscape Mixer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Tactile Ambient Soundscape Field Mixer website template use?
-Tactile Ambient Soundscape Field Mixer is a single-page website template tailored for focus audio and sound mixer, built with Tailwind CSS, React and Vite and tactile sound, interactive controls and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile Ambient Soundscape Field Mixer is a single-page website template tailored for focus audio and sound mixer, built with React, Tailwind CSS and Vite and tactile sound, interactive controls and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Tactile Ambient Soundscape Field Mixer website template free to use?
 Tactile Ambient Soundscape Field Mixer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

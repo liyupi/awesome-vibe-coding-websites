@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A local running club: set BRAND to the club name, replace the five Feed workouts with your weekly sessions and use HOME_TRAILS for your area.
-- A cycling coaching business: set ATHLETE_NAME to the coach, swap the Routes courses for your training loops and adjust WEEKLY_GOAL_KM to the current block.
-- A trail running shop: keep the gear tracker, rename the shoe and bike records to the models you stock and set BRAND to the shop name.
-- A personal trainer building a training app demo: change BRAND and HOME_TRAILS, rewrite the PR medals for your client's distances and use Stats as the weekly load view.
+- A running club: set BRAND to the club name, HOME_TRAILS to your city loops, and swap the five Routes courses for your weekly group run and ride routes.
+- An endurance coach: use ATHLETE_NAME for the client profile, set WEEKLY_GOAL_KM to their target, and record sessions in the Record tab to fill the Feed.
+- A bike shop or shoe store: keep the gear mileage tracker, rename the wear bars to your stocked shoes and bikes, and use the Add Gear modal for customer setups.
+- A fitness app maker: set BRAND to your product, replace the pre-populated workouts in the content file with your own sample data, and keep the localStorage persistence.
 
 ## FAQ
 
-### What does the Running Cycling Route Tracker App template actually include?
-The Running Cycling Route Tracker App template is a single-page mobile-first PWA with four tabs: Feed, Record, Routes and Stats. Feed holds pre-populated workouts with mini SVG route traces and a split and elevation drawer. Record is a simulated live GPS recorder with a moving beacon on a topographic map. Routes lists five courses filterable by Road, Trail or Gravel with elevation profiles. Stats shows a weekly training load chart, personal record medals and a shoe and bike gear mileage tracker.
+### How does the live GPS recorder in the Running Cycling Route Tracker App template work?
+The Record tab has a Run and Ride sport switcher, a selectable route course, and Start, Pause and Finish & Save controls. Pressing Start drives a real ticking duration, simulated live distance in km, current pace, cadence in spm and a glowing beacon moving along a multi-contour SVG topographic map. Finish & Save prepends the workout to Feed and updates Stats in localStorage.
 
-### How does the simulated live GPS recorder work and what happens when I press Finish and Save?
-The Record tab in the Running Cycling Route Tracker App template has a Run and Ride switcher, a selectable route course and Start, Pause and Finish and Save controls. Starting drives a ticking duration, simulated live distance, current pace and cadence, while a glowing beacon moves along a multi-contour SVG topographic map. Finish and Save prepends the new workout to the Feed and updates the Stats tab, with the data persisted in localStorage.
+### Can I add my own running and cycling routes to the Running Cycling Route Tracker App template?
+Yes. The Routes tab ships with five curated courses filterable by Road, Trail and Gravel, each with a stylized SVG map and an elevation profile chart showing climb grades. To use your own, replace the route paths and elevation arrays in the content file, then set HOME_TRAILS to your region label so the app names your local area instead of the default Pacific Headlands.
 
-### Can I change the brand name, athlete and weekly goal in this tracker template?
-Yes. The Running Cycling Route Tracker App template is built around four variables: BRAND for the app name, ATHLETE_NAME for the default profile, HOME_TRAILS for the local trail region label and WEEKLY_GOAL_KM for the weekly distance target shown in Stats. The defaults are Strideline, Sora Lind, Pacific Headlands and Coastal Loops, and 55 km. When you change them, rewrite the headlines, labels and paragraphs to match so the copy stays consistent.
+### What does the stats tab track in the Running Cycling Route Tracker App template?
+The Stats tab shows a weekly training load bar chart from Monday to Sunday in km, personal record medals for 5K, 10K, Half and Longest Ride, and a shoe and bike gear mileage tracker with visual wear bars such as 418 of 600 km. A plus Add Gear modal lets you log new gear, and recorded workouts and gear mileage persist in localStorage.
 
-### How do I adapt this fitness app template for a running club or a personal coaching business?
-Set BRAND to the club or coaching name and ATHLETE_NAME to the coach or featured member, then replace the pre-populated workouts in the content file with real club sessions and route names. Point HOME_TRAILS at your local area, adjust WEEKLY_GOAL_KM to your training block and swap the gear records for the shoes and bikes your members actually use. The Record and Stats tabs keep working as a demo of live tracking and weekly load.
+### How do I change the brand name and athlete profile in the Running Cycling Route Tracker App template?
+Set BRAND to your app name, ATHLETE_NAME to the default athlete profile, HOME_TRAILS to your local running or cycling area and WEEKLY_GOAL_KM to your weekly distance target. The template ships with Strideline, Sora Lind, Pacific Headlands and 55 km as defaults. The prompt asks you to rewrite every headline, paragraph and label for your values, keeping the same length and tone.
 
-### Do I need a backend or a real GPS service to run this route tracker app?
-No. The Running Cycling Route Tracker App template runs entirely in the browser with no backend, server code or external APIs. The live recorder is simulated, the route maps are stylized SVG paths and workouts, gear and weekly load are stored in localStorage. To connect real GPS or a user account you would add that yourself, but the template as shipped is a static build that deploys anywhere.
+### Can I use the Running Cycling Route Tracker App template for a client fitness app?
+Commercial and client use of the Running Cycling Route Tracker App template needs Pro. Pro templates publish the brief, stack and variables publicly and give Pro members the full prompt, and the source code of the demos comes with Pro. Free prompts and DESIGN.md files are licensed for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a running cycling route tracker app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add running-cycling-route-tracker-app, replace [BRAND], [ATHLETE_NAME], [HOME_TRAILS] and [WEEKLY_GOAL_KM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add running-cycl
 The CadencePeak — Alpine Gravel Tracker case was built by MiniMax M4 in MiniMax Code; the Strideline — Trail Run & Ride PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Running Cycling Route Tracker App template use?
-Running Cycling Route Tracker App is a single-page website template tailored for data & metrics and fitness, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Running Cycling Route Tracker App is a single-page website template tailored for data & metrics and fitness, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Running Cycling Route Tracker App template free to use?
 Running Cycling Route Tracker App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

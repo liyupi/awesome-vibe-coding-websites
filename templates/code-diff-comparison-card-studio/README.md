@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An open-source maintainer: set the brand to your project, load a real refactor from your changelog, and export square cards for release notes.
-- A developer advocate: use the Launch OG size with your sample file and caption to make announcement images for a new SDK release.
-- A technical educator: pick the Async Race Fix preset, rewrite the caption as a lesson note, and export thread cards for a teaching series.
-- A platform team: save recurring SQL and Go refactors to the localStorage shelf and reuse them in internal engineering newsletters.
+- An open-source maintainer: set [BRAND] to your project name and [SAMPLE_FILE] to a real module, then load the Async Race Fix preset for release notes.
+- A developer advocate: keep [BRAND] as your studio and rewrite [SAMPLE_CAPTION] for each talk, exporting Square cards for slides and Thread cards for posts.
+- A technical educator: use the SQL N+1 Elimination preset with [SAMPLE_FILE] set to a lesson file, and add the caption as the takeaway students should remember.
+- A backend team: set [SAMPLE_FILE] to your service path and [BRAND_SLUG] to the team name so exported PNG and SVG filenames sort neatly in review docs.
 
 ## FAQ
 
-### How do I make a before-and-after code diff image for a blog post or changelog?
-The Code Diff Comparison Card Studio turns two code snippets into a syntax-highlighted before-and-after card you can export as a 2x PNG or a standalone SVG. Paste the old and new code, pick a theme and one of the three export sizes, then download the card for your post, changelog or slide deck. Everything runs in the browser, so no code leaves your machine.
+### How do I make a before-and-after code diff image for a blog post or thread?
+The Code Diff Comparison Card Studio turns two code snippets into a syntax-highlighted card you can download. Paste the old version and the new version into the studio, pick Split or Unified view, choose one of the editor themes, then export a 2x PNG or an SVG. The built-in line diff engine marks additions and deletions with line numbers, gutter markers and emerald and coral tints, so the change reads clearly in a post or thread.
 
-### Which programming languages does the syntax highlighter support?
-The Code Diff Comparison Card Studio highlights TypeScript, Python, Rust, Go, SQL and CSS. The built-in tokenizer colors keywords, strings, comments and numbers so a refactor reads clearly in both the split side-by-side view and the unified inline view. Code in other languages still diffs line by line, but it will not get the same token coloring.
+### Which languages and code themes does the diff card studio support?
+The Code Diff Comparison Card Studio highlights TypeScript, Python, Rust, Go, SQL and CSS with a lightweight built-in tokenizer. You can proof the card in five editor themes: Swiss Daylight Paper, Midnight Obsidian, Warm Alabaster, Nordic Slate and Solarized Ink. The theme changes the whole card, so pick the one that matches the place you will publish, then export.
 
-### What are the refactor presets and can I change them?
-The Code Diff Comparison Card Studio ships with six curated refactor presets: Async Race Fix, SQL N+1 Elimination, React Effect Cleanup, Rust Zero-Copy Slice, Go Context Timeout and CSS Subgrid. Each loads a real before-and-after example so you can see the card format immediately. You replace the sample file, caption and snippets with your own code to make the card about your refactor.
+### What export sizes does the studio offer for PNG and SVG diff cards?
+The Code Diff Comparison Card Studio exports three 2x formats: Thread at 1600×900, Launch OG at 1200×630 and Square at 1080×1080. Each can be downloaded as a PNG rendered on canvas or as a standalone SVG. The live preview, the SVG download and the PNG export all come from the same diff renderer, so the exported file matches what you see on screen.
 
-### Can I save my diff cards and come back to them later?
-Saved diff cards in the Code Diff Comparison Card Studio stay in your browser's localStorage, so they survive a page reload on the same device and browser. Nothing is uploaded to a server. Clearing site data or switching browsers removes them, so export the PNG or SVG for anything you want to keep permanently or share with a team.
+### Can I save diff cards and reuse them later in the studio?
+The Code Diff Comparison Card Studio saves custom cards to localStorage in your browser, so they stay on that device and reopen in the Saved Diff Cards shelf. The studio also ships six refactor presets, including Async Race Fix, SQL N+1 Elimination, React Effect Cleanup, Rust Zero-Copy Slice, Go Context Timeout and CSS Subgrid, which you can load and edit instead of starting from empty snippets.
 
-### How do I put my own brand and filename on the exported diff cards?
-Set the brand name, brand slug, sample file and sample caption before you build. The Code Diff Comparison Card Studio shows the brand in the card header and footer, the sample file in the window chrome, and the caption as the refactor annotation. The brand slug becomes the filename prefix on every exported PNG and SVG, so name it after your project or team.
+### Is the code diff studio usable for client work or a paid developer newsletter?
+The Code Diff Comparison Card Studio is a Pro template. Commercial and client use needs Pro, and Pro members get the full prompt plus the source code of the demos. The published brief, stack and variables are visible to everyone, and every DESIGN.md is free for personal, non-commercial use under CC BY-NC 4.0. The site runs fully in the browser with no backend, so exported cards are yours to publish.
 
 ### How do I build a code diff comparison card studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add code-diff-comparison-card-studio, replace [BRAND], [BRAND_SLUG], [SAMPLE_FILE] and [SAMPLE_CAPTION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add code-diff-co
 The DiffPlate — Syntax Code Diff PNG Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Code Diff Comparison Card Studio website template use?
-Code Diff Comparison Card Studio is a single-page website template tailored for devtools and developer content, built with Tailwind CSS, React and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Code Diff Comparison Card Studio is a single-page website template tailored for devtools and developer content, built with React, Tailwind CSS and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Code Diff Comparison Card Studio website template free to use?
 Code Diff Comparison Card Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

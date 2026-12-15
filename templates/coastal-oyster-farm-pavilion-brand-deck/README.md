@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A regenerative seaweed and shellfish co-op: set BRAND to the co-op, swap the oyster photographs for harvest shots, and retune MERROIR_NOTE to your own lease salinity.
-- A fine-dining group opening a raw bar: keep the pavilion economics slide, replace HERO_METRIC with your per-seat tasting revenue, and relabel the merroir bays to your sourcing regions.
-- A coastal real-estate family office: use the deck to pitch a waterfront tasting pavilion, changing ROUND_BADGE to the development phase and the simulator inputs to lease and build costs.
-- A cold-water oyster farm raising a first round: set ROUND_BADGE to your raise, edit the grow-out rack slide around your tidal sites, and point BRAND_SLUG at your investor contact email.
+- A regenerative seaweed and shellfish farm: set BRAND to your operation, swap the oyster plates for harvest photos and rewrite the merroir explorer around your lease.
+- A coastal fine-dining group opening a tasting room: keep the pavilion economics simulator but change HERO_METRIC to your covers and beverage margin.
+- A blue-economy fund raising a mariculture vehicle: use ROUND_BADGE for your fund round and replace the tasting room slides with portfolio farm metrics.
+- A boutique coastal hotel adding an oyster bar: set MERROIR_NOTE to your bay's salinity and rewrite the deck around guest experience and food cost.
 
 ## FAQ
 
-### What slides and interactive parts are included in the Coastal Oyster Farm Pavilion Brand Deck?
-The Coastal Oyster Farm Pavilion Brand Deck is a 10-slide 16:9 investor deck built around four coastal photographs: a timber-and-glass tasting pavilion over tidal flats, a shucked oyster close-up, sunrise grow-out racks and a foggy bay dining table. It includes an interactive 4-Bay Tidal Salinity Merroir Flavor Explorer, a live Seed-to-Plate Harvest and Tasting Room EBITDA simulator, speaker notes with a timer, an overview grid, fullscreen mode and keyboard navigation.
+### What slides and interactive features are in the Coastal Oyster Farm Pavilion Brand Deck?
+The Coastal Oyster Farm Pavilion Brand Deck is a 10-slide 16:9 investor deck built around four coastal photographs. It includes an interactive 4-Bay Tidal Salinity Merroir Flavor Explorer SVG and a live Seed-to-Plate Oyster Harvest and Coastal Tasting Room EBITDA financial simulator. Presenting tools include full keyboard navigation, speaker notes with a timer, an overview grid, fullscreen mode and single-slide-per-page print PDF export.
 
-### How do I change the farm name, round badge and hero metric in this oyster farm pitch deck?
-The Coastal Oyster Farm Pavilion Brand Deck keeps its copy in one content file keyed by section, and five variables control the deck: BRAND for the farm and pavilion name, BRAND_SLUG for the investor contact email, ROUND_BADGE for the financing eyebrow, MERROIR_NOTE for the salinity and tidal lease line, and HERO_METRIC for the lead harvest and tasting room EBITDA figure. Set those first, then rewrite every headline and paragraph so the slides match your own numbers and lease.
+### How do I change the brand name, round badge and hero metric in the oyster farm deck?
+Edit the five variables in the template's content file: BRAND for the farm and pavilion name, BRAND_SLUG for the lowercase domain handle used in the investor contact email, ROUND_BADGE for the financing round eyebrow, MERROIR_NOTE for the salinity and tidal lease proof, and HERO_METRIC for the lead harvest and EBITDA figure. Rewrite every headline, paragraph, label and image caption to match your values while keeping the same length, tone and structure.
 
-### Can I export the oyster farm deck to PDF for investors?
-The Coastal Oyster Farm Pavilion Brand Deck includes a dedicated print stylesheet that hides the interactive controls, modals and speaker notes and prints all 10 slides at exact 16:9 landscape aspect ratio, one slide per page. Use your browser's print to PDF on the built site to produce a clean investor handout. The interactive merroir explorer and EBITDA simulator stay in the live version, so send the PDF for reading and the hosted link for the walkthrough.
+### Can I use the Coastal Oyster Farm Pavilion Brand Deck for a client pitch?
+Yes, with Pro. The Coastal Oyster Farm Pavilion Brand Deck is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos, which lets you rebrand the deck for a client. Every DESIGN.md and the prompts for free templates are available for personal, non-commercial use under CC BY-NC 4.0.
 
-### Who is this coastal mariculture deck written for, and can a restaurant group use it?
-The Coastal Oyster Farm Pavilion Brand Deck is written for blue-economy regenerative funds, specialty hospitality investors, fine-dining group partners and coastal real-estate family offices. A restaurant group can use it by setting BRAND to the dining house, replacing the harvest capacity and EBITDA figures in HERO_METRIC with its own tasting room numbers, and rewriting the merroir note around its own lease and salinity. The pavilion economics slide and the four coastal photographs carry the story either way.
+### How do I export the oyster farm brand deck to PDF for investors?
+The Coastal Oyster Farm Pavilion Brand Deck includes a dedicated print stylesheet. Use your browser's print command and choose save as PDF: the stylesheet hides the interactive HUD, modals and speaker notes, then prints all 10 slides at exact 16:9 landscape aspect ratio with a page break after each slide, giving investors one slide per page.
 
-### Does the Coastal Oyster Farm Pavilion Brand Deck need a backend or external APIs?
-The Coastal Oyster Farm Pavilion Brand Deck builds to static files with Vite and React and needs no backend, server code or external APIs. The merroir explorer and the EBITDA simulator run in the browser, and the four coastal photographs live in the public images folder with relative paths. You can host the built output on any static host, and the keyboard navigation, overview grid and fullscreen mode work without a network connection once the page has loaded.
+### Which AI coding tools can build a coastal mariculture pitch deck from this prompt?
+The two live demos of the Coastal Oyster Farm Pavilion Brand Deck were built with Gemini 4 Neon in Antigravity and GLM-5.4 in ZCode. The published prompt is tool-agnostic, so you can also run it in Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. The deck uses Vite, React, TypeScript and Tailwind CSS and builds to static files with no backend.
 
 ### How do I build a coastal oyster farm pavilion brand deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add coastal-oyster-farm-pavilion-brand-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [MERROIR_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add coastal-oyst
 The Saltmarsh House — Regenerative Oyster Bay case was built by GLM-5.4 in ZCode; the Tidehaven Shellfish — Cold-Water Merroir case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Coastal Oyster Farm Pavilion Brand Deck template use?
-Coastal Oyster Farm Pavilion Brand Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Coastal Oyster Farm Pavilion Brand Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Coastal Oyster Farm Pavilion Brand Deck template free to use?
 Coastal Oyster Farm Pavilion Brand Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

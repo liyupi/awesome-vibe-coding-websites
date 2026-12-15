@@ -54,27 +54,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A UX research team: set BRAND to your lab, replace DEFAULT_FORM with a usability study intake, and use the NPS and rating blocks for satisfaction scoring.
-- A conference organizer: swap the seeded forms for speaker and attendee intake, add Email and File Upload Chip fields, and export the response table as CSV.
-- An indie founder validating an idea: set WORKSPACE_TEAM to your product name, build a short onboarding quiz with conditional jumps, and share the conversational preview flow.
-- A growth marketer: use the theme accent customizer for campaign colors, duplicate the NPS form per channel, and compare rating distributions in the analytics tab.
+- A UX research team: set BRAND to your studio, replace DEFAULT_FORM with a usability study survey and keep the NPS and rating blocks for scoring sessions.
+- A conference organizer: point DEFAULT_FORM at your speaker intake form, swap the job application fields for talk title and bio, and share the conversational preview link with applicants.
+- A startup founder running onboarding quizzes: rename WORKSPACE_TEAM to your product area, use the multiple choice and dropdown blocks for qualification questions and export responses to CSV for follow-up.
+- A growth marketer testing landing page feedback: keep the NPS 0–10 block, add a conditional jump to an open text question and customize the accent color in the inspector to match your brand.
 
 ## FAQ
 
-### What field types and logic can I build into a survey with this template?
-The Form Survey Builder Web App supports 12 typed question blocks: Short Text, Long Text, Multiple Choice, Rating Scale, NPS 0–10, Yes/No, Dropdown, Email, Date, Number, Website and File Upload Chip. You can add, duplicate and reorder blocks in the three-pane builder and write live Conditional Jump Logic rules, such as sending anyone who scores NPS 6 or below to a follow-up improvement question.
+### What field types and logic can I add to a survey in the Form Survey Builder Web App template?
+The Form Survey Builder Web App template supports 12 typed question blocks: Short Text, Long Text, Multiple Choice, Rating Scale, NPS 0–10, Yes/No, Dropdown, Email, Date, Number, Website and File Upload Chip. You can add, duplicate and reorder blocks, then set conditional jump rules such as sending anyone who scores 6 or lower on the NPS question to a follow-up improvement question. Brand colors are adjusted in the right inspector.
 
-### How does the conversational preview record real responses?
-Switching to Conversational Preview in the Form Survey Builder Web App opens a one-question-at-a-time player with a progress bar and keyboard shortcuts (Enter, A–D, 1–5). Submissions made there are real: they immediately populate the Responses Analytics tab, appear in the searchable response table and are saved in localStorage, so you can test a full survey flow before connecting a backend.
+### How does the conversational preview collect real responses in the Form Survey Builder Web App?
+Switching the Form Survey Builder Web App to Conversational Preview starts a one-question-at-a-time player with a progress bar and keyboard shortcuts (Enter, A–D, 1–5). Answers submitted there are saved as real responses in localStorage and appear immediately in the Responses Analytics tab, where the NPS gauge, rating distribution bars, searchable table and CSV export all update.
 
-### Can I export survey responses to a spreadsheet from this app?
-Yes. The Form Survey Builder Web App includes a working CSV export on the Responses Analytics tab that follows RFC-4180 formatting, so the downloaded file opens cleanly in spreadsheet tools. The dashboard also shows an SVG NPS gauge and a rating distribution bar chart above the searchable response table, giving you a summary before you export.
+### Can I export survey responses to CSV from the Form Survey Builder Web App?
+Yes. The Responses Analytics tab in the Form Survey Builder Web App includes a working CSV download that follows RFC-4180 formatting, so you can open the file in a spreadsheet or import it elsewhere. Responses are held in localStorage in the browser, so the export reflects what was submitted in that browser until you connect the forms to a backend.
 
-### How do I rebrand the form builder for my own company or client?
-Set BRAND to your studio or company name, DEFAULT_FORM to the survey you want loaded first, and WORKSPACE_TEAM to the workspace label shown in the header. The Form Survey Builder Web App also has a theme accent customizer in the right inspector for brand colors. Rewrite the seeded Product Feedback NPS, Design Summit RSVP and Senior Engineer Application forms to match your own questions.
+### How do I change the default form, brand name and team label in the Form Survey Builder Web App template?
+Edit three variables in the content file: BRAND sets the form studio name (default Formloom), DEFAULT_FORM sets the primary pre-loaded form title (default Q3 Product Experience & NPS Survey) and WORKSPACE_TEAM sets the workspace label in the header (default Product Growth · Studio). The template also ships two other switchable forms, an Event RSVP and a Job Application, which you can rename or replace.
 
-### What do I need to run this form builder, and can I use it for client work?
-The Form Survey Builder Web App is a Vite, React and TypeScript app that builds to static files with no backend or external APIs, so it can run offline or be wired to any backend later. It is a Pro template: commercial and client use requires Pro membership, which also includes the full prompt and the demo source code.
+### Can I use the Form Survey Builder Web App template for client work or a commercial product?
+The Form Survey Builder Web App is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can install the template with npx vibefather add form-survey-builder-web-app.
 
 ### How do I build a form survey builder web app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add form-survey-builder-web-app, replace [BRAND], [DEFAULT_FORM] and [WORKSPACE_TEAM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -83,7 +83,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add form-survey-
 The Product NPS & feedback form studio case was built by GPT-6.2 Sol in Codex; the Conference speaker intake builder case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Form Survey Builder Web App template use?
-Form Survey Builder Web App is a single-page website template tailored for data & metrics and productivity, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Form Survey Builder Web App is a single-page website template tailored for data & metrics and productivity, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Form Survey Builder Web App template free to use?
 Form Survey Builder Web App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A cinema rental house: set BRAND to your company, ENGRAVING to your rental desk name, and load the Super35 and cinema presets so focus pullers can check DOF before a shoot.
-- A photography school: rename the lab as a teaching bench, set DEFAULT_FOCAL to 50 and DEFAULT_APERTURE to 1.4, and use the ray diagram to explain hyperfocal distance in class.
-- An optical design studio: put your instrument name in BRAND, engrave your model line in ENGRAVING, and use the 11-blade iris setting to show how blade count shapes bokeh.
-- A camera store: set BRAND to the shop, DEFAULT_FOCAL to a lens you stock, and let customers copy the field optics card when comparing depth of field across sensor formats.
+- A camera rental house: set BRAND to your shop, list your real prime and zoom lenses as presets, and engrave your rental desk name in the faceplate subtitle.
+- A film school or photography course: keep the default optics, rename the brand to the course, and use the Copy Field Optics Card output in depth-of-field assignments.
+- A cinematographer's portfolio: set DEFAULT_FOCAL and DEFAULT_APERTURE to your go-to lens, then link the bokeh preview section to your reel.
+- A lens repair or calibration workshop: rebrand as your bench, use the iris blade counts to explain aperture service, and point the footer link to your booking page.
 
 ## FAQ
 
-### What does the Camera Lens Optical Depth-of-Field Lab template actually calculate?
-The Camera Lens Optical Depth-of-Field Lab template runs thin-lens optical equations in TypeScript: hyperfocal distance, near and far depth-of-field limits, total DOF, background circle-of-confusion diameter and 35mm-equivalent field of view. You set focal length from 24mm to 135mm, focus distance from 0.4m to 20m, aperture in third stops from f/1.2 to f/16, and a sensor format of Medium Format 44×33, Full Frame 36×24, Super35 or M43.
+### What does the Camera Lens Optical Depth-of-Field Lab actually calculate?
+The Camera Lens Optical Depth-of-Field Lab runs thin-lens equations in the browser: hyperfocal distance, near and far depth-of-field limits, total DOF, background circle of confusion, and 35mm-equivalent field of view. You set sensor format (Medium Format 44x33, Full Frame 36x24, Super35, M43), focal length from 24mm to 135mm, f-stop from f/1.2 to f/16 in 1/3 stops, and focus distance from 0.4m to 20m.
 
-### How does the interactive aperture iris and bokeh preview work in this lens simulator?
-The Camera Lens Optical Depth-of-Field Lab template draws a mechanical SVG aperture iris whose blades pivot as you turn the f-stop ring, and you can switch between 5, 7, 9 and 11 blades. The HTML5 Canvas preview uses the same settings to render polygonal bokeh and circle-of-confusion shapes, so a 9-blade iris produces a nine-sided highlight. Six prime and cinema lens presets load starting values, and Copy Field Optics Card saves the current settings as text.
+### Can I change the aperture blade count and see the iris move?
+Yes. The Camera Lens Optical Depth-of-Field Lab draws the mechanical aperture iris as an SVG and lets you switch blade counts between 5, 7, 9 and 11. Each blade pivots as you turn the aperture ring, so the opening changes shape as well as size. The blade count also shapes the polygonal bokeh in the Canvas preview, which is why a 5-blade lens renders pentagonal highlights and a 9-blade lens renders rounder ones.
 
-### Can I rebrand the Camera Lens Optical Depth-of-Field Lab for my own lens or camera company?
-Yes. The Camera Lens Optical Depth-of-Field Lab template has four variables: BRAND for the optical instrument name, ENGRAVING for the spec line on the faceplate, DEFAULT_FOCAL for the starting focal length between 24 and 135, and DEFAULT_APERTURE for the starting f-stop. Change them in the content file and rewrite the headlines and labels to match, keeping the layout, colors, type and motion as described.
+### What are the lens presets and the Copy Field Optics Card for?
+The Camera Lens Optical Depth-of-Field Lab ships with six classic prime and cinema lens presets that load a starting focal length, aperture and format in one click. The Copy Field Optics Card button copies your current settings and the resulting depth-of-field figures as a text card, so you can paste them into a shot list, a client note or a focus-pulling sheet without retyping the numbers.
 
-### What do I need to run and host the Camera Lens Optical Depth-of-Field Lab template?
-The Camera Lens Optical Depth-of-Field Lab template builds to static files with Vite, React, TypeScript and Tailwind CSS, with no backend, server code or external APIs, so any static host works. Install it with npx vibefather add camera-lens-optical-depth-of-field-lab. Full source code comes with Pro, and the build should use a relative base so the page loads its assets from the dist folder.
+### How do I rebrand the lens lab for my own optical or camera business?
+The Camera Lens Optical Depth-of-Field Lab prompt exposes four variables: BRAND for the instrument name, ENGRAVING for the technical subtitle on the faceplate, DEFAULT_FOCAL for the opening focal length between 24 and 135, and DEFAULT_APERTURE for the starting f-stop. Set those in the content file, then rewrite the headline and section copy to match. The optical math, iris animation and bokeh preview stay as they are.
 
-### Which AI tools can build a camera lens depth-of-field simulator from this prompt?
-The published Camera Lens Optical Depth-of-Field Lab prompt works with coding agents such as Claude Code, Codex, Cursor, Windsurf, GitHub Copilot, Gemini CLI and Antigravity. The live demo on this page was built by Gemini 4 Neon in Antigravity. The prompt fixes the stack, the optical equations and the sections, so different agents produce the same structure and you compare the results on the demos.
+### Can I use the Camera Lens Optical Depth-of-Field Lab for a commercial photography site?
+The Camera Lens Optical Depth-of-Field Lab is a Pro template. Commercial and client use needs Pro, which also gives you the full published prompt and the source code of the demos, while free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use. The demo was built by Gemini 4 Neon in Antigravity, and you can rebuild it with Claude Code, Codex, Cursor or Windsurf from the same prompt.
 
 ### How do I build a camera lens optical Depth-of-Field lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add camera-lens-optical-depth-of-field-lab, replace [BRAND], [ENGRAVING], [DEFAULT_FOCAL] and [DEFAULT_APERTURE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add camera-lens-
 The OptikLab M-50 — Optical Depth-of-Field Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Camera Lens Optical Depth-of-Field Lab website template use?
-Camera Lens Optical Depth-of-Field Lab is a single-page website template tailored for creative tool and interactive demo, built with Tailwind CSS, React, Vite and Canvas and interactive diagram and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Camera Lens Optical Depth-of-Field Lab is a single-page website template tailored for creative tool and interactive demo, built with React, Tailwind CSS, Vite and Canvas and interactive diagram and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Camera Lens Optical Depth-of-Field Lab website template free to use?
 Camera Lens Optical Depth-of-Field Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

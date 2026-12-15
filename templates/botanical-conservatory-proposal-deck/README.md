@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A landscape architecture studio: set BRAND to your practice, PROJECT_TITLE to your glasshouse or pavilion, and rework the biome zones to the species your site actually supports.
-- A civic cultural board preparing a bond vote: keep the deck structure, set CITY and TOTAL_BUDGET to the real proposal, and rewrite presenter notes as talking points for trustees.
-- A sustainable materials supplier pitching a timber pavilion: swap the glulam truss exhibit for your own structural system and lead with the daylight and ventilation diagram.
-- A botanical garden seeking philanthropic funding: replace the four architectural plates with your garden photography and retitle the microclimate explorer around your living collections.
+- A landscape architecture studio pitching a public glasshouse: set BRAND and PROJECT_TITLE to your scheme, CITY to the site, and rewrite the biome zones to your planting palette.
+- A museum director proposing a new botanical wing: change LEAD_ARCHITECT and TOTAL_BUDGET, then swap the truss diagram labels for your building's daylight strategy.
+- A sustainable pavilion designer entering a civic competition: keep the seasonal sun angle and ventilation exhibits, and retitle the slides around your passive engineering case.
+- A philanthropic trustee preparing a fundraising case: set TOTAL_BUDGET to the capital ask and rewrite the presenter notes as a donor briefing script for the boardroom.
 
 ## FAQ
 
-### How do I customize the Botanical Conservatory Proposal Deck for my architecture studio?
-The Botanical Conservatory Proposal Deck is driven by five prompt variables: BRAND for your practice name, PROJECT_TITLE for the glasshouse name, CITY for the site location, LEAD_ARCHITECT for the principal's name and title, and TOTAL_BUDGET for the capital headline. Change those values in the prompt before you build, then rewrite every headline, caption and photo credit to match, keeping the same length and measured architectural tone.
+### How do I present the Botanical Conservatory Proposal Deck in a boardroom or jury room?
+The Botanical Conservatory Proposal Deck moves through its ten 16:9 slides with the keyboard arrows or Spacebar, on-screen navigation buttons, or a touch swipe on a tablet. A toggleable 10-slide Overview Grid jumps straight to any slide, and collapsible Presenter Notes hold your speaking script for live delivery. No backend or login is needed, so you can run the deck from a laptop browser.
 
-### What interactive slides does the Botanical Conservatory Proposal Deck include beyond static images?
-The Botanical Conservatory Proposal Deck includes a Biome Microclimate Zone Explorer that switches target humidity, temperature, misting cycles and canopy species across Cloud Forest, Temperate Fernery and Alpine Arid zones, plus an interactive SVG Structural Glulam Truss and Solar Daylight Curve diagram that toggles seasonal sun angles and passive ventilation flow. Both replace bullet slides with exhibits a civic board or competition jury can actually manipulate during a pitch.
+### Can I export the Botanical Conservatory Proposal Deck to PDF for a printed board pack?
+Yes. The Botanical Conservatory Proposal Deck includes a clean print stylesheet that exports the full ten-slide deck to a landscape PDF straight from the browser. Use the browser's print command and choose landscape orientation and save as PDF. The interactive biome and truss exhibits print in their default state, so set the zones and sun angle you want shown before exporting.
 
-### Can I export the Botanical Conservatory Proposal Deck to PDF for a board meeting?
-Yes. The Botanical Conservatory Proposal Deck ships with a print stylesheet that exports the full ten-slide deck straight to a landscape PDF from the browser, so you can hand trustees or a competition jury a printed document after presenting live. Use the browser's print command and choose landscape orientation; the deck is built at 16:9, so the slides carry over without a separate export tool.
+### What does the Biome Microclimate Zone Explorer in the Botanical Conservatory Proposal Deck actually show?
+The Biome Microclimate Zone Explorer is an interactive slide that switches target humidity, temperature, misting cycles and canopy species across three zones: Cloud Forest, Temperate Fernery and Alpine Arid. It replaces static specification bullets with a live exhibit a civic board or competition jury can click through, showing how each glasshouse zone is conditioned and planted.
 
-### How do I move through the slides and use presenter notes in the Botanical Conservatory Proposal Deck?
-The Botanical Conservatory Proposal Deck advances with keyboard arrow keys, the Spacebar, on-screen navigation buttons or touch swipe on a tablet. A toggleable ten-slide Overview Grid jumps to any slide directly, and collapsible Presenter Notes stay hidden from the audience until you open them for live boardroom delivery. That means one file works for both a rehearsed pitch and a self-guided review.
+### How do I change the studio name, city, project title and budget in the Botanical Conservatory Proposal Deck?
+Set BRAND to your architecture or landscape practice, PROJECT_TITLE to your glasshouse proposal, CITY to the site location, LEAD_ARCHITECT to your principal and TOTAL_BUDGET to your capital headline. The prompt keeps all copy in one content file keyed by section, so you rewrite every headline, paragraph and label for your values at the same length and tone while layout, type and motion stay as built.
 
-### Can I use the Botanical Conservatory Proposal Deck for a paid client pitch?
-Commercial and client use of the Botanical Conservatory Proposal Deck requires Pro. The demo source code comes with Pro, and Pro templates publish the brief, stack and variables publicly while the full prompt is available to Pro members. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid civic or competition pitch needs the Pro tier.
+### Can I use the Botanical Conservatory Proposal Deck for a paid client pitch or a competition entry?
+Commercial and client use of the Botanical Conservatory Proposal Deck requires Pro, and Pro templates show the brief, stack and variables publicly with the full prompt and demo source code available to Pro members. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. A paid civic pitch or competition submission is commercial work, so plan on Pro.
 
 ### How do I build a botanical conservatory proposal deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add botanical-conservatory-proposal-deck, replace [BRAND], [PROJECT_TITLE], [CITY] and [LEAD_ARCHITECT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add botanical-co
 The NordFlora Dome — Botanical Research Pitch case was built by GLM-5.4 in ZCode; the Verdant Hall — Civic Glasshouse Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Botanical Conservatory Proposal Deck template use?
-Botanical Conservatory Proposal Deck is a single-page website template tailored for fundraising & pitches and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Botanical Conservatory Proposal Deck is a single-page website template tailored for showcasing work and fundraising & pitches, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Botanical Conservatory Proposal Deck template free to use?
 Botanical Conservatory Proposal Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

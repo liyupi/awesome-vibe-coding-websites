@@ -12,8 +12,8 @@ A four-page portfolio for a wedding and portrait photographer: a cinematic home 
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | Page Transitions, Scroll Animation, Micro-interactions |
+| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Effects | Scroll Animation, Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 4 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -74,27 +74,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A two-person wedding studio: set BRAND to both names, keep REGION and YEARLY, and split the packages between lead and second shooter coverage.
-- A portrait photographer moving into weddings: keep the story layout, swap the four weddings for portrait sessions and rewrite the packages around session hours and delivered frames.
-- A destination photographer: set REGION to the places you travel, add travel notes to the packages, and rewrite the FAQ answers around flights and permits.
-- A photographer with fewer bookings: lower YEARLY to the number you actually take, then rewrite the statement and inquiry copy so the scarcity reads honestly.
+- A two-person photography studio: set BRAND to the studio name, REGION to your area, and rewrite the packages to show hours, second shooter and album for both shooters.
+- An elopement photographer: keep the four story pages but set YEARLY higher, change the place names to your regions and rewrite the packages around short coverage.
+- A portrait photographer adding weddings: set FOUNDED to your portrait start year, swap the featured weddings for portrait sessions and keep the inquiry date check for bookings.
+- A photographer new to a region: set REGION to your new area, lower YEARLY, and rewrite the statement line to explain the move and the travel radius.
 
 ## FAQ
 
-### Is there a wedding photography portfolio template I can build with AI?
-The Wedding Photographer Portfolio on VibeFather is a four-page portfolio template built for AI coding agents. It includes a cinematic home page, a gallery index of four weddings, one story page per wedding with a full-screen lightbox, and an info page with packages, testimonials and an inquiry form. You paste the published prompt into an AI coding agent and it builds the site.
+### How do I build a wedding photography portfolio with AI?
+The Wedding Photographer Portfolio template gives an AI coding agent a full brief: four pages, a cinematic home with the photographer's statement, a gallery index of four weddings, one story page per wedding and an info page with packages and inquiry. Set BRAND, REGION, FOUNDED and YEARLY, then let the agent build and swap in your own frames. The prompt, stack and variables are public on the page.
 
-### How do I change the photographer name, region and wedding count in this template?
-The Wedding Photographer Portfolio template reads four variables: BRAND for the photographer name, REGION for where they work, FOUNDED for the first year shooting and YEARLY for weddings per year. Set them in the prompt, then rewrite the copy in one content file. Changing BRAND also updates the wordmark, page titles, email address and saved inquiry data.
+### What does the wedding portfolio sample include besides the gallery?
+The Wedding Photographer Portfolio template includes a home page with statement, featured weddings and kind words, a gallery index, a story page per wedding told as a film-like sequence of captioned frames, and an info page with three packages, testimonials and an inquiry flow. A full-screen lightbox with keyboard navigation runs across the story pages, and the inquiry date check answers against an invented booked list.
 
-### Can I use the Wedding Photographer Portfolio template for a client's photography business?
-Commercial and client use of the Wedding Photographer Portfolio template needs a Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. This template is Pro, so the brief, stack and variables are public, the full prompt is available to Pro members, and the demo source code comes with Pro.
+### How do I change the photographer name, region and number of weddings per year?
+Set BRAND to your name, REGION to where you work, FOUNDED to your first shooting year and YEARLY to your weddings per year. The Wedding Photographer Portfolio template reads all four from one content file, so the wordmark, page titles, email address, statement line, story place names and inquiry copy update together. Keep YEARLY between 10 and 24 so the scarcity line stays believable.
 
-### What does the inquiry form do on the wedding photographer site?
-The inquiry form on the info page collects names, email, date, venue and a note, then checks the chosen date against an invented booked list and ends in a client-side confirmation. Nothing is submitted to a server and there is no backend. The draft is saved in the browser, so a couple can leave and return to finish it.
+### Can I use this wedding photography portfolio for client work?
+The Wedding Photographer Portfolio template is a Pro template, so commercial and client use is covered by Pro membership. Pro also gives you the full prompt, the brief, stack and variables, and the source code of the demos. Free templates and every DESIGN.md on VibeFather are for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I build a wedding photography portfolio that looks cinematic rather than like a grid?
-The Wedding Photographer Portfolio template uses a near-black home page, one full-bleed hero frame, letterboxed wedding cards with place and season, and story pages that mix full-bleed and half-bleed frames with quiet captions. Italiana sets the film-serif display type and Manrope the body. To adapt it, replace the images and rewrite the statement and captions in the content file.
+### How does the inquiry form check a couple's wedding date?
+The inquiry form on the info page compares the date a couple picks against an invented booked list held in the content file. If the date is taken, the form says so; if it is open, the flow ends in a client-side confirmation. The Wedding Photographer Portfolio template submits nothing anywhere and needs no backend, so you reply to inquiries by email yourself.
 
 ### How do I build a wedding photographer portfolio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add wedding-photographer-portfolio, replace [BRAND], [REGION], [FOUNDED] and [YEARLY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -103,7 +103,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add wedding-phot
 The Hudson Valley wedding photographer case was built by GLM-5.4 in ZCode; the Hudson Valley wedding photographer case was built by Gemini 4 Neon in Antigravity; the Hudson Valley wedding photographer case was built by Kimi K3.1 Pro in Kimi Code; the Pacific Northwest photographer case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Hudson Valley wedding photographer case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Wedding Photographer Portfolio website template use?
-Wedding Photographer Portfolio is a 4-page website template tailored for bookings & reservations and showcasing work, built with Tailwind CSS, React and Motion and page transitions, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Wedding Photographer Portfolio is a 4-page website template tailored for showcasing work and bookings & reservations, built with React, Tailwind CSS and Motion and scroll animation, page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Wedding Photographer Portfolio website template free to use?
 Wedding Photographer Portfolio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

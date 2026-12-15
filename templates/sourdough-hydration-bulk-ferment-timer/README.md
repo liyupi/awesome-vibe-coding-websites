@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A micro-bakery selling weekly loaves: set the brand to your bakery name, make your signature loaf the default formula, and change the batch badge to your bake count.
-- A sourdough teacher running classes: keep the five formulas as lesson presets, set the default temperature to the classroom, and use the fold timer to pace each stage.
-- A pastry enthusiast baking at home: lower the default hydration for a stiffer dough, adjust the flour blend percentages to your flour, and log each bake in the Crumb Journal.
-- A bread club sharing formulas: export the Crumb Journal as JSON after each bake and pass the file around so members compare hydration and rise results.
+- A micro-bakery owner: set BRAND to your bakery name, DEFAULT_FORMULA to your signature loaf, and BATCH_TAG to your production run label.
+- A sourdough teacher: keep the hydration calculator and fermentation curve, and rewrite the Crumb Journal copy to prompt students to log each practice bake.
+- A pastry enthusiast: swap DEFAULT_FORMULA for an enriched dough preset and adjust DEFAULT_TEMP to your kitchen's usual overnight temperature.
+- A farmhouse bread club: set BATCH_TAG to the week's bake name and use the JSON backup export to share each member's bake log.
 
 ## FAQ
 
-### How does the sourdough hydration calculator handle levain so the hydration number is accurate?
-The Baker's Percentage & Hydration Calculator in the Sourdough Hydration & Bulk Ferment Timer splits the levain into its flour and water parts before adding them to the total, so the effective hydration reflects the whole dough rather than just the water you pour in. You set the number of loaves from 1 to 6, flour blend percentages, hydration from 62% to 88%, levain percentage and salt percentage, and the template returns exact gram weights you can read from across the counter.
+### How does the sourdough hydration calculator work out flour and water weights?
+The Sourdough Hydration & Bulk Ferment Timer template calculates baker's percentage math for one to six loaves, with a flour blend percentage, hydration from 62% to 88%, levain and salt percentages, and an exact gram-scale checklist. It splits the levain into its own flour and water at 100% hydration, so the effective hydration shown matches what is actually in the dough.
 
-### How do I use the bulk fermentation curve to know when my dough is ready?
-The Kitchen Temperature Bulk Fermentation Curve in the Sourdough Hydration & Bulk Ferment Timer takes the ambient temperature you enter between 18°C and 30°C and plots predicted bulk rise hours against target volume rise. Set the temperature to match your kitchen, read the suggested rise time and percentage, then use the step-by-step autolyse and stretch-and-fold countdown timer to follow the schedule. The curve is a guide, so judge the dough itself as you go.
+### How do I use the kitchen temperature to predict bulk fermentation time?
+The Sourdough Hydration & Bulk Ferment Timer template plots an interactive bulk fermentation curve for kitchen temperatures between 18°C and 30°C. Set the ambient temperature with the DEFAULT_TEMP variable and the curve predicts optimal bulk rise hours and the target percentage volume rise, so you know when to shape rather than guessing from the clock.
 
-### Can I keep a record of my bakes and move it to another device?
-The Crumb Journal in the Sourdough Hydration & Bulk Ferment Timer stores your bake logs in localStorage on the device you use, with no account or backend. You can export the journal as a JSON backup file and keep it wherever you like. Because the journal lives in the browser, clearing site data removes it, so export a backup before you wipe anything or switch phones.
+### Can the stretch-and-fold timer chime out loud without me looking at the screen?
+Yes. The Sourdough Hydration & Bulk Ferment Timer template runs a step-by-step autolyse and stretch-and-fold countdown with a synthesized wooden-bell chime made with Web Audio, so flour-dusted hands can hear each fold from across the counter. The timer rings and ingredient checklist are built to be read at a glance from a distance.
 
-### What are the five artisan formulas included, and can I change them?
-The Sourdough Hydration & Bulk Ferment Timer ships with five curated artisan formulas, and the default active preset is the Country Boule at 75% hydration. The formula name, starting hydration and default kitchen temperature are all editable values in the template, so you can point the default preset at your own house loaf and rewrite the batch badge to match how you label your bakes.
+### Where are my bake logs stored, and can I export them?
+The Sourdough Hydration & Bulk Ferment Timer template keeps every entry in its Crumb Journal in your browser's localStorage, with no account or backend, and offers a JSON backup export. Because the data lives only on that device and browser, export the JSON before clearing site data or switching phones if you want to keep past bakes.
 
-### Does the fold alarm make a sound, and does the timer keep working without internet?
-The stretch-and-fold countdown timer in the Sourdough Hydration & Bulk Ferment Timer plays a synthesized wooden-bell chime through Web Audio when each fold is due, so you hear it from another room without a separate alarm app. The site is built as an offline-first PWA with no backend or external APIs, so once it is loaded it runs from the browser without a connection and keeps your journal in localStorage.
+### Can I change the starter formula, brand name and batch label in this template?
+The Sourdough Hydration & Bulk Ferment Timer template exposes BRAND, DEFAULT_FORMULA, DEFAULT_TEMP and BATCH_TAG as prompt variables, with defaults such as LevainClock, Country Boule · 75% Hydration, 23 and a weekend country loaf batch badge. Change them before generating, then rewrite the default copy in the content file so every headline and label matches your bakery.
 
 ### How do I build a sourdough hydration & bulk ferment timer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add sourdough-hydration-bulk-ferment-timer, replace [BRAND], [DEFAULT_FORMULA], [DEFAULT_TEMP] and [BATCH_TAG] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add sourdough-hy
 The LevainClock — Sourdough Hydration & Timer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Sourdough Hydration & Bulk Ferment Timer website template use?
-Sourdough Hydration & Bulk Ferment Timer is a single-page website template tailored for productivity and hospitality, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram and offline first. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Sourdough Hydration & Bulk Ferment Timer is a single-page website template tailored for productivity and hospitality, built with React, Tailwind CSS and Vite and tactile sound, interactive diagram and offline first. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Sourdough Hydration & Bulk Ferment Timer website template free to use?
 Sourdough Hydration & Bulk Ferment Timer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ An authoritative, zero-fluff Swiss typographic dual-mode web resume and 1-page A
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Personal Site](../../types/personal.md), [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Micro-interactions, Print PDF |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A staff-level ML platform engineer: set [ROLE] to your platform title, keep the Platform & Reliability filter, and replace the inference drawers with your serving and observability schematics.
-- A distributed training specialist: rewrite each accomplishment around cluster scale and training throughput, then relabel the LLM Inference filter to match your training and checkpointing work.
-- A principal inference engineer at an AI lab: keep the LLM Inference & Kernels filter, swap the selected open-source index for your kernel libraries and link each architecture drawer to its repository.
-- A technical recruiter building a candidate dossier: set [NAME] and [EMAIL] per candidate, use the Role-Emphasis Filter to prepare role-specific views, and export the ATS print sheet for submission.
+- For a principal distributed-training engineer: set [ROLE] to your training-systems title, keep the Distributed Training filter track, and swap the sample proofs for your cluster-scale throughput numbers.
+- For an LLM inference lead at a smaller lab: use the LLM Inference & Kernels track, replace the open-source index with your kernel releases, and point [HANDLE] at your code profile.
+- For a platform and reliability engineer moving into AI: keep the Platform & Reliability filter, rewrite the architecture drawers around your incident and uptime work, and drop unused schematic depth.
+- For a staff recruiter building a candidate one-pager: set [NAME] and [EMAIL] to the candidate, trim the talks index to the strongest entries, and export the ATS print sheet for submissions.
 
 ## FAQ
 
-### What is the Role-Emphasis Filter and how does it work on this resume?
-The Role-Emphasis Filter is a set of buttons on the Staff AI Systems Engineer Resume template that highlights the accomplishments most relevant to a hiring track: All Systems, LLM Inference & Kernels, Distributed Training, or Platform & Reliability. Clicking one dims unrelated bullets and brings the matching latency, throughput and cost proofs forward, so a recruiter scanning for a specific role sees the right evidence first without reading the whole dossier.
+### How does the Role-Emphasis Filter on the Staff AI Systems Engineer Resume template work?
+The Role-Emphasis Filter lets a reader pick All Systems, LLM Inference & Kernels, Distributed Training, or Platform & Reliability, and the page then highlights the accomplishments most relevant to that track. Recruiters scanning for a specific team can see the matching latency, throughput or cost proofs first, while the full record stays visible underneath. The filter is interactive only; the print stylesheet hides it so the PDF stays a clean one-page ATS sheet.
 
-### How do I export the one-page ATS print PDF from this resume?
-The Staff AI Systems Engineer Resume template includes a Mode Switcher with a 1-Page ATS Print Sheet mode and a dedicated print stylesheet. Switch to that mode, then use your browser's print command and choose Save as PDF. The print rules hide the interactive controls, drawers and filter bars, reset margins to 0.45in, and output a single Letter or A4 page that applicant tracking systems can parse.
+### What are the Architecture Deep-Dive Drawers and the inline SVG system schematics?
+Each major accomplishment on the Staff AI Systems Engineer Resume template opens a clickable drawer with a short architecture deep-dive and an inline SVG schematic of the system involved. The drawings are vector, so they stay sharp on any screen and do not need image hosting. The drawers are hidden in print mode, which keeps the exported PDF to a single page of text a recruiter or ATS can parse.
 
-### What are the Architecture Deep-Dive Drawers and what do they show?
-Architecture Deep-Dive Drawers are clickable panels on the Staff AI Systems Engineer Resume template that open inline SVG system schematics for each highlighted project. They let an engineering director see how an inference or training system was structured without leaving the page, while the default view stays clean and typographic. The drawers are hidden in print mode so the PDF stays a single page.
+### How do I get a one-page ATS-ready PDF out of this resume template?
+Switch the Mode Switcher from Interactive Web Dossier to 1-Page ATS Print Sheet and use the browser print dialog to save as PDF. A dedicated print stylesheet hides the top controls, filter bar and drawers, resets margins to 0.45in, and targets a single Letter or A4 page. There is also a one-click Copy Plain-Text ATS Resume action for pasting into application forms that reject uploads.
 
-### Can I copy a plain-text version of this resume for job applications?
-Yes. The Staff AI Systems Engineer Resume template has a one-click Copy Plain-Text ATS Resume action that places a plain-text version of the resume on your clipboard. Use it when a job portal asks you to paste your resume into a text field rather than upload a file, and the formatting stays readable because the copy is generated from the same content as the print sheet.
+### Can I use the Staff AI Systems Engineer Resume template for client work or my own job search?
+Commercial and client use needs Pro, and this is a Pro template: its brief, stack and variables are public, the full prompt is shown to Pro members, and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Using it for your own job application is exactly what the template is built for.
 
-### How do I customize this resume template for my own name and experience?
-The Staff AI Systems Engineer Resume template uses variables for your name, role, location, email and code profile, and the prompt asks you to keep all copy in one content file keyed by section. Change the variables first, then rewrite every headline, metric and project description for your own systems work, keeping the same length and Swiss typographic structure. The Role-Emphasis Filter labels and architecture drawers need to match your actual projects.
+### What should I change first after adding the Staff AI Systems Engineer Resume template?
+Set the content variables first: NAME, ROLE, LOCATION, EMAIL and HANDLE, then rewrite every headline, paragraph and label for your own record at the same length and tone. Replace the sample accomplishments with concrete latency, throughput and cost numbers you can defend, and update the Selected Open-Source and Technical Talks index. Keep layout, colors and type as they are, and keep the copy in one content file so later swaps stay easy.
 
 ### How do I build a staff AI systems engineer resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add staff-ai-systems-engineer-resume, replace [NAME], [ROLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add staff-ai-sys
 The Daniel Chen — Staff AI Systems Engineer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Staff AI Systems Engineer Resume template use?
-Staff AI Systems Engineer Resume is a single-page website template tailored for devtools and career, built with Tailwind CSS, React and Vite and interactive diagram, micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Staff AI Systems Engineer Resume is a single-page website template tailored for devtools and career, built with React, Tailwind CSS and Vite and interactive diagram, micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Staff AI Systems Engineer Resume template free to use?
 Staff AI Systems Engineer Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

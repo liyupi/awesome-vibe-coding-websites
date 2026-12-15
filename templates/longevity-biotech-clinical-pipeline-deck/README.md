@@ -12,7 +12,7 @@ A 10-slide 16:9 clinical-editorial life-science and longevity therapeutics Serie
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Interactive Diagram, Data Viz, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A longevity therapeutics startup: set BRAND to your company, LEAD_ASSET to your candidate, and KEY_ENDPOINT to your own biomarker readout before investor meetings.
-- A translational science lab spinning out: keep the pathway SVG and Kaplan-Meier chart, but rewrite the CMC roadmap and IP matrix around your academic licensing position.
-- A healthcare VC building a portfolio review: swap the runway simulator for fund-level capital allocation and replace the cohort explorer with comparative company data.
-- A pharma business development team: change ROUND_BADGE to a partnering badge and use the IP moat matrix to frame composition-of-matter claims in licensing talks.
+- A clinical-stage longevity startup: set BRAND and LEAD_ASSET, then replace the biomarker cohort arms with your own dose groups and endpoint values.
+- A translational science lab spinning out: keep the pathway SVG and swap the Kaplan-Meier labels for your Phase 1 readouts and patient counts.
+- A healthcare VC building an internal deal memo: use the runway simulator to model capital milestones and rename the IP matrix for your diligence framework.
+- A pharma business development team: reframe the CMC GMP roadmap around your manufacturing scale-up and link the contact slide to your BD email.
 
 ## FAQ
 
 ### What slides and interactive charts does the Longevity Biotech Clinical Pipeline Deck include?
-The Longevity Biotech Clinical Pipeline Deck is a 10-slide 16:9 Series B presentation. It includes an interactive Epigenetic and Biomarker Cohort Trajectory Explorer with Placebo, Low-Dose 40mg and Optimal 120mg arms, a clickable Molecular Senolytic Pathway SVG, a Phase 1a/1b/2a Kaplan-Meier endpoint chart, a CMC GMP scale-up roadmap, an IP composition-of-matter moat matrix and a live Series B Clinical Runway and Milestone Capital Simulator.
+The Longevity Biotech Clinical Pipeline Deck is a 10-slide 16:9 Series B presentation with a Phase 1a/1b/2a Kaplan-Meier endpoint chart, an interactive Epigenetic & Biomarker Cohort Trajectory Explorer for toggling the Placebo, Low-Dose 40mg and Optimal 120mg arms, a clickable Molecular Senolytic Pathway SVG, a CMC GMP scale-up roadmap, an IP composition-of-matter moat matrix and a live Series B Clinical Runway & Milestone Capital Simulator.
 
-### Can I use the Longevity Biotech Clinical Pipeline Deck for a real investor pitch or client work?
-Yes, with Pro access. The Longevity Biotech Clinical Pipeline Deck is a Pro template, so its full prompt and the source code of the demo come with a Pro membership. Commercial and client use requires Pro, while the prompts for free templates and every DESIGN.md are licensed for personal, non-commercial use only.
+### How do I change the company name, lead asset and headline endpoint in this biotech deck?
+Set the variables in the content file: BRAND for the company name, BRAND_SLUG for the investor contact handle, LEAD_ASSET for the drug candidate code, ROUND_BADGE for the financing eyebrow, and KEY_ENDPOINT for the headline clinical readout. The default copy is written for Virex Bio and VTX-402, so rewrite every headline, paragraph and label to match your own program at the same length and tone.
 
-### Which variables do I change first to make this clinical deck my own biotech company's?
-Start with the six variables in the prompt: BRAND for your company name, BRAND_SLUG for the investor contact email, LEAD_ASSET for your drug candidate code, ROUND_BADGE for the financing round, and KEY_ENDPOINT for the headline clinical readout. Then rewrite every headline, paragraph and label to match your own data, keeping the same length, tone and structure.
+### Can I present the Longevity Biotech Clinical Pipeline Deck live and export it to PDF?
+The Longevity Biotech Clinical Pipeline Deck supports full keyboard navigation, speaker notes with a timer, an overview grid and fullscreen mode for live investor presentations. A dedicated print stylesheet outputs all 10 slides at exact 16:9 landscape aspect ratio with one slide per page, so you can save a clean PDF from the browser for data rooms or board pre-reads.
 
-### How does the biomarker cohort explorer and runway simulator work in this deck?
-The Epigenetic and Biomarker Cohort Trajectory Explorer lets you toggle Placebo, Low-Dose 40mg and Optimal 120mg arms live during a presentation. The Series B Clinical Runway and Milestone Capital Simulator models capital against milestones. Both are interactive on-screen elements, and the print stylesheet hides the interactive HUD and modals so the exported PDF shows all 10 slides at 16:9.
+### Is the Longevity Biotech Clinical Pipeline Deck suitable for a healthcare VC or a scientist founder?
+The Longevity Biotech Clinical Pipeline Deck is built for biotech founders, translational scientists, clinical advisory boards and healthcare venture funds raising a Series B. Its Swiss clinical-editorial layout in Porcelain White, Cobalt Lab Navy, Cellular Teal and Clinical Coral keeps the focus on trial data, mechanism and capital underwriting rather than marketing claims.
 
-### Does the Longevity Biotech Clinical Pipeline Deck support keyboard navigation, speaker notes and PDF export?
-The Longevity Biotech Clinical Pipeline Deck includes full keyboard navigation, speaker notes with a timer, an overview grid, fullscreen mode and single-slide-per-page print PDF export. A dedicated print stylesheet outputs all 10 slides at exact 16:9 landscape with page breaks, so you can hand investors a clean PDF of the clinical story.
+### Can I use the Longevity Biotech Clinical Pipeline Deck for a client pitch and do I get the source code?
+Commercial and client use of the Longevity Biotech Clinical Pipeline Deck requires Pro, which also gives you the full prompt and the source code of the demos. The brief, stack and variables are shown publicly, while the complete prompt and React, Vite and Tailwind CSS project are available to Pro members.
 
 ### How do I build a longevity biotech clinical pipeline deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add longevity-biotech-clinical-pipeline-deck, replace [BRAND], [BRAND_SLUG], [LEAD_ASSET] and [ROUND_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add longevity-bi
 The Virex Bio — Cellular Longevity Series B case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Longevity Biotech Clinical Pipeline Deck template use?
-Longevity Biotech Clinical Pipeline Deck is a single-page website template tailored for pitch deck and biotech, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Longevity Biotech Clinical Pipeline Deck is a single-page website template tailored for pitch deck and biotech, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Longevity Biotech Clinical Pipeline Deck template free to use?
 Longevity Biotech Clinical Pipeline Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

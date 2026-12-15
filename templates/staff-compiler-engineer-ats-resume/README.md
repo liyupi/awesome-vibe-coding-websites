@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A tensor compiler architect at an AI chip company: set SPECIALTY to graph lowering and kernel fusion, then rewrite the pass inspector steps around tensor scheduling and memory planning.
-- A JIT runtime specialist applying to database or language teams: keep the dual-mode layout, swap the ledger entries for tiered JIT and deoptimization work, and update ROLE_TITLE.
-- A new-grad or mid-level LLVM contributor: trim the ledger to your real projects, lower the headline from Staff, and lead the summary with the passes you actually implemented.
-- A technical recruiter building a candidate one-pager: replace the persona with a consented candidate's details, keep Copy Plain-Text ATS for submissions, and export the print view as the PDF.
+- A tensor compiler architect: set SPECIALTY to graph-level fusion and layout selection, then swap the pass list for your tensor pipeline stages and their measured speedups.
+- A JIT runtime specialist: keep the dossier view but retitle the ledger around tiered JIT and deoptimization work, and set ROLE_TITLE to runtime engineer.
+- A new-grad systems engineer: simplify the pass inspector to two or three passes, shorten the ledger, and lead with coursework and internship codegen projects.
+- A recruiter-friendly consultant: set LOCATION to your contract regions and rewrite the summary around client compiler audits, keeping the print view single-column for agency submissions.
 
 ## FAQ
 
-### What does the interactive dossier view of the Staff Compiler Engineer ATS Resume template show?
-The Staff Compiler Engineer ATS Resume template opens in an Interactive Dossier mode built around an SSA IR Optimization Pass Pipeline Inspector. A hiring manager clicks a pass such as Loop Invariant Hoisting, Polyhedral Tiling, Auto-Vectorization AVX-512 or Linear-Scan RegAlloc and sees the concrete IR snippet delta and cycle reduction for that step. A filterable Shipped Compiler Subsystems Ledger sits below it so reviewers can narrow the work by subsystem.
+### How does the ATS resume view actually work, and will it export a clean PDF?
+The Staff Compiler Engineer ATS Resume template has a top mode switch that toggles to a single-column ATS Print View. That view uses print CSS to hide the interactive bars, so Export PDF produces a spotless one-column document. There is also a Copy Plain-Text ATS button that assembles recruiter-ready structured text to your clipboard with a confirmation toast.
 
-### How does the print view of this resume template stay ATS-friendly?
-The Staff Compiler Engineer ATS Resume template includes a second ATS Print View: a single-column semantic resume layout with @media print CSS that hides the interactive bars and keeps the document ink-friendly. You switch to that mode, export a PDF, and the result is a clean single-column file that applicant tracking systems can parse. The same view offers one-click Copy Plain-Text ATS, which puts structured recruiter-ready text on your clipboard with a confirmation toast.
+### What is the SSA IR Optimization Pass Pipeline Inspector and what can a hiring manager do with it?
+The inspector is the anchor of the Interactive Dossier view. Hiring managers click passes such as Loop Invariant Hoisting, Polyhedral Tiling, Auto-Vectorization AVX-512 and Linear-Scan RegAlloc to see step-by-step IR snippet changes and cycle reduction with tabular speedup figures. It shows middle-end and register allocation impact directly rather than describing it in prose.
 
-### Can I use this compiler engineer resume template for client work or my own job search?
-The Staff Compiler Engineer ATS Resume template is a Pro template on VibeFather. Commercial and client use needs Pro, and Pro also gives you the full prompt, the stack and variables shown publicly, and the source code of the demo. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The demo itself is a fictional persona, so replace the details with your own before sending it anywhere.
+### How do I replace the fictional persona with my own name, title and email?
+The prompt uses five variables: CANDIDATE_NAME, ROLE_TITLE, LOCATION, EMAIL and SPECIALTY. Set them to your own values and rewrite every headline, paragraph and label in the same length and tone. The default persona is Tomasz Kowalski, Staff Compiler & Optimizing Runtime Engineer, with specialty SSA Middle-End Optimizations, Graph-Coloring RegAlloc & Tiered JITs.
 
-### Which fields do I change to turn this into my own compiler engineering resume?
-Rewrite the six variables: CANDIDATE_NAME, ROLE_TITLE, LOCATION, EMAIL, SPECIALTY and the footer credit link. The template keeps all copy in one content file keyed by section, so you edit the summary, the pass descriptions in the SSA IR Optimization Pass Pipeline Inspector and the entries in the Shipped Compiler Subsystems Ledger there. Match the original length and tone, then rebuild and check both the Interactive Dossier and ATS Print View.
+### Can I use this resume template for my own job search or for a client?
+Commercial and client use of the Staff Compiler Engineer ATS Resume template requires Pro, and Pro templates show the brief, stack and variables publicly with the full prompt for members and source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### How do I get the Staff Compiler Engineer ATS Resume template into a project?
-Run npx vibefather add staff-compiler-engineer-ats-resume to pull the Staff Compiler Engineer ATS Resume template into your project. It builds on Vite, React, TypeScript and Tailwind CSS with lucide-react and bundled fonts, and npm run build produces static files in dist with no backend or external APIs. The demo on this page was built by Gemini 4 Neon in Antigravity, and you can direct any AI coding agent you use to follow the published prompt.
+### Which AI coding agent should I use to build this compiler engineer resume, and how do I install it?
+The live demo of the Staff Compiler Engineer ATS Resume was built with Gemini 4 Neon in Antigravity, and you can run the prompt in Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. Install it with npx vibefather add staff-compiler-engineer-ats-resume, then set base './' and build to static files in dist.
 
 ### How do I build a staff compiler engineer ATS resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add staff-compiler-engineer-ats-resume, replace [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add staff-compil
 The Tomasz Kowalski — Staff Compiler & Runtime Architect case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Staff Compiler Engineer ATS Resume template use?
-Staff Compiler Engineer ATS Resume is a single-page website template tailored for job search and devtools, built with Tailwind CSS, React and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Staff Compiler Engineer ATS Resume is a single-page website template tailored for job search and devtools, built with React, Tailwind CSS and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Staff Compiler Engineer ATS Resume template free to use?
 Staff Compiler Engineer ATS Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -102,7 +102,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-colosseum
 The Architectural field study case was built by MiniMax M4 in MiniMax Code; the Architectural field study case was built by Kimi K3.1 Pro in Kimi Code; the Architectural field study case was built by GPT-6.1 Sol in Codex; the Museum learning edition case was built by GPT-6.1 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Colosseum History Explorer website template use?
-3D Colosseum History Explorer is a single-page website template tailored for teaching & explaining and education, built with Three.js and Plain HTML and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Colosseum History Explorer is a single-page website template tailored for teaching & explaining and education, built with Plain HTML and Three.js and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Colosseum History Explorer website template free to use?
 3D Colosseum History Explorer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

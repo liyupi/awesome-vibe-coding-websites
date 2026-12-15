@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For a port authority: set BRAND to your harbour operator, replace the three corridors with your own routes and adjust the TCO simulator inputs to your municipal farebox assumptions.
-- For a battery-electric vessel startup: keep the drag comparator, swap FOIL_SPEC for your hull and range figures, and rewrite the hero metric around your own energy savings.
-- For a clean-mobility VC analyst: relabel the round badge and hero metric for a sector briefing, and use the route explorer to compare candidate corridors across cities.
-- For a ferry operator pitching a route upgrade: set HERO_METRIC to your operating cost comparison and edit the simulator to show payback on your existing diesel fleet.
+- A naval architecture studio: set BRAND to your firm, replace FOIL_SPEC with your vessel class and swap the TCO simulator inputs for your build costs.
+- A port authority transit planner: rename the three corridors to your own waterways and adjust route distances in the explorer SVG.
+- A clean-mobility VC associate: set ROUND_BADGE to your fund's round and rewrite HERO_METRIC for the portfolio company's energy savings.
+- An urban water-taxi operator: change the farebox inputs in the TCO simulator to your ticket price and daily passenger counts.
 
 ## FAQ
 
-### What slides and interactive tools are included in the Electric Hydrofoil Commuter Ferry Deck?
-The Electric Hydrofoil Commuter Ferry Deck is a 10-slide 16:9 pitch deck built around three interactive pieces: a 3-Corridor Coastal Waterway Route Explorer SVG covering the Stockholm Archipelago, San Francisco Bay and Puget Sound, a live Airborne Foiling vs Displacement Hull Drag Comparator, and a Municipal Ferry Fleet TCO and Farebox Payback Simulator. It also includes speaker notes with a timer, an overview grid, fullscreen mode and single-slide-per-page print export.
+### What slides and interactive sections does the Electric Hydrofoil Commuter Ferry Deck include?
+The Electric Hydrofoil Commuter Ferry Deck is a 10-slide 16:9 pitch deck for a zero-wake electric hydrofoil ferry company. It includes an interactive 3-Corridor Coastal Waterway Route Explorer SVG covering Stockholm Archipelago, San Francisco Bay and Puget Sound, an Airborne Foiling vs Displacement Hull Drag Comparator, and a Municipal Ferry Fleet TCO & Farebox Payback Financial Simulator, plus speaker notes, an overview grid and fullscreen mode.
 
-### How do I change the brand name, round badge and vessel specs in the hydrofoil ferry pitch deck?
-The Electric Hydrofoil Commuter Ferry Deck keeps its copy in one content file keyed by section, so you replace the variables there rather than editing components. Set BRAND to your ferry company, BRAND_SLUG to your domain handle, ROUND_BADGE to your financing round, FOIL_SPEC to your vessel capacity and cruise speed, and HERO_METRIC to your energy and operating cost proof. Then rewrite every headline and label so it matches the new values.
+### How do I change the brand name, round badge and lead vessel specs in this ferry deck?
+The Electric Hydrofoil Commuter Ferry Deck uses four variables you set in one content file: BRAND for the ferry company name, ROUND_BADGE for the financing eyebrow, FOIL_SPEC for the lead vessel capacity and cruise spec, and HERO_METRIC for the energy and operating-cost proof. BRAND_SLUG feeds the municipal transit email. When your values differ from the defaults, rewrite every headline, paragraph and label to match.
 
-### Can I use the Electric Hydrofoil Commuter Ferry Deck for a client pitch or investor meeting?
-The Electric Hydrofoil Commuter Ferry Deck is a Pro template. Commercial and client use needs Pro, and Pro members see the full prompt and get the source code of the demos. Free prompts and DESIGN.md files cover personal, non-commercial use only. The deck is built for clean-mobility investors, municipal transit funds, port authorities and water-ferry operators, so it suits a funding or tender presentation.
+### Can I export the hydrofoil ferry deck to PDF for a municipal or investor meeting?
+The Electric Hydrofoil Commuter Ferry Deck includes a print stylesheet that prints all 10 slides at exact 16:9 landscape aspect ratio with a page break after each slide, so one slide appears per page. Interactive HUD elements, modals and speaker notes are hidden in print. Use the browser print dialog and save as PDF for a clean handout.
 
-### How do I export the hydrofoil ferry deck to PDF for a printed investor handout?
-The Electric Hydrofoil Commuter Ferry Deck ships with a print stylesheet that hides the interactive controls, modals and speaker notes and prints all 10 slides at 16:9 landscape with a page break after each slide. Use your browser's print command and choose save as PDF. Because each slide lands on its own page, the result reads as a handout rather than a scrolling page.
+### How do I adapt the route explorer and TCO simulator to my own ferry corridors and fares?
+The Electric Hydrofoil Commuter Ferry Deck ships with three sample corridors and a farebox payback model. To use your own, replace the corridor names, distances and route geometry in the route explorer SVG, then update the fleet size, vessel cost, energy price and fare inputs in the TCO simulator. Keep the same input structure so the drag comparator and payback calculations stay consistent.
 
-### Which AI coding tools can build the Electric Hydrofoil Commuter Ferry Deck from its prompt?
-The live demo of the Electric Hydrofoil Commuter Ferry Deck was built with Gemini 4 Neon in Antigravity. The prompt itself is tool-agnostic: it asks for a Vite, React, TypeScript and Tailwind CSS project with inline SVG diagrams and no backend, so you can paste it into Claude Code, Codex, Cursor, Windsurf, GitHub Copilot or Gemini CLI. You can also add the template with the npx vibefather add command.
+### Is the Electric Hydrofoil Commuter Ferry Deck suitable for a client pitch or commercial use?
+The Electric Hydrofoil Commuter Ferry Deck is a Pro template. Commercial and client use requires Pro access, which includes the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The Pro page shows the brief, stack and variables publicly.
 
 ### How do I build an electric hydrofoil commuter ferry deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add electric-hydrofoil-commuter-ferry-deck, replace [BRAND], [BRAND_SLUG], [ROUND_BADGE] and [FOIL_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add electric-hyd
 The Skagerak Foil — Zero-Wake Commuter Ferries case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Electric Hydrofoil Commuter Ferry Deck template use?
-Electric Hydrofoil Commuter Ferry Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Electric Hydrofoil Commuter Ferry Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Electric Hydrofoil Commuter Ferry Deck template free to use?
 Electric Hydrofoil Commuter Ferry Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

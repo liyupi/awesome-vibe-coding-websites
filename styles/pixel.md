@@ -2,7 +2,7 @@
 
 > Low-resolution pixel graphics and bitmap fonts, often with game-like interactions.
 
-4 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/pixel?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+5 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/pixel?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -31,6 +31,14 @@
 <b><a href="../templates/falling-sand-physics-toy">Falling Sand Physics Toy</a></b><br>
 <sub>Paint with 16 interacting elements at 60fps: lava, water, fire, plants, acid, ice, cloners, thermal heatmap view, and shareable scenes.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/falling-sand-physics-toy?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/falling-sand-physics-toy/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/pixel-art-sprite-animation-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/pixel-art-sprite-animation-studio/dac544f0-19f2-484d-915a-aaa9d18a25f9/shot_desktop.9bf37022b8.webp" width="100%" alt="Pixel Art Sprite Animation Studio website template — live demo built by MiniMax M4"></a><br>
+<b><a href="../templates/pixel-art-sprite-animation-studio">Pixel Art Sprite Animation Studio</a></b> <sup>PRO</sup><br>
+<sub>Dark tactile multi-layer pixel art and onion-skin sprite studio with mirror symmetry, retro palettes and sprite-sheet PNG/CSS export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <a href="https://vibefather.ai/templates/pixel-art-sprite-animation-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/pixel-art-sprite-animation-studio/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

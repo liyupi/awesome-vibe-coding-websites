@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A master's student in public health: set CANDIDATE and THESIS_TITLE to your study, swap the urban cooling cohorts for your exposure groups and rewrite the KEY_FINDING metric.
-- A doctoral candidate in economics: replace the thermal-grid figure with a regional map, keep the literature matrix and reframe the ablation bars as policy contribution shares.
-- A lab seminar presenter: shorten the 12-slide structure by folding limitations and future work into one slide, and keep the Q&A appendix drawer for backup answers.
-- A faculty advisor preparing a candidate rehearsal: use the N-key timer to time the talk, then open the G overview grid to flag slides that need trimming.
+- A master's student in public health: set THESIS_TITLE and KEY_FINDING to your cohort study, then replace the thermal-grid figure with an exposure map and the cohort toggles with your comparison groups.
+- A doctoral candidate in economics: keep the literature matrix and methodology pipeline, swap the ablation waterfall for a cost-benefit breakdown and relabel the Pareto scatter with your policy scenarios.
+- A lab presenting at a research seminar: shorten the deck by hiding the appendix slides, set CANDIDATE to the presenting author and rewrite the hypotheses callouts for your current experiment.
+- A faculty advisor preparing a student's defense rehearsal: fill the N-key speaker notes with timing cues, set the defense timer and print the 16:9 PDF as a handout for the committee.
 
 ## FAQ
 
-### How do I add my own thesis data and results to the Thesis Defense Academic Slide Deck?
-The Thesis Defense Academic Slide Deck keeps all slides, speaker notes, experiment cohort datasets, ablation rows, citations and backup Q&A answers in one content file. Replace the default urban microclimate study with your own means, standard deviations, confidence intervals and p-values, then rewrite each slide's copy for your field. Set CANDIDATE, DEPARTMENT, INSTITUTION, THESIS_TITLE and KEY_FINDING to your details so the cover, running folio and headline metric all match.
+### How do I change the thesis title, candidate name and university on the deck?
+The Thesis Defense Academic Slide Deck template keeps every slide, speaker note and figure caption in one content file, keyed by section. Set CANDIDATE, DEPARTMENT, INSTITUTION, THESIS_TITLE and KEY_FINDING to your own values, then rewrite each headline and paragraph that mentions the default urban microclimate study so the wording matches your research. Layout, colors, type and motion stay as they are.
 
-### What does the interactive Results slide in the Thesis Defense Academic Slide Deck let committee members do?
-Slide 6 of the Thesis Defense Academic Slide Deck lets viewers toggle between All Cohorts, Control Baseline, Canopy Only, High-Albedo Only and Co-Optimized Hybrid, and switch the metric view between Peak Surface Delta T and Pedestrian Comfort Index. The SVG grouped chart redraws with mean labels, 95% confidence interval whiskers and p-value annotations, and a statistical summary readout updates on each toggle.
+### Can committee members interact with the results charts during the defense?
+Yes. Slide 06 of the Thesis Defense Academic Slide Deck lets viewers toggle between All Cohorts, Control Baseline, Canopy Only, High-Albedo Only and Co-Optimized Hybrid, and switch the metric view between Peak Surface ΔT and Pedestrian Comfort Index. The SVG chart redraws with 95% confidence interval whiskers, mean labels, p-value annotations and a live statistical summary. You replace the cohort datasets and p-values in the content file with your own measurements.
 
-### Can I print the Thesis Defense Academic Slide Deck as a PDF handout for my committee?
-The Thesis Defense Academic Slide Deck includes a landscape print stylesheet that renders all 12 slides as clean archival PDF pages with no interactive chrome. Use the Print PDF control in the presenter HUD or your browser's print dialog, choose landscape orientation and save as PDF. The A4 and 16:9 framing keeps charts, tables and citations legible on paper for committee members who read ahead.
+### What keyboard shortcuts and presenter tools does the slide deck include?
+The Thesis Defense Academic Slide Deck supports Arrow and Space navigation, touch swipe and bottom HUD arrows. Press G for a 12-slide thumbnail overview grid, N for speaker notes with a live start and pause defense countdown timer, and F for fullscreen. A collapsible Q&A appendix drawer holds backup answers, and a print stylesheet exports all 12 slides as landscape 16:9 archival PDF handouts with no interactive chrome.
 
-### How do the speaker timer and notes work during a live thesis defense?
-Pressing N in the Thesis Defense Academic Slide Deck opens the speaker notes panel alongside a start and pause defense countdown timer, so you can track elapsed time while reading your prepared remarks. Press G for the 12-slide thumbnail overview grid to jump to any slide, F for fullscreen and the arrow keys, space bar or touch swipe to move between slides. A progress rule and slide counter sit in the bottom presenter HUD.
+### Is the Thesis Defense Academic Slide Deck template free to use for my own defense?
+The Thesis Defense Academic Slide Deck is a free template, so its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. That covers presenting your own thesis defense or seminar. Commercial use, such as preparing decks for paying clients, needs Pro, which also unlocks the full prompt and the demo source code.
 
-### Is the Thesis Defense Academic Slide Deck free to use for my own defense?
-The Thesis Defense Academic Slide Deck is a free template, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, which covers presenting your own thesis defense. Commercial or client work needs Pro, and Pro members also get the full prompt and the source code of the demos. The deck is built with Vite, React, TypeScript and Tailwind CSS and runs as static files with no backend.
+### Which AI coding tools can I use to build this academic deck?
+The live demos of the Thesis Defense Academic Slide Deck were built by Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex. The published prompt is written to work in any AI coding agent that can run a Vite and React project, including Claude Code, Cursor, Windsurf and GitHub Copilot. You can compare the two demos on the page before choosing a tool.
 
 ### How do I build a thesis defense academic slide deck template with AI?
 Copy the prompt from this page or run npx vibefather add thesis-defense-academic-slide-deck, replace [CANDIDATE], [INSTITUTION], [THESIS_TITLE] and [DEPARTMENT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add thesis-defense-academic
 The Neural acoustics seminar defense case was built by GPT-6.2 Sol in Codex; the Urban cooling PhD thesis defense case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Thesis Defense Academic Slide Deck template use?
-Thesis Defense Academic Slide Deck is a single-page website template tailored for teaching & explaining and data & metrics, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Thesis Defense Academic Slide Deck is a single-page website template tailored for teaching & explaining and data & metrics, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Thesis Defense Academic Slide Deck template for a client or a business?
 The Thesis Defense Academic Slide Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -12,7 +12,7 @@ A daylight Swiss backend reliability console for API engineers, SREs, and SaaS p
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [WebApp SaaS](../../types/webapp-saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Live Calculator |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A payments platform: set [BRAND] to your product, point [ENDPOINT_SAMPLE] at a merchant webhook URL and relabel the DLQ traces with your own event types.
-- An internal SRE training page: keep the backoff timeline, rewrite the copy around your incident runbook and use the replay simulation for onboarding drills.
-- A webhook signing docs site: make the HMAC tester the centerpiece, set [SIGNING_HEADER] to your real header and explain the replay window beside it.
-- A SaaS integration portal: rename [RETRY_POLICY] to your published retry terms and link the queue inspector to your status and support pages.
+- An SRE team documenting retry policy: set the brand to your platform, point the sample endpoint at a staging URL and use the jitter timeline in internal reliability reviews.
+- A fintech webhook product: rewrite the signing header to your real format and use the HMAC tester as a self-serve verification page for merchant developers.
+- A SaaS platform lead rehearsing incident recovery: replace the DLQ events with your own 502 and 429 traces and idempotency keys, then rehearse batch replay before go-live.
+- A developer tool startup: set the brand slug so exported policy JSON carries your handle, and publish the retry timeline as a public explainer of your delivery guarantees.
 
 ## FAQ
 
-### How does the Webhook Backoff & DLQ Replay Console simulate exponential backoff with jitter?
-The Webhook Backoff & DLQ Replay Console template draws an interactive retry timeline SVG that plots No Jitter, Full Jitter, Equal Jitter and Decorrelated Jitter across 1 to 10 retries, with 500 concurrent failed endpoints, so you can watch how each strategy spreads delivery attempts and smooths a thundering herd. You change the retry policy and the chart redraws, which makes it a rehearsal space for tuning backoff before touching production.
+### How does the Webhook Backoff & DLQ Replay Console simulate exponential backoff and jitter?
+The console draws an interactive retry timeline SVG that compares No Jitter, Full Jitter, Equal Jitter and Decorrelated Jitter across 1 to 10 retries and 500 concurrent failed endpoints. You switch strategies and watch the retry spread change, which shows how jitter smooths the thundering-herd spike when many deliveries fail at once. The active policy is shown as a badge, defaulting to Base 5s, 2x exponential, Full Jitter, 6 retries.
 
-### Can the Webhook Backoff & DLQ Replay Console sign and verify real HMAC-SHA256 webhook headers in the browser?
-Yes. The template computes a genuine HMAC-SHA256 hex digest with the browser's Web Crypto API over the timestamp plus the raw JSON body, then shows the X-HookRelay-Signature header as t=<unix>,v1=<hex>. Editing any byte of the payload, the signing secret or the timestamp flips the result from Signature Valid to Signature Mismatch immediately, so you can test a replay-window verifier without a server.
+### Does the HMAC-SHA256 signature tester really sign webhooks in the browser?
+Yes. The Web Crypto HMAC-SHA256 tester computes a real hex digest with the browser's crypto.subtle over the timestamp and raw JSON body, formatted as v1=<hex> under the signing header. Change any byte of the payload, the secret or the timestamp and the result flips from Signature Valid to Signature Mismatch immediately. Nothing is sent to a server, so you can rehearse verification against your own sample payloads locally.
 
-### How do I adapt the Webhook Backoff & DLQ Replay Console for my own webhook product?
-Set the brand name and domain handle, then replace the sample endpoint shown in the delivery inspector with your own subscriber URL. Update the retry policy badge to match your real backoff settings and change the signing header format to whatever your API sends. The prompt keeps all copy in one content file, so headlines, labels and HTTP trace text can be rewritten without touching layout or components.
+### How do I test a dead-letter queue replay without touching production?
+The DLQ Event Inspector lists failed deliveries with Idempotency-Key tags and HTTP 502 or 429 response traces. Select the events you want and run a 1-Click Batch Replay Simulation to rehearse recovery, then keep the queue state in localStorage so your selection survives a refresh. It is a simulation console for tuning your retry and replay policy before you wire the same rules into a real dispatcher.
 
-### What does the DLQ event inspector and batch replay do in the Webhook Backoff & DLQ Replay Console template?
-The Dead-Letter Queue inspector lists failed events with Idempotency-Key tags and HTTP 502 or 429 response traces, so you can see why each delivery landed in the queue. You can select events and run a one-click batch replay simulation, and the queue state persists in localStorage, so a rehearsal survives a page reload. It is a front-end simulation, not a real dispatcher.
+### Can I rebrand the Webhook Backoff & DLQ Replay Console for my own platform?
+The template exposes variables for the console name, brand slug, sample subscriber endpoint, retry policy badge and signing header format. Set them to your own values and rewrite the headlines, labels and copy to match, keeping the same length and tone. The brand slug is used in the exported policy JSON filename, so your downloaded retry policy carries your platform's handle instead of the sample one.
 
-### Is the Webhook Backoff & DLQ Replay Console template usable for client work?
-The Webhook Backoff & DLQ Replay Console template is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demo. The brief, stack and variables are visible to everyone, so you can check the scope before deciding whether it fits a client project.
+### What should I change first when adapting this template for a fintech or SaaS webhook product?
+Start with the sample endpoint and signing header so the delivery inspector and Web Crypto tester speak your real format, then set the retry policy badge to the schedule you actually ship. Rewrite the DLQ event copy around your own failure codes and idempotency keys. The daylight Swiss layout, the jitter timeline and the batch replay flow stay as they are.
 
 ### How do I build a webhook backoff & DLQ replay console website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add webhook-backoff-dlq-replay-console, replace [BRAND], [BRAND_SLUG], [ENDPOINT_SAMPLE] and [RETRY_POLICY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add webhook-back
 The HookRelay — Webhook Backoff & DLQ Console case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Webhook Backoff & DLQ Replay Console website template use?
-Webhook Backoff & DLQ Replay Console is a single-page website template tailored for monitoring and developer tools, built with Tailwind CSS, React and Vite and interactive diagram and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Webhook Backoff & DLQ Replay Console is a single-page website template tailored for monitoring and developer tools, built with React, Tailwind CSS and Vite and interactive diagram and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Webhook Backoff & DLQ Replay Console website template free to use?
 Webhook Backoff & DLQ Replay Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

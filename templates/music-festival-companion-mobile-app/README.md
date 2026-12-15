@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A city jazz weekend: set BRAND to the festival name, FEST_CITY to the venue, and rename the four stages to match your rooms and outdoor bandstand.
+- A promoter running a single-venue club night: swap the three-day timetable for one night and keep the clash detector for overlapping room sets.
+- A wedding or private party planner: reuse the My Lineup hearts as guest picks and the SVG map for seating, bar and exit pins.
+- A conference or trade show: relabel stages as tracks, keep PASS_TIER as the badge type, and use the map pins for halls and first-aid points.
+
 ## FAQ
+
+### How does the clash detector work in the Music Festival Companion Mobile App?
+The Music Festival Companion Mobile App compares the set times of every act you heart into My Lineup and flags any overlap in a Hot Coral banner. The demo lineup arrives with one intentional clash pair so you can see the alert straight away, and each clash offers three resolutions: keep set A, keep set B, or split the half-set. Saved sets and reminders persist in localStorage.
+
+### Does the festival app keep working without a signal at the venue?
+The Music Festival Companion Mobile App stores your lineup, reminders and meet-up pin in localStorage, so the schedule you saved stays readable when the network drops. It is a static Vite build with no backend and no external APIs, and the header shows an Offline Cache Ready indicator. The site is served as a progressive web app, but the prompt does not add a service worker.
+
+### What can attendees do on the interactive SVG festival grounds map?
+The Music Festival Companion Mobile App draws the whole site as a vector map covering four colour-coded stages, free hydration refill stations, the food court, medical tent, merch pavilion, lockers and the main entrance, joined by dotted walking paths. Filter chips narrow the pins to stages, water, food or safety, zoom switches between 1x and 1.4x, and tapping a pin opens the current act, a crowd density bar and walking minutes from the main gate.
+
+### How do I change the festival name, city and stage names in this template?
+The Music Festival Companion Mobile App is driven by five variables: BRAND for the festival name, FEST_CITY for the venue and city pill, PASS_TIER for the wristband badge, and STAGE_PRIMARY plus STAGE_SECONDARY for the two headline stages. Set them in the prompt before you hand it to your agent, then rewrite the headlines, artist names and alert copy in the content file so nothing still reads Solstice Sound.
+
+### Is the Music Festival Companion Mobile App template free to use?
+The Music Festival Companion Mobile App is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and run your own copy at no cost. Commercial use, client work and the demo source code need Pro membership. The brief, stack and variables stay public either way.
 
 ### How do I build a music festival companion mobile app template with AI?
 Copy the prompt from this page or run npx vibefather add music-festival-companion-mobile-app, replace [BRAND], [FEST_CITY], [STAGE_PRIMARY] and [STAGE_SECONDARY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add music-festival-companio
 The HarborPulse — Waterfront Indie & Electronic case was built by MiniMax M4 in MiniMax Code; the Solstice Sound — 3-Day Desert Music Fest case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Music Festival Companion Mobile App template use?
-Music Festival Companion Mobile App is a single-page website template tailored for events and schedule, built with Tailwind CSS, React and Vite and interactive map, responsive pwa and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Music Festival Companion Mobile App is a single-page website template tailored for events and schedule, built with React, Tailwind CSS and Vite and interactive map, responsive pwa and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Music Festival Companion Mobile App template for a client or a business?
 The Music Festival Companion Mobile App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

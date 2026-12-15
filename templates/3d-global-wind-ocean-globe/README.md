@@ -11,8 +11,8 @@ A museum-grade Three.js interactive 3D planetary atmosphere and oceanography obs
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Interactive Explainer](../../types/explainer.md), [Dashboard](../../types/dashboard.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Site type | [Dashboard](../../types/dashboard.md), [Interactive Explainer](../../types/explainer.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Generative / Canvas, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A climate-tech startup: set [BRAND] to your platform, point the eight buoys at your own sensor locations and rewrite the layer labels for the datasets you publish.
-- A science museum kiosk: raise the globe scale for a large touchscreen, keep the jet stream and thermohaline layers and simplify the buoy readouts to two metrics.
-- A university oceanography course: use [MISSION_LABEL] as the module title, relabel the four layers as lessons and populate the sparklines with your teaching dataset.
-- An interactive data journalist: set [OBSERVATORY_CITY] to your newsroom, replace the storm track layer with your region's season and export snapshots for article headers.
+- A climate-tech startup: set [BRAND] to your product name, [MISSION_LABEL] to your monitoring focus and move the 8 telemetry buoys over the ocean basins you cover.
+- A science museum kiosk: keep the jet stream and thermal anomaly layers, reword the layer descriptions for visitors and set [OBSERVATORY_CITY] to the museum's city.
+- An interactive data journalist: use the storm tracks layer for a single story, relabel the stations for the affected coastlines and export snapshots for the article.
+- A university oceanography course: rename the four layers to match your syllabus, set [MISSION_LABEL] to the course name and use the buoy readouts as discussion prompts.
 
 ## FAQ
 
-### What can I actually change in the 3D Global Wind & Ocean Globe template?
-The 3D Global Wind & Ocean Globe template keeps its brand settings in one content file: [BRAND], [MISSION_LABEL] and [OBSERVATORY_CITY]. The same file holds the four climate layers, the atmospheric pressure levels and the eight telemetry stations with their coordinates, wind vectors, sea-surface temperatures and trend series. Rewrite the headlines and station readouts for your own observatory, then leave the globe, shaders and motion untouched.
+### What can visitors actually do on the 3D Global Wind & Ocean Globe?
+Visitors orbit a procedural 3D Earth and switch between four live layers: Global Jet Streams, Ocean Thermohaline Currents, Sea-Surface Thermal Anomaly and Tropical Storm Tracks. They scrub atmospheric altitude from Surface at 1000 hPa up to Upper Jet Stream at 250 hPa, toggle the day and night terminator, click 8 glowing telemetry buoys pinned to real coordinates to read wind, sea-surface temperature and pressure with SVG sparklines, and export a high-DPI Planetary Telemetry Snapshot PNG.
 
-### How do the clickable ocean buoys and their trend sparklines work?
-Eight glowing 3D telemetry buoys sit at real latitude and longitude coordinates across Earth's ocean basins. Clicking a buoy opens a local readout with wind vector, sea-surface temperature and pressure values plus an SVG trend sparkline drawn from a twelve-point series. All station data lives in the content file, so you can replace the numbers and labels with your own datasets without editing the 3D scene.
+### How do I rebrand the globe observatory for my climate platform?
+The 3D Global Wind & Ocean Globe template centralizes brand values in one content file. Set [BRAND] to your platform name, [MISSION_LABEL] to the badge shown in the top bar and [OBSERVATORY_CITY] to your research hub, which also appears on exported snapshots. Then rewrite the headlines and labels so they match your mission, keeping the same length and tone.
 
-### Can I use the 3D Global Wind & Ocean Globe for a client project or a commercial climate site?
-The 3D Global Wind & Ocean Globe is a Pro template, so commercial and client use requires Pro. Pro members see the brief, stack and variables publicly and get the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I change the climate layers or add my own telemetry stations?
+Yes. The four climate layers and the 8 telemetry stations live in the template's content file with their coordinates, wind vectors, sea-surface temperature, pressure and 12-point trend series. You can rename layers, adjust the pressure levels shown in the altitude scrubber, move stations to your own ocean basins and replace the trend values with your dataset, without touching the 3D rendering code.
 
-### How do I export the planetary telemetry snapshot and does it need a server?
-The 3D Global Wind & Ocean Globe exports a 2x high-DPI Planetary Telemetry Snapshot PNG entirely offline. The export combines the live globe canvas capture, the active layer legend scale and the selected buoy readout, and credits [OBSERVATORY_CITY]. The build produces static files with no backend, no server code and no external APIs, so you can host the output anywhere that serves static assets.
+### How do I turn the globe into an embeddable data story for a newsroom or classroom?
+A newsroom or classroom can use the 3D Global Wind & Ocean Globe template as a standalone interactive page. Set [BRAND] and [MISSION_LABEL] to the publication or course, reword the layer descriptions for your audience, and point the telemetry stations at the regions your story covers. The build outputs static files, so it can be hosted on any static host and linked or framed from an article.
 
-### Which AI coding tools can build a Three.js globe site like this from the prompt?
-The published demo of the 3D Global Wind & Ocean Globe was built in Claude Code with Claude Fable 5.2. The prompt is written for any AI coding agent that can run a Vite, React and Three.js project, including Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI. VibeFather's model comparison pages show how different agents handle template prompts.
+### What should I check before publishing the globe on a live site?
+Check that the globe renders smoothly on a mid-range laptop and that the Canvas2D fallback appears when WebGL is unavailable, since the template includes one for that case. Confirm the four layers and altitude scrubber respond, that clicking each telemetry buoy opens the right readout, and that the exported Planetary Telemetry Snapshot PNG shows your [OBSERVATORY_CITY] credit correctly.
 
 ### How do I build a 3D global wind & ocean globe website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-global-wind-ocean-globe, replace [BRAND], [MISSION_LABEL] and [OBSERVATORY_CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-global-wi
 The Pelagic Atlas — Planetary Flow Observatory case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D Global Wind & Ocean Globe website template use?
-3D Global Wind & Ocean Globe is a single-page website template tailored for teaching & explaining and data & metrics, built with Three.js, Tailwind CSS and React and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Global Wind & Ocean Globe is a single-page website template tailored for teaching & explaining and data & metrics, built with React, Tailwind CSS and Three.js and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Global Wind & Ocean Globe website template free to use?
 3D Global Wind & Ocean Globe is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

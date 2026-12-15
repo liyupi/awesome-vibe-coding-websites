@@ -12,7 +12,7 @@ A crisp daily-utility time-blocking workspace engineered with physical spring mo
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Tactile UI](../../types/tactile-ui.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance designer: set BRAND to your studio name, WORKSPACE_NAME to your current client project, and FOCUS_TARGET_HOURS to your real billable deep-work goal.
-- An engineering lead: rename the energy modes to Build, Review, Meetings and Recovery, and seed the inbox with sprint tasks so the team can plan a focused week.
-- A student or researcher: set WORKSPACE_NAME to your thesis or exam block and use the Focus Meter to track daily Deep Work against your study target.
-- An agency owner: set BRAND to the agency, USER_NAME to each planner, and pre-seed weekday blocks with recurring client calls before handing the workspace over.
+- An indie founder planning a launch week: set [BRAND] to your studio, [WORKSPACE_NAME] to Launch Sprint, and seed inbox tasks with the launch checklist.
+- A design team lead: keep the 5-Day Week view, set energy tags to Critique, Production and Admin, and raise [FOCUS_TARGET_HOURS] to match studio deep-work policy.
+- A freelance developer billing hours: rename Recovery to Client Calls, drop billable blocks onto the 15-minute grid and keep the Focus Meter as a daily check.
+- A student writing a thesis: set [USER_NAME] to your name, use Day view, and fill the inbox with chapter tasks sized between 30 and 90 minutes.
 
 ## FAQ
 
-### How do I drag tasks from the inbox onto the calendar in the Spring Physics Time Blocker Calendar?
-The Spring Physics Time Blocker Calendar has a left Inbox rail with seven unscheduled tasks, each showing an estimated duration and an energy tag. Drag any task straight onto a time slot in the grid and it becomes a block at that 15-minute snapped position. You can also schedule a task with one click. Every drop persists in localStorage, so the schedule survives a reload.
+### How do I set up the Spring Physics Time Blocker Calendar for my own schedule?
+The Spring Physics Time Blocker Calendar uses four variables: [BRAND] for the app name, [WORKSPACE_NAME] for the workspace label, [USER_NAME] for the profile name and [FOCUS_TARGET_HOURS] for the daily deep-work goal shown in the Focus Meter. Change them in the content file the prompt asks you to keep, then rebuild. The pre-seeded weekday blocks and inbox tasks are fictional sample data, so replace those with your own routine before using it day to day.
 
-### Can I resize or move a time block after I create it in the Spring Physics Time Blocker Calendar?
-Yes. In the Spring Physics Time Blocker Calendar, drag the body of an existing block to reposition it across slots, or pull its bottom edge to resize the duration. A live snapping time badge shows the target time while you drag, and overlapping blocks reflow with spring motion. Click any block to open an inline popover where you can rename it, change its energy color, mark it complete, or send it back to the inbox.
+### Can I drag tasks from the inbox onto the calendar in the Spring Physics Time Blocker Calendar?
+Yes. The left Inbox sidebar holds unscheduled tasks with an estimated duration and an energy tag, and each one can be dragged straight onto any time slot or scheduled with a single click. Blocks land on 15-minute snap points, and overlapping blocks reflow with spring motion. You can also drag existing blocks to a new slot or pull the bottom edge to resize duration, with a live snapping time badge while you drag.
 
-### What are the energy modes and the Focus Meter in the Spring Physics Time Blocker Calendar?
-The Spring Physics Time Blocker Calendar color-codes four energy modes: Deep Work, Collaboration, Admin and Recovery. The top bar has filter pills for each mode, plus a live Daily Focus Meter pill that compares your scheduled Deep Work against the FOCUS_TARGET_HOURS target, set to 6.0 by default. The left rail also includes an Energy Allocation ring that breaks down how your scheduled time is split across the four modes.
+### What do the energy modes and Focus Meter do in the Spring Physics Time Blocker Calendar?
+The Spring Physics Time Blocker Calendar color-codes blocks into Deep Work, Collaboration, Admin and Recovery, and the top bar filter pills show or hide each mode. The Focus Meter tracks how much Deep Work you have scheduled against [FOCUS_TARGET_HOURS] and shows a percentage with an animated progress bar. A compact Energy Allocation ring in the left rail breaks down how your day is split across the four modes.
 
-### How do the sound effects and the mute switch work in the Spring Physics Time Blocker Calendar?
-The Spring Physics Time Blocker Calendar synthesizes its own audio with the Web Audio API, so there are no audio files to host. You hear a mechanical detent tick on each 15-minute snap, a thud on drop, and a soft chime when a task is checked off. Sound only starts after your first click or drag, and a toggle in the top instrument bar mutes it instantly and remembers your choice.
+### Do the detent sound effects work, and can I turn them off?
+The Spring Physics Time Blocker Calendar synthesizes mechanical ratchet ticks on 15-minute snaps and a soft chime when a task is completed, using the Web Audio API after your first gesture, so there are no audio files to load. A mute switch in the top instrument bar turns the sound off instantly, and the preference is saved in localStorage along with your blocks, inbox items and view choice.
 
-### Can I use the Spring Physics Time Blocker Calendar for client work or inside my own product?
-Commercial and client use of the Spring Physics Time Blocker Calendar needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt plus the demo source code to Pro members. The DESIGN.md file is free for personal, non-commercial use under CC BY-NC 4.0. You can install the template with npx vibefather add spring-physics-time-blocker-calendar.
+### Can I use the Spring Physics Time Blocker Calendar for client work or a commercial product?
+The Spring Physics Time Blocker Calendar is a Pro template, so commercial and client use needs Pro membership. Pro shows the brief, stack and variables publicly, gives Pro members the full prompt, and includes the source code of the demos. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client build requires Pro.
 
 ### How do I build a spring physics time blocker calendar website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add spring-physics-time-blocker-calendar, replace [BRAND], [WORKSPACE_NAME], [USER_NAME] and [FOCUS_TARGET_HOURS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add spring-physi
 The Cadence — Deep Work Calendar case was built by MiniMax M4 in MiniMax Code; the TempoGrid — Engineering Week case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Spring Physics Time Blocker Calendar website template use?
-Spring Physics Time Blocker Calendar is a single-page website template tailored for productivity and scheduling, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Spring Physics Time Blocker Calendar is a single-page website template tailored for productivity and scheduling, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Spring Physics Time Blocker Calendar website template free to use?
 Spring Physics Time Blocker Calendar is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

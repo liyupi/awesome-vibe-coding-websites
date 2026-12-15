@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance designer: set BRAND to your studio name, WORKSPACE_OWNER to yourself and FOCUS_SPRINT to the current client project, then reseed the eight tasks with real deliverables.
-- An engineering team lead: point DAILY_GOAL at your review target, rename the views to match your sprint board and keep the slingshot gesture for closing tickets.
-- A founder tracking a launch: set FOCUS_SPRINT to the launch name, use Upcoming for milestones and Someday for backlog ideas, and mute the chimes for quiet office use.
-- A productivity creator demoing a concept: change BRAND and WORKSPACE_OWNER to a fictional persona, keep the seeded sprint tasks and record the gestures as a walkthrough.
+- A freelance designer's studio: set BRAND to your practice, WORKSPACE_OWNER to your name and FOCUS_SPRINT to the current client project, then rewrite the seeded tasks as your real deliverables.
+- A small product team lead: keep the priority dial for triage, set DAILY_GOAL to a team target and rename the Completed view to Shipped so finished work reads as releases.
+- An indie maker's launch studio: point FOCUS_SPRINT at your launch name, swap the seeded tasks for pre-launch checklist items and use the Focus Sprint timer for build sessions.
+- A student or researcher: set DAILY_GOAL to a realistic reading target, use Someday for backlog ideas and rename the momentum ring copy around study sessions instead of sprints.
 
 ## FAQ
 
-### How do the drag-to-reorder and slingshot gestures work in the Physics Gesture Task Workspace?
-The Physics Gesture Task Workspace lets you grab any task card and drag it with spring motion to reorder it within Today, Upcoming or Someday. Pull a card horizontally like a slingshot, or click it, to complete or archive it with a two-note Web Audio chime. The priority dial is a notched rotary slider for P1, P2 and P3, and every gesture is pointer-driven with no backend involved.
+### What makes the Physics Gesture Task Workspace different from a normal to-do app template?
+The Physics Gesture Task Workspace template is built around pointer physics rather than plain lists. Tasks are grabbed and drag-reordered with spring motion, pulled sideways in a slingshot gesture to complete or archive them, and given urgency through a notched rotary priority dial. Optional Web Audio chimes confirm drops and completions, muted until the first click and switchable from the top bar.
 
-### What are the BRAND, WORKSPACE_OWNER, FOCUS_SPRINT and DAILY_GOAL variables used for?
-BRAND sets the workspace app name, WORKSPACE_OWNER is the name shown as the user, FOCUS_SPRINT is the active project label and DAILY_GOAL sets the target the Daily Momentum Ring fills toward. All four live in the template's content file, so you change them once and rewrite the seeded task copy to match your own sprint.
+### How do I change the brand name, owner and sprint labels in the Physics Gesture Task Workspace?
+The Physics Gesture Task Workspace template uses four variables: BRAND, WORKSPACE_OWNER, FOCUS_SPRINT and DAILY_GOAL. Set BRAND to your app name, WORKSPACE_OWNER to the person the workspace belongs to, FOCUS_SPRINT to the active project label and DAILY_GOAL to the momentum ring target. The prompt asks you to rewrite every headline, label and seeded task to match those values so the copy stays consistent.
 
-### How do I add the 25-minute Focus Sprint timer and the Daily Momentum Ring to my own task app?
-The Physics Gesture Task Workspace already ships with an interactive 25-minute Focus Session timer and an animated SVG Daily Momentum Ring that fills as tasks are completed against DAILY_GOAL. To reuse them, keep the timer and ring sections from the template and point them at your own task list and daily target rather than rebuilding the logic.
+### Can I use the Physics Gesture Task Workspace for a client project?
+Commercial and client use of the Physics Gesture Task Workspace template needs a Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, while Pro templates show the brief, stack and variables publicly and give Pro members the full prompt and the demo source code. The Physics Gesture Task Workspace is a Pro template.
 
-### Can I use the Physics Gesture Task Workspace template for a client project?
-Yes, with Pro. The Physics Gesture Task Workspace is a Pro template, so commercial and client work needs a Pro membership, which also gives you the full prompt and the source code of the demos. The free prompt and DESIGN.md licensing covers personal, non-commercial use only. You can preview the brief, stack and variables publicly before deciding.
+### How does the slingshot complete gesture and the sound toggle work?
+In the Physics Gesture Task Workspace, a task can be pulled horizontally past its threshold to complete or archive it, or simply clicked. A synthesized two-note chime plays on completion, with softer ticks on reorder drops and priority dial detents. Sound stays silent until the first user gesture and an always-visible mute toggle in the top bar turns all feedback off.
 
-### How do I change the sample tasks and keep my own tasks saved in the browser?
-The Physics Gesture Task Workspace is pre-seeded with eight fictional sprint tasks in its content file, split across Today, Upcoming and Someday. Replace those entries with your own tasks, then the workspace persists additions, reorders, completions, theme and sound mute state in localStorage automatically, so nothing needs a database or server.
+### Where are tasks saved, and does the workspace need a backend?
+The Physics Gesture Task Workspace saves tasks, reorders, completions, theme choice and sound mute state in the browser's localStorage, so no backend or external API is involved. The template ships pre-seeded with eight fictional sprint tasks across Today, Upcoming and Someday. Because storage is local to the browser, clearing site data resets the workspace to those seeded tasks.
 
 ### How do I build a physics gesture task workspace website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add physics-gesture-task-workspace, replace [BRAND], [WORKSPACE_OWNER], [FOCUS_SPRINT] and [DAILY_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add physics-gest
 The Indie maker launch task studio case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Product designer sprint workspace case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Physics Gesture Task Workspace website template use?
-Physics Gesture Task Workspace is a single-page website template tailored for personal branding and productivity, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Physics Gesture Task Workspace is a single-page website template tailored for personal branding and productivity, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Physics Gesture Task Workspace website template free to use?
 Physics Gesture Task Workspace is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

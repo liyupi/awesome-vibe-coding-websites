@@ -11,7 +11,7 @@ A sunlit Swiss-cartography Three.js 3D topographic terrain and outdoor route pla
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Interactive Explainer](../../types/explainer.md), [Dashboard](../../types/dashboard.md) |
+| Site type | [Dashboard](../../types/dashboard.md), [Interactive Explainer](../../types/explainer.md) |
 | Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
 | Effects | Generative / Canvas, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A trail-running club: set [BRAND] to the club name, [ROUTE_NAME] to your weekly loop and [REGION_TITLE] to your local massif, then swap the pace presets for your members' typical splits.
-- An outdoor gear brand: keep the 3D terrain and contour shaders, change [BRAND] and [ROUTE_NAME] to a product-test route, and use the PNG poster export for campaign assets.
-- A mapping startup: set [BASE_ELEVATION_M] to your valley altitude, replace the four procedural massifs with your own region metadata, and link the GPX export to your download page.
-- An alpine hiking guide: set [ROUTE_NAME] to a guided traverse, [REGION_TITLE] to the range you cover, and rewrite the telemetry copy to describe difficulty and seasonal conditions.
+- A trail running club: set BRAND to the club name, ROUTE_NAME to your weekly ridge loop, and use the Trail Run pace preset for estimated times.
+- An alpine hiking guide: set REGION_TITLE to your local massif, load your guided route waypoints, and export the PNG poster as a trip handout.
+- A bikepacking gear brand: set BRAND to your label, feature a test route across the High Desert Mesa region, and point the GPX export at your route library.
+- A mapping startup: keep the four procedural regions, rename each to your coverage areas, and use the slope heatmap to show steep terrain in your launch demo.
 
 ## FAQ
 
-### What can I actually do on the 3D Topographic Route Planner page?
-The 3D Topographic Route Planner is a single interactive workspace. You orbit a procedural 3D displaced elevation massif, click the terrain to add or undo waypoints draped onto the ridgelines, scrub the bottom SVG elevation profile to move a glowing 3D trail beacon, switch between four mountain regions, slide sun shadows from Dawn to Night Contour, and export a high-DPI route poster PNG or a GPX file offline.
+### What can people actually do on the 3D Topographic Route Planner template?
+The 3D Topographic Route Planner is an interactive Three.js terrain workspace where visitors orbit a displaced 3D mountain massif, click the mesh to append or undo waypoints, and scrub a synchronized SVG elevation profile to glide a glowing trail beacon. It shows distance, ascent, descent, steepest grade and estimated time, switches between four procedural regions, moves sun shadows from Dawn to Night Contour, and exports a high-DPI route poster PNG or a GPX file.
 
-### How do I change the brand, route name and starting elevation in the prompt?
-The 3D Topographic Route Planner prompt uses four variables: [BRAND] for your mapping brand, [ROUTE_NAME] for the featured trail, [REGION_TITLE] for the primary massif label and [BASE_ELEVATION_M] for the trailhead altitude. Replace them with your own values, then rewrite every headline, paragraph and label that referenced the defaults so the copy matches your route and region.
+### How do I change the brand name, route and region on the 3D Topographic Route Planner?
+Every editable value sits in the template's content file. Set BRAND to your mapping brand, ROUTE_NAME to your featured trail, REGION_TITLE to your massif label and BASE_ELEVATION_M to your trailhead altitude. The default values are CairnTopo, Valora Alpine Traverse, Valora Massif and 1,180m. Once you change them, rewrite the headlines, paragraphs and labels in the same tone so the Swiss cartography voice stays consistent.
 
-### Can the 3D Topographic Route Planner export a GPX file I can load into a watch or phone?
-Yes. The 3D Topographic Route Planner generates a valid downloadable GPX XML file from the waypoints you place on the 3D terrain, and it works offline without a backend or external API. You can also export a high-DPI 3D topographic route poster PNG that combines the terrain snapshot, elevation profile and route metrics header for sharing or printing.
+### Can I use the 3D Topographic Route Planner for a client project or an outdoor gear brand?
+Commercial and client use of the 3D Topographic Route Planner needs Pro. Pro members see the full prompt, the brief, stack and variables, and get the demo source code. Free prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only. A trail running club, bikepacking outfitter or mapping startup that wants the terrain workspace on its own domain should work from the Pro version.
 
-### What do the live route metrics show while I plan a trail?
-The 3D Topographic Route Planner displays live distance, ascent, descent, steepest grade and estimated time as you add or reorder waypoints. Estimated time follows pace presets for Trail Run, Fast Hike and Alpine Trek, and the elevation profile stays synchronized with the glowing 3D beacon so you can see exactly where each climb and descent falls on the route.
+### Does the 3D Topographic Route Planner export GPX files and route posters?
+Yes. The 3D Topographic Route Planner exports a valid downloadable GPX XML file so the waypoints you clicked can open in outdoor route tools, and it renders a high-DPI 3D route poster PNG that combines the terrain snapshot, the elevation profile and the route metrics header. Both exports run offline in the browser with no backend, no external APIs and no server code, so the site can be hosted as static files.
 
-### Can I use the 3D Topographic Route Planner for a client project or outdoor gear brand?
-The 3D Topographic Route Planner is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demos. The brief, stack and variables are public, so you can review the structure before deciding, and the generated site is plain static files you can host anywhere.
+### What should I check first after building the 3D Topographic Route Planner with an AI agent?
+Open the live demo and test the terrain interaction first: click to add waypoints, undo them, reorder the route and confirm the waypoints drape on the ridgelines. Then scrub the elevation profile and check the 3D beacon follows. Move the solar slider through Dawn, Alpine Noon, Golden Hour and Night Contour, switch all four regions, and run both the PNG and GPX exports. On a phone, confirm the orbit controls and the profile scrub still respond to touch.
 
 ### How do I build a 3D topographic route planner website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-topographic-route-planner, replace [BRAND], [ROUTE_NAME], [REGION_TITLE] and [BASE_ELEVATION_M] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-topograph
 The CairnTopo — Valora Alpine Traverse case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D Topographic Route Planner website template use?
-3D Topographic Route Planner is a single-page website template tailored for teaching & explaining and data & metrics, built with Three.js, Tailwind CSS and React and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Topographic Route Planner is a single-page website template tailored for teaching & explaining and data & metrics, built with React, Tailwind CSS and Three.js and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Topographic Route Planner website template free to use?
 3D Topographic Route Planner is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

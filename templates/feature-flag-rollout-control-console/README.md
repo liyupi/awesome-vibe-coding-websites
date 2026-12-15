@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An internal platform team: set BRAND to your control plane name and PROJECT_NAME to your main repo, then replace the eight sample flags with your real release flags.
-- A release engineering group: keep the crimson Production environment, rewrite the targeting rules for your own regions and plan tiers, and seed the audit trail with your rollout history.
-- A developer tooling startup: set BRAND_SLUG and SDK_KEY_PREFIX to your package and key naming, and update the SDK snippet to match your published client library.
-- A product team running beta programs: use the Beta Cohort targeting rule to gate features, and use the sandbox to test each cohort context before enabling the rollout.
+- An internal platform team: set BRAND to your release tooling and PROJECT_NAME to your main repository, then replace the sample flags with your real rollout candidates.
+- A B2B SaaS vendor demoing progressive delivery: keep the SDK sandbox and targeting rules, but swap ORG_NAME for a prospect workspace and the flags for your own product features.
+- A release manager's training page: point PROJECT_NAME at a practice repo and use the eight sample flags to walk new engineers through guarded Production toggles.
+- A consultancy building client consoles: set BRAND_SLUG to the client's SDK package and rewrite the audit history entries to match their deployment calendar.
 
 ## FAQ
 
-### What does the Feature Flag Rollout Control Console template include?
-The Feature Flag Rollout Control Console template is a single-page console with environment switching across Production, Staging and Development, guarded kill switches, percentage rollout sliders, targeting rules for Region, Plan Tier and Beta Cohort, a live SDK Flag Evaluation Sandbox that shows JSON resolution traces, and an audit history. It ships with eight sample feature flags and saves every change in localStorage.
+### How do I add a new feature flag to the Feature Flag Rollout Control Console?
+The Feature Flag Rollout Control Console ships with eight sample flags across Production, Staging and Development, and you add more by editing the content file that holds the starter flags and audit events. Set each flag's name, environment, rollout percentage and targeting rules there, then rebuild. All mutations made in the browser persist through localStorage, so new flags appear alongside the existing ones in the toggle grid.
 
-### How do I change the brand, project and org names in this feature flag console?
-The template is driven by variables: set BRAND to your control plane name, BRAND_SLUG to your SDK package name, PROJECT_NAME to your repository slug, ORG_NAME to your workspace name and SDK_KEY_PREFIX to your key prefix. The copy is written for the defaults ToggleGrid, togglegrid, core-billing-web, Vektor Cloud and tg_prod_, so rewrite the headlines and labels to match your values.
+### Can I use the Feature Flag Rollout Control Console for a client project or a paid internal tool?
+Commercial and client use of the Feature Flag Rollout Control Console needs a Pro membership. The template is a Pro template: the brief, stack and variables are public, while the full prompt and the demo source code come with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### Can I use the Feature Flag Rollout Control Console for a client project?
-Commercial and client work needs a Pro membership. The Feature Flag Rollout Control Console is a Pro template, so the brief, stack and variables are shown publicly while the full prompt and the demo source code come with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### How does the percentage rollout slider and the SDK evaluation sandbox work together?
+The Feature Flag Rollout Control Console pairs a percentage rollout slider with a live SDK Flag Evaluation Sandbox. You set a rollout percentage or a targeting rule for Region, Plan Tier or Beta Cohort, then enter a user context in the sandbox and it returns the exact JSON variation trace showing which rule resolved and why. That lets you simulate a user before touching Production.
 
-### How do the percentage rollout sliders and targeting rules work in this template?
-Each flag has a percentage rollout slider that sets how much traffic receives the variation, plus conditional targeting rules built from Region, Plan Tier and Beta Cohort. The SDK Flag Evaluation Sandbox takes a user context and returns the JSON resolution trace, so you can simulate a user before flipping a Production switch. All changes persist in localStorage.
+### What do the color-coded environments and guarded kill switches mean in this console?
+The Feature Flag Rollout Control Console separates environments by color: Production is crimson-guarded, Staging is amber and Development is indigo. The kill switches are guarded so a Production toggle asks for confirmation before it flips, which keeps an accidental shutdown of a live flag from happening during a release. Every mutation is written to the chronological audit history.
 
-### What should I check before toggling a flag in Production in this console?
-The console color-codes environments, with Production marked crimson and guarded, Staging amber and Development indigo. Before changing a Production flag, run the user context through the SDK Flag Evaluation Sandbox to confirm the JSON resolution, review the targeting rules, then check the audit history afterward. The kill switch is separate from the percentage slider so you can shut a flag off quickly.
+### Where do I change the brand, project and organization names in the Feature Flag Rollout Control Console?
+The Feature Flag Rollout Control Console uses variables for its identity: BRAND for the control plane product name, BRAND_SLUG for the lowercase SDK package name, PROJECT_NAME for the repository shown in the header breadcrumb, ORG_NAME for the workspace badge and SDK_KEY_PREFIX for the mock SDK key. Set them in the content file, rewrite the default copy to match, then rebuild.
 
 ### How do I build a feature flag rollout control console website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add feature-flag-rollout-control-console, replace [BRAND], [BRAND_SLUG], [PROJECT_NAME] and [ORG_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add feature-flag
 The ToggleGrid — Progressive Delivery Control case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Feature Flag Rollout Control Console website template use?
-Feature Flag Rollout Control Console is a single-page website template tailored for release management and devtools, built with Tailwind CSS, React and Vite and live preview, interactive rules and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Feature Flag Rollout Control Console is a single-page website template tailored for release management and devtools, built with React, Tailwind CSS and Vite and live preview, interactive rules and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Feature Flag Rollout Control Console website template free to use?
 Feature Flag Rollout Control Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

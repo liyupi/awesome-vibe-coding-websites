@@ -12,7 +12,7 @@ A precision dark technical-blueprint 12-slide enterprise security, compliance, a
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An enterprise data platform: set BRAND to your product, PLATFORM_FOCUS to your architecture domain, and rewrite the topology nodes to match your own zero-trust controls.
-- A sales engineer preparing for a CISO review: set SECURITY_EMAIL to your trust desk and update the compliance control map badges to the certifications you actually hold.
-- A CTO pitching multi-region residency: adjust the residency pill labels and the single-tenant versus multi-tenant slide to reflect your US, EU and APAC boundaries.
-- A developer-tools startup: set UPTIME_SLA and ENCRYPTION_STD to your published figures, then rewrite the incident response timeline to your own detection and notification stages.
+- A healthcare cloud vendor: set BRAND and PLATFORM_FOCUS to your HIPAA workload, update the compliance map to your BAA and DPA status, and point SECURITY_EMAIL at your trust desk.
+- A developer tools startup: use PLATFORM_FOCUS for your CI/CD or API platform, swap the topology nodes for your build and secrets services, and keep the secure SDLC slide.
+- A sales engineer preparing a CISO briefing: set UPTIME_SLA and ENCRYPTION_STD to your published figures, rewrite the speaker notes for your account, and export the deck as a PDF packet.
+- A multi-region data platform: keep the US-East, EU-Frankfurt and APAC-Tokyo residency pills, and edit each node's cipher spec and control IDs to match your own architecture.
 
 ## FAQ
 
-### What slides and sections are included in the SaaS Security Architecture Review Deck?
-The SaaS Security Architecture Review Deck contains 12 16:9 slides: a blueprint title slide, trust posture metrics, defense-in-depth layers, the interactive zero-trust data-flow explorer, single-tenant versus multi-tenant architecture, envelope encryption and BYOK rotation, enterprise identity with SSO and SCIM, secure SDLC and supply-chain attestation, incident response timeline, a compliance control map, deployment options, and a security review packet with a print-to-PDF button.
+### How do I customize the SaaS Security Architecture Review Deck for my own cloud platform?
+The SaaS Security Architecture Review Deck template pulls its copy from one content file, so you change five variables and rewrite the slide copy to match. Set BRAND to your platform name, PLATFORM_FOCUS to a short architecture descriptor, UPTIME_SLA and ENCRYPTION_STD to your published figures, and SECURITY_EMAIL to your trust desk address. Then rewrite every headline, node label and speaker note for your stack, keeping the same length and tone.
 
-### How does the interactive zero-trust topology on slide four work?
-Slide four of the SaaS Security Architecture Review Deck is a clickable SVG schematic with five nodes: Edge WAF and mTLS, Identity Broker and SAML, Isolated Tenant Compute, Customer-Managed KMS Vault, and Immutable Audit Ledger. Clicking a node reveals its cipher spec, blast-radius boundary and control IDs, and a residency pill toggles US-East, EU-Frankfurt or APAC-Tokyo data-residency boundaries so a CISO can inspect controls directly during the review.
+### What does the clickable zero-trust topology slide actually show a CISO?
+Slide four of the SaaS Security Architecture Review Deck is an interactive multi-region data-flow schematic. A reviewer toggles the US-East, EU-Frankfurt or APAC-Tokyo residency pill, then clicks any of five connected nodes: edge WAF and mTLS, identity broker and SAML, isolated tenant compute, customer-managed KMS vault, and immutable audit ledger. Each node reveals its cipher spec such as TLS 1.3 or AES-256-GCM, its blast-radius boundary and its control IDs.
 
-### Can I present the SaaS Security Architecture Review Deck live in front of a CISO review board?
-Yes. The SaaS Security Architecture Review Deck is built for live presenting: arrow, space, home and end keys move between slides, swipe works on touch screens, a bottom progress bar shows position, G opens a thumbnail overview grid, N shows speaker notes with a live timer, and F enters fullscreen. A high-contrast print stylesheet exports all 12 slides as 16:9 landscape pages for a PDF packet.
+### Can I export the SaaS Security Architecture Review Deck to PDF for a security review packet?
+The SaaS Security Architecture Review Deck template includes a dedicated print stylesheet that renders all 12 slides one per landscape 16:9 page with the presenter chrome hidden, and slide 12 carries a print-to-PDF button. During a live review you can also press F for fullscreen, G for the thumbnail overview grid, and N for speaker notes with a running timer, so the same deck works on screen and as a leave-behind document.
 
-### How do I adapt the security deck to my own SaaS platform and trust desk email?
-The SaaS Security Architecture Review Deck is driven by variables: BRAND for your platform name, PLATFORM_FOCUS for a four-to-six word architecture descriptor, UPTIME_SLA for your published availability target, ENCRYPTION_STD for the encryption summary line, and SECURITY_EMAIL for the trust desk contact. All slide copy, topology node specs, residency rules and speaker notes sit in one content file, so you rewrite every headline and label to match your own values.
+### Who is the SaaS Security Architecture Review Deck template written for?
+The SaaS Security Architecture Review Deck template is built for enterprise SaaS CTOs, solutions architects, sales engineers and security leaders presenting to CISO review boards. Its 12 slides cover trust posture, defense-in-depth layers, tenant isolation, envelope encryption and BYOK rotation, SSO and SCIM with an RBAC matrix, secure SDLC and supply-chain attestation, incident response timelines, a compliance control map, and deployment options such as dedicated VPC, PrivateLink and air-gapped agent.
 
-### Can I use the SaaS Security Architecture Review Deck for client work or a paid security review?
-Commercial and client use of the SaaS Security Architecture Review Deck needs a Pro membership, which also supplies the full prompt and the demo source code. The brief, stack and variables are public, but the complete prompt is reserved for Pro members. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the SaaS Security Architecture Review Deck for a client security review?
+Commercial and client use of the SaaS Security Architecture Review Deck template requires Pro. The template itself is a Pro template: its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but presenting this deck on behalf of a client falls under Pro.
 
 ### How do I build a SaaS security architecture review deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add saas-security-architecture-review-deck, replace [BRAND], [PLATFORM_FOCUS], [UPTIME_SLA] and [ENCRYPTION_STD] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add saas-securit
 The Bastion Grid — CISO Security Deck case was built by MiniMax M4 in MiniMax Code; the Aegis Vault — Healthcare Cloud Security case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the SaaS Security Architecture Review Deck template use?
-SaaS Security Architecture Review Deck is a single-page website template tailored for lead generation and selling online, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+SaaS Security Architecture Review Deck is a single-page website template tailored for lead generation and selling online, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the SaaS Security Architecture Review Deck template free to use?
 SaaS Security Architecture Review Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

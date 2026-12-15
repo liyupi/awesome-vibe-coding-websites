@@ -12,7 +12,7 @@ A zero-clutter offline visual-asset studio engineered for SaaS founders, product
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Clean](../../styles/clean.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
 | Effects | Canvas Export, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An open-source maintainer: set [SAMPLE_PRODUCT] to your project, [SAMPLE_VERSION] to the release tag and tag each item NEW, IMPROVED or FIXED before exporting the SVG for the release page.
-- A DevRel team publishing weekly drops: set [BRAND] to your developer brand, use the X/Twitter Launch ratio and the Obsidian Pro Console theme, and copy the Markdown changelog into the newsletter.
-- An indie SaaS founder: set [SAMPLE_METRIC] to your real performance delta, pick the Square Feed ratio for Instagram and save each weekly card as a draft in localStorage.
-- A product marketing lead: use the Warm Monograph Cream theme and LinkedIn Portrait ratio, rewrite the headline for each launch and export the 2x PNG for the company page.
+- An indie SaaS founder: set BRAND to your product studio, SAMPLE_VERSION to your weekly release tag, and swap the sample metric for your own latency or uptime delta.
+- A DevRel team at an API company: keep the Obsidian Pro Console theme, list SDK changes as NEW and IMPROVED items, and copy the Markdown changelog into your release notes.
+- An open-source maintainer: use the Swiss Editorial Paper theme, put the project version in the pill, and tag merged pull requests as NEW, IMPROVED or FIXED.
+- A product marketer scheduling LinkedIn drops: choose the LinkedIn Portrait ratio, set SAMPLE_PRODUCT to your platform name, and save each week's card as a draft.
 
 ## FAQ
 
-### What can I change on the release card before I export it?
-The Changelog Release Card PNG Studio lets you edit the product name, the version pill, the headline, the highlight performance metric and a list of release items tagged NEW, IMPROVED or FIXED. You also pick one of five themes and one of three aspect ratios. Every change updates the live preview instantly, so you can proof the card before downloading the PNG or SVG.
+### How do I export a changelog release card as a PNG or SVG from this studio?
+The Changelog Release Card PNG Studio exports two files from the live preview: a 2x Retina PNG drawn on HTML5 Canvas and a standalone vector SVG. Both use the same renderer with multi-line text wrapping, so the preview, the PNG and the SVG match. Pick one of the three aspect ratios first, then download; the PNG is 2400×1350, 2160×2160 or 2160×2700 depending on the ratio.
 
-### How do I export a release announcement card as a PNG or SVG for social media?
-The Changelog Release Card PNG Studio exports a 2x retina PNG through HTML5 Canvas and a standalone vector SVG from the same renderer, so both match the live preview. Choose X/Twitter Launch at 1200×675, Square Feed at 1080×1080 or LinkedIn Portrait at 1080×1350, then download. The PNG files are 2400×1350, 2160×2160 and 2160×2700 respectively.
+### What can I edit on the release card besides the product name and version pill?
+The Changelog Release Card PNG Studio lets you edit the Product Name, the Version Pill (sample: Release v2.8 · Weekly Dispatch), the Headline, the Highlight Performance Delta (sample: -62% P99 Query Latency) and an interactive list of release items. Each release item carries a NEW, IMPROVED or FIXED tag, so you can show a mix of additions, changes and fixes on one card.
 
-### Does the Changelog Release Card PNG Studio work offline without a backend?
-Yes. The Changelog Release Card PNG Studio is a pure client-side studio built with Vite, React and Tailwind CSS. It has no backend, no server code and no external APIs, so once the static build loads it can render, export PNG and SVG files and save drafts in localStorage without sending anything to a server.
+### Which themes and aspect ratios does the changelog card studio include?
+The Changelog Release Card PNG Studio includes 5 curated architectural themes: Swiss Editorial Paper, Obsidian Pro Console, Emerald Ship Grid, Warm Monograph Cream and Cobalt Blueprint. It supports 3 live aspect ratios: X/Twitter Launch at 1200×675, Square Feed at 1080×1080 and LinkedIn Portrait at 1080×1350. Switching a theme or ratio updates the live preview instantly before you export.
 
-### How do I turn my release notes into a Markdown changelog from the card?
-The Changelog Release Card PNG Studio includes a 1-click Copy Markdown Changelog action. Add your release items with their NEW, IMPROVED or FIXED tags, then copy the generated Markdown and paste it into your changelog page, GitHub release or newsletter. The same items feed the card, so the visual and the written changelog stay in sync.
+### Can I save draft cards and copy the changelog as Markdown?
+The Changelog Release Card PNG Studio saves drafts in your browser's localStorage, so you can return to a card without rebuilding it. It also has a 1-click Copy Markdown Changelog action that turns the release items you entered into Markdown you can paste into a release note or README. Both features run client-side, with no backend or external API involved.
 
-### Can I save several release cards and come back to them later?
-The Changelog Release Card PNG Studio saves drafts in localStorage in your browser. You can keep multiple release cards, reopen a saved draft and continue editing the product name, version pill, headline, metric and tagged items. Drafts stay on that device and browser, so export the PNG or SVG when you want a copy you can share elsewhere.
+### How do I adapt the changelog card studio for my own SaaS product and brand?
+The Changelog Release Card PNG Studio is built from a published prompt with variables for BRAND, BRAND_SLUG, SAMPLE_PRODUCT, SAMPLE_VERSION and SAMPLE_METRIC. Set BRAND to your studio name and BRAND_SLUG to your lowercase handle, since the slug appears in exported PNG and SVG filenames. Then rewrite the default sample copy for your product, version and metric, and keep the layout, themes and export behaviour as described.
 
 ### How do I build a changelog release card PNG studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add changelog-release-card-png-studio, replace [BRAND], [BRAND_SLUG], [SAMPLE_PRODUCT] and [SAMPLE_VERSION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add changelog-re
 The ShipCard — SaaS Changelog & Release PNG Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Changelog Release Card PNG Studio website template use?
-Changelog Release Card PNG Studio is a single-page website template tailored for product launches and design tool, built with Tailwind CSS, React and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Changelog Release Card PNG Studio is a single-page website template tailored for product launches and design tool, built with React, Tailwind CSS and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Changelog Release Card PNG Studio website template free to use?
 Changelog Release Card PNG Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

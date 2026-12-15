@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For a master's applicant in human-computer interaction: set RESEARCH_FOCUS to interaction design and swap the systems papers for CHI-style studies with matching BibTeX entries.
-- For an undergraduate researcher applying to PhD programs: keep Full Academic CV as the default mode, expand the lab timeline and list coursework with course codes and grades.
-- For an ML engineer moving into research internships: lead with the 1-Page Industry Resume mode, promote PyTorch and CUDA projects, and keep only the top two papers.
-- For a faculty candidate: set DEGREE_TRACK to your doctorate, replace teaching assistant entries with courses taught, and add grants under Fellowships & Research Grants.
+- An MS applicant in machine learning: set FULL_NAME, DEGREE_TRACK and RESEARCH_FOCUS, then swap the four sample papers for your own with matching BibTeX strings.
+- An undergraduate researcher applying to PhD programs: keep Full Academic CV mode, replace the labs and teaching assistantships with your own, and list fellowships and course codes.
+- A robotics or vision graduate: change RESEARCH_FOCUS to your field, rewrite the project cards around your hardware and perception work, and reorder the paper filters.
+- A faculty or postdoc candidate: use Full Academic CV mode, expand the publications index and grants, and keep the one-page resume mode for industry research roles.
 
 ## FAQ
 
-### How does the Full Academic CV vs 1-Page Industry Resume toggle work?
-The Student Grad School Academic CV template has a segmented toggle in the sticky header that switches the live page between two layouts. Full Academic CV shows all four peer-reviewed papers with BibTeX drawers, lab research experience, teaching assistantships, fellowships, coursework and references. 1-Page Industry Resume condenses to production internships, three impact projects, top selected papers and core systems stack. Both read from the same profile content, so you edit once.
+### How do I switch the Student Grad School Academic CV between the full CV and the one-page industry resume?
+The Student Grad School Academic CV template has a segmented toggle in the sticky header that switches live between Full Academic CV and 1-Page Industry Resume. Full mode shows all four papers, lab experience, teaching, fellowships and coursework; Industry mode condenses to production internships, top three impact projects, selected papers and core systems stack. The Print / Save PDF button exports whichever mode is active.
 
-### How do I export the CV as a clean A4 or Letter PDF?
-The Student Grad School Academic CV template includes a Print / Save PDF button in the header that calls the browser print dialog. A print stylesheet hides the header, toggle, buttons and drawers, and prints whichever mode is currently active on A4 or US Letter with clean pagination. Choose Save as PDF in the print dialog, pick your paper size, and the exported file contains no interface chrome.
+### Can the Student Grad School Academic CV template export a clean PDF for A4 and US Letter paper?
+Yes. The Student Grad School Academic CV template includes a Print / Save PDF button in Scholarly Cobalt that calls the browser print dialog and applies a dedicated print stylesheet for A4 and US Letter. The sticky header, toggle and buttons are hidden in print, so the exported PDF shows only the active mode with clean pagination. Choose your paper size in the print dialog before saving.
 
-### Is there a free academic CV template I can build with AI for grad school applications?
-Yes. The Student Grad School Academic CV template is free on VibeFather, and its prompt is free for personal, non-commercial use under CC BY-NC 4.0. You can paste the prompt into an AI coding agent and run the result locally for your own PhD or master's applications. Commercial or client work needs Pro, which also unlocks the full prompt and source code of the demos.
+### What does the Copy-BibTeX button on the publications section do?
+Each of the four fictional peer-reviewed papers in the Student Grad School Academic CV template has a View BibTeX drawer and a Copy BibTeX button. Clicking it copies the citation entry to your clipboard and the button briefly shows a Copied! state. You can also filter papers by All, First Author, Systems or ML Efficiency, and your name is set in bold among the co-authors.
 
-### What do I need to change first to make this CV my own?
-Replace the five variables in the Student Grad School Academic CV prompt: FULL_NAME, DEGREE_TRACK, RESEARCH_FOCUS, GPA_SUMMARY and EMAIL. Then rewrite the fictional publications, lab positions, projects, teaching entries, fellowships and coursework in the content file so every section matches your real record. Keep the layout, colors and mode toggle as described, and check that the condensed industry resume still fits one page.
+### Which variables do I edit first to make the Student Grad School Academic CV my own?
+Start with the five variables: FULL_NAME, DEGREE_TRACK, RESEARCH_FOCUS, GPA_SUMMARY and EMAIL. They set the masthead, education block, research interests and honors banner. Then replace the fictional papers, BibTeX entries, labs, projects, teaching roles and fellowships in the content file, since the template ships with sample data for a fictional Computer Science applicant.
 
-### How do I copy a BibTeX entry for one of the papers?
-Each publication in the Student Grad School Academic CV template has a View BibTeX drawer and a one-click Copy BibTeX button. Open the drawer to read the entry, or press Copy BibTeX and the button shows a Copied confirmation so you can paste the citation into your reference manager or LaTeX file. The papers are fictional samples, so replace them with your own entries and BibTeX strings.
+### Is the Student Grad School Academic CV template free to use?
+The Student Grad School Academic CV template is free. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and publish your own CV. Commercial or client work needs Pro, and Pro members also get the full prompt and the source code of the demos. The template is in English.
 
 ### How do I build a student grad school academic CV website template with AI?
 Copy the prompt from this page or run npx vibefather add student-grad-school-academic-cv, replace [FULL_NAME], [DEGREE_TRACK], [RESEARCH_FOCUS] and [GPA_SUMMARY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add student-grad-school-aca
 The Lucas Lindner — Robotics & Vision PhD CV case was built by MiniMax M4 in MiniMax Code; the Maya Subramanian — CS Grad Academic CV case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Student Grad School Academic CV website template use?
-Student Grad School Academic CV is a single-page website template tailored for academic cv and job search, built with Tailwind CSS, React and Vite and micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Student Grad School Academic CV is a single-page website template tailored for academic cv and job search, built with React, Tailwind CSS and Vite and micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Student Grad School Academic CV website template for a client or a business?
 The Student Grad School Academic CV website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

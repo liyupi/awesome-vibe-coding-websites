@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A platform team documenting its billing database: set SCHEMA_NAME to your billing namespace, load the SaaS Billing preset and rename tables to match your subscriptions and invoices.
+- A backend engineer preparing a migration: start from the E-Commerce Orders preset, edit columns and types to match the target schema, then download the .sql file for review.
+- A database architect running a design session: set BRAND to the team name, arrange the Collaborative Docs preset live on screen and export the .svg diagram for the meeting notes.
+- A developer tooling vendor: set EXPORT_PREFIX to your product slug so downloaded .sql and .svg files carry your file naming, and point BRAND and ENGINE_BADGE at your product.
+
 ## FAQ
+
+### How do I change the starter schema or database name in the Database Schema ER Diagram Whiteboard?
+Set STARTER_PRESET to SaaS Billing, E-Commerce Orders or Collaborative Docs to choose which schema loads first, and set SCHEMA_NAME to the namespace you want shown in the header and the SQL comments. ENGINE_BADGE controls the dialect pill in the toolbar. The template ships with three 5-to-6-table starter schemas, and you can edit tables and columns after loading.
+
+### Can I export the ER diagram as SQL or an image file?
+The Database Schema ER Diagram Whiteboard template regenerates PostgreSQL CREATE TABLE DDL as you edit and lets you download it as a .sql file, plus the diagram as an .svg file. Both downloads use the EXPORT_PREFIX variable as the file name stem, defaulting to schemaforge_ddl. The exports run in the browser through Blob URLs, with no backend or external API involved.
+
+### Does the Database Schema ER Diagram Whiteboard save my tables between visits?
+The Database Schema ER Diagram Whiteboard template keeps your work in localStorage, so the tables, columns and positions you arrange are still there when you reopen the page in the same browser. Nothing is sent to a server. Clearing browser storage for the site resets the workbench to the starter preset you configured with STARTER_PRESET.
+
+### What is included in the Pro prompt for the Database Schema ER Diagram Whiteboard?
+Pro members get the full prompt for the Database Schema ER Diagram Whiteboard template and the source code of its demos, while the brief, stack and variables are public. The prompt covers the Vite and React setup, the DDL serializer and SVG exporter, the three starter schemas and the localStorage layer. Commercial and client use of the template requires Pro.
+
+### How do the foreign-key connectors work when I drag a table around the canvas?
+The Database Schema ER Diagram Whiteboard template draws foreign-key relationships as SVG Crow's-Foot connectors that recalculate in real time as you move a table node across the dot-grid canvas. Column rows carry PK, FK and NOT NULL markers, so the connector follows the column you linked. You edit columns and data types inline on each table card, and the generated PostgreSQL DDL updates immediately.
 
 ### How do I build a database schema ER diagram whiteboard website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add database-schema-er-diagram-whiteboard, replace [BRAND], [SCHEMA_NAME], [STARTER_PRESET] and [ENGINE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add database-sch
 The TableCraft — Relational Data Architect case was built by MiniMax M4 in MiniMax Code; the SchemaForge — Visual PostgreSQL Modeler case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Database Schema ER Diagram Whiteboard website template use?
-Database Schema ER Diagram Whiteboard is a single-page website template tailored for database design and devtools, built with Tailwind CSS, React and Vite and interactive diagram, drag drop and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Database Schema ER Diagram Whiteboard is a single-page website template tailored for database design and devtools, built with React, Tailwind CSS and Vite and interactive diagram, drag drop and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Database Schema ER Diagram Whiteboard website template free to use?
 Database Schema ER Diagram Whiteboard is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

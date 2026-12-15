@@ -64,27 +64,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie tool launch: set BRAND and PRODUCT to your app, rewrite the five CHAPTERS to your own story beats, and point the early-access form at your waitlist.
-- A founder's service: change AUDIENCE to your clients, swap the film's task cards for real examples, and set PRO_PRICE to your middle plan.
-- A voice-first product: keep the ramble-to-list story, rename HEADLINE to your two lines, and rewrite captions and soundtrack timing to fit.
-- A team lead's internal pitch: set BRAND to the tool, rewrite the FAQ and beta numbers, and reuse the poster frame as a shareable still.
+- A habit-tracking app: set PRODUCT to logging routines by voice, rename CHAPTERS to the slip, the nudge, the streak, and swap the task cards for daily habits.
+- A freelance invoicing tool: point AUDIENCE at solo consultants, rewrite the film captions around chasing payments, and change PRO_PRICE and the pricing tiers to your plans.
+- A team standup bot: keep the five-beat structure but make the ramble a voice update and the payoff a posted summary, with task cards named after real teammates.
+- A language-learning app: set HEADLINE to two short lines about speaking first, and rewrite the film's words and captions so each chapter shows a spoken phrase becoming a lesson.
 
 ## FAQ
 
-### How does the explainer film work without a video file?
-The Motion Graphics Explainer Landing Page draws its 60-second film live in the browser from inline SVG plus one small canvas, with no video, image or audio files behind it. Every frame comes from a single master timeline, so the SVG shapes, the canvas waveform, the captions and the soundtrack position all stay in step. Because the timeline is the only source of truth, scrubbing to any moment redraws exactly the frame you would get by playing to it.
+### How does the 60-second explainer film work if there is no video file?
+The Motion Graphics Explainer Landing Page draws its hero film live in the browser from inline SVG and one small canvas, with no video, image or audio files behind it. A single 60-second GSAP timeline drives every frame, so the shapes, captions, waveform and chapter markers all come from the same clock. Scrubbing to any point draws exactly the frame you would see by playing to it.
 
-### What can visitors do with the film player on the landing page?
-The player on the Motion Graphics Explainer Landing Page is a real one. Visitors can play and pause, scrub a timeline split into five chapter segments, jump between chapters with the keyboard, toggle captions, mute a soundtrack synthesized in the browser with the Web Audio API, and replay. The audio context is created only on the first press of Play, so nothing loads on arrival.
+### Can I change the words inside the film and the chapter labels?
+Yes. The Motion Graphics Explainer Landing Page keeps every string in one content file, including the film's captions, ramble words, transcript, task cards and the five chapter labels in CHAPTERS. The prompt asks the builder to rewrite those words to fit your brand, product and audience while keeping the same lengths, counts and timing, so the 120 BPM motion grid still lines up.
 
-### What does the page look like before anyone presses play?
-Paused on its first frame, the Motion Graphics Explainer Landing Page reads as a finished poster: the headline split into ink and cobalt lines, the product name and the flat shapes all in place. The poster frame is part of the first render rather than something animation sets up, so the first screen looks complete as a still. Visitors who never press play still understand the product from that frame and the sections below.
+### What happens for visitors who have reduced motion turned on?
+The Motion Graphics Explainer Landing Page shows a five-frame storyboard instead of the moving film when a visitor prefers reduced motion. The page still reads as a finished poster and the sections below stay in place, so nobody loses the product story. You do not need to build a second version; the template handles that preference already.
 
-### How do I change the film's story for my own app?
-The Motion Graphics Explainer Landing Page keeps every string in one content file, including the film's words, captions with start and end times, chapter labels, ramble words, transcript, task cards, pricing and FAQ. Set BRAND, PRODUCT, AUDIENCE, HEADLINE, CHAPTERS and PRO_PRICE, then rewrite the copy inside the film to match while keeping the same lengths, counts and timing. The five chapters map to problem, capture, input to text, sorting and payoff.
+### Can I use the Motion Graphics Explainer Landing Page for a client project?
+Commercial and client use of the Motion Graphics Explainer Landing Page needs Pro. The template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### What happens for visitors who prefer reduced motion?
-Visitors who prefer reduced motion get a five-frame storyboard instead of the animated film on the Motion Graphics Explainer Landing Page. The feature sections below the hero also reuse scenes from the film as looping illustrations that start only when they scroll into view, so nothing runs off screen. The palette stays flat throughout: tomato, cobalt, cream and ink black, with no gradients, shadows or photos.
+### What should I change first to make this landing page my own app?
+Start with BRAND, PRODUCT and HEADLINE, because the poster frame and the closing logo sting depend on them. Then set AUDIENCE so the task cards and examples fit your users, rewrite CHAPTERS to your five story beats, and set PRO_PRICE for the middle plan. After that, replace the beta numbers, the three pricing tiers, the FAQ and the early-access sign-up copy.
 
 ### How do I build a motion graphics explainer landing page website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add motion-graphics-explainer-landing-page, replace [BRAND], [PRODUCT], [AUDIENCE] and [HEADLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -93,7 +93,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add motion-graph
 The Voice memo to-do app case was built by Claude Fable 5.2 in Claude Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Site punch-list app case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Motion Graphics Explainer Landing Page website template use?
-Motion Graphics Explainer Landing Page is a single-page website template tailored for waitlists & signups and product launches, built with GSAP, Tailwind CSS and React and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Motion Graphics Explainer Landing Page is a single-page website template tailored for product launches and waitlists & signups, built with GSAP, React and Tailwind CSS and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Motion Graphics Explainer Landing Page website template free to use?
 Motion Graphics Explainer Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

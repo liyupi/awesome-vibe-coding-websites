@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A one-person valve amp builder: set BRAND to your workshop name, QUEUE_BADGE to your real bench slot, and replace the four studio photographs with your own chassis and turret-board shots.
-- A guitar repair and restoration shop: keep the configurator but relabel the topology choices as restoration packages, and use CIRCUIT_NOTE to describe your rewiring and transformer service.
-- A boutique pedal and studio gear maker: swap the amplifier cabinet options for your pedal enclosures, and point the Web Audio bench at your own gain and tone ranges.
-- A recording studio with an in-house amp collection: set CITY to your studio location and use the chassis drawer as a booking request for tracking sessions with your hand-wired combos.
+- A single luthier-run amp repair bench: set BRAND to your shop, swap the configurator cabinets for repair tiers, and point the chassis drawer at your intake queue.
+- A recording studio selling session time: keep the studio photography, change CIRCUIT_NOTE to your room and console, and rewrite the audition bench copy as a monitoring demo.
+- A boutique pedal builder: reuse the signal-path schematic for pedal circuits, set QUEUE_BADGE to your current batch, and swap the cabinet options for enclosure finishes.
+- A vintage gear dealer: replace the topology choices with amp eras and conditions, and use the chassis drawer as a saved wishlist of amps a collector wants to hear.
 
 ## FAQ
 
-### How does the interactive topology and cabinet configurator work on the Hand-Wired Vacuum Tube Amplifier Atelier template?
-The Hand-Wired Vacuum Tube Amplifier Atelier template includes an interactive Hand-Wired Topology and Cabinet Configurator that draws a live orthographic signal-path schematic as visitors choose their build. Changing the topology or cabinet selection redraws the SVG signal path, so a session guitarist can see the route from input jack through the preamp and tone stack to the output stage before sending a chassis request.
+### How does the Hand-Wired Vacuum Tube Amplifier Atelier template let customers hear an amplifier in the browser?
+The Hand-Wired Vacuum Tube Amplifier Atelier template includes a Web Audio audition bench that synthesizes plucked guitar chords in the browser and routes them through an asymmetrical tube saturation curve, a three-band tone stack and a spring reverb network. Visitors move Preamp Gain, Master, Bass, Mid and Treble controls and watch a live harmonic Canvas respond. No audio files are loaded, and the controls are described as a Clean-to-Tube-Crunch Harmonic Audition Bench.
 
-### Can visitors actually hear the tube amp on the Hand-Wired Vacuum Tube Amplifier Atelier template?
-Yes. The Hand-Wired Vacuum Tube Amplifier Atelier template runs a real-time Web Audio harmonic audition bench in the browser. Visitors move Preamp Gain, Master, Bass, Mid and Treble EQ and Spring Reverb controls to hear a synthesized clean-to-crunch tube bloom, with a live Canvas harmonic and waveform display. The sound is generated natively, so there are no external audio files to host.
+### What does the interactive topology and cabinet configurator on this tube amp template actually show?
+The Hand-Wired Vacuum Tube Amplifier Atelier template pairs a Hand-Wired Topology and Cabinet Configurator with a live orthographic signal-path schematic drawn as SVG. Visitors choose a topology and cabinet and the schematic updates to trace the signal path. A separate Custom Chassis Allocation Drawer stores a visitor's build choices in localStorage, so a guitarist can return to the same wattage, tube and cabinet selection.
 
-### What do I need to change first to make the Hand-Wired Vacuum Tube Amplifier Atelier template my own amp workshop?
-Start with the five variables: set BRAND to your workshop name, BRAND_SLUG to your domain handle for the workshop email, CITY to where you build, CIRCUIT_NOTE to your wiring and transformer spec, and QUEUE_BADGE to your current chassis bench slot. Then rewrite the headlines and section copy for your own builds and replace the four studio photographs with your own.
+### How do I adapt the tube amplifier template for my own amp workshop name and city?
+The Hand-Wired Vacuum Tube Amplifier Atelier template is driven by five variables: BRAND, BRAND_SLUG, CITY, CIRCUIT_NOTE and QUEUE_BADGE. Set BRAND and BRAND_SLUG to your workshop and domain handle, set CITY to your location, and rewrite CIRCUIT_NOTE and QUEUE_BADGE for your wiring spec and current bench slot. The prompt asks you to rewrite every headline, paragraph, label and image for your values while keeping layout, colors, type and motion as described.
 
-### Who is the Hand-Wired Vacuum Tube Amplifier Atelier template designed for?
-The Hand-Wired Vacuum Tube Amplifier Atelier template suits boutique valve-amp builders, independent hand-wired guitar amp workshops and small electronics craft studios that want a tactile, photo-led showcase. It is written for an audience of session guitarists, recording studio producers and gear collectors, so the copy and controls speak to players who care about wattage, tube choice, cabinet pairing and signal path.
+### Can I use the Hand-Wired Vacuum Tube Amplifier Atelier template for a client's amp business?
+Commercial and client use of the Hand-Wired Vacuum Tube Amplifier Atelier template needs Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. Check the license before you hand a built site to a paying amp builder.
 
-### How does the custom chassis queue drawer save a visitor's build on the Hand-Wired Vacuum Tube Amplifier Atelier template?
-The Hand-Wired Vacuum Tube Amplifier Atelier template includes a Custom Chassis Allocation Drawer that stores a visitor's chosen topology and cabinet in the browser via localStorage. A guitarist can dial in a build, leave the page and return to the same selection later. To turn saved builds into real enquiries, connect the drawer's submission to your own workshop email or form handler.
+### What should I change first in the tube amp template to make it feel like my own studio?
+Start with the four studio photographs, since the Hand-Wired Vacuum Tube Amplifier Atelier template is built around real photography of tweed combos, glowing EL34 and 12AX7 valves, a sunlit bench and a tracking room corner. Replace them with your own amp, bench and room shots, then set BRAND, CITY, CIRCUIT_NOTE and QUEUE_BADGE. Keep all copy and image paths in one content file so the swap stays clean.
 
 ### How do I build a Hand-Wired vacuum tube amplifier atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add hand-wired-vacuum-tube-amplifier-atelier, replace [BRAND], [BRAND_SLUG], [CITY] and [CIRCUIT_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add hand-wired-v
 The Bramwell Audio — Point-to-Point Guitar Amps case was built by GPT-6.2 Sol in Codex; the Alden & Valve — Hand-Wired Tube Amplifiers case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hand-Wired Vacuum Tube Amplifier Atelier website template use?
-Hand-Wired Vacuum Tube Amplifier Atelier is a single-page website template tailored for luxury craft and interactive demo, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hand-Wired Vacuum Tube Amplifier Atelier is a single-page website template tailored for luxury craft and interactive demo, built with React, Tailwind CSS and Vite and tactile sound, interactive diagram and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Hand-Wired Vacuum Tube Amplifier Atelier website template free to use?
 Hand-Wired Vacuum Tube Amplifier Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

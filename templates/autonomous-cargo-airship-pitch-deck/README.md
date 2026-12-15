@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An eVTOL cargo startup: set BRAND to your company, swap the hull cutaway labels for your rotor and battery subsystems, and replace the mission presets with your launch corridors.
-- An offshore wind developer: keep the infrastructure gap slide, set RANGE_KM to your service route distance, and change the calculator missions to your wind farm sites.
-- A climate-tech venture fund: use the syndicate closing slide as a deal memo template, set ROUND_TARGET to your fund size, and update the leasing economics chart.
-- A remote mining logistics director: set PAYLOAD to your equipment weight, change the missions to your mine sites, and keep the zero-runway hover-winch slide as your operations case.
+- An offshore wind developer: set [BRAND] to your project company, swap the mission profiles for your wind-farm corridors and show the winch cargo bay lifting turbine components.
+- A remote mining operator: point [PAYLOAD] and [RANGE_KM] at your Arctic haul routes and replace the Series B leasing slide with your own logistics cost comparison.
+- An aerospace engineering team: keep the hull cutaway and telemetry slides, rename the four subsystems to your own airframe and drop the investor closing slide for a technical review.
+- A climate-tech founder raising a round: set [ROUND_TARGET] to your actual round, rewrite the syndicate data-room slide with your own investors and link your deck to a live data room.
 
 ## FAQ
 
-### What slides and interactive parts does the Autonomous Cargo Airship Pitch Deck include?
-The Autonomous Cargo Airship Pitch Deck template runs across 9 Technical and Financial Slides: a stratospheric hero cover, the remote-freight infrastructure gap, an interactive rigid-composite hull cutaway SVG, a live payload-vs-range and CO2-per-ton-km calculator, hover-winch zero-runway operations, wind-envelope and weather routing telemetry, Series B fleet leasing economics, a certification and assembly roadmap, and a syndicate data-room closing slide. The hull cutaway lets viewers click Helium Lifting Cells, Carbon Geodesic Truss, Vectored Electric Thrusters and Winch Cargo Bay.
+### What slides and interactive elements are in the Autonomous Cargo Airship Pitch Deck?
+The Autonomous Cargo Airship Pitch Deck has 9 slides: a stratospheric hero cover, a remote-freight infrastructure gap, a clickable SVG hull cutaway, a live payload-versus-range and CO2-per-ton-km calculator, hover-winch zero-runway operations, wind-envelope and weather routing telemetry, Series B fleet leasing economics, a certification and assembly roadmap, and a syndicate data-room closing slide. The hull cutaway opens four subsystems: helium lifting cells, carbon geodesic truss, vectored electric thrusters and winch cargo bay.
 
-### How do the keyboard controls and speaker notes work in this pitch deck?
-The Autonomous Cargo Airship Pitch Deck uses a viewport-locked 16:9 slide engine with keyboard controls: left and right arrows move between slides, Space advances, G opens a 9-slide overview grid, N opens the speaker notes drawer, and F enters fullscreen. Clickable progress ticks also jump between slides. Speaker notes are written per slide, so you can rehearse or present live without leaving the deck.
+### How do I change the payload, range and funding target in the airship pitch deck?
+The Autonomous Cargo Airship Pitch Deck is driven by five variables: brand name, headline payload, mission range, emissions cut and round target. The defaults are StratoLifter, 50 Metric Tons, 2,800 km, -92% CO2 per t·km and a $65M Series B. Set your own values and rewrite every headline, paragraph and label that quotes them, keeping the same length and tone.
 
-### What does the payload-vs-range calculator compare, and how do I change the missions?
-The live payload-vs-range and CO2-per-ton-km calculator in the Autonomous Cargo Airship Pitch Deck compares an airship against a heavy helicopter and a regional turboprop across Offshore Wind, Arctic Mining and Island Relief missions. To change the missions, edit the content file that holds the section copy and labels, then update the comparison values in the calculator. The headline payload and range defaults, 50 Metric Tons and 2,800 km, can be replaced with your own figures throughout.
+### How does the payload-versus-range calculator work in this airship deck?
+The calculator compares an airship against a heavy helicopter and a regional turboprop on payload versus range and on CO2 per ton-kilometer. You switch between three mission profiles: offshore wind, Arctic mining and island relief. The curves are drawn in SVG, so they update as the numbers change. Use it in an investor meeting to show where the airship wins on emissions and runway-free access.
 
-### Can I use the Autonomous Cargo Airship Pitch Deck for a client or investor presentation?
-Commercial and client use of the Autonomous Cargo Airship Pitch Deck requires Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt, and the source code of the demos comes with Pro. The free prompt and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Every site built from the template is in English.
+### What keyboard controls does the interactive pitch deck support?
+The Autonomous Cargo Airship Pitch Deck runs as a viewport-locked 16:9 slide engine on desktop at 1440 by 900 with no vertical overflow. Arrow keys and Space move between slides, G opens a 9-slide overview grid, N opens a speaker notes drawer, and F toggles fullscreen. Clickable progress ticks let you jump to any slide directly.
 
-### Which parts of the Autonomous Cargo Airship Pitch Deck should I change first for my own company?
-Start with the five variables in the Autonomous Cargo Airship Pitch Deck: set BRAND to your cargo airship company name, PAYLOAD to your maximum lift capacity, RANGE_KM to your unrefueled corridor distance, CO2_REDUCTION to your carbon intensity figure, and ROUND_TARGET to your financing round label. Then rewrite every headline, paragraph and label in the content file so the deck matches your values, keeping the same length and tone.
+### Can I use the Autonomous Cargo Airship Pitch Deck for a client or my own startup?
+The full prompt for the Autonomous Cargo Airship Pitch Deck is available to VibeFather Pro members, along with the source code of the demo, and Pro covers commercial and client use. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. A climate-tech founder or agency can rebrand the deck for a client under Pro.
 
 ### How do I build an autonomous cargo airship pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add autonomous-cargo-airship-pitch-deck, replace [BRAND], [PAYLOAD], [RANGE_KM] and [CO2_REDUCTION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add autonomous-c
 The StratoLifter — Heavy-Lift Cargo Airship Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Autonomous Cargo Airship Pitch Deck template use?
-Autonomous Cargo Airship Pitch Deck is a single-page website template tailored for pitch deck and climate tech, built with Tailwind CSS, React and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Autonomous Cargo Airship Pitch Deck is a single-page website template tailored for pitch deck and climate tech, built with React, Tailwind CSS and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Autonomous Cargo Airship Pitch Deck template free to use?
 Autonomous Cargo Airship Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

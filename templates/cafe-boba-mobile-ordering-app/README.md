@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A single-origin matcha bar: set BRAND to your tea house, make HERO_DRINK your ceremonial matcha, and trim the menu to matcha and pastry categories.
-- A boba tea shop: name LOYALTY_CLUB after your stamp program, keep the brown sugar boba category, and set STORE_LOCATION to your counter pickup window and wait time.
-- A neighborhood espresso roastery: point HERO_DRINK at your house espresso drink, swap boba toppings for syrup and milk options, and rework the bakery section.
-- A mobile-only food truck: set STORE_LOCATION to today's stop and ETA, and keep the 4-tab bottom bar as the whole ordering surface for walk-up guests.
+- A single-origin matcha bar: set BRAND and HERO_DRINK to your ceremonial grade, and swap the Signature Matcha menu section for your seasonal whisked bowls.
+- A neighborhood espresso roastery: point STORE_LOCATION at your counter, replace the boba categories with espresso flights, and link the loyalty card to your bean subscription.
+- A festival boba pop-up: set the pickup ETA short, trim the menu to Brown Sugar Boba and bakery items, and use the queue ticket as your stall's order board.
+- A bakery cafe adding drinks: keep the Bakery category as your pastry anchor, rename LOYALTY_CLUB for your stamp card, and set the hero to your signature latte.
 
 ## FAQ
 
-### How do I add a drink customizer with size, sweetness and toppings to a cafe ordering app?
-The Cafe Boba Mobile Ordering App template ships a Drink Customization Sheet that opens when a guest taps any menu item. Set Size, Hot/Iced, Ice Level, Sweetness %, Milk Swap and Handcrafted Toppings in the content file, with upcharges per option, and the price recalculates as guests choose. Rewrite the option labels and upcharges for your own drinks before you publish.
+### How does the drink customizer and live price calculation work in the Cafe Boba Mobile Ordering App?
+Tapping any drink in the Cafe Boba Mobile Ordering App opens a Customization Sheet with Size, Hot or Iced, Ice Level, Sweetness %, Milk Swap and Handcrafted Toppings. Each choice updates the price instantly before the guest adds the drink to the Order Bag. The options and their upcharges live in the content file, so you can swap the milk alternatives or topping list for your own bar without touching the layout.
 
-### Can I use the Cafe Boba Mobile Ordering App template for a real coffee shop or boba brand?
-The Cafe Boba Mobile Ordering App template suits specialty matcha bars, boba houses and neighborhood cafes that want a mobile pickup ordering front end. It is a static front end with mock checkout and localStorage persistence, so a real shop needs to connect orders to its own ordering system. Commercial and client use requires Pro, which includes the full prompt and demo source code.
+### Can I use the Cafe Boba Mobile Ordering App template for a client's cafe or boba shop?
+The Cafe Boba Mobile Ordering App is a Pro template, and commercial or client work needs Pro. Pro members see the full prompt, the stack and the variables publicly, and source code of the demos comes with Pro. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client build should go through Pro.
 
-### How does the loyalty stamp card work in this cafe ordering template?
-The Cafe Boba Mobile Ordering App template includes an interactive 8-stamp Loyalty Card under the Rewards tab, named through the LOYALTY_CLUB variable. Stamps persist in localStorage, so returning guests keep their progress in the same browser. Change the club name and the reward copy in the content file to match your own program, and plan how stamps would sync across devices if you connect a backend.
+### How do I set up the loyalty stamp card and pickup queue for my own cafe?
+Set LOYALTY_CLUB to your rewards program name and edit the stamp rewards in the content file; the 8-stamp Loyalty Card and the Order Bag persist in localStorage, so a guest's stamps survive a page refresh. Completed mock checkouts flow into the animated Live Pickup Queue Ticket with order number and step progress. The queue is a front-end mock, so connect it to your own order system if you need real pickup tracking.
 
-### What should I change first in the Cafe Boba Mobile Ordering App template?
-Start with the four variables: set BRAND to your cafe name, STORE_LOCATION to your pickup address and estimated wait, HERO_DRINK to your signature drink and LOYALTY_CLUB to your rewards program. Then replace the six beverage and pastry photographs and rewrite the menu items, customization upcharges and seeded past orders in the content file so the app reflects your actual menu.
+### What should I change first when adapting the Cafe Boba Mobile Ordering App to my brand?
+Start with the four variables: BRAND for your cafe name, STORE_LOCATION for the pickup bar and ETA, HERO_DRINK for your signature drink and LOYALTY_CLUB for the stamp card title. Then replace the six studio beverage and pastry photographs and rewrite the menu copy, since the default copy is written for Sora Tea & Espresso. Keep the layout, colors and motion as they are.
 
-### How do I run the Cafe Boba Mobile Ordering App template on my own computer?
-Add the Cafe Boba Mobile Ordering App template to a project with the npx vibefather add cafe-boba-mobile-ordering-app command, then install dependencies and start the Vite dev server. The build produces static files in a dist folder with no backend, server code or external APIs, so you can host it on any static host. Pro members get the full prompt and demo source code.
+### Is there a free mobile ordering app template for coffee and boba shops I can build with AI?
+Cafe Boba Mobile Ordering App is a Pro template rather than a free one, but its brief, stack and variables are public so you can judge the fit before subscribing. It is built for specialty coffee, matcha and boba pickup, with a 4-tab mobile bottom bar, a drink customizer with live pricing, an 8-stamp loyalty card and a live pickup queue ticket. Free prompts on VibeFather are for personal, non-commercial use.
 
 ### How do I build a cafe boba mobile ordering app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cafe-boba-mobile-ordering-app, replace [BRAND], [STORE_LOCATION], [HERO_DRINK] and [LOYALTY_CLUB] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add cafe-boba-mo
 The Matcha & boba pickup cafe app case was built by MiniMax M4 in MiniMax Code; the Matcha & boba pickup cafe app case was built by GPT-6.2 Sol in Codex; the Artisan espresso roastery app case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Cafe Boba Mobile Ordering App template use?
-Cafe Boba Mobile Ordering App is a single-page website template tailored for bookings & reservations and sell product, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Cafe Boba Mobile Ordering App is a single-page website template tailored for bookings & reservations and sell product, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Cafe Boba Mobile Ordering App template free to use?
 Cafe Boba Mobile Ordering App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

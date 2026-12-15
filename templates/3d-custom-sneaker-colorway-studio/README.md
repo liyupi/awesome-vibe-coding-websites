@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A running shoe DTC launch: set [BRAND] and [SHOE_MODEL] to your silhouette, swap the 5 presets for your drop colors and point the order bar at your checkout.
-- A streetwear capsule drop: rename the zones to your materials, tighten the palette to two house colors and use the heel monogram for a limited-run tag.
-- A footwear design portfolio: keep the exploded sole slider as the centerpiece, set [PRICE_USD] to a made-to-order figure and export 2x PNGs as case-study shots.
-- A team kit or club shoe: set [MONOGRAM] to the club initials, load club colors into the swatches and add your sizing grid for group orders.
+- A performance running brand: set BRAND and SHOE_MODEL to your flagship, load your own colorway presets, and edit the weight and heel drop telemetry to your real specs.
+- A streetwear drop studio: keep the 5 presets but replace swatches with your seasonal palette, and set MONOGRAM to your drop code for a limited heel tag.
+- A footwear design educator: use the exploded sole slider as a teaching aid for plate and foam construction, and rename the zones to your anatomy terms.
+- A custom sneaker seller: set PRICE_USD to your made-to-order base, and use the 2x PNG export as the proof image customers attach to an inquiry.
 
 ## FAQ
 
-### How do I add a wine club signup to a winery website built with AI?
-The 3D Custom Sneaker Colorway Studio template is built for sneaker configurators, not winery signups. Its content file holds the brand, shoe model, monogram and price, and the order bar is where a custom pair is presented. For a winery you would start from a different template on VibeFather and point its form at your mailing list.
+### How do I change the 7 colorable zones and PBR textures on the 3D sneaker?
+The 3D Custom Sneaker Colorway Studio template splits the sneaker into 7 independent zones: Engineered Knit Upper, Suede Mudguard, Heel Counter, Side Structural Cage, Nitrogen Foam Midsole, Rubber Outsole Tread, and Laces & Tongue Tag. Click a zone on the 3D model, then apply a curated palette color and a procedural PBR texture (Knit, Suede or Ripstop). Zone definitions, swatches and the 5 colorway presets live in the content file, so you can swap in your own palette and presets without touching the 3D components.
 
-### What can visitors actually customize on the 3D sneaker?
-Visitors orbit the procedural 3D runner and click any of 7 zones: Engineered Knit Upper, Suede Mudguard, Heel Counter, Side Structural Cage, Nitrogen Foam Midsole, Rubber Outsole Tread, and Laces & Tongue Tag. Each zone takes a curated color plus a procedural PBR texture — Knit, Suede or Ripstop — and the heel tab carries a live 3-character monogram.
+### What does the exploded sole stack slider actually show?
+The Exploded Sole Stack slider in the 3D Custom Sneaker Colorway Studio template scrubs from 0 to 100% and separates the shoe into its sculpted layers: the upper, the woven carbon propulsion plate, the nitrogen midsole foam and the traction outsole. At full extension you can inspect the carbon plate and dual-density foam from any orbit angle, and the panel reports gram weight and heel drop telemetry alongside the stack.
 
-### How does the exploded sole view and 2x PNG export work?
-A 0–100% Exploded Sole Stack slider separates the upper, the woven carbon propulsion plate, the nitrogen midsole and the traction outsole so shoppers can inspect the build, with gram weight and heel drop telemetry beside it. A Studio PNG export button saves a crisp 2x colorway render offline, with no server involved.
+### Can I put my own brand name, shoe model and heel monogram on the customizer?
+Yes. The 3D Custom Sneaker Colorway Studio template exposes four brand variables: BRAND (the footwear studio name, default StrideLab), SHOE_MODEL (the silhouette title, default Aero Carbon V2), MONOGRAM (the 1–4 character heel tag embroidered live on the 3D mesh, default SL2) and PRICE_USD (the custom pair base price shown on the order bar). Change them in the content file and rewrite the headlines and labels to match, keeping the same length and tone.
 
-### Can I use the sneaker configurator for client work or a paid drop?
-Commercial and client use of the 3D Custom Sneaker Colorway Studio needs Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the demo source code. The prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### How does the 2x PNG export work, and is it offline?
+The 3D Custom Sneaker Colorway Studio template renders a high-DPI studio colorway card at 2x and downloads it as a PNG directly in the browser. The export runs offline with no server, external API or account, so a visitor can save a colorway shot of their configuration right after customizing. The renderer keeps the drawing buffer so the exported image matches what is on the turntable.
 
-### How do I rebrand the colorway studio for my own footwear label?
-Set [BRAND], [SHOE_MODEL], [MONOGRAM] and [PRICE_USD] in the content file, then rewrite every headline and label so the copy matches your shoe. The 5 signature colorway presets, 7 zone swatch palettes and US/EU sizing grid also live there, so your palette and size run replace the defaults without touching the 3D scene.
+### Can I use the 3D Custom Sneaker Colorway Studio template for a client's footwear drop?
+The 3D Custom Sneaker Colorway Studio template is a Pro template: its brief, stack and variables are public, the full prompt and the demo source code come with Pro membership. Commercial and client work, including a branded drop or configurator for a footwear brand, needs Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
 ### How do I build a 3D custom sneaker colorway studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-custom-sneaker-colorway-studio, replace [BRAND], [SHOE_MODEL], [MONOGRAM] and [PRICE_USD] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-custom-sn
 The StrideLab — Aero Carbon V2 case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D Custom Sneaker Colorway Studio website template use?
-3D Custom Sneaker Colorway Studio is a single-page website template tailored for product launches and selling online, built with Three.js, Tailwind CSS and React and tactile sound, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Custom Sneaker Colorway Studio is a single-page website template tailored for product launches and selling online, built with React, Tailwind CSS and Three.js and tactile sound, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Custom Sneaker Colorway Studio website template free to use?
 3D Custom Sneaker Colorway Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

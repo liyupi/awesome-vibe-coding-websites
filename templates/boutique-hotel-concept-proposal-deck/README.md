@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hotel developer raising equity: set PROPERTY_NAME and DESTINATION to your site, rewrite slide nine capex around your uses of TARGET_CAPITAL and point INVESTOR_EMAIL at your data room.
-- An interior architecture studio pitching a hospitality client: replace the material palette slide with your own finishes and swap the four photographs for your project imagery.
-- A boutique resort founder testing a repositioning: keep the RevPAR modeler but retune the ADR and occupancy ranges to your market and rewrite the suite typologies to your room mix.
-- A real estate equity partner screening a coastal deal: use the phasing roadmap and capex slides as a feasibility template, then replace the culinary program with your operator's F&B plan.
+- A boutique hotel developer: set PROPERTY_NAME and DESTINATION to your real project, then rewrite the capex slide to match your own uses of TARGET_CAPITAL.
+- An interior architecture studio: swap the four photographs for your own suite, terrace and finishes imagery and keep the material palette slide as your specification board.
+- A hospitality fund or equity partner: keep the RevPAR modeler and rebuild the thesis slide around your target coastal market and underwriting assumptions.
+- A hotel management group pitching owners: change the operating leadership slide to your team and partners, and point INVESTOR_EMAIL at your development desk inbox.
 
 ## FAQ
 
-### How does the interactive RevPAR modeler on the Boutique Hotel Concept Proposal Deck work?
-The Boutique Hotel Concept Proposal Deck's eighth slide is a live yield modeler. You pick a Seasonality Scenario (Conservative, Stabilized Base or Peak Coastal), then drag sliders for Average Daily Rate from €380 to €720, Annual Occupancy from 58% to 86%, and F&B Spend per Occupied Room from €85 to €220. An SVG 12-month seasonality RevPAR curve, stabilized annual revenue, gross operating profit margin and projected cash-on-cash yield all update as you drag.
+### What does the interactive RevPAR modeler slide actually calculate?
+The signature slide in the Boutique Hotel Concept Proposal Deck lets you toggle a Seasonality Scenario between Conservative, Stabilized Base and Peak Coastal, then drag sliders for Average Daily Rate, Annual Occupancy and F&B Spend per Occupied Room. It live-updates an SVG 12-month RevPAR curve, Stabilized Annual Revenue, Gross Operating Profit Margin and Projected Cash-on-Cash Yield, so investors see the underwriting move as they watch.
 
-### Can I export the Boutique Hotel Concept Proposal Deck as a PDF for investors?
-Yes. The Boutique Hotel Concept Proposal Deck includes a print stylesheet that lays out all 12 slides one per landscape 16:9 page with the navigation chrome hidden, and the closing investor slide carries a Print-to-PDF button. Use your browser's print dialog to save the file, then send it to the hospitality desk email set in INVESTOR_EMAIL. The interactive modeler prints at its current slider values.
+### Can I present the Boutique Hotel Concept Proposal Deck fullscreen and print it to PDF?
+Yes. The Boutique Hotel Concept Proposal Deck includes full presenter ergonomics: arrow, space, home and end keys, touch swipe, a terracotta progress rail, G for an overview grid, N for speaker notes with a live timer, and F for fullscreen. A dedicated print stylesheet renders all 12 slides one per landscape 16:9 page with the interface chrome hidden, so the Print-to-PDF button produces a clean investor handout.
 
-### What presenter shortcuts and speaker tools come with the Boutique Hotel Concept Proposal Deck?
-The Boutique Hotel Concept Proposal Deck is built for presenting live. Arrow, Space, Home and End keys move between slides, touch swipe works on tablets, and a terracotta progress rail sits along the bottom. Press G for an overview grid of all 12 slides, N for speaker notes with a live timer, and F for fullscreen. This suits a founder walking an equity partner through the deck in a meeting room.
+### How do I change the hotel name, destination and capital target in the deck?
+Edit the variables in the content file: PROPERTY_NAME sets the hotel name, DESTINATION sets the coastal location, KEY_COUNT sets the suite scale, TARGET_CAPITAL sets the headline budget and INVESTOR_EMAIL sets the development desk address. The Boutique Hotel Concept Proposal Deck ships with Casa Calma, Menorca · Cala Nord, 34 Suites & Coastal Villas and €14.5M Equity & Restoration as defaults; rewrite the surrounding headlines and copy to match your new values.
 
-### What should I change first when adapting the Boutique Hotel Concept Proposal Deck to my own property?
-Start with the five variables: PROPERTY_NAME, DESTINATION, KEY_COUNT, TARGET_CAPITAL and INVESTOR_EMAIL. Then rewrite the suite typologies on slide four, the F&B program on slide five and the development capex on slide nine so the numbers match your project. The default copy is written for a fictional 34-key coastal sanctuary, so every headline, paragraph and label that references it needs the same length and tone in your version.
+### What images and slides come with the Boutique Hotel Concept Proposal Deck?
+The Boutique Hotel Concept Proposal Deck is a single-page presentation of 12 slides covering concept cover, hospitality thesis, site masterplan, suite typologies, rooftop dining, material palette, wellness programming, the RevPAR modeler, capex uses, development phasing, operating partners and an investor data room. It pairs four zero-text Mediterranean architectural photographs: a limestone courtyard cover, a terracotta suite interior, a rooftop dining terrace and a tactile finishes board.
 
-### Can I use the Boutique Hotel Concept Proposal Deck for a client pitch or a real capital raise?
-The Boutique Hotel Concept Proposal Deck is a Pro template. Commercial and client use needs Pro, and Pro also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The deck is a presentation design, so check that the suite mix, capex and yield assumptions you present are your own before sending it to investors.
+### Can I use the Boutique Hotel Concept Proposal Deck for a real client pitch?
+Commercial and client use of the Boutique Hotel Concept Proposal Deck requires Pro. Pro members see the full prompt, and the source code of the demos comes with Pro. The template shows its brief, stack and variables publicly. The default hotel, destination and financials are fictional sample data, so replace them with your own project figures before presenting to real investors.
 
 ### How do I build a boutique hotel concept proposal deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add boutique-hotel-concept-proposal-deck, replace [PROPERTY_NAME], [DESTINATION], [KEY_COUNT] and [TARGET_CAPITAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add boutique-hot
 The Masseria Luce — Olive Estate Concept case was built by MiniMax M4 in MiniMax Code; the Casa Calma — Coastal Hotel Deck case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Boutique Hotel Concept Proposal Deck template use?
-Boutique Hotel Concept Proposal Deck is a single-page website template tailored for fundraising & pitches and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Boutique Hotel Concept Proposal Deck is a single-page website template tailored for showcasing work and fundraising & pitches, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Boutique Hotel Concept Proposal Deck template free to use?
 Boutique Hotel Concept Proposal Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

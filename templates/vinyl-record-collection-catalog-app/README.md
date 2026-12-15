@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A record shop: set [BRAND] to the store name, list current stock as pressings, and use the genre and condition filters so customers can browse by section and grade.
-- A listening bar: set [DEFAULT_SHELF] to the room's shelf summary and [DEFAULT_CARTRIDGE] to the house turntable, then log each night's plays to track stylus hours.
-- A private collector: keep the default brand, add your own pressings through the Add Pressing drawer and export the CSV as a backup of your crate.
-- A hi-fi reviewer: rename the brand to your channel, use the condition grades to note review copies and the stylus gauge to track hours on each test cartridge.
+- A neighborhood record shop: set [BRAND] to your store name, relabel the shelf subtitle as your in-store crate, and use the genre and RPM filters as browsing aisles.
+- A hi-fi listening bar: name the app after the venue, set the cartridge to your house turntable, and use Spin Random Record as the nightly listening pick.
+- A private collector with a large shelf: replace the invented pressings with your own titles, keep the condition grades for insurance notes, and export the CSV as a catalog backup.
+- A vinyl club or swap group: set the brand to the club, use the Add Pressing drawer for member submissions, and share the CSV as a trade list.
 
 ## FAQ
 
-### How do I add my own records to the Vinyl Record Collection Catalog App?
-The Vinyl Record Collection Catalog App template includes an Add Pressing drawer that saves new records to your browser's localStorage, so your crate persists on that device without a backend. Each entry takes the artist, title, genre, pressing speed and sleeve and media grades, and the app generates a modernist SVG sleeve for it. Use the CSV export to keep a backup outside the browser.
+### How do I change the record sleeves and add my own pressings to the Vinyl Record Collection Catalog App?
+The Vinyl Record Collection Catalog App generates its sleeves from a procedural modernist SVG cover component, so every pressing gets geometric artwork without image files. To add records, use the Add Pressing drawer, which saves to localStorage offline. Set the brand, shelf subtitle and cartridge in the content file, then rewrite the invented titles, genres and condition grades to match your own crate.
 
-### Can I use the Vinyl Record Collection Catalog App template for a record store or listening bar?
-Commercial and client use of the Vinyl Record Collection Catalog App template requires Pro, which also includes the full prompt and the source code of the demo. A record store or listening bar can set [BRAND] to the shop name, rewrite [DEFAULT_SHELF] as its shelf summary and [DEFAULT_CARTRIDGE] as the house turntable setup, then replace the invented pressings with the shop's own stock.
+### Can I use the Vinyl Record Collection Catalog App for a record store or listening bar instead of a personal collection?
+Yes. The Vinyl Record Collection Catalog App suits any analog music business that wants a tactile catalog. Set the brand to your shop or bar, change the shelf subtitle to your in-store selection, and use the genre, RPM and condition filters as listening categories. The Spin Random Record feature works as a staff pick or tonight's play, and CSV export gives you a stock list.
 
 ### How does the stylus wear gauge work in the Vinyl Record Collection Catalog App?
-The Vinyl Record Collection Catalog App template tracks turntable stylus hours in localStorage and shows them against a 1,000-hour gauge, starting from 248 hours in the demo. Each play you log adds to the counter, so the gauge reflects the cartridge named in [DEFAULT_CARTRIDGE]. Edit the starting figure in the content file to match your own cartridge.
+The Vinyl Record Collection Catalog App tracks turntable cartridge hours in a live gauge that starts at 248 of 1,000 hours. Each logged play adds to the running total, and the data persists in localStorage so it survives a reload. Set the cartridge label to your own stylus type in the content file, and reset the starting hours if your cartridge is new.
 
-### What do the RPM and grading filters do in the Vinyl Record Collection Catalog App?
-The Vinyl Record Collection Catalog App template filters the crate by genre (All, Jazz, Ambient, Electronic, Folk, Classical), pressing speed (33⅓ or 45 RPM) and sleeve and media condition (NM, VG+, VG). The filters combine, so you can narrow to, for example, 45 RPM jazz pressings in VG+ condition. Spin Random Record then picks tonight's listen from the filtered set.
+### What do I need to change first to make the Vinyl Record Collection Catalog App my own?
+Start with the three variables: brand name, collection subtitle and cartridge label. Then replace the invented pressing titles, genres and condition grades with your real records. Check that the genre filters still match your crate, adjust the stylus starting hours, and confirm the Spin Random Record picks from your full list. The sleeve artwork regenerates from the record data.
 
-### Can I edit the Vinyl Record Collection Catalog App prompt in Claude Code or Codex?
-Yes. Pro members get the Vinyl Record Collection Catalog App prompt, and you can paste it into Claude Code, Codex, Cursor, Windsurf, Gemini CLI or Antigravity and change the [BRAND], [DEFAULT_SHELF] and [DEFAULT_CARTRIDGE] values before running it. The demo on this page was built by Gemini 4 Neon in Antigravity. Keep the layout, colours and motion as written and rewrite the copy for your own values.
+### Does the Vinyl Record Collection Catalog App work offline and can I export my catalog?
+The Vinyl Record Collection Catalog App is built as an offline PWA with localStorage persistence, so your added records and stylus hours stay on the device without a backend. The catalog can be exported as a CSV file for backup or spreadsheet use. Because everything is client-side, clearing browser storage removes saved records, so export before you clear data.
 
 ### How do I build a vinyl record collection catalog app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add vinyl-record-collection-catalog-app, replace [BRAND], [DEFAULT_SHELF] and [DEFAULT_CARTRIDGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add vinyl-record
 The GrooveShelf — Archival Vinyl Record Catalog PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Vinyl Record Collection Catalog App template use?
-Vinyl Record Collection Catalog App is a single-page website template tailored for collection and music, built with Tailwind CSS, React and Vite and svg art and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Vinyl Record Collection Catalog App is a single-page website template tailored for collection and music, built with React, Tailwind CSS and Vite and svg art and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Vinyl Record Collection Catalog App template free to use?
 Vinyl Record Collection Catalog App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

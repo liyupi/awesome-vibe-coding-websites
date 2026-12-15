@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A platform engineering team: set [BRAND] to your internal workbench name, [CLUSTER_NAME] to your real cluster label and [DEFAULT_NAMESPACE] to the namespace your services run in.
-- A Kubernetes training course: keep the four incident scenarios but rewrite their descriptions around your syllabus, and use the decision stream as a live teaching aid during workshops.
-- An SRE onboarding programme: rename the scenarios to match your own past incidents, and adjust the node mix so the tainted GPU node mirrors your production hardware.
-- A DevOps consultancy: set [BRAND] to your practice name and use the YAML export as a starting manifest you refine for each client's cluster.
+- A platform engineering team: set BRAND to your internal developer platform name and CLUSTER_NAME to your real cluster context, then keep the four incident scenarios as onboarding drills.
+- A Kubernetes training course: rename DEFAULT_NAMESPACE to the student namespace and rewrite each scenario brief as a graded exercise with a target scheduling outcome.
+- A cloud cost review workshop: set the scoring toggle to MostAllocated and use the high-memory node to show how bin-packing choices change reserved CPU and RAM.
+- A GPU capacity planning demo: keep the tainted GPU node, swap the workload composer defaults to GPU tolerations, and walk through the GPU Taint Mismatch scenario.
 
 ## FAQ
 
-### How does the Kubernetes Pod Scheduling Simulator show why a pod stays Pending?
-The Kubernetes Pod Scheduling Simulator runs a Filter + Score pass over four nodes and writes a per-node rejection into the Scheduler Decision Stream. When placement fails you see the exact reason, such as insufficient memory, an untolerated taint, a nodeSelector mismatch or an anti-affinity zone conflict, plus the Pending alert line the scheduler would emit. You can then adjust CPU/RAM requests, tolerations or labels and deploy again to watch the pod land.
+### How does the Kubernetes Pod Scheduling Simulator decide where a pod lands?
+The Kubernetes Pod Scheduling Simulator runs a deterministic Filter then Score pass across its 4-node cluster: 2 general purpose nodes, 1 high-memory node and 1 tainted GPU node. Filtering rejects unschedulable or cordoned nodes, untolerated taints, nodeSelector mismatches, anti-affinity zone conflicts and nodes without enough allocatable CPU or RAM. Scoring then bin-packs the survivors by least or most allocated, and rejected nodes are logged in the Scheduler Decision Stream.
 
-### Can I practise node drain and failover scenarios in this simulator?
-Yes. The Kubernetes Pod Scheduling Simulator lets you cordon or drain any of the four nodes and watch live eviction and rescheduling cascades across the remaining cluster. The Node Failure Drain Cascade scenario sets this up for you, so you can see which pods move, which stay Pending and why. Draining the tainted GPU node or the high-memory node shows different outcomes, which makes it useful for rehearsing maintenance windows before touching a real cluster.
+### Can I see why a pod stays Pending with insufficient memory or an untolerated taint?
+Yes. When a pod cannot be placed, the Kubernetes Pod Scheduling Simulator writes a per-node rejection log into the Scheduler Decision Stream, including alerts such as 0/4 nodes available: insufficient memory or untolerated taint. You can change CPU and RAM requests, add tolerations, adjust nodeSelector labels or relax podAntiAffinity and watch the same pod schedule on the next Deploy Pod click.
 
-### What do the four built-in SRE incident scenarios cover?
-The Kubernetes Pod Scheduling Simulator ships four scenarios: Balanced Production Fleet, GPU Taint Mismatch, Zone Anti-Affinity Deadlock and Node Failure Drain Cascade. Each one loads a workload and cluster state that produces a specific scheduling outcome, so you can study taints, anti-affinity rules and drain behaviour without building the setup yourself. Switch between them to compare how the same Filter + Score engine handles healthy placement versus a stuck Pending pod.
+### What are the four SRE incident scenarios included in the template?
+The Kubernetes Pod Scheduling Simulator ships with four scenarios: Balanced Production Fleet, GPU Taint Mismatch, Zone Anti-Affinity Deadlock and Node Failure Drain Cascade. Each one preloads a cluster state and workload so you can step through a specific scheduling failure, cordon or drain a node, and read the resulting eviction and rescheduling events in the decision stream.
 
-### Does the simulator export YAML I can use in a real cluster?
-The Kubernetes Pod Scheduling Simulator generates a Deployment YAML that stays synced to your workload composer, including namespace, resource requests, nodeSelector, tolerations and anti-affinity, with one-click copy. It is a clean starting point for a real manifest, though you should review names, labels and resource values against your own cluster before applying it. The generated YAML reflects what you configured in the simulator, not a live cluster connection.
+### How do I get Deployment YAML out of the simulator for my own cluster?
+The Kubernetes Pod Scheduling Simulator generates valid Deployment YAML that stays synced to the workload composer as you change replicas, CPU and RAM requests, nodeSelector, tolerations and podAntiAffinity. One click copies it, so you can paste the manifest into your own tooling. The YAML uses the namespace you set in the DEFAULT_NAMESPACE variable, which defaults to inference-api.
 
-### Can I use the Kubernetes Pod Scheduling Simulator for client work or internal training?
-Commercial and client use of the Kubernetes Pod Scheduling Simulator needs a Pro plan, which also gives you the full prompt and the demo source code. Free templates on VibeFather are for personal, non-commercial use, and every DESIGN.md is free under CC BY-NC 4.0. Platform teams often use the simulator as a teaching aid in onboarding sessions, since the scenarios and decision stream make scheduling rules concrete.
+### Can I rebrand the simulator for my own platform team or training course?
+Yes. Set BRAND to your platform name, CLUSTER_NAME to your cluster context label and DEFAULT_NAMESPACE to your default workload namespace, then rewrite the headlines and labels to match. The daylight Swiss console, tabular CPU and GiB meters, cobalt running pods and amber pending diagnostics stay as designed. Commercial and client use of the full prompt needs Pro; personal, non-commercial use of the prompt and DESIGN.md is free.
 
 ### How do I build a kubernetes pod scheduling simulator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add kubernetes-pod-scheduling-simulator, replace [BRAND], [CLUSTER_NAME] and [DEFAULT_NAMESPACE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add kubernetes-p
 The KubePack — Cluster Pod Scheduling Simulator case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Kubernetes Pod Scheduling Simulator website template use?
-Kubernetes Pod Scheduling Simulator is a single-page website template tailored for devtools and developer tools, built with Tailwind CSS, React and Vite and simulation, svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Kubernetes Pod Scheduling Simulator is a single-page website template tailored for devtools and developer tools, built with React, Tailwind CSS and Vite and simulation, svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Kubernetes Pod Scheduling Simulator website template free to use?
 Kubernetes Pod Scheduling Simulator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

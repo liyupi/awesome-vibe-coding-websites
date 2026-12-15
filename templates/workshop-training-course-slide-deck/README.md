@@ -12,7 +12,7 @@ A crisp, hands-on 12-slide 16:9 technical workshop and corporate training presen
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university lecturer teaching distributed systems: set COURSE_TITLE to your module name and replace the reliability simulator presets with the failure modes your syllabus covers.
-- A developer advocate running a public API workshop: set BRAND to your platform, rewrite the quiz questions around your own endpoints and link CONTACT_EMAIL to your community inbox.
-- A corporate engineering trainer: keep the breakout timer and debrief cards, but rewrite the four agenda modules to match your internal onboarding curriculum and production standards.
-- A technical bootcamp instructor: set INSTRUCTOR_NAME to the lead coach, trim the deck to your session length and print the handout as pre-reading for students.
+- A university lecturer teaching distributed systems: set COURSE_TITLE to your module name, replace the API reliability quiz questions with your own syllabus topics and keep the breakout timer for seminar groups.
+- A developer advocate running a conference workshop: set BRAND to your program, swap the trade-off simulator labels for your product's architecture and point CONTACT_EMAIL at the event team inbox.
+- A corporate engineering trainer onboarding new backend hires: rewrite the production readiness checklist for your internal standards and use the instructor notes drawer to script each module.
+- A technical bootcamp instructor: change INSTRUCTOR_NAME and the agenda modules to your session length, and replace the golden signals matrix with the metrics your students will monitor.
 
 ## FAQ
 
-### What interactive features are included in the Workshop Training Course Slide Deck template?
-The Workshop Training Course Slide Deck template includes two clickable multiple-choice knowledge-check polls with instant rationale reveals, a Sync versus Queue versus Circuit Breaker trade-off simulator with a 1x to 10x traffic spike slider and live P99 latency, error rate and queue depth gauges, and a breakout countdown timer with 5m, 10m and 15m presets plus Start, Pause and Reset controls.
+### What is included in the Workshop Training Course Slide Deck template?
+The Workshop Training Course Slide Deck template is a single-page, 12-slide 16:9 presentation built for engineering workshops. It includes a title and objectives cover, agenda, an SVG API request lifecycle diagram, two interactive multiple-choice knowledge checks with instant rationale, an idempotency sequence comparison, a Sync vs Queue vs Circuit Breaker trade-off simulator with a traffic spike slider, a timed breakout countdown with 5m, 10m and 15m presets, a pitfalls debrief, an observability golden signals matrix, a production readiness checklist and a closing slide with a print handout button.
 
-### How do I print the takeaway handout from the workshop deck?
-The Workshop Training Course Slide Deck template includes a Print Takeaway Handout PDF button on the closing slide and @media print styles that output one clean 16:9 slide per page. Use the button or your browser's print dialog to save the full 12-slide deck as a PDF handout, with navigation controls and instructor overlays hidden from the printout.
+### How do the interactive quiz polls and the breakout timer work during a live session?
+On the Workshop Training Course Slide Deck, slides 04 and 09 show four clickable answer options; when you pick one, simulated room vote bars appear and a Reveal Rationale callout gives the technical explanation. Slide 07 is a real in-slide countdown clock with 5m, 10m and 15m presets plus Start, Pause and Reset controls, paired with a three-step partner design prompt. Both run entirely in the browser with no backend or external service.
 
-### How do I change the course title, instructor name and contact email in the workshop deck?
-The Workshop Training Course Slide Deck template keeps all copy in one content file, so you set BRAND, COURSE_TITLE, INSTRUCTOR_NAME and CONTACT_EMAIL in one place and the cover, agenda, closing slide and handout update together. Rewrite the slide headlines and instructor notes to match your course while keeping the layout, colors and motion as described.
+### Can I edit the course title, instructor name and contact email for my own training?
+Yes. The Workshop Training Course Slide Deck template uses four variables: BRAND for your training academy or guild, COURSE_TITLE for the workshop title, INSTRUCTOR_NAME for the lead instructor and CONTACT_EMAIL for the organizer address. The prompt keeps all slide copy in one content file, so you can swap the values and rewrite every headline, quiz explanation and instructor note to match without touching the layout, colors or motion.
 
-### Can I use the Workshop Training Course Slide Deck template free for a paid corporate training session?
-The Workshop Training Course Slide Deck template is free to use for personal, non-commercial purposes under CC BY-NC 4.0. Running it in a paid corporate training or client workshop needs a VibeFather Pro license, which also gives you the full prompt and the source code of the demos.
+### How do I print the takeaway handout as a PDF from the slide deck?
+The Workshop Training Course Slide Deck template includes a Print Takeaway Handout PDF button on the closing slide and print styles that output one clean 16:9 slide per page with the navigation controls hidden. Use your browser's print dialog and choose save as PDF. The instructor notes drawer and slide overview grid are excluded from the printed handout, so participants get only the slides.
 
-### What keyboard shortcuts and presenter controls does the workshop deck have?
-The Workshop Training Course Slide Deck template supports Left, Right, Space, Home and End for slide navigation, touch swipe on mobile, G for the 4x3 slide overview grid, N for instructor facilitation notes with a live session clock, and F for fullscreen. A bottom progress rail and a 01/12 counter show your position throughout the deck.
+### Which AI coding tools can build this workshop slide deck from the prompt?
+The published prompt works with AI coding agents such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI. The two live demos of the Workshop Training Course Slide Deck were built with Gemini 4 Neon in Antigravity and MiniMax M4 in MiniMax Code. The template page links to model comparison pages if you want to see how other agents handled similar prompts.
 
 ### How do I build a workshop training course slide deck template with AI?
 Copy the prompt from this page or run npx vibefather add workshop-training-course-slide-deck, replace [BRAND], [COURSE_TITLE], [INSTRUCTOR_NAME] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add workshop-training-cours
 The FrontendCraft — Web Performance Bootcamp case was built by MiniMax M4 in MiniMax Code; the SystemsGuild — API Reliability Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Workshop Training Course Slide Deck template use?
-Workshop Training Course Slide Deck is a single-page website template tailored for training and developer docs, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Workshop Training Course Slide Deck is a single-page website template tailored for training and developer docs, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Workshop Training Course Slide Deck template for a client or a business?
 The Workshop Training Course Slide Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

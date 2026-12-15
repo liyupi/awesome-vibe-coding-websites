@@ -69,27 +69,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A family mountain resort: set AUDIENCE to parents and beginners, lower TICKET_PRICE, and rewrite the trail and lesson copy for gentle terrain and ski school.
-- A snowboard-focused hill: keep the conditions bar and trail map but replace the trail names and lift records with park features, and adjust the rental picker to boards and boots.
-- A winter retreat with cabins: lean on the lodging page, set LOCATION to your valley, and swap the stay estimate copy for cabin nights and minimum stays.
-- A resort marketer pitching a rebrand: run the prompt twice with different BRAND and TAGLINE values to compare an editorial alpine look against a quieter family tone.
+- A family mountain resort: set AUDIENCE to parents and beginners, lower TICKET_PRICE, and reword lesson and trail copy toward gentle terrain and childcare.
+- A snowboard-focused park: keep BRAND and LOCATION, replace the trail records with park features and rails, and adjust the lesson finder to park coaching.
+- A winter retreat with lodging first: lead with the lodging page, set TAGLINE to a stay-focused line, and keep tickets as an add-on estimate.
+- A resort marketer testing copy: duplicate the content file, swap TAGLINE and AUDIENCE variants, and compare the hero and conditions strip before publishing.
 
 ## FAQ
 
-### Can Claude Code build a ski resort website from this prompt?
-Yes. The Ski Resort Website prompt is a plain build brief that Claude Code, Codex, Cursor, Windsurf, GitHub Copilot and Gemini CLI can all follow. It names the four pages, the stack, the five variables, the calculators and the trail map, so the agent builds the whole site rather than a homepage. The live demos on this page were built by Kimi K3.1 Pro in Kimi Code, DeepSeek V4.1 Flash in DeepSeek Harness and Gemini 4 Neon in Antigravity.
+### Can I use the Ski Resort Website template for a real resort and charge for lift tickets?
+The Ski Resort Website template is a planning experience, not a booking system. Ticket and rental estimators, the lesson request form and the lodging quote all run in the browser, and every price and availability figure is explicitly illustrative. There is no payment flow, live conditions feed or reservation backend. For commercial or client use you need Pro. To take real money you would connect the request states to your own booking or payment service.
 
-### How does the interactive trail map work on the ski resort template?
-The Ski Resort Website trail map is an original SVG drawn in code, not a photo. Visitors filter trails by difficulty, select a route to see its details, and read lift status alongside the map. Trail records live in the typed content file, so you replace the sample names, ratings and lift data with your own mountain. No live feed is connected; everything renders locally in the browser.
+### How does the interactive trail map work and can I put my own runs on it?
+The Ski Resort Website trail map is an original SVG drawn in code, with difficulty filters, selectable trails, lift status and route details. Trail and lift records live in one typed content file alongside prices, FAQs and image paths, so you replace the sample runs and lifts with your own names, difficulty ratings and details without touching components. The filters and selection states keep working on the new data.
 
-### What do I need to change first to make this ski resort site my own?
-Start with the five variables: BRAND for the resort name, LOCATION for the valley and state, TAGLINE for the hero line, AUDIENCE for the visitor phrase, and TICKET_PRICE for the adult day ticket in USD. That price drives every other ticket category and multi-day rate. Then replace the sample trail, lift and lodging data and the six photographs in the content file.
+### What do I need to change first to make the Ski Resort Website template fit my mountain?
+Start with the five variables: BRAND, LOCATION, TAGLINE, AUDIENCE and TICKET_PRICE. TICKET_PRICE drives every ticket category and multi-day rate, so set it before checking the estimator. Then rewrite the default copy for Alderpeak Resort in Juniper Valley, Colorado, since headlines, trail recommendations and lesson options were written for that audience and location. The six photographs and the trail data come next.
 
-### Does the ticket estimator and lodging quote actually charge or book anything?
-No. The ticket estimator, rental picker, lesson finder, lesson request and stay estimate all run in the browser with plain calculations and whole-dollar rounding. Conditions, availability and prices are labeled as illustrative, and no payment, reservation or message is sent. The Ski Resort Website is a planning experience you host as static files, so connecting a real booking system would be your own addition.
+### Is there a ski resort website template I can build with an AI coding agent?
+Yes. The Ski Resort Website template on VibeFather is a published prompt you give to an AI coding agent such as Claude Code, Codex, Cursor or Windsurf. The prompt specifies a four-page site with sample conditions, an interactive SVG trail map, ticket and rental estimators, a lesson finder and a lodging quote. Live demos were built by Kimi K3.1 Pro, DeepSeek V4.1 Flash and Gemini 4 Neon, and you can compare how each one turned out.
 
-### Can I use the Ski Resort Website template for a client's resort?
-Commercial and client work needs Pro, which covers the full prompt and the source code of the demos. The free parts are the prompts of free templates and every DESIGN.md, licensed for personal, non-commercial use. Pro templates like this one show the brief, stack and variables publicly and the full prompt to Pro members, so you can build and rebrand for a resort client.
+### How do the ticket and rental calculators price a multi-day trip?
+The Ski Resort Website ticket estimator works from the adult day-ticket price you set in TICKET_PRICE. Teen tickets are 0.80 of that, child 0.55 and senior 0.75, while two-day and three-day rates are 1.85 and 2.55 of the matching one-day rate, each rounded to a whole dollar. The rental picker adds equipment to the estimate. All figures are calculated locally in the browser and nothing is charged or sent.
 
 ### How do I build a ski resort website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ski-resort-website, replace [BRAND], [LOCATION], [TAGLINE] and [AUDIENCE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -98,7 +98,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ski-resort-w
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Alpine ski resort case was built by Kimi K3.1 Pro in Kimi Code; the Family mountain resort case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Ski Resort Website template use?
-Ski Resort Website is a 4-page website template tailored for bookings & reservations and selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Ski Resort Website is a 4-page website template tailored for bookings & reservations and selling online, built with React, Tailwind CSS and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Ski Resort Website template free to use?
 Ski Resort Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

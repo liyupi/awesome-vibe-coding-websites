@@ -12,7 +12,7 @@ A crisp daylight Swiss product experimentation and Bayesian/Frequentist A/B test
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md), [WebApp](../../types/webapp.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Data Viz, Simulation, Interactive Table |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A growth team at a subscription app: set [BRAND] to your platform, [ACTIVE_EXP] to your live test and rewrite the 8 experiments for your own roadmap.
-- A data science consultancy: swap the guardrail matrix metrics for your clients' latency, error and churn thresholds, then export CSV reports per engagement.
-- An ecommerce experimentation lead: point [WIN_PROB] at your checkout test, replace the default experiments with cart and pricing tests, and keep the Ship/Rollback simulator.
-- A developer tools startup: use the console as an internal decision desk, setting [TRAFFIC_PILL] to your real subject count and linking the export to your warehouse workflow.
+- A growth team at a subscription SaaS: set BRAND to your product, ACTIVE_EXP to your current checkout or onboarding test, and replace the guardrail metrics with the ones your team watches.
+- An in-house experimentation platform: use BRAND_SLUG to match your internal export naming, swap the default experiments for your own slugs, and keep the Ship or Rollback simulator as a decision aid for reviewers.
+- A data science consultancy: relabel the posterior curves and power calculator copy for client readouts, and export CSV or JSON reports to attach to experiment review decks.
+- A product analytics course or workshop: set BRAND to the course name, use the guardrail matrix as a teaching example, and walk students through the sample-size inputs to show how traffic affects days required.
 
 ## FAQ
 
-### What does the AB Experimentation Stats Console template actually include for evaluating an A/B test?
-The AB Experimentation Stats Console template is a single-page Bayesian and Frequentist experimentation console. It shows 8 live and concluded experiments, SVG Bayesian uplift posterior density curves comparing Control, Treatment A and Treatment B with 95% credible intervals and Probability-to-Beat-Control readouts, a sample-size and power calculator, a guardrail metric safety matrix covering P95 latency, error rate and refund rate, a Ship/Rollback simulator, and CSV or JSON report export.
+### What does the AB Experimentation Stats Console template actually include?
+The AB Experimentation Stats Console template is a single-page Bayesian and Frequentist A/B testing dashboard. It shows eight live and concluded experiments, SVG uplift posterior density curves comparing Control, Treatment A and Treatment B with 95% credible intervals, a sample-size and statistical power calculator, a guardrail metric safety matrix for P95 latency, error rate and refund rate, a Ship or Rollback simulator, and CSV or JSON report export.
 
-### How does the sample-size and statistical power calculator in this console work?
-The sample-size and power calculator in the AB Experimentation Stats Console template takes Baseline Conversion %, Min Detectable Effect % and Daily Traffic, then computes the days required to reach statistical power. The math runs client-side in TypeScript using exact two-proportion z-test formulas, so you can model a new test before launch without a backend or external API.
+### How do I change the brand name, experiment and headline numbers in the console?
+The AB Experimentation Stats Console template keeps its copy in one content file. Set BRAND to your platform name, BRAND_SLUG to the prefix for CSV and JSON exports, ACTIVE_EXP to your default experiment slug, TRAFFIC_PILL to your exposure summary and WIN_PROB to your headline verdict. If your values differ from the defaults, rewrite every headline and label to match while keeping the layout.
 
-### Can I use the AB Experimentation Stats Console template for client work or inside my company?
-The AB Experimentation Stats Console template is a Pro template, so commercial and client use requires Pro membership. Pro gives you the full prompt, the brief, stack and variables, and the source code of the demos. Free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only.
+### Can I use the AB Experimentation Stats Console for client work or a commercial product?
+Commercial and client use of the AB Experimentation Stats Console template needs Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and all DESIGN.md files are licensed for personal, non-commercial use only.
 
-### How do I rebrand the console for my own product analytics team?
-Set [BRAND] and [BRAND_SLUG] in the content file to your console name and export filename prefix, then point [ACTIVE_EXP] at your own experiment slug and update [TRAFFIC_PILL] and [WIN_PROB] to your sample exposure and headline verdict. The prompt asks you to rewrite every headline, label and paragraph for the new values while keeping layout, colors and type unchanged.
+### How do the Bayesian uplift curves and sample-size calculator work without a backend?
+The AB Experimentation Stats Console template computes everything client-side in TypeScript. It calculates normal-approximation Bayesian and Frequentist uplift curves, 95% credible intervals and probability-to-beat-control readouts in the browser, and it runs the sample-size and power formulas from your baseline conversion, minimum detectable effect and daily traffic. No server, database or external API is involved.
 
-### Can the experiment reports be exported and read offline?
-The AB Experimentation Stats Console template generates real offline CSV and JSON experiment report downloads in the browser, prefixed by [BRAND_SLUG]. There is no backend, so exported files are produced client-side and can be opened in a spreadsheet or scripted against without connecting to any external service.
+### Which AI coding agents can build the AB Experimentation Stats Console template?
+The live SigLab demo of the AB Experimentation Stats Console was built with Gemini 4 Neon in Antigravity. The published prompt is written to work with AI coding agents such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI. VibeFather's model comparison pages show how the same prompts came out across agents.
 
 ### How do I build an AB experimentation stats console website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add ab-experimentation-stats-console, replace [BRAND], [BRAND_SLUG], [ACTIVE_EXP] and [TRAFFIC_PILL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ab-experimen
 The SigLab — Bayesian Experimentation Console case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the AB Experimentation Stats Console website template use?
-AB Experimentation Stats Console is a single-page website template tailored for analytics and developer tools, built with Tailwind CSS, React and Vite and data viz, simulation and interactive table. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+AB Experimentation Stats Console is a single-page website template tailored for analytics and developer tools, built with React, Tailwind CSS and Vite and data viz, simulation and interactive table. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the AB Experimentation Stats Console website template free to use?
 AB Experimentation Stats Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

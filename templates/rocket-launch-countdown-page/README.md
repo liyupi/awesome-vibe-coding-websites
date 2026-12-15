@@ -99,7 +99,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add rocket-launc
 The Coastal satellite launch case was built by MiniMax M4 in MiniMax Code; the Coastal satellite launch case was built by Grok 4.7 in Grok Build; the Crop imaging launch case was built by Grok 4.7 in Grok Build. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Rocket Launch Countdown Page website template use?
-Rocket Launch Countdown Page is a single-page website template tailored for waitlists & signups and product launches, built with Three.js, Tailwind CSS and React and drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Rocket Launch Countdown Page is a single-page website template tailored for product launches and waitlists & signups, built with React, Tailwind CSS and Three.js and drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Rocket Launch Countdown Page website template free to use?
 Rocket Launch Countdown Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

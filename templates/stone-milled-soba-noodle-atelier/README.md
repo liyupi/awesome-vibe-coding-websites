@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A Kyoto kaiseki counter: set BRAND to your restaurant, swap the soba tasting menu for your seasonal courses, and relabel the ratio lab as a dashi and broth-aging guide.
-- A craft bakery: keep the mill story, change HARVEST_NOTE to your stone-ground flour spec, and replace the noodle ratios with sourdough hydration levels.
-- A specialty tea house: set SEATING_BADGE to your counter count and turn the tasting counter menu into a flight list of single-origin teas with brewing notes.
-- A cooking school: use the ratio lab as a lesson planner, and repoint the reservation drawer at class dates instead of counter seats.
+- A Kyoto kaiseki counter: set BRAND to your restaurant, CITY to your district, and rewrite the tasting menu around your seasonal courses and broth aging.
+- A specialty flour mill: keep the Buckwheat Ratio Lab but relabel Juwari, Ni-Hachi and Inaka to your stone-milled grain blends and milling speeds.
+- A culinary workshop host: use the Counter Seat Reservation Drawer for soba-making classes, and set SEATING_BADGE to your class size and daily bowls.
+- A regional tourism board: set CITY and HARVEST_NOTE to your prefecture's buckwheat harvest, and link the tasting counter to local farm visits.
 
 ## FAQ
 
-### How do I add a wine club signup to a winery website built with AI?
-The Stone-Milled Soba Noodle Atelier template does not include a wine club signup, but its Counter Seat Reservation Drawer shows the pattern to follow. Ask your AI agent to add a mailing-list form that saves addresses in localStorage the same way reservations are saved, place it near the Seasonal Tasting Counter Menu, and point it at your own list service if you need real email delivery.
+### What does the Buckwheat Ratio & Hydration Craft Lab actually let visitors do?
+The Buckwheat Ratio & Hydration Craft Lab lets visitors switch between Juwari 100% buckwheat, Ni-Hachi 80-20 and Inaka country coarse-husk blends. Each choice updates a live boiling-time, starch-binding and flour-particle SVG profile, so diners can see how the flour ratio changes the noodle before they order. The lab is built into the single page and needs no backend.
 
-### What is the Buckwheat Ratio & Hydration Craft Lab and what does it let visitors change?
-The Buckwheat Ratio & Hydration Craft Lab is an interactive configurator that lets visitors switch between three flour blends: Juwari 100% buckwheat, Ni-Hachi 80-20, and Inaka country coarse-husk. Each selection updates live boiling-time, starch-binding and flour-particle notes plus an SVG profile, so diners can see how the blend changes the noodle before they book a counter seat.
+### How do the counter seat reservations work on the soba atelier site?
+The Stone-Milled Soba Noodle Atelier template includes a Counter Seat Reservation Drawer that saves each booking in the browser's localStorage. Guests pick from the hinoki counter seats shown by the SEATING_BADGE variable, and their selection persists on their device with instant feedback. There is no server or external booking API, so reservations stay local to the visitor.
 
-### How do I change the soba atelier name, city and seating badge in this template?
-Set the five variables in the prompt before you generate, or edit them in the content file afterward: BRAND for the atelier name, BRAND_SLUG for the lowercase handle used in the email address, CITY for the location, HARVEST_NOTE for the hero craft subtitle, and SEATING_BADGE for the counter capacity pill. Rewrite the headlines and paragraphs to match your new values.
+### Can I use this soba atelier template for a paying client's restaurant?
+Commercial and client use of the Stone-Milled Soba Noodle Atelier template requires Pro. The published brief, stack and variables are public, but the full prompt and the source code of the demos come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### Can I use the Stone-Milled Soba Noodle Atelier template for a client restaurant site?
-Commercial and client use of the Stone-Milled Soba Noodle Atelier template needs Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, while Pro templates show the brief, stack and variables publicly and give Pro members the full prompt and the demo source code. So a client restaurant build should go through Pro.
+### What should I change first to make the soba template my own restaurant?
+Start with the five variables: set BRAND and BRAND_SLUG to your atelier name and domain handle, CITY to your location, HARVEST_NOTE to your buckwheat harvest and milling spec, and SEATING_BADGE to your counter capacity. Then rewrite the hero, tasting counter menu and Kaeshi broth notes to match your kitchen, keeping the same length and tone.
 
-### How do the counter seat reservations work without a backend?
-The Counter Seat Reservation Drawer saves bookings in the browser's localStorage, so it gives instant interactive feedback with no server, database or external API. That suits a demo or a single-device kiosk, but real reservations across devices need a booking service. Ask your AI agent to replace the localStorage save with a call to the reservation tool you already use.
+### How do I add a seasonal tasting menu or dietary notes to the soba atelier site?
+The Seasonal Tasting Counter Menu section is where you add dishes and Kaeshi broth notes, and the template keeps every tasting selection and dietary note persisted in localStorage. Edit the copy in the single content file the prompt asks for, keyed by section, so menu changes do not touch the layout. The page ships as one Vite build with no backend.
 
 ### How do I build a Stone-Milled soba noodle atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add stone-milled-soba-noodle-atelier, replace [BRAND], [BRAND_SLUG], [CITY] and [HARVEST_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add stone-milled
 The Shinano Millhouse — Artisanal Juwari Soba case was built by GPT-6.2 Sol in Codex; the Kiri & Ishi — Stone-Milled Soba Atelier case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Stone-Milled Soba Noodle Atelier website template use?
-Stone-Milled Soba Noodle Atelier is a single-page website template tailored for bookings & reservations and luxury craft, built with Tailwind CSS, React and Vite and interactive diagram and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Stone-Milled Soba Noodle Atelier is a single-page website template tailored for bookings & reservations and luxury craft, built with React, Tailwind CSS and Vite and interactive diagram and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Stone-Milled Soba Noodle Atelier website template free to use?
 Stone-Milled Soba Noodle Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

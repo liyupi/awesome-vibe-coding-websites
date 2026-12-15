@@ -12,7 +12,7 @@ An institutional Zurich/New York Swiss typographic dual-mode CV crafted for Staf
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Personal Site](../../types/personal.md), [Resume & CV](../../types/resume.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Chart, Print Ready |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A buy-side quant strategist: set the candidate name, role title and headline metric to your own live Sharpe and latency figures, then swap the strategy dossiers for your desk's research.
-- A PhD machine learning scientist moving to industry: rewrite the papers and competency filter around ML topics, and keep the anonymized chart for published benchmark results.
-- An algorithmic trading recruiter: use the shortlist notes and plain-text ATS copy to send candidate summaries, and replace the dossiers with role briefs.
-- A fintech research lead building a personal site: keep the Swiss serif hierarchy, change the location line and email, and link the papers to your own working paper archive.
+- A PhD machine learning scientist: set CANDIDATE_NAME and ROLE_TITLE to your research area, then replace the alpha strategy drawers with paper summaries and the Sharpe chart with benchmark results.
+- A buy-side quant recruiter building a candidate microsite: use HEADLINE_METRIC for the anonymized track record, swap papers for role highlights and link the shortlist notes to your internal review process.
+- An algorithmic strategist moving to a new fund: keep the competency filter for Math, C++ and Python, and rewrite the strategy dossiers around latency and execution work rather than alpha models.
+- A fintech research lead: set LOCATION_LINE to your hiring markets and EMAIL_HANDLE to a team inbox, then use the print mode as a one-page brief for interview panels.
 
 ## FAQ
 
-### How does the dual-mode toggle work on the Quantitative Researcher Dual-Mode CV?
-The Quantitative Researcher Dual-Mode CV template switches between Interactive Editorial Research Mode and Strict Single-Column ATS & Print-PDF Mode from a control on the page. Editorial mode shows the alpha strategy deep-dive drawers, the anonymized Sharpe and drawdown chart and the competency filter. ATS mode collapses everything into one plain column with no decorative charts, and the print stylesheet lays it out cleanly on A4 or Letter.
+### How does the ATS and print mode work on the Quantitative Researcher Dual-Mode CV?
+The Quantitative Researcher Dual-Mode CV switches from Interactive Editorial Research Mode to Strict Single-Column ATS and Print-PDF Mode. In that mode the strategy drawers, charts and competency filter are hidden, and the print stylesheet lays out a clean single-column A4 or Letter page when you print. A one-click Copy Clean Plain-Text ATS Resume button also produces a text version for application forms.
 
-### What does the ATS copy button produce for recruiters and applicant tracking systems?
-The 1-click Copy Clean Plain-Text ATS Resume button on the Quantitative Researcher Dual-Mode CV generates a plain-text version of the CV with headings, roles and publications in reading order, so it can be pasted into an application form or a recruiter's system. A second button copies short Recruiter Shortlist Notes, and both saved notes persist in the browser's localStorage between visits.
+### What can a recruiter click in the interactive research mode of this quant CV?
+In Interactive Editorial Research Mode, the Quantitative Researcher Dual-Mode CV opens Alpha Strategy Deep-Dive Drawers, shows an anonymized Risk-Adjusted Sharpe and Drawdown Research Impact chart, filters competencies by Math, C++ and Python, and copies BibTeX citations for each peer-reviewed working paper. Recruiters can also save shortlist notes, which persist in the browser's local storage.
 
-### How do I change the candidate details, headline metric and papers in this CV template?
-The Quantitative Researcher Dual-Mode CV template keeps its copy in one content file keyed by section. Replace the candidate name, role title, location and work authorization line, email handle and headline metric, then rewrite the strategy dossiers, paper titles and competency lists for the new researcher. Layout, Swiss typography, colors and the dual-mode behavior stay as they are.
+### How do I change the name, title and headline metric in the Quant Researcher CV template?
+The Quantitative Researcher Dual-Mode CV template is driven by variables: CANDIDATE_NAME, ROLE_TITLE, LOCATION_LINE, EMAIL_HANDLE and HEADLINE_METRIC. Set them to your own name, target title, location and work authorization, contact email and anonymized impact line such as Sharpe, latency and paper count. The prompt asks you to rewrite every headline, paragraph and label to match, keeping the same length, tone and structure.
 
-### Can I use this quantitative researcher CV for client work or a recruiting agency?
-Commercial and client use of the Quantitative Researcher Dual-Mode CV requires Pro. The full prompt for this template is shown to Pro members, and the source code of the live demo comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use, but this one is a Pro template.
+### Who is the Quantitative Researcher Dual-Mode CV template designed for?
+The Quantitative Researcher Dual-Mode CV template suits Staff Quantitative Researchers, Algorithmic Strategists, PhD Machine Learning Scientists and buy-side quant recruiters reviewing technical dossiers. Its Swiss institutional layout, serif and sans hierarchy and archival paper palette keep the page calm and mathematically clear, while the dual modes serve both deep technical review and automated screening.
 
-### How do the BibTeX citation copy and the research impact chart work on the CV?
-Each peer-reviewed working paper on the Quantitative Researcher Dual-Mode CV has a 1-click BibTeX copy action that puts a formatted citation on the clipboard. The research impact section renders an SVG chart of anonymized risk-adjusted Sharpe and drawdown figures, which stays visible in editorial mode and is removed in ATS and print mode so the printed CV remains a clean single column.
+### How do I copy BibTeX citations and add shortlist notes in this quant CV?
+Each peer-reviewed working paper in the Quantitative Researcher Dual-Mode CV carries a one-click BibTeX citation copy, so reviewers can paste the reference into their own bibliography. Recruiters reading the interactive mode can add shortlist notes on the candidate, and those notes stay in the browser's local storage between visits. Neither feature appears in the strict ATS and print layout.
 
 ### How do I build a quantitative researcher Dual-Mode CV website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add quantitative-researcher-dual-mode-cv, replace [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION_LINE] and [EMAIL_HANDLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add quantitative
 The Dr. Adrian Lindqvist — Staff Quantitative Researcher CV case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Quantitative Researcher Dual-Mode CV website template use?
-Quantitative Researcher Dual-Mode CV is a single-page website template tailored for job search and fintech, built with Tailwind CSS, React and Vite and interactive chart and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Quantitative Researcher Dual-Mode CV is a single-page website template tailored for job search and fintech, built with React, Tailwind CSS and Vite and interactive chart and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Quantitative Researcher Dual-Mode CV website template free to use?
 Quantitative Researcher Dual-Mode CV is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

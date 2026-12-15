@@ -12,7 +12,7 @@ A commercial-grade Scandinavian industrial-design 3D packaging modeling and prin
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Luxury](../../styles/luxury.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A skincare brand launching a serum: set BRAND and SAMPLE_BRAND to your label, pick the Frosted Dropper Bottle and Carton, and load your logo into the artwork painter.
-- A specialty coffee roaster: choose the Corrugated E-Commerce Mailer, set SAMPLE_PRODUCT to your roast name, and use the Natural Kraft substrate with Blind Deboss for a quiet look.
-- A print shop quoting packaging runs: keep the four structures, set SAMPLE_VOLUME to your client's spec, and save each SKU with its tiered unit quote to the Production Spec Sheet.
-- A packaging agency pitching a gift set: open the Rigid Magnetic Gift Box, scrub the flip lid, and export a PNG hero mockup plus the SVG dieline for the client deck.
+- A skincare D2C brand: set [BRAND] to your studio name, [SAMPLE_BRAND] and [SAMPLE_PRODUCT] to your serum line, and pick the Frosted Dropper Bottle structure with Cotton Rag Ivory board.
+- A specialty coffee roaster: use the Corrugated E-Commerce Mailer, set [SAMPLE_PRODUCT] to your roast, and paint the kraft substrate with a Brushed Brass foil mask on the label.
+- A packaging design agency: set [STUDIO_EMAIL] to your engineering desk, keep all four structures, and save client SKUs to the Production Spec Sheet for each pitch.
+- A print shop or converter: set [SAMPLE_VOLUME] to your standard run spec, use the tiered quote estimator for 250 to 10,000 units, and export the SVG dieline as the handoff file.
 
 ## FAQ
 
-### What can I actually do in the 3D Packaging Mockup Studio template?
-The 3D Packaging Mockup Studio template opens into a WebGL workstation where you pick one of four parametric structures (Tuck-End Retail Carton, Rigid Magnetic Gift Box, Corrugated E-Commerce Mailer, or Frosted Dropper Bottle with carton), set width, depth and height in millimeters, and scrub the hinged fold from flat to folded. You can paint brand artwork onto 3D faces, switch paperboard substrates and metallic foils, and export a PNG mockup or SVG dieline.
+### What can I actually make with the 3D Packaging Mockup Studio template?
+The 3D Packaging Mockup Studio template is a browser-based packaging workstation for four parametric structures: a Tuck-End Retail Carton, a Rigid Magnetic Gift Box, a Corrugated E-Commerce Mailer, and a Frosted Glass Dropper Bottle with companion carton. You adjust width, depth and height in millimetres, paint brand artwork onto the 3D faces, apply paperboard substrates and metallic foils, then download a PNG mockup and a scaled SVG dieline.
 
-### How do I put my own logo and product name on the 3D package?
-Use the Live Brand Artwork Painter in the right-hand inspector rail. Set BRAND to your studio name, SAMPLE_BRAND to the package brand, SAMPLE_PRODUCT to the product line and SAMPLE_VOLUME to the net volume, then choose one of four Swiss label layouts and an accent color. A local logo upload repaints the 1024x1024 face textures live, so the 3D box and the 2D dieline stay in sync.
+### How does the fold animation and 2D dieline stay in sync with the 3D model?
+The 3D Packaging Mockup Studio template drives the carton with real hinged Three.js group kinematics, so the 0% to 100% fold scrubber articulates the same faces that the 2D view draws. Switching to 2D Dieline or Split View renders a parametric SVG blueprint with cyan cut lines, dashed crease lines, a 3mm bleed frame and glue-flap hatching. The downloaded .svg file uses the same generator as the preview, so the print file matches what you see.
 
-### Can the studio give me a print-ready dieline file for my print shop?
-Yes. Switching to 2D Dieline or Split View shows a parametric SVG blueprint with solid cyan cut lines, dashed vermilion crease lines, a 3mm bleed frame, glue-flap hatching and millimeter dimension callouts. The Export Print Dieline SVG button downloads that same vector file, and the Production Spec Sheet stores each saved SKU with its tiered unit quote in localStorage.
+### Can I put my own logo and product name on the packaging?
+Yes. The 3D Packaging Mockup Studio template includes a Live Brand Artwork Painter where you set the brand title, product subtitle, net volume and accent colour, choose one of four Swiss and editorial label layouts, and upload a logo file locally. The logo is read in the browser and repaints the 1024x1024 textures on the 3D faces immediately, so no image is sent to a server.
 
-### Who is the 3D Packaging Mockup Studio template for?
-The 3D Packaging Mockup Studio template suits packaging designers, D2C skincare, coffee and hardware founders, creative agencies and print shops that need to show a box or bottle before tooling. It also fits SaaS founders building an interactive 3D product tool, because the four structures, PBR substrates, foil masks and tiered quote estimator are already wired together in one page.
+### How do I get a print-ready dieline and a mockup image out of the studio?
+The 3D Packaging Mockup Studio template has two export buttons in the top bar: Export Studio PNG renders a high-resolution mockup of the current 3D view, and Export Print Dieline SVG downloads the scaled vector cut-and-crease file with the bleed frame and dimension callouts. The PNG renderer keeps its drawing buffer so the saved image is crisp, and a transparent background option is available.
 
-### Do I need Pro to use this template for client packaging work?
-Yes. The 3D Packaging Mockup Studio template is a Pro template, so commercial and client use needs Pro, which also includes the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The brief, stack and variables for this template are public either way.
+### What does the Production Spec Sheet and tiered quote do?
+The 3D Packaging Mockup Studio template includes a Production Spec Sheet drawer that saves the current structure, dimensions, substrate, foil and artwork as a SKU, plus a tiered print run quote estimator for 250, 1,000, 5,000 and 10,000 units. Saved specs persist in the browser through localStorage, so the drawer keeps your SKU list between visits without a backend.
 
 ### How do I build a 3D packaging mockup studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-packaging-mockup-studio, replace [BRAND], [SAMPLE_BRAND], [SAMPLE_PRODUCT] and [SAMPLE_VOLUME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-packaging
 The Diecraft — Specialty Coffee & Hardware case was built by GPT-6.2 Sol in Codex; the Foldform — Botanical Serum Packaging case was built by Claude Fable 5.2 in Claude Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Packaging Mockup Studio website template use?
-3D Packaging Mockup Studio is a single-page website template tailored for product launches and selling online, built with Three.js, Tailwind CSS and React and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Packaging Mockup Studio is a single-page website template tailored for product launches and selling online, built with React, Tailwind CSS and Three.js and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Packaging Mockup Studio website template free to use?
 3D Packaging Mockup Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

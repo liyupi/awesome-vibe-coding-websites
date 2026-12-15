@@ -12,7 +12,7 @@ Developer Ecosystem Report Deck is a ten-slide 16:9 Swiss data-journalism intera
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md), [Interactive Explainer](../../types/explainer.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An open-source foundation: set BRAND to your foundation, REPORT_TITLE to your annual survey, and SAMPLE_SIZE to your contributor count.
-- A venture research team: keep the compensation comparator and swap the adoption matrix cohorts for the sectors your portfolio covers.
-- An engineering leader: use the AI Coding Workflow Multiplier Explorer to present internal team benchmarks at a quarterly all-hands.
-- A developer-tool startup: set EDITION_LABEL to your launch report and point the latency curve at your own edge region data.
+- An open-source foundation: set BRAND to your foundation, REPORT_TITLE to your annual community survey, and rewrite the Language & Runtime Adoption Matrix cohorts around your own project ecosystem.
+- A venture research team: use EDITION_LABEL for your quarterly developer-tools briefing, swap the compensation comparator for your funding and hiring bands, and keep SAMPLE_SIZE as your founder survey count.
+- A developer-tool company: set BRAND to your product research arm, retitle the AI Coding Workflow Multiplier Explorer for your own usage study, and print the deck to PDF for a launch announcement.
+- An engineering leadership team: point REPORT_TITLE at your internal platform benchmark, replace the latency curve with your service percentiles, and present the deck in a boardroom using the Overview Grid.
 
 ## FAQ
 
-### What interactive charts does the Developer Ecosystem Report Deck include?
-The Developer Ecosystem Report Deck includes four interactive inline SVG data slides: a Language & Runtime Adoption Matrix filterable by Backend, Frontend, AI/ML and Systems cohorts; an AI Coding Workflow Multiplier Explorer with Solo, Scale-Up and Enterprise benchmarks; a Global Compensation & Remote-Work Comparator for North America, Europe and APAC bands; and an Edge Cold-Start Latency Distribution Curve with a percentile scrubber. The charts are drawn in SVG with no external charting library.
+### How do the interactive charts in the Developer Ecosystem Report Deck work during a live presentation?
+The Developer Ecosystem Report Deck replaces chart screenshots with inline SVG exhibits you operate in the room. The Language & Runtime Adoption Matrix filters across Backend, Frontend, AI/ML and Systems cohorts, the AI Coding Workflow Multiplier Explorer toggles Solo, Scale-Up and Enterprise benchmarks, the Global Compensation Comparator contrasts North America, Europe and APAC bands, and the Edge Cold-Start Latency Curve has a percentile scrubber. Everything runs statically with no charting library or backend call.
 
-### How do I present the Developer Ecosystem Report Deck to a live audience?
-The Developer Ecosystem Report Deck moves through all ten slides with keyboard arrows, the Spacebar, or a touch swipe. A toggleable Overview Grid shows all ten slides at once for jumping to a section, and collapsible Speaker Notes hold your talking points on each slide. The deck runs statically in the browser, so you can present from a laptop without a backend or network calls.
+### Can I export the Developer Ecosystem Report Deck to PDF for people who missed the talk?
+Yes. The Developer Ecosystem Report Deck includes a landscape print stylesheet, so you choose Print in your browser and save all ten slides to PDF without extra tools. The layout is built for 16:9 screens, so check the print preview before sharing the file with a board or a research mailing list, and confirm that speaker notes and the overview grid stay out of the printed pages.
 
-### Can I export the Developer Ecosystem Report Deck to PDF?
-The Developer Ecosystem Report Deck includes a landscape print stylesheet that outputs all ten slides cleanly to PDF from the browser. Use your browser's print dialog and choose the PDF destination with landscape orientation. The print layout is designed for the 16:9 slide format, so the deck reads as a research report you can send to people who were not in the room.
+### How do I move between slides and open speaker notes while presenting the Developer Ecosystem Report Deck?
+The Developer Ecosystem Report Deck moves across its ten slides with keyboard arrows, the Spacebar and touch swipe. A toggleable Overview Grid shows all ten slides at once so you can jump to a section, and collapsible Speaker Notes hold your talking points on screen. The deck runs as a static site, so you can open it in a browser from a local build or any static host.
 
-### Which variables do I change first in the Developer Ecosystem Report Deck?
-Start with BRAND for your research publisher name, REPORT_TITLE for the deck headline, SAMPLE_SIZE for the survey badge shown on the cover and methodology slide, and EDITION_LABEL for the edition kicker. The default copy is written for ForgeIndex Research and the State of the Developer Ecosystem report, so rewrite every headline, label and paragraph for your own findings once those four values are set.
+### What should I change first when turning the Developer Ecosystem Report Deck into my own benchmark report?
+Start with the four variables: BRAND for your research publisher name, REPORT_TITLE for the cover headline, SAMPLE_SIZE for the survey badge shown on the cover and methodology slide, and EDITION_LABEL for the kicker. Then rewrite the headlines, paragraphs and labels across all ten slides so the copy matches your own findings and cohorts, keeping the same length and tone.
 
-### Can I use the Developer Ecosystem Report Deck for a client research report?
-The Developer Ecosystem Report Deck is a Pro template, so commercial and client use is covered by Pro. Pro members see the full prompt and get the source code of the demos. The brief, stack and variables are public, so you can read what the deck contains before deciding. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Which kinds of teams publish a report with the Developer Ecosystem Report Deck template?
+The Developer Ecosystem Report Deck suits developer-tool companies, open-source foundations, venture research teams and engineering leaders publishing an annual or quarterly ecosystem benchmark. The four interactive data slides cover language adoption, AI coding workflows, global compensation and remote work, and edge latency, so the deck fits research on how engineering organizations hire, build and run software.
 
 ### How do I build a developer ecosystem report deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add developer-ecosystem-report-deck, replace [BRAND], [REPORT_TITLE], [SAMPLE_SIZE] and [EDITION_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add developer-ec
 The StackPulse — Cloud & AI Dev Benchmark case was built by MiniMax M4 in MiniMax Code; the ForgeIndex — State of Engineering Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Developer Ecosystem Report Deck template use?
-Developer Ecosystem Report Deck is a single-page website template tailored for data & metrics and product launches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Developer Ecosystem Report Deck is a single-page website template tailored for product launches and data & metrics, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Developer Ecosystem Report Deck template free to use?
 Developer Ecosystem Report Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

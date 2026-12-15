@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A neighborhood craft bakery: set the brand and venue name to your shop, replace the sample sections with breads and pastries, and tag items VG or GF before printing counter cards.
-- A natural wine bar: load the evening starter menu, switch to Dark Cocktail List, set the currency, and list glass and bottle prices with short tasting notes.
-- A matcha and tea house: choose Botanical Tea House, use the Kyoto-inspired starter concept, and add seasonal plates with the Seasonal and V badges.
-- A pop-up supper club: use the Counter Card format for table tents, keep the editor on a laptop, and save a separate menu per event night in the drawer.
+- A neighbourhood coffee shop: set [DEFAULT_VENUE] to your cafe, [VENUE_LOCATION] to your street and hours, and keep the Minimalist Bistro theme for an espresso and pastry counter sheet.
+- A craft cocktail bar: switch to the Dark Cocktail List theme, set [DEFAULT_CURRENCY] to your symbol, and use the evening small plates starter menu as the base for your drinks list.
+- A tea house or matcha counter: choose the Botanical Tea House theme, turn on V and VG badges for plant-based items, and rename sections to match your tea flights and wagashi.
+- A pop-up supper club: use the Counter Tent format for table cards, set [BRAND] to your club name, and save one menu per event in the Saved Menus drawer.
 
 ## FAQ
 
-### What can I actually change in the Print Cafe Menu Poster Designer editor?
-The Print Cafe Menu Poster Designer editor lets you change the venue name, subtitle or neighborhood, opening hours and currency symbol, then add, edit, reorder or delete menu sections and items. Each item has a price, a short description and clickable dietary badges for V, VG, GF and House Fav. Every keystroke updates the A4 preview immediately, and the saved menus drawer keeps three starter concepts you can load, save over or delete.
+### How do I export a cafe menu as a PDF or PNG from the Print Cafe Menu Poster Designer?
+The Print Cafe Menu Poster Designer exports in two ways. The Print A4 PDF button opens the browser print dialog with dedicated print styles that hide the editor and top bar, so only the full-bleed A4 menu sheet prints or saves as PDF. The Export 2x PNG button redraws the live menu on an HTML5 Canvas with the bundled fonts and downloads a high-resolution PNG offline.
 
-### How do I export a cafe menu as a PDF or PNG from this template?
-The Print Cafe Menu Poster Designer exports in two ways. The Print A4 PDF button uses the browser print dialog with dedicated print CSS that hides the editor and top bar, so only the full-bleed A4 menu sheet prints or saves as PDF. The Export 2x PNG button renders the live menu to a high-DPI PNG through an offscreen canvas with bundled fonts, so the download works offline without external image assets.
+### What are the five editorial menu themes and how much do they change the design?
+The Print Cafe Menu Poster Designer includes five themes: Minimalist Bistro, Retro Diner, Swiss Cafe, Botanical Tea House and Dark Cocktail List. Each theme changes the typography, border ornamentation, column layout and ink and paper palette, so the same menu content reads as a cream bistro sheet, a vermilion diner poster, a hairline Swiss grid, a matcha botanical card or a navy cocktail list.
 
-### What are the five editorial menu themes in the Print Cafe Menu Poster Designer?
-The Print Cafe Menu Poster Designer includes five themes: Minimalist Bistro, Retro Diner, Swiss Cafe, Botanical Tea House and Dark Cocktail List. Each theme changes the typography, border ornamentation, column layout and ink-and-paper palette. Minimalist Bistro uses a cream paper sheet with serif mastheads, Retro Diner adds vermilion stripes and starburst badges, Swiss Cafe uses hairline grids, Botanical Tea House uses matcha green with botanical flourishes, and Dark Cocktail List switches to a midnight navy sheet with brass text.
+### Can I save different menus for my cafe, bakery and bar and switch between them?
+Yes. The Saved Menus drawer in the Print Cafe Menu Poster Designer stores menus in your browser's localStorage and comes pre-loaded with three starter concepts: a morning espresso bar, an evening natural wine and small plates list, and a Kyoto matcha and pastry counter. You can load a saved menu, save the current one or delete entries, then edit any of them before printing.
 
-### How do I set up dietary badges and currency for a bakery or wine bar menu?
-In the Print Cafe Menu Poster Designer, dietary badges are toggles on each menu item: V for vegetarian, VG for vegan, GF for gluten free and House Fav for a featured item. The currency selector offers dollar, euro, pound and yen symbols and applies as a prefix to every price. For a craft bakery, set the venue name and neighborhood, swap the sample sections for your breads and pastries, and tag items as VG or GF where they apply before printing.
+### How do dietary badges like V, VG and GF work on the printed menu?
+Each menu item in the Print Cafe Menu Poster Designer has clickable dietary badge toggles for V, VG, GF and House Fav. Turned on, the badge appears next to that item in the live A4 preview and carries through to both the printed PDF and the exported PNG, set in the monospace type used for prices and tags.
 
-### Is the Print Cafe Menu Poster Designer free to use, and does it need a backend?
-The Print Cafe Menu Poster Designer is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, while commercial and client work needs a Pro license. The site itself is a static front end built with Vite, React, TypeScript and Tailwind CSS, with no backend, server code or external APIs. Menus persist in the browser through localStorage, so saved menus stay on the device that created them.
+### Is the Print Cafe Menu Poster Designer template free to use, and can I make it my own brand?
+The Print Cafe Menu Poster Designer prompt and its DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs a Pro license, which also includes the full prompt and demo source code. To make it your own, set the brand name, default venue, neighborhood and hours, and currency symbol in the content file before building.
 
 ### How do I build a print cafe menu poster designer website template with AI?
 Copy the prompt from this page or run npx vibefather add print-cafe-menu-poster-designer, replace [BRAND], [DEFAULT_VENUE], [VENUE_LOCATION] and [DEFAULT_CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the prompt from this page or run npx vibefather add print-cafe-menu-poster-
 The CartePress — Parisian Bistro Menu case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Print Cafe Menu Poster Designer website template use?
-Print Cafe Menu Poster Designer is a single-page website template tailored for print design and food drink, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Print Cafe Menu Poster Designer is a single-page website template tailored for print design and food drink, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Print Cafe Menu Poster Designer website template for a client or a business?
 The Print Cafe Menu Poster Designer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

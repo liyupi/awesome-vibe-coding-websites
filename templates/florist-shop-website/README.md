@@ -12,7 +12,7 @@ A single-page flower shop: a hero with the shop's promise beside a bucket-of-ste
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
-| Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
+| Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A neighborhood flower stall: set SHOP and CITY to your corner, CUTOFF to your real order hour, and rewrite the eight bouquet names and seasonal notes around what is in your buckets this week.
-- A wedding and event florist: keep the catalogue but replace the size picker copy with consultation tiers, and point the gift message field at a brief for the event date and venue.
-- A plant and gift shop: swap the bouquet photography for pots and wrapped gifts, adjust BASE_PRICE, and reword the vase toggle as a pot or wrap option.
-- A subscription-led florist: set the subscriptions strip to your weekly and fortnightly plans, and use the delivery date picker to let members choose their first delivery day.
+- A neighborhood corner florist: set SHOP and CITY to your shop, CUTOFF to your real same-day hour and BASE_PRICE to your signature bouquet, then rewrite the eight seasonal notes.
+- A wedding or event florist: keep the catalogue as sample arrangements, reword the delivery date picker as your event date, and replace reviews with wedding and venue quotes.
+- A gift and plant shop: swap the bouquet catalogue for plants and hampers, keep the size and vase options as pot sizes, and rewrite the care block for plant care.
+- A studio florist selling subscriptions: rewrite the subscriptions strip as weekly, fortnightly and monthly stems, link it to your mailing list, and keep the cart for one-off bouquets.
 
 ## FAQ
 
 ### What does the Florist Shop Website template include for selling bouquets?
-The Florist Shop Website template is a single page with a hero and a live same-day cutoff clock, a catalogue of eight arrangements, three sizes (posey, bouquet, abundant) whose prices update live, a vase toggle, a delivery date picker for the next seven days with Sundays closed, a gift message field with a drawn notecard preview, a slide-over cart drawer with per-line sizes, vases, quantities and dates, a subscriptions strip, three reviews and a three-line flower care block. Checkout is a client-side confirmation that states nothing is charged.
+The Florist Shop Website template is one page with a hero and a live same-day cutoff clock, a catalogue of eight bouquets with seasonal notes, three sizes (posey, bouquet, abundant) priced live, a vase toggle, a seven-day delivery date picker with Sundays closed, a gift message field with a notecard preview, a slide-over cart with per-line size, vase and date, a subscriptions strip, three reviews and a flower care block.
 
-### How do I change the shop name, city and same-day cutoff in this florist template?
-The Florist Shop Website template keeps every string and setting in one content file, and the brief exposes four variables: SHOP, CITY, CUTOFF and BASE_PRICE. Set SHOP to your shop name and CITY to where you deliver; the wordmark, page title, footer and email address follow. Set CUTOFF to an hour between noon and 4pm to drive the countdown banner and the same-day chip, and set BASE_PRICE to the bouquet-size price your other sizes derive from.
+### Is the Florist Shop Website template free to use?
+The Florist Shop Website template is free. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro, which also gives you the full prompt and the source code of the demos. The live demos are built from the published prompt by GLM-5.3 in ZCode and DeepSeek V4.1 Flash in DeepSeek Harness.
 
-### Is there a free flower shop website template I can build with AI?
-Yes. The Florist Shop Website template on VibeFather is free, and its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. You can hand the prompt to an AI coding agent such as Claude Code, Codex or Cursor and get the single-page shop running in the browser. Commercial or client work needs Pro, which also unlocks the full prompt and the demo source code.
+### How do I change the shop name, city, cutoff hour and prices?
+Set SHOP, CITY, CUTOFF and BASE_PRICE in the Florist Shop Website template's content file, then rewrite the copy for your own values. SHOP drives the wordmark, page title, footer, email address and storage keys, CITY appears in the hero, delivery copy, reviews and footer, CUTOFF drives the countdown and the same-day chip, and BASE_PRICE sets the standard bouquet size, with posey at 0.75 and abundant at 1.45 of it.
 
-### How does the delivery date picker and same-day cutoff work in the Florist Shop Website template?
-The Florist Shop Website template reads the CUTOFF variable against the visitor's clock. Before the cutoff hour the date picker shows a same-day chip; after it, the chip disappears and the countdown banner reports the hours and minutes left, turning to the deeper poppy accent in the final hour. The picker offers the next seven days, marks Sundays closed, and stores the chosen date on each cart line.
+### Does the checkout on the Florist Shop Website template take real payments?
+No. The Florist Shop Website template's checkout is an honest client-side confirmation that says nothing is charged, and no data is submitted anywhere. To take money you would connect your own payment provider or replace the confirmation with a link to your ordering system, then reword the cart and checkout copy so customers know how payment works before they fill the cart.
 
-### Can I take real payments with the Florist Shop Website template?
-No. The Florist Shop Website template runs entirely in the browser with no backend and no external APIs, so its checkout is an honest client-side confirmation and the page says nothing is charged. To sell for real you would connect the cart to a payment provider or order form yourself; the drawer, line variants, quantities and delivery dates are already in place to hand off.
+### Can I add a wine club style subscription or gift message to a flower shop site built with AI?
+The Florist Shop Website template already covers the gift side: every cart line carries its own message, editable in the drawer, and the notecard preview updates as you type. A subscriptions strip is included as a section, so for recurring flower deliveries you rewrite that strip with your plans and link it to your own signup, since the template submits nothing itself.
 
 ### How do I build a florist shop website template with AI?
 Copy the prompt from this page or run npx vibefather add florist-shop-website, replace [SHOP], [CITY], [CUTOFF] and [BASE_PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add florist-shop-website, r
 The Studio florist in Brooklyn case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Neighborhood corner florist case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Florist Shop Website template use?
-Florist Shop Website is a single-page website template tailored for selling online, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Florist Shop Website is a single-page website template tailored for selling online, built with React, Tailwind CSS and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Florist Shop Website template for a client or a business?
 The Florist Shop Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

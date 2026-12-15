@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique strategy consultancy: set BRAND to your firm, CLIENT_NAME to the prospect, and rewrite the engagement title for your sector focus before the first meeting.
-- A private equity operating partner: set TARGET_UPLIFT to the portfolio company's margin goal and swap the regional benchmarks for the fund's own diligence figures.
-- A corporate turnaround lead: keep the EBITDA waterfall but change the Conservative, Base Case and Optimistic assumptions to match the internal recovery plan.
-- A startup founder pitching a growth plan: replace the retail supply-chain content with your market entry story and use the issue tree slide to frame the decision.
+- A boutique strategy consultancy: set BRAND to your firm, CLIENT_NAME to the prospect, and rewrite the engagement title for each pitch.
+- A private-equity operating partner: swap the turnaround waterfall figures for your portfolio company's EBITDA bridge and sensitivity notes.
+- A corporate strategy lead: replace the MECE issue tree branches and roadmap milestones with your own business unit's priorities.
+- A founder preparing a board update: keep the pyramid titles, set TARGET_UPLIFT to your own metric, and trim the deck to the slides you need.
 
 ## FAQ
 
-### How does the interactive EBITDA waterfall bridge work in the Management Consulting Strategy Deck?
-The financial turnaround slide embeds a live EBITDA margin waterfall bridge. Presenters toggle between Conservative, Base Case and Optimistic scenarios during executive Q&A, and every bridge bar, total callout and sensitivity note recalculates on screen. All scenario values live in the typed content module, so you can adjust the assumptions behind each case before you present.
+### What is included in the Management Consulting Strategy Deck template?
+The Management Consulting Strategy Deck template is a single-page, 12-slide executive presentation built with React and Tailwind CSS. It includes pyramid-principle action titles, custom SVG charts, a MECE issue tree, a roadmap, and a financial turnaround slide with an interactive EBITDA margin waterfall bridge that toggles between Conservative, Base Case and Optimistic scenarios. Presenters also get keyboard and swipe navigation, a G-key thumbnail overview grid, an N-key speaker notes drawer with a live stopwatch, an F-key fullscreen toggle, and a print stylesheet that exports one 16:9 slide per landscape page to PDF.
 
-### Can I export the Management Consulting Strategy Deck to PDF for a board meeting?
-Yes. The Management Consulting Strategy Deck includes a dedicated print stylesheet that exports exactly one clean 16:9 landscape slide per page, straight to PDF. Chrome, toolbars and speaker notes are hidden in print, so the exported file reads like a finished boardroom deck. Open the print dialog and save as PDF to share it with clients or board members.
+### How do I customize the strategy deck for a real client engagement?
+Set the five template variables in the content module: BRAND for the consulting firm, CLIENT_NAME for the client, ENGAGEMENT_TITLE for the deck title, INDUSTRY_SECTOR for the industry context, and TARGET_UPLIFT for the headline financial target. Every client name, financial figure, regional benchmark and roadmap milestone lives in that one typed content file, so you can swap values and rewrite each headline, label and note to match the new engagement without touching the layout or charts.
 
-### What presenter controls does the Management Consulting Strategy Deck include?
-The Management Consulting Strategy Deck supports arrow-key, spacebar, click and touch-swipe navigation, plus a bottom progress track. Press G for a thumbnail overview grid to jump to any slide, N for a speaker notes drawer with a live presentation stopwatch, and F for fullscreen. These controls work in the browser without any slide software installed.
+### Can I present the strategy deck live in a boardroom and export it to PDF?
+Yes. The Management Consulting Strategy Deck template runs entirely in the browser, with arrow-key, spacebar, click and touch-swipe navigation, a bottom progress track, a G-key thumbnail grid for instant slide jumping, an N-key speaker notes drawer with a live presentation stopwatch, and an F-key fullscreen toggle. A dedicated print stylesheet exports exactly one clean 16:9 slide per landscape page, so you can save the whole deck as a PDF for board packs or email circulation after the live session.
 
-### How do I tailor the Management Consulting Strategy Deck to a specific client?
-Every client name, financial figure, regional benchmark and roadmap milestone lives in one typed content module driven by five variables: BRAND, CLIENT_NAME, TARGET_UPLIFT, INDUSTRY_SECTOR and ENGAGEMENT_TITLE. Swap those values and rewrite each headline and label for the new client, keeping the same length and tone, and the deck becomes a tailored strategy review.
+### How does the interactive EBITDA waterfall bridge work during executive Q&A?
+On the financial turnaround slide, the Management Consulting Strategy Deck template embeds a live EBITDA margin waterfall bridge. During executive Q&A you switch between Conservative, Base Case and Optimistic scenarios, and every bridge bar, total callout and sensitivity note recalculates on screen. The scenario data sits in the same content module as the rest of the deck, so you can replace the underlying figures with your client's numbers and keep the bridge consistent with the headline target.
 
-### Is the Management Consulting Strategy Deck available for client work?
-The Management Consulting Strategy Deck is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt, the brief, stack and variables, and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the Management Consulting Strategy Deck template for paid client work?
+Commercial and client use of the Management Consulting Strategy Deck template requires Pro. Pro members see the full prompt publicly and receive the source code of the demos, which is what you need to tailor the deck for a paying client. Free prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0, so a solo practice run is fine, but a billed engagement is not.
 
 ### How do I build a management consulting strategy deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add management-consulting-strategy-deck, replace [BRAND], [CLIENT_NAME], [ENGAGEMENT_TITLE] and [INDUSTRY_SECTOR] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add management-c
 The Healthcare network expansion case was built by MiniMax M4 in MiniMax Code; the Retail supply-chain turnaround case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Management Consulting Strategy Deck template use?
-Management Consulting Strategy Deck is a single-page website template tailored for data & metrics and fundraising & pitches, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Management Consulting Strategy Deck is a single-page website template tailored for data & metrics and fundraising & pitches, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Management Consulting Strategy Deck template free to use?
 Management Consulting Strategy Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

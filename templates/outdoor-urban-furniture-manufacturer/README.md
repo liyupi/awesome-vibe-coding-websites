@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A recycled-timber bench workshop: set BRAND to the workshop, swap the six catalog modules for your bench and planter line, and point SPEC_EMAIL at your own specification desk.
-- A municipal parks department: use the Park Planner presets as internal layout sketches for a waterfront promenade, university quad or transit pocket park, then export the spec schedule for procurement.
-- A landscape architecture studio: keep the product modules as a supplier catalog, replace the three civic case studies with your own installations, and attach planner layouts to your quote requests.
-- A sustainable materials supplier: rewrite the Material Sustainability Provenance section around your recycled steel and FSC timber sources, and set WARRANTY_YEARS to your own structural guarantee.
+- A timber bench workshop: set BRAND to your joinery, replace the six catalog modules with your bench and planter range, and keep the Park Planner for landscape architect enquiries.
+- A recycled-plastic bollard and bike rack maker: swap the product modules and their CO2 savings figures, then rewrite the provenance section around your own recycled material supply.
+- A municipal wayfinding studio: set CITY to your region, replace the case studies with transit and campus projects, and point SPEC_EMAIL at your specification desk.
+- A landscape architecture practice pitching civic furniture: use the Park Planner presets to sketch a Waterfront Promenade or University Quad layout and export the spec schedule with your proposal.
 
 ## FAQ
 
-### How does the interactive Park Planner work on the Outdoor Urban Furniture Manufacturer template?
-The Park Planner is a top-down SVG plaza blueprint where you pick a product module — Architectural Timber Bench, Weathered Copper Canopy Pergola, Cast-Recycled Bike Arc, Stone Wayfinding Monolith or Modular Planter Basin — and click to place it on the grid. A live sidebar recalculates total modules, recycled steel and FSC timber mass, embodied CO2 saved against virgin concrete, and an estimated project budget as you place or remove items. Undo, Clear and three preset layouts (Waterfront Promenade, University Quad, Transit Pocket Park) are included.
+### What does the interactive Park Planner in the Outdoor Urban Furniture Manufacturer template actually do?
+The Park Planner is a top-down SVG plaza blueprint where landscape architects select product modules such as the Architectural Timber Bench, Weathered Copper Canopy Pergola, Cast-Recycled Bike Arc, Stone Wayfinding Monolith and Modular Planter Basin, then click to place them on the grid. A live sidebar tallies total modules, recycled steel and FSC timber mass, embodied CO2 saved versus virgin concrete and an estimated project budget, with Undo, Clear and three preset plaza layouts.
 
-### What files can a landscape architect export from the Park Planner?
-The Park Planner exports a spec schedule as a JSON file and as a printable summary, and it has an Attach Layout to Architect Quote action that ties the placed modules to the quote request. The site also offers downloadable CAD-style spec cards for the six catalog products, with dimensional blueprints and wind and load ratings. All of this runs in the browser with no backend.
+### Can I send a finished park layout and specification schedule to an architect or client?
+The Outdoor Urban Furniture Manufacturer template includes a one-click Export Spec Schedule that produces a .json file or a print summary, plus an Attach Layout to Architect Quote action. The quote request drawer is persisted in localStorage, so a visitor can return to a half-finished specification. Specification enquiries route to the email you set in SPEC_EMAIL, which defaults to a fictional address you should replace.
 
-### How do I adapt the Outdoor Urban Furniture Manufacturer template to my own furniture brand?
-Set BRAND to your manufacturer name, CITY to your foundry or studio location, HERO_HEADLINE to a short architectural headline, WARRANTY_YEARS to your structural guarantee and SPEC_EMAIL to your specification desk address. Then rewrite every headline, paragraph, label and image in the content file so they match your values, keeping the same length, tone and structure. The product modules, preset plaza layouts and case studies live in the same content file and can be swapped for your own catalog.
+### How do I adapt the Outdoor Urban Furniture Manufacturer template for my own street-furniture brand?
+Set BRAND to your manufacturer name, CITY to your foundry or studio location, HERO_HEADLINE to a six-to-eleven-word architectural line and WARRANTY_YEARS to your structural guarantee. Replace the six product modules, their dimensions, unit prices and recycled CO2 savings in the content file, then swap the three municipal case studies and the six photographs for your own installations and products.
 
-### Can I use the Outdoor Urban Furniture Manufacturer template for a client's municipal project?
-Yes, with Pro. The Outdoor Urban Furniture Manufacturer template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so commercial and client work needs Pro.
+### What sections and product details come with the Outdoor Urban Furniture Manufacturer template?
+The single-page site opens on a full-bleed sunlit public-plaza photograph with Space Grotesk display type, followed by the Park Planner, a filterable six-product B2B catalog with dimensional blueprints and wind and load ratings, a Material Sustainability Provenance section, three civic installation case studies and the architect quote request drawer. The layout is built in React, Tailwind CSS and Vite with lucide-react icons.
 
-### Which AI tools built the demo versions of this street-furniture template?
-Three live demos were built from the same published prompt: a Nordic architectural site furniture version by GPT-6.2 Sol in Codex, a Japanese minimalist civic furniture version by GLM-5.4 in ZCode, and a Gemini 4 Neon version by Gemini 4 Neon in Antigravity. You can open each demo from the page and add the template to a project with npx vibefather add outdoor-urban-furniture-manufacturer.
+### Which AI coding tools can build a civic furniture website from this prompt?
+The three live demos of the Outdoor Urban Furniture Manufacturer template were built with Codex using GPT-6.2 Sol, ZCode using GLM-5.4 and Antigravity using Gemini 4 Neon. You can run the same published prompt in Claude Code, Cursor, GitHub Copilot, Windsurf or Gemini CLI. The prompt names the stack, sections, variables and content file, so the agent has a fixed brief rather than open-ended instructions.
 
 ### How do I build an outdoor urban furniture manufacturer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add outdoor-urban-furniture-manufacturer, replace [BRAND], [CITY], [HERO_HEADLINE] and [WARRANTY_YEARS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add outdoor-urba
 The Japanese minimalist civic furniture case was built by GLM-5.4 in ZCode; the Nordic architectural site furniture case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Outdoor Urban Furniture Manufacturer website template use?
-Outdoor Urban Furniture Manufacturer is a single-page website template tailored for showcasing work and promote brand, built with Tailwind CSS, React and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Outdoor Urban Furniture Manufacturer is a single-page website template tailored for showcasing work and promote brand, built with React, Tailwind CSS and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Outdoor Urban Furniture Manufacturer website template free to use?
 Outdoor Urban Furniture Manufacturer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

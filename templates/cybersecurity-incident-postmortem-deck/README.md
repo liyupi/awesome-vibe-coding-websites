@@ -12,7 +12,7 @@ Cybersecurity Incident Postmortem Deck is a ten-slide 16:9 dark security-enginee
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md), [Interactive Explainer](../../types/explainer.md) |
-| Style | [Swiss](../../styles/swiss.md), [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md), [Terminal](../../styles/terminal.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -53,7 +53,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A cloud platform SRE team: set BRAND to your platform, COMMANDER to your incident lead, and swap the blast-radius service names for your own microservices.
+- A security consultancy running client postmortems: replace INCIDENT_ID and DURATION_HEADLINE for each engagement and rewrite the remediation matrix owners to match the client's squads.
+- A fintech risk and compliance group: keep the zero-trust hardening matrix but relabel its SLA windows and verification states to match your audit framework and control owners.
+- A developer tools company explaining an outage to customers: use the recovery simulator slide to show baseline versus automated response curves, and edit the speaker notes for a public-facing tone.
+
 ## FAQ
+
+### How do I export the Cybersecurity Incident Postmortem Deck to PDF?
+The Cybersecurity Incident Postmortem Deck template includes a landscape print stylesheet, so you export by opening the deck in your browser and choosing Print, then Save as PDF. All ten slides render in landscape orientation without the navigation or speaker notes. Check the print preview before sending the file to leadership: long speaker notes can add pages if your browser is set to print them.
+
+### What does the blast-radius graph in the Cybersecurity Incident Postmortem Deck show?
+The Blast-Radius & Service Topology Explorer is a clickable SVG slide that replays the incident chronologically, from the first edge token anomaly through containment to full restoration at T+47m. Each step highlights the microservices affected at that moment, so reviewers see which services were exposed and when containment held. Replace the service names and timestamps with your own incident data before presenting.
+
+### Can I use the Cybersecurity Incident Postmortem Deck for a client or at my company?
+Commercial and client use of the Cybersecurity Incident Postmortem Deck requires Pro. The published brief, stack and variables are public, and Pro members get the full prompt plus the demo source code. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. If you are a consultancy presenting a client postmortem, you need Pro before you adapt the deck.
+
+### How do I customize the incident details in the Cybersecurity Incident Postmortem Deck?
+The Cybersecurity Incident Postmortem Deck template exposes four variables: BRAND for your engineering organization, INCIDENT_ID for the incident reference, COMMANDER for the incident commander's name and role, and DURATION_HEADLINE for the total impact duration. Set those first, then rewrite every headline, paragraph and label that references the default values, keeping the same length and forensic tone. Keep the copy in one content file so it can be swapped later.
+
+### How do presenters navigate the Cybersecurity Incident Postmortem Deck during a briefing?
+Presenters move through the Cybersecurity Incident Postmortem Deck with keyboard arrows, the Spacebar, or touch swipe on a tablet. A toggleable Overview Grid jumps to any of the ten slides, and collapsible Speaker Notes hold the talking points for each slide. The interactive slides, including the Zero-Trust Hardening Action Matrix, respond to clicks and filters, so rehearse those transitions before a live board review.
 
 ### How do I build a cybersecurity incident postmortem deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cybersecurity-incident-postmortem-deck, replace [BRAND], [INCIDENT_ID], [COMMANDER] and [DURATION_HEADLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -62,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add cybersecurit
 The INC-7718 — Payment Webhook Resilience Review case was built by MiniMax M4 in MiniMax Code; the INC-4092 — Edge Auth SEV-1 Postmortem case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Cybersecurity Incident Postmortem Deck template use?
-Cybersecurity Incident Postmortem Deck is a single-page website template tailored for teaching & explaining and data & metrics, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Cybersecurity Incident Postmortem Deck is a single-page website template tailored for teaching & explaining and data & metrics, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Cybersecurity Incident Postmortem Deck template free to use?
 Cybersecurity Incident Postmortem Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

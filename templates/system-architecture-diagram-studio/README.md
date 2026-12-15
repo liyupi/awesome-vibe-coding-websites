@@ -12,7 +12,7 @@ A razor-sharp offline visual-asset workbench engineered for staff software archi
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Clean](../../styles/clean.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
 | Effects | Interactive Diagram, Canvas Export |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A staff engineer writing RFCs: set [BRAND] to your platform name and [DEFAULT_ARCH] to the service you are proposing, then swap the five starter architectures for your own tiers and latencies.
-- A startup CTO building pitch slides: use the Widescreen Deck frame, set [SLA_FOOTER] to your uptime and p99 numbers, and export 2x PNGs for each funding deck slide.
-- An open-source maintainer: choose the README Wide frame and the Swiss Technical Paper style, then paste the Mermaid flowchart LR export into your repository docs beside the SVG.
-- A DevRel speaker: pick Square Social with Blueprint Indigo for talk cards, relabel the protocol arrows to match your demo stack, and save each variant in localStorage.
+- A staff engineer writing RFCs: set BRAND to your platform name, replace the default architecture title with your service, and export README Wide SVG into the document.
+- A startup CTO building pitch slides: load the Modern Edge SaaS starter, set SLA_FOOTER to your uptime claim, and export the Widescreen Deck PNG for the deck.
+- A DevRel team illustrating talks: pick Blueprint Indigo, load Event-Driven AI Pipeline, and copy the Mermaid flowchart LR into the conference repo.
+- An open-source maintainer: use Square Social with Warm Monograph Grid, hide inactive nodes, and export a 2x PNG for the project README header.
 
 ## FAQ
 
-### What kinds of system architecture diagrams can I make with this AI template?
-The System Architecture Diagram Studio template renders four-tier SaaS architecture cards: Client and Edge, API and Gateway, Async Workers and Queue, then Primary DB and Cache. It ships with five ready-made architectures, including Modern Edge SaaS, Event-Driven AI Pipeline, High-Throughput FinTech Ledger, Global Multi-Region CDN and CQRS Microservices, and every tier box stays editable so you can rename components, stack sub-labels and latencies.
+### What can I export from the System Architecture Diagram Studio template?
+The System Architecture Diagram Studio template exports three things from the browser: a 2x Retina PNG rendered on an HTML5 Canvas, a standalone vector SVG, and a Mermaid flowchart LR snippet copied with one click. All three are generated client-side, so the studio works offline and nothing is uploaded to a server.
 
-### How do I export the diagram as a PNG or SVG for a README or slide deck?
-The System Architecture Diagram Studio template exports client-side from the browser. Pick one of three frames (Widescreen Deck, README Wide or Square Social), then download a 2x Retina PNG rendered through HTML5 Canvas or a standalone vector SVG. The exported file is named from your brand handle, so set the brand and brand slug variables before you export.
+### How do the editable tier nodes and latency pills work?
+Each tier box in the System Architecture Diagram Studio template carries a title, a stack sub-label, a p99 ms latency pill and an active or hidden toggle. You edit those fields directly and the orthogonal layout re-aligns itself, so no arrow dragging is needed. Protocol arrows are set per connection as HTTPS, gRPC, Queue or SQL.
 
-### Can I get the diagram as Mermaid code to paste into docs?
-Yes. The System Architecture Diagram Studio template has a one-click Mermaid export that writes valid flowchart LR syntax from the same tier nodes and protocol arrows shown on screen. That lets you keep a text version of the architecture in a repository or wiki next to the PNG and SVG downloads, all generated from the same diagram you edited.
+### Which diagram styles and starter architectures are included?
+The System Architecture Diagram Studio template ships with four visual styles: Swiss Technical Paper, Blueprint Indigo, Obsidian Systems Console and Warm Monograph Grid. Five curated architectures are ready to load: Modern Edge SaaS, Event-Driven AI Pipeline, High-Throughput FinTech Ledger, Global Multi-Region CDN and CQRS Microservices. You can also start from the default Modern Multi-Region Edge SaaS Stack.
 
-### How do I change the colors, styles and latency labels in the diagram?
-The System Architecture Diagram Studio template offers four visual styles: Swiss Technical Paper, Blueprint Indigo, Obsidian Systems Console and Warm Monograph Grid. Each tier box carries a title, a stack sub-label, a p99 ms latency pill and an active or hidden toggle, and the arrows carry protocol labels such as HTTPS, gRPC, Queue and SQL. Edit the boxes and the layout re-aligns itself.
+### Can I save diagrams and reuse them later in the studio?
+Saved diagrams in the System Architecture Diagram Studio template are stored in the browser's localStorage, so they persist between visits on the same device and browser. They are not synced across devices and clearing browser data removes them. Export the PNG or SVG when you need a permanent file for an RFC, README or slide deck.
 
-### Do my saved diagrams stay private, and can I use them at work?
-Saved diagrams persist in the browser's localStorage, and the studio runs entirely client-side with no backend or external API, so nothing is uploaded. The template itself is a Pro template: the brief, stack and variables are public, the full prompt and demo source come with Pro, and commercial or client use requires Pro.
+### What aspect frames does the System Architecture Diagram Studio template support?
+The System Architecture Diagram Studio template offers three clean aspect frames at 2x: Widescreen Deck at 1600×900 for slides, README Wide at 1440×680 for repository documentation, and Square Social at 1200×1200 for social posts. Each frame exports as PNG or SVG, and the filename uses the brand slug you set.
 
 ### How do I build a system architecture diagram studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add system-architecture-diagram-studio, replace [BRAND], [BRAND_SLUG], [DEFAULT_ARCH] and [EXPORT_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add system-archi
 The TierDraft — 2x PNG System Architecture Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the System Architecture Diagram Studio website template use?
-System Architecture Diagram Studio is a single-page website template tailored for design tool and developer tools, built with Tailwind CSS, React and Vite and interactive diagram and canvas export. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+System Architecture Diagram Studio is a single-page website template tailored for design tool and developer tools, built with React, Tailwind CSS and Vite and interactive diagram and canvas export. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the System Architecture Diagram Studio website template free to use?
 System Architecture Diagram Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

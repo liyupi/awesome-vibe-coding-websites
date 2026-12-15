@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add bespoke-acou
 The Atelier Lindholm — Nordic Strings case was built by MiniMax M4 in MiniMax Code; the Bottega Bellini — Bespoke Luthier case was built by GLM-5.4 in ZCode; the Bottega Bellini — Bespoke Luthier case was built by GPT-6.2 Sol in Codex; the Atelier Lindholm — Nordic Strings case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Bespoke Acoustic Luthier Atelier website template use?
-Bespoke Acoustic Luthier Atelier is a single-page website template tailored for bookings & reservations and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Bespoke Acoustic Luthier Atelier is a single-page website template tailored for showcasing work and bookings & reservations, built with React and Tailwind CSS and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Bespoke Acoustic Luthier Atelier website template free to use?
 Bespoke Acoustic Luthier Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

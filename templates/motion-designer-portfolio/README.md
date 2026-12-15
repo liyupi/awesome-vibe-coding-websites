@@ -12,8 +12,8 @@ A portfolio for a motion designer where the work itself moves. The first screen 
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md) |
-| Style | [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
-| Effects | Marquee, Text Animation, Micro-interactions |
+| Style | [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md) |
+| Effects | Text Animation, Marquee, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 2 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance motion designer in Berlin: set BRAND to your name, CITY to Berlin, HERO_PROJECT to your latest title sequence and DAY_RATE to your own rate in the services cards.
-- A studio selling product and UI motion: keep the frame-by-frame case pages, swap the six project thumbnails for interface micro-interactions and set DAY_RATE to your product motion rate.
-- A festival programmer looking for title work: point HERO_PROJECT at your opening titles, replace the tools strip with the software you deliver in and keep the contact form short.
-- A designer teaching timing: keep the three easing curve cards and storyboard strip, change the copy to lesson notes and set BRAND and CITY to your course or workshop.
+- A freelance motion designer: set BRAND to your name and CITY to your base, feature your strongest piece as HERO_PROJECT and redraw the five reel scenes with your own timing.
+- A studio pitching to agencies: keep the grid of six looping project thumbnails, swap in client campaigns and set DAY_RATE to your product and UI motion rate.
+- A festival programmer hiring title designers: point the case pages at your title sequences and use the easing curve cards to show how a sting was timed.
+- A design graduate building a first portfolio: keep the showreel hero and services cards, replace the featured project with a student piece and shorten the tools strip.
 
 ## FAQ
 
-### What makes the Motion Designer Portfolio template different from a normal portfolio site?
-The Motion Designer Portfolio template is built around moving work rather than still screenshots. The first screen is a twenty-second showreel drawn live in code, with five kinetic scenes in acid yellow and electric violet, play and pause, a progress bar and an optional synthesized sound track that stays off until a visitor asks for it. Six project thumbnails loop on hover, and case pages break an animation down frame by frame with a scrubber, timecode and storyboard strip.
+### How does the showreel work if there are no video files to host?
+The Motion Designer Portfolio template draws its showreel live in code: a twenty-second loop of five kinetic scenes built from drawing functions rather than footage. Visitors get play and pause, a progress bar and a synthesized sound track that stays off until they ask for it. Because nothing is a video file, there is nothing to host or license, and the whole site stays well under a megabyte.
 
 ### How do I change the name, city, featured project and day rate in the Motion Designer Portfolio?
-The Motion Designer Portfolio template keeps all copy, projects, services, rates and tools in one content file. Change BRAND for the designer's name, CITY for the studio city, HERO_PROJECT for the featured project title and DAY_RATE for the rate shown in the services cards. The defaults are Marta Ives, Rotterdam, Neon Transit and a day rate of $650. If your values differ, rewrite the headlines, labels and short paragraphs to match, keeping the same length and tone.
+All four sit as variables in the template's content file: BRAND is the motion designer's name, CITY is the studio city, HERO_PROJECT is the featured project title and DAY_RATE is the rate on the services cards. Change them there and rewrite the copy around them, since the default text is written for Marta Ives in Rotterdam with Neon Transit featured at a day rate.
 
 ### Can I use the Motion Designer Portfolio template for client work?
-Commercial and client use of the Motion Designer Portfolio template needs Pro, which also covers the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The Motion Designer Portfolio is a Pro template, so its brief, stack and variables are shown publicly and the full prompt is available to Pro members.
+Commercial and client use of the Motion Designer Portfolio template needs Pro. The template is a Pro one: its brief, stack and variables are public, the full prompt is visible to Pro members, and the source code of the demos comes with Pro. Free prompt use on VibeFather covers personal, non-commercial projects only.
 
-### Is there a motion graphics portfolio template I can build with AI for free?
-The Motion Designer Portfolio template is a Pro template, so building from its full prompt and source code needs Pro. You can still read its brief, stack and variables on the page and open the live demos built by GLM-5.4 in ZCode, Kimi K3.1 Pro in Kimi Code and Gemini 4 Neon in Antigravity. Free templates on VibeFather have prompts free for personal, non-commercial use.
+### What do the case pages show and how does the frame scrubbing work?
+Each case page plays a three-second title animation in a player you can scrub frame by frame, with a frame counter, timecode and single-frame step buttons. A storyboard strip of eight frames seeks the player when clicked, and three easing curves are plotted beside it, each with a play button that sends a square along a track so the timing can be felt.
 
-### How does the frame-by-frame case page and the easing curve section work?
-Each case page on the Motion Designer Portfolio plays a three-second title animation in a player you can scrub, with a frame counter, timecode, single-frame step buttons and a storyboard strip of eight frames that seek the player when clicked. Three easing curves are plotted beside it, each with a play button that sends a square along a track so timing can be felt rather than described. Every animation rests on a still frame when a visitor prefers reduced motion.
+### Is there a free motion graphics portfolio template I can build with AI?
+The Motion Designer Portfolio on VibeFather is a Pro template, not a free one, so the full prompt and demo source need a Pro membership. You can still read its brief, stack and variables, open the three live demos and copy the install command for your AI coding agent before deciding whether it fits your motion graphics portfolio.
 
 ### How do I build a motion designer portfolio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add motion-designer-portfolio, replace [BRAND], [CITY], [HERO_PROJECT] and [DAY_RATE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add motion-desig
 The Rotterdam motion designer case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Oslo motion designer, UI focus case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Motion Designer Portfolio website template use?
-Motion Designer Portfolio is a 2-page website template tailored for personal branding and showcasing work, built with Tailwind CSS, React and Motion and marquee, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Motion Designer Portfolio is a 2-page website template tailored for showcasing work and personal branding, built with React, Tailwind CSS and Motion and text animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Motion Designer Portfolio website template free to use?
 Motion Designer Portfolio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

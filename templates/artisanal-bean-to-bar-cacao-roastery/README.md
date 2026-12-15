@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A single-origin chocolate maker: set BRAND and CITY to your roastery, use HARVEST_BADGE for your current micro-lot, and replace the four studio photos with your own bars and nibs.
-- A specialty coffee roaster adding cacao: keep the Roast Temperature Lab, rename the origins in the terroir radar, and set CRAFT_NOTE to your bean and grinding method.
-- A luxury corporate gifting studio: keep the 4-bar tasting flight builder, change the copy to gift boxes, and link the saved selections to your enquiry form.
-- A pastry chef or culinary atelier: use the tasting flight as a dessert pairing menu and rewrite the terroir notes around your plated dishes and espresso pairings.
+- A single-estate micro-roastery: set BRAND and CITY to your estate, rewrite CRAFT_NOTE around your grind time, and point the tasting box builder at your current micro-lots.
+- A luxury corporate gifting studio: keep the 4-bar tasting flight builder, swap the bar names for gift tiers and add your contact email using BRAND_SLUG.
+- A specialty coffee and wine shop adding craft chocolate: retune the terroir radar to your stocked origins and adjust the conching lab ranges to match your supplier's process.
+- A culinary atelier or pastry school: replace the studio photographs with your own classes and use the tasting radar to explain flavor notes in courses.
 
 ## FAQ
 
-### What does the Artisanal Bean-to-Bar Cacao Roastery template include?
-The Artisanal Bean-to-Bar Cacao Roastery template is a single-page site with four real studio photographs of cacao and chocolate, an interactive Single-Origin Terroir Map and Tasting Radar SVG, a live Roast Temperature and 24h–96h Stone-Conching Percentage Lab, and a client-side Custom 4-Bar Tasting Flight Box Builder that saves selections in localStorage. It is built with Vite, React, TypeScript and Tailwind CSS.
+### How do I customize the Artisanal Bean-to-Bar Cacao Roastery template for my own chocolate brand?
+The Artisanal Bean-to-Bar Cacao Roastery template keeps all copy, image paths and links in one content file keyed by section. Set BRAND, BRAND_SLUG, CITY, CRAFT_NOTE and HARVEST_BADGE to your own values, then rewrite every headline, paragraph, label and photograph to match. The layout, colors, type and motion stay as described, so swapping the content does not break the terroir radar, conching lab or tasting box builder.
 
-### How do I change the brand name, city and harvest badge on the cacao roastery template?
-Set BRAND, BRAND_SLUG, CITY, CRAFT_NOTE and HARVEST_BADGE in the content file. BRAND is the roastery name, BRAND_SLUG feeds the contact email, CITY is the home city, CRAFT_NOTE is the hero subtitle about ingredients and grinding, and HARVEST_BADGE is the micro-lot release badge. The prompt asks you to rewrite every headline, paragraph and label to match your values while keeping layout, colors, type and motion.
+### What is the interactive Single-Origin Terroir Map and Tasting Radar on this cacao roastery site?
+The Artisanal Bean-to-Bar Cacao Roastery template includes an interactive four-origin cacao terroir radar drawn as an SVG. Visitors compare micro-lot flavor notes across origins by moving through the map, which pairs with the four real studio photographs of bars, molten chocolate, split pods and a tasting flight. It is built in React and Tailwind CSS with no external APIs, so the diagram runs entirely in the browser.
 
-### Can I use the cacao roastery template for a client's chocolate business?
-Commercial and client work needs Pro. The Artisanal Bean-to-Bar Cacao Roastery template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### How does the Roast Temperature and Stone-Conching Lab work on the cacao roastery template?
+The Artisanal Bean-to-Bar Cacao Roastery template includes a live Roast Temperature and Stone-Conching Percentage Lab. Visitors adjust roast heat and a 24h to 96h conching range to see how the chemistry changes, which mirrors the CRAFT_NOTE default of 68h granite stone-ground cacao. The lab is a front-end interaction built with React and Tailwind CSS, so it needs no backend and responds instantly.
 
-### How does the 4-bar tasting flight builder work without a backend?
-The Custom 4-Bar Tasting Flight Box Builder runs entirely in the browser. Visitors pick four bars and their tasting-note preferences, and the selections persist in localStorage with no server requests. To take orders, connect the finished box to your own checkout or mailing list; the template itself does not process payments.
+### Can visitors build and save their own 4-bar tasting flight box on the cacao roastery site?
+Yes. The Artisanal Bean-to-Bar Cacao Roastery template has a client-side Custom 4-Bar Tasting Flight Box Builder. Visitors pick four bars and add tasting-note preferences, and the selections persist in localStorage with zero backend requests, so a return visit restores the same box. It suits luxury corporate gift buyers and culinary ateliers curating a personalized flight.
 
-### Which AI coding agents built the demos of the bean-to-bar cacao template?
-Two live demos were built from the same prompt: Solis & Cacao — Single-Estate Micro-Roastery by Gemini 4 Neon in Antigravity, and Norte Criollo — Stone-Ground Cacao Salon by GPT-6.2 Sol in Codex. You can open both from the template page to see how the photographs, terroir radar and conching lab render before you build your own version.
+### What do I need to change first in the Artisanal Bean-to-Bar Cacao Roastery prompt to use it for a client?
+Start with the five variables in the Artisanal Bean-to-Bar Cacao Roastery prompt: BRAND, BRAND_SLUG, CITY, CRAFT_NOTE and HARVEST_BADGE. Then replace the four studio photographs in the images folder and rewrite the section copy to match the client's origins and harvest. Commercial and client use requires Pro, which also provides the full prompt and the demo source code.
 
 ### How do I build an artisanal Bean-to-Bar cacao roastery website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add artisanal-bean-to-bar-cacao-roastery, replace [BRAND], [BRAND_SLUG], [CITY] and [CRAFT_NOTE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add artisanal-be
 The Norte Criollo — Stone-Ground Cacao Salon case was built by GPT-6.2 Sol in Codex; the Solis & Cacao — Single-Estate Micro-Roastery case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Artisanal Bean-to-Bar Cacao Roastery website template use?
-Artisanal Bean-to-Bar Cacao Roastery is a single-page website template tailored for luxury craft, built with Tailwind CSS, React and Vite and interactive diagram, micro-interactions and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Artisanal Bean-to-Bar Cacao Roastery is a single-page website template tailored for luxury craft, built with React, Tailwind CSS and Vite and interactive diagram, micro-interactions and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Artisanal Bean-to-Bar Cacao Roastery website template free to use?
 Artisanal Bean-to-Bar Cacao Roastery is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo technical founder: set BRAND to your startup, ONE_LINE_HOOK to your one-sentence pitch, and RAISE_AMOUNT to your SAFE target before sending the PDF to angels.
-- A logistics software team: keep the RelayMesh-style workflow on the prototype slide and change the three clickable steps to your own dispatch or billing flow.
-- A climate or energy startup: rewrite the problem numerals and contrarian insight around grid or storage costs, and adjust the market sizing sliders to your contract values.
-- A first-time founder pitching micro-VCs: replace the invented co-founder profiles with your own execution milestones and set FOUNDER_EMAIL to your direct inbox.
+- A solo technical founder: set BRAND and ONE_LINE_HOOK to your product, then rewrite the founder-market fit slide around your own shipping history and replace the second invented co-founder.
+- A logistics or infrastructure startup: keep the RelayMesh demo structure, swap the problem numerals for your own cost figures and relabel the three prototype steps to your workflow.
+- An angel syndicate or micro-VC: repurpose the deck as a portfolio teaser by changing the raise ask slide into an allocation summary and the closing slide into your deal contact.
+- A climate or energy startup: use the VoltLedger demo as the model, rewrite the contrarian insight and why-now slides around grid or storage economics, and adjust calculator defaults.
 
 ## FAQ
 
-### What does the Pre Seed Startup Teaser Deck template include?
-The Pre Seed Startup Teaser Deck template is a 10-slide 16:9 teaser deck for angel and seed investors. It includes a one-sentence hook cover, problem framing, contrarian insight, a clickable product prototype slide, waitlist and pilot proof, a bottom-up TAM/SAM/SOM calculator, a SAFE raise ask with allocation donut, and a closing contact slide. It also ships with keyboard and touch navigation, a thumbnail grid, speaker notes with a timer, fullscreen mode and print-to-PDF export.
+### What slides are included in the Pre Seed Startup Teaser Deck?
+The Pre Seed Startup Teaser Deck template ships with 10 slides: a one-sentence hook cover, a visceral problem slide with pain-cost numerals, a contrarian insight slide, a clickable product prototype, early proof and pilot pull, a bottom-up market sizing calculator, a why-now distribution wedge, founder-market fit, the SAFE raise ask with 18-month milestones, and a closing contact slide with a copyable investor memo link.
 
-### How do I change the startup name, raise amount and pitch hook in the teaser deck?
-The Pre Seed Startup Teaser Deck template exposes four variables: BRAND, ONE_LINE_HOOK, RAISE_AMOUNT and FOUNDER_EMAIL. Set BRAND to your startup name, ONE_LINE_HOOK to your 8-12 word pitch, RAISE_AMOUNT to your SAFE round size and FOUNDER_EMAIL to your contact address. Then rewrite every headline, paragraph and label in the content file to match those values while keeping the same length, tone and slide structure.
+### How do the interactive prototype and market sizing calculator work?
+Slide 04 of the Pre Seed Startup Teaser Deck embeds a clickable mini product interface where investors toggle three workflow steps and watch output cards update. Slide 06 holds a bottom-up sizing calculator with sliders for target mid-market accounts, annual contract value and three-year capture percentage, computing TAM, SAM and Year-3 ARR live with animated concentric bars.
 
-### Is the Pre Seed Startup Teaser Deck template free to use?
-The Pre Seed Startup Teaser Deck template is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial use, including pitching or client work, needs a VibeFather Pro license, which also gives you the full prompt and the source code of the demos. You can add the template to a project with npx vibefather add pre-seed-startup-teaser-deck.
+### How do I export the Pre Seed Startup Teaser Deck to PDF?
+The Pre Seed Startup Teaser Deck template includes print styles that output one clean 16:9 slide per page, with the presenter bar, thumbnail grid and speaker notes hidden. Use the Print PDF button in the floating presenter bar, or your browser's print dialog, and choose save as PDF. The slide canvas is sized for a 16-by-9 page so nothing crops.
 
-### Can I export the Pre Seed Startup Teaser Deck to PDF for investors?
-Yes. The Pre Seed Startup Teaser Deck template includes a print stylesheet that outputs one clean 16:9 slide per page with the navigation controls hidden, so you can send a PDF to angels who prefer reading offline. Use the Print PDF button or your browser's print dialog, and check that the interactive prototype and market sizing slides still read clearly once printed.
+### Which variables do I change first in the Pre Seed Startup Teaser Deck?
+Set BRAND, ONE_LINE_HOOK, RAISE_AMOUNT and FOUNDER_EMAIL in the content file before anything else, because they appear across the cover, the SAFE pill, the ask slide and the closing contact. Then rewrite the problem numerals, contrarian insight, waitlist proof, founder milestones and speaker notes for your own company, keeping the same length and tone.
 
-### Which AI coding tools can build the Pre Seed Startup Teaser Deck?
-The Pre Seed Startup Teaser Deck template is published as a prompt you paste into an AI coding agent such as Claude Code, Codex, Cursor, Windsurf, GitHub Copilot or Gemini CLI. The live demos on the page were built by Gemini 4 Neon in Antigravity and MiniMax M4 in MiniMax Code. Compare the demos, then pick the tool you already use to generate and edit the deck.
+### Is the Pre Seed Startup Teaser Deck template free?
+The Pre Seed Startup Teaser Deck template is free to use. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can build and rehearse your own teaser deck at no cost. Commercial or client work, including decks for founders you advise, needs a VibeFather Pro license, which also brings the demo source code.
 
 ### How do I build a pre seed startup teaser deck template with AI?
 Copy the prompt from this page or run npx vibefather add pre-seed-startup-teaser-deck, replace [BRAND], [ONE_LINE_HOOK], [RAISE_AMOUNT] and [FOUNDER_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add pre-seed-startup-teaser
 The VoltLedger — Grid Storage Teaser case was built by MiniMax M4 in MiniMax Code; the RelayMesh — Logistics Pre-Seed case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Pre Seed Startup Teaser Deck template use?
-Pre Seed Startup Teaser Deck is a single-page website template tailored for fundraising & pitches and product launches, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Pre Seed Startup Teaser Deck is a single-page website template tailored for product launches and fundraising & pitches, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Pre Seed Startup Teaser Deck template for a client or a business?
 The Pre Seed Startup Teaser Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

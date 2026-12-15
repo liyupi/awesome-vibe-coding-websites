@@ -12,7 +12,7 @@ A tactile Swiss Bauhaus editorial typography & responsive optical-grid workbench
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Tool](../../types/tool.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Live Preview, Code Editor |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An editorial design studio: set [BRAND] to your studio name, use [SPECIMEN_TITLE] for a client headline, and export the CSS tokens as the type foundation for the pitch.
-- A design-system team: keep the Swiss grid and baseline overlays, set [DEFAULT_RATIO] to your house ratio, and paste the W3C JSON export into your token repository.
-- A frontend developer building a publication: use the 45–75ch measure indicator to tune article line length, then copy the Tailwind fontSize export into the site config.
-- A typography instructor: set [SYSTEM_TAG] to a lesson label, scrub the viewport stage in class to show how clamp() interpolation and modular ratios behave.
+- A design-system team: set [BRAND] to your library name and [DEFAULT_RATIO] to your house ratio, then export the Tailwind fontSize block as your type tokens.
+- An editorial studio: use [SPECIMEN_TITLE] for a client headline, pick a serif and grotesk pairing, and check the 45–75ch measure before handoff.
+- A frontend developer learning fluid type: keep the default grid toggles on, scrub 360px to 1440px, and copy the :root CSS into a side project.
+- A brand consultant: switch paper and ink colors to the client palette, run the WCAG AA/AAA checker, and save the Design Tokens JSON as the deliverable.
 
 ## FAQ
 
-### How does the Fluid Typography Scale & Grid Lab calculate clamp() values?
-The Fluid Typography Scale & Grid Lab computes each font size with CSS linear interpolation: clamp(minRem, interceptRem + slopeVw, maxRem). You set the min and max viewport widths and a modular ratio from 1.125 Minor Second to 1.618 Golden Ratio, and the workbench derives the intercept and slope so every step scales smoothly between those viewports. The resulting tokens are copy-ready for production CSS.
+### How does the Fluid Typography Scale & Grid Lab calculate CSS clamp() values?
+The Fluid Typography Scale & Grid Lab uses exact CSS linear interpolation to build each token: a minimum rem size, an intercept rem plus a slope in viewport units, and a maximum rem size. You set your min and max viewports and a modular ratio from 1.125 Minor Second up to 1.618 Golden Ratio, and the workbench generates the matching clamp() for every step in the scale.
 
-### Can I copy the generated type scale into Tailwind or design tokens?
-Yes. The Fluid Typography Scale & Grid Lab exports three formats with one click: a production CSS :root block of clamp() custom properties, a Tailwind fontSize configuration, and W3C Design Tokens JSON. Each export reflects the ratios, viewport bounds and font pairing currently set in the workbench, so you can paste the output straight into your project without retyping values.
+### Can I export the fluid type scale to Tailwind or design tokens?
+Yes. The Fluid Typography Scale & Grid Lab has one-click exporters for production CSS :root custom properties, a Tailwind fontSize configuration, and W3C Design Tokens JSON. Each export reflects the ratios, viewport bounds and font pairing currently set in the workbench, so you can paste the result straight into your stylesheet, tailwind config or token pipeline.
 
-### What do the baseline grid, 12-column Swiss grid and line-measure indicator show?
-The Fluid Typography Scale & Grid Lab overlays toggleable 4px and 8px baseline grids plus a 12-column Swiss grid on the live specimen stage, so you can check vertical rhythm and column alignment while scrubbing viewport widths from 360px to 1440px. A character-measure indicator grades line length against the 45–75ch readability range, flagging paragraphs that run too wide or too narrow.
+### How do I check line length and contrast in the typography workbench?
+The Fluid Typography Scale & Grid Lab includes a live character-measure indicator that grades your specimen against the 45–75ch readability range as you scrub the viewport, plus a WCAG 2.1 AA and AAA contrast checker for your ink and paper colors. Both update as you change the type scale, so you can confirm a headline and body pairing reads well before copying the CSS.
 
-### Does the template check color contrast for WCAG compliance?
-The Fluid Typography Scale & Grid Lab includes a WCAG 2.1 contrast ratio checker that calculates relative luminance for your text and background colors and reports whether each pairing meets AA or AAA thresholds. You can test the Carbon Ink on Warm Archival Paper default or your own palette before exporting tokens, which helps keep the type system accessible at every scale step.
+### Can I change the fonts and headline in the live specimen stage?
+The Fluid Typography Scale & Grid Lab ships with a self-hosted font pairing switcher covering Instrument Serif, Space Grotesk, Inter and JetBrains Mono, and the specimen headline defaults to "Clarity Through Proportion & Rhythm." You can swap the pairing and the specimen text, then toggle the 4px and 8px baseline grids and the 12-column Swiss grid to inspect the result.
 
-### Can I change the fonts and headline in the specimen stage?
-The Fluid Typography Scale & Grid Lab ships with a self-hosted font pairing switcher covering Instrument Serif, Space Grotesk, Inter and JetBrains Mono, and you can swap pairings to preview the scale in each. The specimen headline is a variable, defaulting to Clarity Through Proportion & Rhythm, so you can replace it with your own editorial line and see how it sets across the fluid range.
+### Do I need Pro to use this typography template for client design systems?
+The Fluid Typography Scale & Grid Lab is a Pro template. Its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use; commercial and client work requires Pro.
 
 ### How do I build a fluid typography scale & grid lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add fluid-typography-scale-grid-lab, replace [BRAND], [SYSTEM_TAG], [DEFAULT_RATIO] and [SPECIMEN_TITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add fluid-typogr
 The GridType Lab — Fluid Scale & Clamp Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Fluid Typography Scale & Grid Lab website template use?
-Fluid Typography Scale & Grid Lab is a single-page website template tailored for devtools and creative tool, built with Tailwind CSS, React and Vite and interactive diagram, live preview and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Fluid Typography Scale & Grid Lab is a single-page website template tailored for devtools and creative tool, built with React, Tailwind CSS and Vite and interactive diagram, live preview and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Fluid Typography Scale & Grid Lab website template free to use?
 Fluid Typography Scale & Grid Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

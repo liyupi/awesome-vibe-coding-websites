@@ -12,7 +12,7 @@ A sharp dual-mode online CV and client-booking capability sheet engineered for i
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A fractional CTO: set BRAND and ROLE_TITLE to your advisory positioning, then rewrite the sprint packages as architecture reviews, team audits and roadmap engagements.
-- A DevOps consultant: keep the sprint availability matrix but swap the outcome cards for uptime, deployment frequency and incident-recovery metrics from your infrastructure projects.
-- A freelance mobile engineer: change the stack filter domains to iOS, Android and cross-platform, and replace the estimator sliders with app scope and release-timeline inputs.
-- A solo software architect: set DAY_RATE to your retainer rate and rewrite the print CV to lead with systems design and integration work for enterprise clients.
+- A fractional CTO: set ROLE_TITLE to Fractional CTO, swap the sprint packages for advisory retainers, and replace the client outcome cards with architecture and hiring results.
+- A DevOps consultant: keep the Day-Rate and Fixed-Sprint switcher, rename the packages around cloud migration and reliability audits, and filter the outcome cards to Cloud Infra.
+- A freelance software architect: use the Scope Estimator sliders for discovery and design sprints, and set DAY_RATE to your architecture review rate with CONTACT_EMAIL for bookings.
+- A backend API specialist: point the outcome filters at Backend & APIs, rewrite the metric bars around latency and throughput gains, and list your stack badges in the verified strip.
 
 ## FAQ
 
-### What does the Freelance Fullstack Consultant CV template include for booking new clients?
-The Freelance Fullstack Consultant CV template pairs a one-page consultant profile with a client-booking brief. It includes a sticky booking bar with an availability status dot and a Book Discovery Call modal, a four-window sprint availability strip showing booked and open slots, a Day-Rate versus Fixed-Sprint Package switcher, and an interactive Scope Estimator with sliders for weeks and stack complexity that computes estimated investment and deliverables live.
+### How do I turn the Freelance Fullstack Consultant CV into a printable ATS-friendly PDF?
+The Freelance Fullstack Consultant CV template includes a Print / Save PDF button in the sticky utility bar. Clicking it opens the browser print dialog, and the template's print stylesheet hides the interactive estimator, filters and utility bar, then lays out a black-ink-on-white A4 or US Letter contractor sheet. Choose Save as PDF in the dialog to get an ATS-friendly CV of one to two pages.
 
-### How do I change the day rate and sprint packages in the Freelance Fullstack Consultant CV template?
-Set DAY_RATE to your standard consulting day rate and edit the fixed-scope sprint packages (Architecture Audit, MVP Build, Performance Rescue) in the template's single content file. The same file holds BRAND, ROLE_TITLE, CONTACT_EMAIL, sprint windows, client outcomes, stack matrix and experience history, so you can swap the whole profile without touching components. Rewrite the headline copy to match your own values.
+### What can I change in the Freelance Fullstack Consultant CV template to make it my own?
+The Freelance Fullstack Consultant CV template keeps your profile in one content file. Set BRAND to your name, ROLE_TITLE to your engineering specialty, DAY_RATE to your consulting rate and CONTACT_EMAIL to your booking address. Then rewrite the sprint packages, client outcome cards, stack matrix and experience ledger to match your own work. Layout, palette and motion stay as designed.
 
-### Can the Freelance Fullstack Consultant CV template print to an ATS-friendly PDF CV?
-Yes. The Freelance Fullstack Consultant CV template ships strict print CSS that hides the interactive estimator sliders, filters and top utility bar, then outputs a black-ink-on-white A4 or US Letter contractor capability sheet and CV. The Print / Save PDF CV button in the sticky bar triggers the browser print dialog. The result is a clean one-to-two page document with your contact email, ready for applicant tracking systems.
+### Can I use the Freelance Fullstack Consultant CV template for client work or my own consulting business?
+The Freelance Fullstack Consultant CV template is a Pro template. Pro unlocks the full prompt, the source code of the demos and commercial use, so you can publish it for your own consulting business or adapt it for a client. The free prompts and DESIGN.md files are for personal, non-commercial use only.
 
-### Who is the Freelance Fullstack Consultant CV template designed for?
-The Freelance Fullstack Consultant CV template is built for independent full-stack developers, fractional tech leads, DevOps consultants and freelance software architects pitching engineering retainers and fixed sprints. It suits consultants who want to show transparent day rates and sprint pricing next to measurable client outcomes, and who need the same site to double as an ATS-ready PDF CV for direct client and recruiter submissions.
+### How does the sprint availability and day-rate booking section work?
+The Freelance Fullstack Consultant CV template shows four bi-weekly sprint slots marked Booked or Open, with no calendar years. Visitors switch between your DAY_RATE and fixed-scope packages such as Architecture Audit, MVP Build and Performance Rescue, then move sliders for weeks and stack complexity to see an estimated investment and deliverables. A Book Discovery Call button opens a modal, and Copy Email copies your CONTACT_EMAIL.
 
-### How do I add my own client outcomes and stack badges to the Freelance Fullstack Consultant CV template?
-Replace the four sample client engagements in the template's content file with your own projects, giving each a challenge, the architecture you shipped, and before-and-after metric bars. The outcome cards filter by stack domain: All, Backend and APIs, Frontend and Performance, and Cloud Infra. Update the verified stack badges and the experience chronology with your own technologies and tenure durations so the systems index matches your real work.
+### Which AI coding tools can build the Freelance Fullstack Consultant CV template?
+The two live demos of the Freelance Fullstack Consultant CV template were built by MiniMax M4 in MiniMax Code and Gemini 4 Neon in Antigravity. The published prompt is written to be run in any AI coding agent that can follow a stack and content brief, including Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI. You can compare models on the VibeFather comparison pages.
 
 ### How do I build a freelance fullstack consultant CV website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add freelance-fullstack-consultant-cv, replace [BRAND], [ROLE_TITLE], [DAY_RATE] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add freelance-fu
 The Daniel Cho — Full-Stack Consultant case was built by MiniMax M4 in MiniMax Code; the Elena Novak — Cloud Systems Advisor case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Freelance Fullstack Consultant CV website template use?
-Freelance Fullstack Consultant CV is a single-page website template tailored for personal branding and freelance, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Freelance Fullstack Consultant CV is a single-page website template tailored for personal branding and freelance, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Freelance Fullstack Consultant CV website template free to use?
 Freelance Fullstack Consultant CV is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

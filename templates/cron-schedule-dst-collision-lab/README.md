@@ -12,7 +12,7 @@ A daylight Swiss backend & SRE reliability workbench built to eliminate cron syn
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [WebApp SaaS](../../types/webapp-saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A platform team running nightly ETL: set DEFAULT_CRON to your batch expression, point DEFAULT_TZ at your warehouse region, and rename BRAND to your internal reliability console.
-- An SRE group auditing batch stampedes: load your real fleet into the 24-hour Gantt, then rewrite the FLEET_BADGE pill to show how many jobs you monitor.
-- A DevOps consultancy: set BRAND_SLUG to the client handle so exported Kubernetes CronJob YAML carries their namespace, and tune DEFAULT_CRON to their schedule.
-- A data-pipeline maintainer: keep the DST hazard detector as-is, swap the humanized copy for your pipeline names, and export systemd timers for on-prem workers.
+- For a platform SRE team: set BRAND to your internal reliability console name, DEFAULT_CRON to your nightly backup job and FLEET_BADGE to your real fleet size.
+- For a data pipeline maintainer: replace the fleet jobs with your ETL schedules, then stagger the :00 runs so ingestion and reporting jobs stop overlapping.
+- For a DevOps consultancy: rename the brand slug to the client's handle so exported Kubernetes CronJob YAML carries their namespace and job metadata.
+- For a startup running scheduled billing: set DEFAULT_TZ to Europe/Berlin and DEFAULT_CRON to the invoice job to surface fall-back duplicate charge risks.
 
 ## FAQ
 
-### What does the Cron Schedule & DST Collision Lab detect that a plain cron tester misses?
-The Cron Schedule & DST Collision Lab detects DST hazards and fleet overlap, not just syntax. It flags spring-forward skipped runs in the 02:00–02:59 window and fall-back duplicate runs in 01:00–01:59 for DST-observing zones such as America/New_York, Europe/London and Europe/Berlin, while UTC stays safe. It also renders a 24-hour multi-job concurrency Gantt SVG that marks thundering-herd spikes where jobs stack at :00.
+### How does the Cron Schedule & DST Collision Lab detect skipped or duplicate runs during daylight saving time?
+The Cron Schedule & DST Collision Lab checks whether a parsed schedule lands in the spring-forward gap (02:00–02:59) or the fall-back repeat (01:00–01:59) for DST-observing zones such as America/New_York, Europe/London and Europe/Berlin, while UTC stays safe. The default expression 15 2 * * * in America/New_York triggers the spring-forward warning immediately, so you can see the hazard before changing anything.
 
-### How do I export my cron schedule to Kubernetes, GitHub Actions or systemd from this template?
-The Cron Schedule & DST Collision Lab exports in one click to three targets: Kubernetes CronJob YAML using your brand slug in the metadata, a GitHub Actions schedule block, and a systemd .timer unit. You edit the five-field expression and timezone first, confirm the humanized English and next firing offsets, then copy the generated config into your repository. No backend is involved; the export runs in the browser.
+### What can I export from the Cron Schedule & DST Collision Lab once my schedule is correct?
+The Cron Schedule & DST Collision Lab exports your validated 5-field schedule as Kubernetes CronJob YAML, a GitHub Actions schedule block and a systemd .timer unit. The Kubernetes metadata uses the brand slug from your variables, so renaming the console also renames the exported job. Copy the output straight into your repository or cluster manifest without retyping the expression.
 
-### Can I save a fleet of scheduled jobs and come back to them later?
-The Cron Schedule & DST Collision Lab persists your edited job fleet in the browser's localStorage, so the schedules you set up survive a page reload. The top bar shows a fleet status pill, by default five active fleet jobs with a live overlap check. Clearing browser storage resets the fleet, so treat localStorage as a working scratchpad rather than shared team storage.
+### How do I change the starting cron expression and timezone in this template?
+Set DEFAULT_CRON and DEFAULT_TZ in the template's variables: the default expression is 15 2 * * * and the default timezone is America/New_York, chosen so the DST warning shows on first load. Replace them with your own production schedule and zone, then rewrite the headlines and labels that quote the old values so the copy matches what visitors see.
 
-### How do I change the default cron expression and timezone to match my own production schedule?
-Set the DEFAULT_CRON variable to your real five-field expression, such as 15 2 * * * for 02:15 daily, and set DEFAULT_TZ to the zone your workers run in. The Cron Schedule & DST Collision Lab then opens on that schedule and shows the matching DST warning immediately. You can also rename BRAND, BRAND_SLUG and the FLEET_BADGE pill so the console reads as your own reliability tool.
+### How does the 24-hour fleet overlap chart help avoid batch stampedes at the top of the hour?
+The Cron Schedule & DST Collision Lab plots every job in your fleet across a 24-hour SVG Gantt chart and flags overlapping runs, especially many jobs firing at :00. Add or edit jobs in the fleet, watch the amber and crimson collision markers, then stagger minutes until the overlaps clear. Edited fleets persist in localStorage, so your working set survives a page reload.
 
-### Can I use the Cron Schedule & DST Collision Lab prompt for a client SRE project?
-Commercial and client use of the Cron Schedule & DST Collision Lab requires Pro. Pro templates publish the brief, stack and variables publicly and give Pro members the full prompt plus the demo source code. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. The template is a single page, and the demo was built by Gemini 4 Neon in Antigravity.
+### Can I use the Cron Schedule & DST Collision Lab for client work or an internal SRE tool?
+Commercial and client use of the Cron Schedule & DST Collision Lab requires Pro, which also gives you the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only under CC BY-NC 4.0. The brief, stack and variables are visible publicly so you can judge the fit before upgrading.
 
 ### How do I build a cron schedule & DST collision lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cron-schedule-dst-collision-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_CRON] and [DEFAULT_TZ] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add cron-schedul
 The TickGuard — Cron Schedule & DST Collision Console case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Cron Schedule & DST Collision Lab website template use?
-Cron Schedule & DST Collision Lab is a single-page website template tailored for monitoring and developer tools, built with Tailwind CSS, React and Vite and interactive diagram and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Cron Schedule & DST Collision Lab is a single-page website template tailored for monitoring and developer tools, built with React, Tailwind CSS and Vite and interactive diagram and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Cron Schedule & DST Collision Lab website template free to use?
 Cron Schedule & DST Collision Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

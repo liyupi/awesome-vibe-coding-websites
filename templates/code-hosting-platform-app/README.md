@@ -12,7 +12,7 @@ Code Hosting Platform App is a self-contained developer workspace modeled around
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
-| Style | [Minimal](../../styles/minimal.md), [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md), [Minimal](../../styles/minimal.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 7 |
@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An internal platform team: set BRAND to your tooling portal, ORG_HANDLE to your company slug and PRIMARY_REPO to the service engineers ask about most, then seed real commit messages and issues.
-- An open-source maintainer: point MAINTAINER_NAME and MAINTAINER_HANDLE at yourself, swap the seeded project for your library and keep the stars, watches and releases views as your public project page.
-- A developer-tools startup: use the Code Hosting Platform App as a documentation sandbox, seeding example repositories and pull request diffs that match your product's workflow instead of a fictional project.
-- A technical founder preparing a demo: set the primary repository to a sample project, add a few open issues and releases, and use the insights charts to show activity during a walkthrough.
+- An internal platform team: set BRAND to your developer portal name, ORG_HANDLE to your company, and PRIMARY_REPO to the service most engineers open first.
+- An open-source maintainer: point MAINTAINER_NAME and MAINTAINER_HANDLE at yourself, then seed issues, pull requests and releases from your real project history.
+- A developer tools startup: swap the seeded repositories for your SDK and CLI repos and use the insights charts to show activity in a product demo.
+- A coding bootcamp or documentation sandbox: keep the file browser and Markdown README, and replace the issues and releases with course exercises and lesson notes.
 
 ## FAQ
 
-### What can a visitor actually do in the Code Hosting Platform App demo?
-Visitors to the Code Hosting Platform App can browse the repository file tree, switch branches, read the syntax-highlighted code viewer and Markdown README, open split or unified pull request diffs, triage issues, follow releases and inspect code activity charts. Stars, watches, forks, new issues, replies, reactions and inline pull request review comments persist in the browser through the storage adapter.
-
 ### How do I adapt the Code Hosting Platform App to my own engineering team or open-source project?
-Set BRAND to your platform name, ORG_HANDLE to your organization slug, PRIMARY_REPO to the repository you want open on first load, and MAINTAINER_NAME and MAINTAINER_HANDLE to your lead maintainer. Then rewrite the seeded repositories, files, issues, pull requests, commits and releases so every commit message and file matches your project. Keep the layout, colors, type and motion as described.
+The Code Hosting Platform App template is adapted through five variables: set BRAND to your platform name, ORG_HANDLE to your organization slug, PRIMARY_REPO to the repository that should open first, and MAINTAINER_NAME and MAINTAINER_HANDLE to your lead maintainer. The seeded repositories, source files, issues, pull requests, commits, releases and profile metrics are keyed from those values, so the workspace reads as your project on first load. Rewrite the headlines and paragraphs to match.
 
-### Can I connect the Code Hosting Platform App to a real backend instead of browser storage?
-Yes. The Code Hosting Platform App keeps all browser persistence inside a single storage adapter, so stars, watches, forks, issues, replies, reactions, inline review comments and theme choice can move to a real API by editing that one module. The template ships as a static single-page app with no backend, so you supply the API and keep the same data shapes.
+### Does the Code Hosting Platform App template save stars, issues and review comments between visits?
+Yes. The Code Hosting Platform App template persists stars, watches, forks, new issues, issue replies, reaction counters and inline pull request review comments in the browser through a dedicated storage adapter, along with your light or dark theme choice. Nothing is sent to a server. To connect a real API later, you replace that one storage adapter rather than editing every view.
 
-### Which AI coding tools built the Code Hosting Platform App live demos?
-The live demos of the Code Hosting Platform App were built by Gemini 4 Neon in Antigravity, GPT-6.2 Sol in Codex and Kimi K3.1 Pro in Kimi Code, each from the same published prompt. The demos show a systems KV storage organization and an audio DSP toolkit organization. You can open each one on the page and compare how the same brief was interpreted.
+### What can I demonstrate with the Code Hosting Platform App template in a developer tools portfolio?
+The Code Hosting Platform App template covers the everyday repository workflow in one static app: browsing a file tree, switching branches, reading syntax-highlighted source, reviewing split or unified pull request diffs, triaging issues, tracking releases and inspecting code activity charts. It suits developer tools teams, internal platform demos, documentation sandboxes and engineering showcases. The command palette searches repositories, files and issues in real time.
 
-### How do I add a new repository, issue or release to the Code Hosting Platform App?
-Add repositories, source files, issues, pull requests, diffs, commits, releases and profile metrics to the seed data, keyed from BRAND, ORG_HANDLE, PRIMARY_REPO, MAINTAINER_NAME and MAINTAINER_HANDLE. The Code Hosting Platform App then shows them across the Repository Code, Issues, Pull Requests, Commits, Releases, Insights and User Profile views, and the global search palette finds them.
+### Can I use the Code Hosting Platform App template for a client project or a commercial developer platform?
+Commercial and client use of the Code Hosting Platform App template requires Pro, which also includes the full prompt and the source code of the demos. The free prompt and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, so you can review the structure before deciding.
+
+### How do I host the Code Hosting Platform App template once it is built?
+The Code Hosting Platform App template builds to static files with no backend, no server code and no external APIs, so you can host it on any static file host. Run the build, upload the output folder, and the repository views, diffs and command palette work as they do in the demo. Persistence stays in each visitor's browser through the storage adapter.
 
 ### How do I build a code hosting platform app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add code-hosting-platform-app, replace [BRAND], [ORG_HANDLE], [PRIMARY_REPO] and [MAINTAINER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add code-hosting
 The Audio DSP toolkit org case was built by GPT-6.2 Sol in Codex; the Systems KV storage org case was built by Gemini 4 Neon in Antigravity; the Systems KV storage org case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Code Hosting Platform App template use?
-Code Hosting Platform App is a 7-page website template tailored for data & metrics and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Code Hosting Platform App is a 7-page website template tailored for showcasing work and data & metrics, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Code Hosting Platform App template free to use?
 Code Hosting Platform App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ A single-page admin app for one small online store: a collapsible sidebar over f
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Dashboard](../../types/dashboard.md), [App](../../types/app.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
@@ -60,27 +60,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A ceramics studio owner: set SHOP to your studio and NICHE to tableware, then rewrite the product roster with your glazes and SKUs and keep the restock steppers for kiln batches.
-- A bike shop manager: point SHOP at the shop, swap the top-products list for your best-selling parts and relabel the order timeline steps to match your pickup and fitting flow.
-- A coffee roaster running wholesale: set NICHE to roasted beans, rewrite order line items as bag sizes and use the low-stock alerts to track green coffee before a roast day.
-- A solo candle maker: set SHOP to your label, trim the product list to a small catalog and edit the KPI labels to match the numbers you check between pours.
+- A bike shop back office: set SHOP to your store and NICHE to bike parts, then rewrite the product roster, SKUs and order items so the KPIs and tables match your catalog.
+- A candle studio owner: replace the gear products with scent names and sizes, and keep the Inventory restock steppers for wax and wick counts.
+- A freelance developer showing work: keep the invented data, rename the store to a fictional client, and use the Orders drawer and chart as a portfolio walkthrough.
+- A small grocery or pantry store: set NICHE to dry goods, adjust product prices and stock levels, and use the status filter tabs to track pending and refunded orders.
 
 ## FAQ
 
-### Is there a free e-commerce admin dashboard template I can build with AI?
-The E-commerce Admin Dashboard template on VibeFather is free. Its prompt and the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, and the live demos are public. Commercial or client work needs Pro, which also includes the source code of the demos. The template is a single page that runs entirely in the browser with no backend.
+### What does the E-commerce Admin Dashboard template include?
+The E-commerce Admin Dashboard template is one admin page with four views behind a collapsible sidebar. Overview shows four KPI cards with deltas, a 30-day revenue area chart drawn as inline SVG, a top-products bar list and recent orders. Orders is a filterable table with a detail drawer, Products is a list plus an editor form, and Inventory holds low-stock alerts with restock steppers and toast confirmations.
 
-### What do the Overview, Orders, Products and Inventory views actually show?
-The E-commerce Admin Dashboard template has four sidebar views. Overview holds four KPI cards with deltas, a 30-day revenue area chart drawn as inline SVG, a top-products bar list and recent orders. Orders is a dense table with status chips, text search and filter tabs, and a row opens a detail drawer with line items and a timeline. Products is a list plus an editor form, and Inventory shows low-stock alert rows with restock steppers.
+### Is there a free e-commerce admin panel template I can build with AI?
+Yes. The E-commerce Admin Dashboard template is free, and its prompt plus the DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Commercial or client work needs Pro. You can run the published prompt in an AI coding agent, or add the template to a project with the npx vibefather add e-commerce-admin-dashboard command.
 
-### How do I change the store name and the products in the E-commerce Admin Dashboard?
-Set the SHOP variable to your store name, which drives the wordmark, page title, order email and the localStorage key, and set NICHE to one lowercase phrase describing what you sell. Then rewrite the product roster, order roster and overview copy in the content file so names, SKUs and line items fit that catalog. Layout, colors and motion stay as designed.
+### Where is the dashboard data stored, and how do I reset it?
+The E-commerce Admin Dashboard template seeds invented products, orders and a 30-day revenue series into localStorage on first run, then writes every edit, restock and status change back to it. Nothing goes over the network. A Reset demo data button in the topbar opens a confirm popover and reseeds the sample data, so your edits are replaced.
 
-### Where does the dashboard store its data, and how do I reset it?
-The E-commerce Admin Dashboard template keeps invented sample data in the browser's localStorage, seeded once on first run. Edits to products, restocks and order status changes write through to the same key, so they survive a refresh. A reset button in the topbar asks for confirmation, then reseeds the demo data and confirms with a toast. Nothing is sent over a network.
+### Can I change the store name and what it sells?
+Two variables control that. Set SHOP to your store name, which drives the wordmark, page title, footer, order email and the localStorage key, and set NICHE to a lowercase phrase for your catalog, which rewrites product names, SKUs, overview copy and order items. The default store is Trailhead Supply selling outdoor gear and trail kit.
 
-### Can I connect the E-commerce Admin Dashboard to my real store data?
-Not as shipped: the E-commerce Admin Dashboard template has no backend, no server code and no external APIs, so all figures are invented sample content. To run it against real orders you would replace the seeded dataset in the content and seed files with your own data source and keep the same shape for products, orders and the revenue series. The views, table, drawer and editor can stay as they are.
+### How do I edit a product or fix low stock in the dashboard?
+Open Products, pick a row and the editor panel opens with name, SKU, price, stock and status fields plus inline validation and an auto-generated monogram tile. Save writes to localStorage and confirms with a toast. For stock, open Inventory, use the restock stepper on a low-stock alert row and confirm; the toast reports the change.
 
 ### How do I build an e-commerce admin dashboard template with AI?
 Copy the prompt from this page or run npx vibefather add e-commerce-admin-dashboard, replace [SHOP] and [NICHE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -89,7 +89,7 @@ Copy the prompt from this page or run npx vibefather add e-commerce-admin-dashbo
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Candle studio admin case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Outdoor gear store admin case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the E-commerce Admin Dashboard template use?
-E-commerce Admin Dashboard is a single-page website template tailored for showcasing work and internal tools, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+E-commerce Admin Dashboard is a single-page website template tailored for showcasing work and internal tools, built with React, Tailwind CSS and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the E-commerce Admin Dashboard template for a client or a business?
 The E-commerce Admin Dashboard template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

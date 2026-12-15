@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A meditation teacher: set BRAND to your studio name and DEFAULT_PROTOCOL to Coherent 5.5s Resonance so beginners land on the gentlest cadence.
-- A sleep-focused app: make 4-7-8 Evening Calm the default protocol, set SESSION_GOAL to a nightly wind-down target and soften the chime toggle label.
-- An athlete recovery tool: keep the Custom Phase Ratio Builder as the main draw and rewrite the Journal copy around pre- and post-training resets.
-- A workplace wellbeing pilot: set BRAND to the company program, use the pre and post session calmness check-in to show staff the effect of a three-minute break.
+- A meditation teacher's class companion: set BRAND to your studio, make Coherent 5.5s Resonance the DEFAULT_PROTOCOL, and rewrite the Journal copy around home practice.
+- A sports recovery tool for athletes: set DEFAULT_PROTOCOL to Box 4-4-4-4 Focus, rename SESSION_GOAL to pre-training reset, and adjust the calm check-in wording for training days.
+- A student exam-stress app: set BRAND_SLUG to your school handle, default to Physiological Sigh 2+1-6, and rewrite the Protocols tab for quick study breaks.
+- A sleep-focused evening app: set DEFAULT_PROTOCOL to 4-7-8 Evening Calm, keep chimes on, and rewrite the Journal and header copy around winding down at night.
 
 ## FAQ
 
 ### What breathing protocols does the Box Breathing & Calm Pacer PWA template include?
-The Box Breathing & Calm Pacer PWA template ships with four guided protocols: Box 4-4-4-4 Focus, Physiological Sigh 2+1-6, 4-7-8 Evening Calm and Coherent 5.5s Resonance. A Custom Phase Ratio Builder lets you set your own inhale, hold, exhale and hold timings. The active protocol label comes from the DEFAULT_PROTOCOL variable, set to Box 4-4-4-4 Focused Equilibrium by default.
+The Box Breathing & Calm Pacer PWA template ships with four built-in protocols: Box 4-4-4-4 Focus, Physiological Sigh 2+1-6, 4-7-8 Evening Calm, and Coherent 5.5s Resonance. A Custom Phase Ratio Builder lets you set your own inhale, hold, exhale and hold timings. The default protocol is set through the DEFAULT_PROTOCOL variable, and every protocol runs on the same 60fps expanding organic breath mandala with a synchronized phase countdown and cycle tracker.
 
 ### How do the singing-bowl chimes work without any audio files?
-The Box Breathing & Calm Pacer PWA template synthesizes its chimes in the browser with the Web Audio API, layering a fundamental tone with a detuned overtone and a soft exponential decay. No external audio files are loaded, so nothing extra to host or license. The CHIME_LABEL variable names the toggle in the interface, defaulting to Synthesized Singing-Bowl Cues.
+The Box Breathing & Calm Pacer PWA template synthesizes Tibetan singing-bowl chimes natively in the browser with the Web Audio API. Each cue layers a fundamental tone with a subtle detuned overtone and a soft exponential decay, triggered on Inhale, Hold and Exhale transitions when Sound is enabled. No external audio URLs are used, so the app stays lightweight. You can relabel the toggle through the CHIME_LABEL variable and switch cues off for silent sessions.
 
-### Where does the breathing app store a user's practice history?
-The Box Breathing & Calm Pacer PWA template keeps a 14-day calm-minutes ledger in the browser's localStorage, under a key prefixed by the BRAND_SLUG variable. There is no backend, no account and no server code, so practice data stays on the device. The Journal tab shows the heatmap, and changing BRAND_SLUG gives the app its own storage namespace.
+### How does the template track calm minutes and daily streaks?
+The Box Breathing & Calm Pacer PWA template writes completed session minutes to a localStorage ledger keyed by your BRAND_SLUG, then shows a 14-day calm-minutes view in the Journal tab. A pre and post session calmness check-in lets you rate how you felt before and after breathing. Because everything stays in the browser, there is no account and no backend. Clearing site data resets the ledger, so treat it as a personal on-device record.
 
 ### Can I use the Box Breathing & Calm Pacer PWA template for a client wellness app?
-Commercial and client use of the Box Breathing & Calm Pacer PWA template requires Pro, because the template itself is a Pro template. Pro members see the full prompt and get the source code of the demos, which is what you need to rebrand it for a client. Free prompts and DESIGN.md files cover personal, non-commercial use only.
+The Box Breathing & Calm Pacer PWA template is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. For a client build, set BRAND and BRAND_SLUG to their name, rewrite the copy in one content file, and adjust the protocol labels and session goal to match their program.
 
-### What should I change first when rebranding the breathwork app?
-Start with the variables: set BRAND to your app name, BRAND_SLUG to a lowercase handle for the storage key, DEFAULT_PROTOCOL to the cadence you want open on launch, SESSION_GOAL to your daily target pill and CHIME_LABEL to the wording of the sound toggle. Then rewrite the headlines and labels in the content file so the copy matches the new brand.
+### What should I change first after adding the Box Breathing & Calm Pacer PWA template?
+Start with the variables: set BRAND to your app name, BRAND_SLUG to your lowercase handle so the localStorage ledger uses your prefix, DEFAULT_PROTOCOL to the cadence you want open on load, SESSION_GOAL to your daily target pill, and CHIME_LABEL to your audio toggle wording. Then rewrite the headlines and labels in the single content file so the Breathe, Protocols and Journal tabs speak in your brand's voice. Check the 48px touch targets and three-tab bottom bar on a real phone before shipping.
 
 ### How do I build a box breathing & calm pacer PWA website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add box-breathing-calm-pacer-pwa, replace [BRAND], [BRAND_SLUG], [DEFAULT_PROTOCOL] and [SESSION_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add box-breathin
 The StillLung — Mindful Breathwork & Box Pacer PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Box Breathing & Calm Pacer PWA website template use?
-Box Breathing & Calm Pacer PWA is a single-page website template tailored for habit tracker and health, built with Tailwind CSS, React and Vite and tactile sound, local storage and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Box Breathing & Calm Pacer PWA is a single-page website template tailored for habit tracker and health, built with React, Tailwind CSS and Vite and tactile sound, local storage and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Box Breathing & Calm Pacer PWA website template free to use?
 Box Breathing & Calm Pacer PWA is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

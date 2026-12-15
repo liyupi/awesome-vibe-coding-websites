@@ -12,7 +12,7 @@ A color-neutral daylight Swiss perceptual color-system studio built for design-s
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Tactile UI](../../types/tactile-ui.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Micro-interactions, Live Preview, Canvas Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design-system team: set the token name to your product prefix, build each brand scale, and export the Tailwind v4 @theme block straight into your theme file.
-- An accessibility auditor: use the WCAG badges on every swatch to flag pairs that fail AA against white or black before handing the palette to developers.
-- A Display-P3 product team: keep the gamut map open to see where vivid chroma leaves sRGB, then decide which tokens need a P3-only variant.
-- A freelance brand designer: rename the brand and slug, save several client ramps in localStorage, and export JSON tokens as the deliverable.
+- A design-system team at a product company: set BRAND to your system name, TOKEN_NAME to your primary token prefix, and export the 50 to 950 ramp as Tailwind v4 @theme for the component library.
+- An accessibility auditor: keep the WCAG badges and light and dark preview cards, set DEFAULT_HUE to a client's existing brand hue, and use the contrast ratios to document which steps fail AA.
+- A freelance brand designer: rename BRAND and BRAND_SLUG for each client, save each palette in localStorage, and hand over the W3C Design Tokens JSON as the deliverable.
+- A Tailwind CSS developer migrating to OKLCH: set ENGINE_BADGE to your migration note, load your current hex colors as a starting hue, and compare the generated ramp against the live UI previews.
 
 ## FAQ
 
-### What does the OKLCH Perceptual Color Ramp Studio actually generate for me?
-The OKLCH Perceptual Color Ramp Studio generates an 11-step 50–950 shade scale from a chosen hue, plotted on a live Lightness × Chroma Canvas gamut map. Each step shows its WCAG 2.1 contrast ratio against white and black with AAA or AA badges, and the ramp previews on light and dark UI cards, buttons and alerts. You export the result as Tailwind v4 @theme, CSS custom properties with oklch() and a hex fallback, or W3C Design Tokens JSON.
+### How does the OKLCH Perceptual Color Ramp Studio calculate its color shades?
+The OKLCH Perceptual Color Ramp Studio converts every color through OKLCH, OKLab, linear sRGB and hex using the OKLab matrices, then generates an 11-step 50 to 950 scale that stays perceptually even. A Hue Shift Curve warms the highlights and cools the shadows, a Chroma Peak Bell shapes saturation across the ramp, and auto sRGB gamut clamping binary-searches the maximum in-gamut chroma so lightness and hue are preserved.
 
-### How do the hue shift curve and chroma peak bell change my color scale?
-The Hue Shift Curve in the OKLCH Perceptual Color Ramp Studio drifts hue across the ramp so highlights lean warm and shadows lean cool, which keeps a scale from looking flat. The Chroma Peak Bell controls where saturation peaks along the 50–950 range instead of letting it fall off linearly. Both are adjustable before you export, so the same starting hue can produce a softer or more vivid token set.
+### What does the 2D gamut map in the color studio show me?
+The 2D Lightness by Chroma Canvas gamut map in the OKLCH Perceptual Color Ramp Studio draws the exact smooth sRGB and Display-P3 boundary envelopes for whichever hue you select between 0 and 360 degrees. All 11 shade dots from 50 to 950 are plotted on the curve and can be clicked or dragged, so you can see where vivid chroma leaves sRGB and enters Display-P3 before you commit a token.
 
-### What happens when my chosen color falls outside the sRGB gamut?
-The OKLCH Perceptual Color Ramp Studio shows the exact sRGB and Display-P3 boundary envelopes on its Canvas gamut map, so you can see where vivid chroma leaves sRGB. Auto sRGB Gamut Clamping then binary-searches the maximum in-gamut chroma for each lightness and hue pair, which preserves the perceived lightness and hue rather than shifting the color. The result stays usable in browsers limited to sRGB.
+### Can I export the color ramp to Tailwind v4 or design tokens?
+The OKLCH Perceptual Color Ramp Studio exports in one click to Tailwind v4 @theme, CSS custom properties with oklch() values plus a hex fallback, and W3C Design Tokens JSON. The exported CSS comment header uses your brand slug, and the token prefix such as --color-emerald-500 comes from the TOKEN_NAME variable, so the output drops straight into a design system.
 
-### Can I save palettes and come back to them later in the studio?
-Saved palettes in the OKLCH Perceptual Color Ramp Studio are stored in your browser through localStorage, so they persist between visits on the same device and browser. There is no account or backend, which also means saved ramps do not follow you to another machine. Export the Tailwind v4 @theme, CSS or JSON tokens for anything you need to keep long term or share with a team.
+### How do I check whether my color scale passes WCAG contrast?
+Every swatch in the OKLCH Perceptual Color Ramp Studio prints its exact WCAG 2.1 contrast ratio against white and black, with AAA and AA badges on each step. You also see the live ramp applied to real light and dark UI cards, buttons and alerts, so you can judge an accessibility decision in context rather than from a single hex value.
 
-### What should I change first after building this color studio from the prompt?
-Set the brand name, brand slug and default token name variables first, since the token name becomes the CSS prefix in your exported @theme block. Then choose the default hue preset and rewrite the engine badge to describe your own color-space approach. The studio keeps a neutral white and slate proofing frame by default, so leave that alone if you want your color scale to stay the focus.
+### Can I save palettes and rebrand the studio for my own design system?
+The OKLCH Perceptual Color Ramp Studio stores saved palettes in localStorage, so your ramps survive a page reload in the same browser. To rebrand it, set BRAND and BRAND_SLUG to your studio name, TOKEN_NAME to your default token prefix, DEFAULT_HUE to your starter preset label and ENGINE_BADGE to your accuracy descriptor, then rewrite the headlines and labels in the content file to match.
 
 ### How do I build an OKLCH perceptual color ramp studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add oklch-perceptual-color-ramp-studio, replace [BRAND], [BRAND_SLUG], [TOKEN_NAME] and [DEFAULT_HUE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add oklch-percep
 The ChromaLoom — OKLCH Perceptual Color Ramp Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the OKLCH Perceptual Color Ramp Studio website template use?
-OKLCH Perceptual Color Ramp Studio is a single-page website template tailored for design tool and developer tools, built with Tailwind CSS, React and Vite and micro-interactions, live preview and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+OKLCH Perceptual Color Ramp Studio is a single-page website template tailored for design tool and developer tools, built with React, Tailwind CSS and Vite and micro-interactions, live preview and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the OKLCH Perceptual Color Ramp Studio website template free to use?
 OKLCH Perceptual Color Ramp Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

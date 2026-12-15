@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique eco-lodge: set BRAND and FJORD_LOCATION to your retreat, then rewrite the three session passes as lodging add-ons such as a morning dip or a private pavilion hour.
-- A city contrast-therapy spa: keep the circuit planner but swap the Open Fjord Steps option for your own cold plunge and adjust the minute splits to your floor plan.
-- A wellness startup founder testing a bathhouse concept: use the hero and rituals sections as a pitch page, then point the reservation drawer at a waitlist instead of live bookings.
-- A seasonal herbal ritual program: replace the birch and pine-needle infusion copy with your own aufguss schedule and link each ritual card to the relevant session pass.
+- A boutique eco-lodge: set BRAND to the lodge name and FJORD_LOCATION to your shoreline, then swap the pass cards for your own session times and guest limits.
+- A city contrast-therapy spa: keep the circuit planner but rename the chambers to your heat rooms and cold plunge, and rewrite the ritual copy for your treatments.
+- An architectural bathhouse studio: use the two-photo chamber spread to show your own material palette, changing wood species and temperatures in the tabs.
+- A wellness retreat operator: replace the three thermal passes with your retreat packages and point the reservation drawer email at your concierge address.
 
 ## FAQ
 
-### What does the Nordic Timber Sauna Bathhouse template include besides the hero photo?
-The Nordic Timber Sauna Bathhouse template is a single-page flagship with five sections: a transparent-to-slate sticky header with a fjord water and stove temperature pill, a full-bleed twilight fjord hero, an architectural spaces section pairing the cedar stove room and basalt cold plunge with chamber tabs, an interactive Contrast-Therapy Heat and Cold Circuit Planner with animated SVG thermal curves, botanical steam and linen rituals, and three public and private session pass cards that open a reservation drawer. Four original Nano Banana photographs anchor the layout.
+### How does the Contrast-Therapy Heat & Cold Circuit Planner work on the sauna bathhouse template?
+The Contrast-Therapy Heat & Cold Circuit Planner lets a guest pick an intensity such as Gentle Introduction, Classic Nordic 3-Round or Deep Athletic Recovery, then choose a cold plunge preference between the Basalt Pool and the Open Fjord Steps. It renders a three-round heat, cold and rest timeline with minute splits, calm heart-rate notes and an animated SVG thermal wave curve. All of this content lives in the template's central content file, so an operator can adjust the presets and timings without touching the layout.
 
-### How does the contrast-therapy circuit planner work for guests?
-The Contrast-Therapy Heat and Cold Circuit Planner lets a guest pick an intensity (Gentle Introduction, Classic Nordic 3-Round or Deep Athletic Recovery) and a cold plunge preference (Basalt Pool or Open Fjord Steps). It then renders a three-round heat, cold and rest timeline with exact minute splits, heart-rate calm notes and an animated SVG thermal wave curve. The planner is built from centralized presets, so an operator can rewrite the round lengths and notes to match their own bathing protocol.
+### How do I change the brand name, location and hero headline in the Nordic Timber Sauna Bathhouse template?
+The Nordic Timber Sauna Bathhouse template exposes four variables: BRAND, FJORD_LOCATION, HERO_HEADLINE and CONTACT_EMAIL. Set BRAND to your bathhouse name, FJORD_LOCATION to your coastal setting, HERO_HEADLINE to a short serene line and CONTACT_EMAIL to your concierge address. The default copy is written for Kald & Ved at Lysefjord Pier, so rewrite every headline, paragraph, label and image reference for your values while keeping the same length, tone and structure. The demo photographs are downloaded rather than hotlinked, so replace them with your own.
 
-### Can I use the Nordic Timber Sauna Bathhouse template for a client's spa or eco-lodge site?
-Yes, with Pro. The Nordic Timber Sauna Bathhouse template is a Pro template, so commercial and client work is covered, and Pro members get the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are for personal, non-commercial use only. The brief, stack and variables for this template are public, so you can check the fit before you start.
+### Can I take bookings and reservations with the sauna bathhouse template?
+Yes. The Nordic Timber Sauna Bathhouse template includes three thermal passes: Morning Fjord Dip, Twilight 90-Min Contrast Pass and Private 8-Guest Cedar Pavilion. Each pass opens a reservation drawer where a guest selects a date window, time slot and guest count, and can add an optional birch whisk. The confirmation is saved in the browser's localStorage, so it persists between visits on the same device. There is no backend, so connect the drawer to your own booking system or email if you need real reservations.
 
-### How do I change the bathhouse name, location and headline in this template?
-Set the four variables: BRAND for the bathhouse name, FJORD_LOCATION for the coastal label, HERO_HEADLINE for the serene hero line and CONTACT_EMAIL for the concierge address. The default copy is written for Kald & Ved at Lysefjord Pier in Norway, so if your values differ, rewrite every headline, paragraph, label and image reference in the same length and tone. Keep all copy in one content file so it can be swapped later without touching components.
+### What do I need to change before using this sauna template for a real bathhouse?
+Start with the four variables: BRAND, FJORD_LOCATION, HERO_HEADLINE and CONTACT_EMAIL. Then replace the four Nano Banana photographs with images of your own pavilion, stove room, cold plunge and linen ritual, and rewrite the chamber temperatures, wood species, ritual copy and pass tiers to match your sessions. The chamber tabs, circuit presets, rituals and passes all live in one content file, so the wording can be swapped without editing components. Check the reservation drawer on a phone before launch.
 
-### Is there a free AI prompt for a sauna or cold plunge bathhouse website?
-No free prompt for this bathhouse design is published. The Nordic Timber Sauna Bathhouse template is Pro: its brief, stack and variables are shown publicly, and the full prompt and demo source code come with Pro membership. Free templates on VibeFather publish their prompts for personal, non-commercial use under CC BY-NC 4.0. Two live demos, Kald & Ved built with Gemini 4 Neon in Antigravity and Sisu Pier built with GPT-6.2 Sol in Codex, show how the same prompt renders.
+### Can I use the Nordic Timber Sauna Bathhouse template for a client's spa or eco-lodge website?
+The Nordic Timber Sauna Bathhouse is a Pro template. Its brief, stack and variables are public, while the full prompt and the source code of the demos come with Pro membership. Commercial and client use needs Pro, and free templates' prompts and DESIGN.md files are licensed for personal, non-commercial use only. Once you have Pro, you can adapt the template for a spa, eco-lodge or boutique wellness operator and hand over the built site.
 
 ### How do I build a nordic timber sauna bathhouse website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add nordic-timber-sauna-bathhouse, replace [BRAND], [FJORD_LOCATION], [HERO_HEADLINE] and [CONTACT_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add nordic-timbe
 The Sisu Pier — Archipelago Bathhouse case was built by GPT-6.2 Sol in Codex; the Kald & Ved — Fjord Sauna case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Nordic Timber Sauna Bathhouse website template use?
-Nordic Timber Sauna Bathhouse is a single-page website template tailored for bookings & reservations and wellness, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Nordic Timber Sauna Bathhouse is a single-page website template tailored for bookings & reservations and wellness, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Nordic Timber Sauna Bathhouse website template free to use?
 Nordic Timber Sauna Bathhouse is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

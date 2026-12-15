@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A specialty tea shop: set BRAND to your shop name, replace the 8-cultivar library with your shelf list, and set DEFAULT_TEA to your house oolong.
-- A tea educator or sommelier: keep the Gongfu mode, rewrite the journal prompts to ask students for aroma and mouthfeel, and use the infusion steps as a lesson outline.
-- A ceramics studio selling gaiwans: set DEFAULT_VESSEL to each gaiwan you sell and use the 60 ml to 300 ml volume range to show the right leaf dose for every size.
-- A mindful lifestyle creator: set BRAND to your ritual name, keep the daylight washi look, and trim the library to three teas your audience brews at home.
+- A specialty tea shop: set [BRAND] to your shop name, load your best-selling oolong as [DEFAULT_TEA], and rewrite the cultivar library with your shelf teas.
+- A tea educator or course creator: keep the multi-infusion timer and tasting journal, then rewrite the library notes as lesson prompts for students learning gongfu technique.
+- A ceramics studio selling gaiwans: set [DEFAULT_VESSEL] to your 100 ml gaiwan, match the celadon and terracotta palette to your glaze, and link the footer to your shop.
+- A mindful lifestyle creator: set [BRAND] to your ritual app name, choose a calming default cultivar, and use the aroma notes journal as a daily tea practice log.
 
 ## FAQ
 
-### How does the Gongfu Tea Brewing Timer App calculate how many grams of tea leaves I need?
-The Gongfu Tea Brewing Timer App asks for your vessel volume, which slides from 60 ml to 300 ml, and the tea you picked from its 8-cultivar loose-leaf library. From those two inputs it works out the exact leaf grams and the water temperature in °C or °F, so you do not have to look up ratios. Change the vessel size and the numbers update before you start steeping.
+### How does the multi-infusion timer work for gongfu tea steeping?
+The Gongfu Tea Brewing Timer App steps through Rinse and Infusions #1–#10, auto-incrementing the seconds for each steep. You can nudge any steep by ±5 seconds, and the timer plays a Web Audio bronze singing-bowl chime when the steep ends. Switch between Gongfu and Western brewing to change the infusion schedule.
 
-### Can the gongfu timer step through multiple infusions with different steep times?
-Yes. The Gongfu Tea Brewing Timer App runs a Rinse step and then Infusions #1 through #10, and each infusion gets its own steep time that increases as you go. You can nudge any steep by plus or minus 5 seconds, and the bronze singing-bowl chime, played through Web Audio, tells you when to pour. Switch between Gongfu and Western brewing modes depending on how you are making the tea.
+### How do I set the leaf-to-water ratio for my gaiwan or teapot?
+Slide the vessel volume between 60 ml and 300 ml in the Gongfu Tea Brewing Timer App and it calculates the exact leaf grams and water temperature for the selected tea. You can switch the temperature display between °C and °F. The default vessel is a 120 ml Clay Gaiwan, and the default cultivar is Wuyi Rock Oolong.
 
-### Does the tea tasting journal work without an internet connection?
-The Tea Tasting Journal in the Gongfu Tea Brewing Timer App saves aroma notes and liquor color swatches to your browser's localStorage, so entries stay on the device and are there when you reopen the app offline. The template is built as a mobile PWA with no backend and no external APIs, so nothing is sent to a server. Clearing browser data will remove saved notes.
+### Can I use the tea tasting journal offline?
+Yes. The Gongfu Tea Brewing Timer App stores aroma notes and liquor color swatches in an offline localStorage Tea Tasting Journal. Because the journal lives in the browser, it stays with that device and browser unless you export or copy the notes yourself. The app itself is built as a mobile PWA with no backend.
 
-### Can I change the tea cultivars and default tea in the Gongfu Tea Brewing Timer App?
-The Gongfu Tea Brewing Timer App ships with an 8-cultivar loose-leaf library and loads Wuyi Rock Oolong by default. In the prompt, the variables DEFAULT_TEA, DEFAULT_VESSEL and BRAND set the starting cultivar, the vessel subtitle and the app name, and you rewrite the copy in one content file to match. You can extend the library to the teas you actually keep on the shelf.
+### Which teas are included in the loose-leaf library?
+The Gongfu Tea Brewing Timer App includes an 8-Cultivar Loose-Leaf Library: High-Mountain Oolong, Aged Raw Puerh, Wuyi Rock Oolong, Silver Needle White, Dragonwell Green, Sun-Moon Black, Charcoal Tieguanyin and Jasmine Pearl. You set which cultivar loads first with the DEFAULT_TEA variable, and you can rewrite the library copy in the content file.
 
-### Can I use the Gongfu Tea Brewing Timer App for a tea shop or client project?
-The Gongfu Tea Brewing Timer App is a Pro template. Pro membership shows the full prompt to members, includes the source code of the demos, and covers commercial and client use. Free prompts and DESIGN.md files are for personal, non-commercial use under CC BY-NC 4.0. A tea shop could rebrand the app, swap in its own cultivars and link the journal to its own tasting program.
+### What should I change first to make this tea timer my own app?
+Start with the BRAND variable to name your tea ritual app, then set DEFAULT_TEA and DEFAULT_VESSEL so the app opens on your house tea and usual gaiwan. Rewrite the cultivar library copy in the content file to match your teas, and adjust the Gongfu and Western infusion schedules if your steeping method differs.
 
 ### How do I build a gongfu tea brewing timer app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add gongfu-tea-brewing-timer-app, replace [BRAND], [DEFAULT_TEA] and [DEFAULT_VESSEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add gongfu-tea-b
 The GaiwanNote — Gongfu Tea Steep Timer PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Gongfu Tea Brewing Timer App template use?
-Gongfu Tea Brewing Timer App is a single-page website template tailored for utility and food drink, built with Tailwind CSS, React and Vite and tactile sound and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Gongfu Tea Brewing Timer App is a single-page website template tailored for utility and food drink, built with React, Tailwind CSS and Vite and tactile sound and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Gongfu Tea Brewing Timer App template free to use?
 Gongfu Tea Brewing Timer App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -16,7 +16,7 @@ The order ticket connects to the same synthetic market as the chart. Market orde
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [Web App](../../types/web-app.md) |
-| Style | [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite + React + TypeScript + Vanilla CSS |
 | Pages | 1 |
@@ -78,27 +78,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A classroom trading exercise: set BRAND to your course desk name, OPENING_CASH to the exercise budget and PRIMARY_ISSUER to the company you want students to study first.
-- A developer prototyping a data-heavy product: keep the synthetic feed in the market adapter and replace the watchlist issuers with the instruments your product will track.
-- A finance club running a paper competition: rename the desk, set the opening cash per member and use the blotter and portfolio view to review each account after the session.
-- A tutorial on order types: keep the default market and write the surrounding lesson around the trade ticket, pending triggers and cancel action students will practice.
+- A finance educator: set BRAND to your course desk, OPENING_CASH to the exercise budget and PRIMARY_ISSUER to the case company students should trade.
+- A developer prototyping a data-heavy product: keep the simulated adapter but swap the issuer universe for your own synthetic instruments and adjust the chart preferences.
+- A trading club: rename the desk, feature a member-chosen fictional ticker and use the blotter to review paper positions together after each session.
+- A product team demoing a market feed: replace the market adapter with your own simulated rules while keeping the watchlist, candles and order ticket layout.
 
 ## FAQ
 
-### How do I change the companies and starting cash in the Stock Trading Dashboard template?
-The Stock Trading Dashboard template keeps its editorial content in one content module, so you edit four values there: BRAND sets the desk name, OPENING_CASH sets the starting balance in USD, and PRIMARY_ISSUER with PRIMARY_SYMBOL set the company and ticker that are active on first paint. The default desk is Rivetline Desk with Veylan Foundry (VYL.X7) and 24500 in opening cash. After changing any of them, rewrite the headlines and labels that mention the old names so the copy still matches.
+### How do I change the companies on the watchlist in the Stock Trading Dashboard?
+The Stock Trading Dashboard template seeds its watchlist from the content configuration, with Veylan Foundry (VYL.X7) as the featured issuer set by PRIMARY_ISSUER and PRIMARY_SYMBOL. To use your own fictional companies, edit the issuer universe in the content module and update the featured issuer and symbol variables. The simulated feed and execution rules stay in one replaceable market adapter, so the watchlist will populate from your new names while the chart, order book and ticket keep working.
 
-### Can I use the Stock Trading Dashboard template with real market data instead of the simulated feed?
-The Stock Trading Dashboard template ships with a simulated market only, and its prompt asks for no backend and no external APIs. The seeded data generation, feed ticks and execution rules sit in one replaceable market adapter file, so the interface can stay intact when the underlying model changes. Swapping in a real feed means writing your own adapter that returns the same shapes for quotes, candles and fills. The demo is labeled Simulated, not financial advice and should keep that notice.
+### Can I use the Stock Trading Dashboard template to teach a class about order types?
+Yes. The Stock Trading Dashboard template is built for students experimenting with order types and for developers prototyping a desk around a local market feed. A teacher can set OPENING_CASH to a starting balance, let learners place market and pending orders against the synthetic market, and show how a pending order carries a visible trigger, remaining buying power and a cancel action. The workspace keeps the notice Simulated, not financial advice, which suits classroom exercises without a brokerage account.
 
-### What can a student actually do in this paper trading workspace?
-A student can pick one of six imaginary companies from the watchlist, read its candles and order book, and inspect an individual candle for open, high, low and close. Timeframes move through the price history, and a moving average, volatility bands or a momentum plot can sit over the chart. The order ticket places market orders that fill at the quoted side and pending orders with a visible trigger, remaining buying power and a cancel action. The account blotter and portfolio view show positions and cash moving with the tape.
+### How do I change the starting cash and desk name in the Stock Trading Dashboard?
+Set OPENING_CASH to your starting dollar amount and BRAND to your desk name in the content configuration. The Stock Trading Dashboard template seeds the account on first use, so clear the saved account snapshot in your browser storage after changing OPENING_CASH if you want to see the new balance rather than the stored one. The featured company and ticker are controlled separately by PRIMARY_ISSUER and PRIMARY_SYMBOL.
 
-### Does the Stock Trading Dashboard save my orders when I refresh the page?
-The Stock Trading Dashboard template persists a versioned account and feed snapshot in the browser's local storage, including pending orders, fills, the selected symbol and chart settings. Refreshing brings back the account, open instructions and saved chart preferences. Seeding happens only on first use, and the template recovers from malformed storage rather than breaking. Because the snapshot lives in the browser, clearing site data resets the desk to its opening state.
+### Does the Stock Trading Dashboard save orders and chart settings when I refresh?
+The Stock Trading Dashboard template persists a versioned account and feed snapshot in localStorage, including pending orders, fills, the selected symbol and your chart settings. Refreshing the page brings back the account, open instructions and saved chart preferences. The template seeds data only on first use and recovers from malformed storage, so a corrupted snapshot does not leave the workspace blank.
 
-### Which AI coding tools built the Stock Trading Dashboard demos, and can I use a different model?
-The Stock Trading Dashboard template has five live demos: GPT-6.2 Astra in Codex, Gemini 4 Neon in Antigravity, MiniMax M4 in MiniMax Code, Kimi K3.1 Pro in Kimi Code and GLM-5.4 in ZCode. The published prompt is written to be handed to any AI coding agent, including Claude Code, Cursor, GitHub Copilot and Windsurf, so you can run it in whichever tool you already use. Comparison pages on VibeFather show how the same prompts came out across models.
+### How do I place and cancel a paper order in the Stock Trading Dashboard?
+Pick a watchlist row to bring its candles, order book and trade ticket into focus, then submit an order from the ticket. Market orders fill at the quoted side of the simulated market, while a pending order shows its trigger, remaining buying power and a cancel action. The account blotter beneath the chart updates as the feed advances, so you can watch open positions move with the tape and see cash against invested value in the portfolio view.
 
 ### How do I build a stock trading dashboard template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add stock-trading-dashboard, replace [BRAND], [PRIMARY_ISSUER], [PRIMARY_SYMBOL] and [OPENING_CASH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.

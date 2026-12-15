@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A book club organizer: set [BRAND] to your club name, rename the bookshelf tabs to monthly picks, and use margin notes to record discussion points for each passage.
-- A nonfiction author or researcher: keep the Highlight Quote Capture modal but relabel the four highlighter tags to source types and export the Markdown file into your research notes.
-- A reading teacher or tutor: set [DAILY_GOAL] to a class page target, use [READER_NAME] per student copy, and check the 12-week streak heatmap to see reading habits.
-- An indie builder shipping a habit app: keep the zero-bezel mobile PWA layout and localStorage persistence, then change the four dock tabs to your own tracking categories.
+- A book club organizer: set [BRAND] to the club name, [READER_NAME] to the current pick's lead reader, and use the Highlights tab to collect passages members want to discuss.
+- A classroom teacher: set [DAILY_GOAL] to the class reading target and [STREAK_LABEL] to the term, then use bookshelf tabs for assigned, finished and wish-list titles.
+- A nonfiction researcher: keep [BRAND] as your own reading desk, tag quotes by source with the four highlighter colors and export the Markdown file into your notes.
+- An indie PWA builder: replace the sample books with your own library, change [BRAND_SLUG] for the export filename, and use the 12-week heatmap as the retention screen for a new reading app.
 
 ## FAQ
 
-### How do I capture a book quote with a page number and margin note in the Reading Log & Book Highlights App?
-The Reading Log & Book Highlights App opens a Highlight Quote Capture modal where you paste the passage, enter the page number, pick one of four highlighter tags (Amber, Sage, Crimson or Slate) and add a personal margin note. Saved quotes go into the Highlights tab, are searchable across all books, and persist in localStorage so they survive a reload.
+### How do I add a wine club signup to a winery website built with AI?
+The Reading Log & Book Highlights App template does not include a wine club signup, so you would add that section to the prompt before building. Ask the AI agent to place a signup form on the Reading tab or a new tab, and decide where submissions go, since the template persists everything in localStorage with no backend. For a winery site, pair it with a template that already has a form, or have the agent write the signup as a local list you export.
 
-### Can I export my book highlights as Markdown from this reading app?
-Yes. The Reading Log & Book Highlights App has a one-click Markdown Highlights export that downloads or copies every saved quote as clean Markdown, with the filename built from the [BRAND_SLUG] variable. The export includes the passage, page number, highlighter tag and your margin note, so you can paste the file into a notes app or a reading journal.
+### How do I change the daily reading goal, reader name and streak label in the Reading Log & Book Highlights App?
+The Reading Log & Book Highlights App template exposes four text variables in its prompt: [BRAND] for the app name, [READER_NAME] for the greeting in the top bar, [DAILY_GOAL] for the target shown in the daily reading ring, and [STREAK_LABEL] for the habit badge in the header. Replace them with your own values and rewrite every headline and label that mentions the defaults, keeping the same length and tone.
 
-### How does the 12-week reading streak heatmap work in the Reading Log & Book Highlights App?
-The Reading Log & Book Highlights App draws a 12-Week Daily Reading Streak Heatmap as an SVG, filling each day from the reading session history stored in localStorage. Logging pages with the +10, +25 or Custom Page buttons marks the day, and the header habit badge shows the [STREAK_LABEL] value. All history stays in the browser, with no backend or account required.
+### Can I export my book highlights from the Reading Log & Book Highlights App as Markdown?
+The Reading Log & Book Highlights App template includes a one-click Markdown highlights export, and the filename uses the lowercase [BRAND_SLUG] value. Captured quotes carry a page number, a color highlighter tag from Amber, Sage, Crimson or Slate, and a personal margin note, and all of it is saved in localStorage. The export is real, so you can copy or download your quotes and keep them outside the app.
 
-### Can I use the Reading Log & Book Highlights App as a base for a book club or reading journal product?
-The Reading Log & Book Highlights App is a Pro template, so its full prompt and demo source code come with Pro membership. You can set [BRAND], [BRAND_SLUG], [READER_NAME], [DAILY_GOAL] and [STREAK_LABEL] for your own book club or journal, then extend the bookshelf tabs, quote capture and Markdown export from the existing sections. Commercial and client work needs Pro.
+### Does the Reading Log & Book Highlights App template work for a book club or a classroom reading tracker?
+The Reading Log & Book Highlights App template suits a book club or classroom because it already tracks a Now Reading shelf, one-tap page logging with remaining-time estimates, bookshelf tabs for Reading, Finished and Want to Read, a 12-week streak heatmap and search across saved quotes. Set [BRAND] to the club or class name, [READER_NAME] to the member, and adjust [DAILY_GOAL] and [STREAK_LABEL] to match the group's reading pace.
 
-### What should I change first when customizing the Reading Log & Book Highlights App template?
-Start with the variables in the content file: [BRAND] for the app name, [BRAND_SLUG] for the Markdown export filename, [READER_NAME] for the greeting, [DAILY_GOAL] for the reading ring target and [STREAK_LABEL] for the header badge. Then review the default bookshelf entries and sample quotes so the Reading, Finished and Want to Read tabs reflect your own library.
+### How do I capture a highlight quote with a color tag and margin note in the Reading Log & Book Highlights App?
+The Reading Log & Book Highlights App template opens a tactile Highlight Quote Capture modal where you enter the quote, the page number, a color highlighter tag (Amber, Sage, Crimson or Slate) and a personal margin note. Saved highlights appear in the Highlights tab and are searchable across all books. Everything is stored in localStorage, so the notes stay on the device until you export them as Markdown.
 
 ### How do I build a reading log & book highlights app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add reading-log-book-highlights-app, replace [BRAND], [BRAND_SLUG], [DAILY_GOAL] and [READER_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add reading-log-
 The FolioMark — Personal Reading & Highlights PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Reading Log & Book Highlights App template use?
-Reading Log & Book Highlights App is a single-page website template tailored for productivity and habit tracker, built with Tailwind CSS, React and Vite and micro-interactions, local storage and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Reading Log & Book Highlights App is a single-page website template tailored for productivity and habit tracker, built with React, Tailwind CSS and Vite and micro-interactions, local storage and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Reading Log & Book Highlights App template free to use?
 Reading Log & Book Highlights App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -13,7 +13,7 @@ This is a single-page launch site for a physical product that plays like a short
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
-| Effects | Scroll Animation, Parallax, Text Animation |
+| Effects | Scroll Animation, Text Animation, Parallax |
 | Stack | Vite 5 + vanilla TypeScript + Tailwind CSS 3.4 + gsap + lenis + lucide |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -92,27 +92,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An electric scooter maker: set BRAND and PRODUCT to your model, keep the six-scene structure and swap the bike images for studio shots of the scooter from four angles.
-- An audio gear brand launching headphones: change PRODUCT_TYPE to over-ear headphones, rewrite the range and charge captions as battery and driver specs, and keep the sticky preorder panel.
-- A kitchen appliance startup: use the pinned scenes for dough, heat and finish shots of your machine, set PRICE and DEPOSIT, and rewrite the FAQ answers around shipping and returns.
-- A designer pitching a hardware client: keep the dark cinematic look, set BRAND to the client's name and use the four-color swatches to show the product's actual colorways.
+- An electric scooter startup: set PRODUCT to your model, PRODUCT_TYPE to electric scooter, and replace the six bike images with shots of your deck, stem and wheels.
+- A direct-to-consumer audio brand: keep the six scenes but swap the bike for headphones photographed from four angles, and set PRICE and DEPOSIT to your launch terms.
+- A kitchen appliance maker: change PRODUCT_TYPE to stand mixer or espresso machine and rewrite the counting specs to cover wattage, capacity and warm-up time.
+- A hardware founder without a photographer: use the reveal scene's four-angle turn as the place to show your product's key details, and keep the captions short and factual.
 
 ## FAQ
 
-### What does the Cinematic Scroll Product Story template include on the page?
-The Cinematic Scroll Product Story template is a single-page launch site with six full-bleed scenes that pin and crossfade as you scroll: a dusk ridge road, a wet city street, a range scene with a route drawn across a contour map, a climb with a dot on an elevation profile, a night scene of streaking lights, and a final reveal that turns the product through four angles. Below that sits a preorder panel with four colors, frame sizes and a refundable deposit, plus an FAQ. Captions type in, specs count up and each scene carries two or three parallax layers.
+### What does the Cinematic Scroll Product Story template include?
+The Cinematic Scroll Product Story template is a single-page launch site with six pinned, full-bleed scenes: a ridge road at dusk, a wet city street, a range scene where a route draws across a contour map, a climb with a dot riding an elevation profile, a night scene of streaking lights and a final reveal that turns the bike through four angles. Letterboxed captions type in, specs count up, and a sticky preorder panel lets visitors pick a color and frame size.
 
-### How do I change the bike in the Cinematic Scroll Product Story to a different product?
-Set PRODUCT_TYPE to the lowercase phrase for what you sell, then replace the six images with your own shots from several angles. The prompt rewrites every caption, spec and FAQ answer to match the new product type, and BRAND, PRODUCT, PRICE and DEPOSIT carry through the wordmark, headlines, preorder panel and confirmation. The template keeps the bike images by default, so a scooter, audio gear or kitchen machine needs its own photography first.
+### How do I change the product name, brand, price and deposit in this template?
+Set BRAND, PRODUCT, PRODUCT_TYPE, PRICE and DEPOSIT in the content file. The Cinematic Scroll Product Story prompt rewrites every caption, spec line, FAQ answer and the monthly price (PRICE divided by 24, rounded up) to match your values. PRODUCT_TYPE is the lowercase phrase for what the product is, and the default bike images suit a bicycle; for another product, replace the six images with your own.
 
-### How does the preorder panel in the Cinematic Scroll Product Story work?
-The preorder panel stays in view while you choose one of four colors, which recolors the product image, pick a frame size and reserve with a refundable deposit. The choice is remembered in the browser and nothing is sent to a server, so the template has no payment step. To take real reservations you connect the reserve button to your own checkout or mailing list after building.
+### Can I use the Cinematic Scroll Product Story for a client project or a commercial launch?
+Commercial and client use of the Cinematic Scroll Product Story needs Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this is a Pro template: its brief, stack and variables are public and the full prompt and demo source code come with Pro membership.
 
-### Can I use the Cinematic Scroll Product Story for a client's product launch?
-Commercial and client use of the Cinematic Scroll Product Story needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### How does the preorder panel work and where does the reservation go?
+The preorder panel stays in view while a visitor chooses one of four colors, which recolor the bike image, and picks a frame size before reserving with a refundable deposit. The choice is remembered in the browser and nothing is sent, so the Cinematic Scroll Product Story template has no backend. To take real reservations, connect the reserve button to your own checkout or form.
 
-### What should I change first in the Cinematic Scroll Product Story template?
-Start with the five variables: BRAND, PRODUCT, PRODUCT_TYPE, PRICE and DEPOSIT. The default story follows the Arc 7 bike from Corvel, so a new brand and product name ripple through the wordmark, the huge Scene 01 headline, the four-angle reveal, the preorder panel and the title. Then rewrite the captions and spec numbers to match your product, and check the deposit amount appears correctly in the confirmation and the FAQ.
+### What should I change first to make this launch page my own?
+Start with the five variables: BRAND, PRODUCT, PRODUCT_TYPE, PRICE and DEPOSIT. Then rewrite the six scene captions, the counting specs and the FAQ answers so they describe your product, and swap the six full-bleed images for your own shots. The Cinematic Scroll Product Story template keeps all copy and image paths in one content file, so the swap happens in one place.
 
 ### How do I build a cinematic scroll product story website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add cinematic-scroll-product-story, replace [BRAND], [PRODUCT], [PRODUCT_TYPE] and [PRICE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -121,7 +121,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add cinematic-sc
 The Electric gravel bike case was built by MiniMax M4 in MiniMax Code; the Electric commuter bike case was built by GLM-5.4 in ZCode; the Electric commuter bike case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Electric gravel bike case was built by Kimi K3.1 Pro in Kimi Code; the Electric commuter bike case was built by Claude Opus 5.5 in Claude Code; the Electric gravel bike case was built by Claude Sonnet 5.5 in Claude Code; the Electric commuter bike case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Cinematic Scroll Product Story website template use?
-Cinematic Scroll Product Story is a single-page website template tailored for product launches and selling online, built with GSAP, Tailwind CSS and Plain HTML and scroll animation, parallax and text animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Cinematic Scroll Product Story is a single-page website template tailored for product launches and selling online, built with GSAP, Tailwind CSS and Plain HTML and scroll animation, text animation and parallax. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Cinematic Scroll Product Story website template free to use?
 Cinematic Scroll Product Story is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

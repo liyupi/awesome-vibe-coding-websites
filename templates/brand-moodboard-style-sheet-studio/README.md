@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A freelance brand designer: set BRAND to your studio name and replace the three starter presets with the directions you pitch most often.
-- An agency art director: set CLIENT_BRAND and CLIENT_TAGLINE to a live prospect and save one direction per concept in the drawer.
-- A packaging studio: lean on the texture chips and swatch strip to show material and color direction before any mockup is made.
-- A founder aligning a team: use the Brand Voice sliders to settle tone in one meeting, then export the board as a shared PNG.
+- A freelance brand designer: set CLIENT_BRAND and CLIENT_TAGLINE to the prospect, pick a DIRECTION_LABEL, and export the 2x PNG as the pitch attachment.
+- A creative agency art director: use the Saved Directions drawer to hold three competing directions for one client, then print each as a landscape PDF for the review meeting.
+- A founder aligning a team: keep the four brand voice sliders as the discussion tool and share the 16:9 board so everyone agrees on restraint, heritage, warmth and tone before design starts.
+- A packaging or interiors studio: choose the Warm Botanical Apothecary starter kit, swap the five swatches to your material palette and use the texture chips to show paper, brass and linen finishes.
 
 ## FAQ
 
-### How do I export a client moodboard as PNG or PDF from this template?
-The Brand Moodboard Style Sheet Studio has two export buttons in the top bar. Export 2x PNG renders the live 16:9 board at 2560x1440 through an offscreen canvas, so it works offline. Print / Save PDF uses a landscape print stylesheet sized for a single 16:9 page. Change the client brand, palette and typography first, then export the finished direction.
+### What does the Brand Moodboard Style Sheet Studio template actually include?
+The Brand Moodboard Style Sheet Studio template is a single-page studio that opens into a split-screen desk. The left rail holds an identity editor, five hex color swatches with automatic WCAG AA and AAA contrast badges, three font pairings, six tactile texture chips, four brand voice sliders and a local image uploader. The right side shows a live 16:9 presentation board with brand lockup, color strip, type specimen, material tiles and a mini UI component preview.
 
-### Can I pitch several brand directions to one client and keep them saved?
-Yes. The Brand Moodboard Style Sheet Studio starts with three direction presets: Quiet Editorial Luxury, Swiss Industrial Tech and Warm Botanical Apothecary. Each saved direction is stored in the browser through localStorage and listed in the Saved Directions drawer. Duplicate a preset, rename the direction title, adjust the swatches and sliders, then save again to compare directions side by side.
+### Can I export the moodboard as a PNG or PDF for a client pitch?
+Yes. The Brand Moodboard Style Sheet Studio template has an Export 2x PNG button that renders the live 16:9 board at 2560x1440 through an offscreen canvas, so the file works offline with no taint issues. A separate Print / Save PDF button uses a landscape print stylesheet sized 16in by 9in, so the single board prints cleanly as a one-page client leave-behind.
 
-### How does the WCAG contrast checking work on the color swatches?
-The Brand Moodboard Style Sheet Studio shows five editable hex swatches, each with an automatic WCAG AA or AAA contrast badge and a proportional ratio slider. As you change a hex value, the badges recalculate so you can see whether text on that color stays readable. Use the badges to keep a client palette accessible before you export the board.
+### How do I change the starter brand directions to match my own client?
+Set CLIENT_BRAND and CLIENT_TAGLINE in the content file to your client's name and positioning line, and set DIRECTION_LABEL to the direction you are pitching. Then edit the five hex swatches, pick one of the three font pairings, choose a texture chip and move the four voice sliders. The 16:9 board updates on every tweak, and you can save the direction to the localStorage drawer.
 
-### Can I upload my own mood images into the style sheet?
-The Brand Moodboard Style Sheet Studio includes an optional local image uploader in the Brand Voice & Mood tab. It reads files in the browser with FileReader and places them as mood tiles on the 16:9 board, so nothing is sent to a server. Uploaded images also appear in the exported PNG. Keep files reasonably small so the board stays quick to edit.
+### Can I use the Brand Moodboard Style Sheet Studio template for paid client work?
+The Brand Moodboard Style Sheet Studio template is a Pro template. Pro templates show the brief, stack and variables publicly, while the full prompt and the source code of the demos come with Pro membership. Commercial and client use needs Pro, so pitching a paid client direction with this studio fits the Pro terms.
 
-### What should I change first to rebrand the studio for my own design practice?
-Set BRAND to your studio name, STUDIO_EMAIL to your desk address and the three starter direction labels to the pitches you actually sell. Then edit CLIENT_BRAND, CLIENT_TAGLINE and DIRECTION_LABEL so the default board reads as a real example. The font pairings, texture chips and voice sliders stay as described, so only the copy and defaults need rewriting.
+### How do I add my own texture or mood images to the style sheet board?
+The Brand Moodboard Style Sheet Studio template includes a local FileReader uploader in the Brand Voice & Mood tab. Pick an image from your machine and it appears as a mood tile on the 16:9 board without sending anything to a server. The export step also draws uploaded local images into the 2560x1440 PNG, so the file matches what you see on screen.
 
 ### How do I build a brand moodboard style sheet studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add brand-moodboard-style-sheet-studio, replace [BRAND], [CLIENT_BRAND], [CLIENT_TAGLINE] and [DIRECTION_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add brand-moodbo
 The TactileBoard — Editorial Luxury case was built by MiniMax M4 in MiniMax Code; the FormaSheet — Swiss Industrial Kit case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Brand Moodboard Style Sheet Studio website template use?
-Brand Moodboard Style Sheet Studio is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Brand Moodboard Style Sheet Studio is a single-page website template tailored for showcasing work and lead generation, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Brand Moodboard Style Sheet Studio website template free to use?
 Brand Moodboard Style Sheet Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

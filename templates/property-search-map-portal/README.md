@@ -61,27 +61,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent brokerage: set BRAND and CITY to your market, swap the forty seed listings for your own inventory and point the tour form at AGENT_NAME.
-- A rental search startup: keep the split list and map, relabel price pins as monthly rent and replace the mortgage estimate with a deposit and utilities breakdown.
-- A new-build developer: use the six neighbourhoods for your phases, replace price history with release dates and turn school cards into amenity and transport cards.
-- A buyer's agent: keep saved searches and the tour form, set AGENT_NAME to the agent who runs viewings and rewrite the copy for a single-client home search.
+- An independent brokerage: set [BRAND] to your firm, [CITY] to your market and [AGENT_NAME] to the agent running tours, then load your own listings and photos.
+- A property startup launching in one city: keep the map and filters, swap the six neighbourhoods for your districts and rewrite the headline copy for your launch area.
+- A relocation service: keep the school and commute cards, change the copy to speak to people moving in, and link the tour form to your consultation calendar.
+- A developer building a listings product: use the URL-synced filters and saved searches as the starting behaviour, then replace the seed data with your own feed.
 
 ## FAQ
 
-### How does the map on the Property Search Map Portal template work without a map service?
-The Property Search Map Portal draws its map as one inline SVG: sand blocks, white streets, a water band, three park shapes and neighbourhood labels, with coral price pins placed by each listing's coordinates. Pan and zoom move a single group and are clamped so the map cannot be dragged away. Clicking a pin opens a preview card, and hovering a listing card lifts its pin.
+### How does the map on the Property Search Map Portal work without a map service?
+The Property Search Map Portal draws its map entirely in code as one inline SVG: sand blocks, white streets, a water band, three park shapes and neighbourhood labels, with coral price pins positioned by each listing's coordinates. Pan and zoom move a single group and are clamped so the map cannot be dragged away. Pins cluster when zoomed out, and clicking one opens a preview card above it. No external map provider or API key is involved.
 
-### Can visitors share or bookmark a search on a property portal built with this template?
-Yes. The Property Search Map Portal writes filters for price, beds, type, neighbourhood and sort into the URL, so any search can be bookmarked, shared or saved by name and applied again later. Saved homes and saved searches persist in the browser. The template has no backend, so a shared link carries the filters, not a stored account.
+### Can I share or bookmark a property search with its filters applied?
+Yes. Every filter on the Property Search Map Portal, including price, beds, type, neighbourhood and sort order, is written into the URL, so any search can be bookmarked, pasted into a message or saved by name and applied again later. Saved homes and saved searches persist in the browser under a key built from your portal name, so a returning visitor finds their shortlist where they left it.
 
-### What should I change first to make the Property Search Map Portal template my own brokerage site?
-Set BRAND, CITY and AGENT_NAME in the content file, then replace the forty fictional listings and the photographs from the single bright shoot with your own. Copy, filter options, tour slots and form labels all live in typed content and data files, so you can rewrite headlines and labels without touching components. Layout, palette and motion stay as described.
+### What does a listing page on the Property Search Map Portal include?
+Each listing page on the Property Search Map Portal has a photo gallery, the property facts, a price history chart drawn as inline SVG, school and commute cards, and a mortgage estimate with sliders for down payment and rate. Homes can be saved from the listing, and a tour request form with time slots ends the page, naming the agent who runs the tours.
 
-### Does the Property Search Map Portal template include a mortgage estimate and tour request form?
-The Property Search Map Portal listing page includes a mortgage estimate with sliders for down payment and rate, computed by a pure function in the template. Each listing also has a photo gallery, the facts, a price history chart, school and commute cards, and a save action. A tour request form with time slots, run by the named agent, ends the page.
+### How do I put my own listings and city into the Property Search Map Portal?
+Change the portal name, city and agent in the content file, then replace the forty fictional listings and their photographs in the seed data with your own. All copy, filter options, tour slots and form labels live in typed content and data files, so components never hard-code text. Keep your photographs to one bright, airy shoot with no house numbers or signs, and the layout, palette and motion stay as described.
 
-### Can I use the Property Search Map Portal template for a client's real estate website?
-Commercial and client use of the Property Search Map Portal needs Pro. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### Is the Property Search Map Portal suitable for an independent brokerage or a listings startup?
+The Property Search Map Portal is built for independent brokerages and property startups that want a search experience without a map service, and for developers building a listings product. It covers the two things visitors actually do: scan a list and look at a map. Forty fictional listings across six neighbourhoods give the list real density, and the tour request form and saved homes turn browsing into enquiries. Commercial or client use needs Pro.
 
 ### How do I build a property search map portal website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add property-search-map-portal, replace [BRAND], [CITY] and [AGENT_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -90,7 +90,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add property-sea
 The Rivermont home search case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Bayport home search portal case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Property Search Map Portal website template use?
-Property Search Map Portal is a 3-page website template tailored for data & metrics and lead generation, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Property Search Map Portal is a 3-page website template tailored for lead generation and data & metrics, built with React, Tailwind CSS and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Property Search Map Portal website template free to use?
 Property Search Map Portal is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

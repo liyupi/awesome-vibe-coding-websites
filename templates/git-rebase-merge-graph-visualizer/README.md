@@ -49,27 +49,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A platform engineering team: set the brand and repository to your own service, then seed the starting branch with a realistic divergence so new hires rehearse rebase on familiar code.
-- A computer science lecturer: keep the five scenarios as lab exercises and rewrite each challenge description to match your course's Git syllabus and grading rubric.
-- A developer advocate running live streams: set the repository name to the project you are demoing and use the CLI bar so viewers can follow every typed command on screen.
-- An engineering manager writing onboarding docs: link the Reflog panel walkthrough from your internal Git guide so new joiners see how lost commits are recovered.
+- For a computer-science course: set BRAND to your course name and DEFAULT_REPO to the project students build in class, then assign the five scenarios as graded exercises.
+- For a team onboarding page: set DEFAULT_REPO to your real repository name and DEFAULT_BRANCH to your branching convention, then use the reflog panel to walk new hires through recovery.
+- For a developer-education channel: set BRAND to your channel and record screen captures of each scenario, using the Commit Inspector to explain parent links and fresh SHAs.
+- For a bootcamp workshop: set DEFAULT_BRANCH to a hotfix-style name and run the Hotfix Cherry-Pick and Recover Lost Commit scenarios as a paired exercise between two learners.
 
 ## FAQ
 
 ### What Git operations can I actually run in the Git Rebase Merge Graph Visualizer?
-The Git Rebase Merge Graph Visualizer runs commit, branch, checkout, merge --no-ff, rebase, cherry-pick, squash and reset --hard inside an in-memory commit graph. You trigger each one from tactile buttons or by typing real commands into the CLI bar, and the SVG rails, HEAD pointer and SHA badges update as the graph changes. Rebase produces fresh SHA hashes and dashed ghost links to the orphaned originals.
+The Git Rebase Merge Graph Visualizer runs real graph operations: commit, branch, checkout, merge --no-ff, rebase, cherry-pick, squash and reset --hard. You trigger them with tactile buttons or by typing commands into the live CLI bar, such as git commit -m, git checkout -b, git merge, git rebase, git cherry-pick and git reset --hard. Each action redraws the SVG commit rails, HEAD pointer and SHA badges immediately.
 
-### How does the template show why rebase creates new commit hashes?
-The Git Rebase Merge Graph Visualizer keeps every pre-rebase commit in the graph as a translucent dashed ghost node, then draws the rebased commits on the new rail with brand-new SHA badges. Toggling Show Orphaned makes the old commits reappear, so you can see that the content survived while the identity changed. The Reflog panel lists each step so the before and after sit side by side.
+### How does the template show that rebased commits get new SHA hashes?
+The Git Rebase Merge Graph Visualizer keeps its pre-rebase commits on screen as dashed translucent ghost nodes with their old hashes, while the rebased copies appear on the new branch rail with brand-new SHAs. A Show Orphaned toggle controls those ghost links, so you can see the original commits are still reachable rather than deleted, which is the point most written explanations of rebase fail to make.
 
 ### What are the five scenarios and challenges included in the Git Rebase Merge Graph Visualizer?
-The Git Rebase Merge Graph Visualizer ships five guided exercises: Clean Linear Rebase, 3-Way Merge Diamond, Hotfix Cherry-Pick, Recover Lost Commit via Reflog and Squash Messy WIP Commits. Each one starts from a seeded repository state and asks you to reach a target graph shape, which makes it usable as a classroom exercise or a self-paced drill for developers learning rebase and recovery.
+The Git Rebase Merge Graph Visualizer ships with five interactive scenarios: Clean Linear Rebase, 3-Way Merge Diamond, Hotfix Cherry-Pick, Recover Lost Commit via Reflog and Squash Messy WIP Commits. Each one sets up a repo state and asks you to reach a target graph, so you practice rebase, merge, cherry-pick, squash and reflog recovery against a live commit graph instead of reading about them.
 
-### Can I use the Git Rebase Merge Graph Visualizer to teach a Git workshop or computer science class?
-The Git Rebase Merge Graph Visualizer suits educators because the Commit Inspector and Time-Travel Reflog Panel expose the pointer rewiring that normally stays invisible. You can set the brand, sample repository name and starting branch, then walk a room through a merge diamond or a reflog recovery on one screen. Commercial and client teaching use needs Pro, since free prompts are licensed for personal, non-commercial use only.
+### How do I use the commit inspector and reflog panel to teach Git recovery?
+Click any commit in the Git Rebase Merge Graph Visualizer to open the Commit Inspector, which shows its hash, parents, message and branch origin. The Time-Travel Reflog Panel lists every snapshot from your session and restores any of them in one click. Together they let an educator demonstrate that a reset --hard or a rebase rarely loses work, because the reflog still holds the earlier state.
 
-### How do I rebrand the Git Rebase Merge Graph Visualizer for my own repo or team?
-Set the brand name, the default repository name and the default feature branch in the template's content file, then rewrite the headlines and scenario copy to match. The default sample repository is edge-router-core on a feat/auth-tokens branch, so swapping those for your own service and branch makes the demo read like your team's work. The graph colors, Swiss layout and monospace SHA badges stay as designed.
+### Can I rename the brand, repo and default branch in the Git Rebase Merge Graph Visualizer?
+Yes. The Git Rebase Merge Graph Visualizer uses three variables: BRAND for the workbench name, DEFAULT_REPO for the repository shown in the console header and DEFAULT_BRANCH for the pre-seeded feature branch. Set BRAND to your course or team name, DEFAULT_REPO to a sample project your students recognize and DEFAULT_BRANCH to a feature name that fits, then rewrite the surrounding copy to match.
 
 ### How do I build a git rebase merge graph visualizer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add git-rebase-merge-graph-visualizer, replace [BRAND], [DEFAULT_REPO] and [DEFAULT_BRANCH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add git-rebase-m
 The GraphGit — Interactive Commit DAG & Rebase Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Git Rebase Merge Graph Visualizer website template use?
-Git Rebase Merge Graph Visualizer is a single-page website template tailored for devtools and education, built with Tailwind CSS, React and Vite and svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Git Rebase Merge Graph Visualizer is a single-page website template tailored for devtools and education, built with React, Tailwind CSS and Vite and svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Git Rebase Merge Graph Visualizer website template free to use?
 Git Rebase Merge Graph Visualizer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

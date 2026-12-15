@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo GP or angel syndicate: set BRAND to your name, FUND_SIZE to your vehicle, and replace the nine portfolio companies with your own checks and memo notes.
-- A deep-tech seed fund: rewrite the three thesis pillars for your sectors, keep the filterable directory and memo modals, and update PITCH_EMAIL to your intake inbox.
-- An institutional family office: change HERO_HEADLINE to your mandate, swap partner portraits for your investment committee, and keep the essay library for thought leadership.
-- A climate-focused fund: set the Industrial Climate pillar as your lead thesis, replace the portfolio entries with your companies, and link the roles ticker to your portfolio hiring page.
+- A solo GP raising a first fund: set BRAND and FUND_SIZE to your vehicle, replace the nine companies with your current and exited positions, and point PITCH_EMAIL at your own inbox.
+- An angel syndicate: keep the thesis ledger but rewrite the three pillars around your sectors, and add your deal leads as partner profiles with their own studio portraits.
+- A deep-tech seed fund: use CITIES for your research hubs, swap the founder essays for technical write-ups from your portfolio, and keep the stage filters at Pre-Seed and Seed.
+- A family office venture arm: set HERO_HEADLINE to your mandate, replace the open roles ticker with co-investment notes, and route the pitch form to your investment committee.
 
 ## FAQ
 
-### What sections come with the Venture Capital Angel Fund Website template?
-The Venture Capital Angel Fund Website template is a single-page editorial site with a full-bleed hero photograph of the firm's reading room, an investment manifesto with fund metrics, a three-pillar thesis ledger covering Developer Infrastructure, Industrial Climate and Bio-Computing, a filterable portfolio directory of nine fictional companies, partner profiles with studio portraits, a founder essay library with reading-time badges, an open portfolio roles ticker and a structured pitch submission form.
+### What sections does the Venture Capital Angel Fund Website template include?
+The Venture Capital Angel Fund Website template is a single-page site with a full-bleed editorial hero, an investment manifesto, fund metrics, a three-pillar thesis ledger, a filterable portfolio directory with investment memo modals, partner and team profiles, a founder essay library with reading-time badges, open portfolio roles, and a structured pitch submission form. Each section keeps its copy in one content file so you can swap text without touching layout.
 
-### How does the portfolio directory and investment memo work on the Venture Capital Angel Fund Website?
-The Venture Capital Angel Fund Website template includes a filterable portfolio directory where visitors sort nine fictional companies by Sector, Stage (Pre-Seed, Seed or Series A) and Status (Active or Acquired). Clicking any company opens a slide-over Investment Memo modal showing the lead partner, the initial check thesis and milestones. All company entries and memo details live in the fund's content file, so you can replace them with your own portfolio without touching the layout.
+### How do I change the fund name, fund size and office cities in this VC website template?
+Set the BRAND, FUND_SIZE, CITIES, HERO_HEADLINE and PITCH_EMAIL variables in the content file that ships with the Venture Capital Angel Fund Website template. The default copy is written for Alder & Meridian, Fund IV · $140M Seed and San Francisco · Boston · London, so when your values differ, rewrite every headline, paragraph, label and image reference for the same length and tone. Layout, colors, type and motion stay as described.
 
-### Can I use the Venture Capital Angel Fund Website template for a client fund or my own firm?
-The Venture Capital Angel Fund Website template is a Pro template. Its brief, stack and variables are public, and Pro members get the full prompt and the source code of the demos. Commercial and client use requires Pro, while free templates' prompts and every DESIGN.md are available for personal, non-commercial use. You can rebuild the site for a client fund once you have Pro access.
+### Can I use the Venture Capital Angel Fund Website template for a client's fund or angel syndicate?
+Yes, client work needs Pro. The Venture Capital Angel Fund Website template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a commercial fund site built for a client requires Pro.
 
-### How do I set up the pitch submission form on the Venture Capital Angel Fund Website?
-The Venture Capital Angel Fund Website template includes a structured pitch-deck submission form that collects founder name, email, company, sector, target round, deck URL and a two-sentence insight. Submissions are persisted in localStorage with an instant confirmation receipt, so there is no backend to configure. Set PITCH_EMAIL to your fund's inbox in the content file, and the form's confirmation copy will match your brand.
+### How does the pitch-deck submission form work on the Venture Capital Angel Fund Website template?
+The structured pitch intake on the Venture Capital Angel Fund Website template asks for founder name, email, company, sector, target round, deck URL and a two-sentence insight, then shows an instant confirmation receipt. Entries are persisted in the browser's localStorage, so the form is a front-end demo with no backend or external API. To receive real pitches, connect the form to your own inbox or a form service before publishing.
 
-### Which variables do I change first to make the Venture Capital Angel Fund Website my own?
-Start with the five variables in the Venture Capital Angel Fund Website template: BRAND for the fund name, FUND_SIZE for the vehicle summary, HERO_HEADLINE for the investment thesis headline, CITIES for office locations and PITCH_EMAIL for the founder pitch inbox. The default copy is written for Alder & Meridian, so rewrite every headline, paragraph and label to match your fund's tone and thesis while keeping the same length and structure.
+### How do I add my portfolio companies and investment memos to this template?
+The Venture Capital Angel Fund Website template ships with nine fictional companies you can replace. In the content file, edit each company's sector, stage, status, lead partner, initial check thesis and milestones, then keep the filter options for Sector, Stage and Status consistent with your entries. The directory filters and the slide-over investment memo modal read from that same list, so new companies appear without layout changes.
 
 ### How do I build a venture capital angel fund website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add venture-capital-angel-fund-website, replace [BRAND], [FUND_SIZE], [HERO_HEADLINE] and [CITIES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add venture-capi
 The Northstar Harbour Ventures — Deep-Tech Fund case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Alder & Meridian — Early-Stage Seed Fund case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Venture Capital Angel Fund Website template use?
-Venture Capital Angel Fund Website is a single-page website template tailored for showcasing work and generate leads, built with Tailwind CSS, React and Vite and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Venture Capital Angel Fund Website is a single-page website template tailored for showcasing work and generate leads, built with React, Tailwind CSS and Vite and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Venture Capital Angel Fund Website template free to use?
 Venture Capital Angel Fund Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

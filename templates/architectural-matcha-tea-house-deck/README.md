@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A specialty coffee roaster opening a flagship: set BRAND to your roastery, swap the cultivar map for your origin map and replace matcha tin economics with bag and brew-bar volumes.
-- A boutique tea importer pitching retail partners: change HARVEST_NOTE to your garden sourcing line and use the unit economics simulator to model wholesale versus retail tin margins.
-- An architecture studio presenting a hospitality project: keep the Kyoto timber and basalt photography, set BRAND to the client's tea house and rewrite the slides around design fees and build schedule.
-- A hospitality founder raising a seed round: set ROUND_BADGE to your round, HERO_METRIC to your first-store AUV and payback, and use the cultivar map to show where your product is sourced.
+- A specialty coffee roaster opening a flagship cafe: set BRAND to your roastery, swap the matcha photographs for your own, and retune the simulator to espresso and retail bean economics.
+- A boutique hotel group pitching a tea lounge: keep the architectural tone, change HERO_METRIC to your revenue per room, and replace the cultivar map with your property locations.
+- A restaurant group raising for a new concept: set ROUND_BADGE to your round, rewrite the harvest note as your sourcing story, and use the simulator for covers and retail product margins.
+- An independent tea importer seeking distribution partners: change BRAND_SLUG to your domain, swap the flagship rollout slides for wholesale accounts, and keep the origin map for your garden partners.
 
 ## FAQ
 
 ### What is included in the Architectural Matcha Tea House Deck template?
-The Architectural Matcha Tea House Deck template is a 10-slide 16:9 pitch deck for a Kyoto-inspired specialty matcha tea house and retail rollout. It includes 4 real daylight photographs, an interactive Single-Origin Cultivar Map SVG, a live Flagship Tea Bar Cup-Volume and Tin-Retail Unit Economics Simulator, full keyboard controls, speaker notes with a timer, an overview grid, fullscreen mode and single-slide-per-page print PDF export.
+The Architectural Matcha Tea House Deck template is a 10-slide 16:9 deck for a Kyoto-inspired specialty matcha tea house and flagship retail rollout. It includes four real daylight photographs, an interactive Single-Origin Cultivar Map SVG, a live Flagship Tea Bar Cup-Volume and Tin-Retail Unit Economics Simulator, keyboard controls, speaker notes with a timer, an overview grid, fullscreen mode and single-slide-per-page PDF print export.
 
-### How do I change the brand name and harvest note in this matcha deck?
-The Architectural Matcha Tea House Deck template uses five variables: BRAND, BRAND_SLUG, HERO_METRIC, ROUND_BADGE and HARVEST_NOTE. Set BRAND to your tea house name, BRAND_SLUG to your lowercase domain handle for the investor contact email, HARVEST_NOTE to your sourcing and milling line, ROUND_BADGE to your investment memo eyebrow and HERO_METRIC to your lead retail AUV and payback figure. All copy sits in one content file.
+### How do I change the brand name and financial figures in the matcha tea house deck?
+The Architectural Matcha Tea House Deck template uses five variables: BRAND, BRAND_SLUG, HERO_METRIC, ROUND_BADGE and HARVEST_NOTE. Set BRAND to your tea house name, BRAND_SLUG to your domain handle for the investor contact email, HERO_METRIC to your lead retail AUV and payback figure, ROUND_BADGE to your investment memo eyebrow and HARVEST_NOTE to your sourcing and milling subtitle. Then rewrite every headline and label to match.
 
-### Can I use the matcha tea house deck in a real investor meeting?
-The Architectural Matcha Tea House Deck template is a Pro template, so commercial and client use requires Pro access. It is built for consumer hospitality VCs, retail real-estate partners, specialty beverage investors and architectural design leads. The deck ships with speaker notes, a timer and single-slide-per-page print PDF export, so you can present it live and leave a printed or exported copy behind.
+### Can I use the matcha tea house deck for an investor pitch or a client project?
+The Architectural Matcha Tea House Deck template is a Pro template. Pro templates show the brief, stack and variables publicly, and Pro members get the full prompt and the source code of the demos. That makes the deck usable for commercial pitches and client work. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How does the unit economics simulator work in the matcha tea house deck?
-The Architectural Matcha Tea House Deck template includes a live Flagship Tea Bar Cup-Volume and Tin-Retail Unit Economics Simulator. It lets you adjust cup volume and tin retail assumptions and see the store AUV, gross margin and payback math update. The simulator sits alongside the Single-Origin Cultivar Map SVG, so the deck balances architectural imagery with the retail numbers investors ask about.
+### How does the unit economics simulator in the matcha tea house deck work?
+The Flagship Tea Bar Cup-Volume and Tin-Retail Unit Economics Simulator is a live section inside the Architectural Matcha Tea House Deck template. It models cup volume and tin retail economics for the flagship store so investors can see store AUV, stone-milled tin gross margins and four-wall payback math. You adjust the inputs in the deck, and the simulator recalculates the figures shown on the slide.
 
-### How do I export the matcha tea house deck to PDF for investors?
-The Architectural Matcha Tea House Deck template includes a dedicated print stylesheet that hides the interactive controls, modals and speaker notes and prints all 10 slides at exact 16:9 landscape aspect ratio, one slide per page. Use your browser's print dialog and choose save as PDF. The result is a clean leave-behind deck for investor follow-ups.
+### How do I export the matcha tea house deck to PDF for printing?
+The Architectural Matcha Tea House Deck template includes a dedicated print stylesheet. It hides the interactive controls, modals and speaker notes, and prints all 10 slides at exact 16:9 landscape aspect ratio with a page break after each slide. Use your browser's print dialog and choose save as PDF to get one slide per page.
 
 ### How do I build an architectural matcha tea house deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architectural-matcha-tea-house-deck, replace [BRAND], [BRAND_SLUG], [HARVEST_NOTE] and [ROUND_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add architectura
 The Kiri Tea House — Architectural Matcha Rollout case was built by GLM-5.4 in ZCode; the SoraCha Atelier — Single-Cultivar Matcha Bar case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Architectural Matcha Tea House Deck template use?
-Architectural Matcha Tea House Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Architectural Matcha Tea House Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Architectural Matcha Tea House Deck template free to use?
 Architectural Matcha Tea House Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A working anagama potter: set [BRAND] and [KILN_VALLEY] to your studio and ridge, swap the three archive plates for your own fired vessels and keep the studio curve as your firing record.
-- A tea ceremony supplier: keep the Chawan Tea Bowl form as the default, set [VESSEL_BASE] to your bowl price and rewrite the collector desk for wholesale tea room enquiries.
-- An interior architect sourcing ceramics: reframe the storage jar form and archive plates around architectural vessels, and point the viewing desk at project specification requests.
-- A hospitality ceramic curator: rewrite the five-day stoking protocol for restaurant and hotel buyers, and use the allocation dossier as the starting brief for tableware commissions.
+- A single-potter anagama studio: set BRAND to your name, KILN_VALLEY to your ridge, and rewrite the Fired Vessel Archive plates for your own tea bowls and flasks.
+- A tea ceremony gallery or tea house: keep the Chawan Tea Bowl form prominent, adjust VESSEL_BASE to your allocation price, and frame the Kiln Opening Desk as a tasting appointment.
+- An interior architecture studio sourcing vessels: swap HERO_HEADLINE for a commissioning line and describe the Architectural Storage Jar form as a bespoke architectural commission.
+- A hospitality ceramic curator: use the Kiln Allocation Dossier as a volume enquiry, and rewrite the Five-Day Stoking Protocol to explain how restaurant orders are fired and allocated.
 
 ## FAQ
 
-### What does the Anagama Kiln Firing & Ash-Glaze Curve Studio actually let a visitor do?
-The studio lets a visitor pick a vessel form (Chawan Tea Bowl, Tokkuri Pouring Flask or Architectural Storage Jar), a clay body and a kiln chamber zone, then watch a live SVG 110-hour thermal firing and reduction soak curve plus an ash-glaze melt cross-section update. The chosen combination, wall mass, ash-crust depth and firing allocation fee are saved into a Kiln Opening Allocation Dossier kept in the browser's localStorage.
+### What does the interactive Anagama Kiln Firing & Ash-Glaze Curve Studio actually do?
+The Anagama Kiln Firing & Ash-Glaze Curve Studio lets a visitor pick a vessel form (Chawan Tea Bowl, Tokkuri Pouring Flask or Architectural Storage Jar), a clay body and a kiln chamber zone, then plots a live SVG 110-hour thermal firing and reduction soak curve with an ash-glaze melt cross-section. It also shows wall mass in grams, ash-crust in millimetres and a firing allocation fee, and saves the choices into a Kiln Allocation Dossier kept in the browser.
 
-### How do I change the atelier name, kiln valley and starting chawan price in this template?
-The Wood-Fired Stoneware Kiln Atelier template keeps its editable values in one content file. Set [BRAND] to your studio name, [KILN_VALLEY] to your hillside region, [HERO_HEADLINE] to your own line, [VESSEL_BASE] to your starting tea bowl price and [KILN_EMAIL] to your kiln opening desk address. Then rewrite every headline, paragraph, label and image reference to match those values while keeping the layout, colours, type and motion as designed.
+### How do I change the starting chawan price and kiln email in this template?
+The Wood-Fired Stoneware Kiln Atelier template keeps its settings in one content file, so you change VESSEL_BASE for the starting chawan price and KILN_EMAIL for the kiln opening desk address there. BRAND, KILN_VALLEY and HERO_HEADLINE sit alongside them. The prompt asks you to rewrite every headline, paragraph, label and image for your own values, keeping the same length, tone and structure.
 
-### Can I use this kiln atelier template for a real pottery business or a client site?
-The Wood-Fired Stoneware Kiln Atelier template is a Pro template on VibeFather. Commercial and client use needs Pro, which also gives you the full prompt and the source code of the demos. The prompt and every DESIGN.md on free templates are licensed for personal, non-commercial use only. A working potter, a gallery or a hospitality ceramic curator can therefore adapt the template for a paid project once on Pro.
+### Can I use the Wood-Fired Stoneware Kiln Atelier template for a client's pottery studio?
+Commercial and client work needs Pro, and the Wood-Fired Stoneware Kiln Atelier template is a Pro template. Pro members see the brief, stack and variables publicly and get the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so a paid client build needs Pro.
 
-### Which sections and images come with the Wood-Fired Stoneware Kiln Atelier template?
-The Wood-Fired Stoneware Kiln Atelier template is a single landing page built around a sunlit lime-plaster hero with three ash-glazed vessels, the interactive Anagama Kiln Studio and its slide-over Allocation Dossier Drawer, a Three-Plate Fired Vessel Archive, a Five-Day Red-Pine Stoking and Cooling Protocol, and a Kiln Opening and Collector Viewing Desk. It uses six generated photographs, including the hero shelf, red-pine cordwood and the potter's bamboo tools bench.
+### What sections come with the Wood-Fired Stoneware Kiln Atelier landing page?
+The Wood-Fired Stoneware Kiln Atelier template is a single landing page: a lime-plaster hero with three ash-glazed vessels, the Anagama Kiln Firing & Ash-Glaze Curve Studio with its Kiln Allocation Dossier drawer, a Three-Plate Fired Vessel Archive, a Five-Day Red-Pine Stoking & Cooling Protocol, and a Kiln Opening & Collector Viewing Desk. Six studio photographs support the plates and the stoking protocol.
 
-### How do I turn the Kiln Opening desk into real viewing appointments for collectors?
-Point the Kiln Opening and Collector Viewing Desk at your own booking channel: set [KILN_EMAIL] to the address you monitor, then rewrite the desk copy so it invites tea ceremony collectors, interior architects and hospitality curators to request a private kiln-opening viewing. The Allocation Dossier that visitors build in the studio stays in their browser, so ask them to send or paste their chosen form, clay body and chamber zone in the request.
+### How do I add a kiln-opening appointment signup to a wood-fired pottery site built with AI?
+In the Wood-Fired Stoneware Kiln Atelier template, the Kiln Opening & Collector Viewing Desk is the section to adapt: point its enquiry action at KILN_EMAIL and describe the private viewing you offer. The Kiln Allocation Dossier already stores each visitor's vessel form, clay body, chamber zone and allocation fee in localStorage, so you can ask them to include those choices when they write to the kiln desk.
 
 ### How do I build a Wood-Fired stoneware kiln atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add wood-fired-stoneware-kiln-atelier, replace [BRAND], [KILN_VALLEY], [HERO_HEADLINE] and [VESSEL_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add wood-fired-s
 The Kama & Pine — Wood-Fired Kiln case was built by GLM-5.4 in ZCode; the Ash & Flue — Stoneware Atelier case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Wood-Fired Stoneware Kiln Atelier website template use?
-Wood-Fired Stoneware Kiln Atelier is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Wood-Fired Stoneware Kiln Atelier is a single-page website template tailored for showcasing work and lead generation, built with React and Tailwind CSS and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Wood-Fired Stoneware Kiln Atelier website template free to use?
 Wood-Fired Stoneware Kiln Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A custom cabinetry workshop: set [BRAND] to your atelier, [CITY] to your workshop town, and replace the five finishes with your real wood and lacquer samples.
-- A DTC furniture brand selling one shelving line: set [SYSTEM_NAME] to your collection, tune the unit-pricing formulas in the content file, and keep [LEAD_TIME] accurate.
-- An interior design studio pitching built-ins: set [BRAND] to the studio, use the spec sheet export as a client-ready drawing, and swap decor props for your project styles.
-- A vinyl or record shop building a listening-room wall: choose the Vinyl Archive rhythm preset, set column count to your wall width, and label bays for LP storage.
+- A custom cabinetry atelier: set [BRAND] and [SYSTEM_NAME] to your line, replace the five finishes with your real veneers and powder coats, and edit the load rules to your joinery.
+- An interior design studio: keep the dimension sliders and spec sheet, swap the room props for your project references, and use the PNG export in client presentations.
+- A vinyl and record shop: choose the Vinyl Archive rhythm preset as the default, set column count higher, and price the twin-drawer bays for storage.
+- A DTC furniture brand: rewrite [LEAD_TIME] and the itemized pricing formulas to your production schedule, and link the quote area to your mailing list.
 
 ## FAQ
 
-### How do I customize the shelving dimensions in the 3D Modular Shelving Configurator?
-The 3D Modular Shelving Configurator exposes live sliders for width (120–360 cm), height (90–240 cm), depth (30–48 cm), column count (3–6), and shelf rhythm presets such as Architectural Grid, Vinyl Archive, Asymmetric Gallery, and Low Credenza. Drag any slider and the Three.js model rebuilds in real time. To change the default ranges, edit the values in the content file the prompt asks you to keep.
+### Can Claude build a parametric 3D furniture configurator that updates in real time?
+The 3D Modular Shelving Configurator template is a working parametric Three.js configurator built by Claude Fable 5.2 in Claude Code, and the full prompt is published for Pro members. Width, height, depth, column count and shelf rhythm presets rebuild the shelving in real time, and each bay toggles between open shelving, sliding cabinet doors and twin drawers. Other agents such as Codex, Cursor and Windsurf can run the same prompt.
 
-### Can I let customers choose between open shelves, cabinet doors, and drawers in the 3D configurator?
-Yes. In the 3D Modular Shelving Configurator, click any individual shelf bay in the 3D scene to cycle it between Open Bay, Cabinet Door, and Twin Drawers. An 'Animate Doors/Drawers' toggle plays an opening preview so buyers can see how each bay behaves. The prompt keeps these bay states in the content file, so you can change labels or default states without touching the 3D scene code.
+### How do I add a wine club signup or request-a-quote form to a furniture configurator?
+The 3D Modular Shelving Configurator template is a single page with no backend, so the lead capture lives in the quote area. Add your form fields next to the itemized price and lead-time note, then point the submit action at your mailing list or form service. The printable 2D millimeter fabrication spec sheet and the 3D PNG snapshot already give buyers something concrete to send with an enquiry.
 
-### What finishes and materials can buyers preview in the 3D Modular Shelving Configurator?
-The 3D Modular Shelving Configurator includes five procedural PBR finishes: Nordic Birch Plywood with visible ply-edge laminations, Smoked Walnut, Matte Terracotta Clay, Forest Sage Powder-Coat, and Brushed Warm Aluminum. Buyers switch between them in the configurator and the shelving updates immediately. The finish definitions live in the content file, so a furniture brand can rename them or adjust their colors to match a real material palette.
+### What can customers actually change in the shelving configurator?
+Customers drag sliders for width from 120 to 360 cm, height from 90 to 240 cm, depth from 30 to 48 cm and column count from 3 to 6, then pick a shelf rhythm such as Architectural Grid, Vinyl Archive, Asymmetric Gallery or Low Credenza. They click any bay in 3D to cycle open shelving, cabinet doors or twin drawers, switch between five procedural PBR wood and powder-coat finishes, and toggle millimeter dimension overlays and room props.
 
-### How does the 3D Modular Shelving Configurator export a spec sheet or PNG snapshot?
-The 3D Modular Shelving Configurator offers two offline exports: a high-DPI 3D studio PNG snapshot of the configured shelving, and a printable 2D millimeter fabrication spec sheet rendered with Canvas 2D. Both run in the browser with no backend. The spec sheet includes the studio city credit and the system name, so a cabinetry maker can hand it to a workshop or attach it to a customer quote.
+### What do the PNG snapshot and fabrication spec sheet exports give a buyer?
+The 3D Modular Shelving Configurator template exports a high-DPI PNG snapshot of the configured shelving and a printable 2D millimeter fabrication spec sheet, both generated offline in the browser. The spec sheet carries the collection name, the design city and the exact dimensions, so a workshop or interior architect can quote and build from it without re-measuring. Both exports are useful for client sign-off before production.
 
-### Can I use the 3D Modular Shelving Configurator for a client's furniture brand?
-The 3D Modular Shelving Configurator is a Pro template on VibeFather. Pro templates show the brief, stack, and variables publicly, and the full prompt plus source code of the demos come with Pro membership. Commercial and client use requires Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. Every site built from the template is in English.
+### How do I set up the shelving configurator for my own furniture studio?
+Rewrite the brand variables in the content file: set [BRAND] to your studio, [SYSTEM_NAME] to your shelving line, [LEAD_TIME] to your production window and [CITY] to your atelier city. Then adjust the unit-pricing formulas, the structural load rules and the finish definitions to match your materials. The prompt asks you to rewrite every headline, label and paragraph for your values while keeping the layout, type and motion.
 
 ### How do I build a 3D modular shelving configurator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-modular-shelving-configurator, replace [BRAND], [SYSTEM_NAME], [LEAD_TIME] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-modular-s
 The Nordframe — System 01 Studio Wall case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D Modular Shelving Configurator website template use?
-3D Modular Shelving Configurator is a single-page website template tailored for lead generation and selling online, built with Three.js, Tailwind CSS and React and tactile sound, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Modular Shelving Configurator is a single-page website template tailored for lead generation and selling online, built with React, Tailwind CSS and Three.js and tactile sound, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Modular Shelving Configurator website template free to use?
 3D Modular Shelving Configurator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A one-person titanium framebuilder: set BRAND to your name, CITY to your workshop, and replace the alpine photographs with your own finished gravel frames.
-- A steel or stainless framebuilder: change TUBE_SPEC to your alloy and weld process, and edit the finish options in the build specifier to match your paint and polish choices.
-- A bikepacking expedition brand: keep the loaded adventure rig photo, adjust the geometry sliders for taller riders, and rewrite the build tiers around rack and cargo setups.
-- A custom bike fit studio: use the Stack and Reach calculator as a fitting tool, set QUEUE_BADGE to your fitting lead time, and link the weld queue drawer to your booking email.
+- A one-person titanium framebuilder: set BRAND to your name, CITY to your workshop town and QUEUE_BADGE to your real jig slot and waiting weeks.
+- A bike fit studio: keep the Height and Inseam sliders and geometry SVG, replace the weld queue drawer with a fit appointment request form.
+- An expedition bikepacking brand: swap the alpine field photo for your loaded rig and set TUBE_SPEC to the alloy and rack mounts you offer.
+- A metalwork design studio: reuse the macro weld photograph and build specifier to present bespoke furniture or components with weight and price.
 
 ## FAQ
 
-### How does the Stack and Reach geometry calculator work on the titanium gravel bike template?
-The Custom Titanium Gravel Bike Framebuilder template draws an orthographic bicycle frame as an SVG and recalculates Stack, Reach, Wheelbase and Standover as you move the rider Height and Inseam sliders. A rider enters their body measurements, sees the frame drawing and geometry table update live, then carries that fit into the finish and build specifier. No backend is involved; the geometry math runs in the browser.
+### What does the Custom Titanium Gravel Bike Framebuilder template include?
+The Custom Titanium Gravel Bike Framebuilder template is a single-page showcase built around four real studio and alpine photographs of titanium gravel bikes, weld beads and a framebuilding workshop. It includes an interactive orthographic frame geometry CAD SVG that computes Stack, Reach, Wheelbase and Standover from rider Height and Inseam sliders, a tubing finish and complete build specifier showing real-time weight and price, and a frame weld queue allocation drawer saved in the browser.
 
-### Can I change the frame finish and groupset to see the bike weight and price update?
-Yes. The Tubing Finish and Complete Build Specifier lets a visitor pick an anodized finish and build specification, and the template shows real-time weight in kilograms and price in dollars beside the choices. The selections persist in the browser through localStorage, so a returning visitor finds the same finish and build. All copy and options sit in the content file, so you can swap the finish names and build tiers for your own.
+### How do the rider height and inseam sliders change the frame geometry diagram?
+The rider Height and Inseam sliders in the Custom Titanium Gravel Bike Framebuilder template feed directly into the orthographic frame geometry CAD SVG, which recalculates Stack, Reach, Wheelbase and Standover as you move them. The diagram and the technical geometry table update together, so a rider can see how a taller or shorter position changes the frame before choosing a tubing finish or reserving a weld jig slot.
 
-### What is the weld queue reservation drawer and how does it store client requests?
-The Custom Titanium Gravel Bike Framebuilder template includes a client-side Frame Weld Queue Allocation Drawer that saves a visitor's chosen geometry, finish and build in localStorage. The QUEUE_BADGE variable shows the current jig slot and queue position, for example the default Jig Slot #088 with a 12-week purge-weld queue. There is no backend, so reservations stay in that visitor's browser until you connect the drawer to your own booking or email process.
+### Can I use this framebuilder template for a bike shop or workshop that takes client orders?
+Commercial and client use of the Custom Titanium Gravel Bike Framebuilder template needs Pro, which also gives you the full prompt and the source code of the demos. A workshop can set BRAND, CITY and TUBE_SPEC to its own name, region and alloy, then use the build configurator and weld queue drawer as a starting point for taking bespoke frame enquiries from customers.
 
-### Can I use this titanium framebuilder template for a real bike workshop and its clients?
-The Custom Titanium Gravel Bike Framebuilder template is a Pro template, so commercial and client use is covered by Pro access, which also gives you the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. To launch it for a workshop, set BRAND, BRAND_SLUG, CITY, TUBE_SPEC and QUEUE_BADGE, then replace the studio and alpine photographs with your own.
+### How do I change the brand name, city and titanium tubing specification in the template?
+The Custom Titanium Gravel Bike Framebuilder template exposes BRAND, BRAND_SLUG, CITY, TUBE_SPEC and QUEUE_BADGE as variables. Set BRAND to your framebuilder name, CITY to your workshop region, TUBE_SPEC to the alloy and weld process you use, and QUEUE_BADGE to your current jig slot and queue wording. The prompt asks you to keep all copy and image paths in one content file so the text can be swapped without touching the components.
 
-### What should I change first to make this titanium bike template my own brand?
-Start with the five variables: set BRAND to your framebuilder name, BRAND_SLUG for the builder studio email handle, CITY to your workshop region, TUBE_SPEC to your alloy and weld proof, and QUEUE_BADGE to your current jig slot and queue length. Then rewrite the headlines and paragraphs in the content file to match, and swap the four studio and alpine photographs for your own frames and workshop.
+### Which AI coding tools can build a titanium bike framebuilder site from this prompt?
+The two live demos of the Custom Titanium Gravel Bike Framebuilder template were built by Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex. The prompt itself is written for any AI coding agent that can follow a Vite, React, TypeScript and Tailwind brief, including Claude Code, Cursor, Windsurf, GitHub Copilot and Gemini CLI. You can install the template with the npx vibefather add command and adapt it from there.
 
 ### How do I build a custom titanium gravel bike framebuilder website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add custom-titanium-gravel-bike-framebuilder, replace [BRAND], [BRAND_SLUG], [CITY] and [TUBE_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add custom-titan
 The Kestrel Metalworks — Bespoke Titanium Gravel case was built by GPT-6.2 Sol in Codex; the Valkyrie Ti Cycles — Custom 3Al-2.5V Frames case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Custom Titanium Gravel Bike Framebuilder website template use?
-Custom Titanium Gravel Bike Framebuilder is a single-page website template tailored for showcase and luxury craft, built with Tailwind CSS, React and Vite and interactive diagram, micro-interactions and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Custom Titanium Gravel Bike Framebuilder is a single-page website template tailored for showcase and luxury craft, built with React, Tailwind CSS and Vite and interactive diagram, micro-interactions and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Custom Titanium Gravel Bike Framebuilder website template free to use?
 Custom Titanium Gravel Bike Framebuilder is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ A three-pane email client built as a real, working interface rather than a pictu
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
-| Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
@@ -61,27 +61,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A support team's shared inbox: set BRAND to your help desk name, rename the labels to ticket topics and seed the mailbox with customer threads instead of freelance work.
-- A product designer prototyping a messaging UI: keep the three-pane layout, swap the mail fields for chat threads and turn the composer into a message box with attachments.
-- A developer building a mail client: rewrite the adapter against your own API, keep the reducer and screens, and use the seeded mailbox only until the first real sync arrives.
-- A studio showing a client concept: set USER_NAME and USER_ROLE to the client's team, replace the seed with their sample correspondence and label the folders after their projects.
+- A support team lead: set BRAND to your helpdesk name, relabel folders as queues and replace the seeded freelancer mailbox with sample customer tickets and replies.
+- A product designer prototyping a messaging app: keep the three-pane layout, swap the mail labels for chat channels and rewrite the seeded threads as team conversations.
+- A developer building a mail client: point the adapter at your real mail API, keep the reducer actions and adjust the folder and label lists in the content file.
+- A design educator: set USER_NAME and USER_ROLE to a fictional student, seed a semester of sample email and use the shortcuts sheet to teach keyboard-friendly interface patterns.
 
 ## FAQ
 
-### Can I connect the Email Inbox App Interface to a real mail API like Gmail or IMAP?
-Yes. The Email Inbox App Interface stores everything in localStorage behind one adapter file, so a real mail API can replace the storage without touching the interface. You rewrite that adapter to call your mail provider, map its responses to the Thread, Message, Contact, Label and Folder types, and keep the reducer and every screen as they are.
+### What does the Email Inbox App Interface template include out of the box?
+The Email Inbox App Interface template is a single three-pane mail client screen: folders and coloured labels on the left, a dense conversation list in the middle and a threaded reading view on the right. It ships with a seeded mailbox for a fictional freelancer, a split inbox for Primary, Updates and Newsletters, a rich-text composer with attachment chips and scheduled send, live search with filter chips, and a keyboard shortcuts sheet. Dark mode is on by default with a light mode switch.
 
-### What does the seeded mailbox in the Email Inbox App Interface contain?
-The Email Inbox App Interface seeds a busy mailbox for a fictional freelancer, with clients, an accountant, newsletters, receipts and family. The first screen opens with a conversation already in the threaded reading view, folders and coloured labels on the left, and a dense list in the middle split into Primary, Updates and Newsletters, so the interface looks used from the first load.
+### Can I connect the Email Inbox App Interface to a real mail API instead of the sample mailbox?
+Yes. The Email Inbox App Interface template keeps all mailbox state in localStorage behind one adapter file that defines a mail adapter interface, so a real mail API can replace the storage without touching the interface. Data types for threads, messages, contacts, labels and folders are already defined, and the reducer holds every action. Swap the local storage adapter for one that calls your mail service and the screens keep working.
 
-### How do I change the mail service name, mailbox owner and role in this template?
-Set BRAND, USER_NAME and USER_ROLE in the content file, then rewrite the seeded messages in the seed file so they read like that person's mail. BRAND becomes the service name, USER_NAME the mailbox owner and USER_ROLE what they do, shown in the account menu and the signature. The storage key follows the brand name, so the seeded state starts fresh under the new name.
+### How do I change the brand name, mailbox owner and seeded messages in the Email Inbox App Interface?
+Set BRAND, USER_NAME and USER_ROLE to your own values, then rewrite the copy in the content file, which holds interface labels, folder names, labels, contacts and settings. The seeded mailbox lives in a separate seed file, so replace the freelancer's clients, accountant, newsletters, receipts and family threads with your own sample conversations. The brand name also drives the storage key used by the adapter, so change it before you seed new data.
 
-### Does the Email Inbox App Interface include keyboard shortcuts and a composer?
-The Email Inbox App Interface includes a shortcuts sheet listing the single-key commands for moving, archiving, starring, replying and composing. The composer supports rich-text formatting, attachment chips, recipient autocomplete from the contact list, scheduled send and keyboard sending. Scheduled messages sit in an Outbox folder and move to Sent once their time has passed, and drafts can be saved.
+### Does the Email Inbox App Interface template have keyboard shortcuts and search filters?
+The Email Inbox App Interface template includes a shortcuts sheet listing single-key commands for moving, archiving, starring, replying and composing, and the composer supports keyboard sending. Search filters the conversation list live as you type, with chips for attachments, unread state, labels and time. The conversation list also supports unread marks, stars, snooze, selection and bulk actions, so the interface behaves like a mail client people already use.
 
-### How does search and filtering work in the Email Inbox App Interface?
-Search in the Email Inbox App Interface filters the conversation list live as you type, with chips for attachments, unread state, labels and time. The list also supports unread marks, stars, snooze, selection and bulk actions, so you can narrow to a label or a date range and then act on several threads at once. All of it runs on the seeded mailbox in the browser.
+### Can I use the Email Inbox App Interface template for a client project or a product prototype?
+The Email Inbox App Interface template is a Pro template, so commercial and client use needs Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Product designers and front-end developers use it as a believable mail or messaging interface to prototype with.
 
 ### How do I build an email inbox app interface website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add email-inbox-app-interface, replace [BRAND], [USER_NAME] and [USER_ROLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -90,7 +90,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add email-inbox-
 The Brand designer's mailbox case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Motion designer's mailbox case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Email Inbox App Interface website template use?
-Email Inbox App Interface is a single-page website template tailored for data & metrics and developer tools, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Email Inbox App Interface is a single-page website template tailored for data & metrics and developer tools, built with React, Tailwind CSS and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Email Inbox App Interface website template free to use?
 Email Inbox App Interface is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

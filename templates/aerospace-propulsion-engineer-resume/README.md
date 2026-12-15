@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A cryogenic turbopump specialist: set the role title to turbomachinery engineer, swap the campaign matrix rows for pump inducer and bearing test runs, and rewrite the chamber curve labels for pump discharge pressure.
-- A combustion chamber design engineer: keep the telemetry curve, change the specialty line to injector and chamber cooling, and replace the test ledger with your own hot-fire and water-flow campaign entries.
-- A defense R&D propulsion lead: set the location note to on-site cleared work, adjust the executive summary toward program leadership, and filter the matrix to the campaigns cleared for public description.
-- A recent aerospace graduate: use the ATS Print View as the primary mode, shorten the campaign matrix to university test stand work, and keep the plain-text copy tool for application portals.
+- A cryogenic turbopump design engineer: set the specialty to turbomachinery, relabel the campaign matrix rows as rotor test campaigns, and plot pump discharge pressure against speed.
+- A combustion chamber specialist: keep the chamber pressure curve, swap the thrust series for wall temperature and coolant flow, and list injector test articles in the matrix.
+- A defense R&D propulsion lead: change the role title to program engineer, filter the matrix by qualification campaign, and lead the summary with hardware-in-the-loop test authority.
+- A propulsion test stand manager: reframe the dossier around campaign scheduling and instrumentation, using the matrix for stand assignments and the curve for ignition sequence checks.
 
 ## FAQ
 
-### What is the difference between the Interactive Dossier view and the ATS Print View?
-The Aerospace Propulsion Engineer Resume template ships with two modes toggled from the top of the page. Interactive Dossier shows the filterable Hot-Fire Test Campaign Matrix and the chamber pressure and thrust telemetry curve, where hiring managers can inspect ignition transients, steady-state burns and throttling margins. ATS Print View switches to a single-column semantic document with print styles that hide the interactive chrome for clean PDF output.
+### How do I turn this propulsion engineer resume into a PDF that passes ATS screening?
+The Aerospace Propulsion Engineer Resume template includes an ATS Print View that strips the interactive chrome down to a single-column document, and an Export PDF control that uses the browser's print dialog with print-specific styles. Switch to ATS Print View, set the destination to Save as PDF, and keep the default margins and letter size. The Copy Plain-Text ATS button gives you a second version for application forms that only accept pasted text.
 
-### How do I put my own name, title and specialty into this resume template?
-The Aerospace Propulsion Engineer Resume template is driven by five variables: candidate name, role title, location, email and specialty. Set them in one content file, then rewrite every headline, paragraph and label to match your own background at the same length and tone. The default demo uses Elena Marchetti, MS, Principal Liquid Rocket Propulsion Engineer, with a LOX/Methalox staged combustion specialty.
+### What does the hot-fire test campaign matrix and chamber pressure curve actually show a hiring manager?
+The Interactive Dossier view pairs a filterable Hot-Fire Test Campaign Matrix with an SVG telemetry curve. The matrix lists campaign entries you can filter, and the curve plots chamber pressure and thrust so a propulsion lead can read ignition transients, steady-state burn duration and throttling margins at a glance. Both are content you supply, so the value depends on how precisely you enter your own campaign data.
 
-### Can I copy my resume as plain text for job application forms?
-Yes. The Aerospace Propulsion Engineer Resume template includes a Copy Plain-Text ATS utility that generates recruiter-ready structured plain text and copies it straight to the clipboard with a confirmation toast. There are also one-click Copy Email and Export PDF tools, so you can paste into an application portal, email a recruiter or download a print-clean PDF without retyping anything.
+### Can I use this resume template for a propulsion role outside liquid rockets, like solid motors or electric propulsion?
+The Aerospace Propulsion Engineer Resume template is written for liquid rocket propulsion, cryogenic turbopumps and combustion chambers, but the structure carries over. Set the specialty line to your field, rewrite the summary and campaign labels for solid motor or electric propulsion work, and replace the chamber pressure and thrust units with the telemetry that fits your testing. The matrix, curve and print layout stay the same.
 
-### What does the Hot-Fire Test Campaign Matrix show and how is it filtered?
-The Hot-Fire Test Campaign Matrix is a filterable ledger of propulsion test campaigns inside the Interactive Dossier view of the Aerospace Propulsion Engineer Resume template. It presents test heritage in tabular form with bar, kN and Isp telemetry, and you filter it to show the campaigns relevant to a given role. Replace the sample campaigns with your own test stand history and keep the same structure.
+### How do I change the candidate name, email and specialty in the dossier?
+The template keeps its copy in one content file with named variables: candidate name, role title, location, email and specialty. Edit those values and every headline, label and the executive summary updates together. The default is a fictional engineer named Elena Marchetti, so replace the name, the email used by the Copy Email button and the specialty before you send the link to anyone.
 
-### Can I use this propulsion resume template for client work or commercial job boards?
-Commercial and client use of the Aerospace Propulsion Engineer Resume template requires Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, with the full prompt reserved for Pro members.
+### Can I send this interactive dossier to recruiters instead of a static resume file?
+Yes. The Aerospace Propulsion Engineer Resume template builds to static files you can host anywhere, so the Interactive Dossier works as a link you send alongside a PDF. Recruiters see the filterable campaign matrix and the chamber pressure curve, while ATS systems get the print view or the copied plain text. Keep the plain-text version ready for portals that reject links.
 
 ### How do I build an aerospace propulsion engineer resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add aerospace-propulsion-engineer-resume, replace [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add aerospace-pr
 The Elena Marchetti, MS — Lead Liquid Propulsion Engineer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Aerospace Propulsion Engineer Resume template use?
-Aerospace Propulsion Engineer Resume is a single-page website template tailored for job search and aerospace, built with Tailwind CSS, React and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Aerospace Propulsion Engineer Resume is a single-page website template tailored for job search and aerospace, built with React, Tailwind CSS and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Aerospace Propulsion Engineer Resume template free to use?
 Aerospace Propulsion Engineer Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

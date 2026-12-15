@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A graphics engineer at a simulation studio: set the role title to real-time rendering engineer and swap the Vulkan pass names for your own pipeline stages and measured frame costs.
-- A technical director candidate: keep the dual-mode layout but rewrite the subsystem ledger around team leadership, engine architecture decisions and shipped titles instead of individual passes.
-- An indie engine developer: reduce the ledger to the handful of systems you actually shipped and use the ATS view as a compact one-page resume for studio applications.
-- A gameplay systems engineer: replace the GPU profiler passes with CPU frame-budget categories such as physics, animation and networking, keeping the same click-to-inspect structure.
+- A AAA rendering engineer: set the candidate name to your own, keep the specialty on Vulkan frame graphs and mesh shaders, and swap the frame-budget passes for the ones you optimized.
+- An indie engine programmer: rewrite the role title for a smaller studio, trim the ledger to shipped subsystems, and keep the ATS view single-column for recruiter parsing.
+- A real-time simulation specialist: change the specialty line to simulation and physics systems, and replace the GPU pass labels with the pipeline stages you tuned.
+- A graphics tools engineer: keep the interactive dossier, rename the passes to your tooling work, and use Copy Plain-Text ATS before exporting the PDF.
 
 ## FAQ
 
-### What is the GPU frame-budget inspector on the Principal Game Engine Engineer Resume template?
-The interactive dossier view centers on a 16.6 ms 60fps GPU frame-budget pass profiler. Recruiters click Geometry, Shadow Maps, Compute GI, Post-FX and Async Compute passes to see before-and-after millisecond costs for each optimization. It turns rendering work into something a technical director can read in seconds rather than scanning a bullet list of vague claims.
+### What is the GPU frame-budget profiler on this resume template and how does it work?
+The GPU frame-budget profiler is an interactive 16.6 ms timeline that models a 60fps frame. Recruiters click the Geometry, Shadow Maps, Compute GI, Post-FX and Async Compute passes to see concrete millisecond costs and before-versus-after optimizations. It sits inside the Interactive Dossier view, so a rendering engineer can show performance reasoning rather than only listing tools.
 
-### How does the ATS resume view stay readable when exported to PDF?
-The ATS Print View is a single-column semantic layout with print-specific CSS that hides the interactive bars and mode switch. You get a clean one-to-two page document sized for A4 or Letter, with daylight paper tones and carbon ink instead of heavy dark backgrounds. The Export PDF utility and the Copy Plain-Text ATS button both produce recruiter-ready output.
+### How do I make sure this resume parses cleanly in an applicant tracking system?
+Switch to the ATS Print View, which is a linear single-column semantic resume with no interactive bars. Use the Copy Plain-Text ATS button to put recruiter-ready plain text on the clipboard, and Export PDF for a spotless one-to-two page document. The print stylesheet is verified for A4 and Letter output, so the same content reaches both a human reader and a parser.
 
-### Can I use this resume template to apply for rendering or graphics engineer roles instead of principal?
-Yes. The template is written for a Principal Game Engine and Rendering Architect, but every headline, paragraph and label sits in one content file. Change the role title, specialty and summary to match a senior graphics engineer, real-time systems specialist or technical director application, and rewrite the subsystem ledger entries and profiler pass notes to match your own shipped work.
+### Can I use this template for a graphics engineer or real-time simulation role instead of a principal engine architect?
+Yes. The template is built around a candidate name, role title, location, email and specialty, so you can rewrite the headline and executive summary for a graphics rendering engineer or a real-time systems specialist. Keep the same length and tone, and replace the shipped subsystems ledger entries with the passes and systems you actually optimized.
 
-### What should I change first after opening the Principal Game Engine Engineer Resume template?
-Start with the five variables: candidate name, role title, location, email and specialty. Then replace the Shipped Engine Subsystems Ledger entries and the millisecond figures in each GPU pass with your own measured work. Finally check the ATS Print View and run Copy Plain-Text ATS to confirm the plain output reads correctly before sending it to a studio.
+### How do I customize the candidate details and shipped subsystems ledger?
+Set the candidate name, role title, location, email and specialty in one content file, then rewrite the headlines, paragraphs and labels that mention them. Replace the default Soren Lindqvist persona and the filterable Shipped Engine Subsystems Ledger with your own shipped engine work. The layout, colors, type and motion stay as described, so only the copy and data change.
 
-### Can I use the Principal Game Engine Engineer Resume template for client work or a recruiting agency?
-The template is a Pro template on VibeFather. Pro membership covers commercial and client use, shows the full prompt, and includes the demo source code. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only, so building candidate dossiers for other people requires Pro.
+### Can I use this Pro template for client work or my own job search?
+The Principal Game Engine Engineer Resume is a Pro template. Commercial and client use needs Pro, and Pro members get the full prompt plus the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this template's full prompt and source are part of Pro.
 
 ### How do I build a principal game engine engineer resume template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add principal-game-engine-engineer-resume, replace [CANDIDATE_NAME], [ROLE_TITLE], [LOCATION] and [EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add principal-ga
 The Soren Lindqvist — Principal Rendering & Engine Architect case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Principal Game Engine Engineer Resume template use?
-Principal Game Engine Engineer Resume is a single-page website template tailored for job search and gaming, built with Tailwind CSS, React and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Principal Game Engine Engineer Resume is a single-page website template tailored for job search and gaming, built with React, Tailwind CSS and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Principal Game Engine Engineer Resume template free to use?
 Principal Game Engine Engineer Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

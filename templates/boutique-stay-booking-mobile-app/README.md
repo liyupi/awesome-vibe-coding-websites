@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique villa collective: set BRAND and REGION to your portfolio, swap the six stays for your properties and link the reserve button to your own booking inbox.
-- A design cabin rental startup: keep the coastal map but redraw the SVG coastline for your mountain region and adjust nightly rates and the cleaning fee.
-- A hot-spring ryokan group: rename the category pills to your room types, replace the host portraits with your innkeepers and set CURRENCY to your local symbol.
-- An independent travel founder's PWA: set MEMBER_NAME to a sample guest, pre-seed a demo boarding pass and use the wishlist persistence to pitch the app to partners.
+- A boutique villa collective: set BRAND to the collective name, REGION to your coastline, and swap the six stay photographs for your own properties.
+- A design cabin rental startup: rewrite the category pills to match your cabin types and set CURRENCY to your local symbol.
+- A hot-spring ryokan group: change REGION to your valley, replace the coastal map pin coordinates with your location, and list onsen amenities in the detail sheet.
+- An independent travel founder launching a PWA: set MEMBER_NAME to a sample guest and pre-seed one upcoming trip boarding pass to show the check-in flow.
 
 ## FAQ
 
-### How does the interactive coastal map work in the Boutique Stay Booking Mobile App template?
-On tablet and desktop the Boutique Stay Booking Mobile App pairs the stay list with a stylized SVG coastal map. Each of the six stays has its own map coordinates, and hovering or clicking a price pin highlights and focuses that stay in the list. The map is drawn in SVG inside the template, so there are no external map APIs to sign up for or pay for.
+### How does the Boutique Stay Booking Mobile App handle bookings without a backend?
+The Boutique Stay Booking Mobile App runs entirely in the browser with no server or external API. Picking check-in and check-out dates in the Dual-Date Calendar recalculates nightly rates, cleaning and coastal tax live, and Instant Reserve saves a confirmed trip to localStorage. The app then shows a digital check-in boarding pass with a door code, check-in window and SVG QR code, all generated on the device.
 
 ### How do I change the brand name, region and currency in the Boutique Stay Booking Mobile App?
-Set BRAND, REGION, TAGLINE, CURRENCY and MEMBER_NAME in the content file, then rewrite the headlines and stay copy to match. BRAND defaults to Hearthstay, REGION to Pacific & Aegean Coasts and CURRENCY to $. The prompt asks you to keep the same length and tone when you swap values, so the editorial layout stays intact.
+Set BRAND, REGION, TAGLINE, CURRENCY and MEMBER_NAME in the template's content file. BRAND is the booking name, REGION is the featured coastline shown around the map and copy, TAGLINE is the discovery subtitle, CURRENCY sets the symbol on nightly rates and the pricing calculator, and MEMBER_NAME is the sample logged-in traveler. Rewrite every headline and label to match the new values, keeping the same length and tone.
 
-### Can I use the Boutique Stay Booking Mobile App template for a client's booking site?
-Commercial and client work needs Pro, and the Boutique Stay Booking Mobile App is a Pro template. Pro shows the full prompt and the design brief publicly to members, and the demo source code comes with Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### What is the interactive coastal map in the Boutique Stay Booking Mobile App?
+On tablet and desktop the Boutique Stay Booking Mobile App pairs the curated stay cards with a stylized SVG coastal map carrying live price pins. Each of the six stays maps to its own pin coordinates, and hovering or clicking a pin highlights and focuses that stay in the list. On mobile the map gives way to the scrollable category pills and the fixed four-tab bottom bar.
 
-### Where do reservations and wishlists get saved in the Boutique Stay Booking Mobile App?
-The Boutique Stay Booking Mobile App saves confirmed trips, wishlist IDs and traveler preferences in the browser's localStorage, so a reservation survives a refresh and produces a digital check-in boarding pass with a door code, check-in window and SVG QR code. There is no backend, so connecting real availability or payments means adding your own booking service.
+### Can I use the Boutique Stay Booking Mobile App for a client's villa rental business?
+Commercial and client work with the Boutique Stay Booking Mobile App needs a Pro membership, which also includes the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. For a client, set BRAND and REGION to their property collection, replace the six architectural photographs with their own, and adjust the category pills to match their stay types.
 
-### How do I add a wine club signup to a winery website built with AI?
-The Boutique Stay Booking Mobile App is built for stays, not wine clubs, but its pattern transfers: the stay detail sheet already holds an amenities grid and a reserve button, so a winery version would replace the stay feed with tasting flights and point the reserve action at a mailing list form. You would rewrite the content file and swap the six stay photographs for vineyard images.
+### How do I add a wine club or loyalty signup to a booking app built from this template?
+The Boutique Stay Booking Mobile App template does not ship a signup form, so add one as a new section inside the Profile tab or below the stay feed. Point the form at your own mailing list endpoint, since the template has no backend. Keep the editorial type and warm palette, and store any new preference fields alongside the existing traveler preferences in the localStorage layer.
 
 ### How do I build a boutique stay booking mobile app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add boutique-stay-booking-mobile-app, replace [BRAND], [REGION], [TAGLINE] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add boutique-sta
 The Alpine & Nordic timber retreat app case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Coastal architectural boutique stays case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Boutique Stay Booking Mobile App template use?
-Boutique Stay Booking Mobile App is a single-page website template tailored for bookings & reservations and sell products, built with Tailwind CSS, React and Vite and maps, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Boutique Stay Booking Mobile App is a single-page website template tailored for bookings & reservations and sell products, built with React, Tailwind CSS and Vite and maps, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Boutique Stay Booking Mobile App template free to use?
 Boutique Stay Booking Mobile App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ A daylight Swiss security engineering console running 100% locally in the browse
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [WebApp SaaS](../../types/webapp-saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An API platform team: set [BRAND] to your gateway name, [ISSUER_SAMPLE] to your identity provider and [CLIENT_SAMPLE] to your dashboard client_id, then preload a sample token from your own service.
-- A DevSecOps group running internal training: keep the PKCE sequence diagram and rewrite the copy around your authorization server so engineers rehearse the code exchange before touching production.
-- A security consultancy: use the claim auditor as a client-facing review surface, swapping the privacy badge for your own local-execution statement and adding your brand to exported snippets.
-- A startup founder shipping a login flow: set [BRAND_SLUG] in the exported TypeScript comments, then use the workbench to confirm your issuer, audience and token lifetime before launch.
+- An API platform team: set the brand to your product, point the sample issuer at your identity provider, and keep the PKCE diagram as onboarding docs for client developers.
+- A DevSecOps training course: keep the claim auditor and tampering workbench, and rewrite the copy around the token mistakes your engineers should recognize during code review.
+- An identity startup: replace the sample client_id with your own OAuth client and use the exported TypeScript Web Crypto snippets as starter code in your SDK docs.
+- A security consultancy: rebrand the workbench for client workshops, with the privacy badge stating that tokens never leave the laptop during a review.
 
 ## FAQ
 
-### How does the OAuth 2.1 PKCE & JWT Inspector verify tokens without sending them to a server?
-The OAuth 2.1 PKCE & JWT Inspector runs all cryptography in the browser through the native Web Crypto API. It signs and verifies HS256 tokens with crypto.subtle, so pasting a token and editing one character of the payload or secret flips the verdict from Verified Emerald to Invalid Signature Crimson instantly. No token, secret or claim ever leaves the page, which matches the Browser-Local crypto.subtle · Zero Server Upload badge.
+### Does the JWT inspector in this template actually verify signatures, or does it just decode the token?
+The OAuth 2.1 PKCE & JWT Inspector template verifies signatures for real. It uses the browser's native Web Crypto API to sign and verify HS256 tokens with HMAC and SHA-256, so editing one character of the payload or the secret flips the verdict from Verified Emerald to Invalid Signature Crimson. Decoding is only half of what the workbench does.
 
 ### What security problems does the claim auditor catch in a JWT?
-The OAuth 2.1 PKCE & JWT Inspector audits claims automatically and flags alg: none, weak HMAC secrets, wildcard scopes, missing aud or iss values and unencrypted PII in the payload. Each finding appears in the Security Vulnerability Auditor with a Claim-Warning Amber or Invalid Crimson marker, so you can fix the token before shipping it to an API gateway or identity provider.
+The claim auditor in the OAuth 2.1 PKCE & JWT Inspector flags alg: none tokens, weak HMAC secrets, wildcard scopes, missing aud or iss claims, and unencrypted PII in the payload. Findings appear in Claim-Warning Amber next to the Header, Payload and Signature workbench, so you can edit a claim and watch the audit and signature verdict update immediately.
 
-### Can the OAuth 2.1 PKCE & JWT Inspector generate a real PKCE code_verifier and code_challenge pair?
-Yes. The OAuth 2.1 PKCE & JWT Inspector creates a genuine code_verifier with crypto.getRandomValues and derives the Base64URL SHA-256 code_challenge through crypto.subtle.digest. The interactive SVG sequence diagram then steps through Client, Auth Server, Token Exchange and Refresh Rotation, so you can watch the authorization code handshake with real cryptographic values rather than placeholder strings.
+### How does the PKCE flow simulator generate a code verifier and code challenge?
+The OAuth 2.1 PKCE sequence diagram generates a genuine code_verifier with the browser's random value API, then derives the Base64URL code_challenge with a SHA-256 digest through Web Crypto. You step through Client, Auth Server, Token Exchange and Refresh Rotation on the SVG diagram, seeing the real values travel between each actor rather than placeholder text.
 
-### Does the OAuth 2.1 PKCE & JWT Inspector export code I can use in my own project?
-The OAuth 2.1 PKCE & JWT Inspector exports copy-ready TypeScript Web Crypto verification snippets from the workbench. The snippets show how to verify an HS256 signature and how to build the PKCE challenge, so a backend or frontend team can drop the same logic into their own codebase. You still need to adapt secret handling and issuer checks to your own environment.
+### Can I use the OAuth 2.1 PKCE & JWT Inspector template for client work or a commercial security product?
+Commercial and client use of the OAuth 2.1 PKCE & JWT Inspector template needs a Pro membership. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demo comes with Pro. The prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### Can I use the OAuth 2.1 PKCE & JWT Inspector for client work or an internal security tool?
-Commercial and client use of the OAuth 2.1 PKCE & JWT Inspector needs a Pro plan, and the template is a Pro template. Pro members see the full prompt, the stack and the source code of the demo, so a team can rebrand the workbench for an internal security portal or a client-facing token debugger. Free prompts and DESIGN.md files are for personal, non-commercial use only.
+### What should I change first to turn this template into my own token debugging tool?
+Start with the brand variables: set the brand name and lowercase domain handle, replace the privacy badge text with your own local-execution guarantee, and swap the sample issuer URL and client_id for values from your identity provider. Then rewrite the headlines and labels for your audience, since the default copy is written for the TokenLens sample.
 
 ### How do I build an OAuth 2.1 PKCE & JWT inspector website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add oauth-2-1-pkce-jwt-inspector, replace [BRAND], [BRAND_SLUG], [PRIVACY_BADGE] and [ISSUER_SAMPLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add oauth-2-1-pk
 The TokenLens — OAuth 2.1 PKCE & JWT Security Workbench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the OAuth 2.1 PKCE & JWT Inspector website template use?
-OAuth 2.1 PKCE & JWT Inspector is a single-page website template tailored for security and developer tools, built with Tailwind CSS, React and Vite and interactive diagram and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+OAuth 2.1 PKCE & JWT Inspector is a single-page website template tailored for security and developer tools, built with React, Tailwind CSS and Vite and interactive diagram and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the OAuth 2.1 PKCE & JWT Inspector website template free to use?
 OAuth 2.1 PKCE & JWT Inspector is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

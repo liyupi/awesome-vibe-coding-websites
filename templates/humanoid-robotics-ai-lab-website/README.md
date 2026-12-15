@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A university embodied-AI research group: set BRAND to the lab name, replace the publications hub with your papers and BibTeX entries, and list open PhD roles in the team section.
-- A humanoid hardware startup raising a round: set ROBOT_MODEL to your platform, swap the six studio photographs for your prototype shots, and keep the actuator explorer as your technical due-diligence page.
-- An industrial automation vendor: rewrite HERO_HEADLINE around factory deployment, change the kinematics console scenarios to your assembly tasks, and point the pilot modal at your sales intake.
-- A deep-tech consultancy: set HQ_CITY to your offices, replace the safety charter with your compliance commitments, and use the research hub to publish white papers with copyable citations.
+- A university embodied-AI lab: set BRAND to your department, ROBOT_MODEL to your platform, and replace the six publications with your group's papers and BibTeX.
+- An industrial automation startup: keep the actuator explorer, swap the pilot inquiry options for factory deployment scopes, and point CONTACT_EMAIL at your sales inbox.
+- A deep-tech hardware founder raising a round: rewrite HERO_HEADLINE around your platform and use the telemetry console to show locomotion modes investors ask about.
+- A robotics research group hiring: keep the leadership and open roles section, change HQ_CITY to your campus, and list your own postdoc and engineer openings.
 
 ## FAQ
 
-### How do I adapt the Humanoid Robotics AI Lab Website template to my own robot and lab?
-The Humanoid Robotics AI Lab Website template keeps all copy, image paths and links in one content file keyed by section. Set BRAND, ROBOT_MODEL, HERO_HEADLINE, HQ_CITY and CONTACT_EMAIL to your lab's values, then rewrite every headline, paragraph and label for your platform at the same length and tone, and replace the six studio photographs in the images folder with your own hardware shots.
+### What sections does the Humanoid Robotics AI Lab Website template include?
+The Humanoid Robotics AI Lab Website template is a single-page site with a studio hero, an interactive actuator and hardware blueprint explorer with five clickable mechanical hotspots, a live simulated whole-body kinematics and balance telemetry console, a photographic gallery, a filterable research publications hub with copy-BibTeX, a safety and alignment charter, a leadership and open roles section, and an enterprise pilot inquiry modal that persists in localStorage.
 
-### What does the interactive actuator explorer on the Humanoid Robotics AI Lab Website template actually show?
-The actuator explorer is a multi-layer SVG full-body schematic with five clickable mechanical hotspots: Stereo Vision Array, Harmonic Shoulder Drive, 16-DOF Tactile Hand, Onboard Compute Core and Compliant Ankle Actuator. Selecting a hotspot updates live torque, mass and latency specs for that part, so visitors can read the hardware like a datasheet instead of scrolling a static spec table.
+### How do I change the robot model name and lab details in the Humanoid Robotics AI Lab Website template?
+Edit the variables BRAND, ROBOT_MODEL, HERO_HEADLINE, HQ_CITY and CONTACT_EMAIL in the content file. The prompt keeps all copy, image paths and links in one content file keyed by section, so swapping the lab name, robot platform, headline, headquarters and pilot email updates the hero, specs, charter and pilot form together. Rewrite every headline and paragraph to match your values at the same length and tone.
 
-### Can I use the Humanoid Robotics AI Lab Website for a client project or a commercial lab site?
-The Humanoid Robotics AI Lab Website template is a Pro template. Commercial and client use requires Pro, which also gives you the full prompt and the source code of the demos. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only, so a client build needs the Pro tier before you publish.
+### How do I add my own research papers and BibTeX to the Humanoid Robotics AI Lab Website template?
+The Humanoid Robotics AI Lab Website template ships with six research publications with full BibTeX entries stored in its content file. Replace those entries with your own titles, authors, abstracts, categories and BibTeX strings. The filterable research hub groups papers by Whole-Body Control, Dexterous Grasping, Sim-to-Real, and Alignment & Safety, and the copy-BibTeX button reads directly from each entry, so new papers appear in the filters and the abstract drawer automatically.
 
-### How do the research publications and Copy BibTeX feature work in the Humanoid Robotics AI Lab Website template?
-The Humanoid Robotics AI Lab Website template includes a filterable research publications hub with six papers across Whole-Body Control, Dexterous Grasping, Sim-to-Real, and Alignment & Safety. Each entry opens an abstract drawer and offers one-click Copy BibTeX from a full citation stored in the content file, so you can swap in your own papers and citations without touching components.
+### Can I use the Humanoid Robotics AI Lab Website template for a client project or a funded startup?
+Commercial and client use of the Humanoid Robotics AI Lab Website template needs Pro, which also includes the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members.
 
-### How do I set up the enterprise pilot inquiry form on the Humanoid Robotics AI Lab Website template?
-The Humanoid Robotics AI Lab Website template ships an enterprise pilot inquiry modal that persists submissions in localStorage, with no backend or server code. Point CONTACT_EMAIL at your real pilot inbox, edit the pilot options and form fields in the content file, and connect the submission to your own intake system if you need requests to reach a CRM.
+### How do I swap the studio hardware photographs in the Humanoid Robotics AI Lab Website template?
+The Humanoid Robotics AI Lab Website template pairs six cohesive studio hardware photographs with the hero, hardware explorer and field pilot gallery. Replace the images in the public images folder and update the paths in the content file, keeping the same aspect ratios and lighting direction so the titanium, graphite, vermilion and cyan palette stays consistent. Update the alt text and gallery captions to describe your own robot platform and pilot scenes.
 
 ### How do I build a humanoid robotics AI lab website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add humanoid-robotics-ai-lab-website, replace [BRAND], [ROBOT_MODEL], [HERO_HEADLINE] and [HQ_CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add humanoid-rob
 The Aethel Robotics — M-2 Articulated Lab case was built by MiniMax M4 in MiniMax Code; the Kinetra Labs — K-04 Stride Humanoid Lab case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Humanoid Robotics AI Lab Website template use?
-Humanoid Robotics AI Lab Website is a single-page website template tailored for showcasing work and product launches, built with Tailwind CSS, React and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Humanoid Robotics AI Lab Website is a single-page website template tailored for product launches and showcasing work, built with React, Tailwind CSS and Vite and scroll animation, custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Humanoid Robotics AI Lab Website template free to use?
 Humanoid Robotics AI Lab Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

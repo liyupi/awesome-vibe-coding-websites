@@ -12,7 +12,7 @@ A zero-backend Three.js 3D apparel and merch mockup workbench crafted for street
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Minimal](../../styles/minimal.md), [Brutalist](../../styles/brutalist.md) |
+| Style | [Brutalist](../../styles/brutalist.md), [Minimal](../../styles/minimal.md) |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A streetwear label: set [BRAND] to your label, [COLLECTION_NAME] to the drop, and swap the colorway swatches for your seasonal palette before exporting mockups.
-- A conference merch team: rename the collection to the event, load the event logo as an uploaded SVG, and use the wholesale calculator to quote bulk tote and cap orders.
-- An indie print shop: keep the print-method selector, adjust the pricing tiers to your screen print, puff ink and embroidery rates, and export transparent PNGs for client approvals.
-- A creator merch store: set [GRAPHIC_HEADLINE] to your slogan, try each garment silhouette, and export studio-backdrop PNGs for the product gallery.
+- A streetwear label launching a capsule: set [BRAND] and [COLLECTION_NAME] to the drop, load your chest graphic, and export transparent PNGs for the shop grid.
+- A conference merch team: rename [CITY] to the venue city, preview the tote and cap colorways, and use the wholesale calculator to quote attendee bag quantities.
+- An indie print shop: keep the four silhouettes, replace the pricing tiers with your real screen print and embroidery rates, and let clients preview artwork before ordering.
+- A creator running a limited run: set [GRAPHIC_HEADLINE] to your slogan, pick the acid chartreuse and cobalt colorways, and export studio-backdrop shots for the launch post.
 
 ## FAQ
 
 ### Can I upload my own logo or artwork onto the 3D garment in this mockup studio?
-Yes. The 3D Apparel Mockup Studio template accepts local PNG and SVG files and maps them onto the garment mesh as live artwork decals, alongside built-in vector marks and custom chest or back typography. Uploaded artwork is composited onto the garment texture in the browser, so the exported PNG mockup shows exactly what you placed on the hoodie, tee, cap or tote.
+Yes. The 3D Apparel Mockup Studio accepts a local PNG or SVG file and maps it onto the garment mesh as a live decal, alongside custom chest or back typography and the built-in vector marks. Everything is composited onto the garment texture in the browser, so the artwork appears on the hoodie, tee, cap or tote immediately and carries through to export.
 
 ### How do I export a transparent PNG mockup for my product listing?
-The 3D Apparel Mockup Studio template exports high-DPI PNG mockups in two modes: Studio Cyclorama with the concrete backdrop, or Transparent Alpha with no background. Export runs offline in the browser at 2x resolution, so you get a crisp file for product pages, lookbooks or wholesale sheets without a server or an external rendering service.
+The studio exports offline high-DPI PNG mockups in two modes: Studio Backdrop and Transparent Alpha. Set your camera angle and lighting preset, then choose the transparent option to get a cut-out garment image you can drop onto any product page, lookbook or marketplace listing. Because the textures are generated in the browser, exports render without a server round trip.
 
-### What can I customize in the 3D Apparel Mockup Studio template before using it for my brand?
-Set the brand name, collection title, default chest graphic text and atelier city in the template's content variables; the defaults are Loomform, Heavyweight Drop 01, STUDIO 04 and Portland. Garment colorways, built-in vector stamps, print-method pricing tiers and lighting presets are also collected in one content file, so you can swap palettes and copy without touching the 3D scene.
+### What can I change first to make this template my own apparel brand?
+Set [BRAND], [COLLECTION_NAME], [GRAPHIC_HEADLINE] and [CITY] in the content file, then rewrite the headlines and spec sheet copy for your drop. The garment colorway palettes, built-in vector stamps, print-technique pricing tiers and lighting presets also live in that same content file, so you can swap them without touching the 3D scene or layout.
 
-### Does the 3D Apparel Mockup Studio work without a backend or external API?
-The 3D Apparel Mockup Studio template is a static Vite and React build with no backend, server code or external APIs. Three.js renders the four garments and procedural fabric textures in the browser, and the PNG export runs offline, so you can host the built files on any static host and use the studio without a database or account system.
+### Does the 3D Apparel Mockup Studio include wholesale pricing for bulk merch orders?
+The template includes a wholesale unit-price calculator with print-technique pricing tiers for Screen Print, Puff Ink and Embroidery. You adjust the technique and quantity to estimate batch quotes for a merch run. The tiers are sample values in the content file, so replace them with your own blank costs and print rates before showing quotes to buyers or conference clients.
 
-### Can I use the 3D Apparel Mockup Studio template for client merch projects?
-The 3D Apparel Mockup Studio template is a Pro template, and commercial or client work needs Pro. Pro members see the full prompt and get the demo source code, which is what you need to adapt the studio for a client's drop. Free templates and DESIGN.md files are licensed for personal, non-commercial use only.
+### Can I use this mockup studio for client work or a commercial merch drop?
+The 3D Apparel Mockup Studio is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the demo source code. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client mockup project or a live brand store needs the Pro license.
 
 ### How do I build a 3D apparel mockup studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-apparel-mockup-studio, replace [BRAND], [COLLECTION_NAME], [GRAPHIC_HEADLINE] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-apparel-m
 The Loomform — Heavyweight Drop 01 case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D Apparel Mockup Studio website template use?
-3D Apparel Mockup Studio is a single-page website template tailored for product launches and selling online, built with Three.js, Tailwind CSS and React and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Apparel Mockup Studio is a single-page website template tailored for product launches and selling online, built with React, Tailwind CSS and Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Apparel Mockup Studio website template free to use?
 3D Apparel Mockup Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

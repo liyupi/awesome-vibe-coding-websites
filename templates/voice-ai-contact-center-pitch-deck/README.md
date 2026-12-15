@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A voice AI startup raising a Series B: set BRAND to your company, ENGINE_NAME to your speech runtime and HERO_METRIC to your latency proof, then rewrite the ROI calculator defaults for your target call-center size.
-- A BPO operations team pitching internal automation: keep the deflection ROI model, replace the investor framing with cost-per-call savings and set ROUND_LABEL to your program name.
-- A healthcare triage voice platform: swap the routing guardrail diagram labels for clinical compliance layers and adjust the multi-language routing copy for patient intake workflows.
-- A product manager preparing a launch review: set HERO_METRIC to your accuracy figure, trim the fundraising slides and use the latency waterfall simulator to walk stakeholders through turn-taking performance.
+- A BPO operations team: set BRAND to your service name, ROUND_LABEL to your client pitch stage and swap HERO_METRIC for your average handling-time reduction.
+- A healthcare triage voice startup: change ENGINE_NAME to your clinical speech runtime and edit the routing diagram to show language and compliance guardrails for patient calls.
+- A founder raising a Series B: replace the ROI calculator defaults with your own cost-per-call and deflection assumptions, then export the 10 slides as a 16:9 PDF for the data room.
+- A product manager pitching internally: set BRAND to your platform, keep the latency waterfall simulator and use the speaker notes timer to rehearse the 10-slide narrative.
 
 ## FAQ
 
-### What interactive modules does the Voice AI Contact Center Pitch Deck include for investors?
-The Voice AI Contact Center Pitch Deck template includes three interactive investor modules: an SVG Voice Turn-Taking Latency Waterfall Simulator, a clickable Multi-Language Routing and Compliance Guardrail Architecture diagram, and a live Contact-Center Deflection and Cost-Per-Call ROI Calculator. Each module is built into the 10-slide 16:9 deck so investors can explore latency, routing and unit economics during the pitch instead of reading static charts.
+### What interactive modules are in the Voice AI Contact Center Pitch Deck?
+The Voice AI Contact Center Pitch Deck template includes three interactive investor modules across its 10 slides: an SVG Voice Turn-Taking Latency Waterfall Simulator, a clickable Multi-Language Routing and Compliance Guardrail Architecture diagram, and a Contact-Center Deflection and Cost-Per-Call ROI Calculator. It also adds keyboard controls, a speaker notes timer, an overview grid, fullscreen mode and a 16:9 PDF print export.
 
-### How do I change the funding round and hero latency claim in the deck?
-Set ROUND_LABEL to your funding stage, such as Series A or Series B, and HERO_METRIC to your lead latency proof claim. Both variables sit in the content file alongside the cover slide and speaker notes. BRAND, BRAND_SLUG and ENGINE_NAME should be updated at the same time so the contact email, webhook mock and engine references stay consistent across all 10 slides.
+### How do I change the latency claim and company name in the deck?
+Set BRAND, BRAND_SLUG, ENGINE_NAME, ROUND_LABEL and HERO_METRIC in the content file, then rewrite every headline, paragraph and label that references the defaults. For example, HERO_METRIC controls the cover slide proof point, while ROUND_LABEL sets the funding-stage badge. The prompt asks you to keep the layout, colors, type and motion unchanged and to keep all copy in one content file for easy swapping.
 
 ### Can I present the Voice AI Contact Center Pitch Deck fullscreen and export it as a PDF?
-The Voice AI Contact Center Pitch Deck template supports fullscreen presentation mode, keyboard slide controls, an overview grid and a speaker notes timer. A dedicated print stylesheet hides the interactive bars, modals and notes and outputs all 10 slides at exact 16:9 landscape page dimensions, so you can export the deck to PDF for investors who ask for a copy after the meeting.
+Yes. The Voice AI Contact Center Pitch Deck template includes fullscreen mode, keyboard navigation, a speaker notes timer and an overview grid for moving between its 10 slides. A dedicated print stylesheet hides interactive bars, modals and notes and outputs all 10 slides at exact 16:9 landscape page dimensions with page breaks, so you can export a clean PDF from the browser for investors.
 
-### Who is the Voice AI Contact Center Pitch Deck template designed for?
-The Voice AI Contact Center Pitch Deck template is written for AI infrastructure venture partners, enterprise CX executives and BPO operations leaders evaluating voice latency, accuracy and call-deflection economics. Startup founders and product managers raising a Series A or B round for a voice AI customer operations platform can use the deck structure, then rewrite the copy for their own brand, engine and metrics.
+### Who is the Voice AI Contact Center Pitch Deck template written for?
+The Voice AI Contact Center Pitch Deck template is written for AI infrastructure venture partners, enterprise CX executives and BPO operations leaders evaluating voice latency, accuracy and call-deflection economics. It suits startup founders and product managers raising a Series A or B for an autonomous voice operations platform, and the live ROI calculator lets you model call-center savings during the pitch.
 
-### What do I need to edit first to use the Voice AI Contact Center Pitch Deck for my startup?
-Start with the five variables: set BRAND to your company name, BRAND_SLUG to your domain handle, ENGINE_NAME to your speech runtime, ROUND_LABEL to your funding stage and HERO_METRIC to your latency claim. Then rewrite every headline, paragraph and speaker note in the central content file for your own product, keeping the layout, colors and motion as designed.
+### Which AI tools can build the Voice AI Contact Center Pitch Deck from the prompt?
+The live demos of the Voice AI Contact Center Pitch Deck were built by Gemini 4 Neon in Antigravity and by MiniMax M4 in MiniMax Code. You can run the same published prompt in Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. The prompt uses Vite, React, TypeScript, Tailwind CSS and lucide-react, and builds to static files with no backend or external APIs.
 
 ### How do I build a voice AI contact center pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add voice-ai-contact-center-pitch-deck, replace [BRAND], [BRAND_SLUG], [ENGINE_NAME] and [ROUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add voice-ai-con
 The CadenceVoice — Multilingual Healthcare Triage case was built by MiniMax M4 in MiniMax Code; the VoxPulse AI — Autonomous Voice Ops Engine case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Voice AI Contact Center Pitch Deck template use?
-Voice AI Contact Center Pitch Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Voice AI Contact Center Pitch Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Voice AI Contact Center Pitch Deck template free to use?
 Voice AI Contact Center Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

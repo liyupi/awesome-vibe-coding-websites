@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- For a freelance writer: set BRAND to your desk name, STARTER_TASK to your current draft, and DAILY_GOAL_MIN to your realistic writing minutes.
+- For a small design studio: set SERIAL_CODE to a studio model code and use the task queue for client sprint checklists.
+- For a coding bootcamp: set DEFAULT_FOCUS_MIN to a short sprint and STARTER_TASK to the day's exercise so students start together.
+- For a personal focus gift page: rename BRAND after the recipient and preload their first task in STARTER_TASK.
+
 ## FAQ
+
+### How do I change the default focus length and daily goal on the Tactile Pomodoro Focus Timer Desk?
+The Tactile Pomodoro Focus Timer Desk template sets its sprint length with DEFAULT_FOCUS_MIN and its daily target with DAILY_GOAL_MIN. Both are variables in the prompt, so set DEFAULT_FOCUS_MIN to any value from 5 to 60 and DAILY_GOAL_MIN to the minutes you want the daily focus ring to track, then rebuild. The rotary dial starts at the focus length you set, and the ring fills against your daily target.
+
+### Does the Tactile Pomodoro Focus Timer Desk template need audio files or a backend to make its clicks and ambient sounds?
+No. The Tactile Pomodoro Focus Timer Desk template generates every sound with the browser's Web Audio API, including the rotary dial detent ticks, the latch button thunk, the marimba completion chime and the three-channel ambient mixer with Brown Noise, Soft Rain and Studio Room Hum. There are no .mp3 or .wav files, no external APIs and no server code, so the built site is a set of static files.
+
+### Can I use the Tactile Pomodoro Focus Timer Desk template for a client project or a paid product?
+Yes, with Pro. The Tactile Pomodoro Focus Timer Desk template is a Pro template: its brief, stack and variables are public, the full prompt and the demo source code come with Pro membership, and commercial or client use needs Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+
+### How do I customize the brand name and serial engraving on the Tactile Pomodoro Focus Timer Desk?
+Set BRAND to your instrument name and SERIAL_CODE to the engraved faceplate text, then rewrite the copy that mentions the defaults so it matches. The Tactile Pomodoro Focus Timer Desk template keeps starter tasks, timer presets and labels in one content file keyed off BRAND, SERIAL_CODE, DEFAULT_FOCUS_MIN, DAILY_GOAL_MIN and STARTER_TASK, so you can swap names without touching the components.
+
+### How do I run the Tactile Pomodoro Focus Timer Desk template locally and host it?
+Add the template with npx vibefather add tactile-pomodoro-focus-timer-desk, install dependencies, and run the Vite development server. The build produces static files in dist/ with relative asset paths, so you can host the Tactile Pomodoro Focus Timer Desk on any static host. Tasks, timer presets and the daily focus ring persist in localStorage, so no database or account system is needed.
 
 ### How do I build a tactile pomodoro focus timer desk website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add tactile-pomodoro-focus-timer-desk, replace [BRAND], [SERIAL_CODE], [DEFAULT_FOCUS_MIN] and [DAILY_GOAL_MIN] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add tactile-pomo
 The Cadence-01 — Writer's Deep-Work Desk case was built by MiniMax M4 in MiniMax Code; the ChronoMatte — Precision Focus Instrument case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile Pomodoro Focus Timer Desk website template use?
-Tactile Pomodoro Focus Timer Desk is a single-page website template tailored for productivity and focus timer, built with Tailwind CSS, React and Vite and tactile sound, rotary dial and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile Pomodoro Focus Timer Desk is a single-page website template tailored for productivity and focus timer, built with React, Tailwind CSS and Vite and tactile sound, rotary dial and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Tactile Pomodoro Focus Timer Desk website template free to use?
 Tactile Pomodoro Focus Timer Desk is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

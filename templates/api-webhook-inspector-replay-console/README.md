@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A payments platform's developer docs: set BRAND and ENDPOINT_URL to your listener, then rewrite the sample deliveries as real invoice and refund events.
+- An internal DevOps team: set ENV_LABEL to your production or staging region and SECRET_DEFAULT to a throwaway secret for signature demos.
+- A developer-experience blog post: keep the delivery stream and replay simulator, and replace the copy with a walkthrough of a signature mismatch.
+- An API gateway vendor's landing page: set HEADER_SIG to your own header name and use the Fire Test Event button as a live product demo.
+
 ## FAQ
+
+### How does the API Webhook Inspector Replay Console verify HMAC SHA-256 signatures?
+The API Webhook Inspector Replay Console signs and verifies payloads in the browser with the Web Crypto API, using the header name in HEADER_SIG and the secret in SECRET_DEFAULT. Change the secret or tamper with the JSON body and the signature check flips immediately, so you can see exactly why a delivery failed without opening a tunnel or running a backend.
+
+### Can I fire my own test webhook events in the API Webhook Inspector Replay Console?
+Yes. The API Webhook Inspector Replay Console includes a synthetic Fire Test Event emitter that creates fresh deliveries against the ENDPOINT_URL shown in the studio bar. Fired events join the filterable delivery stream alongside the pre-populated billing, subscription and order traffic, and they persist in localStorage so your test history survives a page reload.
+
+### How do I replay a failed webhook delivery and set the response status?
+The API Webhook Inspector Replay Console has a deterministic Replay Simulator: pick a delivery from the stream, choose a simulated HTTP status and latency, then replay it. Replay attempts are saved in localStorage, so you can walk through retry behaviour and confirm how your integration reacts to failures without triggering real traffic on your own listener.
+
+### What can I change in the API Webhook Inspector Replay Console template for my own product?
+Set BRAND to your webhook tool name, ENDPOINT_URL to the listener you want to show, HEADER_SIG to your signature header and SECRET_DEFAULT to your signing secret, then set ENV_LABEL to describe the environment in the top bar. All copy lives in one content file keyed by section, so you can rewrite the headlines and the sample deliveries without touching the layout.
+
+### Can I use the API Webhook Inspector Replay Console for client work?
+Commercial and client use of the API Webhook Inspector Replay Console needs Pro, which also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use. The page lists the brief, stack and variables publicly so you can judge the fit before upgrading.
 
 ### How do I build an API webhook inspector replay console website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add api-webhook-inspector-replay-console, replace [BRAND], [ENDPOINT_URL], [HEADER_SIG] and [SECRET_DEFAULT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add api-webhook-
 The RelayLens — Event Bus Delivery Debugger case was built by GPT-6.2 Sol in Codex; the HookTrace — Webhook Inspector & Replay case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the API Webhook Inspector Replay Console website template use?
-API Webhook Inspector Replay Console is a single-page website template tailored for api debugging and devtools, built with Tailwind CSS, React and Vite and live preview, web crypto and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+API Webhook Inspector Replay Console is a single-page website template tailored for api debugging and devtools, built with React, Tailwind CSS and Vite and live preview, web crypto and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the API Webhook Inspector Replay Console website template free to use?
 API Webhook Inspector Replay Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,7 +12,7 @@ A daylight Swiss precision infrastructure workbench for backend and platform eng
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [WebApp](../../types/webapp.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Light](../../styles/light.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
 | Effects | Interactive Diagram, Data Viz, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -50,27 +50,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A platform team documenting its gateway: set [BRAND] to your internal tool name, [API_TAG] to your gateway badge, and [DEFAULT_TIER] to your real production quota.
-- A SaaS founder preparing tier limits: set [SCENARIO_NAME] to your expected launch burst and use the exported Envoy YAML as the starting config for your edge proxy.
-- An SRE running incident reviews: set [DEFAULT_TIER] to the affected tier and [SCENARIO_NAME] to the observed spike pattern, then compare the four algorithms on the burst charts.
-- A developer advocate teaching rate limiting: set [BRAND] to your workshop name and [API_TAG] to the lesson topic so the exported Nginx and Lua configs match the examples.
+- An API platform team: set BRAND to your gateway name, DEFAULT_TIER to your real plan limits, and SCENARIO_NAME to the burst pattern your customers report most.
+- A SaaS founder preparing launch: keep the four algorithms, set API_TAG to your public API badge, and export the Envoy YAML for your production edge.
+- An SRE documenting throttling behavior: set SCENARIO_NAME to your incident traffic profile and use the 429 histogram to explain boundary spikes to stakeholders.
+- A developer-tools startup: rename BRAND to your observability product and swap the default tier for your free and paid quota summaries.
 
 ## FAQ
 
-### What does the API Rate-Limit Policy & Burst Simulator template actually simulate?
-The API Rate-Limit Policy & Burst Simulator runs four rate-limiting algorithms side by side on a 30-second sliding timeline: Token Bucket, Sliding Window Log, Fixed Window Counter and Leaky Bucket Queue. You pick a traffic profile, inject a +50 Request Burst, and the page plots live per-second Accepted versus HTTP 429 Throttled histograms with Bucket Fill telemetry, so you can see how each policy behaves under the same load.
+### What does the API Rate-Limit Policy & Burst Simulator actually compare?
+The API Rate-Limit Policy & Burst Simulator runs four rate-limiting algorithms side by side in real time: Token Bucket, Sliding Window Log, Fixed Window Counter and Leaky Bucket Queue. It plots live per-second Accepted versus HTTP 429 Throttled histograms and Bucket Fill telemetry over a 30-second sliding timeline, so you can see where Fixed Window boundary spikes break and how each policy absorbs a manual +50 request burst.
 
-### Can I generate production Nginx, Envoy or Redis Lua configs from the simulator?
-Yes. The API Rate-Limit Policy & Burst Simulator exports copy-ready Nginx, Envoy YAML and TypeScript Redis Lua configurations based on the policy and tier you have selected. You tune the policy in the simulator, compare the burst charts, then copy the generated config into your gateway repository. The template also estimates Redis memory footprint at scale so you can judge the cost of each approach before deploying.
+### How do I simulate a traffic burst and see which requests get throttled?
+The API Rate-Limit Policy & Burst Simulator starts on a selected traffic scenario and lets you inject a manual +50 Request Burst at any moment. The live SVG histograms split Accepted (200 OK) from Throttled (429) per second across all four algorithms, and the Bucket Fill telemetry shows how much burst buffer remains. You can switch the active tier and scenario to compare how each policy handles the same load.
 
-### How do I set my own brand, API tag, default tier and traffic scenario in this template?
-The API Rate-Limit Policy & Burst Simulator uses five variables: BRAND for the simulator name, API_TAG for the header gateway policy badge, DEFAULT_TIER for the initially selected tier summary, SCENARIO_NAME for the starter traffic load, and CREDIT for the footer link. Replace them in the content file, then rewrite the headlines and labels that reference the defaults so the copy matches your own product.
+### Can the simulator export Nginx, Envoy and Redis Lua configs for my gateway?
+The API Rate-Limit Policy & Burst Simulator generates copy-ready Nginx, Envoy YAML and TypeScript Redis Lua configurations from the policy you tune in the simulator. The exported configs reflect the selected tier and algorithm settings, so you can paste them into your gateway or Redis setup. It also estimates Redis memory footprint at scale, which helps you size the store before deploying a policy to production.
 
-### Who is the API Rate-Limit Policy & Burst Simulator template built for?
-The API Rate-Limit Policy & Burst Simulator suits backend architects, API platform leads, SREs and SaaS founders who need to design multi-tier rate limits before shipping. It is a Pro template, so the brief, stack and variables are public while the full prompt and demo source code come with Pro. Commercial and client use also requires Pro; personal, non-commercial use of the prompt and DESIGN.md is free under CC BY-NC 4.0.
+### What should I change first to make the simulator fit my own API brand and tiers?
+Set the four variables in the API Rate-Limit Policy & Burst Simulator prompt: BRAND for the simulator name, API_TAG for the header gateway policy badge, DEFAULT_TIER for the starting tier summary such as Pro Tier · 50 RPS / 100 Burst, and SCENARIO_NAME for the default traffic scenario. Then rewrite the headlines, labels and paragraphs for your values, keeping the same length, tone and structure.
 
-### How do I run the API Rate-Limit Policy & Burst Simulator template locally?
-Add the API Rate-Limit Policy & Burst Simulator to a project with npx vibefather add api-rate-limit-policy-burst-simulator, then install dependencies and start the Vite dev server. The template builds to static files in dist with relative asset paths, so it can be hosted on any static host. It uses React, TypeScript, Tailwind CSS and lucide-react, with no backend or external APIs required.
+### Can I use the API Rate-Limit Policy & Burst Simulator for client work or a commercial product?
+The API Rate-Limit Policy & Burst Simulator is a Pro template. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and source code of the demos comes with Pro. Commercial and client use needs Pro; free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The demo was built by Gemini 4 Neon in Antigravity.
 
 ### How do I build an API Rate-Limit policy & burst simulator website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add api-rate-limit-policy-burst-simulator, replace [BRAND], [API_TAG], [DEFAULT_TIER] and [SCENARIO_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add api-rate-lim
 The QuotaLab — API Rate-Limit Burst Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the API Rate-Limit Policy & Burst Simulator website template use?
-API Rate-Limit Policy & Burst Simulator is a single-page website template tailored for devtools and analytics, built with Tailwind CSS, React and Vite and interactive diagram, data viz and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+API Rate-Limit Policy & Burst Simulator is a single-page website template tailored for devtools and analytics, built with React, Tailwind CSS and Vite and interactive diagram, data viz and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the API Rate-Limit Policy & Burst Simulator website template free to use?
 API Rate-Limit Policy & Burst Simulator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

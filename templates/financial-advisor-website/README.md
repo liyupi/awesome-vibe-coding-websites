@@ -62,27 +62,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A solo tax-focused advisor: set FOCUS to tax planning, rewrite the first service card around year-end reviews, and keep the fee table rows tied to HOURLY.
-- A small-business financial consultant: set FOCUS to cash-flow planning for owners, swap the three services for forecasting, payroll planning and exit prep, and keep the booking chips.
-- A newly independent planner: set ADVISOR and CITY to your own practice, replace the invented credentials with your real designations, and keep the sample-math calculator note.
-- A retirement coach for pre-retirees: set FOCUS to retirement income, rewrite the hero promise in plain words, and keep the portrait, fee table and intro-call form.
+- A solo fee-only planner in a smaller city: set ADVISOR and CITY to your practice, rewrite FOCUS to your specialty and adjust HOURLY so the fee table stays honest.
+- A tax-focused advisor: change FOCUS to tax-aware investing, rewrite the first service card and the related FAQ, and keep the calculator labeled as sample math.
+- A small-business retirement consultant: rewrite the three service cards around owner plans and key-person coverage, and point the booking form at your intro-call schedule.
+- A newly independent advisor: replace the invented credentials with your real designations, swap the portrait for your own photo and set the footer email domain to your practice.
 
 ## FAQ
 
-### What's included in the Financial Advisor Website template?
-The Financial Advisor Website template is a single-page site with a portrait-anchored hero, a retirement savings calculator with age, monthly contribution and expected-return inputs that draws an illustrative growth chart, a plain-words fee table, three service cards for retirement planning, tax-aware investing and small-business owners, a credentials strip, and an intro-call booking form with day chips that confirms in the browser. Every figure carries an illustrative, not financial advice note.
+### What does the Financial Advisor Website template include on its single page?
+The Financial Advisor Website template is one page with a portrait-anchored hero, a retirement savings calculator with age, monthly contribution and expected-return sliders that draw an illustrative growth chart, a plain-words fee table, three service cards, a credentials strip of invented designations, and an intro-call booking form with day chips that confirms in the browser. Every figure carries an illustrative, not financial advice note.
 
-### Can I use the Financial Advisor Website template for client work?
-Yes, with a Pro membership. The Financial Advisor Website template is a Pro template, so its full prompt and the source code of the demos come with Pro, and Pro covers commercial and client use. Free templates on VibeFather are limited to personal, non-commercial use under CC BY-NC 4.0, and every DESIGN.md is free to read.
-
-### How do I change the advisor name, city and hourly rate in the Financial Advisor Website template?
-The Financial Advisor Website template is driven by four variables: ADVISOR, CITY, FOCUS and HOURLY. Set ADVISOR to your name, CITY to your practice location, FOCUS to your specialty in lowercase, and HOURLY to your session rate as digits. The prompt rewrites the title, hero line, email address, fee table and one FAQ from those values, and all copy lives in one content file.
+### How do I change the advisor name, city, focus and hourly rate on this template?
+The Financial Advisor Website template drives its copy from four variables: ADVISOR, CITY, FOCUS and HOURLY. Set ADVISOR to your name, CITY to your practice location, FOCUS to your specialty in lowercase, and HOURLY to your planning-session rate. The prompt asks you to rewrite every headline, paragraph, label and image in the single content file so the wording matches your values.
 
 ### Is the retirement calculator on the Financial Advisor Website template real financial advice?
-No. The retirement calculator on the Financial Advisor Website template is sample math only. It takes age, monthly contribution and expected return, then projects a year-by-year balance to age 85 with monthly compounding and draws an illustrative chart. Every figure carries an illustrative, not financial advice note, and nothing is submitted anywhere because everything runs in the browser.
+No. The retirement calculator in the Financial Advisor Website template is sample math only. It takes age, monthly contribution and expected return, then draws a year-by-year balance chart to age 85 using monthly compounding. Every figure sits beside an illustrative, not financial advice note, and nothing is submitted anywhere; the projection runs in the browser as a demonstration, not a recommendation.
+
+### Can I use the Financial Advisor Website template for a client's advisory practice?
+The Financial Advisor Website template is a Pro template, so commercial and client use needs Pro. Pro also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this advisor page sits behind Pro for any paid practice work.
 
 ### Is there a free financial advisor website template I can build with AI?
-VibeFather's Financial Advisor Website template is a Pro template, not a free one, so its full prompt and demo source code require Pro. You can still read its public brief, stack and variables, view the live demos built by GLM-5.3 in ZCode, DeepSeek V4.1 Flash in DeepSeek Harness and Gemini 4 Neon in Antigravity, and browse the free templates if you want to start without Pro.
+The Financial Advisor Website template is not free; it is a Pro template on VibeFather. Free templates on the site are covered for personal, non-commercial use under CC BY-NC 4.0, and every DESIGN.md is free to read. For a client-facing or commercial advisory site, the Financial Advisor Website template needs Pro before you publish it.
 
 ### How do I build a financial advisor website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add financial-advisor-website, replace [ADVISOR], [CITY], [FOCUS] and [HOURLY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add financial-ad
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Tax-focused advisor case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Fee-only independent advisor case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Financial Advisor Website template use?
-Financial Advisor Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Financial Advisor Website is a single-page website template tailored for bookings & reservations and lead generation, built with React, Tailwind CSS and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Financial Advisor Website template free to use?
 Financial Advisor Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

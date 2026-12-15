@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A heritage railway museum: set [BRAND] to your depot name, swap the turbine hall spec for your engine shed footprint and rewrite the carbon headline around retained ironwork.
-- A civic art foundation: keep the slide order, replace the jury badge with your grant panel label and point the operating modeler at your endowment figures.
-- An architecture studio pitching a competition: set [BRAND_SLUG] to your practice domain, rewrite the section drawing labels for your site and keep the louver simulator as the daylight proof.
-- A preservation trust board: change [BUILDING_SPEC] to your listed building, rewrite the masonry retained line and use the truss section to show what stays untouched.
+- A heritage trust restoring a riverside warehouse: set BRAND to the trust's project name, BUILDING_SPEC to the retained masonry footprint and CARBON_EDGE to the carbon saved by keeping the structure.
+- An architecture studio entering a civic cultural competition: use BRIEF_TAG for the jury stage, swap the gallery section drawing for your own floating gallery arrangement and adjust the louver simulator to your facade.
+- A museum board pitching a daylight-sensitive collection: change the sculpture hall copy to your collection rooms and set the lux envelope discussion around your oil paintings and works on paper.
+- A preservation foundation reporting to funders: replace the endowment modeler inputs with your own operating figures and set CARBON_EDGE to the tonnage of masonry and steel retained on your site.
 
 ## FAQ
 
-### What is the Adaptive-Reuse Museum Masterplan Deck template and who is it for?
-The Adaptive-Reuse Museum Masterplan Deck template is a 10-slide 16:9 architectural competition deck for turning a historic brick-and-steel riverfront turbine hall into a contemporary art museum without demolition. It is built for museum trustees, competition juries, civic cultural foundations and heritage preservation boards who need to show daylight conservation, structural reuse and carbon savings in one presentation.
+### What is included in the Adaptive-Reuse Museum Masterplan Deck template?
+The Adaptive-Reuse Museum Masterplan Deck template is a 10-slide 16:9 presentation deck for a competition entry that turns a historic brick-and-steel turbine hall into a contemporary art museum without demolition. It includes an interactive sawtooth clerestory louver and lux conservation simulator, an orthographic structural truss and acoustic gallery section, and a live embodied-carbon reuse savings and civic endowment operating modeler, with keyboard and grid navigation.
 
-### How does the daylight and lux conservation simulator work on the museum deck?
-Slide 04 of the Adaptive-Reuse Museum Masterplan Deck template holds an interactive sawtooth clerestory louver SVG. Curators drag Sun Elevation from 18° winter to 72° summer and Motorized Bronze Louver Tilt from 0° to 85° to balance indirect north skylight across the sculpture hall while keeping UV-sensitive oil paintings inside the 150–250 Lux conservation envelope.
+### How does the interactive clerestory louver and lux conservation simulator work?
+On the sawtooth clerestory slide, curators drag the sun elevation from 18 degrees in winter to 72 degrees in summer and the motorized bronze louver tilt from 0 to 85 degrees. The simulator shows how the louver balances indirect north skylight across the sculpture hall while keeping UV-sensitive oil paintings inside the 150 to 250 lux conservation envelope, so a jury can see the daylight strategy respond in real time.
 
-### Can I use this architecture competition deck for a client project?
-Commercial and client use of the Adaptive-Reuse Museum Masterplan Deck template needs Pro. The template is a Pro template, so the brief, stack and variables are public and the full prompt plus the source code of the demos come with Pro membership. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use this museum competition deck for a client project or a real architectural competition submission?
+Commercial and client use of the Adaptive-Reuse Museum Masterplan Deck template needs a Pro plan. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only. The Pro template shows the brief, stack and variables publicly, and Pro members get the full prompt and the source code of the demos.
 
-### What can I change in the museum masterplan deck to fit my own building?
-The Adaptive-Reuse Museum Masterplan Deck template uses variables for the project name, a lowercase domain handle, the preserved building spec line, the embodied-carbon savings headline and the competition stage badge. Set those values and rewrite every headline, paragraph and label to match, keeping the travertine palette, section linework and slide structure as described.
+### Which variables should I change first to make the deck my own museum project?
+Start with the four variables: set BRAND to your museum name, BUILDING_SPEC to your preserved structure footprint line, CARBON_EDGE to your headline embodied-carbon savings, and BRIEF_TAG to your competition stage badge. Then rewrite every headline, paragraph and label that references the default turbine hall so the copy matches your site, keeping the same length, tone and structure.
 
-### How do I navigate and present the Adaptive-Reuse Museum Masterplan Deck?
-The Adaptive-Reuse Museum Masterplan Deck template locks into a 16:9 stage with Left, Right, Space, Home and End keys, a Slide Overview Grid on G and Presenter Notes on N. On a 390x844 phone the slides stack vertically. The deck also includes an orthographic Structural Truss and Acoustic Gallery Section SVG and a live Embodied-Carbon Reuse Savings and Civic Endowment Operating Modeler.
+### How do I present the deck on screen and move between slides?
+The Adaptive-Reuse Museum Masterplan Deck template locks a desktop 1440x900 viewport into a strict 16:9 stage with no overflow. Use Left, Right, Space, Home and End to move through slides, G to open the slide overview grid and N to show presenter notes. On a 390x844 phone the slides stack vertically so the deck stays readable.
 
 ### How do I build an Adaptive-Reuse museum masterplan deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add adaptive-reuse-museum-masterplan-deck, replace [BRAND], [BRAND_SLUG], [BUILDING_SPEC] and [CARBON_EDGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add adaptive-reu
 The Werkhalle Kunst — Adaptive-Reuse Museum Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Adaptive-Reuse Museum Masterplan Deck template use?
-Adaptive-Reuse Museum Masterplan Deck is a single-page website template tailored for pitch deck and architecture, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Adaptive-Reuse Museum Masterplan Deck is a single-page website template tailored for pitch deck and architecture, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Adaptive-Reuse Museum Masterplan Deck template free to use?
 Adaptive-Reuse Museum Masterplan Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -49,7 +49,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- An indie library author: set [REPO_OWNER] and [REPO_NAME] to your package, swap [INSTALL_CMD] for your install line, and pick the emblem that matches your logo.
+- A DevRel team shipping a release: keep the studio as is, change [REPO_TAGLINE] to the release headline and add version and license badges for the announcement card.
+- A developer tool startup: rename [BRAND] to your product, use the editorial theme for a launch banner, and export the 2x PNG for docs and social posts.
+- A maintainer running several repos: save a draft per project in localStorage, switch themes per repo, and export each 1280x640 card without rebuilding the site.
+
 ## FAQ
+
+### Can I use the Open Source Repo Social Preview Studio template for client or commercial work?
+Commercial and client use of the Open Source Repo Social Preview Studio template needs a Pro membership. Pro templates show the brief, stack and variables publicly, and the full prompt plus the demo source code come with Pro. The generated banners themselves are just PNGs you export from your own browser, so you can use them wherever your project needs a social preview.
+
+### How does the Open Source Repo Social Preview Studio export a 1280x640 PNG without a server?
+The Open Source Repo Social Preview Studio renders your card on an HTML5 Canvas in the browser and downloads a real .png through canvas.toBlob(). Export runs at 2x retina (2560x1280) or 1x Open Graph (1280x640), and fonts are bundled locally so the canvas text exports cleanly. There is no backend, no headless screenshot server and no external API call.
+
+### What can I customize on the repository card before exporting it?
+The Open Source Repo Social Preview Studio lets you set the repo owner, repo name, tagline and CLI install snippet, then pick from 8 geometric SVG emblems, 6 developer themes, and star, license, version and language badges. A live unfurl mockup shows how the card crops in a social link preview, and drafts autosave to localStorage so you can come back to a card later.
+
+### What should I change first to make this template my own social preview tool?
+Start with the variables: set [BRAND] to your studio name, then replace [REPO_OWNER], [REPO_NAME], [REPO_TAGLINE] and [INSTALL_CMD] with your own repository so the starter card is yours. The prompt keeps all copy in one content file, so you can rewrite the headline, labels and sample data there without touching the layout, themes or export code.
+
+### Can Claude Code or Cursor build this Open Graph banner studio from the prompt?
+Yes. The published prompt is written for AI coding agents such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI, and the live demo on this page was built in Antigravity with Gemini 4 Neon. You paste the prompt into your agent, fill in the variables, and it produces a Vite, React and Tailwind CSS project you can build to static files.
 
 ### How do I build an open source repo social preview studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add open-source-repo-social-preview-studio, replace [BRAND], [REPO_OWNER], [REPO_NAME] and [REPO_TAGLINE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -58,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add open-source-
 The RepoCard — Open Graph Banner Maker case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Open Source Repo Social Preview Studio website template use?
-Open Source Repo Social Preview Studio is a single-page website template tailored for devtools and open source, built with Tailwind CSS, React and Vite and png export, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Open Source Repo Social Preview Studio is a single-page website template tailored for devtools and open source, built with React, Tailwind CSS and Vite and png export, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Open Source Repo Social Preview Studio website template free to use?
 Open Source Repo Social Preview Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

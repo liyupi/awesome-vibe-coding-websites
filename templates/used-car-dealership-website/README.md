@@ -63,27 +63,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent used-car lot: set BRAND, CITY, PHONE and FOUNDER, then replace the 24 sample vehicles with your real listings, prices and inspection scores.
-- A boat or RV dealer: rename the make and body-type chips to your categories, swap the photo mapping and rewrite the spec table fields to suit hulls or coach lengths.
-- A motorcycle or bike shop: keep the filters, calculator and compare, but change body types to bike styles and adjust the trade-in makes list to the brands you take in.
-- A single-owner dealer building trust: lead with the inspection highlights, return window and warranty months, and point the test-drive and trade-in forms at your own phone number.
+- An independent used-car lot: set BRAND, CITY, FOUNDER, PHONE and EXPERIENCE, then replace the 24 sample cars with your own listings and prices.
+- A boat or RV dealer: re-point the make and body filters to hull types and classes, and swap the body-type photos for your own inventory shots.
+- A family-run dealership: keep the financing explainer and trade-in estimator, and rewrite the inspection highlights to match your own check process.
+- A fleet or commercial seller: lean on the compare table and spec rows, and set the payment calculator defaults to your typical term and APR.
 
 ## FAQ
 
-### How does the payment calculator on the Used Car Dealership Website template work?
-The Used Car Dealership Website template pre-fills a monthly payment from the selected car's price, then lets the shopper change the price, drag a down payment slider from $0 to $15,000, pick a 36, 48, 60 or 72 month term and set an APR between 3.9% and 14.9%. It shows the monthly figure in signal yellow plus amount financed, total interest and total of payments, with a note that it is an estimate, not an offer of credit.
+### How do the inventory filters and payment calculator work on the Used Car Dealership Website template?
+The Used Car Dealership Website template ships 24 fictional cars with working filters for make, body type, fuel, maximum price, maximum mileage and minimum year, plus a sort dropdown and a live result count. Each vehicle detail page includes a photo gallery, spec table, inspection highlights and an amortizing payment calculator that takes price, down payment, term and APR and shows the monthly figure, amount financed, total interest and total of payments.
 
-### Can I use the Used Car Dealership Website template for a boat, RV or equipment dealer?
-The Used Car Dealership Website template suits any inventory business once you re-point the filter lists and the photo set. The prompt names RV, boat, bike and equipment dealers as a secondary audience, so you would swap the make and body-type chips for your own categories, rewrite the 24 sample vehicles in the content file, and map your photos by category instead of sedan, SUV, hatchback and pickup.
+### Can I use the Used Car Dealership Website template for a boat, RV or equipment dealer instead of cars?
+Yes. The Used Car Dealership Website template is built so an inventory business can re-point it: swap the make and body-type filter lists, replace the vehicle records in the content file and map your own photos by category. Boats, RVs, bikes and equipment dealers keep the same filter, compare, saved-cars, trade-in and financing sections, with the payment calculator and trade-in estimator working on your own numbers.
 
-### What should I change first in the Used Car Dealership Website template?
-Start with the five variables: set BRAND to your dealership name, CITY, PHONE, FOUNDER and EXPERIENCE, then rewrite the dependent copy in the content file so no default-brand remnants remain. After that, replace the 24 fictional vehicles and their prices with your real inventory, and set the calculator defaults and trade-in config to figures that match how you actually quote.
+### What do I need to change first in the Used Car Dealership Website template for my own dealership?
+Start with the five variables: set BRAND, CITY, FOUNDER, PHONE and EXPERIENCE so the brand, hero copy, tel link and storage keys follow your dealership. Then replace the 24 sample vehicles and their prices with your real inventory, and update the trade-in estimator and calculator defaults. The graphite, white and signal yellow palette and the layout can stay as they are.
 
-### What does the trade-in estimator on the Used Car Dealership Website template show?
-The trade-in estimator on the Used Car Dealership Website template asks for year, make, model, mileage and condition, then returns a sample value range rather than a single number. It shows the age adjustment, mileage adjustment and condition multiplier behind the range, and its footnote says the figures only set expectations and the walkaround sets the real number. Submissions are saved in the browser.
+### Does the Used Car Dealership Website template include a trade-in estimator and saved cars?
+The Used Car Dealership Website template includes a trade-in estimator that takes year, make, model, mileage and condition and returns a sample value range with the age, mileage and condition line items shown. A heart toggle on every card and detail page saves cars to the browser, and a saved page lists them with an empty state that links back to the inventory. Compare holds up to three cars side by side.
 
-### How do the inventory filters and compare work on the Used Car Dealership Website template?
-Filters on the Used Car Dealership Website template combine make, body type and fuel chips with maximum price, maximum mileage and minimum year sliders, plus a sort dropdown and a live count such as showing 14 of 24. Shoppers can save cars with a heart and add up to three to a compare tray, which opens a side-by-side table where differing values are marked in signal yellow.
+### Can I use the Used Car Dealership Website template for client work or a commercial dealership site?
+Commercial and client use of the Used Car Dealership Website template needs a Pro membership. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and the source code of the demos comes with Pro. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
 ### How do I build an used car dealership website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add used-car-dealership-website, replace [BRAND], [CITY], [FOUNDER] and [PHONE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add used-car-dea
 The Independent dealer, Bellhaven case was built by Gemini 4 Neon in Antigravity; the Fleet and family dealer, Port Aldan case was built by Kimi K3.1 Pro in Kimi Code; the Independent dealer, Bellhaven case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Used Car Dealership Website template use?
-Used Car Dealership Website is a 5-page website template tailored for lead generation and selling online, built with Tailwind CSS, React and Motion and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Used Car Dealership Website is a 5-page website template tailored for lead generation and selling online, built with React, Tailwind CSS and Motion and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Used Car Dealership Website template free to use?
 Used Car Dealership Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

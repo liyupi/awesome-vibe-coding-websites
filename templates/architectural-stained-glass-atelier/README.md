@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A working stained-glass studio: set BRAND and STUDIO_CITY to your workshop, PANEL_BASE to your real rate and point STUDIO_EMAIL at your commissions inbox.
-- A museum or gallery lighting consultant: keep the facade studio, rewrite the archive plates as your own installed light-walls and replace the sample crate desk with a consultation request form.
-- An architecture practice with an in-house glazing team: change HERO_HEADLINE to your facade work, swap the three panel geometries for your own mullion systems and keep the dossier drawer as a client study tool.
-- A liturgical or memorial glass maker: keep the lead-came protocol section, replace the gallery plates with your window commissions and adjust the glass palettes to the colours you actually fire.
+- A liturgical glass studio: set BRAND to your workshop, keep the facade studio for church window studies and rewrite the archive plates around your nave and chapel commissions.
+- An architectural daylight consultant: use the solar azimuth slider to show clients how a proposed light-wall changes transmission from morning to late afternoon on their own facade.
+- A gallery or museum curator: set STUDIO_CITY to your institution, swap the three archive plates for your own installed windows and point the commission desk at your acquisitions email.
+- A residential glazing maker: set PANEL_BASE to your per-square-metre rate, keep the Concentric Ocular Medallion geometry for stairwell windows and tailor the dossier drawer to private house enquiries.
 
 ## FAQ
 
-### What does the Architectural Stained Glass Atelier template include?
-The Architectural Stained Glass Atelier template is a single-page site built around six zero-text architectural light plates and an interactive Architectural Daylight & Lead-Came Facade Studio. The studio lets visitors pick from three panel geometries and three mouth-blown glass palettes, then drag a solar azimuth hour slider from 08:00 to 17:00 to see a live SVG lead-came elevation and interior floor light-cast. A Commission Dossier Drawer saves each configuration in localStorage, and the page closes with a lead-came craft protocol and a commission and sample crate desk.
-
-### How do I change the studio name, city and starting rate in the Architectural Stained Glass Atelier template?
-Edit the variables in the content file: set BRAND to your studio name, STUDIO_CITY to your workshop locations, STUDIO_EMAIL to your commission address, PANEL_BASE to your starting per-square-metre rate and HERO_HEADLINE to your own headline. The default values are Came & Prism, Antwerp & Basel, daylight@cameprism.example, €4,200/m² and a line about mouth-blown cylinder glass. When you change them, rewrite the headlines, paragraphs and image captions to match so the copy stays consistent.
-
-### Can I use the Architectural Stained Glass Atelier template for a real glass studio or client project?
-Commercial and client use of the Architectural Stained Glass Atelier template requires Pro. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. If you are building a site for a working stained-glass studio, a gallery or an architecture practice, use Pro.
-
 ### How does the live solar azimuth facade studio work in the Architectural Stained Glass Atelier template?
-The Architectural Daylight & Lead-Came Facade Studio on the Architectural Stained Glass Atelier template combines three choices: panel geometry (Vertical Fluted Clerestory, Asymmetric Mullion Grid or Concentric Ocular Medallion), a mouth-blown glass palette, and an hour slider from 08:00 Morning East to 17:00 Golden West. As you move the slider, the page redraws an SVG lead-came elevation and a floor light-cast projection, and updates visible light transmission, came profile in millimetres and a per-square-metre fabrication estimate. Each configuration can be saved to the Commission Dossier Drawer.
+The Architectural Stained Glass Atelier template includes an interactive Architectural Daylight & Lead-Came Facade Studio. You pick one of three panel geometries, choose a mouth-blown glass palette, and drag an hour slider from 08:00 to 17:00. The studio redraws an SVG lead-came elevation and a floor light-cast projection, showing visible light transmission, came profile in millimetres and a per-square-metre fabrication estimate.
 
-### Which AI coding agents can build the Architectural Stained Glass Atelier template?
-The Architectural Stained Glass Atelier template was built from one published prompt by GLM-5.4 in ZCode and by Gemini 4 Neon in Antigravity, and both live demos are linked from the page. The prompt is written to be run by an AI coding agent such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf or Gemini CLI. You can also add the template to a project with the command npx vibefather add architectural-stained-glass-atelier, then edit the variables and content.
+### What can I change with the BRAND, PANEL_BASE and HERO_HEADLINE variables?
+The Architectural Stained Glass Atelier template exposes five variables: BRAND for the studio name, STUDIO_CITY for the workshop locations, STUDIO_EMAIL for the commission address, PANEL_BASE for the starting per-square-metre rate and HERO_HEADLINE for the gallery hero line. Changing them rewrites the studio identity across the hero, the facade studio estimate and the commission desk, so update the surrounding copy to match.
+
+### Can I use the Architectural Stained Glass Atelier template for a client project?
+The Architectural Stained Glass Atelier template is a Pro template. Commercial and client use needs Pro, and Pro also gives you the full prompt, the stack and variables shown publicly, and the source code of the demos. Free templates' prompts and every DESIGN.md are for personal, non-commercial use only, so a paid client commission needs Pro.
+
+### Where does the Commission Dossier store the facade studies a visitor saves?
+The Architectural Stained Glass Atelier template saves each facade study into a slide-over Commission Dossier Drawer persisted in localStorage. That means a visitor's chosen panel geometry, glass palette and solar hour stay in their own browser between visits. There is no backend, so the dossier is not sent anywhere until the visitor contacts you through the email set in STUDIO_EMAIL.
+
+### How do I install the Architectural Stained Glass Atelier template and run it locally?
+Run npx vibefather add architectural-stained-glass-atelier to add the Architectural Stained Glass Atelier template to your project. The template builds with Vite and React into static files, so it needs no backend or external APIs. Set your variables in the content file, replace the generated photographs in the public images folder, then build and deploy the static output to any host.
 
 ### How do I build an architectural stained glass atelier website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add architectural-stained-glass-atelier, replace [BRAND], [STUDIO_CITY], [HERO_HEADLINE] and [PANEL_BASE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add architectura
 The Came & Prism — Stained Glass case was built by GLM-5.4 in ZCode; the Lead & Aperture — Glass Atelier case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Architectural Stained Glass Atelier website template use?
-Architectural Stained Glass Atelier is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Architectural Stained Glass Atelier is a single-page website template tailored for showcasing work and lead generation, built with React and Tailwind CSS and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Architectural Stained Glass Atelier website template free to use?
 Architectural Stained Glass Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

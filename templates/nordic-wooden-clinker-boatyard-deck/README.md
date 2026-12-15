@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A working boatyard: set BRAND to your yard name, FJORD_SITE to your slipway, and swap the 4 photographs for your own boathouse and hull shots.
-- A bespoke launch broker: keep the commission budgeter and rewrite CRAFT_SPEC and BUILD_SLOT to describe the launches and delivery slots you actually offer.
-- A maritime heritage trust: reframe the deck around preservation, use the hull explorer to explain clinker joinery, and adjust slides for donor audiences.
-- A Nordic hospitality fleet: point the electric drive modeler at your guest boats and change the slides to routes, moorings and seasonal charter details.
+- A fjord kayak and small-craft builder: set BRAND and FJORD_SITE to your yard, then swap the clinker hull explorer for your own hull sections and the commission modeler for kayak build slots.
+- A maritime heritage museum: use BRAND for your collection, replace the commission modeler with a restoration appeal tracker, and keep the lapstrake explorer as an educational exhibit.
+- A luxury electric day-boat brand: set CRAFT_SPEC to your electric drive and timber choices, change BUILD_SLOT to your production run, and rewrite the cost modeler around your launch packages.
+- A Nordic hospitality fleet operator: set BRAND to your lodge or fleet, use FJORD_SITE for your coastal location, and turn the commission slides into guest excursion and charter booking slides.
 
 ## FAQ
 
 ### What is included in the Nordic Wooden Clinker Boatyard Deck template?
-The Nordic Wooden Clinker Boatyard Deck template is a 10-slide, 16:9 presentation deck with 4 original fjord shipyard photographs, full-bleed photographic slides, keyboard shortcuts for navigation, an interactive Clinker Lapstrake Cross-Section and Hull Hydrodynamics Explorer, and a live Bespoke Hull Commission Cost, Timber Seasoning and Electric Drive Modeler. It is built with Vite, React, TypeScript and Tailwind CSS, and ships as static files with no backend.
+The Nordic Wooden Clinker Boatyard Deck template is a 10-slide 16:9 presentation deck with 4 original fjord shipyard photographs, keyboard slide navigation, an interactive Orthographic Clinker Lapstrake Cross-Section and Hull Hydrodynamics Explorer, and a live Bespoke Hull Commission Cost, Timber Seasoning and Electric Drive Modeler. It ships as a single-page Vite, React and Tailwind CSS site with all copy in one content file for easy swapping.
 
-### How do I change the boatyard name and fjord location in this deck?
-The Nordic Wooden Clinker Boatyard Deck template uses five variables: BRAND for the boatyard name, BRAND_SLUG for the lowercase domain handle used in the contact email, FJORD_SITE for the shipyard location in the hero header, CRAFT_SPEC for the timber and propulsion spec on the cover, and BUILD_SLOT for annual build capacity. Replace each one and rewrite the headlines, labels and image captions to match, keeping the same length and tone.
+### How do I change the boatyard name and fjord location in the deck?
+Set BRAND to your boatyard name, BRAND_SLUG to your lowercase domain handle used in the contact email, FJORD_SITE to your shipyard fjord location for the hero coordinate header, CRAFT_SPEC to your timber and propulsion spec, and BUILD_SLOT to your annual build capacity. The deck's copy is written for the default Skjold & Fjord values, so rewrite headlines, paragraphs and labels to match your own values at the same length and tone.
 
-### Can I use the Nordic Wooden Clinker Boatyard Deck for a client project?
-Commercial and client use of the Nordic Wooden Clinker Boatyard Deck requires Pro. The template is a Pro template, so its brief, stack and variables are shown publicly while the full prompt and the demo source code come with Pro membership. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the Nordic Wooden Clinker Boatyard Deck for a client pitch?
+Commercial and client use of the Nordic Wooden Clinker Boatyard Deck template needs a Pro membership. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and source code of the demos comes with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
 
-### How does the interactive hull explorer work in this boatyard deck?
-The Nordic Wooden Clinker Boatyard Deck template includes an interactive Orthographic Clinker Lapstrake Cross-Section and Hull Hydrodynamics Explorer drawn as SVG. It sits alongside the photographic slides so a presenter can show lapstrake plank overlaps and hull resistance while talking. You can adjust the labels and values to match your own hull spec, and it responds to the same keyboard slide navigation as the rest of the deck.
+### How do the interactive hull explorer and commission modeler work in the deck?
+The Orthographic Clinker Lapstrake Cross-Section and Hull Hydrodynamics Explorer is an SVG diagram in the deck that lets viewers explore the lapstrake hull shape and its hydrodynamic resistance. The Bespoke Hull Commission Cost, Timber Seasoning and Electric Drive Modeler is a live calculator that estimates commission cost from timber seasoning and electric drive choices. Both run in the browser with no backend or external APIs.
 
-### What should I change first in the Nordic Wooden Clinker Boatyard Deck template?
-Start with the five variables: set BRAND and BRAND_SLUG to your yard, FJORD_SITE to your slipway, CRAFT_SPEC to your timber and rivet spec, and BUILD_SLOT to your build capacity. Then replace the 4 fjord photographs with your own boatyard images and rewrite the commission budgeter defaults so the cost and timber seasoning figures reflect your real builds.
+### Which AI coding tools can build the Nordic Wooden Clinker Boatyard Deck?
+The two live demos of the Nordic Wooden Clinker Boatyard Deck were built by Gemini 4 Neon in Antigravity and GPT-6.2 Sol in Codex. You can also paste the published prompt into Claude Code, Cursor, GitHub Copilot, Windsurf or Gemini CLI. VibeFather's model comparison pages show how different models handled the same template prompt.
 
 ### How do I build a nordic wooden clinker boatyard deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add nordic-wooden-clinker-boatyard-deck, replace [BRAND], [BRAND_SLUG], [FJORD_SITE] and [CRAFT_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add nordic-woode
 The Nordkiel Yards — Bespoke Nordic Timber Launches case was built by GPT-6.2 Sol in Codex; the Skjold & Fjord — Clinker Boatyard Heritage case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Nordic Wooden Clinker Boatyard Deck template use?
-Nordic Wooden Clinker Boatyard Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Nordic Wooden Clinker Boatyard Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Nordic Wooden Clinker Boatyard Deck template free to use?
 Nordic Wooden Clinker Boatyard Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

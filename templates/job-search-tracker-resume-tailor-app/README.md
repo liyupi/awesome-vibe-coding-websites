@@ -12,7 +12,7 @@ A practical, high-conversion job-search command center combining a 4-stage appli
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [SaaS](../../types/saas.md), [Resume & CV](../../types/resume.md) |
-| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -55,27 +55,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A career coach: set BRAND to your practice name, CANDIDATE_NAME to the client, and seed the Wishlist column with their target roles before each session.
-- A bootcamp graduate: set TARGET_ROLE to Junior Developer, replace the seeded applications with real postings, and pin only bullets that match each JD.
-- An internal transfer candidate: set BRAND to your team, swap the Kanban stages for internal interview rounds, and use the prep checklist for panel questions.
-- A freelance contractor: set TARGET_ROLE to your contract specialty, track client pitches in the Offer column, and print a tailored CV per proposal.
+- A career coach: set BRAND to your practice name, swap the seeded roles for a client's real applications and keep the prep checklists as session notes.
+- A bootcamp graduate hunting a first developer role: set TARGET_ROLE to junior frontend, replace the master bullets with project work and pin the strongest ones per job.
+- A product manager switching industries: keep the Kanban stages, paste each new job description and use the amber missing keywords to rewrite bullets around transferable skills.
+- A staffing recruiter tracking candidates: set CANDIDATE_NAME per placement, use the notes field for client feedback and print the tailored CV for each submission.
 
 ## FAQ
 
-### How does the Job Search Tracker Resume Tailor App score my resume against a job description?
-The Job Search Tracker Resume Tailor App runs a client-side keyword matcher in the JD Keyword Tailor view. You paste or edit a job description on the left, and the app extracts technical and domain terms and compares them against your saved master resume bullets. It shows a match score ring from 0 to 100 percent, green matched keyword chips, amber missing keyword chips, and checkboxes to pin role-relevant bullets into the tailored CV. Nothing is sent to a server.
+### How does the Job Search Tracker Resume Tailor App match my resume to a job description?
+The Job Search Tracker Resume Tailor App runs a client-side keyword analyzer that extracts domain and technical terms from a pasted job description and compares them against your saved resume bullets. It shows an animated match score ring from 0 to 100 percent, green chips for matched keywords and amber chips for missing ones, so you can see the gaps before you apply.
 
-### Can I print or save a tailored ATS resume as a PDF from this job search app?
-Yes. The Printable ATS CV view renders your tailored resume with the bullets you pinned, and the Print Tailored PDF button calls the browser print dialog. Strict print styles hide the navigation, Kanban board and drawers so only a clean ink-on-white one-page resume prints, sized for A4 or US Letter. Choose Save as PDF in the print dialog to keep a copy per application.
+### Can I print or save a tailored ATS resume as a PDF?
+Yes. The Job Search Tracker Resume Tailor App includes a Printable ATS CV view that renders your resume with the bullets you pinned for a specific role. Print styles hide the navigation, Kanban board and drawers, so clicking Print Tailored PDF or using your browser's print dialog outputs a clean one-page ink-on-white resume sized for A4 or US Letter.
 
-### Where is my job application data stored in the Job Search Tracker Resume Tailor App?
-All applications, interview prep checklists, custom job descriptions and bullet selections persist in your browser's localStorage. The Job Search Tracker Resume Tailor App has no backend and no external APIs, so your pipeline stays on the device you use. That also means clearing site data or switching browsers starts you from the seeded example applications, so export a PDF of each tailored CV you want to keep.
+### What should I change first in the Job Search Tracker Resume Tailor App template?
+Set BRAND to your workspace name, CANDIDATE_NAME and CANDIDATE_EMAIL to your own details, and TARGET_ROLE to the job title you are chasing. Then replace the starter applications and the master resume bullets with your real ones. The Kanban stages, keyword analyzer and print layout stay as they are and work with whatever content you enter.
 
-### How do I change the candidate name, target role and email in the template?
-Set the four variables in the content file before you build: BRAND for the workspace name, CANDIDATE_NAME for the name on the tailored CV, TARGET_ROLE for the headline, and CANDIDATE_EMAIL for the resume contact line. The Job Search Tracker Resume Tailor App defaults to RolePilot, Maya Alvarez, Senior Product Engineer and a fictional example email, so replace all four and rewrite the seeded applications to match your own search.
+### Where does the Job Search Tracker Resume Tailor App store my applications and notes?
+The Job Search Tracker Resume Tailor App saves everything in your browser's localStorage: applications, stage moves, interview prep checklists, pasted job descriptions, custom notes and pinned resume bullets. There is no backend and no account, so your data stays on the device you used. Clearing site data or switching browsers starts you from the seeded starter content again.
 
-### Can a career coach use this template to manage several clients' job searches?
-A career coach can use the Job Search Tracker Resume Tailor App as a per-client workspace by changing CANDIDATE_NAME, TARGET_ROLE and CANDIDATE_EMAIL, then seeding the Kanban with that client's applications and their master resume bullets. Because data lives in localStorage, each browser profile holds one client's pipeline, so keep a separate browser profile or device per client and print the tailored CV after each tailoring session.
+### Can a career coach use the Job Search Tracker Resume Tailor App for clients?
+A career coach can use the Job Search Tracker Resume Tailor App commercially, but the template itself needs a Pro license for commercial or client work, and the demo source code comes with Pro. Free prompts and DESIGN.md files are licensed for personal, non-commercial use only. With Pro, a coach can set BRAND to their practice and track each client's roles in a separate browser profile.
 
 ### How do I build a job search tracker resume tailor app template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add job-search-tracker-resume-tailor-app, replace [BRAND], [CANDIDATE_NAME], [TARGET_ROLE] and [CANDIDATE_EMAIL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add job-search-t
 The OfferTrack — Staff PM Career Hub case was built by MiniMax M4 in MiniMax Code; the RolePilot — Product Eng Job Hunt case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Job Search Tracker Resume Tailor App template use?
-Job Search Tracker Resume Tailor App is a single-page website template tailored for productivity and job search, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Job Search Tracker Resume Tailor App is a single-page website template tailored for productivity and job search, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Job Search Tracker Resume Tailor App template free to use?
 Job Search Tracker Resume Tailor App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A thermal storage startup raising a Series A: set [BRAND] to your company, [PEAK_TEMP] to your tested core temperature, and rewrite the offtake pipeline with your signed pilot customers.
-- An industrial decarbonization fund: keep the LCOH calculator, swap the factory scale-up phases for portfolio company milestones, and relabel the closing slide as your fund thesis.
-- A cement or pulp and paper manufacturer: set [UNIT_MWH] to your plant's steam demand, edit the four calculator sectors down to your process, and replace the syndicate slide with an internal capex approval ask.
-- A climate-tech accelerator demo day: shorten the deck by cutting the scale-up phases, keep the kiln cutaway and 24-hour charge profile, and set [ROUND_TARGET] to the accelerator's standard investment amount.
+- A thermal storage startup: set [BRAND] to your company, [PEAK_TEMP] to your core rating, and [UNIT_MWH] to your module size, then rewrite the LCOH calculator defaults for your target industries.
+- An industrial decarbonization fund: keep the nine-slide structure but replace the offtake pipeline and factory scale-up slides with your portfolio and deployment milestones.
+- A concentrated solar developer: swap the kiln cutaway labels for your receiver and storage loop, and adjust the 24-hour charge and discharge profile to your plant's solar curve.
+- A heavy manufacturing energy director: use the calculator slide as an internal cost comparison, setting natural gas prices and steam demand to your own plant's figures.
 
 ## FAQ
 
-### What is included in the Thermal Battery Industrial Heat Deck template?
-The Thermal Battery Industrial Heat Deck template is a single-page, 16:9 interactive pitch deck with 9 engineering and commercial slides. It includes a refractory kiln cover, an industrial heat decarbonization gap slide, a clickable solid-state thermal brick core cutaway, a live LCOH and payback calculator, a 24-hour charge and discharge profile, modular containerized deployment, an offtake pipeline, factory scale-up phases and a closing syndicate slide. Speaker notes and a grid overview are built in.
-
 ### How does the LCOH calculator in the Thermal Battery Industrial Heat Deck work?
-The live calculator in the Thermal Battery Industrial Heat Deck compares a natural gas boiler against a thermal brick battery in dollars per MMBtu. You switch between Food Processing, Pulp & Paper, Cement Calcining and Chemicals, and the deck updates the levelized cost of heat and payback figures for that sector. It uses the brand, peak temperature, round-trip efficiency and module size values you set in the content file.
+The Thermal Battery Industrial Heat Deck includes a live LCOH ($/MMBtu) and payback calculator that compares a natural gas boiler against the thermal brick battery across four industries: food processing, pulp and paper, cement calcining, and chemicals. You enter your inputs and the slide updates the levelized cost of heat and payback in place, so you can show investors the cost case without leaving the deck.
 
-### Can I use the Thermal Battery Industrial Heat Deck for a client or investor presentation?
-Commercial and client use of the Thermal Battery Industrial Heat Deck needs Pro. Free templates on VibeFather are licensed for personal, non-commercial use only, and every DESIGN.md is free under the same terms. Pro membership shows the full prompt and includes the source code of the demos, so you can rebrand the deck and present it to climate funds, industrial energy directors or private equity without rebuilding the slides.
+### What is the interactive SVG kiln cutaway in the Thermal Battery Industrial Heat Deck?
+The interactive SVG kiln cutaway is a clickable cross-section of the solid-state thermal brick core. Clicking the high-density carbon-brick matrix, silicon-carbide resistive heaters, ceramic fiber insulation, or pressurized steam and air heat exchanger highlights each component and its role. It is one of the nine slides and gives investors a technical view of how the battery stores and releases heat.
 
-### How do I change the company name and engineering figures in the Thermal Battery Industrial Heat Deck?
-The Thermal Battery Industrial Heat Deck uses five variables: brand, peak temperature, round-trip efficiency, module size and round target. Set them in the content file, then rewrite every headline, paragraph and label that quotes the old values so the copy stays consistent. The default brand is KilnVault, the peak temperature is 1,500 °C core, efficiency is 97 percent, module size is 100 MWh-th per module and the target is a $55M Series B.
+### Can I change the company name and temperature figures in the Thermal Battery Industrial Heat Deck?
+Yes. The Thermal Battery Industrial Heat Deck is built around variables: brand name, peak core temperature, thermal round-trip efficiency, module capacity, and financing round target. The default values are KilnVault, 1,500 °C core, 97% thermal efficiency, 100 MWh-th per module, and a $55M Series B. Replace them with your own figures and rewrite the headlines and labels that reference them, keeping the same tone and layout.
 
-### Which keyboard shortcuts does the Thermal Battery Industrial Heat Deck support during a live pitch?
-The Thermal Battery Industrial Heat Deck navigates with the left and right arrow keys and Space to advance. Press G for a 9-slide grid overview, N for the speaker notes drawer, and F for fullscreen. The progress ticks along the deck are clickable, so you can jump straight to the kiln cutaway or the LCOH calculator when an investor asks a question mid-presentation.
+### How do I navigate the slides and use speaker notes in the Thermal Battery Industrial Heat Deck?
+The Thermal Battery Industrial Heat Deck uses keyboard navigation: left and right arrows move between slides, Space advances, G opens a nine-slide overview grid, N toggles a speaker notes drawer, and F enters fullscreen. Clickable progress ticks also jump to any slide. The deck is locked to a 16:9 stage at 1440×900 on desktop and stacks into vertical cards on mobile.
+
+### Can I use the Thermal Battery Industrial Heat Deck for a client pitch or commercial project?
+Commercial and client use of the Thermal Battery Industrial Heat Deck requires a Pro membership. The template is a Pro template, which means its brief, stack, and variables are public, while the full prompt and the source code of the demo come with Pro. Free templates on VibeFather are limited to personal, non-commercial use.
 
 ### How do I build a thermal battery industrial heat deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add thermal-battery-industrial-heat-deck, replace [BRAND], [PEAK_TEMP], [ROUND_TRIP] and [UNIT_MWH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add thermal-batt
 The KilnVault — Industrial Thermal Brick Battery Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Thermal Battery Industrial Heat Deck template use?
-Thermal Battery Industrial Heat Deck is a single-page website template tailored for pitch deck and climate tech, built with Tailwind CSS, React and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Thermal Battery Industrial Heat Deck is a single-page website template tailored for pitch deck and climate tech, built with React, Tailwind CSS and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Thermal Battery Industrial Heat Deck template free to use?
 Thermal Battery Industrial Heat Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

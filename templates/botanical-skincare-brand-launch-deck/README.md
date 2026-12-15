@@ -56,27 +56,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie fragrance house: set BRAND and COLLECTION_NAME to your first scent line, then replace the botanical ingredient matrix with your accords and the refill ledger with bottle-return numbers.
-- A clean-beauty lab raising a seed round: swap RAISE_TARGET for your ask, rewrite the supply chain slide around your actives, and point CONTACT_EMAIL at your investor inbox.
-- A luxury department-store buyer presentation: keep the retail simulator, adjust the hero serum price band to your SKU, and set CITY_ORIGIN to the city of your flagship counter.
-- A spa or apothecary wellness brand: use the flagship sink slide for your treatment room, relabel the four SKUs as services and products, and add your consultation conversion story.
+- An indie perfume house: set BRAND and COLLECTION_NAME to your scent line, swap the four skincare photos for bottle and ingredient shots, and keep the retail mix simulator for buyer meetings.
+- A clean-beauty formulation lab: change CITY_ORIGIN to your lab city, replace the botanical supply chain slide with your own actives matrix, and point CONTACT_EMAIL at your sales team.
+- An apothecary wellness startup raising seed: set RAISE_TARGET to your ask, edit the allocation chart, and use the rollout phases slide to show your boutique-to-flagship plan.
+- A luxury department store buyer presentation: keep the flagship sink and experiential retail slide, adjust the Hero Serum price slider range to your line, and lead with the press and esthetician seeding slide.
 
 ## FAQ
 
-### How do I change the brand name, collection and raise target in the Botanical Skincare Brand Launch Deck?
-The Botanical Skincare Brand Launch Deck pulls its text from five variables: BRAND, COLLECTION_NAME, CITY_ORIGIN, RAISE_TARGET and CONTACT_EMAIL. Set them in the content file, then rewrite any headline or paragraph that still mentions the defaults so the deck reads as one brand. The 12 slides, photography, layout and colours stay as designed.
+### How do I customize the Botanical Skincare Brand Launch Deck for my own skincare brand?
+The Botanical Skincare Brand Launch Deck template uses five variables: BRAND, COLLECTION_NAME, CITY_ORIGIN, RAISE_TARGET, and CONTACT_EMAIL. Set these to your skincare house name, debut line title, formulation lab city, seed ask, and buyer email. Then rewrite the 12 slide headlines and paragraphs in the same serene, clinically credible tone, and replace the four botanical photographs with your own product and ingredient shots. All copy sits in one content file so you can swap it without touching layout.
 
-### What is the retail channel and LTV simulator on slide 6 of the Botanical Skincare Brand Launch Deck?
-Slide 6 of the Botanical Skincare Brand Launch Deck is an interactive unit economics simulator. Three sliders control the DTC versus luxury retail mix, the hero serum retail price between $68 and $140, and the 90-day replenishment repeat rate between 35% and 75%. The deck recalculates blended gross margin, 24-month customer lifetime value, payback period and contribution profit, and redraws the stacked channel bars as you move them.
+### What is the interactive Retail Channel and LTV Unit Economics simulator on the Botanical Skincare Brand Launch Deck?
+Slide six of the Botanical Skincare Brand Launch Deck contains a live simulator with three sliders: DTC versus luxury retail mix, Hero Serum retail price between $68 and $140, and 90-day replenishment repeat rate between 35% and 75%. As you move them, the deck recalculates blended gross margin, 24-month customer lifetime value, payback period, and contribution profit, and redraws SVG stacked channel bars. It is a real working model you can drive during a buyer meeting, not a static chart.
 
-### Can I export the Botanical Skincare Brand Launch Deck as a PDF for retail buyers?
-Yes. The Botanical Skincare Brand Launch Deck includes print styles that lay out one 16:9 slide per page and hide the on-screen controls, so you can save a clean PDF from the browser print dialog. The same deck runs full screen with F, shows speaker notes and a live timer with N, and opens a thumbnail overview with G.
+### Can I export the Botanical Skincare Brand Launch Deck to PDF for a buyer meeting?
+Yes. The Botanical Skincare Brand Launch Deck includes print styles that output one clean 16:9 slide per page, with navigation controls hidden. Use your browser's print dialog and save as PDF. The deck also runs full-screen in the browser with keyboard controls, touch swipe, a G overview grid, N speaker notes with a live timer, and F for fullscreen, so you can present live or hand over a PDF.
 
-### What photography comes with the Botanical Skincare Brand Launch Deck and can I swap it?
-The Botanical Skincare Brand Launch Deck ships with four original Nano Banana photographs: a frosted serum and amber bottle hero, a botanical droplet macro, raw botanical ingredients, and a flagship stone sink. They sit in the public images folder and are referenced by path, so you can replace each file with your own studio or architectural shots and keep the alabaster, sage and amber palette.
+### What slides and sections does the Botanical Skincare Brand Launch Deck include?
+The Botanical Skincare Brand Launch Deck has 12 editorial 16:9 slides: brand reveal cover, category opportunity, cold-pressed extraction and barrier science, single-origin botanical supply chain, core 4-SKU launch architecture, the retail and LTV simulator, flagship sink and experiential retail, refillable packaging and carbon ledger, press and esthetician seeding, four rollout phases, seed raise and inventory allocation, and a closing sample kit and buyer inquiry. Four Nano Banana studio and architectural photographs anchor the visuals.
 
-### Do I need a Pro membership to use the Botanical Skincare Brand Launch Deck for a client pitch?
-Yes. The Botanical Skincare Brand Launch Deck is a Pro template, and commercial or client work needs Pro. Pro members see the full prompt and get the demo source code, while the brief, stack and variables are public. Every DESIGN.md is free to read under CC BY-NC 4.0, and free templates' prompts are for personal, non-commercial use only.
+### Can I use the Botanical Skincare Brand Launch Deck for client work or a real investor pitch?
+Commercial and client use of the Botanical Skincare Brand Launch Deck requires Pro. The template is a Pro template, so Pro members see the full prompt, the stack and variables, and receive the demo source code. Free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only. For a paid brand launch or a real raise, use Pro and replace the fictional defaults with your own brand, collection, city, raise target, and contact email.
 
 ### How do I build a botanical skincare brand launch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add botanical-skincare-brand-launch-deck, replace [BRAND], [COLLECTION_NAME], [CITY_ORIGIN] and [RAISE_TARGET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add botanical-sk
 The Soraia Skin — Kyoto Apothecary Deck case was built by GLM-5.4 in ZCode; the Verdena — Botanical Retail Pitch case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Botanical Skincare Brand Launch Deck template use?
-Botanical Skincare Brand Launch Deck is a single-page website template tailored for fundraising & pitches and product launches, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Botanical Skincare Brand Launch Deck is a single-page website template tailored for product launches and fundraising & pitches, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Botanical Skincare Brand Launch Deck template free to use?
 Botanical Skincare Brand Launch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

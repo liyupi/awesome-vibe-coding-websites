@@ -12,7 +12,7 @@ An austere, physics-monograph 16:9 interactive presentation deck crafted for fau
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [PPT](../../types/ppt.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Interactive Diagram, Canvas Animation, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For a cryogenic hardware lab: set BRAND to your lab name, HARDWARE_SPEC to your stage temperatures and gate fidelity, and retitle the dilution refrigerator schematic for your own cooling stack.
-- For a deep-tech venture fund: keep the round badge as your fund name, replace the target metric with your portfolio thesis, and use the ROI modeler to frame chemistry compute returns for limited partners.
-- For a pharmaceutical R&D team: set BRAND to your research group, swap the quantum processor telemetry for your molecular simulation targets, and adapt the catalyst ROI modeler to your compound pipeline.
-- For a sovereign research institute: set BRAND and BRAND_SLUG to your institute, change the round badge to a program brief, and adjust the surface-code simulator defaults to your published threshold assumptions.
+- A cryogenics hardware supplier: set BRAND and HARDWARE_SPEC to your stage temperatures and wiring, and replace the chemistry ROI modeler with cooling capacity figures for lab buyers.
+- A quantum software startup: keep the surface-code simulator, swap TARGET_METRIC for your logical qubit roadmap, and rewrite the catalysis slides around your compiler or algorithm benchmarks.
+- A university research group: set ROUND_BADGE to your grant or programme name and rework the investor slides into publication and collaboration outcomes for lab partners.
+- A deep-tech venture fund: use the deck as a portfolio explainer, replacing the round badge with your fund name and the chemistry modeler with market sizing for quantum hardware.
 
 ## FAQ
 
-### What is the Surface-Code Canvas simulator on slide 04 and how does it work?
-The Surface-Code Logical Qubit Error-Threshold Canvas on slide 04 lets you drag Physical 2-Qubit Gate Error between 0.05% and 1.2% and set Code Distance from d=3 to d=15. The canvas draws a 2D qubit lattice and triggers real-time X and Z stabilizer syndromes as you change values, so the logical error curve visibly drops below the 10^-6 fault-tolerant threshold. You can also click Inject Physical Error to run live decoding cycles.
+### What does the Surface-Code Canvas simulator on slide 04 actually show?
+The slide 04 Surface-Code Logical Qubit Error-Threshold Canvas simulator lets you drag Physical 2-Qubit Gate Error between 0.05% and 1.2% and set Code Distance from d=3 to d=15. The 2D qubit lattice then shows X and Z stabilizer syndromes in real time, and the logical error curve drops below the 10^-6 fault-tolerant threshold as distance rises and physical error falls.
 
-### Can I use this deck to pitch deep-tech investors for my own quantum startup?
-Yes. The Quantum Error-Correction Pitch Deck template is built for fault-tolerant quantum computing startups, cryogenic hardware labs and deep-tech Series B or C investors. You rename the brand, hardware spec, round badge and target metric, then rewrite headlines and labels to match your own processor. Commercial and client use requires Pro, which gives you the full prompt and source code of the demo.
+### Can I put my own quantum hardware numbers into this deck?
+Yes. The Quantum Error-Correction Pitch Deck is driven by variables: set BRAND to your company name, HARDWARE_SPEC to your cryostat and gate fidelity telemetry, ROUND_BADGE to your investment round, and TARGET_METRIC to your logical qubit milestone. The default copy is written for KryoLattice, so rewrite every headline, label and paragraph to match your own values.
 
-### How do I add my own company name and round details to the pitch deck?
-Set the BRAND, BRAND_SLUG, HARDWARE_SPEC, ROUND_BADGE and TARGET_METRIC values in the content file. BRAND is your company name, HARDWARE_SPEC is the cryostat and fidelity telemetry shown on the cover, ROUND_BADGE is the investment round pill, and TARGET_METRIC is the logical qubit milestone in the hero readout. The prompt asks you to rewrite every headline, paragraph and label for your values at the same length and tone.
+### How does the dilution refrigerator schematic work in the deck?
+The Quantum Error-Correction Pitch Deck includes an orthographic five-stage dilution refrigerator thermal schematic drawn as SVG, stepping from 300K to 50K to 4K to 800mK to 15mK. It is a static diagram, not a live model, so you edit the stage labels and temperatures in the content file to match your own cryostat wiring and cooling stages.
 
-### What keyboard shortcuts does the presentation support?
-The Quantum Error-Correction Pitch Deck supports Left and Right arrows to step through slides, Space to advance, and G to open the Slide Overview Grid. Press N to toggle Presenter Notes. The deck is locked to a 16:9 stage on desktop and stacks vertically on mobile, so the same shortcuts work in a browser during a live pitch without extra software.
+### What is the Molecular Chemistry and Catalyst Compute ROI Modeler for?
+The ROI modeler is a live section aimed at pharmaceutical and materials chemistry R&D leaders, showing how suppressed logical error translates into useful compute for molecular and catalyst simulation. It supports the deck's argument that below-threshold error correction unlocks commercial chemistry advantage, and you rewrite its inputs and figures for your own target workloads.
 
-### What does the dilution refrigerator schematic and ROI modeler show?
-The deck includes an orthographic 5-stage dilution refrigerator thermal schematic SVG covering 300K, 50K, 4K, 800mK and 15mK stages, drawn with the gold-copper cryostat palette. A separate live Molecular Chemistry and Catalyst Compute ROI Modeler connects below-threshold error correction to commercial chemistry workloads. Both sections are part of the 10-slide deck and are described in the prompt so you can adapt the labels to your hardware and target market.
+### Who is this pitch deck template written for?
+The Quantum Error-Correction Pitch Deck suits fault-tolerant quantum computing startups, cryogenic hardware labs and deep-tech investors at Series B or Series C. Its tone is a physics monograph, with alternating dark and light spreads, no science-fiction imagery, and keyboard controls for Left, Right, Space, Home and End plus a slide overview grid and presenter notes.
 
 ### How do I build a quantum Error-Correction pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add quantum-error-correction-pitch-deck, replace [BRAND], [BRAND_SLUG], [HARDWARE_SPEC] and [ROUND_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add quantum-erro
 The KryoLattice — Fault-Tolerant Quantum Processor case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Quantum Error-Correction Pitch Deck template use?
-Quantum Error-Correction Pitch Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, canvas animation and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Quantum Error-Correction Pitch Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, canvas animation and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Quantum Error-Correction Pitch Deck template free to use?
 Quantum Error-Correction Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

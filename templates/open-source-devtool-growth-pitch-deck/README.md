@@ -51,27 +51,27 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A seed-stage CLI startup: set BRAND to your tool, CLI_CMD to your install command, and replace the ForgeKit funnel defaults with your own free-to-paid conversion assumptions.
-- An open-source infrastructure project raising a Series A: point HERO_METRIC at your stars and net dollar retention, then edit the boundary schematic to name your local and cloud tiers.
-- A developer-tools venture partner: keep the ARR seat calculator but swap the seat-expansion defaults for a portfolio company's pricing to model expansion in a partner meeting.
-- An engineering founder pitching enterprise cloud: rewrite the speaker notes timer script for your narrative and relabel the funnel stages to match your self-serve signup path.
+- An open-core database startup: set BRAND to your engine, CLI_CMD to your install line, and rewrite the funnel simulator defaults with your signup and activation rates.
+- A seed-stage CLI cloud founder: change ROUND_LABEL to Seed and swap HERO_METRIC for your GitHub star count and net dollar retention figure.
+- A developer platform raising a Series B: keep the boundary schematic but relabel the local and cloud layers to match your managed service tiers.
+- An infra tool founder pitching enterprise buyers: replace the ARR seat calculator defaults with your per-seat pricing and expansion assumptions.
 
 ## FAQ
 
-### What interactive parts does the Open Source DevTool Growth Pitch Deck include beyond static slides?
-The Open Source DevTool Growth Pitch Deck template includes three live modules: an Open-Core Bottom-Up PLG Conversion Funnel Simulator drawn as SVG, a clickable Local-CLI to Enterprise-Cloud Boundary Schematic, and a Developer Seat Expansion ARR Calculator. The deck also adds full keyboard navigation, a speaker notes timer, an overview grid, fullscreen mode and single-slide-per-page PDF export. All slides and module defaults live in one content file, so the numbers can be swapped in one place.
+### What interactive parts does the Open Source DevTool Growth Pitch Deck template include?
+The Open Source DevTool Growth Pitch Deck template includes three live modules: an Open-Core Bottom-Up PLG Conversion Funnel Simulator, a clickable Local-CLI to Enterprise-Cloud Boundary Schematic, and a Developer Seat Expansion ARR Calculator. It also has full keyboard navigation, a speaker notes timer, an overview grid, fullscreen mode, and single-slide-per-page PDF export. The deck is ten slides in 16:9 format, built with Vite, React, TypeScript and Tailwind CSS.
 
-### How do I change the brand name and CLI command in the deck?
-Set the brand variables in the deck's single content file: BRAND for the open-core DevTool name, BRAND_SLUG for the lowercase CLI and domain handle, CLI_CMD for the command shown in the cover terminal box, ROUND_LABEL for the funding-stage eyebrow and HERO_METRIC for the adoption and net dollar retention claim on the cover. The default copy is written for ForgeKit with the command forgekit dev --cache, so rewrite every headline, label and paragraph to match your values.
+### How do I change the brand name and headline metric in this investor deck?
+The Open Source DevTool Growth Pitch Deck template keeps all copy in one content file keyed by variables. Set BRAND to your open-core tool name, BRAND_SLUG to your lowercase CLI handle, CLI_CMD to your install command, ROUND_LABEL to your funding stage, and HERO_METRIC to your adoption and net dollar retention claim. Then rewrite every headline, paragraph and label in the same tone so the slides match your company.
 
-### Can I use the Open Source DevTool Growth Pitch Deck for a client or my own fundraise?
-Commercial and client use of the Open Source DevTool Growth Pitch Deck requires Pro. Pro members see the full prompt and get the source code of the demos, which is what you need to rebrand the deck for a client or your own round. The public page shows the brief, stack and variables. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I export the Open Source DevTool Growth Pitch Deck template to PDF for investors?
+Yes. The Open Source DevTool Growth Pitch Deck template includes a print stylesheet that hides interactive bars, modals and speaker notes, then outputs all ten slides at exact 16:9 landscape dimensions with one slide per page. Use your browser's print dialog and choose save as PDF. The result is a clean investor-ready file, while the live version keeps the funnel simulator, boundary schematic and ARR calculator working.
 
-### How do I export the pitch deck to PDF for investors?
-The Open Source DevTool Growth Pitch Deck template ships with a print stylesheet that hides the interactive bars, modals and speaker notes, then outputs all 10 slides at exact 16:9 landscape dimensions with a page break after each slide. Use the browser's print dialog and save as PDF to get one slide per page, ready to send to developer-tools venture partners.
+### Which AI coding tools can build this open-core devtool pitch deck from the prompt?
+The Open Source DevTool Growth Pitch Deck demo was built with Gemini 4 Neon in Antigravity. The published prompt is written for any AI coding agent that can run a Vite project, including Claude Code, Codex, Cursor, Windsurf, GitHub Copilot and Gemini CLI. The template's stack is Vite, React, TypeScript and Tailwind CSS, so the agent needs to install dependencies and run a build.
 
-### Which AI coding agents can build this investor deck from the prompt?
-The live ForgeKit OSS demo of the Open Source DevTool Growth Pitch Deck was built with Gemini 4 Neon in Antigravity. The prompt is written for any AI coding agent that can run a Vite, React and Tailwind CSS project, including Claude Code, Codex, Cursor, Windsurf, GitHub Copilot and Gemini CLI. Comparison pages on VibeFather show how different models handled the same prompt.
+### What should I check before showing this deck to a developer-tools venture partner?
+Check that the PLG funnel simulator numbers reflect your real signup, activation and conversion rates, and that the seat expansion ARR calculator uses your actual pricing tiers. Replace the ForgeKit demo copy and CLI command with your own, confirm the speaker notes timer works in fullscreen, and export a PDF to verify each slide breaks cleanly onto one page. Commercial and client use of the Pro template requires a Pro membership.
 
 ### How do I build an open source DevTool growth pitch deck template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add open-source-devtool-growth-pitch-deck, replace [BRAND], [BRAND_SLUG], [CLI_CMD] and [ROUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add open-source-
 The ForgeKit OSS — Open-Core Build Runtime case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Open Source DevTool Growth Pitch Deck template use?
-Open Source DevTool Growth Pitch Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Open Source DevTool Growth Pitch Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Open Source DevTool Growth Pitch Deck template free to use?
 Open Source DevTool Growth Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

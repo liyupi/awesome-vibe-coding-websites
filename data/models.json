@@ -3,8 +3,8 @@
     "slug": "minimax-m4",
     "name": "MiniMax M4",
     "vendor": "MiniMax",
-    "sites": 149,
-    "templates": 149,
+    "sites": 162,
+    "templates": 162,
     "tools": [
       "MiniMax Code"
     ],
@@ -14,8 +14,8 @@
     "slug": "glm-5-4",
     "name": "GLM-5.4",
     "vendor": "Zhipu AI",
-    "sites": 123,
-    "templates": 123,
+    "sites": 135,
+    "templates": 135,
     "tools": [
       "ZCode"
     ],
@@ -58,8 +58,8 @@
     "slug": "claude-fable-5-2",
     "name": "Claude Fable 5.2",
     "vendor": "Anthropic",
-    "sites": 23,
-    "templates": 23,
+    "sites": 29,
+    "templates": 29,
     "tools": [
       "Claude Code",
       "Cursor"
@@ -70,8 +70,8 @@
     "slug": "gemini-4-neon",
     "name": "Gemini 4 Neon",
     "vendor": "Google",
-    "sites": 368,
-    "templates": 368,
+    "sites": 370,
+    "templates": 370,
     "tools": [
       "Antigravity",
       "Cursor"

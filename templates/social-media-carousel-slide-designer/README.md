@@ -54,7 +54,29 @@ Replace these in the prompt with your own values; everything else stays as writt
 2. Replace the `[VARIABLES]` with your own brand, copy and details.
 3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
 
+## Make it yours
+
+- A B2B SaaS founder: set BRAND to your product, DECK_TOPIC to a pricing or onboarding lesson, and use Big Stat slides for your own metrics.
+- A developer advocate: keep the Code Snippet layout, set AUTHOR_NAME and AUTHOR_HANDLE to your profile, and publish a technical thread as a carousel.
+- A newsletter writer: set CTA_LABEL to your subscribe ask, use Cover Hook and Closing CTA, and export 4:5 slides for Instagram.
+- A marketing consultant: switch to Warm Ochre or Swiss Paper for client decks, and swap the six starter slides for a case-study narrative.
+
 ## FAQ
+
+### How do I export my carousel slides as PNG images from the Social Media Carousel Slide Designer?
+The Social Media Carousel Slide Designer exports genuine PNG files in the browser using an HTML5 Canvas renderer. Each slide is drawn at full 1080x1350 for 4:5 Portrait or 1080x1080 for 1:1 Square, then downloaded at 2x resolution for crisp type. No upload, server or account is involved, so the file saves straight to your downloads and the studio keeps working offline.
+
+### What are the six designer themes in the Social Media Carousel Slide Designer?
+The Social Media Carousel Slide Designer includes six theme presets: Swiss Paper, Midnight Neon, Warm Ochre, Bauhaus Primary, Acid Ink and Obsidian Gold. Each theme restyles the slide background, decorative grid accents, typography and footer in one click, so you can move a finished deck from a quiet editorial look to a bold studio look without retyping any copy.
+
+### Which slide layouts can I use for a LinkedIn carousel in the Social Media Carousel Slide Designer?
+The Social Media Carousel Slide Designer offers five structured slide layouts: Cover Hook, Big Stat, Split Comparison, Code Snippet and Closing CTA. A LinkedIn carousel usually opens with Cover Hook, builds arguments with Big Stat or Split Comparison, adds a Code Snippet for technical audiences, and closes on the CTA slide. You edit the copy in the live editor and switch layout per slide.
+
+### Can I change the brand name, author and default topic in the Social Media Carousel Slide Designer?
+Yes. The Social Media Carousel Slide Designer is driven by five variables: BRAND for the studio name, AUTHOR_NAME and AUTHOR_HANDLE for the footer credit on every slide, DECK_TOPIC for the cover headline, and CTA_LABEL for the closing call to action. Set them in the content file and the pre-loaded six-slide editorial carousel, footers and CTA all update to your own deck.
+
+### Does the Social Media Carousel Slide Designer save my work if I close the browser?
+The Social Media Carousel Slide Designer autosaves your draft to localStorage as you edit, so reopening the page in the same browser restores your slides, theme and aspect ratio. The saved draft stays on that device only, so export the PNGs or print the deck to PDF before switching machines or clearing browser data.
 
 ### How do I build a social media carousel slide designer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add social-media-carousel-slide-designer, replace [BRAND], [AUTHOR_NAME], [AUTHOR_HANDLE] and [DECK_TOPIC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
@@ -63,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add social-media
 The DeckPress — DevRel Technical Thread Maker case was built by MiniMax M4 in MiniMax Code; the SwipeCraft — Creator Carousel Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Social Media Carousel Slide Designer website template use?
-Social Media Carousel Slide Designer is a single-page website template tailored for content creation and social media, built with Tailwind CSS, React and Vite and png export, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Social Media Carousel Slide Designer is a single-page website template tailored for content creation and social media, built with React, Tailwind CSS and Vite and png export, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Social Media Carousel Slide Designer website template free to use?
 Social Media Carousel Slide Designer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
