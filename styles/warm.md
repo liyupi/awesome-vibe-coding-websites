@@ -27,18 +27,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/recipe-blog-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/recipe-blog-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/coding-bootcamp-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/coding-bootcamp-website/082085ed-b9be-4632-b0e2-50c81a11f95d/shot_desktop.00e46e6f41.webp" width="100%" alt="Coding Bootcamp Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/coding-bootcamp-website">Coding Bootcamp Website</a></b><br>
-<sub>Campus-bright bootcamp site with a curriculum timeline, cohort table, sample outcomes, tuition cards and a validated application form.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/coding-bootcamp-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/coding-bootcamp-website/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/artisanal-bean-to-bar-cacao-roastery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/artisanal-bean-to-bar-cacao-roastery/b881affc-b18c-428a-b222-e62dc5ccd05d/shot_desktop.c5583c54c1.webp" width="100%" alt="Artisanal Bean-to-Bar Cacao Roastery website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/artisanal-bean-to-bar-cacao-roastery">Artisanal Bean-to-Bar Cacao Roastery</a></b> <sup>PRO</sup><br>
 <sub>Real-photo single-origin bean-to-bar craft cacao roastery with interactive terroir flavor map, conching lab, and tasting box builder.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/artisanal-bean-to-bar-cacao-roastery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/artisanal-bean-to-bar-cacao-roastery/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/coding-bootcamp-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/coding-bootcamp-website/082085ed-b9be-4632-b0e2-50c81a11f95d/shot_desktop.00e46e6f41.webp" width="100%" alt="Coding Bootcamp Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/coding-bootcamp-website">Coding Bootcamp Website</a></b><br>
+<sub>Campus-bright bootcamp site with a curriculum timeline, cohort table, sample outcomes, tuition cards and a validated application form.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/coding-bootcamp-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/coding-bootcamp-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/reading-list-book-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/reading-list-book-tracker-mobile-app/745f01f8-43d5-4efe-9f80-7f7d87e1b5a6/shot_desktop.24cb32c64a.webp" width="100%" alt="Reading List Book Tracker Mobile App website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>

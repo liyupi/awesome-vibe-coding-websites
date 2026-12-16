@@ -12,8 +12,8 @@ An architectural-monograph 12-slide 16:9 interactive web presentation for a fict
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md), [Real Estate](../../types/real-estate.md) |
-| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
-| Effects | Custom SVG, Micro-interactions |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Effects | Micro-interactions, Custom SVG |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add real-estate-
 The Riverside heritage warehouse conversion case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Harbor North urban redevelopment case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Real Estate Investment Offering Deck template use?
-Real Estate Investment Offering Deck is a single-page website template tailored for data & metrics and pitch deck, built with React, Tailwind CSS and Vite and custom svg and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Real Estate Investment Offering Deck is a single-page website template tailored for data & metrics and pitch deck, built with Tailwind CSS, React and Vite and micro-interactions and custom svg. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Real Estate Investment Offering Deck template free to use?
 Real Estate Investment Offering Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

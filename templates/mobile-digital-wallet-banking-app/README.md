@@ -12,7 +12,7 @@ Mobile Digital Wallet Banking App is a sleek, full-bleed mobile-first fintech Pr
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [Mobile App](../../types/mobile-app.md) |
-| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add mobile-digit
 The Personal neobank & card wallet case was built by MiniMax M4 in MiniMax Code; the Personal neobank & card wallet case was built by GPT-6.2 Sol in Codex; the Multi-currency travel wallet PWA case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Mobile Digital Wallet Banking App template use?
-Mobile Digital Wallet Banking App is a single-page website template tailored for data & metrics and finance, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mobile Digital Wallet Banking App is a single-page website template tailored for data & metrics and finance, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Mobile Digital Wallet Banking App template free to use?
 Mobile Digital Wallet Banking App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

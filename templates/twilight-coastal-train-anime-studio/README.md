@@ -1,0 +1,92 @@
+# Twilight Coastal Train Anime Studio <sup>PRO</sup>
+
+> Painterly twilight anime cinema studio with sunlit cumulonimbus clouds, sparkling ocean waves, passing coastal train, piano surf audio.
+
+<a href="https://vibefather.ai/templates/twilight-coastal-train-anime-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/twilight-coastal-train-anime-studio/9b3fe76e-1054-4ae6-9fb6-f0a658ed8395/webp.781a08ceec.webp" width="100%" alt="Twilight Coastal Train Anime Studio — Painterly Coastal Anime Video Studio built by GPT-6.3 Astra"></a>
+
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/twilight-coastal-train-anime-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+
+A luminous painterly anime cinema studio rendered in real time on HTML5 Canvas. Sculpted sunlit cumulonimbus clouds tower above a shimmering coastal horizon as a vintage two-car seaside train glides past blinking railway crossing gates, swaying overhead power lines, and drifting breeze petals under a streaking twilight meteor. Scrub smoothly from golden sunset to starlit blue hour across five atmospheric scenes, cue train passages and shooting stars on a twenty-second storyboard timeline accompanied by warm procedural piano, ocean waves, and crossing chimes, and export playable WebM anime reels or 2x wallpapers.
+
+| | |
+|---|---|
+| Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
+| Site type | [Interactive Toy](../../types/toy.md), [Visual Generator](../../types/visual-asset.md) |
+| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
+| Effects | Generative / Canvas, Tactile Sound |
+| Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
+| Pages | 1 |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/twilight-coastal-train-anime-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+
+## Live demos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/twilight-coastal-train-anime-studio?case=9b3fe76e-1054-4ae6-9fb6-f0a658ed8395&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/twilight-coastal-train-anime-studio/9b3fe76e-1054-4ae6-9fb6-f0a658ed8395/shot_desktop.d4db2d8580.webp" width="100%" alt="Twilight Coastal Train Anime Studio — SoraReel — Seawall Crossing Dusk, built by GPT-6.3 Astra in Codex"></a><br>
+<b>SoraReel — Seawall Crossing Dusk</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/twilight-coastal-train-anime-studio?case=9b3fe76e-1054-4ae6-9fb6-f0a658ed8395&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+</table>
+
+## Variables
+
+Replace these in the prompt with your own values; everything else stays as written.
+
+| Variable | What it is | In the demo |
+|---|---|---|
+| `[STUDIO_NAME]` | Studio brand name | SoraReel |
+| `[SCENE_NAME]` | Default twilight scene | Seawall Crossing · Golden Dusk |
+| `[CINEMA_SPEC]` | Cinema duration badge | 20s Anime Cut · 60fps |
+| `[SOUND_LABEL]` | Audio badge | Warm Piano + Ocean Surf |
+
+## How to use it
+
+1. Get the full prompt on the [template page](https://vibefather.ai/templates/twilight-coastal-train-anime-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-howto) (VibeFather Pro), or read the public part in [prompt.md](prompt.md).
+2. Replace the `[VARIABLES]` with your own brand, copy and details.
+3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
+
+## Make it yours
+
+- A lo-fi YouTube channel: set STUDIO_NAME to your channel, pick Starlit Night Local as the default scene, and add a title card for each music-video intro.
+- An independent animator's portfolio: use the 9:16 vertical mode for short reels, cue the train and meteor for a highlight sequence, and export a WebM showreel.
+- A coastal tourism or rail museum page: set SCENE_NAME to your route, rename the five presets for local seasons, and export a 2x wallpaper for print.
+- A generative art demo for a creative coding talk: keep the Sky Hour slider and storyboard timeline as the live demo, and use the preset switcher to show five moods.
+
+## FAQ
+
+### What can I actually do inside the Twilight Coastal Train Anime Studio template?
+The Twilight Coastal Train Anime Studio template is an interactive canvas studio, not a static landing page. You scrub a twenty-second storyboard timeline with markers for the gate chime, train pass, shooting star and sky dusk fade, move the Sky Hour slider from golden afternoon to starlit blue hour, cue the train or a meteor on demand, switch between 16:9 cinema and 9:16 vertical, and add a title or subtitle card for an anime music-video intro.
+
+### How do I export a video or wallpaper from the Twilight Coastal Train Anime Studio?
+The Twilight Coastal Train Anime Studio exports through its Export modal. Record the canvas offline with MediaRecorder to get a playable WebM reel that includes the procedural piano and surf audio, or save a 2x PNG wallpaper of the current frame. Set the sky hour, train timing and any title card before you export so the clip matches what you see on the stage.
+
+### What are the five anime cinema presets in the Twilight Coastal Train Anime Studio?
+The Twilight Coastal Train Anime Studio ships five scene presets: Seawall Crossing Dusk, Blue-Hour Ocean Express, Summer Cumulus Sky, Blossom Breeze Overpass and Starlit Night Local. Each preset sets the sky palette, cloud lighting and mood in one click, and you can then adjust the Sky Hour slider and cue the train or meteor on top of whichever preset you pick.
+
+### Can I use the Twilight Coastal Train Anime Studio for client work or a YouTube intro?
+The Twilight Coastal Train Anime Studio is a Pro template. Commercial and client use needs Pro, and Pro members get the full prompt plus the demo source code. Free template prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The exported WebM reels and 2x wallpapers are made for lo-fi music videos, anime intros and visual storytelling.
+
+### How do I make the Twilight Coastal Train Anime Studio my own studio brand?
+Set the four variables in the prompt before you run it: STUDIO_NAME for your studio brand (default SoraReel), SCENE_NAME for the opening scene title, CINEMA_SPEC for the duration badge and SOUND_LABEL for the soundtrack label. Then rewrite the headlines, labels and paragraphs for your values in the single content file so the copy matches your studio, and keep the layout, colors, type and motion as described.
+
+### How do I build a twilight coastal train anime studio website template with AI?
+Copy the full prompt (Pro) from this page or run npx vibefather add twilight-coastal-train-anime-studio, replace [STUDIO_NAME], [SCENE_NAME], [CINEMA_SPEC] and [SOUND_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+
+### Which AI model built the Twilight Coastal Train Anime Studio website template demo?
+The SoraReel — Seawall Crossing Dusk case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+
+### What tech stack and pages does the Twilight Coastal Train Anime Studio website template use?
+Twilight Coastal Train Anime Studio is a single-page website template tailored for showcasing work and creative, built with Tailwind CSS and React and generative / canvas and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+
+### Is the Twilight Coastal Train Anime Studio website template free to use?
+Twilight Coastal Train Anime Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+
+### Does the Twilight Coastal Train Anime Studio website template work on mobile?
+Yes. Every Twilight Coastal Train Anime Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
+
+---
+
+[← All templates](../../README.md) · [More Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) · [Twilight Coastal Train Anime Studio on VibeFather](https://vibefather.ai/templates/twilight-coastal-train-anime-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

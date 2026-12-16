@@ -83,6 +83,20 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/adaptive-reuse-museum-masterplan-deck/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/urban-cooling-superblock-pitch-deck/2b50c774-833f-469a-9e23-9537ca48f70f/shot_desktop.e4c991237b.webp" width="100%" alt="Urban Cooling Superblock Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/urban-cooling-superblock-pitch-deck">Urban Cooling Superblock Pitch Deck</a></b> <sup>PRO</sup><br>
+<sub>Scandinavian daylight 16:9 pedestrian superblock masterplan deck with interactive canopy heat-island SVG slider and CAPEX payback model.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/urban-cooling-superblock-pitch-deck/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/brand-identity-system-playbook-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/brand-identity-system-playbook-deck/02678784-3ae8-4ca1-acd8-d3b3b2214f22/shot_desktop.4dfbdf71dc.webp" width="100%" alt="Brand Identity System Playbook Deck website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/brand-identity-system-playbook-deck">Brand Identity System Playbook Deck</a></b> <sup>PRO</sup><br>
+<sub>Neo-Swiss 16:9 brand architecture playbook deck with live Brand Voice Spectrum slider, interactive WCAG contrast matrix, and logo grid.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/brand-identity-system-playbook-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/brand-identity-system-playbook-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/green-hydrogen-steel-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/green-hydrogen-steel-pitch-deck/d80a2c7f-7edc-48ca-b276-59ca9429a704/shot_desktop.6ebdcb6707.webp" width="100%" alt="Green Hydrogen Steel Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/green-hydrogen-steel-pitch-deck">Green Hydrogen Steel Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Foundry-editorial 16:9 green-hydrogen direct-reduction steelmaking pitch deck with interactive CO2 waterfall SVG and CBAM tariff modeler.</sub><br>
@@ -125,24 +139,10 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/offshore-kelp-blue-carbon-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/offshore-kelp-blue-carbon-deck/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/urban-cooling-superblock-pitch-deck/2b50c774-833f-469a-9e23-9537ca48f70f/shot_desktop.e4c991237b.webp" width="100%" alt="Urban Cooling Superblock Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/urban-cooling-superblock-pitch-deck">Urban Cooling Superblock Pitch Deck</a></b> <sup>PRO</sup><br>
-<sub>Scandinavian daylight 16:9 pedestrian superblock masterplan deck with interactive canopy heat-island SVG slider and CAPEX payback model.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/urban-cooling-superblock-pitch-deck/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/orbital-microgravity-foundry-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/orbital-microgravity-foundry-deck/135ec57a-6896-4942-a765-086a98096931/shot_desktop.e366e6aa44.webp" width="100%" alt="Orbital Microgravity Foundry Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/orbital-microgravity-foundry-deck">Orbital Microgravity Foundry Deck</a></b> <sup>PRO</sup><br>
 <sub>Aerospace-monograph 16:9 orbital manufacturing pitch deck with ZBLAN crystal purity lab, capsule cutaway SVG, and rideshare yield modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/orbital-microgravity-foundry-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/orbital-microgravity-foundry-deck/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/brand-identity-system-playbook-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/brand-identity-system-playbook-deck/02678784-3ae8-4ca1-acd8-d3b3b2214f22/shot_desktop.4dfbdf71dc.webp" width="100%" alt="Brand Identity System Playbook Deck website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/brand-identity-system-playbook-deck">Brand Identity System Playbook Deck</a></b> <sup>PRO</sup><br>
-<sub>Neo-Swiss 16:9 brand architecture playbook deck with live Brand Voice Spectrum slider, interactive WCAG contrast matrix, and logo grid.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/brand-identity-system-playbook-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/brand-identity-system-playbook-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

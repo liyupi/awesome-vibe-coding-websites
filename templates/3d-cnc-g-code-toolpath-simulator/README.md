@@ -11,8 +11,8 @@ A precision browser CAM and G-code verification workbench combining a real RS-27
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Dashboard](../../types/dashboard.md), [Interactive Explainer](../../types/explainer.md) |
-| Style | [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md), [Terminal](../../styles/terminal.md) |
+| Site type | [Interactive Explainer](../../types/explainer.md), [Dashboard](../../types/dashboard.md) |
+| Style | [Terminal](../../styles/terminal.md), [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-cnc-g-cod
 The MillTrace CAM — Billet Impeller Pocket case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D CNC G-Code Toolpath Simulator website template use?
-3D CNC G-Code Toolpath Simulator is a single-page website template tailored for showcasing work and teaching & explaining, built with React, Tailwind CSS and Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D CNC G-Code Toolpath Simulator is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS, React and Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D CNC G-Code Toolpath Simulator website template free to use?
 3D CNC G-Code Toolpath Simulator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

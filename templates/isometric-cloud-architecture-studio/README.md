@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add isometric-cl
 The IsoCloud — Multi-Region AI Inference case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Isometric Cloud Architecture Studio website template use?
-Isometric Cloud Architecture Studio is a single-page website template tailored for showcasing work and teaching & explaining, built with React and Tailwind CSS and drag & physics, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Isometric Cloud Architecture Studio is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS and React and drag & physics, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Isometric Cloud Architecture Studio website template free to use?
 Isometric Cloud Architecture Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

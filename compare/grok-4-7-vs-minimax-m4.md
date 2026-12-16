@@ -20,18 +20,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/grok-4-7-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/rocket-launch-countdown-page/d25a1a29-74fb-4e13-8257-db4ddba80a89/shot_desktop.513325a28a.webp" width="100%" alt="Rocket Launch Countdown Page built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/3d-neon-breakout-arcade">3D Neon Breakout Arcade</a></b> — <sub>Five neon rounds on a glass court, with shatter, sparks, and three pickups.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/grok-4-7-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-neon-breakout-arcade/575ba76d-0854-424a-99dc-9830dc72d7d2/shot_desktop.ca9db98e36.webp" width="100%" alt="3D Neon Breakout Arcade built by Grok 4.7"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="12" height="12" alt=""></picture>&nbsp;Grok 4.7 · Grok Build</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/grok-4-7-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-neon-breakout-arcade/e25b0cc9-2f60-46d8-998b-055a29c6175c/shot_desktop.de109f70a3.webp" width="100%" alt="3D Neon Breakout Arcade built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/open-world-city-driving-game">Open World City Driving Game</a></b> — <sub>Walk a dusk grid, take a pool car, and finish a porch run or a lap as night falls.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/grok-4-7-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/open-world-city-driving-game/b2ab1279-031c-4e65-8e2f-d92edd683a4b/shot_desktop.bd9df1edeb.webp" width="100%" alt="Open World City Driving Game built by Grok 4.7"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="12" height="12" alt=""></picture>&nbsp;Grok 4.7 · Grok Build</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/grok-4-7-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/open-world-city-driving-game/475630c5-e954-42fa-b310-b0dd71c0ba66/shot_desktop.c5553d1b2f.webp" width="100%" alt="Open World City Driving Game built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/3d-neon-breakout-arcade">3D Neon Breakout Arcade</a></b> — <sub>Five neon rounds on a glass court, with shatter, sparks, and three pickups.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/grok-4-7-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-neon-breakout-arcade/575ba76d-0854-424a-99dc-9830dc72d7d2/shot_desktop.ca9db98e36.webp" width="100%" alt="3D Neon Breakout Arcade built by Grok 4.7"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="12" height="12" alt=""></picture>&nbsp;Grok 4.7 · Grok Build</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/grok-4-7-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-neon-breakout-arcade/e25b0cc9-2f60-46d8-998b-055a29c6175c/shot_desktop.de109f70a3.webp" width="100%" alt="3D Neon Breakout Arcade built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/neon-hovercar-city-runner">Neon Hovercar City Runner</a></b> — <sub>Pilot a hovercar up a wet neon canyon, thread surge arches, and reach the berth.</sub></td>

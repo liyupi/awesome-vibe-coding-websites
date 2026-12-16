@@ -125,13 +125,6 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ux-designer-case-study-portfolio/7f9033be-c460-4697-a408-120cfa226aca/shot_desktop.dabbcb5d7f.webp" width="100%" alt="UX Designer Case Study Portfolio built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/smart-home-product-landing-page">Smart Home Product Landing Page</a></b> — <sub>A warm, code-drawn smart home landing page with a clickable cutaway house showing devices and automations.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/smart-home-product-landing-page/86f6fd4f-08c9-4192-91b3-bd2918cd13e8/shot_desktop.e163910aec.webp" width="100%" alt="Smart Home Product Landing Page built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/smart-home-product-landing-page/32858eb4-3338-4909-abbc-d9b278de8eee/shot_desktop.6bbfa6b3d7.webp" width="100%" alt="Smart Home Product Landing Page built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/island-postal-route-game">Island Postal Route Game</a></b> — <sub>Walk a tiny autumn island, earn three elemental stamps, and open the hilltop temple gate.</sub></td>
 </tr>
 <tr>
@@ -139,11 +132,11 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/island-postal-route-game/f9899063-8b5c-446d-954a-3dec119d91d8/shot_desktop.537d3c0897.webp" width="100%" alt="Island Postal Route Game built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/safari-lodge-website">Safari Lodge Website</a></b> — <sub>A golden-hour safari lodge site with suites gallery, day timeline and seasonal rates.</sub></td>
+<td colspan="2"><b><a href="../templates/smart-home-product-landing-page">Smart Home Product Landing Page</a></b> — <sub>A warm, code-drawn smart home landing page with a clickable cutaway house showing devices and automations.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/safari-lodge-website/c4beddcc-e093-4ae4-98f0-25fddc28572e/shot_desktop.8f65261e8c.webp" width="100%" alt="Safari Lodge Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/safari-lodge-website/14fc4a20-05ec-47b0-a23c-00f4b194450a/shot_desktop.76eb589647.webp" width="100%" alt="Safari Lodge Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/smart-home-product-landing-page/86f6fd4f-08c9-4192-91b3-bd2918cd13e8/shot_desktop.e163910aec.webp" width="100%" alt="Smart Home Product Landing Page built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/smart-home-product-landing-page/32858eb4-3338-4909-abbc-d9b278de8eee/shot_desktop.6bbfa6b3d7.webp" width="100%" alt="Smart Home Product Landing Page built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/architecture-firm-portfolio">Architecture Firm Portfolio</a></b> — <sub>Architecture practice site with studio photographs, a filterable project index, project pages with drawn SVG plans, awards and contact.</sub></td>
@@ -151,6 +144,13 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/architecture-firm-portfolio/67943fdd-a9ae-4fcf-a72b-b152158ac07a/shot_desktop.4697621ec9.webp" width="100%" alt="Architecture Firm Portfolio built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/architecture-firm-portfolio/e08079e2-96ff-45ae-b816-b680f2dd094c/shot_desktop.b65d477378.webp" width="100%" alt="Architecture Firm Portfolio built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/safari-lodge-website">Safari Lodge Website</a></b> — <sub>A golden-hour safari lodge site with suites gallery, day timeline and seasonal rates.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/safari-lodge-website/c4beddcc-e093-4ae4-98f0-25fddc28572e/shot_desktop.8f65261e8c.webp" width="100%" alt="Safari Lodge Website built by DeepSeek V4.1 Flash"></a><br><sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · DeepSeek Harness</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/deepseek-v4-1-flash-vs-gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/safari-lodge-website/14fc4a20-05ec-47b0-a23c-00f4b194450a/shot_desktop.76eb589647.webp" width="100%" alt="Safari Lodge Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/danmaku-video-platform">Danmaku Video Platform</a></b> — <sub>A dark, interactive video community with timed comments, a live density map, and a code-drawn player.</sub></td>

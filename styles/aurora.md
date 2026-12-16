@@ -2,7 +2,7 @@
 
 > Soft moving light behind the content: blurred color fields that drift slowly on a dark base.
 
-12 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/aurora?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+14 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/aurora?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -41,18 +41,18 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/music-audio-visualizer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/music-audio-visualizer/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/coming-soon-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/coming-soon-page/ec9127f6-c0e8-4765-af09-42ba03954ce0/shot_desktop.690bd6006e.webp" width="100%" alt="Coming Soon Page website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/coming-soon-page">Coming Soon Page</a></b><br>
-<sub>Single-screen coming-soon page with a drifting CSS aurora, live countdown, honest email capture and a three-feature teaser.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/coming-soon-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/coming-soon-page/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/light-beam-lens-puzzle-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/light-beam-lens-puzzle-game/3258c5c0-5ac5-4839-b604-2aacb16b271e/shot_desktop.6005e92553.webp" width="100%" alt="Light Beam Lens Puzzle Game website template — live demo built by Kimi K3.1 Pro and DeepSeek V4.1 Flash"></a><br>
 <b><a href="../templates/light-beam-lens-puzzle-game">Light Beam Lens Puzzle Game</a></b><br>
 <sub>A calm 3D optics puzzle with twelve handcrafted levels, glowing crystals, and thoughtful controls.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/light-beam-lens-puzzle-game?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/light-beam-lens-puzzle-game/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/coming-soon-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/coming-soon-page/ec9127f6-c0e8-4765-af09-42ba03954ce0/shot_desktop.690bd6006e.webp" width="100%" alt="Coming Soon Page website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/coming-soon-page">Coming Soon Page</a></b><br>
+<sub>Single-screen coming-soon page with a drifting CSS aurora, live countdown, honest email capture and a three-feature teaser.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/coming-soon-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/coming-soon-page/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/podcast-audio-player-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/podcast-audio-player-app/b5d82b80-cb7a-41b3-9cb4-85cfc6ca36ae/shot_desktop.32b9396cad.webp" width="100%" alt="Podcast &amp; Audio Player App website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
@@ -83,10 +83,24 @@
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-portal-worlds-journey/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/webgl-shader-art-wallpaper-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/webgl-shader-art-wallpaper-studio/1a7b1ec4-c1f5-4850-93e2-dec1bae739d3/shot_desktop.4a745cabc8.webp" width="100%" alt="WebGL Shader Art Wallpaper Studio website template — live demo built by Claude Fable 5.2"></a><br>
+<a href="https://vibefather.ai/templates/webgl-shader-art-wallpaper-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/webgl-shader-art-wallpaper-studio/0b384611-a8fd-4185-99a0-48590aa16f8f/shot_desktop.a5acf47630.webp" width="100%" alt="WebGL Shader Art Wallpaper Studio website template — live demo built by GPT-6.3 Astra and Claude Fable 5.2"></a><br>
 <b><a href="../templates/webgl-shader-art-wallpaper-studio">WebGL Shader Art Wallpaper Studio</a></b> <sup>PRO</sup><br>
 <sub>Browser-native Three.js custom GLSL shader art studio with 6 procedural visual engines, pointer ripples, GLSL inspector and 4K PNG export.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/webgl-shader-art-wallpaper-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/webgl-shader-art-wallpaper-studio/prompt.md">Prompt</a></sub>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/webgl-shader-art-wallpaper-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/webgl-shader-art-wallpaper-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-autonomous-drone-swarm-show-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-autonomous-drone-swarm-show-sim/f5718e24-4ef3-4232-ac36-5ef55a7ffdec/shot_desktop.db9d0f2586.webp" width="100%" alt="3D Autonomous Drone Swarm Show Sim website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-autonomous-drone-swarm-show-sim">3D Autonomous Drone Swarm Show Sim</a></b> <sup>PRO</sup><br>
+<sub>Three.js 500-drone night-sky light-show choreographer morphing across 6 3D formations &amp; live custom sky-text with Boids avoidance, synth.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-autonomous-drone-swarm-show-sim?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-autonomous-drone-swarm-show-sim/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-coral-reef-marine-ecosystem-tank?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-coral-reef-marine-ecosystem-tank/c9c4e0d0-928b-46f8-9e71-882e8ebf8055/shot_desktop.3d03e52f66.webp" width="100%" alt="3D Coral Reef Marine Ecosystem Tank website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/3d-coral-reef-marine-ecosystem-tank">3D Coral Reef Marine Ecosystem Tank</a></b> <sup>PRO</sup><br>
+<sub>Luminous Three.js rimless marine reef aquarium with 60+ Boids schooling fish, swaying GLSL corals, interactive feeding, actinic.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-coral-reef-marine-ecosystem-tank?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-coral-reef-marine-ecosystem-tank/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add staff-ai-sys
 The Daniel Chen — Staff AI Systems Engineer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Staff AI Systems Engineer Resume template use?
-Staff AI Systems Engineer Resume is a single-page website template tailored for devtools and career, built with React, Tailwind CSS and Vite and interactive diagram, micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Staff AI Systems Engineer Resume is a single-page website template tailored for devtools and career, built with Tailwind CSS, React and Vite and interactive diagram, micro-interactions and print pdf. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Staff AI Systems Engineer Resume template free to use?
 Staff AI Systems Engineer Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

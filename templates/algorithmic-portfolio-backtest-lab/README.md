@@ -11,7 +11,7 @@ A calm, light-mode Swiss institutional quantitative portfolio backtesting and ri
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
+| Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add algorithmic-
 The Helvetia Systematic — Risk Parity Engine case was built by MiniMax M4 in MiniMax Code; the Meridian Quant — Dual Momentum Lab case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Algorithmic Portfolio Backtest Lab website template use?
-Algorithmic Portfolio Backtest Lab is a single-page website template tailored for teaching & explaining and data & metrics, built with React and Tailwind CSS and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Algorithmic Portfolio Backtest Lab is a single-page website template tailored for teaching & explaining and data & metrics, built with Tailwind CSS and React and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Algorithmic Portfolio Backtest Lab website template free to use?
 Algorithmic Portfolio Backtest Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

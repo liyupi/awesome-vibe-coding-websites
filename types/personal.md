@@ -41,18 +41,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/software-ai-engineer-dual-mode-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/software-ai-engineer-dual-mode-resume/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/personal-resume-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/personal-resume-website/a25cff32-5889-4ec4-942b-8e5af032e403/shot_desktop.7ddc6e122c.webp" width="100%" alt="Personal Resume Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
-<b><a href="../templates/personal-resume-website">Personal Resume Website</a></b><br>
-<sub>One-page resume site with a professional portrait, timeline, leveled skills and a print stylesheet for a designed A4 PDF.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/personal-resume-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/personal-resume-website/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/neo-brutalist-blog-and-portfolio/ea746b8f-6b4a-470a-a617-456235f3af60/shot_desktop.dc795c555d.webp" width="100%" alt="Neo-Brutalist Blog and Portfolio website template — live demo built by MiniMax M4 and Claude Opus 5.5"></a><br>
 <b><a href="../templates/neo-brutalist-blog-and-portfolio">Neo-Brutalist Blog and Portfolio</a></b><br>
 <sub>A neo-brutalist home and blog for a writer-illustrator: thick borders, hard shadows and one loud orange.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/neo-brutalist-blog-and-portfolio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/personal-resume-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/personal-resume-website/a25cff32-5889-4ec4-942b-8e5af032e403/shot_desktop.7ddc6e122c.webp" width="100%" alt="Personal Resume Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
+<b><a href="../templates/personal-resume-website">Personal Resume Website</a></b><br>
+<sub>One-page resume site with a professional portrait, timeline, leveled skills and a print stylesheet for a designed A4 PDF.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/personal-resume-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/personal-resume-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/retro-desktop-os-portfolio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/retro-desktop-os-portfolio/e411c82e-b135-4649-b865-c1384d5c5cdd/shot_desktop.2d16579ccf.webp" width="100%" alt="Retro Desktop OS Portfolio website template — live demo built by MiniMax M4, GLM-5.4, Gemini 4 Carbon, Kimi K3.1 Pro, Claude Opus 5.5 and GPT-6 Astra"></a><br>
@@ -63,10 +63,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/tactile-analog-hi-fi-radio-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/tactile-analog-hi-fi-radio-console/a17268c5-d211-4593-a53f-346b4a3815d7/shot_desktop.44a7324d21.webp" width="100%" alt="Tactile Analog Hi-Fi Radio Console website template — live demo built by Claude Fable 5.2"></a><br>
+<a href="https://vibefather.ai/templates/tactile-analog-hi-fi-radio-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/tactile-analog-hi-fi-radio-console/ab017d92-c444-4cf4-9590-c92120b3e852/shot_desktop.fac6e5b411.webp" width="100%" alt="Tactile Analog Hi-Fi Radio Console website template — live demo built by GPT-6.3 Astra and Claude Fable 5.2"></a><br>
 <b><a href="../templates/tactile-analog-hi-fi-radio-console">Tactile Analog Hi-Fi Radio Console</a></b> <sup>PRO</sup><br>
 <sub>Warm ceramic mid-century tactile desktop radio &amp; Web Audio ambient console with inertia FM dial, amber VU meters, EQ knobs and scope.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/tactile-analog-hi-fi-radio-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/tactile-analog-hi-fi-radio-console/prompt.md">Prompt</a></sub>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/tactile-analog-hi-fi-radio-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/tactile-analog-hi-fi-radio-console/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/academic-researcher-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/academic-researcher-website/a761e99d-209a-412a-aa33-dbf549fc1c43/shot_desktop.c42d9daf32.webp" width="100%" alt="Academic Researcher Website website template — live demo built by GLM-5.4 and Kimi K3.1 Pro"></a><br>

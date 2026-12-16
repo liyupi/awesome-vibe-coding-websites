@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add dermatology-aesthetic-c
 The Portland architectural skin clinic case was built by GLM-5.4 in ZCode; the Zurich modern dermatology sanctuary case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Dermatology Aesthetic Clinic Website template use?
-Dermatology Aesthetic Clinic Website is a single-page website template tailored for book appointments and promote brand, built with React, Tailwind CSS and Vite and scroll animation, micro-interactions and tabs. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Dermatology Aesthetic Clinic Website is a single-page website template tailored for book appointments and promote brand, built with Tailwind CSS, React and Vite and scroll animation, micro-interactions and tabs. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Dermatology Aesthetic Clinic Website template for a client or a business?
 The Dermatology Aesthetic Clinic Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

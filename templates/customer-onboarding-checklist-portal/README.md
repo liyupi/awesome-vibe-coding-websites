@@ -11,8 +11,8 @@ Customer Onboarding Checklist Portal is a calm, executive-ready B2B mutual actio
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
-| Style | [Swiss](../../styles/swiss.md), [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
+| Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
+| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the prompt from this page or run npx vibefather add customer-onboarding-che
 The RelayPath — Enterprise Go-Live Portal case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Customer Onboarding Checklist Portal website template use?
-Customer Onboarding Checklist Portal is a single-page website template tailored for teaching & explaining and lead generation, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Customer Onboarding Checklist Portal is a single-page website template tailored for teaching & explaining and lead generation, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Customer Onboarding Checklist Portal website template for a client or a business?
 The Customer Onboarding Checklist Portal website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -21,24 +21,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-bento-personal-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/tactile-bento-personal-card/f11507f0-6635-4596-8cd0-c48e8a5a5b37/shot_desktop.a322d6a8fd.webp" width="100%" alt="Tactile Bento Personal Card website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/tactile-bento-personal-card">Tactile Bento Personal Card</a></b><br>
+<sub>Interactive Bento-grid personal card &amp; mini-resume with live clock, draggable skill chips, vCard (.vcf) download and print bio.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-bento-personal-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/tactile-bento-personal-card/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/creative-director-interactive-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/creative-director-interactive-resume/6cb7c52c-85ff-48bb-b7be-5c81b2c05f97/shot_desktop.13bf0e9b64.webp" width="100%" alt="Creative Director Interactive Resume website template — live demo built by MiniMax M4, Gemini 4 Neon and Claude Opus 5.5"></a><br>
 <b><a href="../templates/creative-director-interactive-resume">Creative Director Interactive Resume</a></b> <sup>PRO</sup><br>
 <sub>Swiss editorial Creative Director dual-mode resume with slide-over campaign drawers, code-drawn specimens and A4 PDF print.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/creative-director-interactive-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/creative-director-interactive-resume/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/resume-builder-web-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/resume-builder-web-app/3b5a0820-594d-48f7-bc52-d273200581dc/shot_desktop.2b334e68af.webp" width="100%" alt="Resume Builder Web App website template — live demo built by Gemini 4 Neon and GPT-6 Astra"></a><br>
 <b><a href="../templates/resume-builder-web-app">Resume Builder Web App</a></b><br>
 <sub>Edit your experience beside the printed page, check its reading order, and save a copy to take with you.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6 Astra · <a href="https://vibefather.ai/templates/resume-builder-web-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/resume-builder-web-app/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/tactile-bento-personal-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/tactile-bento-personal-card/f11507f0-6635-4596-8cd0-c48e8a5a5b37/shot_desktop.a322d6a8fd.webp" width="100%" alt="Tactile Bento Personal Card website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
-<b><a href="../templates/tactile-bento-personal-card">Tactile Bento Personal Card</a></b><br>
-<sub>Interactive Bento-grid personal card &amp; mini-resume with live clock, draggable skill chips, vCard (.vcf) download and print bio.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-bento-personal-card?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/tactile-bento-personal-card/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/product-manager-case-study-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/product-manager-case-study-resume/cb66f89e-75a2-49ab-8f53-eb59c06f49c4/shot_desktop.bb6e0e4c81.webp" width="100%" alt="Product Manager Case Study Resume website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>

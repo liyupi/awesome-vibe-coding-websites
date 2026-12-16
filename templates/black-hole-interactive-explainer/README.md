@@ -11,7 +11,7 @@ An interactive astrophysics explainer opening immediately on a real-time GLSL ra
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Landing Page](../../types/landing-page.md), [Interactive Explainer](../../types/explainer.md) |
+| Site type | [Interactive Explainer](../../types/explainer.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, 3D / WebGL |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + three + lucide-react |
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add black-hole-interactive-
 The Singularity Field Notes (Cygnus-Core 9) case was built by GPT-6.2 Sol in Codex; the Event Horizon Atlas (Aurelia-X1) case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Black Hole Interactive Explainer website template use?
-Black Hole Interactive Explainer is a single-page website template tailored for showcasing work and teaching & explaining, built with React, Tailwind CSS, Three.js and Webgl and scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Black Hole Interactive Explainer is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS, React, Three.js and Webgl and scroll animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Black Hole Interactive Explainer website template for a client or a business?
 The Black Hole Interactive Explainer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

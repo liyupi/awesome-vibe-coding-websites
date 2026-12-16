@@ -11,8 +11,8 @@ An interactive dark-slate electrical engineering workbench for building, probing
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Dashboard](../../types/dashboard.md), [Interactive Explainer](../../types/explainer.md) |
-| Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md), [Minimal](../../styles/minimal.md) |
+| Site type | [Interactive Explainer](../../types/explainer.md), [Dashboard](../../types/dashboard.md) |
+| Style | [Terminal](../../styles/terminal.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Drag & Physics, Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add digital-logi
 The GateLab — 4-Bit Counter & Hex Decoder case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Digital Logic Circuit Simulator website template use?
-Digital Logic Circuit Simulator is a single-page website template tailored for teaching & explaining and fun & play, built with React and Tailwind CSS and drag & physics, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Digital Logic Circuit Simulator is a single-page website template tailored for teaching & explaining and fun & play, built with Tailwind CSS and React and drag & physics, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Digital Logic Circuit Simulator website template free to use?
 Digital Logic Circuit Simulator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

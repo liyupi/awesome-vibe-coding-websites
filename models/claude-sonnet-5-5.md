@@ -4,7 +4,7 @@
 
 [See them live on VibeFather →](https://vibefather.ai/models/claude-sonnet-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
-**Compare Claude Sonnet 5.5 with:** [Claude Opus 5.5](../compare/claude-opus-5-5-vs-claude-sonnet-5-5.md) <sub>35</sub> · [DeepSeek V4.1 Flash](../compare/claude-sonnet-5-5-vs-deepseek-v4-1-flash.md) <sub>14</sub> · [Kimi K3.1 Pro](../compare/claude-sonnet-5-5-vs-kimi-k3-1-pro.md) <sub>10</sub> · [MiniMax M4](../compare/claude-sonnet-5-5-vs-minimax-m4.md) <sub>9</sub> · [GLM-5.4](../compare/claude-sonnet-5-5-vs-glm-5-4.md) <sub>9</sub> · [Gemini 4 Carbon](../compare/claude-sonnet-5-5-vs-gemini-4-carbon.md) <sub>8</sub> · [Gemini 4 Neon](../compare/claude-sonnet-5-5-vs-gemini-4-neon.md) <sub>8</sub> · [GPT-6 Astra](../compare/claude-sonnet-5-5-vs-gpt-6-astra.md) <sub>4</sub> · [GPT-6.2 Sol](../compare/claude-sonnet-5-5-vs-gpt-6-2-sol.md) <sub>3</sub>
+**Compare Claude Sonnet 5.5 with:** [Claude Opus 5.5](../compare/claude-opus-5-5-vs-claude-sonnet-5-5.md) <sub>35</sub> · [DeepSeek V4.1 Flash](../compare/claude-sonnet-5-5-vs-deepseek-v4-1-flash.md) <sub>14</sub> · [Kimi K3.1 Pro](../compare/claude-sonnet-5-5-vs-kimi-k3-1-pro.md) <sub>10</sub> · [MiniMax M4](../compare/claude-sonnet-5-5-vs-minimax-m4.md) <sub>9</sub> · [GLM-5.4](../compare/claude-sonnet-5-5-vs-glm-5-4.md) <sub>9</sub> · [Gemini 4 Carbon](../compare/claude-sonnet-5-5-vs-gemini-4-carbon.md) <sub>8</sub> · [Gemini 4 Neon](../compare/claude-sonnet-5-5-vs-gemini-4-neon.md) <sub>8</sub> · [GPT-6 Astra](../compare/claude-sonnet-5-5-vs-gpt-6-astra.md) <sub>4</sub> · [GPT-6.2 Sol](../compare/claude-sonnet-5-5-vs-gpt-6-2-sol.md) <sub>3</sub> · [GPT-6.3 Astra](../compare/claude-sonnet-5-5-vs-gpt-6-3-astra.md) <sub>2</sub>
 
 <table>
 <tr>
@@ -38,16 +38,16 @@
 <sub>Indie game studio merch · Claude Code · <a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?case=b06af3eb-fb53-4fcb-8638-8352264b2366&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/infinite-canvas-moodboard?case=25f3132f-88da-4688-86b4-90b12906fb31&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/infinite-canvas-moodboard/25f3132f-88da-4688-86b4-90b12906fb31/shot_desktop.b13a37fe91.webp" width="100%" alt="Infinite Canvas Moodboard built by Claude Sonnet 5.5 in Claude Code"></a><br>
-<b><a href="../templates/infinite-canvas-moodboard">Infinite Canvas Moodboard</a></b><br>
-<sub>Film production design · Claude Code · <a href="https://vibefather.ai/templates/infinite-canvas-moodboard?case=25f3132f-88da-4688-86b4-90b12906fb31&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/interactive-lesson-slides?case=b51fae47-e4fe-41cb-9421-fb764515c109&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/interactive-lesson-slides/b51fae47-e4fe-41cb-9421-fb764515c109/shot_desktop.7003d11fcd.webp" width="100%" alt="Interactive Lesson Slides built by Claude Sonnet 5.5 in Claude Code"></a><br>
+<b><a href="../templates/interactive-lesson-slides">Interactive Lesson Slides</a></b><br>
+<sub>Statistics session for teens · Claude Code · <a href="https://vibefather.ai/templates/interactive-lesson-slides?case=b51fae47-e4fe-41cb-9421-fb764515c109&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/interactive-lesson-slides?case=b51fae47-e4fe-41cb-9421-fb764515c109&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/interactive-lesson-slides/b51fae47-e4fe-41cb-9421-fb764515c109/shot_desktop.7003d11fcd.webp" width="100%" alt="Interactive Lesson Slides built by Claude Sonnet 5.5 in Claude Code"></a><br>
-<b><a href="../templates/interactive-lesson-slides">Interactive Lesson Slides</a></b><br>
-<sub>Statistics session for teens · Claude Code · <a href="https://vibefather.ai/templates/interactive-lesson-slides?case=b51fae47-e4fe-41cb-9421-fb764515c109&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/infinite-canvas-moodboard?case=25f3132f-88da-4688-86b4-90b12906fb31&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/infinite-canvas-moodboard/25f3132f-88da-4688-86b4-90b12906fb31/shot_desktop.b13a37fe91.webp" width="100%" alt="Infinite Canvas Moodboard built by Claude Sonnet 5.5 in Claude Code"></a><br>
+<b><a href="../templates/infinite-canvas-moodboard">Infinite Canvas Moodboard</a></b><br>
+<sub>Film production design · Claude Code · <a href="https://vibefather.ai/templates/infinite-canvas-moodboard?case=25f3132f-88da-4688-86b4-90b12906fb31&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/generative-art-studio-website?case=e117b707-74cc-413a-95cd-e47f396f7eae&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/generative-art-studio-website/e117b707-74cc-413a-95cd-e47f396f7eae/shot_desktop.3514950824.webp" width="100%" alt="Generative Art Studio Website built by Claude Sonnet 5.5 in Cursor"></a><br>
@@ -110,16 +110,16 @@
 <sub>Landscape print shop · Cursor · <a href="https://vibefather.ai/templates/3d-photo-gallery?case=3acaa987-5182-4c2f-aa45-ceb89403a5de&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/ai-image-generator-landing-page?case=e72e4b30-2d6f-4086-91a9-2b73f043c8cf&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/ai-image-generator-landing-page/e72e4b30-2d6f-4086-91a9-2b73f043c8cf/shot_desktop.77e2a323f0.webp" width="100%" alt="AI Image Generator Landing Page built by Claude Sonnet 5.5 in Claude Code"></a><br>
-<b><a href="../templates/ai-image-generator-landing-page">AI Image Generator Landing Page</a></b><br>
-<sub>Concept art generator · Claude Code · <a href="https://vibefather.ai/templates/ai-image-generator-landing-page?case=e72e4b30-2d6f-4086-91a9-2b73f043c8cf&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/how-the-internet-works-explainer?case=52f411f9-da8c-475b-b65b-45ce35470384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/how-the-internet-works-explainer/52f411f9-da8c-475b-b65b-45ce35470384/shot_desktop.85379ff973.webp" width="100%" alt="How the Internet Works Explainer built by Claude Sonnet 5.5 in Cursor"></a><br>
+<b><a href="../templates/how-the-internet-works-explainer">How the Internet Works Explainer</a></b><br>
+<sub>School computing lesson · Cursor · <a href="https://vibefather.ai/templates/how-the-internet-works-explainer?case=52f411f9-da8c-475b-b65b-45ce35470384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/how-the-internet-works-explainer?case=52f411f9-da8c-475b-b65b-45ce35470384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/how-the-internet-works-explainer/52f411f9-da8c-475b-b65b-45ce35470384/shot_desktop.85379ff973.webp" width="100%" alt="How the Internet Works Explainer built by Claude Sonnet 5.5 in Cursor"></a><br>
-<b><a href="../templates/how-the-internet-works-explainer">How the Internet Works Explainer</a></b><br>
-<sub>School computing lesson · Cursor · <a href="https://vibefather.ai/templates/how-the-internet-works-explainer?case=52f411f9-da8c-475b-b65b-45ce35470384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/ai-image-generator-landing-page?case=e72e4b30-2d6f-4086-91a9-2b73f043c8cf&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/ai-image-generator-landing-page/e72e4b30-2d6f-4086-91a9-2b73f043c8cf/shot_desktop.77e2a323f0.webp" width="100%" alt="AI Image Generator Landing Page built by Claude Sonnet 5.5 in Claude Code"></a><br>
+<b><a href="../templates/ai-image-generator-landing-page">AI Image Generator Landing Page</a></b><br>
+<sub>Concept art generator · Claude Code · <a href="https://vibefather.ai/templates/ai-image-generator-landing-page?case=e72e4b30-2d6f-4086-91a9-2b73f043c8cf&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/kinetic-typography-portfolio?case=ea4661ec-3a34-4021-9c13-d929ecec85ea&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/kinetic-typography-portfolio/ea4661ec-3a34-4021-9c13-d929ecec85ea/shot_desktop.8bd8fef2b7.webp" width="100%" alt="Kinetic Typography Portfolio built by Claude Sonnet 5.5 in Claude Code"></a><br>
@@ -166,8 +166,8 @@
 | [How the Human Heart Works](../templates/how-the-human-heart-works) | Four-stroke car engine | Cursor | [Live demo](https://vibefather.ai/templates/how-the-human-heart-works?case=65ef426f-9f72-4f45-8338-84b4b54c9fec&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [AI Agent Startup Landing Page](../templates/ai-agent-startup-landing-page) | Finance close agents | Claude Code | [Live demo](https://vibefather.ai/templates/ai-agent-startup-landing-page?case=2e6396f1-38a0-49a9-b648-8ccc1197f2f5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Family Winery and Vineyard Website](../templates/family-winery-and-vineyard-website) | Sierra foothills Zinfandel estate | Cursor | [Live demo](https://vibefather.ai/templates/family-winery-and-vineyard-website?case=7ed042d7-bfef-403f-b9d5-11389086041a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [Coastal Real Estate Agency Website](../templates/coastal-real-estate-agency-website) | Lakeside village agency | Cursor | [Live demo](https://vibefather.ai/templates/coastal-real-estate-agency-website?case=e90efbec-5653-479d-9e99-8708929ea181&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Ocean Depth Scroll Explainer](../templates/ocean-depth-scroll-explainer) | Trench expedition film | Cursor | [Live demo](https://vibefather.ai/templates/ocean-depth-scroll-explainer?case=f3fd4504-41a5-4d04-a723-ce41dc19f44e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Coastal Real Estate Agency Website](../templates/coastal-real-estate-agency-website) | Lakeside village agency | Cursor | [Live demo](https://vibefather.ai/templates/coastal-real-estate-agency-website?case=e90efbec-5653-479d-9e99-8708929ea181&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [How Large Language Models Work](../templates/how-large-language-models-work) | Code completion | Claude Code | [Live demo](https://vibefather.ai/templates/how-large-language-models-work?case=a9e9d1f1-f3ec-483c-9d84-aadf37fce515&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 
 ---

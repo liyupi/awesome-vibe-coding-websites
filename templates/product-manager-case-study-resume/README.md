@@ -11,7 +11,7 @@ Product Manager Case Study Resume is a flagship dual-mode career showcase design
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [SaaS](../../types/saas.md), [Resume & CV](../../types/resume.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add product-mana
 The Principal PM developer platform resume case was built by MiniMax M4 in MiniMax Code; the Staff PM fintech & growth resume case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Product Manager Case Study Resume template use?
-Product Manager Case Study Resume is a single-page website template tailored for case study and job search, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Product Manager Case Study Resume is a single-page website template tailored for case study and job search, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Product Manager Case Study Resume template free to use?
 Product Manager Case Study Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

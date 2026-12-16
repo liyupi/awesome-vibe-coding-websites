@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add git-rebase-m
 The GraphGit — Interactive Commit DAG & Rebase Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Git Rebase Merge Graph Visualizer website template use?
-Git Rebase Merge Graph Visualizer is a single-page website template tailored for devtools and education, built with React, Tailwind CSS and Vite and svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Git Rebase Merge Graph Visualizer is a single-page website template tailored for devtools and developer tools, built with Tailwind CSS, React and Vite and svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Git Rebase Merge Graph Visualizer website template free to use?
 Git Rebase Merge Graph Visualizer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

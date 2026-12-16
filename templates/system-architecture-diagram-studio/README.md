@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add system-archi
 The TierDraft — 2x PNG System Architecture Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the System Architecture Diagram Studio website template use?
-System Architecture Diagram Studio is a single-page website template tailored for design tool and developer tools, built with React, Tailwind CSS and Vite and interactive diagram and canvas export. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+System Architecture Diagram Studio is a single-page website template tailored for design tool and developer tools, built with Tailwind CSS, React and Vite and interactive diagram and canvas export. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the System Architecture Diagram Studio website template free to use?
 System Architecture Diagram Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -2,7 +2,7 @@
 
 > Interactive Three.js 3-point studio lighting lab with live Kelvin/gel rigs, sculpted subjects, RGB histogram and lighting plot PNG.
 
-<a href="https://vibefather.ai/templates/3d-studio-lighting-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-studio-lighting-simulator/abb785e9-2975-4d1a-b9b5-aeb42a4b5c88/webp.e8c001da8a.webp" width="100%" alt="3D Studio Lighting Simulator — Interactive Three.js Photography Lighting Lab built by Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-studio-lighting-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-studio-lighting-simulator/aabc6d74-f736-4c4d-a1ac-dfb6fb0f450c/webp.cf8be80eaf.webp" width="100%" alt="3D Studio Lighting Simulator — Interactive Three.js Photography Lighting Lab built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-studio-lighting-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -12,17 +12,22 @@ A real-time Three.js studio cinematography and photography lighting sandbox buil
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Interactive Explainer](../../types/explainer.md), [Interactive Toy](../../types/toy.md) |
-| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Tactile Sound, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-studio-lighting-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-studio-lighting-simulator?case=aabc6d74-f736-4c4d-a1ac-dfb6fb0f450c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-studio-lighting-simulator/aabc6d74-f736-4c4d-a1ac-dfb6fb0f450c/shot_desktop.8d84f8ddcd.webp" width="100%" alt="3D Studio Lighting Simulator — KinoForm — Soundstage B, built by GPT-6.3 Astra in Codex"></a><br>
+<b>KinoForm — Soundstage B</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-studio-lighting-simulator?case=aabc6d74-f736-4c4d-a1ac-dfb6fb0f450c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-studio-lighting-simulator?case=abb785e9-2975-4d1a-b9b5-aeb42a4b5c88&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-studio-lighting-simulator/abb785e9-2975-4d1a-b9b5-aeb42a4b5c88/shot_desktop.68c3e3d962.webp" width="100%" alt="3D Studio Lighting Simulator — LumenRig — Stage 04 Studio, built by Claude Fable 5.2 in Claude Code"></a><br>
 <b>LumenRig — Stage 04 Studio</b><br>
@@ -50,36 +55,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A photography school: set [BRAND] to your program name, [STUDIO_NAME] to your teaching stage, and use the Rembrandt and Butterfly presets as classroom demonstrations.
-- A film production company: set [CITY] to your base, rename [DEFAULT_SUBJECT] to your lead actor or product, and export lighting plots for location scouting decks.
-- A product studio: swap the sculpted bust for a bottle or device subject, keep the High-Key Commercial preset, and tune Kelvin and gels to match your catalog look.
-- A lighting equipment brand: set [BRAND] to your product line and use the gel swatches and beam spread controls to show how your lamps behave on set.
+- A photography school: set BRAND to your program, STUDIO_NAME to your teaching stage, and use the five presets as lesson starting points for Rembrandt, Butterfly and Split Noir exercises.
+- A working gaffer or DP: set CITY to your market, DEFAULT_SUBJECT to a product or portrait bust, and export the lighting plot PNG as a pre-production diagram for the crew.
+- A product studio: rename STUDIO_NAME to your bay, set DEFAULT_SUBJECT to a bottle or package form, and tune Kelvin and gels to match your client's brand palette.
+- A 3D lighting artist's portfolio: set BRAND to your name, keep the darkroom cyclorama, and save exported plots as shareable breakdowns of how each setup was built.
 
 ## FAQ
 
 ### What can I actually do inside the 3D Studio Lighting Simulator?
-The 3D Studio Lighting Simulator is a real-time Three.js lighting lab. You orbit a darkroom cyclorama stage, choose from four sculpted studio subjects, and adjust Key, Fill, Rim and Overhead Softbox lamps. Each lamp has Kelvin color temperature from 2700K to 7500K, cinema gels, intensity and beam spread. You can also change camera focal length from 24mm to 135mm, switch five classic lighting presets, read a live RGB exposure histogram and a synchronized top-down lighting plot, and export a high-DPI PNG diagram offline.
+The 3D Studio Lighting Simulator is a real-time Three.js lighting lab. You orbit a darkroom cyclorama stage, choose one of four sculpted subjects, and adjust four lamps (Key, Fill, Rim, Overhead Softbox) by dragging or dialing position, intensity, beam spread, Kelvin from 2700K to 7500K, and cinema gels. You can switch five classic presets, read a live RGB exposure histogram and a synced top-down lighting plot, and export a high-DPI lighting diagram PNG offline.
 
-### How do I adapt the simulator for my own studio brand and city?
-The 3D Studio Lighting Simulator uses four brand variables: [BRAND] for the studio software name, [STUDIO_NAME] for the stage badge, [DEFAULT_SUBJECT] for the subject loaded on the plinth, and [CITY] for the credit on the exported lighting plot. Change those in the content file, then rewrite every headline, paragraph and label to match your values. The layout, colors, type and motion stay as described.
+### How do I change the studio name, city and default subject in this template?
+The 3D Studio Lighting Simulator template keeps its brand values in one content file. Set STUDIO_NAME to your soundstage badge, CITY to the credit line on the exported lighting plot, BRAND to your studio software name, and DEFAULT_SUBJECT to the sculpted subject loaded on the plinth first. If your values differ from the defaults, rewrite the headlines, labels and paragraphs to match them, keeping the same tone and layout.
 
-### Can I use the exported lighting plot in a real shoot plan?
-Yes. The 3D Studio Lighting Simulator exports a high-DPI PNG that combines the 3D render frame, an annotated 2D top-down lighting plot, and a spec sheet with Kelvin, distance and lighting ratio. The export runs offline in the browser, so you can save the diagram and share it with a gaffer, photographer or lighting crew as a reference for a real studio setup.
+### Can I use the 3D Studio Lighting Simulator template for client work?
+The 3D Studio Lighting Simulator is a Pro template. Commercial and client use needs Pro, and Pro membership also gives you the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, but this template's brief, stack and variables are public while the full prompt is for Pro members.
 
-### Which lighting presets and subjects does the template include?
-The 3D Studio Lighting Simulator ships with five classic lighting presets: Rembrandt, Butterfly, Split Noir, Neon Rim and High-Key Commercial. It also includes four procedural sculpted studio subjects, with Sculpted Bust as the default. You can switch presets and subjects from the stage controls, then fine-tune each of the four lamps manually. The gel swatches and camera specs are centralized so you can edit them without touching the 3D scene.
+### Does the lighting simulator need a backend or external lighting API?
+No. The 3D Studio Lighting Simulator builds to static files with Vite and runs entirely in the browser using Three.js, React and Tailwind CSS. There is no backend, no server code and no external API. The histogram is computed from the rendered canvas, the audio clicks come from the Web Audio API after your first gesture, and the lighting plot PNG is generated offline, so you can host the built files on any static host.
 
-### Is there a sound toggle, and does the simulator need a backend?
-The 3D Studio Lighting Simulator includes a visible top-bar Sound toggle for opt-in mechanical dial ticks and camera shutter sounds generated with the Web Audio API after your first gesture. The template is a static Vite build with no backend, no server code and no external APIs, so you can host it on any static host. It also includes a Canvas2D fallback if WebGL is unavailable.
+### How do I add my own studio subject or gel colors to the lighting simulator?
+The 3D Studio Lighting Simulator centralizes subject definitions, gel swatches, lighting presets and camera specs in its content file. Add a new sculpted subject entry there, then point DEFAULT_SUBJECT at it so it loads on the plinth first. Add or edit gel swatches in the same place to change the cinema color options, and adjust the preset list to match the setups you teach or shoot.
 
 ### How do I build a 3D studio lighting simulator website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-studio-lighting-simulator, replace [BRAND], [STUDIO_NAME], [DEFAULT_SUBJECT] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-studio-lighting-simulator, replace [BRAND], [STUDIO_NAME], [DEFAULT_SUBJECT] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Studio Lighting Simulator website template demo?
-The LumenRig — Stage 04 Studio case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
+The KinoForm — Soundstage B case was built by GPT-6.3 Astra in Codex; the LumenRig — Stage 04 Studio case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Studio Lighting Simulator website template use?
-3D Studio Lighting Simulator is a single-page website template tailored for showcasing work and teaching & explaining, built with React, Tailwind CSS and Three.js and tactile sound, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Studio Lighting Simulator is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS, React and Three.js and tactile sound, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Studio Lighting Simulator website template free to use?
 3D Studio Lighting Simulator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -41,38 +41,38 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/optical-prism-ray-optics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/optical-prism-ray-optics-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/pendulum-wave-polyrhythm-audio-lab/b4a3d28f-511c-4ee1-a220-dcbdba3a2380/shot_desktop.d5baf78952.webp" width="100%" alt="Pendulum Wave Polyrhythm Audio Lab website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/pendulum-wave-polyrhythm-audio-lab">Pendulum Wave Polyrhythm Audio Lab</a></b> <sup>PRO</sup><br>
+<sub>Hypnotic 60fps Canvas 15-pendulum physics wave instrument triggering live Web Audio marimba and kalimba plucks across 5 musical scales.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/pendulum-wave-polyrhythm-audio-lab/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/spring-physics-time-blocker-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/spring-physics-time-blocker-calendar/bcb38295-ff9c-4ba3-902f-4cd98f8e07b6/shot_desktop.11dba4bd3c.webp" width="100%" alt="Spring Physics Time Blocker Calendar website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/spring-physics-time-blocker-calendar">Spring Physics Time Blocker Calendar</a></b> <sup>PRO</sup><br>
 <sub>Tactile time-blocking calendar with drag-to-create, 15m snap, inbox drag, spring reflow, and Web Audio detent ticks.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/spring-physics-time-blocker-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/spring-physics-time-blocker-calendar/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/spatial-audio-synth-patch-bay-lab/60c104d9-8549-4cc9-b734-b6862206e7c6/shot_desktop.6805468248.webp" width="100%" alt="Spatial Audio Synth Patch Bay Lab website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/spatial-audio-synth-patch-bay-lab">Spatial Audio Synth Patch Bay Lab</a></b> <sup>PRO</sup><br>
 <sub>Web Audio modular Eurorack synthesizer with draggable rotary knobs, clickable SVG patch cables, 3D XY panner, and oscilloscope.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/spatial-audio-synth-patch-bay-lab/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/modular-patch-cable-synth-lab/11319fea-9b2d-4cf4-a7a7-2cef504ca816/shot_desktop.4c8f38dc8d.webp" width="100%" alt="Modular Patch Cable Synth Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/modular-patch-cable-synth-lab">Modular Patch Cable Synth Lab</a></b> <sup>PRO</sup><br>
 <sub>Interactive Web Audio Eurorack modular synth where you drag drooping patch cables between VCO, VCF, LFO, sequencer, and oscilloscope.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/modular-patch-cable-synth-lab/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mechanical-morse-telegraph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/mechanical-morse-telegraph-lab/2f897b09-3945-454c-b066-c4d1400ae949/shot_desktop.1b4d7e5a0b.webp" width="100%" alt="Mechanical Morse Telegraph Lab website template — live demo built by Claude Opus 5.5"></a><br>
 <b><a href="../templates/mechanical-morse-telegraph-lab">Mechanical Morse Telegraph Lab</a></b> <sup>PRO</sup><br>
 <sub>Tactile brass straight-key and iambic paddle telegraph workbench with Web Audio CW sidetone, live paper-tape recorder, and decoder.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/mechanical-morse-telegraph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/mechanical-morse-telegraph-lab/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/pendulum-wave-polyrhythm-audio-lab/b4a3d28f-511c-4ee1-a220-dcbdba3a2380/shot_desktop.d5baf78952.webp" width="100%" alt="Pendulum Wave Polyrhythm Audio Lab website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/pendulum-wave-polyrhythm-audio-lab">Pendulum Wave Polyrhythm Audio Lab</a></b> <sup>PRO</sup><br>
-<sub>Hypnotic 60fps Canvas 15-pendulum physics wave instrument triggering live Web Audio marimba and kalimba plucks across 5 musical scales.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/pendulum-wave-polyrhythm-audio-lab/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

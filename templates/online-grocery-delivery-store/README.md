@@ -90,7 +90,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add online-groce
 The Maplewood grocer delivery case was built by GLM-5.4 in ZCode; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Brookfield farm shop delivery case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Online Grocery Delivery Store template use?
-Online Grocery Delivery Store is a 4-page website template tailored for selling online and health, built with React, Tailwind CSS and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Online Grocery Delivery Store is a 4-page website template tailored for selling online and health, built with Tailwind CSS, React and Motion and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Online Grocery Delivery Store template free to use?
 Online Grocery Delivery Store is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

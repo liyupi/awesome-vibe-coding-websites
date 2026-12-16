@@ -1,0 +1,92 @@
+# Animated Data Story Video Studio <sup>PRO</sup>
+
+> Broadcast animated data story & racing bar/line/bubble chart video maker with editable tables, editorial themes, audio ticks and WebM.
+
+<a href="https://vibefather.ai/templates/animated-data-story-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/animated-data-story-video-studio/77895a6b-b8f1-4a57-a1d9-c93daff71a2d/webp.b1ea6b6374.webp" width="100%" alt="Animated Data Story Video Studio — Animated Data Story &amp; Chart Race Video built by GPT-6.3 Astra"></a>
+
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/animated-data-story-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
+
+A broadcast-grade animated data storytelling studio that turns multi-period tables into smooth racing bar charts, self-drawing line reveals, bubble trajectories, and stacked area stories ready for social and keynote video. Edit datasets inline across five preloaded business and technology stories, switch effortlessly between four newsroom-inspired editorial themes and 16:9, 9:16, or 1:1 formats, trigger automated chapter callouts with crisp overtake audio cues on a scrubbable timeline, and export genuine 60fps WebM videos, 2x publication PNGs, or CSV tables completely offline.
+
+| | |
+|---|---|
+| Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
+| Site type | [Dashboard](../../types/dashboard.md), [Visual Generator](../../types/visual-asset.md) |
+| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
+| Effects | Text Animation, Generative / Canvas, Tactile Sound |
+| Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
+| Pages | 1 |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/animated-data-story-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
+
+## Live demos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/animated-data-story-video-studio?case=77895a6b-b8f1-4a57-a1d9-c93daff71a2d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/animated-data-story-video-studio/77895a6b-b8f1-4a57-a1d9-c93daff71a2d/shot_desktop.fd2c5f0c50.webp" width="100%" alt="Animated Data Story Video Studio — KinoChart — Compute Efficiency Race, built by GPT-6.3 Astra in Codex"></a><br>
+<b>KinoChart — Compute Efficiency Race</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/animated-data-story-video-studio?case=77895a6b-b8f1-4a57-a1d9-c93daff71a2d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+</tr>
+</table>
+
+## Variables
+
+Replace these in the prompt with your own values; everything else stays as written.
+
+| Variable | What it is | In the demo |
+|---|---|---|
+| `[STUDIO_NAME]` | Studio brand name | KinoChart |
+| `[STORY_TITLE]` | Default data story | Compute Efficiency Index · Stage Race |
+| `[CHART_MODES]` | Supported chart types | Bar Race · Line · Bubble · Area |
+| `[FORMAT_LABEL]` | Export ratio specs | 16:9 · 9:16 · 1:1 WebM |
+
+## How to use it
+
+1. Get the full prompt on the [template page](https://vibefather.ai/templates/animated-data-story-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-howto) (VibeFather Pro), or read the public part in [prompt.md](prompt.md).
+2. Replace the `[VARIABLES]` with your own brand, copy and details.
+3. Paste it into Claude Code, Codex, Cursor or another AI coding agent and let it build. [DESIGN.md](DESIGN.md) holds the colors, type and spacing on their own if you only want the look.
+
+## Make it yours
+
+- A SaaS marketing team: set the studio name to your product, load ARR by product line into the table and use the stacked area flow for a launch video.
+- A financial analyst: keep the Financial Terminal Dark theme, set the unit suffix to $M ARR and use racing bars to show quarterly ranking changes.
+- A LinkedIn creator: switch framing to 1:1, pick Editorial Salmon Paper and publish the 2x PNG snapshot as a carousel cover.
+- A data journalist: replace the preloaded story with your own CSV, write two mid-story callouts around the key overtake and export WebM for YouTube.
+
+## FAQ
+
+### What can I actually make with the Animated Data Story Video Studio?
+The Animated Data Story Video Studio turns multi-period tables into four kinds of animated chart videos: racing horizontal bars, self-drawing multi-series lines, bubble trajectories and stacked share area flows. It ships with five preloaded stories, including a compute efficiency race and an EV adoption curve, each with a title slate, two timed callouts and a closing source slate. You export genuine 60fps WebM video, 2x PNG snapshots or CSV tables, all offline.
+
+### How do I edit the data and story text in the Animated Data Story Video Studio?
+The Animated Data Story Video Studio has a live inline editor for the story title, subtitle, unit suffix, series names and colours, and every numeric table cell. Changes preview immediately on the canvas. You can paste or import CSV to replace a dataset, and export CSV or JSON to keep a project. Start by setting the unit suffix to match your metric, such as TFLOPS, $M ARR, GW or %, then rename the series to your own categories.
+
+### Which formats and themes does the Animated Data Story Video Studio export in?
+The Animated Data Story Video Studio exports WebM video, 2x high-DPI PNG snapshots and CSV or JSON project files. Video framing switches between 16:9 for YouTube, 9:16 for Reels and 1:1 for LinkedIn. Four editorial themes are included: Swiss Ivory Print, Financial Terminal Dark, Editorial Salmon Paper and Keynote Midnight. The WebM export captures both the animation and the Web Audio ticks, so the video plays with sound.
+
+### Can I use the Animated Data Story Video Studio for client work or a paid channel?
+The Animated Data Story Video Studio is a Pro template. Commercial and client use needs Pro, which also gives you the full prompt and the source code of the demo. Free prompts and every DESIGN.md are for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, so you can check the chart engines and themes before deciding.
+
+### How do I turn the Animated Data Story Video Studio into my own branded studio?
+The Animated Data Story Video Studio is built around four variables: the studio name, the default story title, the chart mode summary and the format badge. Set the studio name to your brand, then replace the preloaded stories with your own tables through the inline editor or CSV import. Choose a theme that matches your channel, set the framing, and export. The demo was built by GPT-6.3 Astra in Codex.
+
+### How do I build an animated data story video studio website template with AI?
+Copy the full prompt (Pro) from this page or run npx vibefather add animated-data-story-video-studio, replace [STUDIO_NAME], [STORY_TITLE], [CHART_MODES] and [FORMAT_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+
+### Which AI model built the Animated Data Story Video Studio website template demo?
+The KinoChart — Compute Efficiency Race case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+
+### What tech stack and pages does the Animated Data Story Video Studio website template use?
+Animated Data Story Video Studio is a single-page website template tailored for data & metrics and product launches, built with Tailwind CSS and React and text animation, generative / canvas and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+
+### Is the Animated Data Story Video Studio website template free to use?
+Animated Data Story Video Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
+
+### Does the Animated Data Story Video Studio website template work on mobile?
+Yes. Every Animated Data Story Video Studio build was tested on a phone-sized screen as well as desktop before it went live, checking layout, text size and touch targets. Open the live demo on your phone, or switch the preview on this page to mobile view, to check it yourself.
+
+---
+
+[← All templates](../../README.md) · [More SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) · [Animated Data Story Video Studio on VibeFather](https://vibefather.ai/templates/animated-data-story-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-bottom)

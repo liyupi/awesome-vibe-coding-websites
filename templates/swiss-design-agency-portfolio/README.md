@@ -98,7 +98,7 @@ Copy the prompt from this page or run npx vibefather add swiss-design-agency-por
 The Graphic design studio case was built by MiniMax M4 in MiniMax Code; the Graphic design studio case was built by Claude Opus 5.5 in Cursor; the Architecture practice case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Swiss Design Agency Portfolio website template use?
-Swiss Design Agency Portfolio is a 2-page website template tailored for showcasing work and lead generation, built with Tailwind CSS, Plain HTML and Motion and scroll animation, text animation and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Swiss Design Agency Portfolio is a 2-page website template tailored for lead generation and showcasing work, built with Tailwind CSS, Plain HTML and Motion and scroll animation, text animation and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Swiss Design Agency Portfolio website template for a client or a business?
 The Swiss Design Agency Portfolio website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

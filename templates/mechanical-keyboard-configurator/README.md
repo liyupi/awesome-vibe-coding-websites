@@ -16,7 +16,7 @@ A build can be saved on the device or shared in a link that reconstructs the sam
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
-| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
 | Stack | React 19 + Vite + Vanilla CSS + Three.js |
 | Pages | 1 |

@@ -2,7 +2,7 @@
 
 > Interactive 3D 4-layer PCB visualizer with immersion-gold traces, stackup explode slider, thermal heatmap and BOM sheet export.
 
-<a href="https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-pcb-circuit-board-inspector/f00d754d-573f-42c4-a89b-d8935cad6e6c/webp.9b3efc19f3.webp" width="100%" alt="3D PCB Circuit Board Inspector — Interactive 3D 4-Layer PCB &amp; Thermal Lab built by Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-pcb-circuit-board-inspector/81ceaef2-947e-4ba5-90d4-85b989b1a048/webp.0fa92da771.webp" width="100%" alt="3D PCB Circuit Board Inspector — Interactive 3D 4-Layer PCB &amp; Thermal Lab built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -11,18 +11,23 @@ A precision dark-hardware Three.js 4-layer printed circuit board inspector and r
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Dashboard](../../types/dashboard.md), [Interactive Explainer](../../types/explainer.md) |
-| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Site type | [Interactive Explainer](../../types/explainer.md), [Dashboard](../../types/dashboard.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?case=81ceaef2-947e-4ba5-90d4-85b989b1a048&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-pcb-circuit-board-inspector/81ceaef2-947e-4ba5-90d4-85b989b1a048/shot_desktop.88c99fbe81.webp" width="100%" alt="3D PCB Circuit Board Inspector — Kanso Robotics — Motor Driver PCB v2, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Kanso Robotics — Motor Driver PCB v2</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?case=81ceaef2-947e-4ba5-90d4-85b989b1a048&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?case=f00d754d-573f-42c4-a89b-d8935cad6e6c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-pcb-circuit-board-inspector/f00d754d-573f-42c4-a89b-d8935cad6e6c/shot_desktop.b4cfbd3d0c.webp" width="100%" alt="3D PCB Circuit Board Inspector — TraceCore — Edge AI Compute Board R4, built by Claude Fable 5.2 in Claude Code"></a><br>
 <b>TraceCore — Edge AI Compute Board R4</b><br>
@@ -50,36 +55,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A robotics startup: set [BRAND] to your company, [BOARD_MODEL] to your compute board, and swap the ten BOM components for your own SoC, connectors and inductors.
-- An IoT hardware team: keep the thermal heatmap but retune the Compute Load range and component wattages to match your sensor node's real power envelope.
-- An embedded systems course: use the stackup explode slider and clickable pinout diagrams as a teaching aid, relabeling L1 to L4 with your own layer notes.
-- A hardware investor deck: export the fabrication spec card with your board render and BOM table, then drop the PNG into a pitch page or PDF.
+- A robotics startup: set BRAND and BOARD_MODEL to your motor controller, then replace the BOM components with your real SoC, drivers and connectors.
+- An embedded systems course: keep the stackup explode slider and thermal mode, and rewrite the silkscreen and BOM labels as teaching callouts for students.
+- An IoT hardware team: change BOARD_SPEC to your antenna stackup and swap the RF shield BOM entry for your radio module and certification notes.
+- A hardware investor deck: set CITY to your lab location and export the 2400x1350 Fabrication Spec Card PNG to show board complexity and BOM cost at a glance.
 
 ## FAQ
 
-### What can I actually do with the 3D PCB Circuit Board Inspector template?
-The 3D PCB Circuit Board Inspector template gives you an orbitable Three.js circuit board with a QFN microcontroller SoC, USB-C receptacle, power inductors, a crystal oscillator, SMD passives and gold mounting holes. You scrub the 0-100% 4-Layer PCB Stackup Explode Slider to separate L1 Signal, L2 Ground Plane, L3 Power Plane and L4 Bottom Copper, toggle Thermal Heatmap Mode with a live Compute Load slider, click any IC to read its pinout, temperature and BOM unit pricing, switch five solder-mask colors, and export a high-DPI 3D plus BOM Fabrication Spec Card PNG offline.
+### How do I add a thermal heatmap to a PCB visualizer built with AI?
+The 3D PCB Circuit Board Inspector template ships with a Thermal Heatmap Mode driven by a live Compute Load slider that runs from 1W to 18W and maps to a 28°C to 78°C infrared readout. To adapt it, open the content file, edit each component's wattage and thermal resistance, and the heatmap texture recalculates in the browser. You do not need any backend or external API.
 
-### How do I change the brand name and board model on the 3D PCB template?
-Set the [BRAND], [BOARD_MODEL], [BOARD_SPEC] and [CITY] values in the content file, then rewrite every headline, label and silkscreen legend so the copy matches your hardware. The defaults are TraceCore, EdgeCore R4, 4-Layer FR-4 · ENIG Gold · 1.6mm and Austin. The board legend, telemetry bar and exported fabrication card all read from those values, so one edit updates the 3D scene and the PNG spec sheet together.
+### What does the 4-layer stackup explode slider actually show?
+The 4-Layer PCB Stackup Explode Slider separates the board from 0 to 100 percent into L1 Signal, L2 Ground Plane, L3 Power Plane and L4 Bottom Copper. Each layer is a procedural texture with its own copper pour and silkscreen detail, so you can show signal routing, ground and split power rails in one view. This is useful for teaching hardware or walking investors through a board design.
 
-### Can I use the 3D PCB Circuit Board Inspector for a client hardware project?
-Commercial and client use of the 3D PCB Circuit Board Inspector requires Pro. The template is a Pro template, so its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. If you are building a product page for a hardware startup or an investor showcase, use Pro.
+### Can I export the 3D board render and BOM as an image?
+The 3D PCB Circuit Board Inspector template exports a 2400x1350 Fabrication Spec and BOM Card PNG entirely offline. The card combines the captured 3D board render, a layer stackup callout, the thermal peak readout and a structured BOM table with unit pricing. You can hand the PNG to a fab house, paste it into a deck or attach it to a hardware review. No server or external service is involved.
 
-### How does the thermal heatmap and BOM export work on this PCB inspector?
-Thermal Heatmap Mode is driven by a live Compute Load slider that runs from 1W to 18W and maps to a 28°C to 78°C infrared readout, computed from each component's wattage and thermal resistance. Clicking a component shows its reference designator, pinout diagram, temperature and BOM unit cost. The export button combines the captured 3D render, a layer stackup callout, the thermal peak and a structured BOM table into a 2400x1350 PNG, generated offline with no server.
+### How do I use the 3D PCB Circuit Board Inspector template for a client hardware project?
+Commercial and client use of the 3D PCB Circuit Board Inspector template requires a Pro membership. Pro members get the full prompt and the source code of the demos. Set BRAND to the client's hardware company, BOARD_MODEL to their board code, BOARD_SPEC to their stackup and finish, and CITY to their engineering location, then rewrite the headlines and component BOM entries to match their real board.
 
-### Which AI coding agent should I use to build a 3D circuit board visualizer?
-The live TraceCore — Edge AI Compute Board R4 demo of the 3D PCB Circuit Board Inspector was built with Claude Fable 5.2 in Claude Code. The prompt is written for an AI coding agent that can run a Vite, React, TypeScript, Tailwind CSS and Three.js project, so agents such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI can follow it. Model comparison pages on VibeFather show which models built which demos.
+### Can Claude Code or Codex build this PCB inspector from the prompt?
+Two demos of the 3D PCB Circuit Board Inspector were built from the same published prompt: TraceCore — Edge AI Compute Board R4 by Claude Fable 5.2 in Claude Code, and Kanso Robotics — Motor Driver PCB v2 by GPT-6.3 Astra in Codex. You can run the prompt in either tool or another coding agent, then compare the results. The template page links to model comparison pages if you want to see how other builds turned out.
 
 ### How do I build a 3D PCB circuit board inspector website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-pcb-circuit-board-inspector, replace [BRAND], [BOARD_MODEL], [BOARD_SPEC] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-pcb-circuit-board-inspector, replace [BRAND], [BOARD_MODEL], [BOARD_SPEC] and [CITY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D PCB Circuit Board Inspector website template demo?
-The TraceCore — Edge AI Compute Board R4 case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
+The Kanso Robotics — Motor Driver PCB v2 case was built by GPT-6.3 Astra in Codex; the TraceCore — Edge AI Compute Board R4 case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D PCB Circuit Board Inspector website template use?
-3D PCB Circuit Board Inspector is a single-page website template tailored for teaching & explaining and data & metrics, built with React, Tailwind CSS and Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D PCB Circuit Board Inspector is a single-page website template tailored for teaching & explaining and data & metrics, built with Tailwind CSS, React and Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D PCB Circuit Board Inspector website template free to use?
 3D PCB Circuit Board Inspector is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

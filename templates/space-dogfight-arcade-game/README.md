@@ -16,7 +16,7 @@ Developers and indie hackers can change six variables: squadron, call sign, sect
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Browser Game](../../types/game.md) |
-| Style | [Dark](../../styles/dark.md), [Glass](../../styles/glass.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Glass](../../styles/glass.md) |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + TypeScript + three.js + Tailwind CSS 3.4 + three |
 | Pages | 1 |

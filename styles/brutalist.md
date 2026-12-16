@@ -2,7 +2,7 @@
 
 > Raw, loud layouts: hard borders, system fonts or heavy grotesques, visible structure and no polish for its own sake.
 
-20 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/brutalist?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
+21 templates, each with a live demo, the exact prompt and a DESIGN.md. [See them live on VibeFather →](https://vibefather.ai/tags/brutalist?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles)
 
 <table>
 <tr>
@@ -77,16 +77,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-apparel-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-apparel-mockup-studio/57f3261f-61f5-4040-a7ca-f8214e99092c/shot_desktop.1c6b13f33e.webp" width="100%" alt="3D Apparel Mockup Studio website template — live demo built by GPT-6.3 Astra and Claude Fable 5.2"></a><br>
+<b><a href="../templates/3d-apparel-mockup-studio">3D Apparel Mockup Studio</a></b> <sup>PRO</sup><br>
+<sub>Interactive 3D hoodie, tee, cap and tote mockup studio with procedural fabric PBR, live artwork decals and offline 2x PNG export.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/3d-apparel-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-apparel-mockup-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/flash-sale-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/flash-sale-landing-page/c4bf71ee-4b86-47cf-97cf-7ff5855e5f65/shot_desktop.fab85b1df2.webp" width="100%" alt="Flash Sale Landing Page website template — live demo built by GLM-5.4 and Kimi K3.1 Pro"></a><br>
 <b><a href="../templates/flash-sale-landing-page">Flash Sale Landing Page</a></b><br>
 <sub>Evergreen homeware sale page with a countdown, tiered discounts, deal cards, a bundle builder and a gift guide.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/flash-sale-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/flash-sale-landing-page/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-apparel-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-apparel-mockup-studio/51904bbe-7274-4f07-a6ad-46c11dac2a02/shot_desktop.e4c77bee77.webp" width="100%" alt="3D Apparel Mockup Studio website template — live demo built by Claude Fable 5.2"></a><br>
-<b><a href="../templates/3d-apparel-mockup-studio">3D Apparel Mockup Studio</a></b> <sup>PRO</sup><br>
-<sub>Interactive 3D hoodie, tee, cap and tote mockup studio with procedural fabric PBR, live artwork decals and offline 2x PNG export.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/3d-apparel-mockup-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-apparel-mockup-studio/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -97,18 +97,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/indie-record-label-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/indie-record-label-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-contemporary-sculpture-museum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-contemporary-sculpture-museum/d538b18a-f79d-4320-a41e-a06199315384/shot_desktop.b4000a4696.webp" width="100%" alt="3D Contemporary Sculpture Museum website template — live demo built by Claude Fable 5.2"></a><br>
-<b><a href="../templates/3d-contemporary-sculpture-museum">3D Contemporary Sculpture Museum</a></b> <sup>PRO</sup><br>
-<sub>Walkable sunlit Three.js brutalist travertine sculpture pavilion with 5 kinetic 3D installations, skylight moods and guided tour.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/3d-contemporary-sculpture-museum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-contemporary-sculpture-museum/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/startup-waitlist-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/startup-waitlist-landing-page/25bc60c6-da2f-46f8-a17b-df524aba8514/shot_desktop.75cd790a66.webp" width="100%" alt="Startup Waitlist Landing Page website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
 <b><a href="../templates/startup-waitlist-landing-page">Startup Waitlist Landing Page</a></b><br>
 <sub>Minimal waitlist page with an email capture, a queue-position counter, a referral mock and a short FAQ.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/startup-waitlist-landing-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/startup-waitlist-landing-page/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-contemporary-sculpture-museum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/3d-contemporary-sculpture-museum/33dfe3f8-af69-4e06-a76a-12cf99607b40/shot_desktop.df572efedc.webp" width="100%" alt="3D Contemporary Sculpture Museum website template — live demo built by GPT-6.3 Astra and Claude Fable 5.2"></a><br>
+<b><a href="../templates/3d-contemporary-sculpture-museum">3D Contemporary Sculpture Museum</a></b> <sup>PRO</sup><br>
+<sub>Walkable sunlit Three.js brutalist travertine sculpture pavilion with 5 kinetic 3D installations, skylight moods and guided tour.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/3d-contemporary-sculpture-museum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/3d-contemporary-sculpture-museum/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/climbing-gym-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/climbing-gym-website/73d4bbe0-4d48-4b1b-9812-e7686eb62006/shot_desktop.9fc33a5dca.webp" width="100%" alt="Climbing Gym Website website template — live demo built by DeepSeek V4.1 Flash and GLM-5.3"></a><br>
@@ -119,10 +119,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/kinetic-spatial-design-agency/c00e8dda-269d-485b-885f-1d7c586e5815/shot_desktop.f9f5c85d4e.webp" width="100%" alt="Kinetic Spatial Design Agency website template — live demo built by Claude Fable 5.2"></a><br>
+<a href="https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/kinetic-spatial-design-agency/39e7ff00-89a7-467c-b583-e097e84bd62e/shot_desktop.9756d6e7db.webp" width="100%" alt="Kinetic Spatial Design Agency website template — live demo built by GPT-6.3 Astra and Claude Fable 5.2"></a><br>
 <b><a href="../templates/kinetic-spatial-design-agency">Kinetic Spatial Design Agency</a></b> <sup>PRO</sup><br>
 <sub>Swiss-brutalist creative agency showcase with kinetic glass-grid hero, cursor previews, playable showreel and monograph drawer.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/kinetic-spatial-design-agency/prompt.md">Prompt</a></sub>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/kinetic-spatial-design-agency/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/tactile-audio-hardware-launch-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tactile-audio-hardware-launch-page/5601c88a-abca-4f98-a878-6590a3e3043d/shot_desktop.32f27f8607.webp" width="100%" alt="Tactile Audio Hardware Launch Page website template — live demo built by Gemini 4 Neon, Kimi K3.1 Pro and Claude Opus 5.5"></a><br>
@@ -138,6 +138,14 @@
 <sub>Interactive annual recap poster &amp; 5-slide story generator with 3 presets, 4 art themes and native 2x Canvas PNG export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/year-in-review-data-card-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/year-in-review-data-card-generator/prompt.md">Prompt</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/kinetic-lyric-quote-reel-studio/8377f703-680b-444b-a0be-0617778228dc/shot_desktop.7970370be6.webp" width="100%" alt="Kinetic Lyric Quote Reel Studio website template — live demo built by GPT-6.3 Astra"></a><br>
+<b><a href="../templates/kinetic-lyric-quote-reel-studio">Kinetic Lyric Quote Reel Studio</a></b> <sup>PRO</sup><br>
+<sub>Beat-synced kinetic typography lyric &amp; spoken-quote video studio with 6 word choreographies, 6 editorial aesthetics, BPM synth and WebM.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/kinetic-lyric-quote-reel-studio/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/event-sponsorship-prospectus-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/event-sponsorship-prospectus-deck/230c18f4-d181-42a5-b11b-e95720282be8/shot_desktop.6b7f25e619.webp" width="100%" alt="Event Sponsorship Prospectus Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/event-sponsorship-prospectus-deck">Event Sponsorship Prospectus Deck</a></b><br>

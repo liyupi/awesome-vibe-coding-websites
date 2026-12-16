@@ -91,7 +91,7 @@ Copy the prompt from this page or run npx vibefather add 3d-portal-worlds-journe
 The Ambient visuals studio case was built by Claude Fable 5.2 in Claude Code; the Sleep scenes app case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Portal Worlds Journey website template use?
-3D Portal Worlds Journey is a single-page website template tailored for showcasing work and fun & play, built with Plain HTML and Three.js and page transitions, generative / canvas and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Portal Worlds Journey is a single-page website template tailored for fun & play and showcasing work, built with Plain HTML and Three.js and page transitions, generative / canvas and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the 3D Portal Worlds Journey website template for a client or a business?
 The 3D Portal Worlds Journey website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

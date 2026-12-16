@@ -12,7 +12,7 @@ A tactile, precision-machined boutique mechanical keyboard atelier flagship anch
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
-| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add custom-mecha
 The Fuge Foundry — Brass 65% Board case was built by GPT-6.2 Sol in Codex; the Taktil Works — Kerno-65 Atelier case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Custom Mechanical Keyboard Atelier website template use?
-Custom Mechanical Keyboard Atelier is a single-page website template tailored for product launches and online store, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Custom Mechanical Keyboard Atelier is a single-page website template tailored for product launches and online store, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Custom Mechanical Keyboard Atelier website template free to use?
 Custom Mechanical Keyboard Atelier is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -104,7 +104,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add habit-tracke
 The Habit tracker app case was built by MiniMax M4 in MiniMax Code; the Habit tracker app case was built by Gemini 4 Carbon in Cursor; the Habit tracker app case was built by Kimi K3.1 Pro in Kimi Code; the Habit tracker app case was built by Claude Opus 5.5 in Cursor; the Plant-care reminder app case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Habit Tracker App Landing Page website template use?
-Habit Tracker App Landing Page is a single-page website template tailored for product launches and health, built with React, Tailwind CSS and Motion and scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Habit Tracker App Landing Page is a single-page website template tailored for product launches and health, built with Tailwind CSS, React and Motion and scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Habit Tracker App Landing Page website template free to use?
 Habit Tracker App Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

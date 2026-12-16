@@ -99,7 +99,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ux-designer-
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Healthcare UX portfolio case was built by Kimi K3.1 Pro in Kimi Code; the Climate UX portfolio case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the UX Designer Case Study Portfolio website template use?
-UX Designer Case Study Portfolio is a 4-page website template tailored for showcasing work and personal branding, built with React, Tailwind CSS and Motion and scroll animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+UX Designer Case Study Portfolio is a 4-page website template tailored for personal branding and showcasing work, built with Tailwind CSS, React and Motion and scroll animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the UX Designer Case Study Portfolio website template free to use?
 UX Designer Case Study Portfolio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

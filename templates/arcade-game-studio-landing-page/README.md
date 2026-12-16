@@ -96,7 +96,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add arcade-game-
 The Retro arcade bar case was built by Gemini 4 Carbon in Cursor; the Indie game studio case was built by Kimi K3.1 Pro in Kimi Code; the Indie game studio case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Arcade Game Studio Landing Page website template use?
-Arcade Game Studio Landing Page is a single-page website template tailored for product launches and fun & play, built with Plain HTML and text animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Arcade Game Studio Landing Page is a single-page website template tailored for fun & play and product launches, built with Plain HTML and text animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Arcade Game Studio Landing Page website template free to use?
 Arcade Game Studio Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -4,7 +4,7 @@
 
 [See them live on VibeFather →](https://vibefather.ai/models/gpt-6-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
-**Compare GPT-6 Astra with:** [GLM-5.4](../compare/glm-5-4-vs-gpt-6-astra.md) <sub>7</sub> · [MiniMax M4](../compare/gpt-6-astra-vs-minimax-m4.md) <sub>6</sub> · [Gemini 4 Carbon](../compare/gemini-4-carbon-vs-gpt-6-astra.md) <sub>5</sub> · [Gemini 4 Neon](../compare/gemini-4-neon-vs-gpt-6-astra.md) <sub>5</sub> · [Kimi K3.1 Pro](../compare/gpt-6-astra-vs-kimi-k3-1-pro.md) <sub>5</sub> · [Claude Opus 5.5](../compare/claude-opus-5-5-vs-gpt-6-astra.md) <sub>5</sub> · [Claude Sonnet 5.5](../compare/claude-sonnet-5-5-vs-gpt-6-astra.md) <sub>4</sub> · [GPT-6.2 Sol](../compare/gpt-6-2-sol-vs-gpt-6-astra.md) <sub>1</sub>
+**Compare GPT-6 Astra with:** [GLM-5.4](../compare/glm-5-4-vs-gpt-6-astra.md) <sub>7</sub> · [MiniMax M4](../compare/gpt-6-astra-vs-minimax-m4.md) <sub>6</sub> · [Gemini 4 Carbon](../compare/gemini-4-carbon-vs-gpt-6-astra.md) <sub>5</sub> · [Gemini 4 Neon](../compare/gemini-4-neon-vs-gpt-6-astra.md) <sub>5</sub> · [Kimi K3.1 Pro](../compare/gpt-6-astra-vs-kimi-k3-1-pro.md) <sub>5</sub> · [Claude Opus 5.5](../compare/claude-opus-5-5-vs-gpt-6-astra.md) <sub>5</sub> · [Claude Sonnet 5.5](../compare/claude-sonnet-5-5-vs-gpt-6-astra.md) <sub>4</sub> · [GPT-6.3 Astra](../compare/gpt-6-3-astra-vs-gpt-6-astra.md) <sub>1</sub> · [GPT-6.2 Sol](../compare/gpt-6-2-sol-vs-gpt-6-astra.md) <sub>1</sub>
 
 <table>
 <tr>
@@ -45,14 +45,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/ai-chat-app-interface?case=6cdb20c1-747e-447d-a561-fcb45ab185ff&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/ai-chat-app-interface/6cdb20c1-747e-447d-a561-fcb45ab185ff/shot_desktop.be7f4cf469.webp" width="100%" alt="AI Chat App Interface built by GPT-6 Astra in Codex"></a><br>
-<b><a href="../templates/ai-chat-app-interface">AI Chat App Interface</a></b> <sup>PRO</sup><br>
-<sub>Product studio assistant · Codex · <a href="https://vibefather.ai/templates/ai-chat-app-interface?case=6cdb20c1-747e-447d-a561-fcb45ab185ff&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ai-tools-directory-website?case=83a6661d-9e30-4bee-b47a-ebeea56efd3b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/ai-tools-directory-website/83a6661d-9e30-4bee-b47a-ebeea56efd3b/shot_desktop.e0d3337848.webp" width="100%" alt="AI Tools Directory Website built by GPT-6 Astra in Codex"></a><br>
 <b><a href="../templates/ai-tools-directory-website">AI Tools Directory Website</a></b><br>
 <sub>Independent AI tools · Codex · <a href="https://vibefather.ai/templates/ai-tools-directory-website?case=83a6661d-9e30-4bee-b47a-ebeea56efd3b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/ai-chat-app-interface?case=6cdb20c1-747e-447d-a561-fcb45ab185ff&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/ai-chat-app-interface/6cdb20c1-747e-447d-a561-fcb45ab185ff/shot_desktop.be7f4cf469.webp" width="100%" alt="AI Chat App Interface built by GPT-6 Astra in Codex"></a><br>
+<b><a href="../templates/ai-chat-app-interface">AI Chat App Interface</a></b> <sup>PRO</sup><br>
+<sub>Product studio assistant · Codex · <a href="https://vibefather.ai/templates/ai-chat-app-interface?case=6cdb20c1-747e-447d-a561-fcb45ab185ff&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>

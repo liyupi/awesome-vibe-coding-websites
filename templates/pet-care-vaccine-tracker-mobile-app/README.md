@@ -13,7 +13,7 @@ A warm, responsive mobile-first pet health record and daily care companion PWA (
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [Mobile App](../../types/mobile-app.md) |
 | Style | [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md), [Clean](../../styles/clean.md) |
-| Effects | Custom SVG, Micro-interactions, Mobile PWA |
+| Effects | Micro-interactions, Custom SVG, Mobile PWA |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add pet-care-vaccine-tracke
 The KindredPaws — Household Pet Wellness PWA case was built by MiniMax M4 in MiniMax Code; the PawLedger — Multi-Pet Vaccine & Care App case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Pet Care Vaccine Tracker Mobile App template use?
-Pet Care Vaccine Tracker Mobile App is a single-page website template tailored for track habits and manage data, built with React, Tailwind CSS and Vite and custom svg, micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Pet Care Vaccine Tracker Mobile App is a single-page website template tailored for track habits and manage data, built with Tailwind CSS, React and Vite and micro-interactions, custom svg and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Pet Care Vaccine Tracker Mobile App template for a client or a business?
 The Pet Care Vaccine Tracker Mobile App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

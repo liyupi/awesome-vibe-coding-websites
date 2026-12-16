@@ -95,7 +95,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add smart-home-p
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Renters security kit case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Smart home starter kit case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Smart Home Product Landing Page website template use?
-Smart Home Product Landing Page is a single-page website template tailored for product launches and lead generation, built with React, Tailwind CSS and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Smart Home Product Landing Page is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Smart Home Product Landing Page website template free to use?
 Smart Home Product Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

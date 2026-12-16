@@ -12,7 +12,7 @@ Editorial Magazine Pitch Deck is a visually expressive 12-slide presentation tem
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Portfolio](../../types/portfolio.md), [Slide Deck](../../types/slides.md) |
-| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
+| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md) |
 | Effects | Page Transitions, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add editorial-ma
 The Architectural furniture launch case was built by GPT-6.2 Sol in Codex; the Luxury scent & object campaign case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Editorial Magazine Pitch Deck template use?
-Editorial Magazine Pitch Deck is a single-page website template tailored for showcase and launch, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Editorial Magazine Pitch Deck is a single-page website template tailored for showcase and launch, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Editorial Magazine Pitch Deck template free to use?
 Editorial Magazine Pitch Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

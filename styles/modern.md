@@ -35,16 +35,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/photonic-ai-interconnect-chip-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/photonic-ai-interconnect-chip-deck/af0ee2e9-eb55-4663-a8ba-f9ecc7d8ffb9/shot_desktop.84c05b6304.webp" width="100%" alt="Photonic AI Interconnect Chip Deck website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/photonic-ai-interconnect-chip-deck">Photonic AI Interconnect Chip Deck</a></b> <sup>PRO</sup><br>
-<sub>16:9 silicon-photonics AI interconnect Series B deck with cluster power simulator, waveguide die SVG, and foundry yield tracker.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/photonic-ai-interconnect-chip-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/photonic-ai-interconnect-chip-deck/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/commercial-evtol-air-taxi-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/commercial-evtol-air-taxi-pitch-deck/84001253-34d9-4c06-b80c-01e10cdd8bee/shot_desktop.0b36b8a1e1.webp" width="100%" alt="Commercial eVTOL Air Taxi Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/commercial-evtol-air-taxi-pitch-deck">Commercial eVTOL Air Taxi Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>16:9 aerospace eVTOL air-taxi Series C deck with interactive vertiport route map, range-turnaround simulator, and dBA chart.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/commercial-evtol-air-taxi-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/commercial-evtol-air-taxi-pitch-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/photonic-ai-interconnect-chip-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/photonic-ai-interconnect-chip-deck/af0ee2e9-eb55-4663-a8ba-f9ecc7d8ffb9/shot_desktop.84c05b6304.webp" width="100%" alt="Photonic AI Interconnect Chip Deck website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/photonic-ai-interconnect-chip-deck">Photonic AI Interconnect Chip Deck</a></b> <sup>PRO</sup><br>
+<sub>16:9 silicon-photonics AI interconnect Series B deck with cluster power simulator, waveguide die SVG, and foundry yield tracker.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/photonic-ai-interconnect-chip-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/photonic-ai-interconnect-chip-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

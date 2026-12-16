@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add dexterous-ta
 The KinetiGrip — 20-DOF Dexterous Tactile Hand case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Dexterous Tactile Robot Hand Deck template use?
-Dexterous Tactile Robot Hand Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Dexterous Tactile Robot Hand Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Dexterous Tactile Robot Hand Deck template free to use?
 Dexterous Tactile Robot Hand Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

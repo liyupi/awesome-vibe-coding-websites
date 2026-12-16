@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add product-feat
 The MatrixCraft — Launch Comparison Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Product Feature Comparison Card Studio website template use?
-Product Feature Comparison Card Studio is a single-page website template tailored for creative tool and marketing, built with React, Tailwind CSS, Vite and Canvas and live preview and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Product Feature Comparison Card Studio is a single-page website template tailored for creative tool and marketing, built with Tailwind CSS, React, Vite and Canvas and live preview and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Product Feature Comparison Card Studio website template free to use?
 Product Feature Comparison Card Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

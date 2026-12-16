@@ -1,0 +1,36 @@
+# 3D Hardcover Book Trailer Studio
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+Build an extraordinarily tactile, sunlit Three.js 3D Hardcover Book Trailer Studio for [STUDIO_NAME], preloaded with the flagship architectural monograph '[BOOK_TITLE]' by '[BOOK_AUTHOR]' ('[EDITION_SPEC]'). Stage the book inside a serene sunlit gallery photography studio (`#EFECE6` warm gallery studio limestone light OR selectable Dark Editorial Obsidian lighting, resting gracefully on a beveled travertine stone plinth with crisp soft shadow cast by architectural window light): (1) **Photorealistic Procedural 3D Hardcover Book** — woven bookcloth linen bump/roughness `CanvasTexture`, thick beveled front & back boards, curved spine with subtle raised ribs & spine title stamping, finely striated off-white stacked page block, woven cloth headband, satin bookmark ribbon peeking from the bottom edge, and high-resolution dynamic **`CanvasTexture` Cover & Metallic Foil Map** (`Gold Foil`, `Brushed Silver`, `Warm Copper`, `Blind Deboss Ink`) that catches real directional specular light glints as the camera orbits!; (2) **Genuine Vertex-Curved 3D Page-Turning Spreads** — clicking Play (or scrubbing the `Open / Page Turn` timeline) smoothly lifts the hinged front hardcover open and curves 4 subdivided flexible 3D paper leaves organically through graceful arcs, revealing 4 richly typeset procedural interior editorial spreads (Title & Epigraph spread, Architectural Grid Essay spread, Full-Bleed Geometric Color-Plate spread, Index & Colophon spread) rendered sharp onto high-DPI dynamic textures; (3) **5 Complete Book Edition Presets (Zero Real Authors/Publishers/Years!)** — `Monolith & Light` (Forest Linen + Gold Foil architecture monograph), `Salt & Hearth` (Terracotta Cloth + Cream Foil culinary essays), `Grid & Rhythm` (Swiss Ivory + Vermilion Ink design manual), `Orbital Meridian` (Midnight Navy + Silver Foil literary sci-fi), and `Quiet Horizons` (Warm Sand + Copper Foil coastal photography annual); (4) **Live Cover & Studio Customizer** — edit Book Title, Subtitle, Author Name, Cloth Binding Color, Foil Finish, Studio Lighting Mood (`Gallery Daylight`, `Golden Window Beam`, `Obsidian Luxury`), and Spine Thickness (`240–480 pages`); (5) **Automated 18s Commercial Trailer Choreography & Free Orbit** — smooth director spline timeline (`00:00 Pedestal Hero Glint → 00:05 Cover Foil Macro → 00:08 Smooth Cover Open → 00:11 Curved Spread Page Turns → 00:15 Closing Hover Lock-Up`), plus full OrbitControls + manual `Book Open %` slider when paused; (6) **Tactile Page-Rustle Foley & Warm Piano (Web Audio)** — realistic filtered-noise crisp paper-turn rustle synchronized precisely to each curved 3D page flip over gentle warm piano chords; and (7) **Real Offline Export** — genuine `MediaRecorder` `.webm` commercial book trailer (visuals + audio!) + 2x Studio Book Mockup `.png` (including clean Transparent-Background Mockup option!).
+
+- Audience: Authors, design studios, independent publishers, digital product/ebook creators, and creative marketers.
+- Goal: Deliver a luxury gallery-grade 3D book trailer and mockup engine where visitors type their own book title, watch metallic foil catch the light as curved 3D pages flip open, and export a real WebM trailer or 2x mockup PNG.
+- Tone: Tactile Swiss bookbinding luxury: warm daylight limestone, crisp woven linen grain, glinting foil, effortless editorial grace.
+
+## Stack
+- Framework: Vite 5 + React 18 + TypeScript
+- Styling: Tailwind CSS 3.4
+- Libraries: three (MIT), @types/three (MIT), lucide-react (ISC), @fontsource/cormorant-garamond (OFL-1.1), @fontsource/inter (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './' and build: { sourcemap: false }.
+  - Bundle @fontsource/cormorant-garamond (500, 600, 700), @fontsource/inter (400, 500, 600), and @fontsource/jetbrains-mono (400, 500) locally in src/main.tsx.
+  - Architect 14+ modular TypeScript files across src/book/ (linenTexture.ts procedural woven bookcloth bump/roughness & travertine stone textures, coverCanvas.ts high-DPI dynamic front/spine/back cover + specular metalness foil map generator, spreadCanvas.ts 4 distinct richly typeset interior editorial spreads, pageTurner.ts subdivided Three.js BufferGeometry vertex-bending page-turn deformation solver, bookMesh.ts hinged hardcover boards, curved spine, page block, ribbon bookmark & pedestal, bookEngine.ts Three.js studio lighting, soft shadows, 18s trailer camera choreography & OrbitControls), src/audio/ (paperPianoAudio.ts Web Audio crisp paper-turn rustle foley + warm piano chords with MediaStreamDestination), src/presets/ (editions.ts 5 complete hardcover editions), src/exporters/ (webmExporter.ts), and src/components/ (TopBar.tsx, BookStage.tsx, EditionInspector.tsx, TrailerTimeline.tsx, ExportModal.tsx).
+  - Open pre-composed at a luminous, ultra-luxury gallery hero angle (t=2.4s OR t=9.8s half-open/hero pedestal angle where the woven Forest Linen cover with gleaming Gold Foil 'MONOLITH & LIGHT' typography AND sculpted travertine plinth shine dramatically in warm architectural light!) so the first QA screenshot looks like a real print studio shoot!
+  - Verify all 5 book editions, live title/author/cloth/foil editing, curved 3D page-turn animation across spreads, all 3 studio lighting moods, Orbit vs Trailer mode, and Export modal at 1440x900, 1920x1080, and 390x844 mobile in Playwright.
+
+## Variables
+- [STUDIO_NAME] — Book studio name (default: "FolioReel"). Invented 3D book trailer studio name
+- [BOOK_TITLE] — Default book title (default: "MONOLITH & LIGHT"). Cover display title stamped in foil
+- [BOOK_AUTHOR] — Default author credit (default: "CLARA VANCE · ARCHITECTURAL ESSAYS"). Cover author and genre line
+- [EDITION_SPEC] — Binding capability tag (default: "Linen Hardcover · 3D Page Turns"). Book format badge
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/3d-hardcover-book-trailer-studio in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/3d-hardcover-book-trailer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/3d-hardcover-book-trailer-studio · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

@@ -2,7 +2,7 @@
 
 > Fly through a 3D solar system, flip to true scale and watch the planets vanish into the dark.
 
-<a href="https://vibefather.ai/templates/solar-system-3d-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/2458a5d9-5c88-4671-ac54-d4f335a30bea/webp.c52aae3e75.webp" width="100%" alt="Solar System 3D Explainer — 3D Solar System Explainer with Scroll Tour built by MiniMax M4, GLM-5.4, Gemini 4 Carbon, Kimi K3.1 Pro, Claude Opus 5.5, GPT-6 Astra and Claude Sonnet 5.5"></a>
+<a href="https://vibefather.ai/templates/solar-system-3d-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/6fb90e85-0d48-4336-a829-ab0bd4186f9a/webp.9bf3e53334.webp" width="100%" alt="Solar System 3D Explainer — 3D Solar System Explainer with Scroll Tour built by GPT-6.3 Astra, MiniMax M4, GLM-5.4, Gemini 4 Carbon, Kimi K3.1 Pro, Claude Opus 5.5, GPT-6 Astra and Claude Sonnet 5.5"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/solar-system-3d-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,11 +16,11 @@ It suits science teachers, museums, planetariums, science publishers and develop
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
-| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
 | Effects | Scroll Animation, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + vanilla TypeScript + three.js + Tailwind CSS 3.4 + three + gsap + lucide |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6 Astra](../../models/gpt-6-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6 Astra](../../models/gpt-6-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/solar-system-3d-explainer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -28,41 +28,46 @@ It suits science teachers, museums, planetariums, science publishers and develop
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=6fb90e85-0d48-4336-a829-ab0bd4186f9a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/6fb90e85-0d48-4336-a829-ab0bd4186f9a/shot_desktop.5b56771e38.webp" width="100%" alt="Solar System 3D Explainer — GPT-6.3 Astra — 3D Solar System, built by GPT-6.3 Astra in Codex"></a><br>
+<b>GPT-6.3 Astra — 3D Solar System</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=6fb90e85-0d48-4336-a829-ab0bd4186f9a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=2458a5d9-5c88-4671-ac54-d4f335a30bea&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/2458a5d9-5c88-4671-ac54-d4f335a30bea/shot_desktop.4779107816.webp" width="100%" alt="Solar System 3D Explainer — The Solar System, built by MiniMax M4 in MiniMax Code"></a><br>
 <b>The Solar System</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=2458a5d9-5c88-4671-ac54-d4f335a30bea&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=b81ab903-7e4c-4f47-8f5e-35b9eba251d5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/b81ab903-7e4c-4f47-8f5e-35b9eba251d5/shot_desktop.877cdf65ca.webp" width="100%" alt="Solar System 3D Explainer — The Solar System, built by GLM-5.4 in ZCode"></a><br>
 <b>The Solar System</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=b81ab903-7e4c-4f47-8f5e-35b9eba251d5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=90fb5510-12de-4417-8ec4-9cb119db17d9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/90fb5510-12de-4417-8ec4-9cb119db17d9/shot_desktop.90dc4ecc64.webp" width="100%" alt="Solar System 3D Explainer — The Solar System, built by Gemini 4 Carbon in Cursor"></a><br>
 <b>The Solar System</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Carbon in Cursor · <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=90fb5510-12de-4417-8ec4-9cb119db17d9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=951d56f8-a76d-433a-a592-471d3d693ba6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/951d56f8-a76d-433a-a592-471d3d693ba6/shot_desktop.af7df2d87f.webp" width="100%" alt="Solar System 3D Explainer — A red dwarf's seven planets, built by Kimi K3.1 Pro in Kimi Code"></a><br>
 <b>A red dwarf's seven planets</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro in Kimi Code · <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=951d56f8-a76d-433a-a592-471d3d693ba6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=11049830-8ae2-40ca-a87d-b6af68c8820b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/11049830-8ae2-40ca-a87d-b6af68c8820b/shot_desktop.72d6d6d017.webp" width="100%" alt="Solar System 3D Explainer — The Solar System, built by Claude Opus 5.5 in Claude Code"></a><br>
 <b>The Solar System</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 in Claude Code · <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=11049830-8ae2-40ca-a87d-b6af68c8820b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=afeec784-5e8a-4169-9110-820e2908e1cb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/afeec784-5e8a-4169-9110-820e2908e1cb/shot_desktop.5f7f3ea3d4.webp" width="100%" alt="Solar System 3D Explainer — The Solar System, built by GPT-6 Astra in Codex"></a><br>
 <b>The Solar System</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6 Astra in Codex · <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=afeec784-5e8a-4169-9110-820e2908e1cb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/solar-system-3d-explainer?case=248f7a6f-7d72-46f6-bf19-a842a2442f20&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/248f7a6f-7d72-46f6-bf19-a842a2442f20/shot_desktop.f66964e52f.webp" width="100%" alt="Solar System 3D Explainer — A red dwarf's seven planets, built by Claude Sonnet 5.5 in Claude Code"></a><br>
 <b>A red dwarf's seven planets</b><br>
@@ -92,33 +97,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A middle school science teacher: set BRAND to your class name, keep the Solar System, and lower the tour captions to a projected-reading length for a whiteboard.
-- A planetarium or museum microsite: set BRAND to the venue, keep the tour, and choose bodies that match your exhibit so visitors can preview the scale reveal.
-- An astronomy club explaining a red dwarf system: set SYSTEM and CENTER_BODY to the star, list its seven planets in BODIES, and set HOME_BODY to the most familiar world.
-- A science publisher building a feature page: set BRAND to the publication, set AUDIENCE to general readers, and swap the street table for your own pacing method.
+- A science museum kiosk: set [BRAND] to the exhibit name, [AUDIENCE] to visiting families, and keep the true-scale switch as the first thing visitors touch.
+- A middle school astronomy unit: set [SYSTEM] to the Solar System, [HOME_BODY] to Earth, and use the nine-stop tour as a projected walkthrough with the street table as homework.
+- A planetarium or observatory microsite: set [BRAND] to your facility and [AUDIENCE] to stargazers, then swap the tour captions for your own show times and viewing nights.
+- An exoplanet research explainer: set [SYSTEM] to a red dwarf and [BODIES] to its seven worlds, rewrite the facts for each, and set rings to null where none exist.
 
 ## FAQ
 
-### Can I use the Solar System 3D Explainer for a school or museum project without a coding background?
-The Solar System 3D Explainer template is built to be directed, not hand-coded. You give a coding agent the prompt and your values for BRAND, SYSTEM, BODIES, AUDIENCE, HOME_BODY and CENTER_BODY, and the agent restates the real published figures and rewrites the copy. Science teachers, museums and planetariums can run the result as a static site, with no server or external APIs to manage.
+### How does the true-scale switch work on the Solar System 3D Explainer?
+In readable scale the Sun and eight planets are drawn large enough to study. Flip the switch and the distances and sizes animate to their real proportions until every planet shrinks below one pixel, while a live readout shows how wide [HOME_BODY] now is on screen. The reveal is the point: it shows how much empty space sits between worlds. The switch sits in the slim instrument bar along the bottom, reachable within seconds of landing on the page.
 
-### How do I point the Solar System 3D Explainer at a different star system, like exoplanets around a red dwarf?
-Change SYSTEM, CENTER_BODY and BODIES in the variables and let your coding agent fill the same data fields with the real published figures for those worlds. The scene code reads only that content file, so orbits, surfaces, rings, tour stops and the readable-scale table all follow. Two of the live demos already show a red dwarf's seven planets instead of the Solar System.
+### Can I point the Solar System 3D Explainer at another star system or set of exoplanets?
+Yes. The template reads every body from one content file, so you can set [SYSTEM] to another star and [BODIES] to its worlds, and your coding agent restates the real published figures in the same fields. Two live demos already show this: Claude Sonnet 5.5 and Kimi K3.1 Pro each built a red dwarf's seven planets. Set rings and belts to null where they do not exist, and rewrite any fact that does not apply, such as a day that always faces the star.
 
-### What does the true-scale switch in the Solar System 3D Explainer actually show?
-The true-scale switch animates distances and sizes from readable scale to their real proportions, and every planet shrinks below one pixel while a live readout says how wide the home body is on screen. The scroll tour ends by revealing that same true scale, then shows a table for pacing the whole system out on a real street with a beach ball and seeds.
+### What does the nine-stop scroll tour include, and can I change the stops?
+The tour is a scroll journey from [CENTER_BODY] outward with a scripted camera move at each stop, one stop for the center plus one per body, ending in the true-scale reveal and a table for pacing out the model on a real street with a beach ball and seeds. Change [BODIES] and the tour gains or loses stops to match, numbering them accordingly. Between 5 and 8 bodies keeps the tour a good length.
 
-### Does the Solar System 3D Explainer need image files or a backend to run?
-The Solar System 3D Explainer needs no image files and no backend. Planet surfaces are drawn in code from surface recipes and palettes in the content file, and the build outputs static files. The scene runs on Three.js with GSAP for camera moves and Tailwind CSS for the instrument-style overlay, so you can host the result anywhere that serves static files.
+### Do I need image files or a server to run this 3D solar system page?
+No. The Solar System 3D Explainer needs no image files: the Sun, planets, rings and starfield are all drawn in code, and the build produces static files with no backend and no external APIs. That makes it easy to host anywhere that serves a static site. It is built with Vite, vanilla TypeScript, Three.js, Tailwind CSS and GSAP, and it shows a fallback message instead of the scene when a browser has no WebGL2.
 
-### Can I adapt the Solar System 3D Explainer for a science publisher or a classroom on tablets?
-The Solar System 3D Explainer suits science publishers, classrooms and planetarium microsites. Set BRAND and AUDIENCE, choose five to eight bodies for a good tour length, and keep the calm, exact tone. Touch controls, a bottom sheet on phones, a capped pixel ratio and a reduced-motion path that swaps flights for cuts are part of the spec, so tablets and phones stay usable.
+### How do I make the Solar System 3D Explainer match my museum, classroom or science publisher?
+Set [BRAND] to your name, [AUDIENCE] to who you teach, and [SYSTEM], [CENTER_BODY], [BODIES] and [HOME_BODY] to the worlds you want shown. All copy, captions, numbers and surface recipes live in one content file, so your coding agent can restate the figures and rewrite the headlines in the same calm, exact tone. The deep-space colors, instrument bar and solar accent stay as designed, and a reduced-motion path swaps camera flights for cuts.
 
 ### How do I build a solar system 3D explainer website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add solar-system-3d-explainer, replace [BRAND], [SYSTEM], [CENTER_BODY] and [BODIES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Solar System 3D Explainer website template demo?
-The The Solar System case was built by MiniMax M4 in MiniMax Code; the The Solar System case was built by GLM-5.4 in ZCode; the The Solar System case was built by Gemini 4 Carbon in Cursor; the A red dwarf's seven planets case was built by Kimi K3.1 Pro in Kimi Code; the The Solar System case was built by Claude Opus 5.5 in Claude Code; the The Solar System case was built by GPT-6 Astra in Codex; the A red dwarf's seven planets case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The GPT-6.3 Astra — 3D Solar System case was built by GPT-6.3 Astra in Codex; the The Solar System case was built by MiniMax M4 in MiniMax Code; the The Solar System case was built by GLM-5.4 in ZCode; the The Solar System case was built by Gemini 4 Carbon in Cursor; the A red dwarf's seven planets case was built by Kimi K3.1 Pro in Kimi Code; the The Solar System case was built by Claude Opus 5.5 in Claude Code; the The Solar System case was built by GPT-6 Astra in Codex; the A red dwarf's seven planets case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Solar System 3D Explainer website template use?
 Solar System 3D Explainer is a single-page website template tailored for teaching & explaining and fun & play, built with GSAP, Tailwind CSS and Three.js and scroll animation, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

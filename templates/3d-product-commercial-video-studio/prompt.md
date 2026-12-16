@@ -1,0 +1,37 @@
+# 3D Product Commercial Video Studio
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+Build a jaw-dropping, photorealistic Three.js 3D Product Commercial & Hardware Reveal Video Studio for [BRAND] preloaded with '[PRODUCT_TITLE]' showcasing '[SCREEN_SITE_NAME]' on the live device display ('[CAMPAIGN_TAG]'). Inspired by real architectural product photography on a warm sunlit walnut desk (`#111214` cinema grading shell surrounding a luminous sunlit warm walnut & linen 3D tabletop studio!), it unites four deeply integrated engines: (1) **Sculpted Articulated 3D Flagship Hardware** — switch across 4 procedural devices: **Book-Fold Titanium Smartphone** (mirror-polished chamfered titanium chassis, visible precision barrel hinge spine, dual-half ultra-thin 7.6" seamless screen smoothly unfolding from `35° → 180°`!), **Ultra-Thin Machined Aluminum Laptop** (CNC wedge chassis, dark backlit keyboard deck, articulated lid opening `15° → 112°`), **Anodized Studio Tablet** on a floating magnetic cantilever stand, and **Acoustic Earbuds & Charging Case**; staged on a procedural rift-cut walnut desk beside a matte stoneware espresso cup, minimalist mechanical keyboard corner, and soft sunlit window-slat caustics + PCFSoftShadowMap contact shadows; (2) **Live Dynamic Screen Content & Scroll Engine** — renders a razor-sharp `1024×1024` procedural CanvasTexture website/app UI directly onto the 3D display (preloaded with 4 crisp mock product UIs — Developer Learning Portal, AI Analytics Dashboard, Editorial Fashion Shop, Mobile Fintech Wallet — where users edit Brand Name, Headline, Accent Color, Card Titles OR upload ANY local PNG/JPG screenshot via file picker!), WITH real **synchronized screen-scroll animation** gliding down the webpage during the commercial shot!; (3) **12-Second Cinema Camera & Keyframe Director Timeline** — 4 choreographed camera shots (`0–3s Macro Unfold Push-In`, `3–6s Low-Angle Screen Scroll Reveal`, `6–9s Titanium Edge & Hinge Orbit`, `9–12s Sunlit Hero Pull-Back`) with smooth cubic Catmull-Rom spline camera interpolation, interactive keyframe scrub bar, Play/Pause/Loop, Manual Orbit vs Director Camera lock, 4 Studio Lighting Moods (`Morning Window Sun`, `Golden Hour Walnut`, `Obsidian Rim Keylight`, `Nordic Gallery Daylight`), and subtle procedural Web Audio warm cinematic pad + gentle mechanical unfold chime; and (4) **Genuine Offline Commercial Export** — real `MediaRecorder` **60fps `.webm` Video Recording** capturing the entire 12-second 3D camera choreography + ambient audio, plus 2x High-DPI Commercial Keyframe `.png` (with optional clean headline overlay) and JSON reel config save/load.
+
+- Audience: SaaS founders launching products on social media, hardware/DTC brands, indie app makers, and motion designers.
+- Goal: Deliver a photorealistic 3D hardware commercial generator that looks like a $30,000 agency shoot on frame 1 and lets any founder drop their own product UI onto a folding titanium device and export a real WebM ad in seconds.
+- Tone: Cinema product-photography mastery: warm sunlit walnut materiality, mirror titanium specular gleam, serene director precision.
+
+## Stack
+- Framework: Vite 5 + React 18 + TypeScript
+- Styling: Tailwind CSS 3.4
+- Libraries: three (MIT), lucide-react (ISC), @fontsource/cormorant-garamond (OFL-1.1), @fontsource/plus-jakarta-sans (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './' and build: { sourcemap: false }.
+  - Bundle pure-Latin @fontsource/cormorant-garamond (500, 600), @fontsource/plus-jakarta-sans (400, 500, 600), and @fontsource/jetbrains-mono (400, 500) locally in src/main.tsx.
+  - Architect 14+ modular TypeScript files across src/engine/ (studioTypes.ts, screenCanvas.ts rendering razor-sharp interactive 1024x1280 UI web-page CanvasTextures with live smooth scroll offset Y & local image upload support, materialsPbr.ts procedural rift-cut walnut grain + bump/roughness maps, brushed titanium sheen, stoneware ceramic & subtle synthetic PMREM studio environment reflection map via RoomEnvironment/DataTexture so metallic frames gleam realistically with ZERO external HDRI fetches!, devices3d.ts articulated Book-Fold Titanium Phone with true dual-wing hinged geometry + zero texture stretching/inversion, Ultra-Thin Laptop, Cantilever Tablet & Acoustic Case, deskProps3d.ts walnut desk, ceramic espresso cup with saucer, corner mechanical keyboard & sunlit window-frame shadow gobo, directorCamera.ts 12s spline keyframe choreography for camera pose, device fold angle, screen scroll & lighting, ambientAudio.ts subtle Web Audio harmonic pad & mechanical click, videoRecorder.ts real MediaRecorder WebM capture), src/presets/ (commercials.ts), src/store/ (reelStore.ts with 50-step undo/redo), src/components/ (TopBar.tsx, CinemaViewport3D.tsx, DirectorTimeline.tsx, DeviceScreenInspector.tsx, ExportModal.tsx), and src/exporters/ (exportCommercial.ts).
+  - Open pre-scrubbed to t = 4.2s (the dramatic hero reveal moment: the Book-Fold Titanium Smartphone smoothly unfolded at 165° on the warm sunlit walnut desk with the crisp illuminated '[SCREEN_SITE_NAME]' webpage glowing cleanly, soft espresso cup & keyboard corner framing the shot, and diagonal window light reflections glinting off the polished titanium edge!).
+  - Verify UV orientation carefully so the rendered webpage texture on the folding screen is 100% upright, razor-sharp, never mirrored or inverted!
+  - Verify thoroughly in Playwright at 1440x900, 1920x1080, 390x844 mobile, and prefers-reduced-motion across all 4 devices, all 4 lighting moods, screen text editing, Fold Angle scrubbing, Play Director Reel, and Export modal with zero WebGL/console errors.
+
+## Variables
+- [BRAND] — Commercial studio name (default: "LensForge 3D"). Invented 3D product-video studio name
+- [PRODUCT_TITLE] — Default commercial preset (default: "Folio Duo — Titanium Reveal"). Initial loaded 3D commercial reel title
+- [SCREEN_SITE_NAME] — Website shown on 3D screen (default: "DevAtlas Learning Hub"). Product/site name displayed live on the 3D screen
+- [CAMPAIGN_TAG] — Reel spec badge (default: "12s · 60fps Commercial Reel"). Duration & framerate badge
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/3d-product-commercial-video-studio in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/3d-product-commercial-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/3d-product-commercial-video-studio · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

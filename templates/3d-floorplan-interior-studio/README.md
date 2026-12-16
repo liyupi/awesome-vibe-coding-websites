@@ -2,7 +2,7 @@
 
 > Dual-synchronized 2D CAD floorplan editor and Three.js 3D interior walkthrough studio with solar shadows, BOM and SVG/PNG export.
 
-<a href="https://vibefather.ai/templates/3d-floorplan-interior-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-floorplan-interior-studio/691f5c17-9e02-4220-a583-ece986e4aa80/webp.1760608c6a.webp" width="100%" alt="3D Floorplan &amp; Interior Studio — 2D CAD &amp; 3D Architectural Interior Planner built by MiniMax M4 and Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-floorplan-interior-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-floorplan-interior-studio/1b2b5039-a1e3-4893-97d0-aa33c52efd34/webp.b753dadecf.webp" width="100%" alt="3D Floorplan &amp; Interior Studio — 2D CAD &amp; 3D Architectural Interior Planner built by GPT-6.3 Astra, MiniMax M4 and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-floorplan-interior-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -12,11 +12,11 @@ A flagship browser-native architectural floorplan and interior design studio com
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
+| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-floorplan-interior-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -24,10 +24,17 @@ A flagship browser-native architectural floorplan and interior design studio com
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-floorplan-interior-studio?case=1b2b5039-a1e3-4893-97d0-aa33c52efd34&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-floorplan-interior-studio/1b2b5039-a1e3-4893-97d0-aa33c52efd34/shot_desktop.73f2ac1ad9.webp" width="100%" alt="3D Floorplan &amp; Interior Studio — Planform — Nordic Sunlit Loft, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Planform — Nordic Sunlit Loft</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-floorplan-interior-studio?case=1b2b5039-a1e3-4893-97d0-aa33c52efd34&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-floorplan-interior-studio?case=691f5c17-9e02-4220-a583-ece986e4aa80&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-floorplan-interior-studio/691f5c17-9e02-4220-a583-ece986e4aa80/shot_desktop.c677cfe88f.webp" width="100%" alt="3D Floorplan &amp; Interior Studio — Kanso Spatial — Kyoto Timber Residence, built by MiniMax M4 in MiniMax Code"></a><br>
 <b>Kanso Spatial — Kyoto Timber Residence</b><br>
 <sub>Built by <img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 in MiniMax Code · <a href="https://vibefather.ai/templates/3d-floorplan-interior-studio?case=691f5c17-9e02-4220-a583-ece986e4aa80&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-floorplan-interior-studio?case=d1811e86-3e45-452c-be41-e3c8dffbfc68&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-floorplan-interior-studio/d1811e86-3e45-452c-be41-e3c8dffbfc68/shot_desktop.e0df01f049.webp" width="100%" alt="3D Floorplan &amp; Interior Studio — Planform — Nordic Sunlit Loft, built by Claude Fable 5.2 in Claude Code"></a><br>
 <b>Planform — Nordic Sunlit Loft</b><br>
@@ -55,36 +62,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An interior design studio: set BRAND to your practice, PROJECT_TITLE to a real residence, and swap the furniture catalog costs for your own supplier prices in CURRENCY.
-- A residential architect: keep the 2D blueprint and dimension chains as the main view, and replace the room presets with your own apartment layouts and wall thicknesses.
-- A furniture retailer: fill the 24-item catalog with your products, their dimensions and BOM costs, so customers drag real pieces into the loft and see a priced list.
-- A homeowner planning a renovation: set UNIT_SYSTEM to your local units, load your own floorplan as the starting preset, and use the printable spec sheet to brief contractors.
+- An interior design studio: set BRAND to your practice, replace PROJECT_TITLE with a current client residence and use the JSON export to hand plans to your team.
+- A furniture retailer: keep the 24-item catalog but rewrite item names and costs in CURRENCY so shoppers can place your pieces in a room and print the BOM.
+- A residential architect: switch UNIT_SYSTEM to imperial for US clients, load the courtyard apartment preset and export SVG blueprints for planning conversations.
+- A homeowner planning a renovation: start from the open studio preset, drag in beds, desks and shelving, scrub the solar hour and print the spec sheet for a builder.
 
 ## FAQ
 
 ### What can I actually do in the 3D Floorplan & Interior Studio template?
-The 3D Floorplan & Interior Studio template is a browser-based spatial workbench. It opens with a furnished multi-room loft and lets you switch between Split View, Full 3D Walkthrough and Full 2D Blueprint Drafting. You drag, snap, rotate, duplicate and delete 24 furniture and fixture blocks, scrub solar hour from 07:00 to 20:00 to move cast shadows, switch four material schemes, read live room areas and a material BOM, and export SVG blueprints, PNG renders, JSON project files and printable spec sheets.
+The 3D Floorplan & Interior Studio template opens with a furnished multi-room loft you can orbit in 3D. You drag, snap, rotate, duplicate and delete 24 furniture and fixture blocks in either the 2D plan or the 3D cutaway, switch between four interior palettes, scrub solar time to move cast shadows, read live room areas and a material BOM, and export blueprints, renders or spec sheets.
 
-### How do I change the brand, project name, units and currency in the 3D Floorplan & Interior Studio?
-The 3D Floorplan & Interior Studio template keeps its content in one central content file, so you edit four variables there: BRAND sets the studio name, PROJECT_TITLE sets the loaded floorplan name, UNIT_SYSTEM sets the dimension label such as Metric (m / m²), and CURRENCY sets the code used by the material and furniture estimator. Change those values and rewrite the headlines, labels and paragraphs that mention them to match, keeping the same length and tone.
+### How do I put my own studio name and project into the 3D Floorplan & Interior Studio?
+Set BRAND to your studio name, PROJECT_TITLE to the project you want loaded first, UNIT_SYSTEM to metric or imperial and CURRENCY to your BOM currency. The template keeps these in one content file with the room presets, furniture catalog and material palettes, so you change the values once and rewrite the headlines and labels to match.
 
-### Can I use the 3D Floorplan & Interior Studio template for client work or a design studio website?
-Yes, with Pro. The 3D Floorplan & Interior Studio template is a Pro template: its brief, stack and variables are public, the full prompt is available to Pro members, and the source code of the demos comes with Pro. Commercial and client use needs Pro, including a studio site, a homeowner-facing renovation planner or a furniture retailer's room configurator. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I export a floorplan or a 3D render from the 3D Floorplan & Interior Studio?
+The 3D Floorplan & Interior Studio exports four things offline: a standalone 2D architectural blueprint as SVG, a high-DPI 3D studio render as PNG, a JSON project file you can save and reload, and a printable specification and BOM sheet through the browser print dialog. No server or external API is involved, so exports work without a connection.
 
-### Does the floorplan editor and 3D walkthrough work offline and without a backend?
-The 3D Floorplan & Interior Studio template runs entirely in the browser with no backend, server code or external APIs, so the editor works offline once loaded. Its exports are generated locally: a standalone 2D architectural blueprint SVG, a high-DPI Three.js studio render PNG, a JSON project file for save and load, and a printable specification and BOM sheet. Projects also persist in the browser through localStorage.
+### Does the 3D Floorplan & Interior Studio template show costs for furniture and materials?
+The 3D Floorplan & Interior Studio keeps a live itemized BOM budget in the currency you set with CURRENCY. Each of the 24 furniture and fixture catalog items carries width, depth, height and cost metadata, and the room areas update as you move walls or items, so the estimate follows the plan rather than sitting in a separate spreadsheet.
 
-### What should I change first in the 3D Floorplan & Interior Studio template?
-Start with the four variables in the content file: BRAND, PROJECT_TITLE, UNIT_SYSTEM and CURRENCY. Then replace the default room presets and the 24-item furniture catalog with your own pieces, sizes, heights and costs, and adjust the four material schemes so the palette matches your studio. Finally rewrite the section copy for your project and check the layout at desktop and phone widths.
+### How do I change the room layout and materials in the 3D Floorplan & Interior Studio?
+The 3D Floorplan & Interior Studio ships with four architectural room presets, including a Nordic loft and a Kyoto timber flat, and four material schemes: Nordic Oak, Milan Travertine, Kyoto Hinoki and Raw Concrete. Pick a preset as a starting point, then drag walls and items in the 2D blueprint or the 3D view and switch finishes to see floors and surfaces update.
 
 ### How do I build a 3D floorplan & interior studio website template with AI?
 Copy the full prompt (Pro) from this page or run npx vibefather add 3d-floorplan-interior-studio, replace [BRAND], [PROJECT_TITLE], [UNIT_SYSTEM] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Floorplan & Interior Studio website template demo?
-The Kanso Spatial — Kyoto Timber Residence case was built by MiniMax M4 in MiniMax Code; the Planform — Nordic Sunlit Loft case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
+The Planform — Nordic Sunlit Loft case was built by GPT-6.3 Astra in Codex; the Kanso Spatial — Kyoto Timber Residence case was built by MiniMax M4 in MiniMax Code; the Planform — Nordic Sunlit Loft case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Floorplan & Interior Studio website template use?
-3D Floorplan & Interior Studio is a single-page website template tailored for showcasing work and selling online, built with React, Tailwind CSS and Three.js and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Floorplan & Interior Studio is a single-page website template tailored for showcasing work and selling online, built with Tailwind CSS, React and Three.js and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Floorplan & Interior Studio website template free to use?
 3D Floorplan & Interior Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

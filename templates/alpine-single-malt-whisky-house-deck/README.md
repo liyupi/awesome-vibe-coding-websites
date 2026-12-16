@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add alpine-singl
 The Glenmora House — Founding Cask Society case was built by GPT-6.2 Sol in Codex; the Cairnvale Distillery — Alpine Single Malt case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Alpine Single-Malt Whisky House Deck template use?
-Alpine Single-Malt Whisky House Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Alpine Single-Malt Whisky House Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and interactive diagram, data viz and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Alpine Single-Malt Whisky House Deck template free to use?
 Alpine Single-Malt Whisky House Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add startup-cap-
 The CapLedger — Startup Cap Table & SAFE Modeler case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Startup Cap Table & SAFE Modeler website template use?
-Startup Cap Table & SAFE Modeler is a single-page website template tailored for investor and finance tool, built with React, Tailwind CSS and Vite and calculator, interactive chart and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Startup Cap Table & SAFE Modeler is a single-page website template tailored for investor and finance tool, built with Tailwind CSS, React and Vite and calculator, interactive chart and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Startup Cap Table & SAFE Modeler website template free to use?
 Startup Cap Table & SAFE Modeler is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -2,7 +2,7 @@
 
 > Synchronized Three.js 3D architectural kitchen studio and 2D floor/elevation CAD planner with animated cabinets, NKBA triangle and BOM.
 
-<a href="https://vibefather.ai/templates/3d-custom-kitchen-cabinetry-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-custom-kitchen-cabinetry-planner/995db88c-8525-40ab-899b-5d68c0142c38/webp.396d6dcba5.webp" width="100%" alt="3D Custom Kitchen Cabinetry Planner — 3D Kitchen Configurator &amp; 2D Elevation CAD built by Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-custom-kitchen-cabinetry-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-custom-kitchen-cabinetry-planner/f234023d-9b56-40a4-8db6-3656f28e9b19/webp.bde0e22ccb.webp" width="100%" alt="3D Custom Kitchen Cabinetry Planner — 3D Kitchen Configurator &amp; 2D Elevation CAD built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-custom-kitchen-cabinetry-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -12,17 +12,22 @@ An architectural-grade 3D custom kitchen and cabinetry design studio pairing a p
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
 | Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-custom-kitchen-cabinetry-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-custom-kitchen-cabinetry-planner?case=f234023d-9b56-40a4-8db6-3656f28e9b19&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-custom-kitchen-cabinetry-planner/f234023d-9b56-40a4-8db6-3656f28e9b19/shot_desktop.7976b31bd9.webp" width="100%" alt="3D Custom Kitchen Cabinetry Planner — Kuroki Millwork — Kyoto Cedar Galley, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Kuroki Millwork — Kyoto Cedar Galley</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-custom-kitchen-cabinetry-planner?case=f234023d-9b56-40a4-8db6-3656f28e9b19&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-custom-kitchen-cabinetry-planner?case=995db88c-8525-40ab-899b-5d68c0142c38&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-custom-kitchen-cabinetry-planner/995db88c-8525-40ab-899b-5d68c0142c38/shot_desktop.fa463486ef.webp" width="100%" alt="3D Custom Kitchen Cabinetry Planner — Køkken Atelier — Sunlit Copenhagen Pavilion, built by Claude Fable 5.2 in Claude Code"></a><br>
 <b>Køkken Atelier — Sunlit Copenhagen Pavilion</b><br>
@@ -50,36 +55,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A custom millwork shop: set BRAND to your workshop, load your own PROJECT_NAME layout, and use the BOM and rough-in sheet as the quote handed to clients.
-- A kitchen showroom: keep the four preset layouts but relabel them as display ranges, and swap door styles and countertop stones to match the finishes on your floor.
-- An interior designer: set UNIT_SYSTEM and CURRENCY to your market, then export the dimensioned SVG blueprint and PNG render for client presentations.
-- A homeowner planning a renovation: start from the Copenhagen Island Pavilion layout, drag the island and pantry to your room, and print the BOM as a shopping list.
+- A custom millwork studio: set BRAND to your workshop name, swap the four default layouts for your own project types and replace the cabinet catalog with the door profiles you actually build.
+- A kitchen showroom: use PROJECT_NAME for each display kitchen, load the finishes you stock and print the BOM sheet as a takeaway quote for walk-in clients.
+- An interior designer: set CURRENCY and UNIT_SYSTEM for your market, then export the dimensioned SVG elevation into your own client presentation alongside the 3D render.
+- A homeowner planning a renovation: start from the closest preloaded layout, drag units to your real dimensions and check the NKBA work triangle before sending the BOM to a contractor.
 
 ## FAQ
 
-### How do I turn the 3D kitchen planner into my own cabinetry studio's site?
-The 3D Custom Kitchen Cabinetry Planner template is driven by four variables: set BRAND to your studio name, PROJECT_NAME to the layout you want loaded first, UNIT_SYSTEM to Metric (mm) or your preferred units, and CURRENCY to the code used in the contractor BOM. Rewrite the headlines and labels to match, keeping the same length and tone, so the studio, the 3D showroom, the blueprint views and the BOM sheet all read as your practice rather than a demo.
+### Can Claude build a 3D kitchen configurator like this one?
+Yes. The 3D Custom Kitchen Cabinetry Planner was built from a single published prompt by two AI coding agents: Claude Fable 5.2 in Claude Code and GPT-6.3 Astra in Codex. The prompt describes the Three.js renderer, the 2D blueprint views, the NKBA validator and the export tools in detail, so an agent can produce the full studio without a backend.
 
-### What can a visitor actually do inside the 3D kitchen configurator?
-Visitors drag, swap, rotate and duplicate 18 modular cabinet, island, pantry and appliance units on a millimeter snap grid across four preset layouts. They can toggle animated drawers and doors, switch cabinet door styles, countertop stones and hardware finishes, scrub solar hour from morning to evening to see under-cabinet LED lighting come on, check the NKBA work triangle, and open the itemized contractor BOM with plumbing and electrical rough-in notes.
+### What can I actually do inside the 3D Custom Kitchen Cabinetry Planner?
+The 3D Custom Kitchen Cabinetry Planner lets you drag, swap and rotate 18 modular cabinet and appliance units on a millimeter snap grid across four preloaded room layouts. You can open animated doors and drawers, switch five door styles, five countertop stones and four hardware finishes, scrub solar light from morning to evening, check NKBA work-triangle clearances and read an itemized contractor BOM.
 
-### Can the planner export renders, blueprints and a contractor specification sheet?
-The 3D Custom Kitchen Cabinetry Planner exports a 2x PNG studio render, a standalone dimensioned SVG blueprint covering both plan and elevation, a JSON project file you can save and reload, and a print-ready contractor proposal and BOM specification sheet. Every export runs offline in the browser, so a designer can hand a client a render and a builder a dimensioned drawing and itemized list without a backend or external service.
+### How do I change the brand name, currency and measurement units in the kitchen planner?
+Set BRAND to your studio or showroom name, PROJECT_NAME to the default layout title, CURRENCY to the code used in the contractor BOM, and UNIT_SYSTEM to Metric or Imperial. The 3D Custom Kitchen Cabinetry Planner keeps these in one content file, so you also rewrite the headlines and labels that mention them to match your business.
 
-### Does the template check kitchen ergonomics like the work triangle and aisle widths?
-The 3D Custom Kitchen Cabinetry Planner computes live sink, cooktop and fridge work-triangle leg lengths, total perimeter, aisle clearances and counter landing zones as you move units. It flags bottlenecks below 1050mm and shows the triangle as a green or amber overlay on the 2D plan. That makes it useful for a designer validating a layout before it reaches a millwork shop or a client presentation.
+### Can I use the 3D Custom Kitchen Cabinetry Planner for client work or a kitchen showroom?
+The full prompt and source code of the 3D Custom Kitchen Cabinetry Planner come with Pro, which covers commercial and client use. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. A showroom or millwork studio that wants to present layouts and BOMs to paying clients needs Pro.
 
-### Can I use the 3D kitchen planner for client projects and commercial work?
-Commercial and client use of the 3D Custom Kitchen Cabinetry Planner needs Pro. Pro members see the full prompt, the stack and variables, and get the source code of the demos, so a studio can adapt the configurator for real projects. The published brief, stack and variables are visible to anyone, and the free prompt and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only.
+### What exports does the kitchen planner produce for contractors and homeowners?
+The 3D Custom Kitchen Cabinetry Planner exports a 2x PNG studio render, a standalone dimensioned SVG blueprint with plan and wall elevation, a JSON project file you can reload later, and a print-ready contractor proposal with the itemized BOM and plumbing and electrical rough-in notes. Everything runs offline in the browser with no server.
 
 ### How do I build a 3D custom kitchen cabinetry planner website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-custom-kitchen-cabinetry-planner, replace [BRAND], [PROJECT_NAME], [UNIT_SYSTEM] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-custom-kitchen-cabinetry-planner, replace [BRAND], [PROJECT_NAME], [UNIT_SYSTEM] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Custom Kitchen Cabinetry Planner website template demo?
-The Køkken Atelier — Sunlit Copenhagen Pavilion case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
+The Kuroki Millwork — Kyoto Cedar Galley case was built by GPT-6.3 Astra in Codex; the Køkken Atelier — Sunlit Copenhagen Pavilion case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Custom Kitchen Cabinetry Planner website template use?
-3D Custom Kitchen Cabinetry Planner is a single-page website template tailored for showcasing work and selling online, built with React, Tailwind CSS and Three.js and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Custom Kitchen Cabinetry Planner is a single-page website template tailored for showcasing work and selling online, built with Tailwind CSS, React and Three.js and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Custom Kitchen Cabinetry Planner website template free to use?
 3D Custom Kitchen Cabinetry Planner is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

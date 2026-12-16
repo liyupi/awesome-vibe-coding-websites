@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add houseplant-care-waterin
 The Nordic wintergarden plant tracker case was built by GPT-6.2 Sol in Codex; the Sunlit apartment houseplant PWA case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Houseplant Care Watering App template use?
-Houseplant Care Watering App is a single-page website template tailored for organize life and track habits, built with React, Tailwind CSS and Vite and micro-interactions, tabs and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Houseplant Care Watering App is a single-page website template tailored for organize life and track habits, built with Tailwind CSS, React and Vite and micro-interactions, tabs and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Houseplant Care Watering App template for a client or a business?
 The Houseplant Care Watering App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

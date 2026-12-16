@@ -12,7 +12,7 @@ A refined warm-editorial hospitality floorplan and guest seating assignment stud
 |---|---|
 | Category | [Events & Communities](../../README.md#events--communities) |
 | Site type | [Event](../../types/event.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
 | Effects | Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add event-seatin
 The TableCraft — Conservatory Gala (96 Guests) case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Event Seating Chart Floorplan Studio website template use?
-Event Seating Chart Floorplan Studio is a single-page website template tailored for showcasing work and bookings & reservations, built with React and Tailwind CSS and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Event Seating Chart Floorplan Studio is a single-page website template tailored for bookings & reservations and showcasing work, built with Tailwind CSS and React and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Event Seating Chart Floorplan Studio website template free to use?
 Event Seating Chart Floorplan Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

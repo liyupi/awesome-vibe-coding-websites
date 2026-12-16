@@ -86,7 +86,7 @@ Copy the prompt from this page or run npx vibefather add interactive-mascot-worl
 The Notes app case was built by Claude Fable 5.2 in Claude Code; the Household budgeting app case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Interactive Mascot World Landing Page website template use?
-Interactive Mascot World Landing Page is a 2-page website template tailored for product launches and waitlists & signups, built with Plain HTML and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interactive Mascot World Landing Page is a 2-page website template tailored for waitlists & signups and product launches, built with Plain HTML and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Interactive Mascot World Landing Page website template for a client or a business?
 The Interactive Mascot World Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

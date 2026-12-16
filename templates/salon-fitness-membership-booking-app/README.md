@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add salon-fitness-membershi
 The Architectural salon & spa booking app case was built by MiniMax M4 in MiniMax Code; the Boutique Pilates & recovery studio PWA case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Salon Fitness Membership Booking App template use?
-Salon Fitness Membership Booking App is a single-page website template tailored for bookings & reservations and membership, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Salon Fitness Membership Booking App is a single-page website template tailored for bookings & reservations and membership, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Salon Fitness Membership Booking App template for a client or a business?
 The Salon Fitness Membership Booking App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

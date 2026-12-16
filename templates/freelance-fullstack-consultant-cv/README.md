@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add freelance-fu
 The Daniel Cho — Full-Stack Consultant case was built by MiniMax M4 in MiniMax Code; the Elena Novak — Cloud Systems Advisor case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Freelance Fullstack Consultant CV website template use?
-Freelance Fullstack Consultant CV is a single-page website template tailored for personal branding and freelance, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Freelance Fullstack Consultant CV is a single-page website template tailored for personal branding and freelance, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Freelance Fullstack Consultant CV website template free to use?
 Freelance Fullstack Consultant CV is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

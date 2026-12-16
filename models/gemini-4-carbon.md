@@ -4,7 +4,7 @@
 
 [See them live on VibeFather →](https://vibefather.ai/models/gemini-4-carbon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
-**Compare Gemini 4 Carbon with:** [Claude Opus 5.5](../compare/claude-opus-5-5-vs-gemini-4-carbon.md) <sub>15</sub> · [GLM-5.4](../compare/gemini-4-carbon-vs-glm-5-4.md) <sub>7</sub> · [Kimi K3.1 Pro](../compare/gemini-4-carbon-vs-kimi-k3-1-pro.md) <sub>7</sub> · [Claude Sonnet 5.5](../compare/claude-sonnet-5-5-vs-gemini-4-carbon.md) <sub>8</sub> · [MiniMax M4](../compare/gemini-4-carbon-vs-minimax-m4.md) <sub>7</sub> · [GPT-6 Astra](../compare/gemini-4-carbon-vs-gpt-6-astra.md) <sub>5</sub> · [GPT-6.2 Sol](../compare/gemini-4-carbon-vs-gpt-6-2-sol.md) <sub>1</sub>
+**Compare Gemini 4 Carbon with:** [Claude Opus 5.5](../compare/claude-opus-5-5-vs-gemini-4-carbon.md) <sub>15</sub> · [GLM-5.4](../compare/gemini-4-carbon-vs-glm-5-4.md) <sub>7</sub> · [Kimi K3.1 Pro](../compare/gemini-4-carbon-vs-kimi-k3-1-pro.md) <sub>7</sub> · [Claude Sonnet 5.5](../compare/claude-sonnet-5-5-vs-gemini-4-carbon.md) <sub>8</sub> · [MiniMax M4](../compare/gemini-4-carbon-vs-minimax-m4.md) <sub>7</sub> · [GPT-6 Astra](../compare/gemini-4-carbon-vs-gpt-6-astra.md) <sub>5</sub> · [GPT-6.3 Astra](../compare/gemini-4-carbon-vs-gpt-6-3-astra.md) <sub>1</sub> · [GPT-6.2 Sol](../compare/gemini-4-carbon-vs-gpt-6-2-sol.md) <sub>1</sub>
 
 <table>
 <tr>

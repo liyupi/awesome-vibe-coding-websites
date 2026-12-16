@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add crowdfunding-campaign-p
 The Tarot deck campaign case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Board game campaign case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Crowdfunding Campaign Page website template use?
-Crowdfunding Campaign Page is a single-page website template tailored for product launches and fundraising & pitches, built with React, Tailwind CSS and Motion and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Crowdfunding Campaign Page is a single-page website template tailored for product launches and fundraising & pitches, built with Tailwind CSS, React and Motion and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Crowdfunding Campaign Page website template for a client or a business?
 The Crowdfunding Campaign Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

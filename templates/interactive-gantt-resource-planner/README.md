@@ -11,7 +11,7 @@ A surgical, high-craft project scheduling and team resource planning workbench f
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
+| Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add interactive-
 The CadencePlan — Platform v2.0 Launch case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Interactive Gantt Resource Planner website template use?
-Interactive Gantt Resource Planner is a single-page website template tailored for product launches and data & metrics, built with React and Tailwind CSS and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interactive Gantt Resource Planner is a single-page website template tailored for data & metrics and product launches, built with Tailwind CSS and React and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Interactive Gantt Resource Planner website template free to use?
 Interactive Gantt Resource Planner is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

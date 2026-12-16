@@ -1,5 +1,16 @@
 [
   {
+    "slug": "gpt-6-3-astra",
+    "name": "GPT-6.3 Astra",
+    "vendor": "OpenAI",
+    "sites": 71,
+    "templates": 71,
+    "tools": [
+      "Codex"
+    ],
+    "url": "https://vibefather.ai/models/gpt-6-3-astra"
+  },
+  {
     "slug": "minimax-m4",
     "name": "MiniMax M4",
     "vendor": "MiniMax",
@@ -58,8 +69,8 @@
     "slug": "claude-fable-5-2",
     "name": "Claude Fable 5.2",
     "vendor": "Anthropic",
-    "sites": 29,
-    "templates": 29,
+    "sites": 30,
+    "templates": 30,
     "tools": [
       "Claude Code",
       "Cursor"

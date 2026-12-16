@@ -2,7 +2,7 @@
 
 > Parametric Three.js standing desk configurator with animated sit-stand elevation, posture telemetry, studio lighting and BOM export.
 
-<a href="https://vibefather.ai/templates/3d-desk-setup-workspace-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-desk-setup-workspace-planner/189c3fcd-20ae-4bbb-8688-5c879acd6c5b/webp.39d37efaa1.webp" width="100%" alt="3D Desk Setup Workspace Planner — 3D Standing Desk &amp; Ergonomic Gear Studio built by Claude Fable 5.2"></a>
+<a href="https://vibefather.ai/templates/3d-desk-setup-workspace-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-desk-setup-workspace-planner/88682f81-e1c1-4d1e-81a7-5ed706ca2888/webp.e31c674973.webp" width="100%" alt="3D Desk Setup Workspace Planner — 3D Standing Desk &amp; Ergonomic Gear Studio built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-desk-setup-workspace-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -11,18 +11,23 @@ An industrial-design Three.js 3D desk setup configurator and ergonomic workspace
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Dashboard](../../types/dashboard.md) |
-| Style | [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Site type | [Dashboard](../../types/dashboard.md), [E-commerce](../../types/ecommerce.md) |
+| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Luxury](../../styles/luxury.md) |
 | Effects | Tactile Sound, 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-desk-setup-workspace-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-desk-setup-workspace-planner?case=88682f81-e1c1-4d1e-81a7-5ed706ca2888&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-desk-setup-workspace-planner/88682f81-e1c1-4d1e-81a7-5ed706ca2888/shot_desktop.ca88b18b26.webp" width="100%" alt="3D Desk Setup Workspace Planner — NordForm — Creative Director Oak Studio, built by GPT-6.3 Astra in Codex"></a><br>
+<b>NordForm — Creative Director Oak Studio</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-desk-setup-workspace-planner?case=88682f81-e1c1-4d1e-81a7-5ed706ca2888&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-desk-setup-workspace-planner?case=189c3fcd-20ae-4bbb-8688-5c879acd6c5b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-desk-setup-workspace-planner/189c3fcd-20ae-4bbb-8688-5c879acd6c5b/shot_desktop.93cd370ec7.webp" width="100%" alt="3D Desk Setup Workspace Planner — KronoDesk — Staff Engineer Walnut Setup, built by Claude Fable 5.2 in Claude Code"></a><br>
 <b>KronoDesk — Staff Engineer Walnut Setup</b><br>
@@ -50,36 +55,36 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An ergonomic furniture studio: set the brand and currency, keep the height calculator, and rename the four presets after your own desk lines and finishes.
-- A remote-team equipment page: use the BOM total and spec sheet export so employees can price and save a home-office setup before ordering.
-- An audio or video creator storefront: lead with the Audio Producer Studio preset, keep the monitor speakers and lightbar, and swap the code screens for your own studio imagery.
-- A design studio portfolio: rename the default setup, keep the walnut and oak finishes, and use the 3D PNG export as a shareable hero image for client pitches.
+- An ergonomic furniture brand: set BRAND and CURRENCY to your studio, replace the finishes with your real desktop options and link the BOM export to your order process.
+- A remote team planning page: use SETUP_NAME for a standard issue desk, share the JSON build export so colleagues can compare posture settings and accessory lists.
+- An audio producer: start from the Audio Producer Studio preset, keep the nearfield monitors and keyboard, and trim the monitor layouts to what your room allows.
+- A design studio portfolio piece: set TAGLINE to your thesis, use the daylight and dusk lighting scenes for client presentations and export the PNG as a case study image.
 
 ## FAQ
 
-### How does the ergonomic height calculator work on the 3D desk configurator?
-The 3D Desk Setup Workspace Planner asks for your height between 150 and 205 cm, then computes an ideal sitting desk height, an ideal standing desk height, monitor top-edge eye alignment, optimal viewing distance in centimeters and an elbow bend score. The desk animates between its sit and stand positions so you can watch the fit before you commit to a configuration.
-
-### Can I change the desk finishes, monitor layout and accessories in the 3D Desk Setup Workspace Planner?
-Yes. The 3D Desk Setup Workspace Planner lets you swap desktop finishes such as American Walnut, Smoked Oak, Matte Charcoal Linoleum and Birch Ply, change width and depth, and pick between a single 38-inch ultrawide, dual 27-inch landscape or a 32-inch plus vertical 27-inch code stack. Accessories like the walnut riser, studio monitors, mechanical keyboard, lightbar, pegboard, cable tray and mesh chair toggle on and off.
+### How does the ergonomic posture calculator work in the 3D Desk Setup Workspace Planner?
+The 3D Desk Setup Workspace Planner asks for your height between 150 cm and 205 cm, then computes your ideal sitting and standing desk heights, monitor top-edge eye alignment, optimal viewing distance in centimeters and an elbow bend score. An Ergonomic Side-Profile Elevation overlay or camera preset shows the angles on screen, so you can check the animated desk between its sit and stand positions against your own body.
 
 ### Can I export a build sheet or image of my desk configuration?
-The 3D Desk Setup Workspace Planner exports a studio 3D PNG render and a printable build and ergonomic spec sheet, plus a JSON build export. The PNG and PDF export run offline in the browser, so you can save a finished setup and share it with a colleague or a furniture supplier without a backend.
+The 3D Desk Setup Workspace Planner exports a studio 3D PNG render and a printable Build and Ergonomic Spec sheet, plus a JSON file of your configuration. The PNG and spec sheet work offline, so you can send a client a picture of the desk and a hardware list with prices in your chosen currency without needing a backend or account.
 
-### What are the curated desk presets in the 3D Desk Setup Workspace Planner template?
-The 3D Desk Setup Workspace Planner ships with four one-click builds: Staff Engineer Dual-Stack, Creative Director Walnut, Minimalist 38-inch Ultrawide and Audio Producer Studio. Each preset sets the desktop finish, monitor layout and accessories together, and your changes persist in localStorage so a saved configuration is still there when you return.
+### How do I change the desktop finish, monitor layout and accessories?
+The 3D Desk Setup Workspace Planner lets you swap desktop finishes such as American Walnut, Smoked Oak, Matte Charcoal Linoleum and Birch Ply, change width and depth, and pick monitor layouts including a single 38-inch ultrawide, dual 27-inch landscape or a 32-inch plus vertical 27-inch code stack. You also toggle the walnut riser, studio monitors, mechanical keyboard, lightbar, pegboard, cable tray and mesh chair, with the BOM total updating live.
 
-### Can I use the 3D Desk Setup Workspace Planner for a furniture brand or client project?
-The 3D Desk Setup Workspace Planner is a Pro template, so commercial and client use needs Pro, and Pro members get the full prompt and the demo source code. You can rebrand it for a desk or ergonomic furniture studio by setting the brand name, default setup name, tagline and currency in the content file.
+### Who is the 3D Desk Setup Workspace Planner template designed for?
+The 3D Desk Setup Workspace Planner suits software engineers, UI and UX designers, audio and video creators, ergonomic office furniture brands and remote teams. It combines a procedural Three.js workstation with posture math and itemized BOM pricing, so a furniture studio can present configurable desks while an individual can plan a personal setup and save it in the browser with localStorage.
+
+### What do I need to change first to make this template my own brand?
+Start in the content file and set BRAND, TAGLINE, SETUP_NAME and CURRENCY to your studio name, tagline, default build title and pricing currency. Then rewrite the headlines and labels for your own desk range, adjust the finishes and gear specs, and check the four curated builds still read correctly. The layout, colors, type and motion stay as they are.
 
 ### How do I build a 3D desk setup workspace planner website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-desk-setup-workspace-planner, replace [BRAND], [SETUP_NAME], [TAGLINE] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-desk-setup-workspace-planner, replace [BRAND], [SETUP_NAME], [TAGLINE] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Desk Setup Workspace Planner website template demo?
-The KronoDesk — Staff Engineer Walnut Setup case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
+The NordForm — Creative Director Oak Studio case was built by GPT-6.3 Astra in Codex; the KronoDesk — Staff Engineer Walnut Setup case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Desk Setup Workspace Planner website template use?
-3D Desk Setup Workspace Planner is a single-page website template tailored for showcasing work and selling online, built with React, Tailwind CSS and Three.js and tactile sound, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Desk Setup Workspace Planner is a single-page website template tailored for showcasing work and selling online, built with Tailwind CSS, React and Three.js and tactile sound, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Desk Setup Workspace Planner website template free to use?
 3D Desk Setup Workspace Planner is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

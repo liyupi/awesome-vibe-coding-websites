@@ -11,7 +11,7 @@ Feedback Roadmap Changelog Hub is a clean, high-trust public product portal temp
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md), [Community](../../types/community.md) |
+| Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md), [Community](../../types/community.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -83,7 +83,7 @@ Copy the prompt from this page or run npx vibefather add feedback-roadmap-change
 The Design tool roadmap & changelog case was built by MiniMax M4 in MiniMax Code; the Developer SaaS product feedback hub case was built by GPT-6.2 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Feedback Roadmap Changelog Hub website template use?
-Feedback Roadmap Changelog Hub is a single-page website template tailored for productivity, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Feedback Roadmap Changelog Hub is a single-page website template tailored for productivity, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Feedback Roadmap Changelog Hub website template for a client or a business?
 The Feedback Roadmap Changelog Hub website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

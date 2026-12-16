@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add tls-handshak
 The CipherTrace — TLS 1.3 Handshake & X.509 Inspector case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the TLS Handshake Certificate Inspector website template use?
-TLS Handshake Certificate Inspector is a single-page website template tailored for security and developer tools, built with React, Tailwind CSS and Vite and svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+TLS Handshake Certificate Inspector is a single-page website template tailored for security and developer tools, built with Tailwind CSS, React and Vite and svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the TLS Handshake Certificate Inspector website template free to use?
 TLS Handshake Certificate Inspector is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

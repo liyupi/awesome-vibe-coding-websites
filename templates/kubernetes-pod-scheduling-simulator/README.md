@@ -78,7 +78,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add kubernetes-p
 The KubePack — Cluster Pod Scheduling Simulator case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Kubernetes Pod Scheduling Simulator website template use?
-Kubernetes Pod Scheduling Simulator is a single-page website template tailored for devtools and developer tools, built with React, Tailwind CSS and Vite and simulation, svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Kubernetes Pod Scheduling Simulator is a single-page website template tailored for devtools and developer tools, built with Tailwind CSS, React and Vite and simulation, svg data viz and live simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Kubernetes Pod Scheduling Simulator website template free to use?
 Kubernetes Pod Scheduling Simulator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

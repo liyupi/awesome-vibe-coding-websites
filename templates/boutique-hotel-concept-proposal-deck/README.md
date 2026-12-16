@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add boutique-hot
 The Masseria Luce — Olive Estate Concept case was built by MiniMax M4 in MiniMax Code; the Casa Calma — Coastal Hotel Deck case was built by GPT-6.2 Sol in Codex; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Boutique Hotel Concept Proposal Deck template use?
-Boutique Hotel Concept Proposal Deck is a single-page website template tailored for showcasing work and fundraising & pitches, built with React and Tailwind CSS and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Boutique Hotel Concept Proposal Deck is a single-page website template tailored for fundraising & pitches and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Boutique Hotel Concept Proposal Deck template free to use?
 Boutique Hotel Concept Proposal Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
