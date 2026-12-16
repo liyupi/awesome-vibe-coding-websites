@@ -28154,11 +28154,55 @@
     ]
   },
   {
+    "slug": "3d-polar-express-snow-train-gift",
+    "title": "3D Polar Express Snow Train Gift",
+    "tagline": "Cinematic Three.js 3D Christmas Eve steam train snow diorama with Cab POV, brass whistle audio, clickable 3D gift car unboxing and WebM.",
+    "title_zh": "3D 极地特快雪国列车礼物",
+    "tagline_zh": "电影感 Three.js 3D 平安夜蒸汽火车雪景立体模型，含驾驶室第一视角、铜制汽笛音效、可点击的 3D 礼物车厢开箱与 WebM 导出。",
+    "category": "games-3d-toys",
+    "access": "pro",
+    "types": [
+      "toy",
+      "visual-asset"
+    ],
+    "styles": [
+      "dark",
+      "editorial",
+      "retro"
+    ],
+    "effects": [
+      "3d",
+      "web-audio",
+      "generative"
+    ],
+    "stack": "Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react",
+    "pages": 1,
+    "url": "https://vibefather.ai/templates/3d-polar-express-snow-train-gift",
+    "prompt": "templates/3d-polar-express-snow-train-gift/prompt.md",
+    "design": "templates/3d-polar-express-snow-train-gift/DESIGN.md",
+    "demos": [
+      {
+        "label": "Northstar Rail — Midnight Snow Express for Noah",
+        "model": "gpt-6-3-astra",
+        "tool": "Codex",
+        "url": "https://vibefather.ai/templates/3d-polar-express-snow-train-gift",
+        "image": "https://media.vibefather.ai/t/3d-polar-express-snow-train-gift/7192a690-1fa7-4ad3-b207-e4a22d7f66ef/shot_desktop.eb0b9b9639.webp"
+      },
+      {
+        "label": "AlpenGlow Line — Solstice Express for Sofia",
+        "model": "minimax-m4",
+        "tool": "MiniMax Code",
+        "url": "https://vibefather.ai/templates/3d-polar-express-snow-train-gift?case=38167b88-368e-4a90-90be-1be45b9672d1",
+        "image": "https://media.vibefather.ai/t/3d-polar-express-snow-train-gift/38167b88-368e-4a90-90be-1be45b9672d1/shot_desktop.58a9304ced.webp"
+      }
+    ]
+  },
+  {
     "slug": "stained-glass-christmas-cathedral",
     "title": "Stained Glass Christmas Cathedral",
     "tagline": "Interactive GLSL Gothic stained-glass Christmas rose window with sweeping volumetric god-rays, clickable blessing petals, organ chords.",
     "title_zh": "彩绘玻璃圣诞大教堂",
-    "tagline_zh": "可交互的 GLSL 哥特式彩绘玻璃圣诞玫瑰窗，配有扫掠式体积神圣光柱、可点击的祝福花瓣与管风琴和弦。",
+    "tagline_zh": "可交互的 GLSL 哥特式彩绘玻璃圣诞玫瑰窗，配以流动的体积神圣光柱、可点击的祝福花瓣和管风琴和弦。",
     "category": "games-3d-toys",
     "access": "pro",
     "types": [
@@ -28182,10 +28226,17 @@
     "design": "templates/stained-glass-christmas-cathedral/DESIGN.md",
     "demos": [
       {
+        "label": "Lumiere Nave — Solstice Window for Daniel",
+        "model": "glm-5-4",
+        "tool": "ZCode",
+        "url": "https://vibefather.ai/templates/stained-glass-christmas-cathedral",
+        "image": "https://media.vibefather.ai/t/stained-glass-christmas-cathedral/c30c4c47-dac7-4c0a-85f5-37dfc6794d81/shot_desktop.be3edf3ba7.webp"
+      },
+      {
         "label": "Vitrail Sanctum — Rose of Winter Light for Grace",
         "model": "claude-opus-5-5",
         "tool": "Claude Code",
-        "url": "https://vibefather.ai/templates/stained-glass-christmas-cathedral",
+        "url": "https://vibefather.ai/templates/stained-glass-christmas-cathedral?case=d5f83bc5-c12b-4b47-ba15-73f189a31c0d",
         "image": "https://media.vibefather.ai/t/stained-glass-christmas-cathedral/d5f83bc5-c12b-4b47-ba15-73f189a31c0d/shot_desktop.cb2047509a.webp"
       }
     ]

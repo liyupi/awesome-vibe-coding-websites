@@ -1,10 +1,10 @@
 # Websites built with MiniMax M4
 
-> 167 live websites built by MiniMax M4 (MiniMax) from published VibeFather prompts, ran in MiniMax Code. Every one used the prompt in its template folder with nothing added.
+> 168 live websites built by MiniMax M4 (MiniMax) from published VibeFather prompts, ran in MiniMax Code. Every one used the prompt in its template folder with nothing added.
 
 [See them live on VibeFather →](https://vibefather.ai/models/minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
-**Compare MiniMax M4 with:** [Gemini 4 Neon](../compare/gemini-4-neon-vs-minimax-m4.md) <sub>83</sub> · [Kimi K3.1 Pro](../compare/kimi-k3-1-pro-vs-minimax-m4.md) <sub>65</sub> · [GLM-5.4](../compare/glm-5-4-vs-minimax-m4.md) <sub>49</sub> · [GPT-6.2 Sol](../compare/gpt-6-2-sol-vs-minimax-m4.md) <sub>41</sub> · [Claude Opus 5.5](../compare/claude-opus-5-5-vs-minimax-m4.md) <sub>23</sub> · [DeepSeek V4.1 Flash](../compare/deepseek-v4-1-flash-vs-minimax-m4.md) <sub>15</sub> · [Claude Sonnet 5.5](../compare/claude-sonnet-5-5-vs-minimax-m4.md) <sub>9</sub> · [Gemini 4 Carbon](../compare/gemini-4-carbon-vs-minimax-m4.md) <sub>7</sub> · [GLM-5.3](../compare/glm-5-3-vs-minimax-m4.md) <sub>7</sub> · [GPT-6 Astra](../compare/gpt-6-astra-vs-minimax-m4.md) <sub>6</sub> · [GPT-6.1 Sol](../compare/gpt-6-1-sol-vs-minimax-m4.md) <sub>5</sub> · [Grok 4.7](../compare/grok-4-7-vs-minimax-m4.md) <sub>5</sub> · [GPT-6.3 Astra](../compare/gpt-6-3-astra-vs-minimax-m4.md) <sub>4</sub> · [Claude Fable 5.2](../compare/claude-fable-5-2-vs-minimax-m4.md) <sub>1</sub> · [GPT-6.2 Astra](../compare/gpt-6-2-astra-vs-minimax-m4.md) <sub>1</sub>
+**Compare MiniMax M4 with:** [Gemini 4 Neon](../compare/gemini-4-neon-vs-minimax-m4.md) <sub>83</sub> · [Kimi K3.1 Pro](../compare/kimi-k3-1-pro-vs-minimax-m4.md) <sub>65</sub> · [GLM-5.4](../compare/glm-5-4-vs-minimax-m4.md) <sub>49</sub> · [GPT-6.2 Sol](../compare/gpt-6-2-sol-vs-minimax-m4.md) <sub>41</sub> · [Claude Opus 5.5](../compare/claude-opus-5-5-vs-minimax-m4.md) <sub>23</sub> · [DeepSeek V4.1 Flash](../compare/deepseek-v4-1-flash-vs-minimax-m4.md) <sub>15</sub> · [Claude Sonnet 5.5](../compare/claude-sonnet-5-5-vs-minimax-m4.md) <sub>9</sub> · [Gemini 4 Carbon](../compare/gemini-4-carbon-vs-minimax-m4.md) <sub>7</sub> · [GLM-5.3](../compare/glm-5-3-vs-minimax-m4.md) <sub>7</sub> · [GPT-6 Astra](../compare/gpt-6-astra-vs-minimax-m4.md) <sub>6</sub> · [GPT-6.3 Astra](../compare/gpt-6-3-astra-vs-minimax-m4.md) <sub>5</sub> · [GPT-6.1 Sol](../compare/gpt-6-1-sol-vs-minimax-m4.md) <sub>5</sub> · [Grok 4.7](../compare/grok-4-7-vs-minimax-m4.md) <sub>5</sub> · [GPT-6.2 Astra](../compare/gpt-6-2-astra-vs-minimax-m4.md) <sub>1</sub> · [Claude Fable 5.2](../compare/claude-fable-5-2-vs-minimax-m4.md) <sub>1</sub>
 
 <table>
 <tr>
@@ -105,50 +105,50 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-polar-express-snow-train-gift?case=38167b88-368e-4a90-90be-1be45b9672d1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-polar-express-snow-train-gift/38167b88-368e-4a90-90be-1be45b9672d1/shot_desktop.58a9304ced.webp" width="100%" alt="3D Polar Express Snow Train Gift built by MiniMax M4 in MiniMax Code"></a><br>
+<b><a href="../templates/3d-polar-express-snow-train-gift">3D Polar Express Snow Train Gift</a></b> <sup>PRO</sup><br>
+<sub>AlpenGlow Line — Solstice Express for Sofia · MiniMax Code · <a href="https://vibefather.ai/templates/3d-polar-express-snow-train-gift?case=38167b88-368e-4a90-90be-1be45b9672d1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/film-storyboard-shotlist-studio?case=6a85ab3b-b07b-46dd-8fad-b8ecf431f8c1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/film-storyboard-shotlist-studio/6a85ab3b-b07b-46dd-8fad-b8ecf431f8c1/shot_desktop.65a663d400.webp" width="100%" alt="Film Storyboard Shotlist Studio built by MiniMax M4 in MiniMax Code"></a><br>
 <b><a href="../templates/film-storyboard-shotlist-studio">Film Storyboard Shotlist Studio</a></b> <sup>PRO</sup><br>
 <sub>FrameDeck — Night Grand-Tourer 30s Spot · MiniMax Code · <a href="https://vibefather.ai/templates/film-storyboard-shotlist-studio?case=6a85ab3b-b07b-46dd-8fad-b8ecf431f8c1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/conditional-form-funnel-builder?case=8cd304d2-5170-4eea-b1cf-41975aa658fe&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/conditional-form-funnel-builder/8cd304d2-5170-4eea-b1cf-41975aa658fe/shot_desktop.29467c5fef.webp" width="100%" alt="Conditional Form &amp; Funnel Builder built by MiniMax M4 in MiniMax Code"></a><br>
 <b><a href="../templates/conditional-form-funnel-builder">Conditional Form &amp; Funnel Builder</a></b> <sup>PRO</sup><br>
 <sub>FlowForm — Enterprise Demo Qualifier · MiniMax Code · <a href="https://vibefather.ai/templates/conditional-form-funnel-builder?case=8cd304d2-5170-4eea-b1cf-41975aa658fe&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/usage-billing-unit-economics-lab?case=bd8eb5a8-98b5-4727-be4e-1a48aeb6a295&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/usage-billing-unit-economics-lab/bd8eb5a8-98b5-4727-be4e-1a48aeb6a295/shot_desktop.12a9af1be9.webp" width="100%" alt="Usage Billing Unit Economics Lab built by MiniMax M4 in MiniMax Code"></a><br>
 <b><a href="../templates/usage-billing-unit-economics-lab">Usage Billing Unit Economics Lab</a></b> <sup>PRO</sup><br>
 <sub>MeterCraft — Agentic AI Credit Model · MiniMax Code · <a href="https://vibefather.ai/templates/usage-billing-unit-economics-lab?case=bd8eb5a8-98b5-4727-be4e-1a48aeb6a295&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/b2b-interactive-proposal-deal-room?case=5f36a6cb-fd03-4b5c-8ea9-e774c63b1130&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/b2b-interactive-proposal-deal-room/5f36a6cb-fd03-4b5c-8ea9-e774c63b1130/shot_desktop.2103a98881.webp" width="100%" alt="B2B Interactive Proposal Deal Room built by MiniMax M4 in MiniMax Code"></a><br>
 <b><a href="../templates/b2b-interactive-proposal-deal-room">B2B Interactive Proposal Deal Room</a></b> <sup>PRO</sup><br>
 <sub>Kestrel Advisory — Enterprise AI Sprint · MiniMax Code · <a href="https://vibefather.ai/templates/b2b-interactive-proposal-deal-room?case=5f36a6cb-fd03-4b5c-8ea9-e774c63b1130&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/humanoid-robotics-ai-lab-website?case=9ebace73-c960-428f-8f61-5242f1d8472c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/humanoid-robotics-ai-lab-website/9ebace73-c960-428f-8f61-5242f1d8472c/shot_desktop.f588c14bed.webp" width="100%" alt="Humanoid Robotics AI Lab Website built by MiniMax M4 in MiniMax Code"></a><br>
 <b><a href="../templates/humanoid-robotics-ai-lab-website">Humanoid Robotics AI Lab Website</a></b> <sup>PRO</sup><br>
 <sub>Aethel Robotics — M-2 Articulated Lab · MiniMax Code · <a href="https://vibefather.ai/templates/humanoid-robotics-ai-lab-website?case=9ebace73-c960-428f-8f61-5242f1d8472c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/artisan-handwoven-textile-gallery?case=2dcbb9ff-1bb7-4bd1-87b0-3fc811977273&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/artisan-handwoven-textile-gallery/2dcbb9ff-1bb7-4bd1-87b0-3fc811977273/shot_desktop.c41244ae18.webp" width="100%" alt="Artisan Handwoven Textile Gallery built by MiniMax M4 in MiniMax Code"></a><br>
 <b><a href="../templates/artisan-handwoven-textile-gallery">Artisan Handwoven Textile Gallery</a></b> <sup>PRO</sup><br>
 <sub>Kors &amp; Väv — Nordic Textiles · MiniMax Code · <a href="https://vibefather.ai/templates/artisan-handwoven-textile-gallery?case=2dcbb9ff-1bb7-4bd1-87b0-3fc811977273&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/startup-financial-runway-studio?case=3466c7c1-8538-4bd0-891e-e3f9df131da5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/startup-financial-runway-studio/3466c7c1-8538-4bd0-891e-e3f9df131da5/shot_desktop.b71611a013.webp" width="100%" alt="Startup Financial Runway Studio built by MiniMax M4 in MiniMax Code"></a><br>
 <b><a href="../templates/startup-financial-runway-studio">Startup Financial Runway Studio</a></b> <sup>PRO</sup><br>
 <sub>RunwayCraft — Seed AI DevTool Plan · MiniMax Code · <a href="https://vibefather.ai/templates/startup-financial-runway-studio?case=3466c7c1-8538-4bd0-891e-e3f9df131da5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/boutique-hotel-concept-proposal-deck?case=1461d411-44a6-4fdc-b60e-8f87774fea90&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/boutique-hotel-concept-proposal-deck/1461d411-44a6-4fdc-b60e-8f87774fea90/shot_desktop.01f22a5610.webp" width="100%" alt="Boutique Hotel Concept Proposal Deck built by MiniMax M4 in MiniMax Code"></a><br>
-<b><a href="../templates/boutique-hotel-concept-proposal-deck">Boutique Hotel Concept Proposal Deck</a></b> <sup>PRO</sup><br>
-<sub>Masseria Luce — Olive Estate Concept · MiniMax Code · <a href="https://vibefather.ai/templates/boutique-hotel-concept-proposal-deck?case=1461d411-44a6-4fdc-b60e-8f87774fea90&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -157,6 +157,7 @@
 
 | Template | Content | Tool | |
 |---|---|---|---|
+| [Boutique Hotel Concept Proposal Deck](../templates/boutique-hotel-concept-proposal-deck) | Masseria Luce — Olive Estate Concept | MiniMax Code | [Live demo](https://vibefather.ai/templates/boutique-hotel-concept-proposal-deck?case=1461d411-44a6-4fdc-b60e-8f87774fea90&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Tactile Lo-Fi Tape Loop Audio Deck](../templates/tactile-lo-fi-tape-loop-audio-deck) | VelvetReel — Midnight Study Cassette Lab | MiniMax Code | [Live demo](https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?case=c5c61500-6b10-4216-b665-c37fc57214ac&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [AI Voice Notes Meeting Summary App](../templates/ai-voice-notes-meeting-summary-app) | Clinical & research field memos | MiniMax Code | [Live demo](https://vibefather.ai/templates/ai-voice-notes-meeting-summary-app?case=b7fcc4d6-fe80-479e-8382-77c2cb28904b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Help Desk Ticketing App](../templates/help-desk-ticketing-app) | TriageFlow — DevTools Support Hub | MiniMax Code | [Live demo](https://vibefather.ai/templates/help-desk-ticketing-app?case=4bd89fa2-133a-41a0-b35b-f75e3eac80b4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |

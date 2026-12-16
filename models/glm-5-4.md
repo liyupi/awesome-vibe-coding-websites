@@ -1,10 +1,10 @@
 # Websites built with GLM-5.4
 
-> 137 live websites built by GLM-5.4 (Zhipu AI) from published VibeFather prompts, ran in ZCode. Every one used the prompt in its template folder with nothing added.
+> 138 live websites built by GLM-5.4 (Zhipu AI) from published VibeFather prompts, ran in ZCode. Every one used the prompt in its template folder with nothing added.
 
 [See them live on VibeFather →](https://vibefather.ai/models/glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
-**Compare GLM-5.4 with:** [Kimi K3.1 Pro](../compare/glm-5-4-vs-kimi-k3-1-pro.md) <sub>74</sub> · [Gemini 4 Neon](../compare/gemini-4-neon-vs-glm-5-4.md) <sub>69</sub> · [MiniMax M4](../compare/glm-5-4-vs-minimax-m4.md) <sub>49</sub> · [GPT-6.2 Sol](../compare/glm-5-4-vs-gpt-6-2-sol.md) <sub>42</sub> · [DeepSeek V4.1 Flash](../compare/deepseek-v4-1-flash-vs-glm-5-4.md) <sub>16</sub> · [Claude Opus 5.5](../compare/claude-opus-5-5-vs-glm-5-4.md) <sub>12</sub> · [GLM-5.3](../compare/glm-5-3-vs-glm-5-4.md) <sub>12</sub> · [Gemini 4 Carbon](../compare/gemini-4-carbon-vs-glm-5-4.md) <sub>7</sub> · [Claude Sonnet 5.5](../compare/claude-sonnet-5-5-vs-glm-5-4.md) <sub>9</sub> · [GPT-6 Astra](../compare/glm-5-4-vs-gpt-6-astra.md) <sub>7</sub> · [GPT-6.3 Astra](../compare/glm-5-4-vs-gpt-6-3-astra.md) <sub>3</sub> · [Claude Fable 5.2](../compare/claude-fable-5-2-vs-glm-5-4.md) <sub>2</sub> · [GPT-6.2 Astra](../compare/glm-5-4-vs-gpt-6-2-astra.md) <sub>1</sub> · [GPT-6.1 Sol](../compare/glm-5-4-vs-gpt-6-1-sol.md) <sub>1</sub>
+**Compare GLM-5.4 with:** [Kimi K3.1 Pro](../compare/glm-5-4-vs-kimi-k3-1-pro.md) <sub>74</sub> · [Gemini 4 Neon](../compare/gemini-4-neon-vs-glm-5-4.md) <sub>69</sub> · [MiniMax M4](../compare/glm-5-4-vs-minimax-m4.md) <sub>49</sub> · [GPT-6.2 Sol](../compare/glm-5-4-vs-gpt-6-2-sol.md) <sub>42</sub> · [DeepSeek V4.1 Flash](../compare/deepseek-v4-1-flash-vs-glm-5-4.md) <sub>16</sub> · [Claude Opus 5.5](../compare/claude-opus-5-5-vs-glm-5-4.md) <sub>13</sub> · [GLM-5.3](../compare/glm-5-3-vs-glm-5-4.md) <sub>12</sub> · [Gemini 4 Carbon](../compare/gemini-4-carbon-vs-glm-5-4.md) <sub>7</sub> · [Claude Sonnet 5.5](../compare/claude-sonnet-5-5-vs-glm-5-4.md) <sub>9</sub> · [GPT-6 Astra](../compare/glm-5-4-vs-gpt-6-astra.md) <sub>7</sub> · [GPT-6.3 Astra](../compare/glm-5-4-vs-gpt-6-3-astra.md) <sub>3</sub> · [Claude Fable 5.2](../compare/claude-fable-5-2-vs-glm-5-4.md) <sub>2</sub> · [GPT-6.2 Astra](../compare/glm-5-4-vs-gpt-6-2-astra.md) <sub>1</sub> · [GPT-6.1 Sol](../compare/glm-5-4-vs-gpt-6-1-sol.md) <sub>1</sub>
 
 <table>
 <tr>
@@ -33,122 +33,122 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/stained-glass-christmas-cathedral?case=c30c4c47-dac7-4c0a-85f5-37dfc6794d81&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/stained-glass-christmas-cathedral/c30c4c47-dac7-4c0a-85f5-37dfc6794d81/shot_desktop.be3edf3ba7.webp" width="100%" alt="Stained Glass Christmas Cathedral built by GLM-5.4 in ZCode"></a><br>
+<b><a href="../templates/stained-glass-christmas-cathedral">Stained Glass Christmas Cathedral</a></b> <sup>PRO</sup><br>
+<sub>Lumiere Nave — Solstice Window for Daniel · ZCode · <a href="https://vibefather.ai/templates/stained-glass-christmas-cathedral?case=c30c4c47-dac7-4c0a-85f5-37dfc6794d81&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/claymation-gingerbread-village-lab?case=c21de809-9157-4ae9-8ada-aa89fca65ce4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/claymation-gingerbread-village-lab/c21de809-9157-4ae9-8ada-aa89fca65ce4/shot_desktop.439c5e3654.webp" width="100%" alt="Claymation Gingerbread Village Lab built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/claymation-gingerbread-village-lab">Claymation Gingerbread Village Lab</a></b> <sup>PRO</sup><br>
 <sub>PipingCo — Peppermint Hamlet for Milo · ZCode · <a href="https://vibefather.ai/templates/claymation-gingerbread-village-lab?case=c21de809-9157-4ae9-8ada-aa89fca65ce4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/pixel-art-christmas-cabin-hearth?case=4fea24ac-0679-49bd-a1a5-de28631ded96&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/pixel-art-christmas-cabin-hearth/4fea24ac-0679-49bd-a1a5-de28631ded96/shot_desktop.ede75c92bc.webp" width="100%" alt="Pixel Art Christmas Cabin Hearth built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/pixel-art-christmas-cabin-hearth">Pixel Art Christmas Cabin Hearth</a></b> <sup>PRO</sup><br>
 <sub>EmberNook — Snowfall Retreat for Leo · ZCode · <a href="https://vibefather.ai/templates/pixel-art-christmas-cabin-hearth?case=4fea24ac-0679-49bd-a1a5-de28631ded96&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?case=87df6fb1-8ff7-44e3-86ac-570c6eafba57&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-cnc-g-code-toolpath-simulator/87df6fb1-8ff7-44e3-86ac-570c6eafba57/shot_desktop.c21ea7ff1d.webp" width="100%" alt="3D CNC G-Code Toolpath Simulator built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/3d-cnc-g-code-toolpath-simulator">3D CNC G-Code Toolpath Simulator</a></b> <sup>PRO</sup><br>
 <sub>MillTrace CAM — Billet Impeller Pocket · ZCode · <a href="https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?case=87df6fb1-8ff7-44e3-86ac-570c6eafba57&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/architectural-hand-blown-glass-studio?case=ee63d2a1-52c0-4d23-9f18-6848ee317e19&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/architectural-hand-blown-glass-studio/ee63d2a1-52c0-4d23-9f18-6848ee317e19/shot_desktop.cfc849870a.webp" width="100%" alt="Architectural Hand-Blown Glass Studio built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/architectural-hand-blown-glass-studio">Architectural Hand-Blown Glass Studio</a></b> <sup>PRO</sup><br>
 <sub>Vetro &amp; Ljus — Architectural Glass · ZCode · <a href="https://vibefather.ai/templates/architectural-hand-blown-glass-studio?case=ee63d2a1-52c0-4d23-9f18-6848ee317e19&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/digital-logic-circuit-simulator?case=97a360a2-68ed-4ed1-b8a3-de6ca76c7bea&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/digital-logic-circuit-simulator/97a360a2-68ed-4ed1-b8a3-de6ca76c7bea/shot_desktop.38e494897a.webp" width="100%" alt="Digital Logic Circuit Simulator built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/digital-logic-circuit-simulator">Digital Logic Circuit Simulator</a></b> <sup>PRO</sup><br>
 <sub>GateLab — 4-Bit Counter &amp; Hex Decoder · ZCode · <a href="https://vibefather.ai/templates/digital-logic-circuit-simulator?case=97a360a2-68ed-4ed1-b8a3-de6ca76c7bea&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/parametric-2d-technical-cad-studio?case=40629619-11f0-40b0-a393-5ccbfb9347d3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/parametric-2d-technical-cad-studio/40629619-11f0-40b0-a393-5ccbfb9347d3/shot_desktop.6f1810350e.webp" width="100%" alt="Parametric 2D Technical CAD Studio built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/parametric-2d-technical-cad-studio">Parametric 2D Technical CAD Studio</a></b> <sup>PRO</sup><br>
 <sub>DraftCore CAD — Planetary Gear Housing · ZCode · <a href="https://vibefather.ai/templates/parametric-2d-technical-cad-studio?case=40629619-11f0-40b0-a393-5ccbfb9347d3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/node-based-webgl-shader-graph-lab?case=14c423d7-00cf-46ad-be34-5684afdfffa4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/node-based-webgl-shader-graph-lab/14c423d7-00cf-46ad-be34-5684afdfffa4/shot_desktop.6ac3ad9a0b.webp" width="100%" alt="Node-Based WebGL Shader Graph Lab built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/node-based-webgl-shader-graph-lab">Node-Based WebGL Shader Graph Lab</a></b> <sup>PRO</sup><br>
 <sub>PrismGraph — Iridescent Domain Warp · ZCode · <a href="https://vibefather.ai/templates/node-based-webgl-shader-graph-lab?case=14c423d7-00cf-46ad-be34-5684afdfffa4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/tactile-beat-pad-drum-sequencer?case=09efe3b8-0eb8-4015-8e98-490b0ecb13ef&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/tactile-beat-pad-drum-sequencer/09efe3b8-0eb8-4015-8e98-490b0ecb13ef/shot_desktop.bd5d9a316f.webp" width="100%" alt="Tactile Beat Pad Drum Sequencer built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/tactile-beat-pad-drum-sequencer">Tactile Beat Pad Drum Sequencer</a></b><br>
 <sub>Pulsebox 16 — Analog Synth Sequencer · ZCode · <a href="https://vibefather.ai/templates/tactile-beat-pad-drum-sequencer?case=09efe3b8-0eb8-4015-8e98-490b0ecb13ef&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=b42eaeef-b7da-414f-809a-b0066fe9d290&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/svg-vector-icon-editor-studio/b42eaeef-b7da-414f-809a-b0066fe9d290/shot_desktop.c80b36bf1a.webp" width="100%" alt="SVG Vector Icon Editor Studio built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/svg-vector-icon-editor-studio">SVG Vector Icon Editor Studio</a></b> <sup>PRO</sup><br>
 <sub>GlyphCraft — Brand Mark Vector Lab · ZCode · <a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=b42eaeef-b7da-414f-809a-b0066fe9d290&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/warehouse-slotting-fulfillment-twin?case=921ce538-8126-467b-916a-6a33c4325ca4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/warehouse-slotting-fulfillment-twin/921ce538-8126-467b-916a-6a33c4325ca4/shot_desktop.0363830e9f.webp" width="100%" alt="Warehouse Slotting Fulfillment Twin built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/warehouse-slotting-fulfillment-twin">Warehouse Slotting Fulfillment Twin</a></b> <sup>PRO</sup><br>
 <sub>StrataOps Twin — Hub-04 E-Commerce DC · ZCode · <a href="https://vibefather.ai/templates/warehouse-slotting-fulfillment-twin?case=921ce538-8126-467b-916a-6a33c4325ca4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/handcrafted-kitchen-knife-forge?case=43f6f865-4ea2-4b2f-b9bb-e0f9ae644929&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/handcrafted-kitchen-knife-forge/43f6f865-4ea2-4b2f-b9bb-e0f9ae644929/shot_desktop.ff57313b25.webp" width="100%" alt="Handcrafted Kitchen Knife Forge built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/handcrafted-kitchen-knife-forge">Handcrafted Kitchen Knife Forge</a></b> <sup>PRO</sup><br>
 <sub>Anvil &amp; Grain — Bespoke Chef Knives · ZCode · <a href="https://vibefather.ai/templates/handcrafted-kitchen-knife-forge?case=43f6f865-4ea2-4b2f-b9bb-e0f9ae644929&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/interactive-gantt-resource-planner?case=d5c2e49d-59d0-422a-9f40-8c7d4db36559&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/interactive-gantt-resource-planner/d5c2e49d-59d0-422a-9f40-8c7d4db36559/shot_desktop.c9c643a59e.webp" width="100%" alt="Interactive Gantt Resource Planner built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/interactive-gantt-resource-planner">Interactive Gantt Resource Planner</a></b> <sup>PRO</sup><br>
 <sub>CadencePlan — Platform v2.0 Launch · ZCode · <a href="https://vibefather.ai/templates/interactive-gantt-resource-planner?case=d5c2e49d-59d0-422a-9f40-8c7d4db36559&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/botanical-incense-apothecary-studio?case=c96ae8bf-f3bd-42e8-93b9-969caa26e473&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/botanical-incense-apothecary-studio/c96ae8bf-f3bd-42e8-93b9-969caa26e473/shot_desktop.3f3867f5b0.webp" width="100%" alt="Botanical Incense &amp; Apothecary Studio built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/botanical-incense-apothecary-studio">Botanical Incense &amp; Apothecary Studio</a></b> <sup>PRO</sup><br>
 <sub>Kōro &amp; Still — Botanical Incense · ZCode · <a href="https://vibefather.ai/templates/botanical-incense-apothecary-studio?case=c96ae8bf-f3bd-42e8-93b9-969caa26e473&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/cast-bronze-hardware-foundry?case=0f3ddb82-d458-429a-84d9-4613510bedd5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/cast-bronze-hardware-foundry/0f3ddb82-d458-429a-84d9-4613510bedd5/shot_desktop.ad4cc9320e.webp" width="100%" alt="Cast-Bronze Hardware Foundry built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/cast-bronze-hardware-foundry">Cast-Bronze Hardware Foundry</a></b> <sup>PRO</sup><br>
 <sub>Fonderie Brume — Cast Bronze · ZCode · <a href="https://vibefather.ai/templates/cast-bronze-hardware-foundry?case=0f3ddb82-d458-429a-84d9-4613510bedd5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/browser-multi-track-daw-studio?case=e02ebd62-2a09-4b5a-b832-f63478406a13&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/browser-multi-track-daw-studio/e02ebd62-2a09-4b5a-b832-f63478406a13/shot_desktop.c2da4cb181.webp" width="100%" alt="Browser Multi-Track DAW Studio built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/browser-multi-track-daw-studio">Browser Multi-Track DAW Studio</a></b> <sup>PRO</sup><br>
 <sub>Taktik Studio — Berlin Minimal Session · ZCode · <a href="https://vibefather.ai/templates/browser-multi-track-daw-studio?case=e02ebd62-2a09-4b5a-b832-f63478406a13&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/editorial-magazine-layout-studio?case=cca811e8-e9a8-4f3c-b2aa-036707775a8d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/editorial-magazine-layout-studio/cca811e8-e9a8-4f3c-b2aa-036707775a8d/shot_desktop.4852a36793.webp" width="100%" alt="Editorial Magazine Layout Studio built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/editorial-magazine-layout-studio">Editorial Magazine Layout Studio</a></b> <sup>PRO</sup><br>
 <sub>Monolith Quarterly — Issue 14: Material Silence · ZCode · <a href="https://vibefather.ai/templates/editorial-magazine-layout-studio?case=cca811e8-e9a8-4f3c-b2aa-036707775a8d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/holographic-trading-card-showcase?case=41edcfba-e7b2-4b05-9b68-96a8d8d82e39&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/holographic-trading-card-showcase/41edcfba-e7b2-4b05-9b68-96a8d8d82e39/shot_desktop.5872ff1af8.webp" width="100%" alt="Holographic Trading Card Showcase built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/holographic-trading-card-showcase">Holographic Trading Card Showcase</a></b> <sup>PRO</sup><br>
 <sub>Deep-sea bioluminescent card set · ZCode · <a href="https://vibefather.ai/templates/holographic-trading-card-showcase?case=41edcfba-e7b2-4b05-9b68-96a8d8d82e39&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/industrial-manufacturing-company-website?case=4d629633-6003-45d0-aef8-33f0bef7eb6d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/industrial-manufacturing-company-website/4d629633-6003-45d0-aef8-33f0bef7eb6d/shot_desktop.57670a297e.webp" width="100%" alt="Industrial Manufacturing Company Website built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/industrial-manufacturing-company-website">Industrial Manufacturing Company Website</a></b> <sup>PRO</sup><br>
 <sub>CNC machine shop, Halbrook · ZCode · <a href="https://vibefather.ai/templates/industrial-manufacturing-company-website?case=4d629633-6003-45d0-aef8-33f0bef7eb6d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/hand-built-wooden-skiff-atelier?case=945a7cfd-a043-4c1c-b471-26f42b3c9828&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/hand-built-wooden-skiff-atelier/945a7cfd-a043-4c1c-b471-26f42b3c9828/shot_desktop.069ac7fe48.webp" width="100%" alt="Hand-Built Wooden Skiff Atelier built by GLM-5.4 in ZCode"></a><br>
 <b><a href="../templates/hand-built-wooden-skiff-atelier">Hand-Built Wooden Skiff Atelier</a></b> <sup>PRO</sup><br>
 <sub>Strake &amp; Rove — Wooden Skiffs · ZCode · <a href="https://vibefather.ai/templates/hand-built-wooden-skiff-atelier?case=945a7cfd-a043-4c1c-b471-26f42b3c9828&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/artisan-woodblock-printmaking-atelier?case=0759e1f8-f5b5-45a2-aa91-bf20c0b003a7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/artisan-woodblock-printmaking-atelier/0759e1f8-f5b5-45a2-aa91-bf20c0b003a7/shot_desktop.f4d76ce844.webp" width="100%" alt="Artisan Woodblock Printmaking Atelier built by GLM-5.4 in ZCode"></a><br>
-<b><a href="../templates/artisan-woodblock-printmaking-atelier">Artisan Woodblock Printmaking Atelier</a></b> <sup>PRO</sup><br>
-<sub>Sakura &amp; Kento — Woodblock Prints · ZCode · <a href="https://vibefather.ai/templates/artisan-woodblock-printmaking-atelier?case=0759e1f8-f5b5-45a2-aa91-bf20c0b003a7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -157,6 +157,7 @@
 
 | Template | Content | Tool | |
 |---|---|---|---|
+| [Artisan Woodblock Printmaking Atelier](../templates/artisan-woodblock-printmaking-atelier) | Sakura & Kento — Woodblock Prints | ZCode | [Live demo](https://vibefather.ai/templates/artisan-woodblock-printmaking-atelier?case=0759e1f8-f5b5-45a2-aa91-bf20c0b003a7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Aquarium Exhibits and Tickets Website](../templates/aquarium-exhibits-and-tickets-website) | Lumen Bay Aquarium | ZCode | [Live demo](https://vibefather.ai/templates/aquarium-exhibits-and-tickets-website?case=6daee0bb-3e30-46a2-b6af-73c69965aa0b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Custom Wooden Surfboard Shaper Studio](../templates/custom-wooden-surfboard-shaper-studio) | Tidewood Craft — Coastal Cedar Surfboards | ZCode | [Live demo](https://vibefather.ai/templates/custom-wooden-surfboard-shaper-studio?case=6740fda1-63c9-4b13-9415-d972d7c637df&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Dermatology Aesthetic Clinic Website](../templates/dermatology-aesthetic-clinic-website) | Portland architectural skin clinic | ZCode | [Live demo](https://vibefather.ai/templates/dermatology-aesthetic-clinic-website?case=9e0f036e-8454-46ba-acdc-08d401d239ca&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
@@ -173,8 +174,8 @@
 | [Artisan Handwoven Textile Gallery](../templates/artisan-handwoven-textile-gallery) | Kors & Väv — Nordic Textiles | ZCode | [Live demo](https://vibefather.ai/templates/artisan-handwoven-textile-gallery?case=c4d88db7-e11d-4957-aee2-06598c4f6a4a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Heritage Bonsai & Moss Conservatory](../templates/heritage-bonsai-moss-conservatory) | Koke & Hinoki — Bonsai Conservatory | ZCode | [Live demo](https://vibefather.ai/templates/heritage-bonsai-moss-conservatory?case=58396027-ab79-4b94-bf27-1f298dfee4a1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Single-Estate Olive Oil Grove & Mill](../templates/single-estate-olive-oil-grove-mill) | Pietra & Ulivo — Estate Mill | ZCode | [Live demo](https://vibefather.ai/templates/single-estate-olive-oil-grove-mill?case=e3f0b1c2-d1e7-4112-8c67-f512497fb7d7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [Bespoke Analog Turntable Atelier](../templates/bespoke-analog-turntable-atelier) | Plinth & Gimbal — Analog Decks | ZCode | [Live demo](https://vibefather.ai/templates/bespoke-analog-turntable-atelier?case=7c0babd9-55c0-47f3-8df5-32d8eea2560f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Browser Flight Simulator Game](../templates/browser-flight-simulator-game) | Golden-hour coastal archipelago | ZCode | [Live demo](https://vibefather.ai/templates/browser-flight-simulator-game?case=7d56e1cc-5ba7-408f-91f4-4c3fe212eccd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Bespoke Analog Turntable Atelier](../templates/bespoke-analog-turntable-atelier) | Plinth & Gimbal — Analog Decks | ZCode | [Live demo](https://vibefather.ai/templates/bespoke-analog-turntable-atelier?case=7c0babd9-55c0-47f3-8df5-32d8eea2560f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Bespoke Concert Grand Piano Atelier](../templates/bespoke-concert-grand-piano-atelier) | Klang & Fichte — Concert Grands | ZCode | [Live demo](https://vibefather.ai/templates/bespoke-concert-grand-piano-atelier?case=24e616c9-afc4-44ad-a7ef-8ff2420f50b2&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Hand-Forged Culinary Knife Atelier](../templates/hand-forged-culinary-knife-atelier) | Smedja Sato — Hand-Forged Blades | ZCode | [Live demo](https://vibefather.ai/templates/hand-forged-culinary-knife-atelier?case=eed6bb6b-37a0-4443-ae1e-e21f575d40cd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Spatial Audio Synth Patch Bay Lab](../templates/spatial-audio-synth-patch-bay-lab) | SubHarmonic Lab — Ambient Drone Patch Desk | ZCode | [Live demo](https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?case=60c104d9-8549-4cc9-b734-b6862206e7c6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |

@@ -1,6 +1,6 @@
 # Claude Opus 5.5 vs GLM-5.4: same prompt, two websites
 
-> 12 templates built by both Claude Opus 5.5 (Anthropic) and GLM-5.4 (Zhipu AI) from the identical published prompt. Left: Claude Opus 5.5. Right: GLM-5.4.
+> 13 templates built by both Claude Opus 5.5 (Anthropic) and GLM-5.4 (Zhipu AI) from the identical published prompt. Left: Claude Opus 5.5. Right: GLM-5.4.
 
 [Compare them live on VibeFather →](https://vibefather.ai/compare/claude-opus-5-5-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare)
 
@@ -11,6 +11,13 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/claymation-gingerbread-village-lab/597fcbd6-380a-4b8d-863f-e1b22093f470/shot_desktop.63ab957ba4.webp" width="100%" alt="Claymation Gingerbread Village Lab built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Claude Code</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/claymation-gingerbread-village-lab/c21de809-9157-4ae9-8ada-aa89fca65ce4/shot_desktop.439c5e3654.webp" width="100%" alt="Claymation Gingerbread Village Lab built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/stained-glass-christmas-cathedral">Stained Glass Christmas Cathedral</a></b> — <sub>Interactive GLSL Gothic stained-glass Christmas rose window with sweeping volumetric god-rays, clickable blessing petals, organ chords.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/stained-glass-christmas-cathedral/d5f83bc5-c12b-4b47-ba15-73f189a31c0d/shot_desktop.cb2047509a.webp" width="100%" alt="Stained Glass Christmas Cathedral built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Claude Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/stained-glass-christmas-cathedral/c30c4c47-dac7-4c0a-85f5-37dfc6794d81/shot_desktop.be3edf3ba7.webp" width="100%" alt="Stained Glass Christmas Cathedral built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/interactive-3d-globe-travel-journal">Interactive 3D Globe Travel Journal</a></b> — <sub>A travel writer's journal where routes arc across a dotted 3D globe as readers scroll from stop to stop.</sub></td>

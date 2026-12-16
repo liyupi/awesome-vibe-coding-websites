@@ -20,18 +20,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/tactile-lo-fi-tape-loop-audio-deck/c5c61500-6b10-4216-b665-c37fc57214ac/shot_desktop.f0f63dba7a.webp" width="100%" alt="Tactile Lo-Fi Tape Loop Audio Deck built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/wax-seal-christmas-letterpress-card">Wax-Seal Christmas Letterpress Card</a></b> — <sub>Tactile heritage letterpress Christmas card with physical wax-seal unsealing ritual, gold-foil shimmer, secret gift voucher and #gift=.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/wax-seal-christmas-letterpress-card/f045bf40-aaa5-4271-9b2f-67c6229eb523/shot_desktop.fbd787b239.webp" width="100%" alt="Wax-Seal Christmas Letterpress Card built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/wax-seal-christmas-letterpress-card/6d51f3a6-c8ec-4e5c-a489-282f182d0fac/shot_desktop.82911181d6.webp" width="100%" alt="Wax-Seal Christmas Letterpress Card built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/modular-timber-prefab-cabin-studio">Modular Timber Prefab Cabin Studio</a></b> — <sub>Nordic charred-cedar prefab cabin studio with real photography, SVG floorplans, and off-grid configurator.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/modular-timber-prefab-cabin-studio/a1a59d4f-8780-45ed-8297-2dcbe7f6c7d5/shot_desktop.d0625f92d0.webp" width="100%" alt="Modular Timber Prefab Cabin Studio built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/modular-timber-prefab-cabin-studio/e2601749-b178-42e1-8b1a-e08cf0b6b631/shot_desktop.82e2fd066d.webp" width="100%" alt="Modular Timber Prefab Cabin Studio built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/wax-seal-christmas-letterpress-card">Wax-Seal Christmas Letterpress Card</a></b> — <sub>Tactile heritage letterpress Christmas card with physical wax-seal unsealing ritual, gold-foil shimmer, secret gift voucher and #gift=.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/wax-seal-christmas-letterpress-card/f045bf40-aaa5-4271-9b2f-67c6229eb523/shot_desktop.fbd787b239.webp" width="100%" alt="Wax-Seal Christmas Letterpress Card built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/wax-seal-christmas-letterpress-card/6d51f3a6-c8ec-4e5c-a489-282f182d0fac/shot_desktop.82911181d6.webp" width="100%" alt="Wax-Seal Christmas Letterpress Card built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/christmas-pop-up-paper-theater">Christmas Pop-Up Paper Theater</a></b> — <sub>Interactive 5-chapter Victorian cut-paper pop-up Christmas theater with 7-layer depth parallax, backlit glow, celesta audio and gift.</sub></td>
@@ -279,18 +279,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/bespoke-acetate-eyewear-atelier/70c149dc-7392-4a80-9495-9c57ab0b0d63/shot_desktop.d590d8fd69.webp" width="100%" alt="Bespoke Acetate Eyewear Atelier built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/pre-seed-startup-teaser-deck">Pre Seed Startup Teaser Deck</a></b> — <sub>Punchy 10-slide 16:9 angel-investor teaser deck with clickable product preview, live market sizing math, and PDF export.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/pre-seed-startup-teaser-deck/77c6c16a-1a05-4342-9c15-e99eab097a7a/shot_desktop.597ba02685.webp" width="100%" alt="Pre Seed Startup Teaser Deck built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/pre-seed-startup-teaser-deck/68bc785c-5fff-42c3-a61c-c617a2bd5b85/shot_desktop.1fa9a96591.webp" width="100%" alt="Pre Seed Startup Teaser Deck built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/holographic-trading-card-showcase">Holographic Trading Card Showcase</a></b> — <sub>An interactive 3D holographic foil card showcase with six optical finishes, pack opening, binder, and deck builder.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/holographic-trading-card-showcase/dfbae922-946c-4490-abc6-3f402f0a4b25/shot_desktop.0ac6a4b243.webp" width="100%" alt="Holographic Trading Card Showcase built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/holographic-trading-card-showcase/03410584-7fd4-4d5c-a1f5-cfa781624c00/shot_desktop.280cc6d40e.webp" width="100%" alt="Holographic Trading Card Showcase built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/pre-seed-startup-teaser-deck">Pre Seed Startup Teaser Deck</a></b> — <sub>Punchy 10-slide 16:9 angel-investor teaser deck with clickable product preview, live market sizing math, and PDF export.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/pre-seed-startup-teaser-deck/77c6c16a-1a05-4342-9c15-e99eab097a7a/shot_desktop.597ba02685.webp" width="100%" alt="Pre Seed Startup Teaser Deck built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/pre-seed-startup-teaser-deck/68bc785c-5fff-42c3-a61c-c617a2bd5b85/shot_desktop.1fa9a96591.webp" width="100%" alt="Pre Seed Startup Teaser Deck built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/certification-exam-mock-test-app">Certification Exam Mock Test App</a></b> — <sub>Zero-bezel mobile certification exam simulator with timed/study modes, flag grid, and domain analytics.</sub></td>
@@ -307,18 +307,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/daily-journal-mood-tracker-app/333cd423-aca1-4e1a-9aaf-885eff93a282/shot_desktop.a59cf3c8e9.webp" width="100%" alt="Daily Journal Mood Tracker App built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/freelance-time-invoice-mobile-app">Freelance Time Invoice Mobile App</a></b> — <sub>Mobile-first billable timer &amp; instant invoice PWA with stopwatch, hourly rates, one-tap PDF invoice, and revenue charts.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/freelance-time-invoice-mobile-app/230e4147-381b-4900-b9f3-daed0d0a5f03/shot_desktop.87a19a4891.webp" width="100%" alt="Freelance Time Invoice Mobile App built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/freelance-time-invoice-mobile-app/550b57d3-0c47-4909-a843-7bc450405449/shot_desktop.84cd8ce23c.webp" width="100%" alt="Freelance Time Invoice Mobile App built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/ai-agent-startup-landing-page">AI Agent Startup Landing Page</a></b> — <sub>A dark agent-platform landing page where task cards travel a live node graph and steps pin on scroll.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ai-agent-startup-landing-page/2c013ac6-12a1-4415-b78c-8d3f8d4f96ab/shot_desktop.e2c69f0e52.webp" width="100%" alt="AI Agent Startup Landing Page built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ai-agent-startup-landing-page/f93c558d-eb9f-4aef-8ed4-36fc90b4e9e7/shot_desktop.3308f3364b.webp" width="100%" alt="AI Agent Startup Landing Page built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/freelance-time-invoice-mobile-app">Freelance Time Invoice Mobile App</a></b> — <sub>Mobile-first billable timer &amp; instant invoice PWA with stopwatch, hourly rates, one-tap PDF invoice, and revenue charts.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/freelance-time-invoice-mobile-app/230e4147-381b-4900-b9f3-daed0d0a5f03/shot_desktop.87a19a4891.webp" width="100%" alt="Freelance Time Invoice Mobile App built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/freelance-time-invoice-mobile-app/550b57d3-0c47-4909-a843-7bc450405449/shot_desktop.84cd8ce23c.webp" width="100%" alt="Freelance Time Invoice Mobile App built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/cloud-hosting-edge-platform-website">Cloud Hosting Edge Platform Website</a></b> — <sub>Developer edge-compute platform with live CLI deploy preview, interactive global latency map, pricing calculator, and docs quickstart.</sub></td>

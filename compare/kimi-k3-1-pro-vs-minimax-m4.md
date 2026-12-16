@@ -363,6 +363,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/fine-paper-letterpress-bindery/9ce6a049-5ff9-4825-9ac5-517d303d999b/shot_desktop.ac3d56ff7b.webp" width="100%" alt="Fine-Paper &amp; Letterpress Bindery built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/video-production-company-website">Video Production Company Website</a></b> — <sub>A cinematic studio site with a still-frame reel, filterable work, and a practical project brief.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/video-production-company-website/112c0594-b12d-48a4-b20c-6cd9cf08d4b7/shot_desktop.bc9001e7a3.webp" width="100%" alt="Video Production Company Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/video-production-company-website/a6af2d8b-246e-4ca8-be1e-7c2d5aa72d8a/shot_desktop.b95de7c87e.webp" width="100%" alt="Video Production Company Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/bespoke-leather-saddlery-trunk-atelier">Bespoke Leather Saddlery Trunk Atelier</a></b> — <sub>Heirloom bridle-leather trunk atelier with Leica craft photos, patina aging slider, and brass monogram builder.</sub></td>
 </tr>
 <tr>
@@ -375,13 +382,6 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/artisan-sake-brewery-tasting-house/57b99436-7a49-412b-9a1b-7c3430105117/shot_desktop.ca296fcfa2.webp" width="100%" alt="Artisan Sake Brewery Tasting House built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/artisan-sake-brewery-tasting-house/e7c4dfdd-0c60-4c28-9f81-f6c1e0e3800d/shot_desktop.d5dc68e546.webp" width="100%" alt="Artisan Sake Brewery Tasting House built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
-<td colspan="2"><b><a href="../templates/video-production-company-website">Video Production Company Website</a></b> — <sub>A cinematic studio site with a still-frame reel, filterable work, and a practical project brief.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/video-production-company-website/112c0594-b12d-48a4-b20c-6cd9cf08d4b7/shot_desktop.bc9001e7a3.webp" width="100%" alt="Video Production Company Website built by Kimi K3.1 Pro"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · Kimi Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/kimi-k3-1-pro-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/video-production-company-website/a6af2d8b-246e-4ca8-be1e-7c2d5aa72d8a/shot_desktop.b95de7c87e.webp" width="100%" alt="Video Production Company Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/salon-fitness-membership-booking-app">Salon Fitness Membership Booking App</a></b> — <sub>Mobile-first boutique movement &amp; wellness studio booking PWA with class schedule, credit pass, QR check-in and waitlist.</sub></td>

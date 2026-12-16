@@ -1,6 +1,6 @@
 # GPT-6.3 Astra vs MiniMax M4: same prompt, two websites
 
-> 4 templates built by both GPT-6.3 Astra (OpenAI) and MiniMax M4 (MiniMax) from the identical published prompt. Left: GPT-6.3 Astra. Right: MiniMax M4.
+> 5 templates built by both GPT-6.3 Astra (OpenAI) and MiniMax M4 (MiniMax) from the identical published prompt. Left: GPT-6.3 Astra. Right: MiniMax M4.
 
 [Compare them live on VibeFather →](https://vibefather.ai/compare/gpt-6-3-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare)
 
@@ -11,6 +11,13 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-3-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-floorplan-interior-studio/1b2b5039-a1e3-4893-97d0-aa33c52efd34/shot_desktop.73f2ac1ad9.webp" width="100%" alt="3D Floorplan &amp; Interior Studio built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-3-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-floorplan-interior-studio/691f5c17-9e02-4220-a583-ece986e4aa80/shot_desktop.c677cfe88f.webp" width="100%" alt="3D Floorplan &amp; Interior Studio built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/3d-polar-express-snow-train-gift">3D Polar Express Snow Train Gift</a></b> — <sub>Cinematic Three.js 3D Christmas Eve steam train snow diorama with Cab POV, brass whistle audio, clickable 3D gift car unboxing and WebM.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-3-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-polar-express-snow-train-gift/7192a690-1fa7-4ad3-b207-e4a22d7f66ef/shot_desktop.eb0b9b9639.webp" width="100%" alt="3D Polar Express Snow Train Gift built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-3-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-polar-express-snow-train-gift/38167b88-368e-4a90-90be-1be45b9672d1/shot_desktop.58a9304ced.webp" width="100%" alt="3D Polar Express Snow Train Gift built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/neon-tokyo-christmas-arcade-toy">Neon Tokyo Christmas Arcade Toy</a></b> — <sub>Cyber-Shibuya neon Christmas gachapon gift arcade with coin-drop &amp; crank physics, 6 collectible charm vouchers, synthwave audio and WebM.</sub></td>
