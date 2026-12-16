@@ -17,7 +17,7 @@ This template suits designers, creators, educators, and developers who want a sm
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Interactive Toy](../../types/toy.md) |
 | Style | [Playful](../../styles/playful.md) |
-| Effects | Generative / Canvas, 3D / WebGL, Micro-interactions |
+| Effects | 3D / WebGL, Micro-interactions, Generative / Canvas |
 | Stack | Vite 5 + TypeScript 5 + Vanilla CSS + three + lucide |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -95,7 +95,7 @@ Copy the prompt from this page or run npx vibefather add 3d-flower-garden-toy, r
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the English country meadow case was built by Kimi K3.1 Pro in Kimi Code; the Prairie wildflower patch case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Flower Garden Toy website template use?
-3D Flower Garden Toy is a single-page website template tailored for fun & play and creative, built with Plain HTML and Three.js and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Flower Garden Toy is a single-page website template tailored for fun & play and creative, built with Plain HTML and Three.js and 3d / webgl, micro-interactions and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the 3D Flower Garden Toy website template for a client or a business?
 The 3D Flower Garden Toy website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -11,9 +11,9 @@ Daybloom is a single-page landing site for a mobile app, written around an inven
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Landing Page](../../types/landing-page.md), [App Landing](../../types/app-landing.md) |
+| Site type | [App Landing](../../types/app-landing.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Playful](../../styles/playful.md), [Minimal](../../styles/minimal.md) |
-| Effects | Scroll Animation, Marquee, Micro-interactions |
+| Effects | Scroll Animation, Micro-interactions, Marquee |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor |
@@ -104,7 +104,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add habit-tracke
 The Habit tracker app case was built by MiniMax M4 in MiniMax Code; the Habit tracker app case was built by Gemini 4 Carbon in Cursor; the Habit tracker app case was built by Kimi K3.1 Pro in Kimi Code; the Habit tracker app case was built by Claude Opus 5.5 in Cursor; the Plant-care reminder app case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Habit Tracker App Landing Page website template use?
-Habit Tracker App Landing Page is a single-page website template tailored for product launches and health, built with Tailwind CSS, React and Motion and scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Habit Tracker App Landing Page is a single-page website template tailored for product launches and health, built with React, Tailwind CSS and Motion and scroll animation, micro-interactions and marquee. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Habit Tracker App Landing Page website template free to use?
 Habit Tracker App Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

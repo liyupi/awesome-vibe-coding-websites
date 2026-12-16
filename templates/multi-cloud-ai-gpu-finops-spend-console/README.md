@@ -13,7 +13,7 @@ A razor-sharp daylight Swiss FinOps and GPU compute cost-intelligence console fo
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [WebApp](../../types/webapp.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
-| Effects | Interactive Diagram, Data Viz, Live Preview |
+| Effects | Data Viz, Interactive Diagram, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add multi-cloud-
 The TensorLedger — AI GPU FinOps Workbench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Multi-Cloud AI GPU FinOps Spend Console website template use?
-Multi-Cloud AI GPU FinOps Spend Console is a single-page website template tailored for devtools and enterprise, built with Tailwind CSS, React and Vite and interactive diagram, data viz and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Multi-Cloud AI GPU FinOps Spend Console is a single-page website template tailored for analytics and enterprise, built with React, Tailwind CSS and Vite and data viz, interactive diagram and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Multi-Cloud AI GPU FinOps Spend Console website template free to use?
 Multi-Cloud AI GPU FinOps Spend Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

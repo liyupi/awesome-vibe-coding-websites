@@ -19,7 +19,7 @@ Everything visual — sleeves, vinyl, stamps, grain, the misregistered type — 
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Retro](../../styles/retro.md), [Brutalist](../../styles/brutalist.md) |
-| Effects | Marquee, Generative / Canvas, Micro-interactions |
+| Effects | Generative / Canvas, Micro-interactions, Marquee |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 3 |
 | Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -90,7 +90,7 @@ Copy the prompt from this page or run npx vibefather add indie-record-label-webs
 The Modern jazz label case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Static Bloom Records case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Indie Record Label Website template use?
-Indie Record Label Website is a 3-page website template tailored for showcasing work and selling online, built with Tailwind CSS, React and Motion and marquee, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Indie Record Label Website is a 3-page website template tailored for selling online and showcasing work, built with React, Tailwind CSS and Motion and generative / canvas, micro-interactions and marquee. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Indie Record Label Website template for a client or a business?
 The Indie Record Label Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

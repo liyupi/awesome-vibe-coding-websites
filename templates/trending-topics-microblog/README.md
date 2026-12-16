@@ -19,7 +19,7 @@ To adapt it, change the brand, community topic, audience, featured trend, and co
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [Blog](../../types/blog.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
-| Effects | Page Transitions, Micro-interactions |
+| Effects | Micro-interactions, Page Transitions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 3 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -91,7 +91,7 @@ Copy the prompt from this page or run npx vibefather add trending-topics-microbl
 The Urban nature community case was built by Kimi K3.1 Pro in Kimi Code; the Tabletop game makers case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Trending Topics Microblog template use?
-Trending Topics Microblog is a 3-page website template tailored for data & metrics and fun & play, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Trending Topics Microblog is a 3-page website template tailored for data & metrics and fun & play, built with React and Tailwind CSS and micro-interactions and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Trending Topics Microblog template for a client or a business?
 The Trending Topics Microblog template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -11,9 +11,9 @@ Corporate Company Website is a multi-page enterprise template designed for diver
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Landing Page](../../types/landing-page.md), [Agency](../../types/agency.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
-| Effects | Page Transitions, Micro-interactions |
+| Site type | [Agency](../../types/agency.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
+| Effects | Micro-interactions, Page Transitions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 6 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -103,7 +103,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add corporate-co
 The Swiss industrial rail & energy group case was built by MiniMax M4 in MiniMax Code; the Swiss industrial rail & energy group case was built by GLM-5.4 in ZCode; the Dutch materials & grid storage group case was built by GPT-6.2 Sol in Codex; the Swiss industrial rail & energy group case was built by Gemini 4 Neon in Antigravity; the Swiss industrial rail & energy group case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Corporate Company Website template use?
-Corporate Company Website is a 6-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Corporate Company Website is a 6-page website template tailored for lead generation and showcasing work, built with React and Tailwind CSS and micro-interactions and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Corporate Company Website template free to use?
 Corporate Company Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -16,8 +16,8 @@ To adapt it, change the brand, the product, the audience and the name of the sig
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Landing Page](../../types/landing-page.md), [App Landing](../../types/app-landing.md) |
-| Style | [Playful](../../styles/playful.md), [Minimal](../../styles/minimal.md) |
-| Effects | Scroll Animation, Micro-interactions |
+| Style | [Minimal](../../styles/minimal.md), [Playful](../../styles/playful.md) |
+| Effects | Micro-interactions, Scroll Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -95,7 +95,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add smart-home-p
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Renters security kit case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Smart home starter kit case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Smart Home Product Landing Page website template use?
-Smart Home Product Landing Page is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Smart Home Product Landing Page is a single-page website template tailored for product launches and lead generation, built with React, Tailwind CSS and Motion and micro-interactions and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Smart Home Product Landing Page website template free to use?
 Smart Home Product Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

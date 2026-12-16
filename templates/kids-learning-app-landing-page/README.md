@@ -17,9 +17,9 @@ Use it for an early learning product, a family activity subscription, or a langu
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Landing Page](../../types/landing-page.md), [App Landing](../../types/app-landing.md) |
+| Site type | [App Landing](../../types/app-landing.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Playful](../../styles/playful.md) |
-| Effects | Scroll Animation, Micro-interactions |
+| Effects | Micro-interactions, Scroll Animation |
 | Stack | Vite + React + TypeScript + Vanilla CSS + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -92,7 +92,7 @@ Copy the prompt from this page or run npx vibefather add kids-learning-app-landi
 The Early readers and counters case was built by GPT-6.1 Sol in Codex; the Bilingual story explorers case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Kids Learning App Landing Page website template use?
-Kids Learning App Landing Page is a single-page website template tailored for teaching & explaining and product launches, built with React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Kids Learning App Landing Page is a single-page website template tailored for product launches and teaching & explaining, built with React and micro-interactions and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Kids Learning App Landing Page website template for a client or a business?
 The Kids Learning App Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

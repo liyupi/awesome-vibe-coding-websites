@@ -16,8 +16,8 @@ It suits promoters, venues, city weekends and community music events that want a
 |---|---|
 | Category | [Events & Communities](../../README.md#events--communities) |
 | Site type | [Event](../../types/event.md) |
-| Style | [Playful](../../styles/playful.md), [Dark](../../styles/dark.md) |
-| Effects | Scroll Animation, Marquee, Generative / Canvas |
+| Style | [Dark](../../styles/dark.md), [Playful](../../styles/playful.md) |
+| Effects | Generative / Canvas, Marquee, Scroll Animation |
 | Stack | Vite 5 multi-page + vanilla TypeScript + Tailwind CSS 3.4 + tailwindcss@3.4 + gsap@3 + lucide |
 | Pages | 3 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code |
@@ -113,7 +113,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add music-festiv
 The Lakeside indie festival case was built by MiniMax M4 in MiniMax Code; the Lakeside indie festival case was built by GLM-5.4 in ZCode; the Lakeside indie festival case was built by Gemini 4 Carbon in Cursor; the Lakeside indie festival case was built by Kimi K3.1 Pro in Kimi Code; the Lakeside indie festival case was built by Claude Opus 5.5 in Claude Code; the Tropical bass weekend case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Music Festival Website template use?
-Music Festival Website is a 3-page website template tailored for bookings & reservations and selling online, built with GSAP, Tailwind CSS and Plain HTML and scroll animation, marquee and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Music Festival Website is a 3-page website template tailored for selling online and bookings & reservations, built with Plain HTML, Tailwind CSS and GSAP and generative / canvas, marquee and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Music Festival Website template free to use?
 Music Festival Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

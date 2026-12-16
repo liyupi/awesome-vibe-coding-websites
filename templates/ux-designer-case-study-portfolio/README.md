@@ -17,9 +17,9 @@ About and contact pages complete the portfolio with a fictional studio portrait,
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Personal Site](../../types/personal.md), [Portfolio](../../types/portfolio.md) |
+| Site type | [Portfolio](../../types/portfolio.md), [Personal Site](../../types/personal.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Scroll Animation, Drag & Physics, Micro-interactions |
+| Effects | Scroll Animation, Micro-interactions, Drag & Physics |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 4 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -99,7 +99,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ux-designer-
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Healthcare UX portfolio case was built by Kimi K3.1 Pro in Kimi Code; the Climate UX portfolio case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the UX Designer Case Study Portfolio website template use?
-UX Designer Case Study Portfolio is a 4-page website template tailored for personal branding and showcasing work, built with Tailwind CSS, React and Motion and scroll animation, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+UX Designer Case Study Portfolio is a 4-page website template tailored for showcasing work and personal branding, built with React, Tailwind CSS and Motion and scroll animation, micro-interactions and drag & physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the UX Designer Case Study Portfolio website template free to use?
 UX Designer Case Study Portfolio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

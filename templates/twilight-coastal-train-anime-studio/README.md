@@ -12,7 +12,7 @@ A luminous painterly anime cinema studio rendered in real time on HTML5 Canvas. 
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Interactive Toy](../../types/toy.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
+| Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md) |
 | Effects | Generative / Canvas, Tactile Sound |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add twilight-coa
 The SoraReel — Seawall Crossing Dusk case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Twilight Coastal Train Anime Studio website template use?
-Twilight Coastal Train Anime Studio is a single-page website template tailored for showcasing work and creative, built with Tailwind CSS and React and generative / canvas and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Twilight Coastal Train Anime Studio is a single-page website template tailored for showcasing work and creative, built with React and Tailwind CSS and generative / canvas and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Twilight Coastal Train Anime Studio website template free to use?
 Twilight Coastal Train Anime Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

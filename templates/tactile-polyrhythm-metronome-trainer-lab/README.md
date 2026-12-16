@@ -11,9 +11,9 @@ An ultra-tactile industrial-horology Web Audio API polyrhythm and musical timing
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tool](../../types/tool.md), [Interactive](../../types/interactive.md) |
-| Style | [Minimal](../../styles/minimal.md), [Industrial](../../styles/industrial.md), [Tactile](../../styles/tactile.md) |
-| Effects | Tactile Sound, Animation, Interactive Controls |
+| Site type | [Interactive](../../types/interactive.md), [Tool](../../types/tool.md) |
+| Style | [Tactile](../../styles/tactile.md), [Minimal](../../styles/minimal.md), [Industrial](../../styles/industrial.md) |
+| Effects | Tactile Sound, Interactive Controls, Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add tactile-poly
 The ChronoPulse M4 — Polyrhythm Timing Desk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Tactile Polyrhythm Metronome Trainer Lab website template use?
-Tactile Polyrhythm Metronome Trainer Lab is a single-page website template tailored for practice and music tool, built with Tailwind CSS, React and Vite and tactile sound, animation and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile Polyrhythm Metronome Trainer Lab is a single-page website template tailored for music tool and practice, built with React, Tailwind CSS and Vite and tactile sound, interactive controls and animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Tactile Polyrhythm Metronome Trainer Lab website template free to use?
 Tactile Polyrhythm Metronome Trainer Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

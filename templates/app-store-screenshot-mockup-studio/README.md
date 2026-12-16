@@ -11,7 +11,7 @@ A production-grade mobile app launch screenshot studio dressed in Studio Chalk, 
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Visual Generator](../../types/visual-asset.md), [Tool](../../types/tool.md) |
+| Site type | [Tool](../../types/tool.md), [Visual Generator](../../types/visual-asset.md) |
 | Style | [Editorial](../../styles/editorial.md), [Colorful](../../styles/colorful.md), [Modern](../../styles/modern.md) |
 | Effects | Export PNG, Interactive Controls |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add app-store-sc
 The ScreenCraft — Mobile Launch Kit Builder case was built by GPT-6.2 Sol in Codex; the LaunchStrip — Panoramic Store Shot Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the App Store Screenshot Mockup Studio website template use?
-App Store Screenshot Mockup Studio is a single-page website template tailored for app launch and marketing assets, built with Tailwind CSS, React, Vite and Canvas and export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+App Store Screenshot Mockup Studio is a single-page website template tailored for marketing assets and app launch, built with Canvas, React, Tailwind CSS and Vite and export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the App Store Screenshot Mockup Studio website template free to use?
 App Store Screenshot Mockup Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

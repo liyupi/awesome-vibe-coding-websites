@@ -12,7 +12,7 @@ A tactile, obsessively engineered 65% mechanical keyboard sound tester and switc
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Tactile UI](../../types/tactile-ui.md) |
-| Style | [Minimal](../../styles/minimal.md), [Industrial](../../styles/industrial.md), [Tactile](../../styles/tactile.md) |
+| Style | [Tactile](../../styles/tactile.md), [Industrial](../../styles/industrial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Tactile Sound, Keyboard Interactive, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-k
 The KeyForge Studio — Custom 65% Switch Deck case was built by MiniMax M4 in MiniMax Code; the ThockLab-65 — Switch Acoustics Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Mechanical Keyboard Switch Sound Lab website template use?
-Mechanical Keyboard Switch Sound Lab is a single-page website template tailored for interactive lab and typing test, built with Tailwind CSS, React and Vite and tactile sound, keyboard interactive and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mechanical Keyboard Switch Sound Lab is a single-page website template tailored for interactive lab and typing test, built with React, Tailwind CSS and Vite and tactile sound, keyboard interactive and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Mechanical Keyboard Switch Sound Lab website template free to use?
 Mechanical Keyboard Switch Sound Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

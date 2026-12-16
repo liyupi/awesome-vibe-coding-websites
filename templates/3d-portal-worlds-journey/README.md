@@ -17,9 +17,9 @@ To adapt it, change the brand, intro line, city and audience variables and the d
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
-| Style | [Aurora](../../styles/aurora.md), [Cinematic](../../styles/cinematic.md) |
-| Effects | Page Transitions, Generative / Canvas, 3D / WebGL |
+| Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
+| Style | [Cinematic](../../styles/cinematic.md), [Aurora](../../styles/aurora.md) |
+| Effects | 3D / WebGL, Generative / Canvas, Page Transitions |
 | Stack | Vite 5 + TypeScript + three.js + Vanilla CSS + three + lucide |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -91,7 +91,7 @@ Copy the prompt from this page or run npx vibefather add 3d-portal-worlds-journe
 The Ambient visuals studio case was built by Claude Fable 5.2 in Claude Code; the Sleep scenes app case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Portal Worlds Journey website template use?
-3D Portal Worlds Journey is a single-page website template tailored for fun & play and showcasing work, built with Plain HTML and Three.js and page transitions, generative / canvas and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Portal Worlds Journey is a single-page website template tailored for showcasing work and fun & play, built with Three.js and Plain HTML and 3d / webgl, generative / canvas and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the 3D Portal Worlds Journey website template for a client or a business?
 The 3D Portal Worlds Journey website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

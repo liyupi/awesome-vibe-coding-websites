@@ -12,8 +12,8 @@ A sculptural vintage 4-track cassette and reel-to-reel lo-fi tape loop studio cr
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Tactile UI](../../types/tactile-ui.md) |
-| Style | [Retro](../../styles/retro.md), [Warm](../../styles/warm.md), [Tactile](../../styles/tactile.md) |
-| Effects | Tactile Sound, Audio, Animated SVG, Local Storage |
+| Style | [Tactile](../../styles/tactile.md), [Retro](../../styles/retro.md), [Warm](../../styles/warm.md) |
+| Effects | Tactile Sound, Animated SVG, Local Storage, Audio |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add tactile-lo-f
 The VelvetReel — Midnight Study Cassette Lab case was built by MiniMax M4 in MiniMax Code; the PortaLoop-4 — 4-Track Analog Tape Desk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile Lo-Fi Tape Loop Audio Deck template use?
-Tactile Lo-Fi Tape Loop Audio Deck is a single-page website template tailored for music synth and ambient focus, built with Tailwind CSS, React and Vite and tactile sound, audio, animated svg and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile Lo-Fi Tape Loop Audio Deck is a single-page website template tailored for music synth and ambient focus, built with React, Tailwind CSS and Vite and tactile sound, animated svg, local storage and audio. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Tactile Lo-Fi Tape Loop Audio Deck template free to use?
 Tactile Lo-Fi Tape Loop Audio Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

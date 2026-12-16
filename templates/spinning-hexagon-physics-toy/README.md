@@ -17,7 +17,7 @@ The prompt defines the moving-wall and ball-contact calculations, not just their
 | | |
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
-| Site type | [Interactive Explainer](../../types/explainer.md), [Interactive Toy](../../types/toy.md) |
+| Site type | [Interactive Toy](../../types/toy.md), [Interactive Explainer](../../types/explainer.md) |
 | Style | [Playful](../../styles/playful.md), [Dark](../../styles/dark.md) |
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite + TypeScript + Vanilla CSS |
@@ -91,7 +91,7 @@ Copy the prompt from this page or run npx vibefather add spinning-hexagon-physic
 The Creative break playground case was built by GPT-6.1 Sol in Codex; the Classroom forces workshop case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Spinning Hexagon Physics Toy website template use?
-Spinning Hexagon Physics Toy is a single-page website template tailored for teaching & explaining and fun & play, built with Plain HTML and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Spinning Hexagon Physics Toy is a single-page website template tailored for fun & play and teaching & explaining, built with Plain HTML and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Spinning Hexagon Physics Toy website template for a client or a business?
 The Spinning Hexagon Physics Toy website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

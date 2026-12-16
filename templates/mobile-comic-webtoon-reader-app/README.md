@@ -11,8 +11,8 @@ Mobile Comic Webtoon Reader App is a zero-bezel mobile-first vertical-scroll gra
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Blog](../../types/blog.md), [Mobile App](../../types/mobile-app.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Site type | [Mobile App](../../types/mobile-app.md), [Blog](../../types/blog.md) |
+| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
 | Effects | Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add mobile-comic
 The KomaStrip — Indie Webtoon Reader case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Mobile Comic Webtoon Reader App template use?
-Mobile Comic Webtoon Reader App is a single-page website template tailored for fun & play and showcasing work, built with Tailwind CSS and React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mobile Comic Webtoon Reader App is a single-page website template tailored for showcasing work and fun & play, built with React and Tailwind CSS and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Mobile Comic Webtoon Reader App template free to use?
 Mobile Comic Webtoon Reader App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

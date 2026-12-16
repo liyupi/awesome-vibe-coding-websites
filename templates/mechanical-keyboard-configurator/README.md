@@ -16,8 +16,8 @@ A build can be saved on the device or shared in a link that reconstructs the sam
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Effects | 3D / WebGL, Micro-interactions, Drag & Physics |
 | Stack | React 19 + Vite + Vanilla CSS + Three.js |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Astra](../../models/gpt-6-2-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -87,7 +87,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add mechanical-k
 The Studio keyboard case was built by GPT-6.2 Astra in Codex; the Foundry keyboard case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Mechanical Keyboard Configurator website template use?
-Mechanical Keyboard Configurator is a single-page website template tailored for selling online and creative, built with React and Three.js and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Mechanical Keyboard Configurator is a single-page website template tailored for selling online and creative, built with React and Three.js and 3d / webgl, micro-interactions and drag & physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Mechanical Keyboard Configurator website template free to use?
 Mechanical Keyboard Configurator is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,8 +12,8 @@ A daylight Swiss AI engineering workbench built for LLM application developers d
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [WebApp SaaS](../../types/webapp-saas.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
-| Effects | Live Preview, Interactive Chart |
+| Style | [Swiss](../../styles/swiss.md), [Light](../../styles/light.md), [Minimal](../../styles/minimal.md) |
+| Effects | Interactive Chart, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add rag-chunking
 The ChunkLab — RAG Chunking & Vector Retrieval Sandbox case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the RAG Chunking & Retrieval Sandbox website template use?
-RAG Chunking & Retrieval Sandbox is a single-page website template tailored for ai tool and developer tools, built with Tailwind CSS, React and Vite and live preview and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+RAG Chunking & Retrieval Sandbox is a single-page website template tailored for ai tool and ai, built with React, Tailwind CSS and Vite and interactive chart and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the RAG Chunking & Retrieval Sandbox website template free to use?
 RAG Chunking & Retrieval Sandbox is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -18,7 +18,7 @@ To adapt it, change the variables and rewrite the copy in the one content file. 
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
-| Style | [Playful](../../styles/playful.md), [Hand-drawn](../../styles/hand-drawn.md) |
+| Style | [Hand-drawn](../../styles/hand-drawn.md), [Playful](../../styles/playful.md) |
 | Effects | Scroll Animation, Text Animation, Micro-interactions |
 | Stack | Vite 5 + TypeScript + Vanilla CSS + gsap |
 | Pages | 1 |
@@ -110,7 +110,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add hand-drawn-s
 The Photosynthesis case was built by MiniMax M4 in MiniMax Code; the Photosynthesis case was built by GLM-5.4 in ZCode; the How a web page loads case was built by Kimi K3.1 Pro in Kimi Code; the Photosynthesis case was built by Claude Opus 5.5 in Claude Code; the How a web page loads case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hand-Drawn Scroll Explainer website template use?
-Hand-Drawn Scroll Explainer is a single-page website template tailored for teaching & explaining and education, built with GSAP and Plain HTML and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Hand-Drawn Scroll Explainer is a single-page website template tailored for teaching & explaining and education, built with Plain HTML and GSAP and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Hand-Drawn Scroll Explainer website template free to use?
 Hand-Drawn Scroll Explainer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

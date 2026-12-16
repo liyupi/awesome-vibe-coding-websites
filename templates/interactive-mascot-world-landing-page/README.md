@@ -13,7 +13,7 @@ Interactive Mascot World Landing Page turns a product site into a small island y
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Landing Page](../../types/landing-page.md), [App Landing](../../types/app-landing.md) |
 | Style | [Playful](../../styles/playful.md) |
-| Effects | Generative / Canvas, Micro-interactions |
+| Effects | Micro-interactions, Generative / Canvas |
 | Stack | Vite 5 + vanilla TypeScript + Vanilla CSS + lucide |
 | Pages | 2 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -86,7 +86,7 @@ Copy the prompt from this page or run npx vibefather add interactive-mascot-worl
 The Notes app case was built by Claude Fable 5.2 in Claude Code; the Household budgeting app case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Interactive Mascot World Landing Page website template use?
-Interactive Mascot World Landing Page is a 2-page website template tailored for waitlists & signups and product launches, built with Plain HTML and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interactive Mascot World Landing Page is a 2-page website template tailored for product launches and waitlists & signups, built with Plain HTML and micro-interactions and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Interactive Mascot World Landing Page website template for a client or a business?
 The Interactive Mascot World Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -4,7 +4,7 @@
 
 <a href="https://vibefather.ai/templates/3d-explorer-superyacht-naval-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-explorer-superyacht-naval-cad/1a556b44-4d05-4a5f-90ec-6a16f3bd206c/webp.05bc0d8b16.webp" width="100%" alt="3D Explorer Superyacht Naval CAD — 3D Explorer Superyacht &amp; Naval Cutaway CAD built by GPT-6.3 Astra"></a>
 
-**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-explorer-superyacht-naval-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [DESIGN.md](DESIGN.md)
+**[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-explorer-superyacht-naval-cad?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
 A luxury Three.js naval architecture and sea-trial configurator staging a 48-meter ice-class explorer superyacht on a live GLSL Gerstner ocean. Toggle seamlessly between full expedition hull and a precision multi-deck starboard cutaway revealing furnished saloons, wheelhouse helm, owner suite, engine room, and fold-down aft beach club terraces. Customize hull lacquers, teak decking, and aft deck modules, dial Beaufort sea states to watch realistic buoyancy pitch, roll, and bow wake foam alongside live hydrostatic range and displacement curves, and export 20-second sea-trial WebM commercials or 3D OBJ models.
 
@@ -12,8 +12,8 @@ A luxury Three.js naval architecture and sea-trial configurator staging a 48-met
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Interactive Toy](../../types/toy.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
-| Effects | Generative / Canvas, Tactile Sound, 3D / WebGL |
+| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
+| Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-explorer-
 The NordKiel — 48m Explorer Sea Trial case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D Explorer Superyacht Naval CAD website template use?
-3D Explorer Superyacht Naval CAD is a single-page website template tailored for showcasing work and selling online, built with Tailwind CSS, React and Three.js and generative / canvas, tactile sound and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Explorer Superyacht Naval CAD is a single-page website template tailored for showcasing work and selling online, built with React, Three.js and Tailwind CSS and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Explorer Superyacht Naval CAD website template free to use?
 3D Explorer Superyacht Naval CAD is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

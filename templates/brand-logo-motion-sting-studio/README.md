@@ -12,7 +12,7 @@ A commercial motion-design studio for crafting crisp three-to-eight-second brand
 |---|---|
 | Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
+| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Swiss](../../styles/swiss.md) |
 | Effects | Text Animation, Generative / Canvas, Tactile Sound |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add brand-logo-m
 The StingLab — Kestrel Optical Sweep case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Brand Logo Motion Sting Studio website template use?
-Brand Logo Motion Sting Studio is a single-page website template tailored for product launches and showcasing work, built with Tailwind CSS and React and text animation, generative / canvas and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Brand Logo Motion Sting Studio is a single-page website template tailored for product launches and showcasing work, built with React and Tailwind CSS and text animation, generative / canvas and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Brand Logo Motion Sting Studio website template free to use?
 Brand Logo Motion Sting Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

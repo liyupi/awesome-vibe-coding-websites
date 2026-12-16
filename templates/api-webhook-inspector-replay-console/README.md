@@ -12,8 +12,8 @@ A precision dark-studio developer console for inspecting incoming webhooks, veri
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [WebApp SaaS](../../types/webapp-saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Studio](../../styles/studio.md), [Dark Tech](../../styles/dark-tech.md) |
-| Effects | Live Preview, Web Crypto, Local Storage |
+| Style | [Dark Tech](../../styles/dark-tech.md), [Studio](../../styles/studio.md), [Minimal](../../styles/minimal.md) |
+| Effects | Web Crypto, Live Preview, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add api-webhook-
 The RelayLens — Event Bus Delivery Debugger case was built by GPT-6.2 Sol in Codex; the HookTrace — Webhook Inspector & Replay case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the API Webhook Inspector Replay Console website template use?
-API Webhook Inspector Replay Console is a single-page website template tailored for api debugging and devtools, built with Tailwind CSS, React and Vite and live preview, web crypto and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+API Webhook Inspector Replay Console is a single-page website template tailored for devtools and api debugging, built with React, Tailwind CSS and Vite and web crypto, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the API Webhook Inspector Replay Console website template free to use?
 API Webhook Inspector Replay Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

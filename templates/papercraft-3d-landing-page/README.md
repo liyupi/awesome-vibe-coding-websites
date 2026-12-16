@@ -15,9 +15,9 @@ The paper look comes from one small shader: fibre grain, crisp creases, warm bou
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Landing Page](../../types/landing-page.md), [App Landing](../../types/app-landing.md) |
-| Style | [Playful](../../styles/playful.md), Papercraft |
-| Effects | Scroll Animation, Parallax, 3D / WebGL |
+| Site type | [App Landing](../../types/app-landing.md), [Landing Page](../../types/landing-page.md) |
+| Style | Papercraft, [Playful](../../styles/playful.md) |
+| Effects | 3D / WebGL, Scroll Animation, Parallax |
 | Stack | Vite 5 + vanilla TypeScript + Vanilla CSS, custom properties + three + gsap + lucide |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add papercraft-3
 The Slow-mail pen-pal app case was built by Claude Fable 5.2 in Claude Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Heirloom seed club case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Papercraft 3D Landing Page website template use?
-Papercraft 3D Landing Page is a single-page website template tailored for waitlists & signups and product launches, built with GSAP, Plain HTML and Three.js and scroll animation, parallax and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Papercraft 3D Landing Page is a single-page website template tailored for product launches and waitlists & signups, built with Three.js, GSAP and Plain HTML and 3d / webgl, scroll animation and parallax. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Papercraft 3D Landing Page website template free to use?
 Papercraft 3D Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

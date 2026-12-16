@@ -11,8 +11,8 @@ A warm, tactile, zero-bezel offline-first artisan sourdough baking & fermentatio
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Personal Site](../../types/personal.md), [Mobile App](../../types/mobile-app.md) |
-| Style | [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md), [Tactile](../../styles/tactile.md) |
+| Site type | [Mobile App](../../types/mobile-app.md), [Personal Site](../../types/personal.md) |
+| Style | [Warm](../../styles/warm.md), [Minimal](../../styles/minimal.md), [Tactile](../../styles/tactile.md) |
 | Effects | Tactile Sound, Interactive Diagram, Offline First |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add sourdough-hy
 The LevainClock — Sourdough Hydration & Timer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Sourdough Hydration & Bulk Ferment Timer website template use?
-Sourdough Hydration & Bulk Ferment Timer is a single-page website template tailored for productivity and hospitality, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram and offline first. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Sourdough Hydration & Bulk Ferment Timer is a single-page website template tailored for productivity and lifestyle, built with React, Tailwind CSS and Vite and tactile sound, interactive diagram and offline first. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Sourdough Hydration & Bulk Ferment Timer website template free to use?
 Sourdough Hydration & Bulk Ferment Timer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

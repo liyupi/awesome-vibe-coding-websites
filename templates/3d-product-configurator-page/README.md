@@ -13,9 +13,9 @@ It suits hardware founders, small audio or gadget brands and developers who want
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
+| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Minimal](../../styles/minimal.md) |
-| Effects | Scroll Animation, Drag & Physics, 3D / WebGL |
+| Effects | 3D / WebGL, Scroll Animation, Drag & Physics |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + react@18 + three@0.169.0 + @react-three/fiber@8.17 |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -106,7 +106,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-product-c
 The Studio monitor headphones case was built by MiniMax M4 in MiniMax Code; the Wireless headphones case was built by GLM-5.4 in ZCode; the Wireless headphones case was built by Kimi K3.1 Pro in Kimi Code; the Studio monitor headphones case was built by Claude Sonnet 5.5 in Claude Code; the Wireless headphones case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Product Configurator Page website template use?
-3D Product Configurator Page is a single-page website template tailored for product launches and selling online, built with GSAP, React and Three.js and scroll animation, drag & physics and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Product Configurator Page is a single-page website template tailored for selling online and product launches, built with React, Three.js and GSAP and 3d / webgl, scroll animation and drag & physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Product Configurator Page website template free to use?
 3D Product Configurator Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

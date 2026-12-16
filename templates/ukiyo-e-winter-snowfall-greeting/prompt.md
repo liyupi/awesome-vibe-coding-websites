@@ -1,0 +1,37 @@
+# Ukiyo-e Winter Snowfall Greeting
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+Build a gallery-worthy **Interactive Ukiyo-e Woodblock-Print Winter Snowfall & Christmas Greeting Studio** by [PRESS_NAME] inscribed for [RECIPIENT_NAME] from [SENDER_NAME] titled '[POEM_TITLE]'. Styled with museum printmaking authenticity (`#F3ECE0` warm handmade kozo washi mount, `#162742` Prussian bokashi night indigo, `#C43A2B` mineral vermilion cinnabar bridge & hanko seal, `#241F1C` sumi charcoal ink, `#E8C478` warm oil-lantern paper amber, `#E9F1F7` fresh snow chalk), engineer an evocative, deeply interactive procedural Canvas2D/WebGL artwork: (1) **Multi-Layer Woodblock Print Composition** — procedurally generated fibrous washi paper & subtle horizontal woodgrain relief texture overlaid onto 8 meticulously inked layers: bokashi gradient sky with crescent moon/halos, distant snow-veiled mountain ridge, tiered pagoda silhouette among frosted cedars, graceful arched vermilion wooden bridge with hanging paper lanterns, snow-bent foreground pine boughs with subtle crimson winter berries, and a gently rippling indigo river mirroring lantern light in classic woodblock horizontal bands; (2) **Fluid Wind Snowfall & Clickable Floating Wish Lanterns** — pointer/touch sweeps inject real velocity vectors into a 2D wind-field deflecting 400+ depth-layered woodblock snowflakes & drifting petals; clicking anywhere along the river launches a glowing **Floating Paper Wish Lantern** carrying a custom wish word (e.g. `Peace`, `Warmth`, `Joy`, `Health`, or user-typed wish!) drifting smoothly downstream with rippling reflection & triggering a delicate pentatonic koto pluck; clicking the bridge lantern or shrine bell ring emits a serene concentric visual chime ripple; (3) **4 Woodblock Color Editions (Color-Block Press Modes)** — instant palette re-inking across `Prussian Midnight Snow`, `Dawn Plum Blossom`, `Crimson Solstice Dusk`, and `Moonlit Silver Mist`, plus a unique **`Woodblock Proof Layers`** inspection toggle showing how the print layers (*Sumi Keyblock*, *Indigo Bokashi*, *Vermilion Seal*, *Full Print*) register together!; (4) **Procedural Web Audio Koto, Shakuhachi & Temple Bell Soundscape** — authentic pentatonic Hirajoshi/In-sen plucked koto arpeggios, soft breathy bamboo flute swell, gentle snow-wind ambience, and deep bronze bell resonance with individual faders; and (5) **Greeting Cartouche, Custom Vermilion Hanko Seal, `#gift=` Share Link & 2x Gallery Print PNG / Snowfall WebM Export** — personalize Recipient, Sender, Title, 3-line English Christmas/Solstice blessing, and carved red hanko emblem (`Crane`, `Pine`, `Snowflake`, `Moon`, or custom 2-letter monogram), copy a `#gift=` scroll link, export a **2x Museum-Framed Woodblock Print PNG**, or record a **15s Tranquil Snowfall & Lantern WebM Video** with koto audio!
+
+- Audience: Art lovers, designers, thoughtful gift senders, and anyone seeking a peaceful, museum-grade alternative to flashy commercial holiday cards.
+- Goal: Deliver breathtaking Ukiyo-e visual poetry on the very first frame, then invite visitors to stir the winter wind, float illuminated wish lanterns across the river, and gift a signed gallery print.
+- Tone: Tranquil, poetic, museum-quality craft: mineral pigments, fibrous washi tactility, gentle wind physics, and contemplative koto resonance.
+
+## Stack
+- Framework: Vite 5 + React 18 + TypeScript
+- Styling: Tailwind CSS 3.4
+- Libraries: lucide-react (ISC), @fontsource/cormorant-garamond (OFL-1.1), @fontsource/dm-sans (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './' and build: { sourcemap: false }.
+  - Bundle ONLY pure-Latin @fontsource/cormorant-garamond (500, 600, 700, 600-italic), @fontsource/dm-sans (400, 500, 600), and @fontsource/jetbrains-mono (400, 500) locally in src/main.tsx — NEVER install CJK font packages.
+  - Architect 16+ modular TypeScript files across src/woodblock/ (washiTexture.ts procedural kozo paper fibers & horizontal cherry-woodgrain offscreen canvas, palettes.ts 4 mineral pigment woodblock palettes + proof-layer isolation flags, sceneLayers.ts sumi-ink mountain, pagoda, snow-laden arched vermilion bridge, hanging glowing lanterns, overhanging pine boughs with snow pillows & crimson berries, fluidSnow.ts cursor-reactive wind-field snow & plum-petal physics, riverLanterns.ts clickable floating wish lanterns with water-ripple reflections & gentle wish tags, printRenderer.ts unified 60fps Canvas2D woodblock compositor + museum-matted 2x Gallery Print PNG & 60fps WebM exporter), src/audio/ (kotoAudio.ts procedural pentatonic plucked koto + breathy flute harmonic pad + temple bronze bell + snow breeze + MediaStreamDestination), src/store/ (printStore.ts with #gift= URL encode/decode), and src/components/ (GalleryHeader.tsx, WoodblockCanvas.tsx, EditionAndProofBar.tsx, GreetingCartouche.tsx, CustomizerDrawer.tsx, ExportModal.tsx).
+  - Open immediately on the full-bleed 'Prussian Midnight Snow' woodblock print framed on warm kozo washi paper with 3 floating lanterns already glowing on the indigo river, the elegant vertical ivory cartouche & carved vermilion hanko seal on the upper right, and gentle snow drifting past the vermilion bridge.
+  - Guarantee zero console errors, zero calendar years, zero real artist/museum names, and zero <a href='./'> links.
+  - Verify thoroughly in Playwright at 1440x900, 1920x1080, 390x844 mobile, and prefers-reduced-motion across clicking river to launch wish lanterns, sweeping wind, switching all 4 print editions & proof layers, customizing cartouche & hanko seal, #gift= share, and PNG/WebM export.
+
+## Variables
+- [PRESS_NAME] — Woodblock studio name (default: "KiriHanga"). Invented printmaking studio name
+- [RECIPIENT_NAME] — Print recipient (default: "Hana"). Recipient named in the vertical greeting cartouche
+- [SENDER_NAME] — Print sender (default: "Kenji & Claire"). Sender signing the woodblock colophon
+- [POEM_TITLE] — Winter print title (default: "Lanterns Under First Snow"). Poetic title displayed on the vertical washi cartouche
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/ukiyo-e-winter-snowfall-greeting in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/ukiyo-e-winter-snowfall-greeting?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/ukiyo-e-winter-snowfall-greeting · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

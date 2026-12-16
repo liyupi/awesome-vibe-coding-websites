@@ -12,8 +12,8 @@ A precision dark technical-blueprint 12-slide enterprise security, compliance, a
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | Page Transitions, Micro-interactions |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Effects | Micro-interactions, Page Transitions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add saas-securit
 The Bastion Grid — CISO Security Deck case was built by MiniMax M4 in MiniMax Code; the Aegis Vault — Healthcare Cloud Security case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the SaaS Security Architecture Review Deck template use?
-SaaS Security Architecture Review Deck is a single-page website template tailored for lead generation and selling online, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+SaaS Security Architecture Review Deck is a single-page website template tailored for selling online and lead generation, built with React and Tailwind CSS and micro-interactions and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the SaaS Security Architecture Review Deck template free to use?
 SaaS Security Architecture Review Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

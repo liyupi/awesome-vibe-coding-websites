@@ -13,7 +13,7 @@ Tactile SaaS Landing Page is a Bencho-inspired marketing site built for AI produ
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
-| Effects | Drag & Physics, Tactile Sound, Micro-interactions |
+| Effects | Micro-interactions, Drag & Physics, Tactile Sound |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add tactile-saas
 The Collaborative audio mastering tool case was built by MiniMax M4 in MiniMax Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the AI design workflow tool case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile SaaS Landing Page website template use?
-Tactile SaaS Landing Page is a single-page website template tailored for waitlists & signups and product launches, built with Tailwind CSS, React and Motion and drag & physics, tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile SaaS Landing Page is a single-page website template tailored for product launches and waitlists & signups, built with React, Tailwind CSS and Motion and micro-interactions, drag & physics and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Tactile SaaS Landing Page website template free to use?
 Tactile SaaS Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

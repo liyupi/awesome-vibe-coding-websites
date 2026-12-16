@@ -18,8 +18,8 @@ All artwork is made in SVG and CSS, so there are no external photographs to lice
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Blog](../../types/blog.md) |
-| Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md), [Retro](../../styles/retro.md) |
-| Effects | Page Transitions, Micro-interactions |
+| Style | [Editorial](../../styles/editorial.md), [Retro](../../styles/retro.md), [Playful](../../styles/playful.md) |
+| Effects | Micro-interactions, Page Transitions |
 | Stack | Vite + React + TypeScript + Vanilla CSS |
 | Pages | 2 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -90,7 +90,7 @@ Copy the prompt from this page or run npx vibefather add risograph-indie-magazin
 The Independent culture magazine case was built by GPT-6.1 Sol in Codex; the Design and making journal case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Risograph Indie Magazine Website template use?
-Risograph Indie Magazine Website is a 2-page website template tailored for showcasing work and selling online, built with React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Risograph Indie Magazine Website is a 2-page website template tailored for showcasing work and selling online, built with React and micro-interactions and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Risograph Indie Magazine Website template for a client or a business?
 The Risograph Indie Magazine Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

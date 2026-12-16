@@ -16,8 +16,8 @@ The order ticket connects to the same synthetic market as the chart. Market orde
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [Web App](../../types/web-app.md) |
-| Style | [Terminal](../../styles/terminal.md), [Dark](../../styles/dark.md) |
-| Effects | Generative / Canvas, Micro-interactions |
+| Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md) |
+| Effects | Micro-interactions, Generative / Canvas |
 | Stack | Vite + React + TypeScript + Vanilla CSS |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Astra](../../models/gpt-6-2-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -107,7 +107,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add stock-tradin
 The Industrial equities desk case was built by MiniMax M4 in MiniMax Code; the Industrial equities desk case was built by GLM-5.4 in ZCode; the Industrial equities desk case was built by GPT-6.2 Astra in Codex; the Maritime equities desk case was built by Gemini 4 Neon in Antigravity; the Industrial equities desk case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Stock Trading Dashboard template use?
-Stock Trading Dashboard is a single-page website template tailored for teaching & explaining and data & metrics, built with React and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Stock Trading Dashboard is a single-page website template tailored for data & metrics and teaching & explaining, built with React and micro-interactions and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Stock Trading Dashboard template free to use?
 Stock Trading Dashboard is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

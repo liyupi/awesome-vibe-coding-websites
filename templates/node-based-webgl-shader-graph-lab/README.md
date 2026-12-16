@@ -11,9 +11,9 @@ A browser-native visual shader authoring studio and real-time GLSL node-graph co
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Terminal](../../styles/terminal.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | Drag & Physics, Generative / Canvas, 3D / WebGL |
+| Site type | [Visual Generator](../../types/visual-asset.md), [Dashboard](../../types/dashboard.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md), [Terminal](../../styles/terminal.md) |
+| Effects | 3D / WebGL, Generative / Canvas, Drag & Physics |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add node-based-w
 The PrismGraph — Iridescent Domain Warp case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Node-Based WebGL Shader Graph Lab website template use?
-Node-Based WebGL Shader Graph Lab is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS, React and Three.js and drag & physics, generative / canvas and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Node-Based WebGL Shader Graph Lab is a single-page website template tailored for showcasing work and teaching & explaining, built with React, Tailwind CSS and Three.js and 3d / webgl, generative / canvas and drag & physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Node-Based WebGL Shader Graph Lab website template free to use?
 Node-Based WebGL Shader Graph Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

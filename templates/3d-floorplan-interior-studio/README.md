@@ -12,8 +12,8 @@ A flagship browser-native architectural floorplan and interior design studio com
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
+| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
+| Effects | 3D / WebGL, Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-floorplan
 The Planform — Nordic Sunlit Loft case was built by GPT-6.3 Astra in Codex; the Kanso Spatial — Kyoto Timber Residence case was built by MiniMax M4 in MiniMax Code; the Planform — Nordic Sunlit Loft case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Floorplan & Interior Studio website template use?
-3D Floorplan & Interior Studio is a single-page website template tailored for showcasing work and selling online, built with Tailwind CSS, React and Three.js and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Floorplan & Interior Studio is a single-page website template tailored for showcasing work and selling online, built with React, Tailwind CSS and Three.js and 3d / webgl, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Floorplan & Interior Studio website template free to use?
 3D Floorplan & Interior Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

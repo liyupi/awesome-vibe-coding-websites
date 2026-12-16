@@ -11,9 +11,9 @@ Make unfathomable wealth tangible in a playful browser game. Inherit $100,000,00
 | | |
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
-| Site type | [Interactive Toy](../../types/toy.md), [Browser Game](../../types/game.md) |
-| Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md), [Colorful](../../styles/colorful.md) |
-| Effects | Number Counter, Interactive Scale, Canvas Export |
+| Site type | [Browser Game](../../types/game.md), [Interactive Toy](../../types/toy.md) |
+| Style | [Playful](../../styles/playful.md), [Colorful](../../styles/colorful.md), [Editorial](../../styles/editorial.md) |
+| Effects | Number Counter, Canvas Export, Interactive Scale |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 2 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -83,7 +83,7 @@ Copy the prompt from this page or run npx vibefather add spend-a-billion-dollars
 The Uncle Otto's Windfall ($100B Estate) case was built by GPT-6.2 Sol in Codex; the Aunt Margo's Vault ($100B Inheritance) case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Spend a Billion Dollars Game template use?
-Spend a Billion Dollars Game is a 2-page website template tailored for play game and entertainment, built with React, Vite and Canvas and number counter, interactive scale and canvas export. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Spend a Billion Dollars Game is a 2-page website template tailored for play game and data visualization, built with Vite, React and Canvas and number counter, canvas export and interactive scale. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Spend a Billion Dollars Game template for a client or a business?
 The Spend a Billion Dollars Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

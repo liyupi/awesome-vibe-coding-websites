@@ -1,0 +1,37 @@
+# Nordic Mechanical Advent Calendar
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+Build a museum-grade **Swiss-Nordic 24-Drawer Mechanical Wooden Advent Calendar & Interactive Gift Cabinet** by [WORKSHOP_NAME] dedicated to [RECIPIENT_NAME] from [SENDER_NAME] ('[EDITION_TAG]'). Styled with calm architectural Scandinavian restraint (`#F4EFE6` warm Nordic gallery daylight backdrop, `#E5D3B3` fine-grained Scandinavian birch cabinet, `#C8A055` turned brushed-brass handles & inlaid numerals, `#3F5E4D` matte juniper sage accents, `#B84233` muted lingonberry wax seal dots, `#1E2421` crisp charcoal ink), engineer an extraordinarily satisfying tactile cabinet: (1) **Sculptural 24-Drawer Interactive Cabinet (Day 01 → Day 24)** — an artfully composed architectural wooden box grid with visible mortise shadow depth, procedural subtle woodgrain texture, turned brass pull-knobs, brass day plaques (`01` through `24`, with Day `24` as a grand double-wide finale showcase drawer!), and realistic spring-damped slide-open animation + wooden friction/latch click Web Audio foley; on initial load, pre-open 3 charming showcase drawers (`01`, `07`, `14`) peeking softly out with miniature glowing ornaments & inspect Day `07` cleanly in the right Keepsake Inspection Stage so first-screen QA immediately displays both the full 24-drawer cabinet architecture AND the delight inside a drawer!; (2) **24 Distinct Miniature Interactive Keepsakes** — EVERY SINGLE ONE of Days `01–24` contains a crafted custom vector/Canvas miniature inside the drawer & expanded inspection stage: kinetic spinning Moravian star, interactive snow-crystal symmetry viewer, northern constellation chart, spiced glögg recipe card, miniature brass bell you can ring, candlelit window, birchwood reindeer, cozy knit pattern swatch, handwritten winter poem, and customizable special gift voucher drawers (`Day 12` & `Day 24`); (3) **Built-In 24-Note Wooden Marimba & Music Box Carol Sequencer** — every drawer (`01–24`) corresponds to a tuned resonant wooden marimba bar (`Web Audio` struck-bar synthesis with warm woody harmonics!); opening a drawer rings its note, and a sleek brass **`Play 24-Day Carol`** transport bar sweeps glowing golden light across the cabinet drawers in rhythm with 3 selectable festive marimba compositions (plus interactive free-play mode!); (4) **4 Architectural Wood Finishes & Gift Creator Studio** — swap seamlessly between `Nordic Birch`, `Smoked Walnut`, `Juniper Sage Lacquer`, and `Midnight Pine`, open the Gift Creator Drawer to edit Recipient, Sender, and ANY of the 24 drawer titles/notes/vouchers, and generate a zero-backend **shareable `#gift=` Advent Calendar URL** (with option to send sealed so recipient unwraps from `0/24`!); and (5) **2x Keepsake Advent Poster PNG & Musical Cabinet Tour WebM Export** — export a gallery-grade 2x architectural poster showing all 24 days & dedication, or record a 15-second animated WebM sweeping the marimba carol across opening drawers!
+
+- Audience: Design-conscious gift givers, families, remote teams, and lovers of Scandinavian craft seeking a memorable 24-day interactive Christmas countdown gift.
+- Goal: Deliver pure architectural joy where pulling open wooden drawers, ringing tuned marimba notes, and discovering 24 tailored keepsakes makes visitors immediately want to customize and send their own calendar.
+- Tone: Calm, tactile Scandinavian industrial craft: warm daylight birch, brushed brass precision, crisp Swiss typography, and gentle woody acoustic resonance.
+
+## Stack
+- Framework: Vite 5 + React 18 + TypeScript
+- Styling: Tailwind CSS 3.4
+- Libraries: lucide-react (ISC), @fontsource/fraunces (OFL-1.1), @fontsource/plus-jakarta-sans (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './' and build: { sourcemap: false }.
+  - Bundle pure-Latin @fontsource/fraunces (500, 600, 700), @fontsource/plus-jakarta-sans (400, 500, 600, 700), and @fontsource/jetbrains-mono (400, 500) locally in src/main.tsx.
+  - Architect 16+ modular TypeScript files across src/data/ (adventDays.ts complete handcrafted data for ALL 24 days with category, title, miniature motif key, warm message, winter tip/recipe/poem, musical scale note & optional voucher badge, woodFinishes.ts 4 architectural material palettes), src/craft/ (miniatureArt.tsx 24 crisp bespoke interactive SVG/Canvas miniature keepsakes with click-to-animate delight, posterExporter.ts 2x Keepsake Advent Poster PNG + 60fps Canvas2D Musical Cabinet WebM recorder), src/audio/ (marimbaAudio.ts procedural Web Audio wooden marimba resonator + realistic drawer wood-slide friction & brass latch click + 3 festive carol sequences + MediaStreamDestination capture), src/store/ (adventStore.ts with #gift= URL encode/decode, opened set & custom drawer overrides), and src/components/ (CabinetHeader.tsx, AdventCabinetGrid.tsx, DrawerCell.tsx, KeepsakeInspector.tsx, MarimbaBar.tsx, GiftEditorDrawer.tsx, ShareExportModal.tsx).
+  - Open with 3 drawers already tastefully ajar (01, 07, 14) and Day 07 showcased in the right Keepsake Inspector panel so the hero viewport immediately looks tactile, rich, and alive; when a #gift= URL with sealed=1 opens, start with 0/24 closed for the recipient.
+  - Guarantee zero console errors, zero calendar years (strictly Day 01–Day 24, never 2025/2026), zero real brand names, and zero <a href='./'> links.
+  - Verify thoroughly in Playwright at 1440x900, 1920x1080, 390x844 mobile, and prefers-reduced-motion across opening/closing drawers, testing Day 24 finale, playing the Marimba Carol, switching all 4 wood finishes, customizing a drawer note, copying #gift= URL, and exporting PNG/WebM.
+
+## Variables
+- [WORKSHOP_NAME] — Nordic workshop name (default: "SnöVerk"). Invented Scandinavian craft workshop name
+- [RECIPIENT_NAME] — Calendar recipient (default: "Freja"). Person unwrapping the 24 drawers
+- [SENDER_NAME] — Calendar sender (default: "Soren"). Person who curated the 24 keepsakes
+- [EDITION_TAG] — Edition subtitle (default: "24 Mechanical Winter Keepsakes"). Short descriptor engraved on the brass cabinet header
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/nordic-mechanical-advent-calendar in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/nordic-mechanical-advent-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/nordic-mechanical-advent-calendar · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

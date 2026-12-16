@@ -12,8 +12,8 @@ Company All-Hands Presentation Deck is an energetic 11-slide 16:9 widescreen web
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
-| Effects | Page Transitions, Micro-interactions |
+| Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md), [Bento Grid](../../styles/bento.md) |
+| Effects | Micro-interactions, Page Transitions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add company-all-hands-prese
 The Remote design studio quarterly sync case was built by GLM-5.4 in ZCode; the Distributed SaaS monthly town hall case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Company All-Hands Presentation Deck template use?
-Company All-Hands Presentation Deck is a single-page website template tailored for data & metrics and showcasing work, built with Tailwind CSS and React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Company All-Hands Presentation Deck is a single-page website template tailored for data & metrics and showcasing work, built with React and Tailwind CSS and micro-interactions and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Company All-Hands Presentation Deck template for a client or a business?
 The Company All-Hands Presentation Deck template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -1,6 +1,6 @@
 # GPT-6.3 Astra vs MiniMax M4: same prompt, two websites
 
-> 3 templates built by both GPT-6.3 Astra (OpenAI) and MiniMax M4 (MiniMax) from the identical published prompt. Left: GPT-6.3 Astra. Right: MiniMax M4.
+> 4 templates built by both GPT-6.3 Astra (OpenAI) and MiniMax M4 (MiniMax) from the identical published prompt. Left: GPT-6.3 Astra. Right: MiniMax M4.
 
 [Compare them live on VibeFather →](https://vibefather.ai/compare/gpt-6-3-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare)
 
@@ -11,6 +11,13 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-3-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-floorplan-interior-studio/1b2b5039-a1e3-4893-97d0-aa33c52efd34/shot_desktop.73f2ac1ad9.webp" width="100%" alt="3D Floorplan &amp; Interior Studio built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-3-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-floorplan-interior-studio/691f5c17-9e02-4220-a583-ece986e4aa80/shot_desktop.c677cfe88f.webp" width="100%" alt="3D Floorplan &amp; Interior Studio built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/neon-tokyo-christmas-arcade-toy">Neon Tokyo Christmas Arcade Toy</a></b> — <sub>Cyber-Shibuya neon Christmas gachapon gift arcade with coin-drop &amp; crank physics, 6 collectible charm vouchers, synthwave audio and WebM.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-3-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/neon-tokyo-christmas-arcade-toy/bea9ef4a-e2b8-4f64-aea0-5e882f5c4cec/shot_desktop.cd35ceb877.webp" width="100%" alt="Neon Tokyo Christmas Arcade Toy built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gpt-6-3-astra-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/neon-tokyo-christmas-arcade-toy/8e84f1b0-ccb8-4c99-b4ef-88f54094825f/shot_desktop.b23985edfc.webp" width="100%" alt="Neon Tokyo Christmas Arcade Toy built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/cinematic-scroll-product-story">Cinematic Scroll Product Story</a></b> — <sub>A film-style scroll story for a hardware launch: pinned scenes, typed captions, counting specs and preorder.</sub></td>

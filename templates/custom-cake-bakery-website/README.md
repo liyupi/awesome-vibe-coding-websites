@@ -17,9 +17,9 @@ Adapt the brand, city, specialty, lead time, pickup address, and order email thr
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Restaurant](../../types/restaurant.md) |
-| Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
-| Effects | Scroll Animation, Micro-interactions |
+| Site type | [Restaurant](../../types/restaurant.md), [E-commerce](../../types/ecommerce.md) |
+| Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
+| Effects | Micro-interactions, Scroll Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + Motion + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -92,7 +92,7 @@ Copy the prompt from this page or run npx vibefather add custom-cake-bakery-webs
 The Garden celebration cakes case was built by Kimi K3.1 Pro in Kimi Code; the Retro cake bakery case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Custom Cake Bakery Website template use?
-Custom Cake Bakery Website is a single-page website template tailored for bookings & reservations and lead generation, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Custom Cake Bakery Website is a single-page website template tailored for lead generation and bookings & reservations, built with React, Tailwind CSS and Motion and micro-interactions and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Custom Cake Bakery Website template for a client or a business?
 The Custom Cake Bakery Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

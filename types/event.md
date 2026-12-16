@@ -49,16 +49,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/rocket-launch-countdown-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/rocket-launch-countdown-page/d25a1a29-74fb-4e13-8257-db4ddba80a89/shot_desktop.513325a28a.webp" width="100%" alt="Rocket Launch Countdown Page website template — live demo built by MiniMax M4 and Grok 4.7"></a><br>
-<b><a href="../templates/rocket-launch-countdown-page">Rocket Launch Countdown Page</a></b> <sup>PRO</sup><br>
-<sub>Night-pad countdown with a drag-to-orbit rocket and a replayable ascent.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="12" height="12" alt=""></picture>&nbsp;Grok 4.7 · <a href="https://vibefather.ai/templates/rocket-launch-countdown-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/rocket-launch-countdown-page/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/event-seating-chart-floorplan-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/event-seating-chart-floorplan-studio/e150bf22-4066-4c6e-9f7f-2bbe76d3653b/shot_desktop.68bbeac1a8.webp" width="100%" alt="Event Seating Chart Floorplan Studio website template — live demo built by GLM-5.4"></a><br>
 <b><a href="../templates/event-seating-chart-floorplan-studio">Event Seating Chart Floorplan Studio</a></b> <sup>PRO</sup><br>
 <sub>Warm-editorial venue seating floorplan studio with drag-to-seat tables, dietary/conflict rules, smart auto-seat and print manifests.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <a href="https://vibefather.ai/templates/event-seating-chart-floorplan-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/event-seating-chart-floorplan-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/rocket-launch-countdown-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/rocket-launch-countdown-page/d25a1a29-74fb-4e13-8257-db4ddba80a89/shot_desktop.513325a28a.webp" width="100%" alt="Rocket Launch Countdown Page website template — live demo built by MiniMax M4 and Grok 4.7"></a><br>
+<b><a href="../templates/rocket-launch-countdown-page">Rocket Launch Countdown Page</a></b> <sup>PRO</sup><br>
+<sub>Night-pad countdown with a drag-to-orbit rocket and a replayable ascent.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/grok.svg"><img src="https://vibefather.ai/icons/tools/grok.svg" width="12" height="12" alt=""></picture>&nbsp;Grok 4.7 · <a href="https://vibefather.ai/templates/rocket-launch-countdown-page?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/rocket-launch-countdown-page/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

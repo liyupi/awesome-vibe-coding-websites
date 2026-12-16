@@ -18,8 +18,8 @@ The blog index filters posts by tag and by title on the client, and the post pag
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Personal Site](../../types/personal.md), [Blog](../../types/blog.md) |
-| Style | [Playful](../../styles/playful.md), [Brutalist](../../styles/brutalist.md) |
-| Effects | Scroll Animation, Marquee, Micro-interactions |
+| Style | [Brutalist](../../styles/brutalist.md), [Playful](../../styles/playful.md) |
+| Effects | Marquee, Micro-interactions, Scroll Animation |
 | Stack | Vite 5 + vanilla HTML/CSS/JS + Vanilla CSS + lucide |
 | Pages | 3 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor |
@@ -98,7 +98,7 @@ Copy the prompt from this page or run npx vibefather add neo-brutalist-blog-and-
 The Writer and illustrator case was built by MiniMax M4 in MiniMax Code; the Writer and illustrator case was built by Claude Opus 5.5 in Cursor; the Food writer and printmaker case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Neo-Brutalist Blog and Portfolio website template use?
-Neo-Brutalist Blog and Portfolio is a 3-page website template tailored for personal branding and showcasing work, built with Plain HTML and scroll animation, marquee and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Neo-Brutalist Blog and Portfolio is a 3-page website template tailored for showcasing work and personal branding, built with Plain HTML and marquee, micro-interactions and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Neo-Brutalist Blog and Portfolio website template for a client or a business?
 The Neo-Brutalist Blog and Portfolio website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -41,18 +41,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/deepseek.svg" width="12" height="12" alt="">&nbsp;DeepSeek V4.1 Flash · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · <a href="https://vibefather.ai/templates/coding-bootcamp-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/coding-bootcamp-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/reading-list-book-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/reading-list-book-tracker-mobile-app/745f01f8-43d5-4efe-9f80-7f7d87e1b5a6/shot_desktop.24cb32c64a.webp" width="100%" alt="Reading List Book Tracker Mobile App website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/reading-list-book-tracker-mobile-app">Reading List Book Tracker Mobile App</a></b><br>
-<sub>Zero-bezel mobile-first book tracker PWA with tactile SVG covers, live page logger, goal ring, quote drawer, and localStorage sync.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/reading-list-book-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/reading-list-book-tracker-mobile-app/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/tactile-lo-fi-tape-loop-audio-deck/c5c61500-6b10-4216-b665-c37fc57214ac/shot_desktop.f0f63dba7a.webp" width="100%" alt="Tactile Lo-Fi Tape Loop Audio Deck website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/tactile-lo-fi-tape-loop-audio-deck">Tactile Lo-Fi Tape Loop Audio Deck</a></b> <sup>PRO</sup><br>
 <sub>Warm vintage 4-track lo-fi cassette loop machine with spinning SVG reels, Web Audio 4-stem synth, tape speed &amp; flutter knobs, and VU meter.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/tactile-lo-fi-tape-loop-audio-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/tactile-lo-fi-tape-loop-audio-deck/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/reading-list-book-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/reading-list-book-tracker-mobile-app/745f01f8-43d5-4efe-9f80-7f7d87e1b5a6/shot_desktop.24cb32c64a.webp" width="100%" alt="Reading List Book Tracker Mobile App website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/reading-list-book-tracker-mobile-app">Reading List Book Tracker Mobile App</a></b><br>
+<sub>Zero-bezel mobile-first book tracker PWA with tactile SVG covers, live page logger, goal ring, quote drawer, and localStorage sync.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/reading-list-book-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/reading-list-book-tracker-mobile-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/pet-care-vaccine-tracker-mobile-app/ffe9ba79-c55e-48bf-adbb-e6ee6280dd2d/shot_desktop.1c5f0dc562.webp" width="100%" alt="Pet Care Vaccine Tracker Mobile App website template — live demo built by MiniMax M4 and Kimi K3.1 Pro"></a><br>

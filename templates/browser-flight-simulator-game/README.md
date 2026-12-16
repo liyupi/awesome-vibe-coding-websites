@@ -11,9 +11,9 @@ Browser Flight Simulator Game is a full-viewport low-poly Three.js flying experi
 | | |
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
-| Site type | [Interactive Toy](../../types/toy.md), [Browser Game](../../types/game.md) |
+| Site type | [Browser Game](../../types/game.md), [Interactive Toy](../../types/toy.md) |
 | Style | [Playful](../../styles/playful.md), [Minimal](../../styles/minimal.md) |
-| Effects | Generative / Canvas, 3D / WebGL, Micro-interactions |
+| Effects | 3D / WebGL, Generative / Canvas, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -91,7 +91,7 @@ Copy the prompt from this page or run npx vibefather add browser-flight-simulato
 The Golden-hour coastal archipelago case was built by GLM-5.4 in ZCode; the Nordic fjord mailplane run case was built by GPT-6.2 Sol in Codex; the Golden-hour coastal archipelago case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Browser Flight Simulator Game template use?
-Browser Flight Simulator Game is a single-page website template tailored for fun & play and showcasing work, built with Tailwind CSS, React and Three.js and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Browser Flight Simulator Game is a single-page website template tailored for fun & play and showcasing work, built with React, Three.js and Tailwind CSS and 3d / webgl, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Browser Flight Simulator Game template for a client or a business?
 The Browser Flight Simulator Game template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

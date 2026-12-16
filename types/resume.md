@@ -49,16 +49,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/student-grad-school-academic-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/student-grad-school-academic-cv/18a01447-b93a-410f-b597-c3cb4afd6379/shot_desktop.25ed7b163e.webp" width="100%" alt="Student Grad School Academic CV website template — live demo built by MiniMax M4 and Kimi K3.1 Pro"></a><br>
-<b><a href="../templates/student-grad-school-academic-cv">Student Grad School Academic CV</a></b><br>
-<sub>Dual-mode grad school CV &amp; 1-page industry resume with live mode toggle, copy-BibTeX papers, projects, and A4/Letter PDF.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/student-grad-school-academic-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/student-grad-school-academic-cv/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/sales-growth-leader-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/sales-growth-leader-resume/fec2b4c1-003d-424a-95a0-e234e872432f/shot_desktop.b51ea05298.webp" width="100%" alt="Sales Growth Leader Resume website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/sales-growth-leader-resume">Sales Growth Leader Resume</a></b><br>
 <sub>Dual-mode ATS-printable and interactive VP Sales &amp; Growth Leader CV with ARR and quota charts.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/sales-growth-leader-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/sales-growth-leader-resume/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/student-grad-school-academic-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/student-grad-school-academic-cv/18a01447-b93a-410f-b597-c3cb4afd6379/shot_desktop.25ed7b163e.webp" width="100%" alt="Student Grad School Academic CV website template — live demo built by MiniMax M4 and Kimi K3.1 Pro"></a><br>
+<b><a href="../templates/student-grad-school-academic-cv">Student Grad School Academic CV</a></b><br>
+<sub>Dual-mode grad school CV &amp; 1-page industry resume with live mode toggle, copy-BibTeX papers, projects, and A4/Letter PDF.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/student-grad-school-academic-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/student-grad-school-academic-cv/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -69,18 +69,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/job-search-tracker-resume-tailor-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/job-search-tracker-resume-tailor-app/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/career-switcher-skills-first-resume/6b141bd6-0720-47a9-b111-0dcabb83c875/shot_desktop.d0a845c4e4.webp" width="100%" alt="Career Switcher Skills First Resume website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/career-switcher-skills-first-resume">Career Switcher Skills First Resume</a></b><br>
-<sub>Dual-mode interactive skills-first resume and ATS-printable PDF CV for career pivoters, with a Skill Bridge Mapper and Capstone Proofs.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/career-switcher-skills-first-resume/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/minimalist-swiss-typography-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/minimalist-swiss-typography-cv/993fb698-ed42-411a-a3fe-9f13418ad538/shot_desktop.b1b1a70292.webp" width="100%" alt="Minimalist Swiss Typography CV website template — live demo built by MiniMax M4, GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/minimalist-swiss-typography-cv">Minimalist Swiss Typography CV</a></b> <sup>PRO</sup><br>
 <sub>International Typographic Style CV on a 12-column Swiss grid with 1/2-page density toggle, accents, and ATS A4 print CSS.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/minimalist-swiss-typography-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/minimalist-swiss-typography-cv/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/career-switcher-skills-first-resume/6b141bd6-0720-47a9-b111-0dcabb83c875/shot_desktop.d0a845c4e4.webp" width="100%" alt="Career Switcher Skills First Resume website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/career-switcher-skills-first-resume">Career Switcher Skills First Resume</a></b><br>
+<sub>Dual-mode interactive skills-first resume and ATS-printable PDF CV for career pivoters, with a Skill Bridge Mapper and Capstone Proofs.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/career-switcher-skills-first-resume/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/freelance-fullstack-consultant-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/freelance-fullstack-consultant-cv/6caaaeab-a4ee-40b0-9a22-140edf0687da/shot_desktop.77212ec16b.webp" width="100%" alt="Freelance Fullstack Consultant CV website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>

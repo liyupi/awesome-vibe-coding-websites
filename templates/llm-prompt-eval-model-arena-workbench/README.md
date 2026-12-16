@@ -12,8 +12,8 @@ A crisp Swiss-editorial light-mode AI engineering evaluation workbench dressed i
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [WebApp](../../types/webapp.md) |
-| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Data Viz, Drawer, Interactive Table |
+| Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
+| Effects | Data Viz, Interactive Table, Drawer |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add llm-prompt-e
 The BenchGrid — Prompt Eval & Model Arena case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the LLM Prompt Eval Model Arena Workbench website template use?
-LLM Prompt Eval Model Arena Workbench is a single-page website template tailored for ai evals and developer tools, built with React and data viz, drawer and interactive table. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+LLM Prompt Eval Model Arena Workbench is a single-page website template tailored for ai evals and developer tools, built with React and data viz, interactive table and drawer. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the LLM Prompt Eval Model Arena Workbench website template free to use?
 LLM Prompt Eval Model Arena Workbench is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

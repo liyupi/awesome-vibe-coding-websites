@@ -11,9 +11,9 @@ Interactive Color Palette Contrast Lab is a precision Swiss-style color engineer
 | | |
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
-| Site type | [SaaS](../../types/saas.md), [Interactive Toy](../../types/toy.md) |
+| Site type | [Interactive Toy](../../types/toy.md), [SaaS](../../types/saas.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
-| Effects | Generative / Canvas, Micro-interactions |
+| Effects | Micro-interactions, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -79,7 +79,7 @@ Copy the prompt from this page or run npx vibefather add interactive-color-palet
 The ChromaGrid — OKLCH Token Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Interactive Color Palette Contrast Lab website template use?
-Interactive Color Palette Contrast Lab is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS and React and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interactive Color Palette Contrast Lab is a single-page website template tailored for showcasing work and teaching & explaining, built with React and Tailwind CSS and micro-interactions and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Interactive Color Palette Contrast Lab website template for a client or a business?
 The Interactive Color Palette Contrast Lab website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

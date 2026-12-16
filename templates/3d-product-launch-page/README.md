@@ -18,8 +18,8 @@ To adapt the page, change the brand, product name, product type, price, ship win
 |---|---|
 | Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | Scroll Animation, Text Animation, 3D / WebGL |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Effects | 3D / WebGL, Scroll Animation, Text Animation |
 | Stack | Vite 5 + TypeScript + three.js + Vanilla CSS + three + gsap + lenis |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -111,7 +111,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-product-l
 The Smart desk lamp case was built by MiniMax M4 in MiniMax Code; the Smart desk lamp case was built by GLM-5.4 in ZCode; the Indoor grow light case was built by Gemini 4 Carbon in Cursor; the Smart desk lamp case was built by Kimi K3.1 Pro in Kimi Code; the Smart desk lamp case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Product Launch Page website template use?
-3D Product Launch Page is a single-page website template tailored for product launches, built with GSAP, Plain HTML and Three.js and scroll animation, text animation and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Product Launch Page is a single-page website template tailored for product launches, built with Three.js, GSAP and Plain HTML and 3d / webgl, scroll animation and text animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Product Launch Page website template free to use?
 3D Product Launch Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -11,9 +11,9 @@ An authoritative dual-mode engineering dossier and print-verified ATS resume bui
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Portfolio](../../types/portfolio.md), [Resume & CV](../../types/resume.md) |
-| Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Technical](../../styles/technical.md) |
-| Effects | Dual Mode, Print Ready |
+| Site type | [Resume & CV](../../types/resume.md), [Portfolio](../../types/portfolio.md) |
+| Style | [Technical](../../styles/technical.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
+| Effects | Print Ready, Dual Mode |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add aerospace-pr
 The Elena Marchetti, MS — Lead Liquid Propulsion Engineer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Aerospace Propulsion Engineer Resume template use?
-Aerospace Propulsion Engineer Resume is a single-page website template tailored for job search and aerospace, built with Tailwind CSS, React and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Aerospace Propulsion Engineer Resume is a single-page website template tailored for job search and aerospace, built with React, Tailwind CSS and Vite and print ready and dual mode. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Aerospace Propulsion Engineer Resume template free to use?
 Aerospace Propulsion Engineer Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

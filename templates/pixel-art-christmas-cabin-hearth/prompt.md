@@ -1,0 +1,37 @@
+# Pixel Art Christmas Cabin Hearth
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+Build an irresistibly cozy, richly animated **16-Bit Pixel Art Christmas Cabin Hearth & Gift Card Sanctuary** ('[CABIN_TITLE]') personalized for [RECIPIENT_NAME] from [SENDER_NAME] (mantel stockings monogrammed '[STOCKING_INITIALS]'). Crafted with authentic warm retro pixel-art palette discipline (`#14101D` midnight timber dark, `#2A1E2E` twilight plum wood, `#FF8B3D` hearth ember orange, `#FFD66B` fairy-light gold, `#C9363E` wool holly red, `#2D6E4E` pine spruce green, `#9CE6FF` frost-window cyan), engineer a crisp `320×180` logical pixel-art world rendered at sharp integer scaling (`imageSmoothingEnabled = false`, `image-rendering: pixelated`): (1) **Living Hand-Dithered Pixel Cabin Diorama** — cobblestone fireplace with animated multi-frame tongues of flame, rising spark pixels, and real-time warm Bayer-dithered light falloff illuminating the timber wall, braided rug, wooden rocking chair, steaming cocoa table, tall decorated Christmas tree, mantelpiece with 3 hanging monogrammed stockings, advent wreath, and a multi-pane snow-rimmed window framing animated outdoor weather; (2) **9 Rich Clickable Cabin Interactions** — click the **Fireplace** to toss in a fresh log (flame surge + ember shower + crackle burst), click the **Christmas Tree** to hang ornaments from a 6-ornament palette (*Red Bauble*, *Gold Star*, *Candy Cane*, *Gingerbread Man*, *Blue Bell*, *Pixel Bow*) or cycle 4 fairy-light chase patterns, click the **Sleeping Ginger Cat** on the rug to wake/pet it (tail wag, floating pixel hearts & soft Web Audio purr!), click the **Window** to cycle 4 outdoor spectacles (*Gentle Snowfall*, *Cozy Blizzard*, *Shimmering Emerald Aurora*, *Midnight Reindeer Sleigh Crossing the Moon*), click the **Cocoa Mug** for fresh steam curls, click the **Wall Clock** to chime the hour, and click **3 Wrapped Pixel Presents** beneath the tree to pop open pixel-framed personal gift cards/vouchers written by [SENDER_NAME]; (3) **4-Channel 16-Bit Chiptune & Cozy Ambience Sound Mixer** — procedural Web Audio square/triangle/noise chiptune sequencer playing 4 original charming holiday tracks (`Hearthside Waltz`, `Starlight Bells`, `Snowy Pines 8-Bit`, `Midnight Cocoa Lullaby`) plus independent volume faders for `Music`, `Fireplace Crackle`, `Winter Wind`, and `Cat Purr`; (4) **Gift Personalizer & Shareable `#gift=` Link** — edit `[CABIN_TITLE]`, `[RECIPIENT_NAME]`, `[SENDER_NAME]`, the 3 stocking letters, and the 3 secret gift-box notes + titles, encoding full cabin state (ornament placements, weather, tree lights, notes) into a `#gift=` share URL; and (5) **Pixel Postcard PNG & Looping Cabin WebM Export** — export a crisp 4x (`1280×720`) pixel holiday postcard with warm stitched border & dedication plaque, plus a genuine 12-second looping `.webm` video with chiptune + fireplace audio!
+
+- Audience: Cozy gamers, indie developers, pixel-art fans, friends, and families wanting a heartwarming retro pixel Christmas gift they can play with and share.
+- Goal: Create an instant hit of cozy nostalgia where every pixel in the cabin responds to a click with delightful animation and foley sound, turning a gift greeting into a playable little world.
+- Tone: Warm, nostalgic 16-bit storybook charm: glowing amber firelight, crisp pixel silhouettes, playful sound effects, and heartfelt gift surprises.
+
+## Stack
+- Framework: Vite 5 + React 18 + TypeScript
+- Styling: Tailwind CSS 3.4
+- Libraries: lucide-react (ISC), @fontsource/silkscreen (OFL-1.1), @fontsource/inter (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './' and build: { sourcemap: false }.
+  - Bundle pure-Latin @fontsource/silkscreen (400, 700), @fontsource/inter (400, 500, 600), and @fontsource/jetbrains-mono (400, 500) locally in src/main.tsx.
+  - Architect 16+ modular TypeScript files across src/pixel/ (palette.ts cohesive 32-color winter cozy pixel palette, sprites.ts crisp pixel-matrix sprite definitions for stockings, 6 ornaments, cat idle/awake/purr frames, cocoa steam, Santa sleigh, wrapped presents, logs & garlands, cabinRenderer.ts full 320x180 pixel-buffer/offscreen-canvas renderer with ordered Bayer dithering firelight glow, snow particle physics, aurora curtain waves, crackling sparks, fairy-light bloom, and interactive hit-testing regions, postcardRenderer.ts 4x crisp PNG postcard composer with stitched pixel border & dedication), src/audio/ (chiptuneEngine.ts 4-channel pulse/triangle/noise sequencer with 4 original holiday songs + procedural filtered-noise fireplace crackle, wind howl, cat purr, chime & gift-unwrap SFX + MediaStreamDestination for WebM), src/store/ (cabinStore.ts with #gift= URL hash encoding & localStorage), and src/components/ (TopHud.tsx, CabinCanvas.tsx, InteractiveBar.tsx, GiftNoteModal.tsx, AudioMixerDrawer.tsx, GiftCreatorDrawer.tsx, ExportModal.tsx).
+  - Open with the cabin already warmly lit: roaring hearth, twinkling tree with starter ornaments, gentle snow + glowing crescent moon outside the window, purring cat curled on the rug, 3 clickable wrapped gifts glowing softly, and clean pixel hover tooltips so visitors immediately see it is alive and clickable.
+  - Guarantee zero blurry scaling (image-rendering: pixelated), zero console errors, zero calendar years, and zero <a href='./'> links.
+  - Verify thoroughly in Playwright at 1440x900, 1920x1080, 390x844 mobile, and prefers-reduced-motion across stoking fire, placing ornaments, petting cat, cycling all 4 weather scenes, opening all 3 presents, mixing audio, and generating gift URL / PNG / WebM.
+
+## Variables
+- [CABIN_TITLE] — Pixel cabin name (default: "HearthBit Cabin"). Name carved on the wooden cabin plaque
+- [RECIPIENT_NAME] — Gift recipient (default: "Maya"). Recipient addressed in the cabin greeting
+- [SENDER_NAME] — Gift sender (default: "Kai & Luna"). Sender signing the wrapped presents
+- [STOCKING_INITIALS] — 3 stocking letters (comma-separated) (default: "M,K,L"). Three single initials stitched onto the fireplace stockings
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/pixel-art-christmas-cabin-hearth in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/pixel-art-christmas-cabin-hearth?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/pixel-art-christmas-cabin-hearth · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

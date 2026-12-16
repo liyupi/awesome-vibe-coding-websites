@@ -88,7 +88,7 @@ Copy the prompt from this page or run npx vibefather add resume-builder-web-app,
 The Food program coordinator case was built by Gemini 4 Neon in Antigravity; the Museum exhibit designer case was built by GPT-6 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Resume Builder Web App template use?
-Resume Builder Web App is a single-page website template tailored for personal branding and showcasing work, built with React and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Resume Builder Web App is a single-page website template tailored for showcasing work and personal branding, built with React and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Resume Builder Web App template for a client or a business?
 The Resume Builder Web App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

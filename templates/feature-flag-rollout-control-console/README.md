@@ -13,7 +13,7 @@ A precision B2B DevOps and release-engineering feature flag management workspace
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [WebApp SaaS](../../types/webapp-saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md), [Studio](../../styles/studio.md) |
-| Effects | Live Preview, Interactive Rules, Local Storage |
+| Effects | Interactive Rules, Local Storage, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add feature-flag
 The ToggleGrid — Progressive Delivery Control case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Feature Flag Rollout Control Console website template use?
-Feature Flag Rollout Control Console is a single-page website template tailored for release management and devtools, built with Tailwind CSS, React and Vite and live preview, interactive rules and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Feature Flag Rollout Control Console is a single-page website template tailored for devtools and release management, built with React, Tailwind CSS and Vite and interactive rules, local storage and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Feature Flag Rollout Control Console website template free to use?
 Feature Flag Rollout Control Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

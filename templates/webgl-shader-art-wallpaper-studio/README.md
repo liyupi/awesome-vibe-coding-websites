@@ -11,9 +11,9 @@ A sleek obsidian creative-coding Three.js GLSL fragment shader art and high-reso
 | | |
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
-| Site type | [Interactive Toy](../../types/toy.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Aurora](../../styles/aurora.md), [Dark](../../styles/dark.md), [Glass](../../styles/glass.md) |
-| Effects | Cursor Effects, Generative / Canvas, 3D / WebGL |
+| Site type | [Visual Generator](../../types/visual-asset.md), [Interactive Toy](../../types/toy.md) |
+| Style | [Dark](../../styles/dark.md), [Aurora](../../styles/aurora.md), [Glass](../../styles/glass.md) |
+| Effects | 3D / WebGL, Generative / Canvas, Cursor Effects |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
@@ -83,7 +83,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add webgl-shader
 The PrismForge — Generative Art Engine case was built by GPT-6.3 Astra in Codex; the ChromaGL — Procedural Shader Lab case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the WebGL Shader Art Wallpaper Studio website template use?
-WebGL Shader Art Wallpaper Studio is a single-page website template tailored for fun & play and showcasing work, built with Tailwind CSS, React and Three.js and cursor effects, generative / canvas and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+WebGL Shader Art Wallpaper Studio is a single-page website template tailored for showcasing work and fun & play, built with React, Tailwind CSS and Three.js and 3d / webgl, generative / canvas and cursor effects. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the WebGL Shader Art Wallpaper Studio website template free to use?
 WebGL Shader Art Wallpaper Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

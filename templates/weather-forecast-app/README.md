@@ -11,7 +11,7 @@ A vivid atmospheric weather forecast web app powered by a real-time HTML5 Canvas
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [Web App](../../types/web-app.md) |
+| Site type | [Web App](../../types/web-app.md), [Dashboard](../../types/dashboard.md) |
 | Style | [Minimal](../../styles/minimal.md), [Glassmorphism](../../styles/glassmorphism.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add weather-forecast-app, r
 The Cirrus Forecast case was built by GPT-6.2 Sol in Codex; the Skyloom Weather case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Weather Forecast App template use?
-Weather Forecast App is a 2-page website template tailored for productivity and utility, built with Tailwind CSS, React, Vite and Canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Weather Forecast App is a 2-page website template tailored for productivity and utility, built with Canvas, React, Tailwind CSS and Vite and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Weather Forecast App template for a client or a business?
 The Weather Forecast App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

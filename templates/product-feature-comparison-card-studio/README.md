@@ -13,7 +13,7 @@ A daylight Swiss offline creative-asset studio for SaaS founders, product market
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Light](../../styles/light.md) |
-| Effects | Live Preview, Export PNG |
+| Effects | Export PNG, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add product-feat
 The MatrixCraft — Launch Comparison Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Product Feature Comparison Card Studio website template use?
-Product Feature Comparison Card Studio is a single-page website template tailored for creative tool and marketing, built with Tailwind CSS, React, Vite and Canvas and live preview and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Product Feature Comparison Card Studio is a single-page website template tailored for marketing and creative tool, built with Canvas, React, Tailwind CSS and Vite and export png and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Product Feature Comparison Card Studio website template free to use?
 Product Feature Comparison Card Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -11,9 +11,9 @@ Motion Graphics Explainer Landing Page is a single-page app landing page whose h
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Interactive Explainer](../../types/explainer.md), [App Landing](../../types/app-landing.md) |
+| Site type | [App Landing](../../types/app-landing.md), [Interactive Explainer](../../types/explainer.md) |
 | Style | [Playful](../../styles/playful.md), [Swiss](../../styles/swiss.md) |
-| Effects | Scroll Animation, Text Animation, Micro-interactions |
+| Effects | Text Animation, Scroll Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + gsap + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code |
@@ -93,7 +93,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add motion-graph
 The Voice memo to-do app case was built by Claude Fable 5.2 in Claude Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Site punch-list app case was built by Claude Opus 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Motion Graphics Explainer Landing Page website template use?
-Motion Graphics Explainer Landing Page is a single-page website template tailored for waitlists & signups and product launches, built with GSAP, Tailwind CSS and React and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Motion Graphics Explainer Landing Page is a single-page website template tailored for product launches and waitlists & signups, built with React, Tailwind CSS and GSAP and text animation, scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Motion Graphics Explainer Landing Page website template free to use?
 Motion Graphics Explainer Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

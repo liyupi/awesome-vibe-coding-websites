@@ -11,7 +11,7 @@ This template is a single-screen moodboard tool for a creative studio. Instead o
 | | |
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
-| Site type | [Agency](../../types/agency.md), [Interactive Toy](../../types/toy.md) |
+| Site type | [Interactive Toy](../../types/toy.md), [Agency](../../types/agency.md) |
 | Style | [Playful](../../styles/playful.md) |
 | Effects | Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + gsap + lucide-react |
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add infinite-canvas-moodboa
 The Coastal hotel rebrand case was built by Claude Opus 5.5 in Claude Code; the Film production design case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Infinite Canvas Moodboard website template use?
-Infinite Canvas Moodboard is a single-page website template tailored for showcasing work and creative, built with GSAP, Tailwind CSS and React and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Infinite Canvas Moodboard is a single-page website template tailored for showcasing work and creative, built with React, Tailwind CSS and GSAP and drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Infinite Canvas Moodboard website template for a client or a business?
 The Infinite Canvas Moodboard website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

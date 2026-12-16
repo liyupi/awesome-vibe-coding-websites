@@ -12,7 +12,7 @@ An offline-first viral visual-asset studio built for creators, indie developers,
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
-| Style | [Editorial](../../styles/editorial.md), [Bold](../../styles/bold.md), [Vibrant](../../styles/vibrant.md) |
+| Style | [Bold](../../styles/bold.md), [Vibrant](../../styles/vibrant.md), [Editorial](../../styles/editorial.md) |
 | Effects | PNG Export, Live Preview, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add annual-recap
 The RecapPress — Creator Annual Story Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Annual Recap Story Card Studio website template use?
-Annual Recap Story Card Studio is a single-page website template tailored for social media and annual recap, built with Tailwind CSS, React and Vite and png export, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Annual Recap Story Card Studio is a single-page website template tailored for social media and annual recap, built with React, Tailwind CSS and Vite and png export, live preview and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Annual Recap Story Card Studio website template free to use?
 Annual Recap Story Card Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

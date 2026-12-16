@@ -11,9 +11,9 @@ A crisp, high-conversion browser studio for building interactive multi-step form
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Drag & Physics, Page Transitions, Micro-interactions |
+| Site type | [SaaS](../../types/saas.md), [Dashboard](../../types/dashboard.md) |
+| Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
+| Effects | Drag & Physics, Micro-interactions, Page Transitions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add conditional-
 The FlowForm — Enterprise Demo Qualifier case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Conditional Form & Funnel Builder website template use?
-Conditional Form & Funnel Builder is a single-page website template tailored for lead generation and waitlists & signups, built with Tailwind CSS and React and drag & physics, page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Conditional Form & Funnel Builder is a single-page website template tailored for lead generation and waitlists & signups, built with React and Tailwind CSS and drag & physics, micro-interactions and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Conditional Form & Funnel Builder website template free to use?
 Conditional Form & Funnel Builder is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

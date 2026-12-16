@@ -11,9 +11,9 @@ A precision browser-native 6-DOF industrial robotics and inverse kinematics work
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Interactive Explainer](../../types/explainer.md), [Dashboard](../../types/dashboard.md) |
-| Style | [Terminal](../../styles/terminal.md), [Swiss](../../styles/swiss.md), [Dark](../../styles/dark.md) |
-| Effects | Generative / Canvas, 3D / WebGL, Micro-interactions |
+| Site type | [Dashboard](../../types/dashboard.md), [Interactive Explainer](../../types/explainer.md) |
+| Style | [Dark](../../styles/dark.md), [Swiss](../../styles/swiss.md), [Terminal](../../styles/terminal.md) |
+| Effects | 3D / WebGL, Micro-interactions, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-robotic-a
 The KineAxis K-600 — PCB Pick & Place Cell case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D Robotic Arm Kinematics Workbench website template use?
-3D Robotic Arm Kinematics Workbench is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS, React and Three.js and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Robotic Arm Kinematics Workbench is a single-page website template tailored for teaching & explaining and showcasing work, built with React, Tailwind CSS and Three.js and 3d / webgl, micro-interactions and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Robotic Arm Kinematics Workbench website template free to use?
 3D Robotic Arm Kinematics Workbench is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -3,8 +3,8 @@
     "slug": "gpt-6-3-astra",
     "name": "GPT-6.3 Astra",
     "vendor": "OpenAI",
-    "sites": 71,
-    "templates": 71,
+    "sites": 74,
+    "templates": 74,
     "tools": [
       "Codex"
     ],
@@ -14,8 +14,8 @@
     "slug": "minimax-m4",
     "name": "MiniMax M4",
     "vendor": "MiniMax",
-    "sites": 162,
-    "templates": 162,
+    "sites": 167,
+    "templates": 167,
     "tools": [
       "MiniMax Code"
     ],
@@ -25,8 +25,8 @@
     "slug": "glm-5-4",
     "name": "GLM-5.4",
     "vendor": "Zhipu AI",
-    "sites": 135,
-    "templates": 135,
+    "sites": 137,
+    "templates": 137,
     "tools": [
       "ZCode"
     ],
@@ -81,8 +81,8 @@
     "slug": "gemini-4-neon",
     "name": "Gemini 4 Neon",
     "vendor": "Google",
-    "sites": 370,
-    "templates": 370,
+    "sites": 374,
+    "templates": 374,
     "tools": [
       "Antigravity",
       "Cursor"
@@ -115,8 +115,8 @@
     "slug": "claude-opus-5-5",
     "name": "Claude Opus 5.5",
     "vendor": "Anthropic",
-    "sites": 80,
-    "templates": 66,
+    "sites": 84,
+    "templates": 70,
     "tools": [
       "Claude Code",
       "Cursor"

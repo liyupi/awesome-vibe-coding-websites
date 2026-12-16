@@ -11,9 +11,9 @@ An aerospace-grade Three.js high-bypass turbofan cutaway and Brayton-cycle propu
 | | |
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
-| Site type | [Interactive Explainer](../../types/explainer.md), [Interactive Toy](../../types/toy.md) |
-| Style | [Terminal](../../styles/terminal.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | Generative / Canvas, Tactile Sound, 3D / WebGL |
+| Site type | [Interactive Toy](../../types/toy.md), [Interactive Explainer](../../types/explainer.md) |
+| Style | [Dark](../../styles/dark.md), [Terminal](../../styles/terminal.md), [Minimal](../../styles/minimal.md) |
+| Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-jet-engin
 The Vektor Aero — VX-900 Turbofan Lab case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D Jet Engine Cutaway Turbine Physics website template use?
-3D Jet Engine Cutaway Turbine Physics is a single-page website template tailored for teaching & explaining and showcasing work, built with Tailwind CSS, React and Three.js and generative / canvas, tactile sound and 3d / webgl. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Jet Engine Cutaway Turbine Physics is a single-page website template tailored for teaching & explaining and showcasing work, built with React, Three.js and Tailwind CSS and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Jet Engine Cutaway Turbine Physics website template free to use?
 3D Jet Engine Cutaway Turbine Physics is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

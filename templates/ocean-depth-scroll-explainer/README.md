@@ -12,8 +12,8 @@ Fathom is a long-scroll explainer in which every pixel of scrolling takes the re
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md) |
-| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
-| Effects | Scroll Animation, Cursor Effects, Generative / Canvas |
+| Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md) |
+| Effects | Scroll Animation, Generative / Canvas, Cursor Effects |
 | Stack | Vite 5 + vanilla TypeScript + Plain CSS, custom properties + gsap + lenis |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Cursor |
@@ -92,7 +92,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ocean-depth-
 The Ocean science centre case was built by Gemini 4 Neon in Antigravity; the Ocean science centre case was built by Claude Opus 5.5 in Cursor; the Trench expedition film case was built by Claude Sonnet 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Ocean Depth Scroll Explainer website template use?
-Ocean Depth Scroll Explainer is a single-page website template tailored for teaching & explaining and education, built with GSAP and Plain HTML and scroll animation, cursor effects and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Ocean Depth Scroll Explainer is a single-page website template tailored for teaching & explaining and education, built with Plain HTML and GSAP and scroll animation, generative / canvas and cursor effects. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Ocean Depth Scroll Explainer website template free to use?
 Ocean Depth Scroll Explainer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

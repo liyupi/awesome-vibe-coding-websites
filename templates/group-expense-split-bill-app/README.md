@@ -11,8 +11,8 @@ Group Expense Split Bill App is a tactile, zero-bezel mobile-first group expense
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Mobile App](../../types/mobile-app.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
+| Site type | [Mobile App](../../types/mobile-app.md), [SaaS](../../types/saas.md) |
+| Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md), [Swiss](../../styles/swiss.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the prompt from this page or run npx vibefather add group-expense-split-bil
 The Evenly — Group Trip & Bill Split PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Group Expense Split Bill App template use?
-Group Expense Split Bill App is a single-page website template tailored for data & metrics and fun & play, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Group Expense Split Bill App is a single-page website template tailored for data & metrics and fun & play, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Group Expense Split Bill App template for a client or a business?
 The Group Expense Split Bill App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

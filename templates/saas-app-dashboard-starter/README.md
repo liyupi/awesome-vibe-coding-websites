@@ -21,7 +21,7 @@ Change the brand, workspace, audience, measurement focus, and owner to make anot
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [SaaS](../../types/saas.md) |
 | Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | Page Transitions, Micro-interactions |
+| Effects | Micro-interactions, Page Transitions |
 | Stack | Vite + React + TypeScript + Vanilla CSS + lucide-react |
 | Pages | 11 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6 Astra](../../models/gpt-6-astra.md) in Codex |
@@ -112,7 +112,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add saas-app-das
 The Commerce operations analytics case was built by MiniMax M4 in MiniMax Code; the Subscription product analytics case was built by GLM-5.4 in ZCode; the Commerce operations analytics case was built by Gemini 4 Neon in Antigravity; the Subscription product analytics case was built by Kimi K3.1 Pro in Kimi Code; the Subscription product analytics case was built by GPT-6 Astra in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the SaaS App Dashboard Starter website template use?
-SaaS App Dashboard Starter is a 11-page website template tailored for data & metrics and developer tools, built with React and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+SaaS App Dashboard Starter is a 11-page website template tailored for data & metrics and developer tools, built with React and micro-interactions and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the SaaS App Dashboard Starter website template free to use?
 SaaS App Dashboard Starter is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

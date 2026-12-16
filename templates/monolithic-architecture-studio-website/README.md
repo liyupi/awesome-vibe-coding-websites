@@ -12,8 +12,8 @@ An ultra-refined warm limestone, charred-cedar, and raw bronze architectural fir
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
 | Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
-| Effects | Scroll Animation, Generative / Canvas, Micro-interactions |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md) |
+| Effects | Generative / Canvas, Micro-interactions, Scroll Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add monolithic-a
 The Sora & Veld Architects — Oslo case was built by GPT-6.3 Astra in Codex; the Atelier Kova — Zurich & Kyoto case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Monolithic Architecture Studio Website template use?
-Monolithic Architecture Studio Website is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and scroll animation, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Monolithic Architecture Studio Website is a single-page website template tailored for showcasing work and lead generation, built with React and Tailwind CSS and generative / canvas, micro-interactions and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Monolithic Architecture Studio Website template free to use?
 Monolithic Architecture Studio Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

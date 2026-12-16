@@ -12,7 +12,7 @@ A tactile, game-dev-grade browser pixel art and sprite animation studio crafted 
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Visual Generator](../../types/visual-asset.md), [Browser Game](../../types/game.md) |
-| Style | [Retro](../../styles/retro.md), [Dark](../../styles/dark.md), [Pixel Art](../../styles/pixel.md) |
+| Style | [Pixel Art](../../styles/pixel.md), [Dark](../../styles/dark.md), [Retro](../../styles/retro.md) |
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add pixel-art-sp
 The SpriteForge — Cyber Runner (32×32 · 6f) case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Pixel Art Sprite Animation Studio website template use?
-Pixel Art Sprite Animation Studio is a single-page website template tailored for fun & play and showcasing work, built with Tailwind CSS and React and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Pixel Art Sprite Animation Studio is a single-page website template tailored for fun & play and showcasing work, built with React and Tailwind CSS and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Pixel Art Sprite Animation Studio website template free to use?
 Pixel Art Sprite Animation Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

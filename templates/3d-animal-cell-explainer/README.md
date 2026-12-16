@@ -12,7 +12,7 @@ A tactile, classroom-inspired biology explainer featuring a complete cutaway 3D 
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Interactive Explainer](../../types/explainer.md), Interactive Guide |
-| Style | [Editorial](../../styles/editorial.md), Risograph, Pastel |
+| Style | Risograph, [Editorial](../../styles/editorial.md), Pastel |
 | Effects | 3D Model, Scroll Camera, Interactive Diagram |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + three + lucide-react |
 | Pages | 1 |
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add 3d-animal-cell-explaine
 The Biofield Studio · The Living Cell Cutaway case was built by GPT-6.2 Sol in Codex; the Cellfolio Press · Inside the Animal Cell case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Animal Cell Explainer website template use?
-3D Animal Cell Explainer is a single-page website template tailored for teach concept and educate visitors, built with React, Three.js and Vite and 3d model, scroll camera and interactive diagram. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Animal Cell Explainer is a single-page website template tailored for teach concept and educate visitors, built with Vite, React and Three.js and 3d model, scroll camera and interactive diagram. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the 3D Animal Cell Explainer website template for a client or a business?
 The 3D Animal Cell Explainer website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

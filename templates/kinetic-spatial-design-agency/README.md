@@ -11,8 +11,8 @@ An award-caliber Swiss-brutalist creative and spatial web design agency website 
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Portfolio](../../types/portfolio.md), [Agency](../../types/agency.md) |
-| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md), [Brutalist](../../styles/brutalist.md) |
+| Site type | [Agency](../../types/agency.md), [Portfolio](../../types/portfolio.md) |
+| Style | [Swiss](../../styles/swiss.md), [Brutalist](../../styles/brutalist.md), [Editorial](../../styles/editorial.md) |
 | Effects | Text Animation, Cursor Effects, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add kinetic-spat
 The Nordre — Stockholm Motion Practice case was built by GPT-6.3 Astra in Codex; the Forma Kinetic — Zurich Spatial Studio case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Kinetic Spatial Design Agency website template use?
-Kinetic Spatial Design Agency is a single-page website template tailored for lead generation and showcasing work, built with Tailwind CSS and React and text animation, cursor effects and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Kinetic Spatial Design Agency is a single-page website template tailored for showcasing work and lead generation, built with React and Tailwind CSS and text animation, cursor effects and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Kinetic Spatial Design Agency website template free to use?
 Kinetic Spatial Design Agency is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

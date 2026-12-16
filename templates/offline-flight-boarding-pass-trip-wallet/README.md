@@ -12,8 +12,8 @@ A zero-bezel mobile-first aviation boarding pass and offline trip wallet PWA dre
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md), [WebApp](../../types/webapp.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Modern](../../styles/modern.md) |
-| Effects | PWA, Interactive Controls, Local Storage |
+| Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md), [Modern](../../styles/modern.md) |
+| Effects | Interactive Controls, Local Storage, PWA |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add offline-flig
 The GatePocket — Offline Flight Pass Wallet case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Offline Flight Boarding Pass Trip Wallet website template use?
-Offline Flight Boarding Pass Trip Wallet is a single-page website template tailored for utility and travel, built with Tailwind CSS, React and Vite and pwa, interactive controls and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Offline Flight Boarding Pass Trip Wallet is a single-page website template tailored for utility and travel, built with React, Tailwind CSS and Vite and interactive controls, local storage and pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Offline Flight Boarding Pass Trip Wallet website template free to use?
 Offline Flight Boarding Pass Trip Wallet is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

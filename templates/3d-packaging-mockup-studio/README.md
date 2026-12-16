@@ -11,9 +11,9 @@ A commercial-grade Scandinavian industrial-design 3D packaging modeling and prin
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md) |
-| Effects | Drag & Physics, 3D / WebGL, Micro-interactions |
+| Site type | [Visual Generator](../../types/visual-asset.md), [SaaS](../../types/saas.md) |
+| Style | [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md), [Luxury](../../styles/luxury.md) |
+| Effects | 3D / WebGL, Micro-interactions, Drag & Physics |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-packaging
 The Foldform — Botanical Serum Packaging case was built by GPT-6.3 Astra in Codex; the Diecraft — Specialty Coffee & Hardware case was built by GPT-6.2 Sol in Codex; the Foldform — Botanical Serum Packaging case was built by Claude Fable 5.2 in Claude Code; the Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Packaging Mockup Studio website template use?
-3D Packaging Mockup Studio is a single-page website template tailored for product launches and selling online, built with Tailwind CSS, React and Three.js and drag & physics, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Packaging Mockup Studio is a single-page website template tailored for product launches and selling online, built with React, Tailwind CSS and Three.js and 3d / webgl, micro-interactions and drag & physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Packaging Mockup Studio website template free to use?
 3D Packaging Mockup Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

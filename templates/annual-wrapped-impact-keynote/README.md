@@ -12,8 +12,8 @@ A luminous, gallery-grade 12-slide 16:9 annual year-in-review and company impact
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
 | Site type | [Slide Deck](../../types/slides.md) |
-| Style | [Playful](../../styles/playful.md), [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md) |
-| Effects | Text Animation, Generative / Canvas, Tactile Sound |
+| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
+| Effects | Generative / Canvas, Text Animation, Tactile Sound |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add annual-wrapp
 The Kestrel Studio — Annual Edition IV case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Annual Wrapped Impact Keynote website template use?
-Annual Wrapped Impact Keynote is a single-page website template tailored for data & metrics and showcasing work, built with Tailwind CSS and React and text animation, generative / canvas and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Annual Wrapped Impact Keynote is a single-page website template tailored for showcasing work and data & metrics, built with React and Tailwind CSS and generative / canvas, text animation and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Annual Wrapped Impact Keynote website template free to use?
 Annual Wrapped Impact Keynote is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

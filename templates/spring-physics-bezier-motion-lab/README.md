@@ -11,9 +11,9 @@ A tactile Swiss drafting-table motion engineering laboratory built for frontend 
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Tactile UI](../../types/tactile-ui.md) |
-| Style | [Swiss](../../styles/swiss.md), [Tactile](../../styles/tactile.md), [Light](../../styles/light.md) |
-| Effects | Interactive Diagram, Micro-interactions, Canvas Animation |
+| Site type | [Tactile UI](../../types/tactile-ui.md), [SaaS](../../types/saas.md) |
+| Style | [Swiss](../../styles/swiss.md), [Light](../../styles/light.md), [Tactile](../../styles/tactile.md) |
+| Effects | Canvas Animation, Interactive Diagram, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add spring-physi
 The KinetixLab — Spring & Cubic-Bezier Motion Workbench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Spring Physics & Bezier Motion Lab website template use?
-Spring Physics & Bezier Motion Lab is a single-page website template tailored for interactive demo and design tool, built with Tailwind CSS, React and Vite and interactive diagram, micro-interactions and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Spring Physics & Bezier Motion Lab is a single-page website template tailored for design tool and interactive demo, built with React, Tailwind CSS and Vite and canvas animation, interactive diagram and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Spring Physics & Bezier Motion Lab website template free to use?
 Spring Physics & Bezier Motion Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

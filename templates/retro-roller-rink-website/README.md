@@ -18,8 +18,8 @@ A single content module holds the venue information and sample data. Fonts and p
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Playful](../../styles/playful.md), [Retro](../../styles/retro.md) |
-| Effects | Scroll Animation, Micro-interactions |
+| Style | [Retro](../../styles/retro.md), [Playful](../../styles/playful.md) |
+| Effects | Micro-interactions, Scroll Animation |
 | Stack | Vite + React + TypeScript + Vanilla CSS |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -90,7 +90,7 @@ Copy the prompt from this page or run npx vibefather add retro-roller-rink-websi
 The Neighborhood roller rink case was built by GPT-6.1 Sol in Codex; the Community skate hall case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Retro Roller Rink Website template use?
-Retro Roller Rink Website is a single-page website template tailored for bookings & reservations and lead generation, built with React and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Retro Roller Rink Website is a single-page website template tailored for bookings & reservations and lead generation, built with React and micro-interactions and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Retro Roller Rink Website template for a client or a business?
 The Retro Roller Rink Website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

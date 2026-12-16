@@ -12,8 +12,8 @@ A serene, zero-bezel warm-paper mobile-first reading companion PWA designed to f
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md) |
-| Effects | Micro-interactions, Local Storage, Interactive Chart |
+| Style | [Warm](../../styles/warm.md), [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md) |
+| Effects | Local Storage, Micro-interactions, Interactive Chart |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add reading-log-
 The FolioMark — Personal Reading & Highlights PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Reading Log & Book Highlights App template use?
-Reading Log & Book Highlights App is a single-page website template tailored for productivity and habit tracker, built with Tailwind CSS, React and Vite and micro-interactions, local storage and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Reading Log & Book Highlights App is a single-page website template tailored for habit tracker and productivity, built with React, Tailwind CSS and Vite and local storage, micro-interactions and interactive chart. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Reading Log & Book Highlights App template free to use?
 Reading Log & Book Highlights App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

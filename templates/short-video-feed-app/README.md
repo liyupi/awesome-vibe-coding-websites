@@ -18,8 +18,8 @@ Change the brand, editorial theme, audience and accent to adapt it for a maker j
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Web App](../../types/web-app.md) |
-| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
-| Effects | Page Transitions, Parallax, Micro-interactions |
+| Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md) |
+| Effects | Micro-interactions, Page Transitions, Parallax |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 4 + motion + lucide-react |
 | Pages | 3 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add short-video-
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Slow craft stories case was built by Kimi K3.1 Pro in Kimi Code; the Weekend maker journal case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Short Video Feed App template use?
-Short Video Feed App is a 3-page website template tailored for fun & play and showcasing work, built with Tailwind CSS, React and Motion and page transitions, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Short Video Feed App is a 3-page website template tailored for showcasing work and fun & play, built with React, Tailwind CSS and Motion and micro-interactions, page transitions and parallax. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Short Video Feed App template free to use?
 Short Video Feed App is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -12,8 +12,8 @@ An editorial daylight CFO treasury and multi-currency cashflow forecasting conso
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Dashboard](../../types/dashboard.md), [WebApp](../../types/webapp.md) |
-| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Data Viz, Simulation, Interactive Table |
+| Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md) |
+| Effects | Data Viz, Interactive Table, Simulation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add multi-curren
 The Coffre Treasury — Global Cashflow Desk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Multi-Currency Treasury Cashflow Console website template use?
-Multi-Currency Treasury Cashflow Console is a single-page website template tailored for treasury and finance, built with Tailwind CSS, React and Vite and data viz, simulation and interactive table. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Multi-Currency Treasury Cashflow Console is a single-page website template tailored for treasury and finance, built with React, Tailwind CSS and Vite and data viz, interactive table and simulation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Multi-Currency Treasury Cashflow Console website template free to use?
 Multi-Currency Treasury Cashflow Console is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

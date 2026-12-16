@@ -12,8 +12,8 @@ A serene, zero-bezel daylight botanical mobile PWA crafted for mindful breathing
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
-| Style | [Minimal](../../styles/minimal.md), [Tactile](../../styles/tactile.md), [Light](../../styles/light.md) |
-| Effects | Tactile Sound, Local Storage, Canvas Animation |
+| Style | [Minimal](../../styles/minimal.md), [Light](../../styles/light.md), [Tactile](../../styles/tactile.md) |
+| Effects | Tactile Sound, Canvas Animation, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add box-breathin
 The StillLung — Mindful Breathwork & Box Pacer PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Box Breathing & Calm Pacer PWA website template use?
-Box Breathing & Calm Pacer PWA is a single-page website template tailored for habit tracker and health, built with Tailwind CSS, React and Vite and tactile sound, local storage and canvas animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Box Breathing & Calm Pacer PWA is a single-page website template tailored for habit tracker and health, built with React, Tailwind CSS and Vite and tactile sound, canvas animation and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Box Breathing & Calm Pacer PWA website template free to use?
 Box Breathing & Calm Pacer PWA is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

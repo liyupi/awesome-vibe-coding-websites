@@ -12,8 +12,8 @@ An architectural 16:9 interactive web presentation deck for a high-altitude Bort
 |---|---|
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
 | Site type | [PPT](../../types/ppt.md) |
-| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md), [Luxury](../../styles/luxury.md) |
-| Effects | Canvas Animation, Interactive Chart, Keyboard Navigation |
+| Style | [Editorial](../../styles/editorial.md), [Luxury](../../styles/luxury.md), [Dark](../../styles/dark.md) |
+| Effects | Interactive Chart, Canvas Animation, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add patagonian-d
 The Aysén Zenith — Andean Astrotourism Sanctuary case was built by GPT-6.2 Sol in Codex; the Australis 48°S — Dark-Sky Observatory Lodge case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Patagonian Dark-Sky Observatory Deck template use?
-Patagonian Dark-Sky Observatory Deck is a single-page website template tailored for pitch deck and investor, built with Tailwind CSS, React and Vite and canvas animation, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Patagonian Dark-Sky Observatory Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive chart, canvas animation and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Patagonian Dark-Sky Observatory Deck template free to use?
 Patagonian Dark-Sky Observatory Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

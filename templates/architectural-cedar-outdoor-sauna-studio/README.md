@@ -12,8 +12,8 @@ A serene luxury architectural craft website for a bespoke Nordic-Japanese outdoo
 |---|---|
 | Category | [Restaurants, Hotels & Travel](../../README.md#restaurants-hotels--travel) |
 | Site type | [Industry](../../types/industry.md) |
-| Style | [Minimal](../../styles/minimal.md), [Luxury](../../styles/luxury.md), [Japanese](../../styles/japanese.md) |
-| Effects | Tactile Sound, Interactive Diagram, Interactive Configurator |
+| Style | [Luxury](../../styles/luxury.md), [Minimal](../../styles/minimal.md), [Japanese](../../styles/japanese.md) |
+| Effects | Interactive Configurator, Tactile Sound, Interactive Diagram |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add architectura
 The Sora Timber Baths — Nordic-Hinoki Cabins case was built by GPT-6.2 Sol in Codex; the Kumo & Cedar — Architectural Garden Saunas case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Architectural Cedar Outdoor Sauna Studio website template use?
-Architectural Cedar Outdoor Sauna Studio is a single-page website template tailored for showcase and luxury craft, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram and interactive configurator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Architectural Cedar Outdoor Sauna Studio is a single-page website template tailored for luxury craft and showcase, built with React, Tailwind CSS and Vite and interactive configurator, tactile sound and interactive diagram. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Architectural Cedar Outdoor Sauna Studio website template free to use?
 Architectural Cedar Outdoor Sauna Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

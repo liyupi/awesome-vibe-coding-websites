@@ -1,0 +1,37 @@
+# Claymation Gingerbread Village Lab
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+Build a heartwarming, tactile **Three.js 3D Stop-Motion Claymation Gingerbread Village Builder & Holiday Gift Studio** by [BAKERY_BRAND], pre-populated with a bustling storybook gingerbread hamlet dedicated to [RECIPIENT_NAME] from [SENDER_NAME] beneath an arched piped-icing signboard reading '[VILLAGE_SIGN]'. Styled with warm sunlit storybook-bakery charm (`#2A1B16` toasted cocoa backdrop, `#3D2820` cinnamon walnut UI tray, `#FFF8EE` whipped royal-icing cream, `#C8763E` baked gingerbread terracotta, `#D9383A` peppermint swirl red, `#3E8E63` frosted mint gumdrop, `#FFBE55` warm sugar-window honey glow), engineer an irresistible tactile toy: (1) **Pre-Built Storybook 3D Village on a Frosted Cake Turntable** — circular wooden bakery stand topped with sculpted meringue snowdrifts, a flowing glossy **Hot-Cocoa River** with floating mini marshmallows, 16 clickable terrain slots pre-arranged into a gorgeous starter hamlet (so first-screen QA immediately radiates handcrafted magic!), surrounded by warm studio softbox lighting & gentle drifting powdered-sugar snow; (2) **8 Sculpted Edible Claymation Tile Pieces** — click any slot to place, swap, or rotate (`R` / Rotate button): `Gingerbread Bakery Cottage` (glowing arched sugar-glass windows + scalloped icing roof + puffing cotton chimney smoke), `Peppermint Windmill` (spinning candy-cane sails), `Candy Bell Tower` (ringing golden marzipan bell), `Gumdrop Pine Grove` (matte green clay evergreens dotted with glossy berry gumdrops), `Icing Footbridge`, `Hot Cocoa Market Stall`, `Marshmallow Snowman & Lamp`, and `Frosted Gift Box House` (clickable to pop open a hidden holiday message!), plus 3 curated one-click village presets (`Cinnamon Valley`, `Peppermint Ridge`, `Starlight Bakery`); (3) **Authentic 12fps Stop-Motion Claymation vs 60fps Silky Toggle** — toggle genuine stepped 12fps claymation frame quantization on animated windmill sails, chimney smoke puffs, bobbing snowmen, swaying trees & drifting snow (with subtle micro-handmade clay jitter!), paired with **3 Lighting Moods** (`Warm Oven Morning`, `Amber Bakery Twilight`, `Starlit Sugar Night`); (4) **Cheerful Glockenspiel & Cozy Bakery Foley Web Audio** — squishy clay-plop sound on tile placement, soft wooden pop on rotation, bright holiday glockenspiel melodies (3 selectable playful tunes) + cozy hearth/oven crackle ambience; and (5) **Custom Icing Signboard, `#gift=` Share URL & Postcard PNG / Stop-Motion WebM Export** — edit `[RECIPIENT_NAME]`, `[SENDER_NAME]`, `[VILLAGE_SIGN]` (rendered live onto the 3D village icing archway!), copy a shareable `#gift=` URL preserving the exact custom village layout, download a 2x Storybook Postcard PNG, or record a 12-second **Stop-Motion Holiday Turntable `.webm` Film** with synced glockenspiel music!
+
+- Audience: Families, friends, illustrators, indie makers, and anyone wanting a whimsical, joyful 3D handcrafted Christmas village gift.
+- Goal: Radiate warmth and tactile claymation charm on the very first frame, encouraging visitors to rearrange gingerbread houses, toggle 12fps stop-motion, and send their custom edible village to loved ones.
+- Tone: Playful, cozy, handcrafted storybook warmth: baked cinnamon tones, glossy icing flourishes, squishy clay physics, and twinkling glockenspiel cheer.
+
+## Stack
+- Framework: Vite 5 + React 18 + TypeScript
+- Styling: Tailwind CSS 3.4
+- Libraries: three (MIT), @types/three (MIT), lucide-react (ISC), @fontsource/fredoka (OFL-1.1), @fontsource/nunito (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './' and build: { sourcemap: false }. Split three into a dedicated vendor chunk.
+  - Bundle pure-Latin @fontsource/fredoka (500, 600, 700), @fontsource/nunito (400, 600, 700), and @fontsource/jetbrains-mono (400, 500) locally in src/main.tsx.
+  - Architect 18+ modular TypeScript files across src/clay/ (clayMaterials.ts procedural subtle fingerprint-bump matte polymer clay, baked gingerbread noise texture, glossy royal-icing clearcoat & candy-stripe textures, buildingPieces.ts 8 richly sculpted procedural Three.js claymation tiles with animated sails/bells/chimney cotton puffs/glowing sugar windows, turntableBase.ts wooden cake stand, sculpted snow mounds, glossy cocoa stream with marshmallows, and live canvas-textured piped-icing greeting archway banner, villageScene.ts Three.js renderer with warm softbox studio lighting, 3 day/dusk/night moods, 12fps stop-motion vs 60fps animation clock, raycasted plot placement with squash-and-stretch spring pop & powdered-sugar snowfall), src/audio/ (bakeryAudio.ts procedural Web Audio glockenspiel melodies + clay-plop, icing-pop, bell chime & warm oven crackle + MediaStreamDestination), src/store/ (villageStore.ts with 3 starter layouts, undo/redo & #gift= URL encode/decode), src/exporters/ (exportVillage.ts 2x Postcard PNG + Stop-Motion WebM), and src/components/ (BakeryHeader.tsx, VillageCanvas.tsx, PiecePaletteDock.tsx, GiftBannerDrawer.tsx, ExportModal.tsx).
+  - Open pre-populated with 'Cinnamon Valley' in 'Amber Bakery Twilight' so glowing honey sugar windows, warm gingerbread walls, royal icing drips, turning peppermint windmill, and the '[VILLAGE_SIGN]' icing banner look immediately enchanting.
+  - Include a graceful Canvas2D illustrated village fallback when WebGL2 is unavailable, zero console errors, zero calendar years, and zero <a href='./'> links.
+  - Verify thoroughly in Playwright at 1440x900, 1920x1080, 390x844 mobile, and prefers-reduced-motion across placing/rotating tiles, toggling 12fps stop-motion, switching all 3 lighting moods & village presets, editing the icing sign, generating #gift= URL, and export modal.
+
+## Variables
+- [BAKERY_BRAND] — Clay studio name (default: "SugarKiln"). Invented cozy gingerbread studio name
+- [RECIPIENT_NAME] — Gift recipient (default: "Chloe"). Recipient welcomed to the village
+- [SENDER_NAME] — Gift sender (default: "Liam & Zoe"). Sender signing the holiday village postcard
+- [VILLAGE_SIGN] — Piped-icing banner text (default: "Warmest Winter Wishes!"). Greeting piped in icing across the village arch
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/claymation-gingerbread-village-lab in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/claymation-gingerbread-village-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/claymation-gingerbread-village-lab · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

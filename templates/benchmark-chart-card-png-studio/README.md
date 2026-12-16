@@ -13,7 +13,7 @@ A publication-grade offline data-visualization studio built for researchers, eng
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
-| Effects | Canvas Export, Data Viz, SVG Data Viz |
+| Effects | Data Viz, Canvas Export, SVG Data Viz |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add benchmark-ch
 The ChartPress — Editorial Benchmark Card PNG Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Benchmark Chart Card PNG Studio website template use?
-Benchmark Chart Card PNG Studio is a single-page website template tailored for analytics and design tool, built with Tailwind CSS, React and Vite and canvas export, data viz and svg data viz. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Benchmark Chart Card PNG Studio is a single-page website template tailored for design tool and analytics, built with React, Tailwind CSS and Vite and data viz, canvas export and svg data viz. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Benchmark Chart Card PNG Studio website template free to use?
 Benchmark Chart Card PNG Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -11,9 +11,9 @@ An ultra-refined Swiss editorial print publication and book layout studio right 
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Blog](../../types/blog.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Swiss](../../styles/swiss.md), [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Page Transitions, Generative / Canvas, Micro-interactions |
+| Site type | [Visual Generator](../../types/visual-asset.md), [Blog](../../types/blog.md) |
+| Style | [Editorial](../../styles/editorial.md), [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
+| Effects | Generative / Canvas, Micro-interactions, Page Transitions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add editorial-ma
 The Monolith Quarterly — Issue 14: Material Silence case was built by GLM-5.4 in ZCode; the Folio Press — Issue 09: Spatial Craft case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Editorial Magazine Layout Studio website template use?
-Editorial Magazine Layout Studio is a single-page website template tailored for personal branding and showcasing work, built with Tailwind CSS and React and page transitions, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Editorial Magazine Layout Studio is a single-page website template tailored for showcasing work and personal branding, built with React and Tailwind CSS and generative / canvas, micro-interactions and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Editorial Magazine Layout Studio website template free to use?
 Editorial Magazine Layout Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

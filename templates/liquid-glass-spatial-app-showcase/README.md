@@ -11,8 +11,8 @@ A tactile spatial-OS productivity suite showcase designed for next-generation de
 | | |
 |---|---|
 | Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
-| Site type | [Landing Page](../../types/landing-page.md), [Tactile UI](../../types/tactile-ui.md) |
-| Style | [Futuristic](../../styles/futuristic.md), [Glassmorphism](../../styles/glassmorphism.md) |
+| Site type | [Tactile UI](../../types/tactile-ui.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Glassmorphism](../../styles/glassmorphism.md), [Futuristic](../../styles/futuristic.md) |
 | Effects | Micro-interactions, Glass Refraction |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add liquid-glass
 The PrismDesk — Glass Audio Suite case was built by MiniMax M4 in MiniMax Code; the LumenOS — Spatial Productivity case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Liquid Glass Spatial App Showcase website template use?
-Liquid Glass Spatial App Showcase is a single-page website template tailored for product launches and productivity, built with Tailwind CSS and React and micro-interactions and glass refraction. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Liquid Glass Spatial App Showcase is a single-page website template tailored for product launches and showcase, built with React and Tailwind CSS and micro-interactions and glass refraction. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Liquid Glass Spatial App Showcase website template free to use?
 Liquid Glass Spatial App Showcase is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

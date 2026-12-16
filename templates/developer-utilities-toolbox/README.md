@@ -13,7 +13,7 @@ A fast, offline-first developer utilities web app featuring 15 genuinely functio
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Web App](../../types/web-app.md), [Tool](../../types/tool.md) |
 | Style | [Minimal](../../styles/minimal.md), [Technical](../../styles/technical.md) |
-| Effects | Dark Mode, Micro-interactions |
+| Effects | Micro-interactions, Dark Mode |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 16 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add developer-utilities-too
 The Kestrel Tools case was built by GPT-6.2 Sol in Codex; the BenchKit case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Developer Utilities Toolbox website template use?
-Developer Utilities Toolbox is a 16-page website template tailored for productivity and developer tools, built with Tailwind CSS, React and Vite and dark mode and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Developer Utilities Toolbox is a 16-page website template tailored for productivity and software, built with React, Tailwind CSS and Vite and micro-interactions and dark mode. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Developer Utilities Toolbox website template for a client or a business?
 The Developer Utilities Toolbox website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

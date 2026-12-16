@@ -13,7 +13,7 @@ An authoritative, print-verified dual-mode executive resume crafted for Biotech 
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Resume & CV](../../types/resume.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
-| Effects | Dual Mode, Print Ready |
+| Effects | Print Ready, Dual Mode |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add biotech-clin
 The Dr. Clara Lindholm, MD PhD — Clinical Development Director case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Biotech Clinical Director ATS Resume template use?
-Biotech Clinical Director ATS Resume is a single-page website template tailored for job search and executive bio, built with Tailwind CSS, React and Vite and dual mode and print ready. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Biotech Clinical Director ATS Resume is a single-page website template tailored for job search and executive bio, built with React, Tailwind CSS and Vite and print ready and dual mode. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Biotech Clinical Director ATS Resume template free to use?
 Biotech Clinical Director ATS Resume is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

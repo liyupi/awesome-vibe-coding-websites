@@ -11,9 +11,9 @@ A high-conversion, ultra-polished deep-space-sapphire AI workspace product launc
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
+| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
 | Style | [Dark](../../styles/dark.md), [Bento Grid](../../styles/bento.md), [Glass](../../styles/glass.md) |
-| Effects | Scroll Animation, Text Animation, Micro-interactions |
+| Effects | Micro-interactions, Scroll Animation, Text Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add agentic-ai-w
 The Kanso Swarm — Parallel Agent Runtime case was built by GPT-6.3 Astra in Codex; the Helios Grid — Autonomous Dev Workspace case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Agentic AI Workspace Launch Page website template use?
-Agentic AI Workspace Launch Page is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS and React and scroll animation, text animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Agentic AI Workspace Launch Page is a single-page website template tailored for product launches and lead generation, built with React and Tailwind CSS and micro-interactions, scroll animation and text animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Agentic AI Workspace Launch Page website template free to use?
 Agentic AI Workspace Launch Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

@@ -13,7 +13,7 @@ A browser-native podcast and voice-clip audiogram studio designed for creators s
 | Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
 | Site type | [Visual Generator](../../types/visual-asset.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Text Animation, Generative / Canvas, Tactile Sound |
+| Effects | Tactile Sound, Text Animation, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add podcast-audi
 The WaveCast — Signal & Craft Ep. 42 case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Podcast Audiogram Caption Studio website template use?
-Podcast Audiogram Caption Studio is a single-page website template tailored for product launches and showcasing work, built with Tailwind CSS and React and text animation, generative / canvas and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Podcast Audiogram Caption Studio is a single-page website template tailored for showcasing work and product launches, built with React and Tailwind CSS and tactile sound, text animation and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Podcast Audiogram Caption Studio website template free to use?
 Podcast Audiogram Caption Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

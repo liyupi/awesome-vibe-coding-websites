@@ -12,7 +12,7 @@ A warm evening literary audiobook library and chapter listening PWA (viewport IS
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md), Media Player |
-| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md), [Warm](../../styles/warm.md) |
+| Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md) |
 | Effects | Tactile Sound, Micro-interactions, Mobile PWA |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add audiobook-chapter-playe
 The Vesper Audio — Evening Chapter Listening App case was built by MiniMax M4 in MiniMax Code; the Folio & Hum — Literary Audiobook PWA case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Audiobook Chapter Player Mobile App template use?
-Audiobook Chapter Player Mobile App is a single-page website template tailored for listen audio and personal library, built with Tailwind CSS, React and Vite and tactile sound, micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Audiobook Chapter Player Mobile App is a single-page website template tailored for listen audio and personal library, built with React, Tailwind CSS and Vite and tactile sound, micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Audiobook Chapter Player Mobile App template for a client or a business?
 The Audiobook Chapter Player Mobile App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

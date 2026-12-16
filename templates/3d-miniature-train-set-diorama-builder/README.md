@@ -13,7 +13,7 @@ A delightfully cozy Three.js HO-scale alpine miniature railway diorama and short
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Interactive Toy](../../types/toy.md), [Browser Game](../../types/game.md) |
 | Style | [Playful](../../styles/playful.md), [Retro](../../styles/retro.md), [Luxury](../../styles/luxury.md) |
-| Effects | Tactile Sound, 3D / WebGL, Micro-interactions |
+| Effects | 3D / WebGL, Tactile Sound, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-miniature
 The GipfelBahn — Alpine Trestle Night Set case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the 3D Miniature Train Set Diorama Builder website template use?
-3D Miniature Train Set Diorama Builder is a single-page website template tailored for fun & play and showcasing work, built with Tailwind CSS, React and Three.js and tactile sound, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Miniature Train Set Diorama Builder is a single-page website template tailored for fun & play and showcasing work, built with React, Three.js and Tailwind CSS and 3d / webgl, tactile sound and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Miniature Train Set Diorama Builder website template free to use?
 3D Miniature Train Set Diorama Builder is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

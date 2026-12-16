@@ -11,9 +11,9 @@ A sleek dark-room motion graphics compositor and keyframe timeline editor runnin
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | Text Animation, Drag & Physics, Generative / Canvas |
+| Site type | [Visual Generator](../../types/visual-asset.md), [Dashboard](../../types/dashboard.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Effects | Generative / Canvas, Text Animation, Drag & Physics |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add motion-graph
 The Kinetix — SaaS Launch Teaser (16:9) case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Motion Graphics Timeline Editor website template use?
-Motion Graphics Timeline Editor is a single-page website template tailored for product launches and showcasing work, built with Tailwind CSS and React and text animation, drag & physics and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Motion Graphics Timeline Editor is a single-page website template tailored for product launches and showcasing work, built with React and Tailwind CSS and generative / canvas, text animation and drag & physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Motion Graphics Timeline Editor website template free to use?
 Motion Graphics Timeline Editor is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

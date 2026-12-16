@@ -12,8 +12,8 @@ A vibrant, zero-bezel mobile-first progressive web app built for multi-day live 
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
-| Style | [Bold](../../styles/bold.md), [Neon Dark](../../styles/neon-dark.md), [Vibrant](../../styles/vibrant.md) |
-| Effects | Interactive Map, Responsive PWA, Local Storage |
+| Style | [Neon Dark](../../styles/neon-dark.md), [Bold](../../styles/bold.md), [Vibrant](../../styles/vibrant.md) |
+| Effects | Interactive Map, Local Storage, Responsive PWA |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add music-festival-companio
 The HarborPulse — Waterfront Indie & Electronic case was built by MiniMax M4 in MiniMax Code; the Solstice Sound — 3-Day Desert Music Fest case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Music Festival Companion Mobile App template use?
-Music Festival Companion Mobile App is a single-page website template tailored for events and schedule, built with Tailwind CSS, React and Vite and interactive map, responsive pwa and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Music Festival Companion Mobile App is a single-page website template tailored for events and schedule, built with React, Tailwind CSS and Vite and interactive map, local storage and responsive pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Music Festival Companion Mobile App template for a client or a business?
 The Music Festival Companion Mobile App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

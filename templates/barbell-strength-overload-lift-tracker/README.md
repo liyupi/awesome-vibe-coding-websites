@@ -11,8 +11,8 @@ A zero-bezel, edge-to-edge offline-first gym strength & progressive overload PWA
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Personal Site](../../types/personal.md), [Mobile App](../../types/mobile-app.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
+| Site type | [Mobile App](../../types/mobile-app.md), [Personal Site](../../types/personal.md) |
+| Style | [Minimal](../../styles/minimal.md), [Tactile](../../styles/tactile.md), [Dark](../../styles/dark.md) |
 | Effects | Tactile Sound, Interactive Diagram, Offline First |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add barbell-stre
 The IronRack — Progressive Barbell Tracker case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Barbell Strength Overload Lift Tracker website template use?
-Barbell Strength Overload Lift Tracker is a single-page website template tailored for productivity and health, built with Tailwind CSS, React and Vite and tactile sound, interactive diagram and offline first. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Barbell Strength Overload Lift Tracker is a single-page website template tailored for productivity and fitness, built with React, Tailwind CSS and Vite and tactile sound, interactive diagram and offline first. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Barbell Strength Overload Lift Tracker website template free to use?
 Barbell Strength Overload Lift Tracker is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

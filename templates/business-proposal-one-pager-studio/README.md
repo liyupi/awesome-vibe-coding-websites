@@ -11,7 +11,7 @@ A commercial-utility split-screen client proposal and executive one-pager genera
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Visual Generator](../../types/visual-asset.md) |
+| Site type | [Visual Generator](../../types/visual-asset.md), [SaaS](../../types/saas.md) |
 | Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add business-pro
 The FolioBrief — Agency Sprint Proposal case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Business Proposal One Pager Studio website template use?
-Business Proposal One Pager Studio is a single-page website template tailored for lead generation and selling online, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Business Proposal One Pager Studio is a single-page website template tailored for lead generation and selling online, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Business Proposal One Pager Studio website template free to use?
 Business Proposal One Pager Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

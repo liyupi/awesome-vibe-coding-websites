@@ -11,9 +11,9 @@ A tactile broadcast-grade cinema color grading and analog film emulation workben
 | | |
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
-| Site type | [Tool](../../types/tool.md), [Interactive](../../types/interactive.md) |
-| Style | [Dark](../../styles/dark.md), [Tactile](../../styles/tactile.md) |
-| Effects | Export PNG, Interactive Controls |
+| Site type | [Interactive](../../types/interactive.md), [Tool](../../types/tool.md) |
+| Style | [Tactile](../../styles/tactile.md), [Dark](../../styles/dark.md) |
+| Effects | Interactive Controls, Export PNG |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add tactile-film
 The Halide Lab — Analog Emulsion & LUT Bench case was built by GPT-6.2 Sol in Codex; the ChromaDeck 35 — Cinema Grading Console case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile Film Color Grading LUT Lab website template use?
-Tactile Film Color Grading LUT Lab is a single-page website template tailored for color grading and creative tool, built with Tailwind CSS, React, Vite and Canvas and export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Tactile Film Color Grading LUT Lab is a single-page website template tailored for creative tool and color grading, built with Canvas, React, Tailwind CSS and Vite and interactive controls and export png. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Tactile Film Color Grading LUT Lab website template free to use?
 Tactile Film Color Grading LUT Lab is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

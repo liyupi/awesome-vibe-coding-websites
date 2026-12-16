@@ -11,8 +11,8 @@ A fast browser visual studio built for video creators, podcasters, indie hackers
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Editorial](../../styles/editorial.md), [Bold](../../styles/bold.md) |
+| Site type | [Visual Generator](../../types/visual-asset.md), [SaaS](../../types/saas.md) |
+| Style | [Bold](../../styles/bold.md), [Editorial](../../styles/editorial.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,7 +85,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add video-thumbn
 The Thumbforge — Indie SaaS OG Kit case was built by MiniMax M4 in MiniMax Code; the Framehook — Creator Thumbnail Lab case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Video Thumbnail Banner Studio website template use?
-Video Thumbnail Banner Studio is a single-page website template tailored for product launches and creator tools, built with Tailwind CSS and React and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Video Thumbnail Banner Studio is a single-page website template tailored for creator tools and product launches, built with React and Tailwind CSS and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Video Thumbnail Banner Studio website template free to use?
 Video Thumbnail Banner Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

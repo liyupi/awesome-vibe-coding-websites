@@ -17,9 +17,9 @@ To adapt it, change the school, lesson title, course label, instructor and audie
 | | |
 |---|---|
 | Category | [Interactive Explainers & Slides](../../README.md#interactive-explainers--slides) |
-| Site type | [Interactive Explainer](../../types/explainer.md), [Slide Deck](../../types/slides.md) |
-| Style | [Playful](../../styles/playful.md), [Editorial](../../styles/editorial.md) |
-| Effects | Drag & Physics, Page Transitions, Micro-interactions |
+| Site type | [Slide Deck](../../types/slides.md), [Interactive Explainer](../../types/explainer.md) |
+| Style | [Editorial](../../styles/editorial.md), [Playful](../../styles/playful.md) |
+| Effects | Micro-interactions, Drag & Physics, Page Transitions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + codemirror + @codemirror/view + @codemirror/state |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code |
@@ -98,7 +98,7 @@ Copy the prompt from this page or run npx vibefather add interactive-lesson-slid
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Sorting lesson for beginners case was built by Claude Opus 5.5 in Claude Code; the Statistics session for teens case was built by Claude Sonnet 5.5 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Interactive Lesson Slides template use?
-Interactive Lesson Slides is a single-page website template tailored for teaching & explaining and education, built with Tailwind CSS and React and drag & physics, page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Interactive Lesson Slides is a single-page website template tailored for teaching & explaining and education, built with React and Tailwind CSS and micro-interactions, drag & physics and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Interactive Lesson Slides template for a client or a business?
 The Interactive Lesson Slides template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

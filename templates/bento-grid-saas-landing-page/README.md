@@ -17,9 +17,9 @@ To adapt it, change the brand, product, audience, headline and main call to acti
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Landing Page](../../types/landing-page.md), [SaaS](../../types/saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Bento Grid](../../styles/bento.md) |
-| Effects | Scroll Animation, Micro-interactions |
+| Site type | [SaaS](../../types/saas.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Bento Grid](../../styles/bento.md), [Minimal](../../styles/minimal.md) |
+| Effects | Micro-interactions, Scroll Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + react, + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Carbon](../../models/gemini-4-carbon.md) in Cursor, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Cursor |
@@ -98,7 +98,7 @@ Copy the prompt from this page or run npx vibefather add bento-grid-saas-landing
 The Release analytics tool case was built by Gemini 4 Carbon in Cursor; the Team analytics tool case was built by Claude Opus 5.5 in Cursor; the Small-shop cash-flow app case was built by Claude Opus 5.5 in Cursor. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Bento Grid SaaS Landing Page website template use?
-Bento Grid SaaS Landing Page is a single-page website template tailored for lead generation and product launches, built with Tailwind CSS, React and Motion and scroll animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Bento Grid SaaS Landing Page is a single-page website template tailored for product launches and lead generation, built with React, Tailwind CSS and Motion and micro-interactions and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Bento Grid SaaS Landing Page website template for a client or a business?
 The Bento Grid SaaS Landing Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

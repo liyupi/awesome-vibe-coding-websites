@@ -11,8 +11,8 @@ A studio-grade browser SVG vector illustration and geometric icon editor built f
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [Dashboard](../../types/dashboard.md), [Visual Generator](../../types/visual-asset.md) |
-| Style | [Swiss](../../styles/swiss.md), [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
+| Site type | [Visual Generator](../../types/visual-asset.md), [Dashboard](../../types/dashboard.md) |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md), [Swiss](../../styles/swiss.md) |
 | Effects | Drag & Physics, Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -91,7 +91,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add svg-vector-i
 The Vectra — Precision Icon Workbench case was built by GPT-6.3 Astra in Codex; the GlyphCraft — Brand Mark Vector Lab case was built by GLM-5.4 in ZCode; the Vectra — Precision Icon Workbench case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the SVG Vector Icon Editor Studio website template use?
-SVG Vector Icon Editor Studio is a single-page website template tailored for product launches and showcasing work, built with Tailwind CSS and React and drag & physics, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+SVG Vector Icon Editor Studio is a single-page website template tailored for showcasing work and product launches, built with React and Tailwind CSS and drag & physics, generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the SVG Vector Icon Editor Studio website template free to use?
 SVG Vector Icon Editor Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

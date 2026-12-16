@@ -83,7 +83,7 @@ Copy the prompt from this page or run npx vibefather add company-careers-page, r
 The Burlington climate-tech careers case was built by GLM-5.4 in ZCode; the Portland heat-pump company case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Company Careers Page website template use?
-Company Careers Page is a 4-page website template tailored for lead generation and personal branding, built with Tailwind CSS, React and Motion and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Company Careers Page is a 4-page website template tailored for lead generation and personal branding, built with React, Tailwind CSS and Motion and scroll animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Company Careers Page website template for a client or a business?
 The Company Careers Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

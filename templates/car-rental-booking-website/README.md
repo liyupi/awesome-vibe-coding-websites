@@ -19,7 +19,7 @@ Customize the brand, city, audience, and promise through four variables, with fl
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md) |
 | Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md) |
-| Effects | Page Transitions, Micro-interactions |
+| Effects | Micro-interactions, Page Transitions |
 | Stack | Vite 6 + React 19 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 5 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add car-rental-b
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Pacific Northwest drives case was built by Kimi K3.1 Pro in Kimi Code; the Texas city escapes case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Car Rental Booking Website template use?
-Car Rental Booking Website is a 5-page website template tailored for bookings & reservations and travel, built with Tailwind CSS, React and Motion and page transitions and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Car Rental Booking Website is a 5-page website template tailored for bookings & reservations and travel, built with React, Tailwind CSS and Motion and micro-interactions and page transitions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Car Rental Booking Website template free to use?
 Car Rental Booking Website is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

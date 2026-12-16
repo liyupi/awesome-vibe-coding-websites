@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add sql-query-pl
 The PlanLens DB — SQL EXPLAIN & Index Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the SQL Query Plan Index Optimizer Studio website template use?
-SQL Query Plan Index Optimizer Studio is a single-page website template tailored for devtools and analytics, built with Tailwind CSS, React and Vite and interactive diagram, data viz and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+SQL Query Plan Index Optimizer Studio is a single-page website template tailored for analytics and devtools, built with React, Tailwind CSS and Vite and interactive diagram, data viz and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the SQL Query Plan Index Optimizer Studio website template free to use?
 SQL Query Plan Index Optimizer Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

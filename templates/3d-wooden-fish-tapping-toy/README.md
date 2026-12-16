@@ -18,8 +18,8 @@ Use this prompt for an experimental personal site, a playful break page, or a sm
 |---|---|
 | Category | [Games, 3D & Interactive Toys](../../README.md#games-3d--interactive-toys) |
 | Site type | [Interactive Toy](../../types/toy.md) |
-| Style | [Minimal](../../styles/minimal.md), [Dark](../../styles/dark.md) |
-| Effects | Generative / Canvas, 3D / WebGL, Micro-interactions |
+| Style | [Dark](../../styles/dark.md), [Minimal](../../styles/minimal.md) |
+| Effects | 3D / WebGL, Micro-interactions, Generative / Canvas |
 | Stack | Vite + TypeScript + Three.js + Vanilla CSS + three |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex |
@@ -97,7 +97,7 @@ Copy the prompt from this page or run npx vibefather add 3d-wooden-fish-tapping-
 The Amber walnut temple case was built by MiniMax M4 in MiniMax Code; the Amber walnut temple case was built by GPT-6.1 Sol in Codex; the Rainlit cedar pavilion case was built by GPT-6.1 Sol in Codex. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Wooden Fish Tapping Toy website template use?
-3D Wooden Fish Tapping Toy is a single-page website template tailored for fun & play and creative, built with Plain HTML and Three.js and generative / canvas, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Wooden Fish Tapping Toy is a single-page website template tailored for fun & play and creative, built with Three.js and Plain HTML and 3d / webgl, micro-interactions and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the 3D Wooden Fish Tapping Toy website template for a client or a business?
 The 3D Wooden Fish Tapping Toy website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

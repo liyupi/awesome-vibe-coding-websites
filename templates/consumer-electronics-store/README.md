@@ -12,7 +12,7 @@ A sharp, industrial-design consumer electronics storefront showcasing brand-free
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
 | Site type | [E-commerce](../../types/ecommerce.md), Catalog |
-| Style | [Minimal](../../styles/minimal.md), [Modern](../../styles/modern.md), [Clean](../../styles/clean.md) |
+| Style | [Clean](../../styles/clean.md), [Minimal](../../styles/minimal.md), [Modern](../../styles/modern.md) |
 | Effects | Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 7 |
@@ -90,7 +90,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add consumer-ele
 The Kinetik Goods case was built by GPT-6.2 Sol in Codex; the VoltGrid Hardware case was built by Gemini 4 Neon in Antigravity; the VoltGrid Hardware case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Consumer Electronics Store template use?
-Consumer Electronics Store is a 7-page website template tailored for compare and sell products, built with Tailwind CSS, React and Typescript and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Consumer Electronics Store is a 7-page website template tailored for sell products and compare, built with React, Tailwind CSS and Typescript and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Consumer Electronics Store template free to use?
 Consumer Electronics Store is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

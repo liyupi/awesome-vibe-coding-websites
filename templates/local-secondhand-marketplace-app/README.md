@@ -11,8 +11,8 @@ A warm, responsive mobile-first neighborhood secondhand goods marketplace PWA (v
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Mobile App](../../types/mobile-app.md), Marketplace |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Clean](../../styles/clean.md) |
+| Site type | [Mobile App](../../types/mobile-app.md), Marketplace, [E-commerce](../../types/ecommerce.md) |
+| Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md), [Clean](../../styles/clean.md) |
 | Effects | Micro-interactions, Mobile PWA |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add local-secondhand-market
 The CommonYard — Local Pre-Loved Goods PWA case was built by MiniMax M4 in MiniMax Code; the Stoop & Pine — Neighborhood Secondhand App case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Local Secondhand Marketplace App template use?
-Local Secondhand Marketplace App is a single-page website template tailored for sell products and build community, built with Tailwind CSS, React and Vite and micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Local Secondhand Marketplace App is a single-page website template tailored for sell products and build community, built with React, Tailwind CSS and Vite and micro-interactions and mobile pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Local Secondhand Marketplace App template for a client or a business?
 The Local Secondhand Marketplace App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

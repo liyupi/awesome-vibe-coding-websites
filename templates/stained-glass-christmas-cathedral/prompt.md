@@ -1,0 +1,37 @@
+# Stained Glass Christmas Cathedral
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+Build an awe-inspiring **Interactive GLSL Gothic Stained-Glass Christmas Rose Window & Sanctuary Greeting** by [SANCTUM_NAME] dedicated to [RECIPIENT_NAME] from [SENDER_NAME] ('[BLESSING_TITLE]'). Styled with cathedral-grade solemn splendor (`#08070B` vaulted sanctuary stone obsidian, `#14121C` carved tracery charcoal, `#C81D3A` stained ruby glass, `#1D4ED8` luminous cobalt glass, `#E6A832` glowing amber gold, `#1E8A5B` jewel emerald, `#F5EFE4` warm vellum parchment ink), craft a tour-de-force WebGL2/GLSL & Web Audio experience: (1) **Procedural 12-Fold Gothic Rose Window with Custom GLSL Antique Glass Shader** — crisp radial stone tracery, beveled dark lead-came geometry, seeded hand-blown glass texture variations (ripples, subtle thickness falloff, luminous bloom), 12 interactive outer trefoil petals + 12 inner lancets + customizable **Central Medallion** (`Star of Winter`, `Holly Wreath`, `Peace Dove`, `Celestial Harp`), all lit from behind by a dynamic **Volumetric God-Ray Shader Pass** casting colored ruby/cobalt/gold light beams diagonally into the misty nave air with slowly drifting illuminated dust motes; (2) **Live Sun-to-Moon Elevation Slider & Flickering Votive Candle Sill** — scrub smoothly from `Golden Winter Dawn` → `High Sunbeams` → `Amber Vespers` → `Silver Midnight Moon`, watching the volumetric god-rays pivot and shift color temperature in real time; along the lower carved stone ledge sit **7 interactive votive candles** (each individually clickable to light/extinguish with warm radial wall glow and gentle flame sway!); (3) **12 Clickable Blessing Petals & Harmonic Cathedral Organ/Chime Engine** — clicking any of the 12 glass petals ignites its jewel glow to peak luminosity, reveals its timeless blessing (e.g. *Light in the Dark*, *Warmth of Home*, *Quiet Wonder*, *Enduring Hope*, plus customizable personal messages!) on a refined gilded ribbon card, and sounds a rich **Web Audio Cathedral Organ + Harmonic Bell + Shimmering Choir Pad** chord (with 12 harmonically related voicings so clicking around the rose composes an effortless sacred symphony!, plus an `Auto-Play Illuminated Carol` choreography mode); (4) **4 Glass Palettes & Gift Dedication Studio** — switch palettes (`Jewel Gothic`, `Nordic Ice & Gold`, `Golden Solstice`, `Emerald Abbey`), customize Recipient, Sender, `[BLESSING_TITLE]`, and personal blessing note, generating a zero-backend **shareable `#gift=` Sanctuary URL**; and (5) **2x Illuminated Greeting Card PNG & 15s God-Ray Sanctuary WebM Film Export** — export a print-worthy 2x Gothic illuminated card or record a 60fps sweeping god-ray `.webm` video with resonant organ & bell chords!
+
+- Audience: Holiday senders, classical music lovers, art enthusiasts, churches, choirs, and creatives seeking a deeply moving, radiant Christmas digital keepsake.
+- Goal: Stop visitors in their tracks with jaw-dropping jewel-toned stained glass and moving volumetric light shafts on the very first frame, then immerse them in luminous petal chimes and candlelit gifting.
+- Tone: Reverent, luminous, cathedral majesty: molten jewel pigments, sweeping beams of winter light, warm candle flame, and transcendent acoustic resonance.
+
+## Stack
+- Framework: Vite 5 + React 18 + TypeScript
+- Styling: Tailwind CSS 3.4
+- Libraries: three (MIT), @types/three (MIT), lucide-react (ISC), @fontsource/cinzel-decorative (OFL-1.1), @fontsource/lora (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './' and build: { sourcemap: false }. Split three into a dedicated vendor chunk.
+  - Bundle pure-Latin @fontsource/cinzel-decorative (400, 700), @fontsource/lora (400, 500, 600, 400-italic), and @fontsource/jetbrains-mono (400, 500) locally in src/main.tsx.
+  - Architect 16+ modular TypeScript files across src/shader/ (roseGeometry.ts parametric 12-fold Gothic rose window lead-came & glass-segment coordinate map + hit-testing, stainedGlassShader.ts custom GLSL fragment shader rendering seeded antique glass transmission, lead-came bevel AO, central emblem art SDFs for Star/Wreath/Dove/Harp & per-petal active glow, godRaysShader.ts additive volumetric colored light-beam shafts + drifting sunlit dust particles, candleSill.ts 7 interactive flickering votive candles with warm glow halos, cathedralRenderer.ts Three.js/WebGL2 + graceful Canvas2D fallback controller), src/audio/ (organChoirAudio.ts procedural Web Audio pipe-organ additive ranks + warm chorus choir pad + tubular cathedral bells + 12 harmonic petal chords + Auto-Carol sequence + MediaStreamDestination), src/data/ (blessings.ts 12 luminous winter blessings, palettes.ts 4 stained-glass color palettes), src/store/ (sanctumStore.ts with #gift= URL encode/decode), src/exporters/ (exportSanctum.ts 2x Illuminated Card PNG + 60fps God-Ray WebM), and src/components/ (SanctumHeader.tsx, RoseWindowStage.tsx, BlessingRibbon.tsx, LightAndCandleDock.tsx, DedicationDrawer.tsx, ExportModal.tsx).
+  - Open immediately in 'Amber Vespers' with the Jewel Gothic rose window blazing at full luminosity, diagonal golden/ruby/cobalt god-rays streaming across drifting dust motes, all 7 votive candles glowing along the lower stone sill, and Petal 01 softly highlighted with '[BLESSING_TITLE]' for '[RECIPIENT_NAME]'.
+  - Guarantee zero console errors, zero calendar years, zero real cathedral trademark claims, and zero <a href='./'> links.
+  - Verify thoroughly in Playwright at 1440x900, 1920x1080, 390x844 mobile, and prefers-reduced-motion across clicking petals, scrubbing sun/moon elevation, toggling votive candles, swapping all 4 emblems & 4 glass palettes, auto-carol mode, #gift= share, and PNG/WebM export.
+
+## Variables
+- [SANCTUM_NAME] — Sanctuary studio name (default: "Vitrail Sanctum"). Invented stained-glass atelier name
+- [RECIPIENT_NAME] — Gift recipient (default: "Grace"). Recipient honored in the illuminated dedication
+- [SENDER_NAME] — Gift sender (default: "Evelyn & Mark"). Sender signing the Christmas blessing
+- [BLESSING_TITLE] — Illuminated title (default: "Rose of Winter Light"). Primary sacred/festive blessing heading
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/stained-glass-christmas-cathedral in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/stained-glass-christmas-cathedral?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/stained-glass-christmas-cathedral · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

@@ -11,7 +11,7 @@ A zero-backend Three.js 3D apparel and merch mockup workbench crafted for street
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [E-commerce](../../types/ecommerce.md), [Visual Generator](../../types/visual-asset.md) |
+| Site type | [Visual Generator](../../types/visual-asset.md), [E-commerce](../../types/ecommerce.md) |
 | Style | [Minimal](../../styles/minimal.md), [Brutalist](../../styles/brutalist.md) |
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
@@ -84,7 +84,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add 3d-apparel-m
 The Kanso Blank — Conference Merch Kit case was built by GPT-6.3 Astra in Codex; the Loomform — Heavyweight Drop 01 case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Apparel Mockup Studio website template use?
-3D Apparel Mockup Studio is a single-page website template tailored for product launches and selling online, built with Tailwind CSS, React and Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+3D Apparel Mockup Studio is a single-page website template tailored for selling online and product launches, built with React, Tailwind CSS and Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the 3D Apparel Mockup Studio website template free to use?
 3D Apparel Mockup Studio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

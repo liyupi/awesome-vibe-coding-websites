@@ -11,9 +11,9 @@ Holographic Trading Card Showcase is a tactile collector showcase and pre-order 
 | | |
 |---|---|
 | Category | [E-commerce & Product Pages](../../README.md#e-commerce--product-pages) |
-| Site type | [Landing Page](../../types/landing-page.md), [E-commerce](../../types/ecommerce.md) |
-| Style | [Playful](../../styles/playful.md), [Dark](../../styles/dark.md), [Luxury](../../styles/luxury.md) |
-| Effects | Cursor Effects, 3D / WebGL, Micro-interactions |
+| Site type | [E-commerce](../../types/ecommerce.md), [Landing Page](../../types/landing-page.md) |
+| Style | [Dark](../../styles/dark.md), [Playful](../../styles/playful.md), [Luxury](../../styles/luxury.md) |
+| Effects | 3D / WebGL, Cursor Effects, Micro-interactions |
 | Stack | Vite 6 + React 18 + TypeScript + Tailwind CSS 4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.2 Sol](../../models/gpt-6-2-sol.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code |
@@ -103,7 +103,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add holographic-
 The Deep-sea bioluminescent card set case was built by MiniMax M4 in MiniMax Code; the Deep-sea bioluminescent card set case was built by GLM-5.4 in ZCode; the Bathyal drift creature card set case was built by GPT-6.2 Sol in Codex; the Deep-sea bioluminescent card set case was built by Gemini 4 Neon in Antigravity; the Deep-sea bioluminescent card set case was built by Kimi K3.1 Pro in Kimi Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Holographic Trading Card Showcase website template use?
-Holographic Trading Card Showcase is a single-page website template tailored for fun & play and product launches, built with Tailwind CSS and React and cursor effects, 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Holographic Trading Card Showcase is a single-page website template tailored for product launches and fun & play, built with React and Tailwind CSS and 3d / webgl, cursor effects and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Holographic Trading Card Showcase website template free to use?
 Holographic Trading Card Showcase is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

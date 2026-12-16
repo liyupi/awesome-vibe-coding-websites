@@ -13,7 +13,7 @@ A warm, tactile zero-bezel progressive web app built for avid readers tracking t
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
 | Site type | [Mobile App](../../types/mobile-app.md) |
 | Style | [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md), [Tactile](../../styles/tactile.md) |
-| Effects | Responsive PWA, Data Viz, Local Storage |
+| Effects | Local Storage, Responsive PWA, Data Viz |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -85,7 +85,7 @@ Copy the prompt from this page or run npx vibefather add reading-list-book-track
 The Marginalia — Nonfiction Research Library case was built by MiniMax M4 in MiniMax Code; the FolioShelf — Personal Reading Companion case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Reading List Book Tracker Mobile App template use?
-Reading List Book Tracker Mobile App is a single-page website template tailored for reading and personal tracker, built with Tailwind CSS, React and Vite and responsive pwa, data viz and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Reading List Book Tracker Mobile App is a single-page website template tailored for reading and personal tracker, built with React, Tailwind CSS and Vite and local storage, responsive pwa and data viz. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Reading List Book Tracker Mobile App template for a client or a business?
 The Reading List Book Tracker Mobile App template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

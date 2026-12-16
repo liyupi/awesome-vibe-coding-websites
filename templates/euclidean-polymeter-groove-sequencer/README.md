@@ -12,7 +12,7 @@ A tactile, zero-latency Scandinavian hardware-inspired Euclidean polymeter groov
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [Tool](../../types/tool.md) |
-| Style | [Minimal](../../styles/minimal.md), [Industrial](../../styles/industrial.md), [Tactile](../../styles/tactile.md) |
+| Style | [Tactile](../../styles/tactile.md), [Industrial](../../styles/industrial.md), [Minimal](../../styles/minimal.md) |
 | Effects | Tactile Sound, Interactive Diagram |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -79,7 +79,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add euclidean-po
 The Polygroove EP-6 — Euclidean Rhythm Machine case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Euclidean Polymeter Groove Sequencer website template use?
-Euclidean Polymeter Groove Sequencer is a single-page website template tailored for creative tool and interactive demo, built with Tailwind CSS, React, Vite and Canvas and tactile sound and interactive diagram. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Euclidean Polymeter Groove Sequencer is a single-page website template tailored for interactive demo and creative tool, built with Canvas, React, Tailwind CSS and Vite and tactile sound and interactive diagram. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Euclidean Polymeter Groove Sequencer website template free to use?
 Euclidean Polymeter Groove Sequencer is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

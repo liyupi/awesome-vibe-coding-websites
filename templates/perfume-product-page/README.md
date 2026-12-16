@@ -12,8 +12,8 @@ A single-page site for one perfume, built around softness. The first screen is a
 |---|---|
 | Category | [Landing Pages & Product Launches](../../README.md#landing-pages--product-launches) |
 | Site type | [Landing Page](../../types/landing-page.md) |
-| Style | [Minimal](../../styles/minimal.md), [Aurora](../../styles/aurora.md), [Luxury](../../styles/luxury.md) |
-| Effects | Scroll Animation, Parallax, Micro-interactions |
+| Style | [Luxury](../../styles/luxury.md), [Aurora](../../styles/aurora.md), [Minimal](../../styles/minimal.md) |
+| Effects | Scroll Animation, Micro-interactions, Parallax |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + motion + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -84,7 +84,7 @@ Copy the prompt from this page or run npx vibefather add perfume-product-page, r
 The Scented candle product case was built by DeepSeek V4.1 Flash in DeepSeek Harness; the Perfume product case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Perfume Product Page website template use?
-Perfume Product Page is a single-page website template tailored for product launches and selling online, built with Tailwind CSS, React and Motion and scroll animation, parallax and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Perfume Product Page is a single-page website template tailored for selling online and product launches, built with React, Tailwind CSS and Motion and scroll animation, micro-interactions and parallax. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Can I use the Perfume Product Page website template for a client or a business?
 The Perfume Product Page website template prompt and DESIGN.md are free for personal, non-commercial projects under CC BY-NC 4.0. Client work and commercial use need VibeFather Pro, which also includes the source code of the live demo.

@@ -11,9 +11,9 @@ This is a four-page portfolio for a motion designer, type animator or title desi
 | | |
 |---|---|
 | Category | [Portfolios, Studios & Blogs](../../README.md#portfolios-studios--blogs) |
-| Site type | [Personal Site](../../types/personal.md), [Portfolio](../../types/portfolio.md) |
-| Style | [Editorial](../../styles/editorial.md), [Dark](../../styles/dark.md) |
-| Effects | Scroll Animation, Text Animation, Cursor Effects |
+| Site type | [Portfolio](../../types/portfolio.md), [Personal Site](../../types/personal.md) |
+| Style | [Dark](../../styles/dark.md), [Editorial](../../styles/editorial.md) |
+| Effects | Text Animation, Scroll Animation, Cursor Effects |
 | Stack | Vite 5 + vanilla TypeScript, multi-page + Tailwind CSS 3.4 + gsap + lenis + lucide |
 | Pages | 4 |
 | Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="13" height="13" alt=""></picture> [Kimi K3.1 Pro](../../models/kimi-k3-1-pro.md) in Kimi Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Opus 5.5](../../models/claude-opus-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Sonnet 5.5](../../models/claude-sonnet-5-5.md) in Claude Code, <img src="https://vibefather.ai/icons/tools/deepseek.svg" width="13" height="13" alt=""> [DeepSeek V4.1 Flash](../../models/deepseek-v4-1-flash.md) in DeepSeek Harness |
@@ -109,7 +109,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add kinetic-typo
 The Film title designer case was built by MiniMax M4 in MiniMax Code; the Motion designer case was built by GLM-5.4 in ZCode; the Motion designer case was built by Kimi K3.1 Pro in Kimi Code; the Motion designer case was built by Claude Opus 5.5 in Claude Code; the Film title designer case was built by Claude Sonnet 5.5 in Claude Code; the Motion designer case was built by DeepSeek V4.1 Flash in DeepSeek Harness. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Kinetic Typography Portfolio website template use?
-Kinetic Typography Portfolio is a 4-page website template tailored for personal branding and showcasing work, built with GSAP, Tailwind CSS and Plain HTML and scroll animation, text animation and cursor effects. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Kinetic Typography Portfolio is a 4-page website template tailored for showcasing work and personal branding, built with Plain HTML, Tailwind CSS and GSAP and text animation, scroll animation and cursor effects. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Kinetic Typography Portfolio website template free to use?
 Kinetic Typography Portfolio is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

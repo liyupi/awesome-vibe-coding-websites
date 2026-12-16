@@ -17,9 +17,9 @@ All text and track metadata live in one editable module. The alternate example c
 | | |
 |---|---|
 | Category | [SaaS, AI & App Sites](../../README.md#saas-ai--app-sites) |
-| Site type | [SaaS](../../types/saas.md), [App Landing](../../types/app-landing.md) |
-| Style | [Aurora](../../styles/aurora.md), [Dark](../../styles/dark.md), [Glass](../../styles/glass.md) |
-| Effects | Generative / Canvas, Micro-interactions |
+| Site type | [App Landing](../../types/app-landing.md), [SaaS](../../types/saas.md) |
+| Style | [Dark](../../styles/dark.md), [Aurora](../../styles/aurora.md), [Glass](../../styles/glass.md) |
+| Effects | Micro-interactions, Generative / Canvas |
 | Stack | Vite + React + TypeScript + Vanilla CSS |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.1 Sol](../../models/gpt-6-1-sol.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.3](../../models/glm-5-3.md) in ZCode |
@@ -97,7 +97,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add ai-music-gen
 The Gemini 4 Neon case was built by Gemini 4 Neon in Antigravity; the Video music sketchpad case was built by GPT-6.1 Sol in Codex; the Game soundtrack idea desk case was built by GLM-5.3 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the AI Music Generator Landing Page website template use?
-AI Music Generator Landing Page is a single-page website template tailored for product launches and ai, built with React and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+AI Music Generator Landing Page is a single-page website template tailored for product launches and ai, built with React and micro-interactions and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the AI Music Generator Landing Page website template free to use?
 AI Music Generator Landing Page is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

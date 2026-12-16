@@ -11,8 +11,8 @@ A quiet, monolithic architectural competition 16:9 interactive presentation deck
 | | |
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
-| Site type | [Real Estate](../../types/real-estate.md), [PPT](../../types/ppt.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md) |
+| Site type | [PPT](../../types/ppt.md), [Real Estate](../../types/real-estate.md) |
+| Style | [Minimal](../../styles/minimal.md), [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md) |
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add adaptive-reu
 The Werkhalle Kunst — Adaptive-Reuse Museum Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Adaptive-Reuse Museum Masterplan Deck template use?
-Adaptive-Reuse Museum Masterplan Deck is a single-page website template tailored for pitch deck and architecture, built with Tailwind CSS, React and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Adaptive-Reuse Museum Masterplan Deck is a single-page website template tailored for pitch deck and architecture, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Adaptive-Reuse Museum Masterplan Deck template free to use?
 Adaptive-Reuse Museum Masterplan Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

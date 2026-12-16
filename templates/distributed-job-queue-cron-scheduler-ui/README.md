@@ -12,8 +12,8 @@ A precision B2B backend infrastructure console for orchestrating distributed wor
 |---|---|
 | Category | [More Landing Pages](../../README.md#more-landing-pages) |
 | Site type | [WebApp SaaS](../../types/webapp-saas.md) |
-| Style | [Minimal](../../styles/minimal.md), [Studio](../../styles/studio.md), [Dark Tech](../../styles/dark-tech.md) |
-| Effects | Data Viz, Interactive Parser, Local Storage |
+| Style | [Dark Tech](../../styles/dark-tech.md), [Minimal](../../styles/minimal.md), [Studio](../../styles/studio.md) |
+| Effects | Interactive Parser, Data Viz, Local Storage |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add distributed-
 The QueuePulse — Worker & Cron Control Plane case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Distributed Job Queue Cron Scheduler UI website template use?
-Distributed Job Queue Cron Scheduler UI is a single-page website template tailored for devtools and job queue, built with Tailwind CSS, React and Vite and data viz, interactive parser and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Distributed Job Queue Cron Scheduler UI is a single-page website template tailored for devtools and job queue, built with React, Tailwind CSS and Vite and interactive parser, data viz and local storage. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Distributed Job Queue Cron Scheduler UI website template free to use?
 Distributed Job Queue Cron Scheduler UI is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.

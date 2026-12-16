@@ -12,8 +12,8 @@ A sunlit, botanical-engineering 16:9 interactive investor pitch deck crafted for
 |---|---|
 | Category | [Local Business & Services](../../README.md#local-business--services) |
 | Site type | [PPT](../../types/ppt.md) |
-| Style | [Editorial](../../styles/editorial.md), [Minimal](../../styles/minimal.md), [Warm](../../styles/warm.md) |
-| Effects | SVG Data Viz, Interactive Slides |
+| Style | [Editorial](../../styles/editorial.md), [Warm](../../styles/warm.md), [Minimal](../../styles/minimal.md) |
+| Effects | Interactive Slides, SVG Data Viz |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
 | Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
@@ -80,7 +80,7 @@ Copy the full prompt (Pro) from this page or run npx vibefather add precision-ag
 The HelioGrove — Dual-Use Agrivoltaic Solar Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
 
 ### What tech stack and pages does the Precision Agrivoltaic Solar Farm Deck template use?
-Precision Agrivoltaic Solar Farm Deck is a single-page website template tailored for pitch deck and climate tech, built with Tailwind CSS, React and Vite and svg data viz and interactive slides. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
+Precision Agrivoltaic Solar Farm Deck is a single-page website template tailored for pitch deck and climate tech, built with React, Tailwind CSS and Vite and interactive slides and svg data viz. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
 
 ### Is the Precision Agrivoltaic Solar Farm Deck template free to use?
 Precision Agrivoltaic Solar Farm Deck is a Pro website template: the brief, stack and variables are public, and the full prompt, the source code of the live demo and a commercial license come with VibeFather Pro. Its DESIGN.md is free for personal projects.
