@@ -2,7 +2,7 @@
 
 > Interactive 3D Christmas tree decorating atelier with click-to-hang glass baubles, wish tags, unwrappable gifts under the tree and 360°.
 
-<a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-holiday-tree-ornament-studio/38be69db-b97d-4aa0-a0e7-2dd25a80cfd7/webp.cb2dd5d03b.webp" width="100%" alt="3D Holiday Tree &amp; Ornament Studio — Interactive 3D Christmas Tree &amp; Gift Decorator built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-holiday-tree-ornament-studio/38be69db-b97d-4aa0-a0e7-2dd25a80cfd7/webp.cb2dd5d03b.webp" width="100%" alt="3D Holiday Tree &amp; Ornament Studio — Interactive 3D Christmas Tree &amp; Gift Decorator built by GPT-6.3 Astra and GLM-5.4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ An ultra-polished Three.js 3D Christmas tree decorating studio and sendable holi
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -27,6 +27,11 @@ An ultra-polished Three.js 3D Christmas tree decorating studio and sendable holi
 <a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?case=38be69db-b97d-4aa0-a0e7-2dd25a80cfd7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-holiday-tree-ornament-studio/38be69db-b97d-4aa0-a0e7-2dd25a80cfd7/shot_desktop.936a3c60c9.webp" width="100%" alt="3D Holiday Tree &amp; Ornament Studio — Atelier Sapin — Candlelit Tree for Audrey, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Atelier Sapin — Candlelit Tree for Audrey</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?case=38be69db-b97d-4aa0-a0e7-2dd25a80cfd7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?case=b4fd81d4-0f1f-4fd8-989f-26ec0e857bda&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-holiday-tree-ornament-studio/b4fd81d4-0f1f-4fd8-989f-26ec0e857bda/shot_desktop.3795ac9f2e.webp" width="100%" alt="3D Holiday Tree &amp; Ornament Studio — NordPine — Frosted Gala Tree for Owen, built by GLM-5.4 in ZCode"></a><br>
+<b>NordPine — Frosted Gala Tree for Owen</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?case=b4fd81d4-0f1f-4fd8-989f-26ec0e857bda&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A couple sending a remote holiday greeting: set [RECIPIENT_NAME] and [SENDER_NAME], write a short [TREE_DEDICATION], then put your four gift notes in the Gift Customizer and share the #gift= link.
-- A design studio's client gift: set [ATELIER_NAME] to the studio, switch to Nordic Frosted White, hang crystal snowflakes and brass bells, and export the 2x card PNG for email.
-- A remote team's year-end celebration: dedicate the tree to the team in [RECIPIENT_NAME], use Auto-Trim Signature, and tuck four gift box notes for team moments before sending the 360-degree WebM.
-- A small holiday decor shop showcasing work: rename the atelier, pick Sugarplum Vintage, hang hand-blown glass baubles in your palette, and export the turntable video for a product page.
+- A boutique florist or holiday decor shop: set ATELIER_NAME to your studio, swap the champagne palette for your brand colors and use the gift boxes for seasonal voucher codes.
+- A remote team's year-end gift: set RECIPIENT_NAME to the team, SENDER_NAME to the manager and write each under-tree gift note as a short thank-you to one teammate.
+- A couple's anniversary or proposal page: keep the tree, change TREE_DEDICATION to your own line and use the golden wish medallions for shared memories instead of holiday words.
+- A designer's seasonal portfolio piece: keep the editorial dark salon styling, replace the gift cards with project notes and share the #gift= link as a sendable case-study greeting.
 
 ## FAQ
 
-### How does click-to-hang ornament placement work in the 3D Holiday Tree & Ornament Studio?
-The 3D Holiday Tree & Ornament Studio uses raycasted click-to-hang placement: you pick one of six procedural ornament types from the tray, then click anywhere on the Three.js spruce foliage and the ornament hangs at that exact 3D point with a gentle pendulum swing, a sparkle burst and a Web Audio glass clink. A hover ghost ring shows where it will land. Undo, Clear Extras and Auto-Trim Signature presets are included, and the tree opens pre-decorated with 28 curated ornaments.
+### Can I send someone a decorated Christmas tree as a gift link?
+The 3D Holiday Tree & Ornament Studio serializes your exact ornament positions, lighting mood, tree dedication and the four under-tree gift notes into a shareable #gift= link. Whoever opens that link sees the same decorated spruce in the same lighting theme, so you can send a personalized 3D tree instead of a flat greeting card.
 
-### Can I send someone my decorated tree as a gift link or video?
-Yes. The 3D Holiday Tree & Ornament Studio serializes your exact ornament positions, lighting mood, tree dedication and four gift box notes into a shareable #gift= URL, so the recipient opens the same tree you decorated. You can also export a 15-second 360-degree turntable WebM video with music and a 2x high-DPI holiday card PNG from the export modal.
+### How do I personalize the tree with my name and the recipient's name?
+Set four variables before you generate: ATELIER_NAME for your holiday studio, RECIPIENT_NAME for the person the tree is dedicated to, SENDER_NAME for who trimmed it, and TREE_DEDICATION for the short poetic line beneath the recipient's name. The studio's headers, gift cards and dedication copy all read from those values, so rewrite every headline and label to match.
 
-### What are the lighting moods and twinkle patterns in the 3D Holiday Tree & Ornament Studio?
-The 3D Holiday Tree & Ornament Studio includes five curated lighting themes: Warm Candlelight Gold, Nordic Frosted White, Royal Emerald & Ruby, Sugarplum Vintage and Midnight Aurora. The 180 fairy lights run on a soft-bokeh glow shader with four twinkle patterns: Candlelight Breathe, Spiral Cascade, Starlight Twinkle and Steady Warmth. A snow-frost dusting slider and a glowing crystal star topper sit alongside them.
+### What can visitors actually click and do inside the 3D tree studio?
+Visitors click anywhere on the 3D spruce foliage to hang one of six ornament types: hand-blown glass bauble in five lacquer colors, faceted crystal snowflake, burnished brass bell, vintage candy cane, velvet ribbon bow, or a golden wish medallion with a custom word. They can undo, clear extras, apply an auto-trim preset, switch five lighting moods, open the four gifts under the tree and export a turntable video or card image.
 
-### What can I put inside the gift boxes under the 3D Christmas tree?
-The 3D Holiday Tree & Ornament Studio places four clickable, ribbon-wrapped 3D gift boxes beneath the lower boughs. Clicking a box lifts its lid in a shower of golden confetti and opens a warm keepsake card or voucher written by the sender. You edit the four gift notes in the Gift Customizer drawer, and those notes travel with the tree when you share the #gift= link or export the card.
+### How do I export a 360-degree turntable video or a holiday card image?
+The 3D Holiday Tree & Ornament Studio includes an export modal that renders a 360-degree turntable tree as a WebM video with the procedural harp and celesta soundtrack, plus a 2x high-DPI holiday card PNG. Both exports capture the tree as currently decorated, so hang your ornaments and pick a lighting mood before opening the export modal.
 
-### Which AI coding agents can build the 3D Holiday Tree & Ornament Studio from its prompt?
-The published prompt for the 3D Holiday Tree & Ornament Studio is written for AI coding agents such as Claude Code, Codex, Cursor, GitHub Copilot, Windsurf and Gemini CLI. The live demo on the page was built with GPT-6.3 Astra in Codex. The brief fixes the stack as Vite, React, TypeScript, Tailwind CSS and Three.js, so any agent that follows a long, detailed brief can attempt it.
+### Can I use the 3D tree studio for a client project or commercial holiday campaign?
+The 3D Holiday Tree & Ornament Studio is a Pro template. Commercial and client use needs Pro, which also unlocks the full prompt and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0; this one shows its brief, stack and variables publicly and the prompt to Pro members.
 
 ### How do I build a 3D holiday tree & ornament studio website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-holiday-tree-ornament-studio, replace [ATELIER_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [TREE_DEDICATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-holiday-tree-ornament-studio, replace [ATELIER_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [TREE_DEDICATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Holiday Tree & Ornament Studio website template demo?
-The Atelier Sapin — Candlelit Tree for Audrey case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Atelier Sapin — Candlelit Tree for Audrey case was built by GPT-6.3 Astra in Codex; the NordPine — Frosted Gala Tree for Owen case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Holiday Tree & Ornament Studio website template use?
 3D Holiday Tree & Ornament Studio is a single-page website template tailored for showcasing work and product launches, built with React, Three.js and Tailwind CSS and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

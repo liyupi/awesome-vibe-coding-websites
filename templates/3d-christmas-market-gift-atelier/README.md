@@ -2,7 +2,7 @@
 
 > Isometric 3D European Christmas Market plaza paired with a close-up 3D silk-ribbon gift-wrapping and unboxing studio with plaza carols.
 
-<a href="https://vibefather.ai/templates/3d-christmas-market-gift-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-market-gift-atelier/6a719fac-4792-4d90-9403-3c62e57b9c59/webp.e289412899.webp" width="100%" alt="3D Christmas Market Gift Atelier — 3D European Christmas Market &amp; Gift Wrap Atelier built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-christmas-market-gift-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-christmas-market-gift-atelier/6a719fac-4792-4d90-9403-3c62e57b9c59/webp.e289412899.webp" width="100%" alt="3D Christmas Market Gift Atelier — 3D European Christmas Market &amp; Gift Wrap Atelier built by GPT-6.3 Astra and GLM-5.4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-christmas-market-gift-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ A richly atmospheric Three.js 3D isometric European Christmas Market plaza paire
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-christmas-market-gift-atelier?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -27,6 +27,11 @@ A richly atmospheric Three.js 3D isometric European Christmas Market plaza paire
 <a href="https://vibefather.ai/templates/3d-christmas-market-gift-atelier?case=6a719fac-4792-4d90-9403-3c62e57b9c59&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-christmas-market-gift-atelier/6a719fac-4792-4d90-9403-3c62e57b9c59/shot_desktop.34a9d63223.webp" width="100%" alt="3D Christmas Market Gift Atelier — MarktLicht — Old Town Plaza &amp; Gift for Elena, built by GPT-6.3 Astra in Codex"></a><br>
 <b>MarktLicht — Old Town Plaza &amp; Gift for Elena</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-christmas-market-gift-atelier?case=6a719fac-4792-4d90-9403-3c62e57b9c59&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-christmas-market-gift-atelier?case=ff87bae3-a20d-4530-b0a0-4a22406cad22&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-christmas-market-gift-atelier/ff87bae3-a20d-4530-b0a0-4a22406cad22/shot_desktop.2effe8309f.webp" width="100%" alt="3D Christmas Market Gift Atelier — Lanterne Square — Winter Market Gift for Julian, built by GLM-5.4 in ZCode"></a><br>
+<b>Lanterne Square — Winter Market Gift for Julian</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 in ZCode · <a href="https://vibefather.ai/templates/3d-christmas-market-gift-atelier?case=ff87bae3-a20d-4530-b0a0-4a22406cad22&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A boutique chocolate maker: set [PLAZA_NAME] to your shop, swap the stall labels for your product counters and put a gift box in [GIFT_INSIDE] for a launch reveal.
-- A family sending a holiday surprise: set [RECIPIENT_NAME] and [SENDER_NAME] to your names, choose the Heritage Tartan paper and send the #gift= link by message.
-- A wedding planner's winter campaign: rename the plaza to the venue, keep the carousel and rink as the setting, and use the printable gift tag PNG as a save-the-date.
-- A design studio portfolio piece: keep the default plaza, change [GIFT_INSIDE] to your studio's holiday message and record the 15-second WebM for social.
+- A boutique chocolatier or candle maker: set PLAZA_NAME to your shop, put a real product in GIFT_INSIDE and use the #gift= link as a seasonal customer gift.
+- A family sending a holiday surprise: set RECIPIENT_NAME and SENDER_NAME on the tag, choose a round hatbox with tartan paper, then send the link instead of a card.
+- A design studio pitching holiday campaigns: keep the plaza stalls but rewrite each vignette card for your client's product line and export the WebM reveal film.
+- A wedding or event planner: rename the plaza after the venue, swap the Christmas gift for an invitation reveal and use the printable tag PNG as a keepsake.
 
 ## FAQ
 
-### How do I personalize the 3D gift box with a recipient's name and a surprise gift?
-The 3D Christmas Market Gift Atelier template is driven by four variables: PLAZA_NAME, RECIPIENT_NAME, SENDER_NAME and GIFT_INSIDE. Set RECIPIENT_NAME and SENDER_NAME to the names you want handwritten on the paper gift tag, and GIFT_INSIDE to the message revealed when the box is untied. The prompt asks you to rewrite every headline, label and paragraph for your values, keeping the same length and tone.
+### What can I actually do inside the 3D Christmas Market Gift Atelier site?
+The 3D Christmas Market Gift Atelier template has two stages. Mode 1 is an isometric Three.js plaza with six lit timber stalls, a spinning carousel, an ice rink with gliding villagers, a central spruce, festoon lights and falling snow; clicking a stall shows a market vignette card and plays a sound. Mode 2 is a close-up wrapping bench where you choose a box shape, paper, ribbon and topper, then untie the bow and pop the lid.
 
-### Can I send someone a link that opens straight to their wrapped 3D present?
-The 3D Christmas Market Gift Atelier template encodes the chosen box shape, wrapping paper, ribbon color, topper and gift letter inside a #gift= URL. When your recipient opens that link, the site skips the plaza and opens directly in Gift Atelier mode with the wrapped 3D box ready to untie. You copy the link from the export modal after wrapping the present.
+### How does the #gift= share link work when I send someone a wrapped present?
+The #gift= link encodes the chosen box silhouette, wrapping paper, ribbon color, topper and gift letter, so the recipient opens straight into Gift Atelier mode with the wrapped 3D box ready to untie. They pull the silk ribbon, the lid lifts, confetti bursts out and the gift card reveals the message. You can also export a 3D reveal WebM film or a printable gift tag PNG instead of sending a link.
 
-### What wrapping papers and ribbons can I choose in the Gift Atelier?
-The 3D Christmas Market Gift Atelier template offers 3 box silhouettes (Classic Keepsake, Round Hatbox, Long Ribbon Case), 5 procedural canvas-textured wrapping papers (Heritage Tartan, Midnight Gold Starburst, Botanical Pine Toile, Mulled Velvet Crimson, Nordic Snowflake Knit), 5 satin silk ribbon colors with a sculpted 3D double-loop bow, and 4 festive toppers including a pine and holly sprig, cinnamon and star anise, a crimson wax seal and a golden jingle bell.
+### Can I change the gift inside, the recipient name and the plaza name?
+The 3D Christmas Market Gift Atelier template exposes four variables: PLAZA_NAME for the market square, RECIPIENT_NAME and SENDER_NAME for the handwritten 3D gift tag, and GIFT_INSIDE for the surprise revealed when the box opens. Change them in the content file, then rewrite the surrounding headlines and labels so the copy matches your names. The defaults are MarktLicht, Elena, Lukas & Mia and Winter Concert Tickets for Two.
 
-### How do I export the 3D gift reveal as a video or a printable gift tag?
-The 3D Christmas Market Gift Atelier template includes an export modal that records a 15-second Market-to-Unboxing 3D .webm film with synced market carols, and exports a 2x high-DPI printable gift tag and wrapping preview PNG. Both exports run in the browser with no backend, so you can save the files directly from the page.
+### Can I use the 3D Christmas Market Gift Atelier for a boutique brand or client gift campaign?
+Commercial and client work needs Pro, since free prompts and DESIGN.md files are licensed for personal, non-commercial use only. The 3D Christmas Market Gift Atelier is a Pro template, so Pro members see the full prompt and get the demo source code. Brands and studios can set PLAZA_NAME to a shop or campaign name, put a real product in GIFT_INSIDE and share the #gift= link with customers.
 
-### Can I use the 3D Christmas Market Gift Atelier for a boutique brand or client project?
-The 3D Christmas Market Gift Atelier is a Pro template, so commercial and client use is covered by Pro membership, which also gives you the full prompt and the demo source code. Free templates and every DESIGN.md are for personal, non-commercial use under CC BY-NC 4.0. For a boutique brand, set PLAZA_NAME to the shop name and use GIFT_INSIDE for a product reveal.
+### Which AI coding tools can build the 3D Christmas Market Gift Atelier from its prompt?
+The published prompt is written for AI coding agents such as Claude Code, Codex, Cursor, Windsurf, Gemini CLI and GitHub Copilot, and you can also install it with the VibeFather CLI command npx vibefather add 3d-christmas-market-gift-atelier. The live demos on this page were built by GPT-6.3 Astra in Codex and GLM-5.4 in ZCode; comparison pages cover the models in more detail.
 
 ### How do I build a 3D christmas market gift atelier website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-christmas-market-gift-atelier, replace [PLAZA_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [GIFT_INSIDE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-christmas-market-gift-atelier, replace [PLAZA_NAME], [RECIPIENT_NAME], [SENDER_NAME] and [GIFT_INSIDE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Christmas Market Gift Atelier website template demo?
-The MarktLicht — Old Town Plaza & Gift for Elena case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The MarktLicht — Old Town Plaza & Gift for Elena case was built by GPT-6.3 Astra in Codex; the Lanterne Square — Winter Market Gift for Julian case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Christmas Market Gift Atelier website template use?
 3D Christmas Market Gift Atelier is a single-page website template tailored for showcasing work and product launches, built with React, Three.js and Tailwind CSS and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

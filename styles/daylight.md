@@ -21,16 +21,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/gongfu-tea-brewing-timer-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/gongfu-tea-brewing-timer-app/f2e06a19-2d34-490e-97dc-98e1af0825d8/shot_desktop.a293f1e678.webp" width="100%" alt="Gongfu Tea Brewing Timer App website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/gongfu-tea-brewing-timer-app">Gongfu Tea Brewing Timer App</a></b> <sup>PRO</sup><br>
-<sub>Zero-bezel ceramic and washi mobile PWA for gongfu tea steeping with leaf-ratio calculator, multi-infusion timer, and bowl chime.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/gongfu-tea-brewing-timer-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/gongfu-tea-brewing-timer-app/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/coastal-tide-swell-planner-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/coastal-tide-swell-planner-app/4086720e-9916-4971-9b14-2711ff45057a/shot_desktop.bbf1a6386c.webp" width="100%" alt="Coastal Tide Swell Planner App website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/coastal-tide-swell-planner-app">Coastal Tide Swell Planner App</a></b> <sup>PRO</sup><br>
 <sub>Zero-bezel nautical daylight coastal tide and swell PWA with scrubbable harmonic tide curve, moon-phase dial, and offline break log.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/coastal-tide-swell-planner-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/coastal-tide-swell-planner-app/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/gongfu-tea-brewing-timer-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/gongfu-tea-brewing-timer-app/f2e06a19-2d34-490e-97dc-98e1af0825d8/shot_desktop.a293f1e678.webp" width="100%" alt="Gongfu Tea Brewing Timer App website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/gongfu-tea-brewing-timer-app">Gongfu Tea Brewing Timer App</a></b> <sup>PRO</sup><br>
+<sub>Zero-bezel ceramic and washi mobile PWA for gongfu tea steeping with leaf-ratio calculator, multi-infusion timer, and bowl chime.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/gongfu-tea-brewing-timer-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/gongfu-tea-brewing-timer-app/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>

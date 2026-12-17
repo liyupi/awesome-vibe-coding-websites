@@ -1,10 +1,24 @@
 # GLM-5.4 vs GPT-6.3 Astra: same prompt, two websites
 
-> 3 templates built by both GLM-5.4 (Zhipu AI) and GPT-6.3 Astra (OpenAI) from the identical published prompt. Left: GLM-5.4. Right: GPT-6.3 Astra.
+> 5 templates built by both GLM-5.4 (Zhipu AI) and GPT-6.3 Astra (OpenAI) from the identical published prompt. Left: GLM-5.4. Right: GPT-6.3 Astra.
 
 [Compare them live on VibeFather →](https://vibefather.ai/compare/glm-5-4-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare)
 
 <table>
+<tr>
+<td colspan="2"><b><a href="../templates/3d-holiday-tree-ornament-studio">3D Holiday Tree &amp; Ornament Studio</a></b> — <sub>Interactive 3D Christmas tree decorating atelier with click-to-hang glass baubles, wish tags, unwrappable gifts under the tree and 360°.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-holiday-tree-ornament-studio/b4fd81d4-0f1f-4fd8-989f-26ec0e857bda/shot_desktop.3795ac9f2e.webp" width="100%" alt="3D Holiday Tree &amp; Ornament Studio built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-holiday-tree-ornament-studio/38be69db-b97d-4aa0-a0e7-2dd25a80cfd7/shot_desktop.936a3c60c9.webp" width="100%" alt="3D Holiday Tree &amp; Ornament Studio built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/3d-christmas-market-gift-atelier">3D Christmas Market Gift Atelier</a></b> — <sub>Isometric 3D European Christmas Market plaza paired with a close-up 3D silk-ribbon gift-wrapping and unboxing studio with plaza carols.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-christmas-market-gift-atelier/ff87bae3-a20d-4530-b0a0-4a22406cad22/shot_desktop.2effe8309f.webp" width="100%" alt="3D Christmas Market Gift Atelier built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-christmas-market-gift-atelier/6a719fac-4792-4d90-9403-3c62e57b9c59/shot_desktop.34a9d63223.webp" width="100%" alt="3D Christmas Market Gift Atelier built by GPT-6.3 Astra"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · Codex</sub></td>
+</tr>
 <tr>
 <td colspan="2"><b><a href="../templates/svg-vector-icon-editor-studio">SVG Vector Icon Editor Studio</a></b> — <sub>Precision browser SVG vector and icon editor with Bezier anchor handles, layers tree, optical size matrix and SVG/TSX/PNG export.</sub></td>
 </tr>
