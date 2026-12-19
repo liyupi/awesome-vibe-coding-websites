@@ -35,16 +35,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/dermatology-aesthetic-clinic-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/dermatology-aesthetic-clinic-website/9e0f036e-8454-46ba-acdc-08d401d239ca/shot_desktop.d4b3890cc6.webp" width="100%" alt="Dermatology Aesthetic Clinic Website website template — live demo built by GLM-5.4 and Kimi K3.1 Pro"></a><br>
-<b><a href="../templates/dermatology-aesthetic-clinic-website">Dermatology Aesthetic Clinic Website</a></b><br>
-<sub>Serene modern dermatology clinic with architectural photography, filterable treatment menu, skin consultation quiz, and booking.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/dermatology-aesthetic-clinic-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/dermatology-aesthetic-clinic-website/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/island-gin-distillery-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/island-gin-distillery-website/a3d43810-6e67-47d9-9dd4-7402ed284829/shot_desktop.555fd6d1b0.webp" width="100%" alt="Island Gin Distillery Website website template — live demo built by GLM-5.4, GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/island-gin-distillery-website">Island Gin Distillery Website</a></b> <sup>PRO</sup><br>
 <sub>Atmospheric coastal botanical distillery flagship with editorial photography, Copper Still Blend Lab, tide calendar, and tour booking.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/island-gin-distillery-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/island-gin-distillery-website/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/dermatology-aesthetic-clinic-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/dermatology-aesthetic-clinic-website/9e0f036e-8454-46ba-acdc-08d401d239ca/shot_desktop.d4b3890cc6.webp" width="100%" alt="Dermatology Aesthetic Clinic Website website template — live demo built by GLM-5.4 and Kimi K3.1 Pro"></a><br>
+<b><a href="../templates/dermatology-aesthetic-clinic-website">Dermatology Aesthetic Clinic Website</a></b><br>
+<sub>Serene modern dermatology clinic with architectural photography, filterable treatment menu, skin consultation quiz, and booking.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/dermatology-aesthetic-clinic-website?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/dermatology-aesthetic-clinic-website/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
