@@ -6,18 +6,18 @@
 
 <table>
 <tr>
-<td colspan="2"><b><a href="../templates/cinematic-scroll-product-story">Cinematic Scroll Product Story</a></b> — <sub>A film-style scroll story for a hardware launch: pinned scenes, typed captions, counting specs and preorder.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-sonnet-5-5-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/d555eec4-2901-4984-b745-58245aa321d2/shot_desktop.78b44e70bf.webp" width="100%" alt="Cinematic Scroll Product Story built by Claude Sonnet 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Sonnet 5.5 · Claude Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-sonnet-5-5-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/4a1b05a9-8953-4ec9-b7c3-ee56ab3ac47d/shot_desktop.52ed86bd78.webp" width="100%" alt="Cinematic Scroll Product Story built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/3d-product-configurator-page">3D Product Configurator Page</a></b> — <sub>Drag a code-built 3D headphone, pick finish, cushions and engraving, then scroll to take it apart.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-sonnet-5-5-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-product-configurator-page/46e3b8bb-8076-46ea-b84c-06e524014917/shot_desktop.2a5935dd45.webp" width="100%" alt="3D Product Configurator Page built by Claude Sonnet 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Sonnet 5.5 · Claude Code</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-sonnet-5-5-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/3d-product-configurator-page/47817830-3ba1-40ff-a5af-99ba068026c1/shot_desktop.dfd6850382.webp" width="100%" alt="3D Product Configurator Page built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/cinematic-scroll-product-story">Cinematic Scroll Product Story</a></b> — <sub>A film-style scroll story for a hardware launch: pinned scenes, typed captions, counting specs and preorder.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-sonnet-5-5-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/d555eec4-2901-4984-b745-58245aa321d2/shot_desktop.78b44e70bf.webp" width="100%" alt="Cinematic Scroll Product Story built by Claude Sonnet 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Sonnet 5.5 · Claude Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-sonnet-5-5-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/4a1b05a9-8953-4ec9-b7c3-ee56ab3ac47d/shot_desktop.52ed86bd78.webp" width="100%" alt="Cinematic Scroll Product Story built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/music-festival-website">Music Festival Website</a></b> — <sub>A three-page festival site with a sound-reactive hero, filterable line-up, illustrated map and ticket table.</sub></td>

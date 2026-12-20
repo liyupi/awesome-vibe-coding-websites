@@ -104,6 +104,13 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/nordic-architectural-timber-cabin-studio/21a7900a-fb50-4e57-97de-3785320baeb0/shot_desktop.46693cdbfd.webp" width="100%" alt="Nordic Architectural Timber Cabin Studio built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
+<td colspan="2"><b><a href="../templates/industrial-manufacturing-company-website">Industrial Manufacturing Company Website</a></b> — <sub>A precision machine-shop site with spec-sheet capabilities, an equipment table and an RFQ flow that estimates lead time.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/industrial-manufacturing-company-website/4d629633-6003-45d0-aef8-33f0bef7eb6d/shot_desktop.57670a297e.webp" width="100%" alt="Industrial Manufacturing Company Website built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/industrial-manufacturing-company-website/894325ce-528f-4333-b4dc-1b3436bef02e/shot_desktop.2c9a89cedc.webp" width="100%" alt="Industrial Manufacturing Company Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
 <td colspan="2"><b><a href="../templates/holographic-trading-card-showcase">Holographic Trading Card Showcase</a></b> — <sub>An interactive 3D holographic foil card showcase with six optical finishes, pack opening, binder, and deck builder.</sub></td>
 </tr>
 <tr>
@@ -111,11 +118,11 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/holographic-trading-card-showcase/03410584-7fd4-4d5c-a1f5-cfa781624c00/shot_desktop.280cc6d40e.webp" width="100%" alt="Holographic Trading Card Showcase built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/industrial-manufacturing-company-website">Industrial Manufacturing Company Website</a></b> — <sub>A precision machine-shop site with spec-sheet capabilities, an equipment table and an RFQ flow that estimates lead time.</sub></td>
+<td colspan="2"><b><a href="../templates/luxury-watch-brand-website">Luxury Watch Brand Website</a></b> — <sub>A quiet-luxury watch brand site with a craft scroll story and a dial-and-strap configurator.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/industrial-manufacturing-company-website/4d629633-6003-45d0-aef8-33f0bef7eb6d/shot_desktop.57670a297e.webp" width="100%" alt="Industrial Manufacturing Company Website built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/industrial-manufacturing-company-website/894325ce-528f-4333-b4dc-1b3436bef02e/shot_desktop.2c9a89cedc.webp" width="100%" alt="Industrial Manufacturing Company Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/luxury-watch-brand-website/31047f3a-c112-4055-9aa3-585616f103cb/shot_desktop.647cb2420d.webp" width="100%" alt="Luxury Watch Brand Website built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/luxury-watch-brand-website/c05488a6-e54f-4cc4-9a4c-aab022919585/shot_desktop.4f2d54ed77.webp" width="100%" alt="Luxury Watch Brand Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/artisan-handwoven-textile-gallery">Artisan Handwoven Textile Gallery</a></b> — <sub>Architectural hand-knotted wool and raw silk rug gallery with sunlit photography, SVG room-scale planner, and bespoke swatch kit.</sub></td>
@@ -132,11 +139,11 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/collectible-lighting-gallery/fa9c8f4c-1669-4e20-83a7-2036ec5a25a3/shot_desktop.a7c43e1632.webp" width="100%" alt="Collectible Lighting Gallery built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/luxury-watch-brand-website">Luxury Watch Brand Website</a></b> — <sub>A quiet-luxury watch brand site with a craft scroll story and a dial-and-strap configurator.</sub></td>
+<td colspan="2"><b><a href="../templates/saas-app-dashboard-starter">SaaS App Dashboard Starter</a></b> — <sub>A working analytics app with onboarding, account tables, team settings, keys, and local billing flows.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/luxury-watch-brand-website/31047f3a-c112-4055-9aa3-585616f103cb/shot_desktop.647cb2420d.webp" width="100%" alt="Luxury Watch Brand Website built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/luxury-watch-brand-website/c05488a6-e54f-4cc4-9a4c-aab022919585/shot_desktop.4f2d54ed77.webp" width="100%" alt="Luxury Watch Brand Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/8e870933-556c-4d27-b8c2-5f0cd4d1f191/shot_desktop.4db03dc103.webp" width="100%" alt="SaaS App Dashboard Starter built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/9f2fb2d1-0ca2-4fd6-9cd0-b57461042152/shot_desktop.6731bfa3d1.webp" width="100%" alt="SaaS App Dashboard Starter built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/mechanical-watchmaker-atelier">Mechanical Watchmaker Atelier</a></b> — <sub>Independent Swiss horology flagship with macro movement photography, interactive SVG caliber explorer, and dial configurator.</sub></td>
@@ -167,13 +174,6 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/bespoke-leather-saddlery-trunk-atelier/f9dad608-801d-4cc9-ad72-7ca432fbd96c/shot_desktop.7a9361f24e.webp" width="100%" alt="Bespoke Leather Saddlery Trunk Atelier built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/saas-app-dashboard-starter">SaaS App Dashboard Starter</a></b> — <sub>A working analytics app with onboarding, account tables, team settings, keys, and local billing flows.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/8e870933-556c-4d27-b8c2-5f0cd4d1f191/shot_desktop.4db03dc103.webp" width="100%" alt="SaaS App Dashboard Starter built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/saas-app-dashboard-starter/9f2fb2d1-0ca2-4fd6-9cd0-b57461042152/shot_desktop.6731bfa3d1.webp" width="100%" alt="SaaS App Dashboard Starter built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/cinematic-scroll-product-story">Cinematic Scroll Product Story</a></b> — <sub>A film-style scroll story for a hardware launch: pinned scenes, typed captions, counting specs and preorder.</sub></td>
 </tr>
 <tr>
@@ -195,18 +195,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/architectural-thermal-spa-retreat/dcb57b2e-2389-4358-a9f9-a060f63a123f/shot_desktop.eab5bbd1f4.webp" width="100%" alt="Architectural Thermal Spa Retreat built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/bespoke-acoustic-luthier-atelier">Bespoke Acoustic Luthier Atelier</a></b> — <sub>Master violin and classical guitar luthier flagship with macro workshop photography, live SVG tonewood harmonics, and commission queue.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/bespoke-acoustic-luthier-atelier/8a079728-4529-426d-a07c-1da313819e2d/shot_desktop.6c4203d2e6.webp" width="100%" alt="Bespoke Acoustic Luthier Atelier built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/bespoke-acoustic-luthier-atelier/90c38262-1094-4d4d-bed2-273ca43202c3/shot_desktop.2f529287ac.webp" width="100%" alt="Bespoke Acoustic Luthier Atelier built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/indie-game-launch-page">Indie Game Launch Page</a></b> — <sub>A painterly indie game launch page with parallax scenes, a world map teaser and a wishlist close.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/indie-game-launch-page/0731d19e-0728-42a0-afb9-235e38610b8f/shot_desktop.13cf023eed.webp" width="100%" alt="Indie Game Launch Page built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/indie-game-launch-page/15fce2de-5687-400e-ad3a-217beead5860/shot_desktop.9ef9de84b0.webp" width="100%" alt="Indie Game Launch Page built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/bespoke-acoustic-luthier-atelier">Bespoke Acoustic Luthier Atelier</a></b> — <sub>Master violin and classical guitar luthier flagship with macro workshop photography, live SVG tonewood harmonics, and commission queue.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/bespoke-acoustic-luthier-atelier/8a079728-4529-426d-a07c-1da313819e2d/shot_desktop.6c4203d2e6.webp" width="100%" alt="Bespoke Acoustic Luthier Atelier built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/bespoke-acoustic-luthier-atelier/90c38262-1094-4d4d-bed2-273ca43202c3/shot_desktop.2f529287ac.webp" width="100%" alt="Bespoke Acoustic Luthier Atelier built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/stock-trading-dashboard">Stock Trading Dashboard</a></b> — <sub>Explore a fictional market, read its tape, and follow a paper order from ticket to fill.</sub></td>
@@ -244,18 +244,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/space-tech-startup-website/5764ec8d-1764-4857-b905-a615953c221b/shot_desktop.9018985689.webp" width="100%" alt="Space Tech Startup Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/interactive-apartment-floor-plan-tour">Interactive Apartment Floor Plan Tour</a></b> — <sub>Move from a measured floor plan to a furnished apartment, one room at a time.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-apartment-floor-plan-tour/2bb054ab-1bea-4f1c-8e80-c1850ca75d0a/shot_desktop.fdb6e4b2f0.webp" width="100%" alt="Interactive Apartment Floor Plan Tour built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-apartment-floor-plan-tour/00b22b59-af4c-4de3-8d73-1a3d8ca7c31c/shot_desktop.91b8b66510.webp" width="100%" alt="Interactive Apartment Floor Plan Tour built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/solar-system-3d-explainer">Solar System 3D Explainer</a></b> — <sub>Fly through a 3D solar system, flip to true scale and watch the planets vanish into the dark.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/b81ab903-7e4c-4f47-8f5e-35b9eba251d5/shot_desktop.877cdf65ca.webp" width="100%" alt="Solar System 3D Explainer built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/solar-system-3d-explainer/2458a5d9-5c88-4671-ac54-d4f335a30bea/shot_desktop.4779107816.webp" width="100%" alt="Solar System 3D Explainer built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/interactive-apartment-floor-plan-tour">Interactive Apartment Floor Plan Tour</a></b> — <sub>Move from a measured floor plan to a furnished apartment, one room at a time.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-apartment-floor-plan-tour/2bb054ab-1bea-4f1c-8e80-c1850ca75d0a/shot_desktop.fdb6e4b2f0.webp" width="100%" alt="Interactive Apartment Floor Plan Tour built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/interactive-apartment-floor-plan-tour/00b22b59-af4c-4de3-8d73-1a3d8ca7c31c/shot_desktop.91b8b66510.webp" width="100%" alt="Interactive Apartment Floor Plan Tour built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/boutique-hotel-website">Boutique Hotel Website</a></b> — <sub>A three-page boutique hotel site with real coastal photos, a rooms catalogue and a working booking widget.</sub></td>
@@ -272,13 +272,6 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/hand-drawn-scroll-explainer/7fffdce7-d15e-4f7f-ac4e-952bdaf67a84/shot_desktop.82fd21e9f0.webp" width="100%" alt="Hand-Drawn Scroll Explainer built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/ai-chat-app-interface">AI Chat App Interface</a></b> — <sub>A warm AI workspace with streaming replies, useful history, editable profiles, and local attachments.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ai-chat-app-interface/23031286-b573-4d84-8676-970c2a45b2fa/shot_desktop.61d6039af3.webp" width="100%" alt="AI Chat App Interface built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ai-chat-app-interface/ca0c25ff-0d88-41a6-b94a-dc6532205455/shot_desktop.e0bfbe4dae.webp" width="100%" alt="AI Chat App Interface built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/music-festival-website">Music Festival Website</a></b> — <sub>A three-page festival site with a sound-reactive hero, filterable line-up, illustrated map and ticket table.</sub></td>
 </tr>
 <tr>
@@ -291,6 +284,13 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/kinetic-typography-portfolio/43aea4b9-161b-43f9-93dd-8f6354dc4a69/shot_desktop.dad00e2677.webp" width="100%" alt="Kinetic Typography Portfolio built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/kinetic-typography-portfolio/e4ee741a-e7cf-46c2-ba0b-c92e29dedbff/shot_desktop.0f631cc091.webp" width="100%" alt="Kinetic Typography Portfolio built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/ai-chat-app-interface">AI Chat App Interface</a></b> — <sub>A warm AI workspace with streaming replies, useful history, editable profiles, and local attachments.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ai-chat-app-interface/23031286-b573-4d84-8676-970c2a45b2fa/shot_desktop.61d6039af3.webp" width="100%" alt="AI Chat App Interface built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/ai-chat-app-interface/ca0c25ff-0d88-41a6-b94a-dc6532205455/shot_desktop.e0bfbe4dae.webp" width="100%" alt="AI Chat App Interface built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/video-production-company-website">Video Production Company Website</a></b> — <sub>A cinematic studio site with a still-frame reel, filterable work, and a practical project brief.</sub></td>
@@ -307,18 +307,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/corporate-company-website/812fe3db-fbb4-4962-845c-8b6ad34c8d2b/shot_desktop.28793e4568.webp" width="100%" alt="Corporate Company Website built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/travel-itinerary-packing-app">Travel Itinerary &amp; Packing App</a></b> — <sub>Sunlit 5-day coastal trip companion PWA with timeline stops, FX budget converter, and packing list.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/travel-itinerary-packing-app/58a7f4ca-414d-46d1-9e2b-89983bce7605/shot_desktop.8e15764629.webp" width="100%" alt="Travel Itinerary &amp; Packing App built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/travel-itinerary-packing-app/0590ecb8-9808-4d3e-bf63-f074eaa34d37/shot_desktop.4beced3ee6.webp" width="100%" alt="Travel Itinerary &amp; Packing App built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/marketplace-shopping-app">Marketplace Shopping App</a></b> — <sub>A lively multi-store marketplace with connected product, coupon, and cart interactions.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/marketplace-shopping-app/e02fab4a-96fa-4f8b-8519-3351551dbe3a/shot_desktop.60cbfb8e6a.webp" width="100%" alt="Marketplace Shopping App built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/marketplace-shopping-app/f86d3d6e-2d04-442d-aa8b-908ee8710799/shot_desktop.799ff409e3.webp" width="100%" alt="Marketplace Shopping App built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/travel-itinerary-packing-app">Travel Itinerary &amp; Packing App</a></b> — <sub>Sunlit 5-day coastal trip companion PWA with timeline stops, FX budget converter, and packing list.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/travel-itinerary-packing-app/58a7f4ca-414d-46d1-9e2b-89983bce7605/shot_desktop.8e15764629.webp" width="100%" alt="Travel Itinerary &amp; Packing App built by GLM-5.4"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · ZCode</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/glm-5-4-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/travel-itinerary-packing-app/0590ecb8-9808-4d3e-bf63-f074eaa34d37/shot_desktop.4beced3ee6.webp" width="100%" alt="Travel Itinerary &amp; Packing App built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/retro-desktop-os-portfolio">Retro Desktop OS Portfolio</a></b> — <sub>A fictional 90s-style desktop OS portfolio with draggable windows, a start menu and looping motion previews.</sub></td>

@@ -41,18 +41,18 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/spring-physics-bezier-motion-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/spring-physics-bezier-motion-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/oklch-perceptual-color-ramp-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/oklch-perceptual-color-ramp-studio/cae29c4f-8c04-4eff-a885-cfb31593a689/shot_desktop.a8f24f3d72.webp" width="100%" alt="OKLCH Perceptual Color Ramp Studio website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/oklch-perceptual-color-ramp-studio">OKLCH Perceptual Color Ramp Studio</a></b> <sup>PRO</sup><br>
-<sub>Tactile OKLCH color-space palette studio with live 2D sRGB/P3 gamut Canvas, 11-shade WCAG contrast badges, and Tailwind v4 @theme export.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/oklch-perceptual-color-ramp-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/oklch-perceptual-color-ramp-studio/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/spring-physics-time-blocker-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/spring-physics-time-blocker-calendar/bcb38295-ff9c-4ba3-902f-4cd98f8e07b6/shot_desktop.11dba4bd3c.webp" width="100%" alt="Spring Physics Time Blocker Calendar website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/spring-physics-time-blocker-calendar">Spring Physics Time Blocker Calendar</a></b> <sup>PRO</sup><br>
 <sub>Tactile time-blocking calendar with drag-to-create, 15m snap, inbox drag, spring reflow, and Web Audio detent ticks.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/spring-physics-time-blocker-calendar?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/spring-physics-time-blocker-calendar/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/oklch-perceptual-color-ramp-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/oklch-perceptual-color-ramp-studio/cae29c4f-8c04-4eff-a885-cfb31593a689/shot_desktop.a8f24f3d72.webp" width="100%" alt="OKLCH Perceptual Color Ramp Studio website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/oklch-perceptual-color-ramp-studio">OKLCH Perceptual Color Ramp Studio</a></b> <sup>PRO</sup><br>
+<sub>Tactile OKLCH color-space palette studio with live 2D sRGB/P3 gamut Canvas, 11-shade WCAG contrast badges, and Tailwind v4 @theme export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/oklch-perceptual-color-ramp-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/oklch-perceptual-color-ramp-studio/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/spatial-audio-synth-patch-bay-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/spatial-audio-synth-patch-bay-lab/60c104d9-8549-4cc9-b734-b6862206e7c6/shot_desktop.6805468248.webp" width="100%" alt="Spatial Audio Synth Patch Bay Lab website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
@@ -91,52 +91,52 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/guitar-chord-voicing-caged-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/guitar-chord-voicing-caged-lab/d03de651-69ad-4b4d-b858-244f446df599/shot_desktop.bfec1129c0.webp" width="100%" alt="Guitar Chord Voicing &amp; CAGED Lab website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/guitar-chord-voicing-caged-lab">Guitar Chord Voicing &amp; CAGED Lab</a></b> <sup>PRO</sup><br>
+<sub>Tactile interactive rosewood fretboard with Web Audio Karplus-Strong nylon/steel guitar strum playback, CAGED zones, and voicing library.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/guitar-chord-voicing-caged-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/guitar-chord-voicing-caged-lab/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mechanical-pinwheel-calculator-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/mechanical-pinwheel-calculator-lab/eb6ba10b-59a4-4a2c-964e-b1999126aa0f/shot_desktop.8814816447.webp" width="100%" alt="Mechanical Pinwheel Calculator Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/mechanical-pinwheel-calculator-lab">Mechanical Pinwheel Calculator Lab</a></b> <sup>PRO</sup><br>
 <sub>Tactile vintage brass and matte-enamel pinwheel desk calculator with setting levers, rotary hand crank, shifting carriage, and bell chime.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/mechanical-pinwheel-calculator-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/mechanical-pinwheel-calculator-lab/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/parametric-audio-eq-fft-spectrum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/parametric-audio-eq-fft-spectrum/3729c900-d906-4964-be73-3db46b77700b/shot_desktop.906ab7645c.webp" width="100%" alt="Parametric Audio EQ &amp; FFT Spectrum website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/parametric-audio-eq-fft-spectrum">Parametric Audio EQ &amp; FFT Spectrum</a></b> <sup>PRO</sup><br>
 <sub>Interactive Web Audio 5-band parametric BiquadFilter EQ with draggable bell/shelf nodes, live 60fps FFT spectrum, and synthesized stems.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/parametric-audio-eq-fft-spectrum?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/parametric-audio-eq-fft-spectrum/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/modular-patch-cable-synth-lab/11319fea-9b2d-4cf4-a7a7-2cef504ca816/shot_desktop.4c8f38dc8d.webp" width="100%" alt="Modular Patch Cable Synth Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/modular-patch-cable-synth-lab">Modular Patch Cable Synth Lab</a></b> <sup>PRO</sup><br>
 <sub>Interactive Web Audio Eurorack modular synth where you drag drooping patch cables between VCO, VCF, LFO, sequencer, and oscilloscope.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/modular-patch-cable-synth-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/modular-patch-cable-synth-lab/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/mechanical-morse-telegraph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/mechanical-morse-telegraph-lab/2f897b09-3945-454c-b066-c4d1400ae949/shot_desktop.1b4d7e5a0b.webp" width="100%" alt="Mechanical Morse Telegraph Lab website template — live demo built by Claude Opus 5.5"></a><br>
 <b><a href="../templates/mechanical-morse-telegraph-lab">Mechanical Morse Telegraph Lab</a></b> <sup>PRO</sup><br>
 <sub>Tactile brass straight-key and iambic paddle telegraph workbench with Web Audio CW sidetone, live paper-tape recorder, and decoder.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/mechanical-morse-telegraph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/mechanical-morse-telegraph-lab/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/chladni-acoustic-plate-cymatics-lab/f8295469-fd37-497b-88c2-39ea0d682c45/shot_desktop.993643b698.webp" width="100%" alt="Chladni Acoustic Plate Cymatics Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/chladni-acoustic-plate-cymatics-lab">Chladni Acoustic Plate Cymatics Lab</a></b> <sup>PRO</sup><br>
 <sub>Hypnotic 60fps Canvas physics and Web Audio cymatics lab settling 4,500 quartz sand grains into mathematical Chladni nodal figures.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/chladni-acoustic-plate-cymatics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/chladni-acoustic-plate-cymatics-lab/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/fm-synthesizer-lissajous-scope-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/fm-synthesizer-lissajous-scope-lab/054c9d0c-1633-46be-b050-5c7714568f6c/shot_desktop.ea8b9bb96d.webp" width="100%" alt="FM Synthesizer Lissajous Scope Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/fm-synthesizer-lissajous-scope-lab">FM Synthesizer Lissajous Scope Lab</a></b> <sup>PRO</sup><br>
 <sub>Tactile polyphonic Web Audio 2-operator FM synthesizer with Carrier/Modulator ratio dials, playable keyboard, and live X-Y Lissajous CRT.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/fm-synthesizer-lissajous-scope-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/fm-synthesizer-lissajous-scope-lab/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/guitar-chord-voicing-caged-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/guitar-chord-voicing-caged-lab/d03de651-69ad-4b4d-b858-244f446df599/shot_desktop.bfec1129c0.webp" width="100%" alt="Guitar Chord Voicing &amp; CAGED Lab website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/guitar-chord-voicing-caged-lab">Guitar Chord Voicing &amp; CAGED Lab</a></b> <sup>PRO</sup><br>
-<sub>Tactile interactive rosewood fretboard with Web Audio Karplus-Strong nylon/steel guitar strum playback, CAGED zones, and voicing library.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/guitar-chord-voicing-caged-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/guitar-chord-voicing-caged-lab/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/brass-mechanical-planetary-orrery-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/brass-mechanical-planetary-orrery-lab/3358555a-beb6-42a9-bd49-ae8a82deb653/shot_desktop.da6160313d.webp" width="100%" alt="Brass Mechanical Planetary Orrery Lab website template — live demo built by Gemini 4 Neon"></a><br>

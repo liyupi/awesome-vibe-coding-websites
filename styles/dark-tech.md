@@ -27,18 +27,18 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/api-webhook-inspector-replay-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/api-webhook-inspector-replay-console/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/autonomous-warehouse-robotics-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/autonomous-warehouse-robotics-deck/5eafd8d3-a941-4d7d-a3b5-d96b5f535abb/shot_desktop.9ca6ab4185.webp" width="100%" alt="Autonomous Warehouse Robotics Deck website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/autonomous-warehouse-robotics-deck">Autonomous Warehouse Robotics Deck</a></b> <sup>PRO</sup><br>
-<sub>Interactive 16:9 robotics investor deck with a live SVG warehouse fleet simulator, sensor safety stack, and RaaS ROI calculator.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/autonomous-warehouse-robotics-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/autonomous-warehouse-robotics-deck/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/enterprise-data-lakehouse-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/enterprise-data-lakehouse-pitch-deck/2022799e-f969-4a7a-b694-998a0912045d/shot_desktop.14ddad422e.webp" width="100%" alt="Enterprise Data Lakehouse Pitch Deck website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/enterprise-data-lakehouse-pitch-deck">Enterprise Data Lakehouse Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Interactive 16:9 dark-steel data lakehouse investor deck with a 500TB query latency simulator, decoupled architecture, and TCO model.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/enterprise-data-lakehouse-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/enterprise-data-lakehouse-pitch-deck/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/autonomous-warehouse-robotics-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/autonomous-warehouse-robotics-deck/5eafd8d3-a941-4d7d-a3b5-d96b5f535abb/shot_desktop.9ca6ab4185.webp" width="100%" alt="Autonomous Warehouse Robotics Deck website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/autonomous-warehouse-robotics-deck">Autonomous Warehouse Robotics Deck</a></b> <sup>PRO</sup><br>
+<sub>Interactive 16:9 robotics investor deck with a live SVG warehouse fleet simulator, sensor safety stack, and RaaS ROI calculator.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/autonomous-warehouse-robotics-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/autonomous-warehouse-robotics-deck/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/handcrafted-kitchen-knife-forge?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/handcrafted-kitchen-knife-forge/43f6f865-4ea2-4b2f-b9bb-e0f9ae644929/shot_desktop.ff57313b25.webp" width="100%" alt="Handcrafted Kitchen Knife Forge website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>

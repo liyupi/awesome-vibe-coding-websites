@@ -105,16 +105,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/rate-limit-algorithm-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/rate-limit-algorithm-sandbox/7b3f929d-555d-41f1-ab6e-d3807f0fae9b/shot_desktop.14cecf0bfd.webp" width="100%" alt="Rate Limit Algorithm Sandbox website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/rate-limit-algorithm-sandbox">Rate Limit Algorithm Sandbox</a></b> <sup>PRO</sup><br>
-<sub>Daylight Swiss API gateway rate-limiting simulator pitting Token Bucket, Leaky Bucket, Fixed Window, and Sliding Log against burst traffic.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/rate-limit-algorithm-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/rate-limit-algorithm-sandbox/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/silicon-photonics-optical-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/silicon-photonics-optical-pitch-deck/a9e5c3b3-9e1b-49c5-acbf-f0db3ac52ac1/shot_desktop.00595cd23a.webp" width="100%" alt="Silicon Photonics Optical Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/silicon-photonics-optical-pitch-deck">Silicon Photonics Optical Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Interactive 16:9 co-packaged silicon photonics pitch deck with SVG waveguide die schematic, pJ-per-bit cluster calculator, and notes.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/silicon-photonics-optical-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/silicon-photonics-optical-pitch-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/rate-limit-algorithm-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/rate-limit-algorithm-sandbox/7b3f929d-555d-41f1-ab6e-d3807f0fae9b/shot_desktop.14cecf0bfd.webp" width="100%" alt="Rate Limit Algorithm Sandbox website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/rate-limit-algorithm-sandbox">Rate Limit Algorithm Sandbox</a></b> <sup>PRO</sup><br>
+<sub>Daylight Swiss API gateway rate-limiting simulator pitting Token Bucket, Leaky Bucket, Fixed Window, and Sliding Log against burst traffic.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/rate-limit-algorithm-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/rate-limit-algorithm-sandbox/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

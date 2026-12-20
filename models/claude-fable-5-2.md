@@ -57,14 +57,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=47b9d3c1-db7c-484c-b954-e0fcfa7bad5d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/svg-vector-icon-editor-studio/47b9d3c1-db7c-484c-b954-e0fcfa7bad5d/shot_desktop.ca1f3436e1.webp" width="100%" alt="SVG Vector Icon Editor Studio built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/svg-vector-icon-editor-studio">SVG Vector Icon Editor Studio</a></b> <sup>PRO</sup><br>
-<sub>Vectra — Precision Icon Workbench · Claude Code · <a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=47b9d3c1-db7c-484c-b954-e0fcfa7bad5d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?case=f00d754d-573f-42c4-a89b-d8935cad6e6c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-pcb-circuit-board-inspector/f00d754d-573f-42c4-a89b-d8935cad6e6c/shot_desktop.b4cfbd3d0c.webp" width="100%" alt="3D PCB Circuit Board Inspector built by Claude Fable 5.2 in Claude Code"></a><br>
 <b><a href="../templates/3d-pcb-circuit-board-inspector">3D PCB Circuit Board Inspector</a></b> <sup>PRO</sup><br>
 <sub>TraceCore — Edge AI Compute Board R4 · Claude Code · <a href="https://vibefather.ai/templates/3d-pcb-circuit-board-inspector?case=f00d754d-573f-42c4-a89b-d8935cad6e6c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=47b9d3c1-db7c-484c-b954-e0fcfa7bad5d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/svg-vector-icon-editor-studio/47b9d3c1-db7c-484c-b954-e0fcfa7bad5d/shot_desktop.ca1f3436e1.webp" width="100%" alt="SVG Vector Icon Editor Studio built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/svg-vector-icon-editor-studio">SVG Vector Icon Editor Studio</a></b> <sup>PRO</sup><br>
+<sub>Vectra — Precision Icon Workbench · Claude Code · <a href="https://vibefather.ai/templates/svg-vector-icon-editor-studio?case=47b9d3c1-db7c-484c-b954-e0fcfa7bad5d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
@@ -117,14 +117,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-contemporary-sculpture-museum?case=d538b18a-f79d-4320-a41e-a06199315384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-contemporary-sculpture-museum/d538b18a-f79d-4320-a41e-a06199315384/shot_desktop.b4000a4696.webp" width="100%" alt="3D Contemporary Sculpture Museum built by Claude Fable 5.2 in Claude Code"></a><br>
-<b><a href="../templates/3d-contemporary-sculpture-museum">3D Contemporary Sculpture Museum</a></b> <sup>PRO</sup><br>
-<sub>Fondazione Sol — Pavilion IV · Claude Code · <a href="https://vibefather.ai/templates/3d-contemporary-sculpture-museum?case=d538b18a-f79d-4320-a41e-a06199315384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-apparel-mockup-studio?case=51904bbe-7274-4f07-a6ad-46c11dac2a02&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-apparel-mockup-studio/51904bbe-7274-4f07-a6ad-46c11dac2a02/shot_desktop.e4c77bee77.webp" width="100%" alt="3D Apparel Mockup Studio built by Claude Fable 5.2 in Claude Code"></a><br>
 <b><a href="../templates/3d-apparel-mockup-studio">3D Apparel Mockup Studio</a></b> <sup>PRO</sup><br>
 <sub>Loomform — Heavyweight Drop 01 · Claude Code · <a href="https://vibefather.ai/templates/3d-apparel-mockup-studio?case=51904bbe-7274-4f07-a6ad-46c11dac2a02&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-contemporary-sculpture-museum?case=d538b18a-f79d-4320-a41e-a06199315384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-contemporary-sculpture-museum/d538b18a-f79d-4320-a41e-a06199315384/shot_desktop.b4000a4696.webp" width="100%" alt="3D Contemporary Sculpture Museum built by Claude Fable 5.2 in Claude Code"></a><br>
+<b><a href="../templates/3d-contemporary-sculpture-museum">3D Contemporary Sculpture Museum</a></b> <sup>PRO</sup><br>
+<sub>Fondazione Sol — Pavilion IV · Claude Code · <a href="https://vibefather.ai/templates/3d-contemporary-sculpture-museum?case=d538b18a-f79d-4320-a41e-a06199315384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>

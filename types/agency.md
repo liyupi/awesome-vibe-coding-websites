@@ -105,24 +105,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/3d-portal-worlds-journey/358dc16a-c6f4-4ff9-9080-7d8ad849a2f1/shot_desktop.6ce312a713.webp" width="100%" alt="3D Portal Worlds Journey website template — live demo built by Claude Fable 5.2 and Claude Opus 5.5"></a><br>
+<b><a href="../templates/3d-portal-worlds-journey">3D Portal Worlds Journey</a></b><br>
+<sub>A hands-off drift through eight code-drawn 3D worlds linked by portals, with generated ambient sound.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/3d-portal-worlds-journey/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/kinetic-spatial-design-agency/39e7ff00-89a7-467c-b583-e097e84bd62e/shot_desktop.9756d6e7db.webp" width="100%" alt="Kinetic Spatial Design Agency website template — live demo built by GPT-6.3 Astra and Claude Fable 5.2"></a><br>
 <b><a href="../templates/kinetic-spatial-design-agency">Kinetic Spatial Design Agency</a></b> <sup>PRO</sup><br>
 <sub>Swiss-brutalist creative agency showcase with kinetic glass-grid hero, cursor previews, playable showreel and monograph drawer.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <a href="https://vibefather.ai/templates/kinetic-spatial-design-agency?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/kinetic-spatial-design-agency/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/creative-agency-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/creative-agency-pitch-deck/38e5d237-652f-4c46-a534-6638eb57da46/shot_desktop.3e62e254e6.webp" width="100%" alt="Creative Agency Pitch Deck website template — live demo built by GLM-5.4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/creative-agency-pitch-deck">Creative Agency Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>An editorial 12-slide creative studio credentials and hospitality rebrand pitch deck with before/after art direction.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/creative-agency-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/creative-agency-pitch-deck/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/3d-portal-worlds-journey/358dc16a-c6f4-4ff9-9080-7d8ad849a2f1/shot_desktop.6ce312a713.webp" width="100%" alt="3D Portal Worlds Journey website template — live demo built by Claude Fable 5.2 and Claude Opus 5.5"></a><br>
-<b><a href="../templates/3d-portal-worlds-journey">3D Portal Worlds Journey</a></b><br>
-<sub>A hands-off drift through eight code-drawn 3D worlds linked by portals, with generated ambient sound.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 · <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · <a href="https://vibefather.ai/templates/3d-portal-worlds-journey?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/3d-portal-worlds-journey/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
