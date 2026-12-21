@@ -2,7 +2,7 @@
 
 > 2.5D isometric cloud architecture studio with animated traffic packets, click-to-fail chaos simulation, live BOM cost and.
 
-<a href="https://vibefather.ai/templates/isometric-cloud-architecture-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/isometric-cloud-architecture-studio/496b860f-6a0b-4542-a5f3-7ac7265b3539/webp.5f39ae4ed5.webp" width="100%" alt="Isometric Cloud Architecture Studio — 2.5D Isometric Cloud Diagram &amp; Chaos Studio built by MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/isometric-cloud-architecture-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/isometric-cloud-architecture-studio/b053a450-6e0f-4ff1-9aa9-58adabbbf9b4/webp.be13e23afe.webp" width="100%" alt="Isometric Cloud Architecture Studio — 2.5D Isometric Cloud Diagram &amp; Chaos Studio built by GPT-6.3 Astra and MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/isometric-cloud-architecture-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A publication-grade 2.5D isometric cloud and microservices architecture studio f
 | Effects | Generative / Canvas, Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/isometric-cloud-architecture-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/isometric-cloud-architecture-studio?case=b053a450-6e0f-4ff1-9aa9-58adabbbf9b4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/isometric-cloud-architecture-studio/b053a450-6e0f-4ff1-9aa9-58adabbbf9b4/shot_desktop.2ad454454f.webp" width="100%" alt="Isometric Cloud Architecture Studio — TopoMesh — Global Fintech Payments Core, built by GPT-6.3 Astra in Codex"></a><br>
+<b>TopoMesh — Global Fintech Payments Core</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/isometric-cloud-architecture-studio?case=b053a450-6e0f-4ff1-9aa9-58adabbbf9b4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/isometric-cloud-architecture-studio?case=496b860f-6a0b-4542-a5f3-7ac7265b3539&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/isometric-cloud-architecture-studio/496b860f-6a0b-4542-a5f3-7ac7265b3539/shot_desktop.d0a54c329d.webp" width="100%" alt="Isometric Cloud Architecture Studio — IsoCloud — Multi-Region AI Inference, built by MiniMax M4 in MiniMax Code"></a><br>
 <b>IsoCloud — Multi-Region AI Inference</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A cloud consultancy: set the studio name to your firm, load a client's blueprint, and use the PNG export in proposal decks and cost reviews.
-- A platform engineering team: keep the multi-region inference blueprint, rename nodes to your real services, and hand the Terraform scaffold to your infra repo.
-- A developer-tools marketer: set traffic and currency to your product's scale, then export SVGs for landing pages and docs.
-- A technical instructor: start from the zero-trust event mesh blueprint, fail nodes in Chaos Mode during a lesson, and print the RFC sheet as a handout.
+- A cloud consultancy: set BRAND to your firm, load your own BLUEPRINT_NAME and export the SVG into client proposals and architecture review decks.
+- A DevTools marketing team: use the QPS slider and monthly BOM cost readout to show how your product behaves at scale in launch posts.
+- A staff engineer preparing a design review: rebuild your real topology from the 18 blocks and click nodes in Chaos Mode to show failover paths.
+- A technical trainer: start from the five preloaded blueprints, set TRAFFIC_TARGET and CURRENCY to local values, and have students break and repair each diagram.
 
 ## FAQ
 
-### What can I actually do inside the Isometric Cloud Architecture Studio besides draw boxes?
-The Isometric Cloud Architecture Studio is an interactive diagram workspace, not a static drawing tool. You place and connect 18 extruded isometric infrastructure blocks on a 30-degree snap grid, watch animated request packets flow along the pipes at your chosen peak QPS, switch on Chaos Mode to fail a node and see the blast radius, and read a live monthly cloud cost estimate that updates as you scale replicas or traffic.
+### How do I turn an architecture diagram into an isometric cloud diagram with AI?
+The Isometric Cloud Architecture Studio template does this for you: an AI coding agent builds a 2.5D isometric canvas with a 30° snap grid, 18 extruded infrastructure blocks and orthogonal connector pipes. You place blocks from the catalog, drag them into position, wire edges between them and edit labels, replicas and specs. Five reference blueprints are preloaded, so you can start from a finished production architecture and rearrange it rather than drawing from an empty grid.
 
-### How does the chaos failover simulation work in this cloud architecture template?
-In Chaos Mode you click any node to mark it failed, and the Isometric Cloud Architecture Studio traces the dependency graph downstream. Affected services turn crimson as degraded or outage, and anything with a redundant replica or region turns emerald as failover rerouted. The panel reports live availability percentage, surviving QPS and the affected blast radius, so you can show single points of failure and prove where redundancy saves you.
+### How does the chaos failover simulation show which services go down?
+In Chaos Mode, clicking any node marks it FAILED, and a graph dependency analyzer walks the connections downstream to highlight affected services in crimson for degraded or outage and in emerald when a redundant replica or region reroutes traffic. The panel reports live availability, surviving QPS and the affected blast radius. It is a way to explain single points of failure in a review or a pitch, not a monitoring tool connected to a real cloud account.
 
-### Can I export the isometric architecture diagram for slides, docs or a Terraform repo?
-Yes. The Isometric Cloud Architecture Studio exports offline: a standalone isometric SVG, a 2x high-DPI presentation PNG with title and cost legend, a starter vendor-neutral Terraform HCL scaffold, and a JSON file you can reload later. There is also a print stylesheet for an architecture RFC sheet, so the same diagram can move from a pitch slide to a design document to an infrastructure starting point.
+### What do I get with the Pro version of the Isometric Cloud Architecture Studio?
+The Isometric Cloud Architecture Studio is a Pro template. Pro members see the full published prompt, the stack and variables, and get the source code of the demos, which is what you need for commercial or client work. The stack and variables are public either way. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only, so a paid client architecture diagram needs Pro.
 
-### What are the five production blueprints and can I swap in my own architecture?
-The Isometric Cloud Architecture Studio ships with Multi-Region AI Inference, Global Fintech Payments Core, Real-Time Video Pipeline, Multi-Tenant SaaS and Zero-Trust Event Mesh, each composed across zones. You can open any blueprint and edit it, or start from a clean canvas and place blocks yourself. Labels, replica counts and specs are editable per node, and a 50-step undo/redo history plus local save keeps your work recoverable.
+### Can I export the isometric diagram as SVG, PNG or Terraform?
+The Isometric Cloud Architecture Studio exports a standalone isometric SVG, a 2x high-DPI presentation PNG with a title and cost legend, starter vendor-neutral Terraform HCL, and JSON for saving and reloading a diagram. All exports run offline in the browser with no backend. The Terraform file is a scaffold to adapt, not a deployable plan, and the print stylesheet turns the canvas into an architecture RFC sheet.
 
-### Who is the Isometric Cloud Architecture Studio template aimed at, and how do I make it mine?
-It suits staff and principal engineers, solution architects, startup CTOs and developer-tools marketing teams who need diagrams that hold up in a design review. To adapt it, set your studio name, the default blueprint title, the traffic target and the currency code, then rewrite the surrounding copy to match. The prompt keeps all copy in one content file so wording can be swapped without touching layout.
+### How do I change the brand name, blueprint and currency in the studio?
+Set BRAND to your studio name, BLUEPRINT_NAME to the default architecture you want loaded, TRAFFIC_TARGET to the peak throughput label and CURRENCY to your billing currency. The template ships with IsoCloud, Multi-Region AI Inference, 12,500 req/s and USD as defaults. Every headline, label and cost readout is written for those values, so rewrite the copy to match your own before you publish.
 
 ### How do I build an isometric cloud architecture studio website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add isometric-cloud-architecture-studio, replace [BRAND], [BLUEPRINT_NAME], [TRAFFIC_TARGET] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add isometric-cloud-architecture-studio, replace [BRAND], [BLUEPRINT_NAME], [TRAFFIC_TARGET] and [CURRENCY] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Isometric Cloud Architecture Studio website template demo?
-The IsoCloud — Multi-Region AI Inference case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added.
+The TopoMesh — Global Fintech Payments Core case was built by GPT-6.3 Astra in Codex; the IsoCloud — Multi-Region AI Inference case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Isometric Cloud Architecture Studio website template use?
 Isometric Cloud Architecture Studio is a single-page website template tailored for showcasing work and teaching & explaining, built with React and Tailwind CSS and generative / canvas, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

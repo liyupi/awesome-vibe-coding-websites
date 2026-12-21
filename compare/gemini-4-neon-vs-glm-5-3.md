@@ -69,18 +69,18 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/bridal-boutique-website/9025942f-90fc-445a-b6a9-7487dc7bf9c7/shot_desktop.f92be03324.webp" width="100%" alt="Bridal Boutique Website built by GLM-5.3"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · ZCode</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/safari-lodge-website">Safari Lodge Website</a></b> — <sub>A golden-hour safari lodge site with suites gallery, day timeline and seasonal rates.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/safari-lodge-website/14fc4a20-05ec-47b0-a23c-00f4b194450a/shot_desktop.76eb589647.webp" width="100%" alt="Safari Lodge Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/safari-lodge-website/14085ac1-2add-4057-b03b-83a7c24e18ca/shot_desktop.84dab84837.webp" width="100%" alt="Safari Lodge Website built by GLM-5.3"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · ZCode</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/smart-home-product-landing-page">Smart Home Product Landing Page</a></b> — <sub>A warm, code-drawn smart home landing page with a clickable cutaway house showing devices and automations.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/smart-home-product-landing-page/32858eb4-3338-4909-abbc-d9b278de8eee/shot_desktop.6bbfa6b3d7.webp" width="100%" alt="Smart Home Product Landing Page built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/smart-home-product-landing-page/5c94e6b7-19e6-4f67-b5e6-48f138178ef7/shot_desktop.e44386de84.webp" width="100%" alt="Smart Home Product Landing Page built by GLM-5.3"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · ZCode</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/safari-lodge-website">Safari Lodge Website</a></b> — <sub>A golden-hour safari lodge site with suites gallery, day timeline and seasonal rates.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/safari-lodge-website/14fc4a20-05ec-47b0-a23c-00f4b194450a/shot_desktop.76eb589647.webp" width="100%" alt="Safari Lodge Website built by Gemini 4 Neon"></a><br><sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · Antigravity</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/gemini-4-neon-vs-glm-5-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/safari-lodge-website/14085ac1-2add-4057-b03b-83a7c24e18ca/shot_desktop.84dab84837.webp" width="100%" alt="Safari Lodge Website built by GLM-5.3"></a><br><sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="12" height="12" alt=""></picture>&nbsp;GLM-5.3 · ZCode</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/architecture-firm-portfolio">Architecture Firm Portfolio</a></b> — <sub>Architecture practice site with studio photographs, a filterable project index, project pages with drawn SVG plans, awards and contact.</sub></td>

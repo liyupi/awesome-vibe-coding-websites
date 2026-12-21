@@ -2,7 +2,7 @@
 
 > Browser 60fps keyframed motion graphics studio with multi-track timeline, spring/bezier easing, 4 templates and WebM/2x PNG export.
 
-<a href="https://vibefather.ai/templates/motion-graphics-timeline-editor?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/motion-graphics-timeline-editor/db8cf869-530f-4e5e-87e1-7fc3dc414cbe/webp.e1daf7b991.webp" width="100%" alt="Motion Graphics Timeline Editor — Browser Keyframe Motion &amp; Clip Studio built by MiniMax M4"></a>
+<a href="https://vibefather.ai/templates/motion-graphics-timeline-editor?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/motion-graphics-timeline-editor/53df803c-6957-465e-8c2c-546d5119caef/webp.d16b5d3cc6.webp" width="100%" alt="Motion Graphics Timeline Editor — Browser Keyframe Motion &amp; Clip Studio built by GPT-6.3 Astra and MiniMax M4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/motion-graphics-timeline-editor?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A sleek dark-room motion graphics compositor and keyframe timeline editor runnin
 | Effects | Generative / Canvas, Text Animation, Drag & Physics |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/minimax.svg" width="13" height="13" alt=""> [MiniMax M4](../../models/minimax-m4.md) in MiniMax Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/motion-graphics-timeline-editor?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/motion-graphics-timeline-editor?case=53df803c-6957-465e-8c2c-546d5119caef&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/motion-graphics-timeline-editor/53df803c-6957-465e-8c2c-546d5119caef/shot_desktop.4c25a2d02d.webp" width="100%" alt="Motion Graphics Timeline Editor — FrameLoop — Metric Milestone Reel (9:16), built by GPT-6.3 Astra in Codex"></a><br>
+<b>FrameLoop — Metric Milestone Reel (9:16)</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/motion-graphics-timeline-editor?case=53df803c-6957-465e-8c2c-546d5119caef&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/motion-graphics-timeline-editor?case=db8cf869-530f-4e5e-87e1-7fc3dc414cbe&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/motion-graphics-timeline-editor/db8cf869-530f-4e5e-87e1-7fc3dc414cbe/shot_desktop.5231c23053.webp" width="100%" alt="Motion Graphics Timeline Editor — Kinetix — SaaS Launch Teaser (16:9), built by MiniMax M4 in MiniMax Code"></a><br>
 <b>Kinetix — SaaS Launch Teaser (16:9)</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A startup founder: set BRAND to your product, keep the SaaS Launch Teaser, replace the metric card value with your real launch number and export a 9:16 WebM for social.
-- A developer-relations team: use Feature Changelog Spotlight, rewrite the headline and feature pills for each release, then export 2x PNG stills for the docs and changelog page.
-- A motion designer building a portfolio: load Bold Kinetic Quote Reel, set the brand to your studio, tune the spring and bezier easing in the inspector and export a WebM showreel clip.
-- A social content creator: switch ASPECT to 9:16, trim clips on the timeline to a tighter beat, mute unused tracks and capture a 2x PNG poster for the thumbnail.
+- A SaaS launch team: set BRAND to your product, keep the SaaS Launch Teaser template and rewrite the kinetic headline and metric card for your release.
+- A social content creator: switch ASPECT to 9:16, load the Bold Kinetic Quote Reel and trim clip bars so the headline lands in the first second.
+- A developer-relations team: use the Feature Changelog Spotlight, edit the floating feature pills and export a WebM clip for each shipped update.
+- A design studio pitching clients: set CLIP_TITLE per proposal, swap the color theme in the inspector and export a 2x PNG poster as the cover frame.
 
 ## FAQ
 
-### What can I actually make with the Motion Graphics Timeline Editor template?
-The Motion Graphics Timeline Editor template makes short 6-second motion graphics clips in the browser. It ships with 4 editable starter compositions: SaaS Launch Teaser, Metric Milestone Reveal, Feature Changelog Spotlight and Bold Kinetic Quote Reel. Each one combines an animated mesh or grid backdrop, a kinetic headline, a floating UI or metric card, feature pills and an accent pulse, and you can export a WebM clip or a 2x PNG poster.
+### How do I export a video from the Motion Graphics Timeline Editor?
+The Motion Graphics Timeline Editor exports a real .webm clip by recording the canvas with the browser MediaRecorder at 60fps, with a live progress overlay while it renders. You can also capture a 2x high-DPI .png poster of any frame straight from the offscreen compositor canvas, and save or load the whole timeline as JSON. If your browser lacks the codec, the editor falls back to a PNG still.
+
+### What motion templates and aspect ratios come with the Motion Graphics Timeline Editor?
+The Motion Graphics Timeline Editor ships with 4 editable six-second motion templates: SaaS Launch Teaser, Metric Milestone Reveal, Feature Changelog Spotlight and Bold Kinetic Quote Reel. You can switch the frame between 16:9, 9:16 and 1:1, so the same composition works as a launch teaser, a vertical social reel or a square post. Each template has its own color theme and layer set.
 
 ### How do I change the brand name and clip title in the Motion Graphics Timeline Editor?
-The Motion Graphics Timeline Editor template has four variables: BRAND, CLIP_TITLE, FPS_BADGE and ASPECT. BRAND defaults to Kinetix, CLIP_TITLE to SaaS Launch Teaser, FPS_BADGE to 60 FPS · CANVAS 2D and ASPECT to 16:9 Launch. Set them in the prompt before you generate, or edit them in the single content file afterward, then rewrite the surrounding headlines and labels to match your brand.
+Set BRAND to your studio or product name and CLIP_TITLE to your default composition name, then update FPS_BADGE and ASPECT to match your engine label and frame ratio. The copy is written for the defaults Kinetix, SaaS Launch Teaser, 60 FPS · CANVAS 2D and 16:9 Launch, so rewrite any headline, label or paragraph that references them in the content file.
 
-### Can I export a video or an image from the Motion Graphics Timeline Editor?
-Yes. The Motion Graphics Timeline Editor exports a real WebM clip through MediaRecorder recording the canvas at 60fps, with a live progress overlay, and it falls back to a still notice if the browser has no suitable codec. It also captures a 2x high-DPI PNG poster frame from the offscreen canvas, and saves or loads the whole timeline as JSON.
+### Can I edit keyframes and motion curves in the Motion Graphics Timeline Editor?
+Yes. The Motion Graphics Timeline Editor has a full-width multi-track timeline with a scrubable SMPTE timecode ruler, a draggable coral playhead, edge-trimmable colored layer bars and clickable keyframe diamonds. The right-hand inspector changes selected clip text, subcopy, metric value, position, scale, rotation, opacity, color theme, entry and exit motion style, and the Spring, Ease-Out or Linear easing curve.
 
-### Can I use the Motion Graphics Timeline Editor for client work?
-The Motion Graphics Timeline Editor template is a Pro template, so commercial and client use needs Pro. Pro shows the brief, stack and variables publicly and gives members the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
-
-### What should I change first in the Motion Graphics Timeline Editor to make it my own?
-Start with the top composition bar: set BRAND and CLIP_TITLE, switch the aspect ratio to 16:9, 9:16 or 1:1 for your channel, then pick one of the 4 starter templates closest to your message. Open the right inspector to rewrite the headline, subcopy and metric value, adjust position, scale, rotation and opacity, and choose an entry motion such as Slide Spring, Kinetic Mask, Pop Scale or Blur Rise.
+### What is the Motion Graphics Timeline Editor template good for?
+The Motion Graphics Timeline Editor suits indie founders, product marketers, motion designers and developer-relations teams who need crisp product-launch teasers, metric milestone clips or kinetic typography reels without a desktop motion suite. It runs entirely in the browser on HTML5 Canvas at 60fps, opens paused on a fully formed hero frame, and needs no backend, server code or external API.
 
 ### How do I build a motion graphics timeline editor website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add motion-graphics-timeline-editor, replace [BRAND], [CLIP_TITLE], [FPS_BADGE] and [ASPECT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add motion-graphics-timeline-editor, replace [BRAND], [CLIP_TITLE], [FPS_BADGE] and [ASPECT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Motion Graphics Timeline Editor website template demo?
-The Kinetix — SaaS Launch Teaser (16:9) case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added.
+The FrameLoop — Metric Milestone Reel (9:16) case was built by GPT-6.3 Astra in Codex; the Kinetix — SaaS Launch Teaser (16:9) case was built by MiniMax M4 in MiniMax Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Motion Graphics Timeline Editor website template use?
 Motion Graphics Timeline Editor is a single-page website template tailored for product launches and showcasing work, built with React and Tailwind CSS and generative / canvas, text animation and drag & physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

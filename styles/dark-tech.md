@@ -7,16 +7,16 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/database-schema-er-diagram-whiteboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/database-schema-er-diagram-whiteboard/bc63bd25-432a-449e-8a85-330c2fe6b1dd/shot_desktop.2aba5fd555.webp" width="100%" alt="Database Schema ER Diagram Whiteboard website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/database-schema-er-diagram-whiteboard">Database Schema ER Diagram Whiteboard</a></b> <sup>PRO</sup><br>
-<sub>Interactive SQL ER diagram whiteboard with draggable table nodes, dynamic SVG Crow's-Foot links, live PostgreSQL DDL, and export.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/database-schema-er-diagram-whiteboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/database-schema-er-diagram-whiteboard/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/clean-energy-microgrid-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/clean-energy-microgrid-dashboard/b3e5ba94-c844-4c8b-a248-b8d4f5212884/shot_desktop.93c70d00bf.webp" width="100%" alt="Clean Energy Microgrid Dashboard website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/clean-energy-microgrid-dashboard">Clean Energy Microgrid Dashboard</a></b> <sup>PRO</sup><br>
 <sub>Industrial SCADA solar, battery &amp; EV microgrid operations console with live animated SVG power flow, island mode, and breaker controls.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/clean-energy-microgrid-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/clean-energy-microgrid-dashboard/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/database-schema-er-diagram-whiteboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/database-schema-er-diagram-whiteboard/bc63bd25-432a-449e-8a85-330c2fe6b1dd/shot_desktop.2aba5fd555.webp" width="100%" alt="Database Schema ER Diagram Whiteboard website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/database-schema-er-diagram-whiteboard">Database Schema ER Diagram Whiteboard</a></b> <sup>PRO</sup><br>
+<sub>Interactive SQL ER diagram whiteboard with draggable table nodes, dynamic SVG Crow's-Foot links, live PostgreSQL DDL, and export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/database-schema-er-diagram-whiteboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/database-schema-er-diagram-whiteboard/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

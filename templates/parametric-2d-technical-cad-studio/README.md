@@ -2,7 +2,7 @@
 
 > Precision browser 2D engineering CAD workbench with magnetic OSNAP, multi-layer ISO lineweights, live command line and real DXF/SVG export.
 
-<a href="https://vibefather.ai/templates/parametric-2d-technical-cad-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/parametric-2d-technical-cad-studio/40629619-11f0-40b0-a393-5ccbfb9347d3/webp.dc82766a12.webp" width="100%" alt="Parametric 2D Technical CAD Studio — 2D Technical CAD Drafting &amp; DXF Workbench built by GLM-5.4"></a>
+<a href="https://vibefather.ai/templates/parametric-2d-technical-cad-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/parametric-2d-technical-cad-studio/9f50356c-7395-4a1a-be78-5de94de95997/webp.4d65e74238.webp" width="100%" alt="Parametric 2D Technical CAD Studio — 2D Technical CAD Drafting &amp; DXF Workbench built by GPT-6.3 Astra and GLM-5.4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/parametric-2d-technical-cad-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A precision browser-native 2D mechanical and architectural CAD drafting studio b
 | Effects | Generative / Canvas, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/parametric-2d-technical-cad-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/parametric-2d-technical-cad-studio?case=9f50356c-7395-4a1a-be78-5de94de95997&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/parametric-2d-technical-cad-studio/9f50356c-7395-4a1a-be78-5de94de95997/shot_desktop.43e7689a4c.webp" width="100%" alt="Parametric 2D Technical CAD Studio — VectorDraft — CNC Servo Mount Rev.B, built by GPT-6.3 Astra in Codex"></a><br>
+<b>VectorDraft — CNC Servo Mount Rev.B</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/parametric-2d-technical-cad-studio?case=9f50356c-7395-4a1a-be78-5de94de95997&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/parametric-2d-technical-cad-studio?case=40629619-11f0-40b0-a393-5ccbfb9347d3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/parametric-2d-technical-cad-studio/40629619-11f0-40b0-a393-5ccbfb9347d3/shot_desktop.6f1810350e.webp" width="100%" alt="Parametric 2D Technical CAD Studio — DraftCore CAD — Planetary Gear Housing, built by GLM-5.4 in ZCode"></a><br>
 <b>DraftCore CAD — Planetary Gear Housing</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A CNC job shop: set BRAND to your shop name and swap the preloaded gear housing for a customer bracket, keeping the red cut layer for laser paths.
-- A CAD training course: use the five blueprints as graded exercises and have students type LINE and OFFSET commands in the prompt to learn drafting order.
-- An industrial design portfolio: keep the dark blueprint theme, replace the drawings with your own lens mounts or fixtures, and export SVG stills for case study pages.
-- An architecture studio: load the spiral staircase plan, set UNITS_LABEL to your drafting standard, and print A3 title-block sheets for client review.
+- A CNC job shop: set BRAND to your shop name, replace the gear housing with a customer bracket drawing, and keep the Laser/CNC Cut layer for quoting cut paths.
+- A mechanical engineering student: load the flange cross-section as DRAWING_NAME, hide the dimension layer, and practice redrawing the bolt circle with OSNAP and typed coordinates.
+- An architectural studio: swap the spiral staircase plan in as the default drawing, set UNITS_LABEL to your drafting standard, and print the title block as a client submittal.
+- A laser-cutting maker: use the JSON save and DXF export to hand parts to your cutter, and rename DRAWING_NO to match your own revision numbering.
 
 ## FAQ
 
-### What can I actually draft with the Parametric 2D Technical CAD Studio template?
-The Parametric 2D Technical CAD Studio template ships with a full drafting and modify toolset: Line, Polyline, Circle, Arc, Rectangle, Polygon, Linear and Radial Dimensions, Offset, Mirror, Rotate, Circular Array, and Delete or Trim. Selected entities show draggable vertex grips, and a magnetic OSNAP engine snaps to Endpoint, Midpoint, Center, Quadrant, and Grid intersections with a live coordinate readout, so you can draw clean geometry rather than approximate it.
+### What does the Parametric 2D Technical CAD Studio template actually let me draw?
+The Parametric 2D Technical CAD Studio template is a browser drafting workbench with a real geometric engine. It drafts Lines, Polylines, Circles, Arcs, Rectangles, Polygons, Offsets, Mirrors, Rotations, Circular Arrays and Linear or Radial Dimensions, with draggable vertex grips on selected entities. Magnetic OSNAP detects Endpoint, Midpoint, Center, Quadrant and Grid snaps, and the command line accepts typed coordinates like 100,50 or @40,0.
 
-### Does the CAD studio export real DXF files I can open in other software?
-Yes. The Parametric 2D Technical CAD Studio template includes a genuine ASCII DXF R12 exporter that preserves layers, lines, circles, arcs, and polylines, alongside standalone dimensioned SVG, JSON drawing save and load, and a print stylesheet for A3 or A4 title-block blueprint PDFs. All exports run offline in the browser with no backend, so the files you download are the drawing you see on screen.
+### Can the Parametric 2D Technical CAD Studio export files I can open in other CAD software?
+The Parametric 2D Technical CAD Studio template exports genuine ASCII DXF R12 files that preserve layers, lines, circles, arcs and polylines, so the drawing opens in other CAD programs. It also exports a standalone dimensioned SVG, a JSON drawing save file you can reload later, and an A3 or A4 title-block blueprint through the browser print dialog. All exports run offline with no server.
 
-### How do the layers and ISO lineweights work in this drafting template?
-The Parametric 2D Technical CAD Studio template uses a multi-layer ISO 128 drafting manager: structural solids at 0.35mm, hidden dashed at 0.18mm, centerline dash-dot at 0.15mm, plus dimensions, cross-hatching, and a red laser or CNC cut layer. Each layer has visibility, lock, color, and active-layer toggles, so you can hide construction geometry or isolate a cut path before exporting.
+### How do I change the brand name and drawing number on the blueprint title block?
+The Parametric 2D Technical CAD Studio template uses four variables: BRAND for the CAD platform name, DRAWING_NAME for the loaded blueprint title, DRAWING_NO for the title-block identifier, and UNITS_LABEL for the drafting standard badge. Replace them in your content file and rewrite the headlines, paragraphs and labels to match. The five preloaded engineering drawings and the ISO title block stay in place.
 
-### Can I type CAD commands instead of clicking tools in this template?
-The Parametric 2D Technical CAD Studio template has an interactive bottom command prompt that accepts real commands such as LINE, CIRCLE, RECT, OFFSET, ZOOM, and GRID, plus typed absolute coordinates like 100,50 and relative coordinates like @40,0. A command history log sits beside the prompt, and Ortho and Polar angle locks keep typed and drawn geometry aligned while you work.
+### What are the five engineering blueprints that come preloaded in the template?
+The Parametric 2D Technical CAD Studio template opens loaded with a fully dimensioned Planetary Gear Housing drawing and includes four more authored blueprints: a CNC Servo Mounting Bracket, a High-Pressure Flange Cross-Section, an Architectural Spiral Staircase Plan and a Precision Optical Lens Mount. Each carries real centerlines, bolt circles, fillets, cyan dimension chains and an ISO title block with scale, material and tolerance.
 
-### How do I rebrand the CAD studio for my own engineering or fabrication business?
-Set the BRAND variable to your CAD platform or studio name, DRAWING_NAME and DRAWING_NO to your lead drawing and its title-block code, and UNITS_LABEL to your standard and units. Then replace the five preloaded blueprints in the presets with your own parts or plans. The title block, telemetry, command prompt, and exports all read from those values, so one content file controls the whole workbench.
+### How does the layer manager handle ISO lineweights and hidden lines?
+The Parametric 2D Technical CAD Studio template includes a multi-layer ISO 128 drafting manager with Structural Solid at 0.35mm, Hidden Dashed at 0.18mm, Centerline Dash-Dot at 0.15mm, plus Dimensions, Cross-Hatching and Laser/CNC Cut layers. Each layer has visibility, lock, color and active-layer toggles, so you can hide construction geometry or isolate the cut path before exporting a DXF or SVG.
 
 ### How do I build a parametric 2D technical CAD studio website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add parametric-2d-technical-cad-studio, replace [BRAND], [DRAWING_NAME], [DRAWING_NO] and [UNITS_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add parametric-2d-technical-cad-studio, replace [BRAND], [DRAWING_NAME], [DRAWING_NO] and [UNITS_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Parametric 2D Technical CAD Studio website template demo?
-The DraftCore CAD — Planetary Gear Housing case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added.
+The VectorDraft — CNC Servo Mount Rev.B case was built by GPT-6.3 Astra in Codex; the DraftCore CAD — Planetary Gear Housing case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Parametric 2D Technical CAD Studio website template use?
 Parametric 2D Technical CAD Studio is a single-page website template tailored for showcasing work and teaching & explaining, built with React and Tailwind CSS and generative / canvas and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

@@ -1,0 +1,37 @@
+# 3D Murano Glass Christmas Bauble Lab
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+Build a hypnotic, jewel-like **Three.js 3D Venetian Murano Glass Christmas Ornament Sculptor & Kiln Atelier** ('[FORNACE_NAME]') dedicated to [RECIPIENT_NAME] from [SENDER_NAME] with collector motto '[BAUBLE_MOTTO]'. Styled like an artisanal Venetian glass gallery (`#0A080C` obsidian velvet gallery, `#18131B` kiln-bronze inspector panels, `#C61A36` Venetian ruby glass, `#1D4ED8` Lagoon cobalt cane, `#F4C860` 24K gold-leaf aventurine & fluted brass crown cap, `#FF7A29` glowing furnace rim light, `#F7F3EA` collector certificate ivory), architect 24+ modular TypeScript files: (1) **Real-Time Parametric Sculpted 3D Murano Glass Ornament & Custom Shaders** — dynamic procedural `LatheGeometry` / parametric fluted geometry smoothly morphing across 5 iconic artisanal silhouettes (`Classic Sphere`, `Ribbed Venetian Onion`, `Teardrop Finial`, `Faceted Star`, `Spiral Lantern`) with live `Twist Swirl`, `Rib Fluting`, and `Elongation` sliders! Render with custom procedural high-res Canvas2D Venetian *filigrana* cane textures, metallic 24K gold-leaf aventurine flecks, luminous iridescent Fresnel rim shader, physical specular reflections, and a detailed sculpted **Fluted Antique Brass Hanger Crown** bearing engraved `[RECIPIENT_NAME]` + hanging crimson silk ribbon loop; (2) **Dual Dramatic Studio Environments (`Velvet Collector Box` vs `Glowing Venetian Kiln`)** — default to `Velvet Collector Box` (luxurious obsidian velvet plinth, crisp studio softbox reflections, subtle golden holiday bokeh & drifting sparkles) OR toggle `Glowing Venetian Kiln` (warm molten furnace archway throwing fiery amber rim glow & rising ember motes around the blowpipe as you sculpt!!); (3) **6 Authentic Murano Glass Alloys & Interactive Tap-to-Ring Crystal Physics** — switch live across `Venetian Ruby Gold`, `Lagoon Cobalt`, `Emerald Aventurine`, `Champagne Opalescent`, `Amethyst Dichroic`, and `Frosted Milk Glass`; clicking/tapping the 3D bauble gently swings it on its silk ribbon AND plays a pure **size-and-shape-reactive procedural Web Audio blown-crystal glass harmonic chime**!; (4) **Venetian Harp & Furnace Soundscape** — toggleable gentle Venetian acoustic harp/celesta + warm muffled glass-kiln hearth crackle; and (5) **Shareable Bespoke Bauble `#gift=` URL, 2x Velvet Collector Box Certificate PNG & 360° Turntable `.webm` Showcase Export**!
+
+- Audience: Designers, luxury gift shoppers, glass-art admirers, and holiday creators wanting a genuinely breathtaking 3D material & shader showpiece.
+- Goal: Make visitors mesmerized by spinning a glistening, gold-flecked ruby or cobalt Murano glass bauble in 3D, twisting its flutes live, tapping it to hear pure glass resonance, and gifting their creation.
+- Tone: Artisanal Venetian luxury: jewel-like glass translucency, molten kiln warmth, 24K gold-leaf flecks, museum calm, and tactile sculptural delight.
+
+## Stack
+- Framework: Vite 5 + React 18 + TypeScript
+- Styling: Tailwind CSS 3.4
+- Libraries: three (MIT), @types/three (MIT), lucide-react (ISC), @fontsource/cormorant-garamond (OFL-1.1), @fontsource/plus-jakarta-sans (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './' and build: { sourcemap: false }. Split three into a dedicated vendor chunk.
+  - Bundle pure-Latin @fontsource/cormorant-garamond (500, 600, 700), @fontsource/plus-jakarta-sans (400, 500, 600), and @fontsource/jetbrains-mono (400, 500) locally in src/main.tsx.
+  - Architect 24+ modular TypeScript files across src/murano/ (baubleGeometry.ts parametric 5-silhouette fluted/twisted glass mesh generator + fluted antique brass hanger crown & hanging silk loop, caneTextureGen.ts procedural Venetian filigrana swirl cane, aventurine 24K gold-leaf fleck & normal-map canvas generator, glassShaderMaterial.ts physical-clearcoat + iridescent dichroic Fresnel rim highlight + dynamic alloy blending across 6 Murano glass palettes, kilnAndGalleryStage.ts switchable Velvet Collector Showcase vs Glowing Venetian Furnace Kiln with procedural studio PMREM envmap, bokeh & furnace embers, muranoEngine.ts Three.js controller with pixelRatio <= 1.5, OrbitControls, raycasted click-to-swing & crystal-ring physics + smooth 360-degree turntable camera), src/audio/ (glassAudio.ts Web Audio physically-inspired modal crystal ring whose fundamental pitch scales with ornament silhouette/inflation + subtle kiln warmth & Venetian harp chimes + MediaStreamDestination), src/store/ (muranoStore.ts with #gift= full recipe encode/decode), src/exporters/ (exportMurano.ts 360-degree Turntable WebM + 2x Collector Box Authenticity Certificate PNG), and src/components/ (AtelierHeader.tsx, GlassViewport.tsx, SculptorRail.tsx, GiftEngraverDrawer.tsx, ExportModal.tsx).
+  - Open immediately in 'Velvet Collector Box' showcasing a gleaming 'Venetian Ruby Gold' Ribbed Onion Murano ornament sparkling with 24K gold-leaf swirls, glossy softbox studio reflections, and a crisp 'Tap Glass to Ring · Drag to Spin' cue.
+  - Include a rich illustrated Canvas2D glass-bauble fallback when WebGL2 is unavailable, zero console errors, zero calendar years, and zero <a href='./'> links.
+  - Verify thoroughly in Playwright at 1440x900, 1920x1080, 390x844 mobile, and prefers-reduced-motion: morph across all 5 silhouettes, switch all 6 Murano glass alloys, toggle Glowing Kiln vs Velvet Gallery, click ornament to trigger swing/ring, engrave recipient cap & test #gift= URL, and verify PNG/WebM export modal.
+
+## Variables
+- [FORNACE_NAME] — Venetian glasshouse name (default: "Fornace Laguna"). Invented Murano holiday glassblowing studio
+- [RECIPIENT_NAME] — Engraved crown recipient (default: "Elena"). Engraved on the fluted brass hanger cap & certificate
+- [SENDER_NAME] — Collector gift signature (default: "Marco & Sofia"). Signed on the Certificate of Craft
+- [BAUBLE_MOTTO] — Gift box card note (default: "Hand-blown in Venetian gold and ruby light for a joyful winter."). Printed inside the exported collector box certificate
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/3d-murano-glass-christmas-bauble-lab in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/3d-murano-glass-christmas-bauble-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/3d-murano-glass-christmas-bauble-lab · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

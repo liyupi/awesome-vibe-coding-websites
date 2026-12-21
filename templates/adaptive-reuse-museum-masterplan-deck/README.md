@@ -2,7 +2,7 @@
 
 > Monolithic travertine 16:9 adaptive-reuse industrial museum competition deck with interactive clerestory lux conservation louver SVG.
 
-<a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/adaptive-reuse-museum-masterplan-deck/0eaed0c6-9b33-42a6-acdf-5fd91c328717/webp.0336bf6e24.webp" width="100%" alt="Adaptive-Reuse Museum Masterplan Deck — Adaptive-Reuse Museum Competition Deck built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/adaptive-reuse-museum-masterplan-deck/168c7eb8-cd82-427c-8993-3f2d2b937bbb/webp.94a4780eeb.webp" width="100%" alt="Adaptive-Reuse Museum Masterplan Deck — Adaptive-Reuse Museum Competition Deck built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A quiet, monolithic architectural competition 16:9 interactive presentation deck
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?case=168c7eb8-cd82-427c-8993-3f2d2b937bbb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/adaptive-reuse-museum-masterplan-deck/168c7eb8-cd82-427c-8993-3f2d2b937bbb/shot_desktop.1dadde7bf7.webp" width="100%" alt="Adaptive-Reuse Museum Masterplan Deck — Kunstkraft — Riverfront Turbine Hall Masterplan, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Kunstkraft — Riverfront Turbine Hall Masterplan</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?case=168c7eb8-cd82-427c-8993-3f2d2b937bbb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?case=0eaed0c6-9b33-42a6-acdf-5fd91c328717&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/adaptive-reuse-museum-masterplan-deck/0eaed0c6-9b33-42a6-acdf-5fd91c328717/shot_desktop.934cd7585c.webp" width="100%" alt="Adaptive-Reuse Museum Masterplan Deck — Werkhalle Kunst — Adaptive-Reuse Museum Deck, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Werkhalle Kunst — Adaptive-Reuse Museum Deck</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A heritage trust restoring a riverside warehouse: set BRAND to the trust's project name, BUILDING_SPEC to the retained masonry footprint and CARBON_EDGE to the carbon saved by keeping the structure.
-- An architecture studio entering a civic cultural competition: use BRIEF_TAG for the jury stage, swap the gallery section drawing for your own floating gallery arrangement and adjust the louver simulator to your facade.
-- A museum board pitching a daylight-sensitive collection: change the sculpture hall copy to your collection rooms and set the lux envelope discussion around your oil paintings and works on paper.
-- A preservation foundation reporting to funders: replace the endowment modeler inputs with your own operating figures and set CARBON_EDGE to the tonnage of masonry and steel retained on your site.
+- For a heritage trust reviving a disused power station: set BRAND to the site, rewrite BUILDING_SPEC with your real footprint and span, and replace the carbon figures with your own reuse audit.
+- For an architecture studio entering a civic museum competition: keep the section drawing and louver simulator, but swap the endowment modeler inputs for your own construction and operating assumptions.
+- For a cultural foundation pitching to trustees: shorten the deck to the cover, section and carbon slides, and use presenter notes to carry the conservation argument aloud.
+- For a university preservation lab: set BRIEF_TAG to a research brief and turn the lux simulator into a teaching slide about daylight limits for works on paper.
 
 ## FAQ
 
-### What is included in the Adaptive-Reuse Museum Masterplan Deck template?
-The Adaptive-Reuse Museum Masterplan Deck template is a 10-slide 16:9 presentation deck for a competition entry that turns a historic brick-and-steel turbine hall into a contemporary art museum without demolition. It includes an interactive sawtooth clerestory louver and lux conservation simulator, an orthographic structural truss and acoustic gallery section, and a live embodied-carbon reuse savings and civic endowment operating modeler, with keyboard and grid navigation.
+### What does the Adaptive-Reuse Museum Masterplan Deck include for a competition jury?
+The Adaptive-Reuse Museum Masterplan Deck is a 10-slide 16:9 presentation built around a preserved brick-and-steel riverfront turbine hall. It includes a cover with site telemetry, an interactive Sawtooth Clerestory Louver and Museum Lux Conservation Simulator, an orthographic Structural Truss and Acoustic Gallery Section drawing, and a live Embodied-Carbon Reuse Savings and Civic Endowment Operating Modeler. Navigation works with arrow keys, Space, Home, End, G for the slide grid and N for presenter notes.
 
-### How does the interactive clerestory louver and lux conservation simulator work?
-On the sawtooth clerestory slide, curators drag the sun elevation from 18 degrees in winter to 72 degrees in summer and the motorized bronze louver tilt from 0 to 85 degrees. The simulator shows how the louver balances indirect north skylight across the sculpture hall while keeping UV-sensitive oil paintings inside the 150 to 250 lux conservation envelope, so a jury can see the daylight strategy respond in real time.
+### How does the lux conservation simulator work for oil paintings?
+On slide four of the Adaptive-Reuse Museum Masterplan Deck, curators drag two controls: Sun Elevation from 18 degrees in winter to 72 degrees in summer, and Motorized Bronze Louver Tilt from 0 to 85 degrees. The simulator shows how those settings balance indirect north skylight across the sculpture hall while keeping UV-sensitive oil paintings inside the 150 to 250 Lux conservation envelope. It is a presentation device for jury conversations, not a certified daylight study.
 
-### Can I use this museum competition deck for a client project or a real architectural competition submission?
-Commercial and client use of the Adaptive-Reuse Museum Masterplan Deck template needs a Pro plan. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use only. The Pro template shows the brief, stack and variables publicly, and Pro members get the full prompt and the source code of the demos.
+### Can I use this deck for a real architectural competition submission?
+The Adaptive-Reuse Museum Masterplan Deck is a presentation template, so the slides, diagrams and modeler are there to explain a concept to trustees, juries and heritage boards. You still supply your own drawings, figures and conservation data. Because it is a Pro template, commercial and client use is covered, and the source code of the demos comes with Pro. Check any competition's own formatting and submission rules before you rely on the deck as a final entry.
 
-### Which variables should I change first to make the deck my own museum project?
-Start with the four variables: set BRAND to your museum name, BUILDING_SPEC to your preserved structure footprint line, CARBON_EDGE to your headline embodied-carbon savings, and BRIEF_TAG to your competition stage badge. Then rewrite every headline, paragraph and label that references the default turbine hall so the copy matches your site, keeping the same length, tone and structure.
+### Which variables do I change first to make the deck my own project?
+Start with BRAND for the museum project name, BUILDING_SPEC for the preserved structure line such as footprint and clear span, CARBON_EDGE for the headline embodied-carbon savings, and BRIEF_TAG for the competition stage badge. BRAND_SLUG feeds the architectural studio contact. The prompt asks you to rewrite every headline, paragraph and label so the copy matches your values while layout, colors, type and motion stay as designed.
 
-### How do I present the deck on screen and move between slides?
-The Adaptive-Reuse Museum Masterplan Deck template locks a desktop 1440x900 viewport into a strict 16:9 stage with no overflow. Use Left, Right, Space, Home and End to move through slides, G to open the slide overview grid and N to show presenter notes. On a 390x844 phone the slides stack vertically so the deck stays readable.
+### Can Claude Code or Cursor build this museum deck from the prompt?
+The Adaptive-Reuse Museum Masterplan Deck prompt is written for AI coding agents such as Claude Code, Codex, Cursor, Windsurf, GitHub Copilot and Gemini CLI. The two live demos on the page were built with Gemini 4 Neon in Antigravity and GPT-6.3 Astra in Codex. You can compare how those agents handled other templates on the VibeFather model comparison pages before choosing one for your own build.
 
 ### How do I build an Adaptive-Reuse museum masterplan deck template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add adaptive-reuse-museum-masterplan-deck, replace [BRAND], [BRAND_SLUG], [BUILDING_SPEC] and [CARBON_EDGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add adaptive-reuse-museum-masterplan-deck, replace [BRAND], [BRAND_SLUG], [BUILDING_SPEC] and [CARBON_EDGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Adaptive-Reuse Museum Masterplan Deck template demo?
-The Werkhalle Kunst — Adaptive-Reuse Museum Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The Kunstkraft — Riverfront Turbine Hall Masterplan case was built by GPT-6.3 Astra in Codex; the Werkhalle Kunst — Adaptive-Reuse Museum Deck case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Adaptive-Reuse Museum Masterplan Deck template use?
 Adaptive-Reuse Museum Masterplan Deck is a single-page website template tailored for pitch deck and architecture, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

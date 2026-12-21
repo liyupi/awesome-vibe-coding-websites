@@ -2,7 +2,7 @@
 
 > Daylight Swiss developer console comparing Token Bucket, Sliding Window, and Leaky Bucket rate limits with live burst charts.
 
-<a href="https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/api-rate-limit-policy-burst-simulator/97f73762-b9c3-40ae-bbdd-169693d13f26/webp.d82546ca18.webp" width="100%" alt="API Rate-Limit Policy &amp; Burst Simulator — Daylight Swiss API Rate-Limit Burst Simulator built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/api-rate-limit-policy-burst-simulator/fdb4d1fa-9086-46b4-a020-92a2d2b9f60d/webp.7bae5f326c.webp" width="100%" alt="API Rate-Limit Policy &amp; Burst Simulator — Daylight Swiss API Rate-Limit Burst Simulator built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A daylight Swiss precision infrastructure workbench for backend and platform eng
 | Effects | Data Viz, Interactive Diagram, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?case=fdb4d1fa-9086-46b4-a020-92a2d2b9f60d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/api-rate-limit-policy-burst-simulator/fdb4d1fa-9086-46b4-a020-92a2d2b9f60d/shot_desktop.72808801ad.webp" width="100%" alt="API Rate-Limit Policy &amp; Burst Simulator — GatePolicy — Edge Throttle &amp; Bucket Sim, built by GPT-6.3 Astra in Codex"></a><br>
+<b>GatePolicy — Edge Throttle &amp; Bucket Sim</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?case=fdb4d1fa-9086-46b4-a020-92a2d2b9f60d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/api-rate-limit-policy-burst-simulator?case=97f73762-b9c3-40ae-bbdd-169693d13f26&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/api-rate-limit-policy-burst-simulator/97f73762-b9c3-40ae-bbdd-169693d13f26/shot_desktop.9c31ab878c.webp" width="100%" alt="API Rate-Limit Policy &amp; Burst Simulator — QuotaLab — API Rate-Limit Burst Bench, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>QuotaLab — API Rate-Limit Burst Bench</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An API platform team: set BRAND to your gateway name, DEFAULT_TIER to your real plan limits, and SCENARIO_NAME to the burst pattern your customers report most.
-- A SaaS founder preparing launch: keep the four algorithms, set API_TAG to your public API badge, and export the Envoy YAML for your production edge.
-- An SRE documenting throttling behavior: set SCENARIO_NAME to your incident traffic profile and use the 429 histogram to explain boundary spikes to stakeholders.
-- A developer-tools startup: rename BRAND to your observability product and swap the default tier for your free and paid quota summaries.
+- A platform team documenting its gateway: set [BRAND] to the internal API name and [DEFAULT_TIER] to the free-tier quota you actually ship, so the burst charts match your production policy.
+- A SaaS founder pricing API tiers: use [SCENARIO_NAME] to show the window boundary spike your customers hit, then export the Envoy YAML for the gateway config.
+- An SRE running a capacity review: point [API_TAG] at the edge gateway badge and use the Redis memory estimate to argue for Token Bucket over a Sliding Window Log.
+- A developer advocate teaching rate limits: set [BRAND] to your workshop name, keep the +50 Request Burst button as the demo, and walk through the Accepted versus 429 histograms live.
 
 ## FAQ
 
-### What does the API Rate-Limit Policy & Burst Simulator actually compare?
-The API Rate-Limit Policy & Burst Simulator runs four rate-limiting algorithms side by side in real time: Token Bucket, Sliding Window Log, Fixed Window Counter and Leaky Bucket Queue. It plots live per-second Accepted versus HTTP 429 Throttled histograms and Bucket Fill telemetry over a 30-second sliding timeline, so you can see where Fixed Window boundary spikes break and how each policy absorbs a manual +50 request burst.
+### How do I use the API Rate-Limit Policy & Burst Simulator to compare Token Bucket and Sliding Window limits?
+The API Rate-Limit Policy & Burst Simulator runs Token Bucket, Sliding Window Log, Fixed Window Counter and Leaky Bucket Queue side by side on one 30-second timeline. Choose a traffic profile with [SCENARIO_NAME], then press the +50 Request Burst button and read the Accepted versus HTTP 429 histograms and Bucket Fill telemetry for each algorithm at the same moment. Set [DEFAULT_TIER] to the quota you want to test first.
 
-### How do I simulate a traffic burst and see which requests get throttled?
-The API Rate-Limit Policy & Burst Simulator starts on a selected traffic scenario and lets you inject a manual +50 Request Burst at any moment. The live SVG histograms split Accepted (200 OK) from Throttled (429) per second across all four algorithms, and the Bucket Fill telemetry shows how much burst buffer remains. You can switch the active tier and scenario to compare how each policy handles the same load.
+### What do I need to change first in the API Rate-Limit Policy & Burst Simulator template?
+Start with the four variables: set [BRAND] to your tool or team name, [API_TAG] to the gateway badge shown in the header, [DEFAULT_TIER] to the quota tier you want selected on load, and [SCENARIO_NAME] to the burst scenario you want simulated first. The prompt keeps all copy in one content file, so you can swap headlines, labels and tier summaries without touching the simulation engines.
 
-### Can the simulator export Nginx, Envoy and Redis Lua configs for my gateway?
-The API Rate-Limit Policy & Burst Simulator generates copy-ready Nginx, Envoy YAML and TypeScript Redis Lua configurations from the policy you tune in the simulator. The exported configs reflect the selected tier and algorithm settings, so you can paste them into your gateway or Redis setup. It also estimates Redis memory footprint at scale, which helps you size the store before deploying a policy to production.
+### Can the API Rate-Limit Policy & Burst Simulator export configs for Nginx, Envoy and Redis Lua?
+Yes. The API Rate-Limit Policy & Burst Simulator generates copy-ready Nginx, Envoy YAML and TypeScript Redis Lua configuration snippets from the policy you have tuned in the simulator. It also estimates the Redis memory footprint of your chosen policy at scale, so you can check the storage cost of a sliding window log before you take the configuration to a production gateway.
 
-### What should I change first to make the simulator fit my own API brand and tiers?
-Set the four variables in the API Rate-Limit Policy & Burst Simulator prompt: BRAND for the simulator name, API_TAG for the header gateway policy badge, DEFAULT_TIER for the starting tier summary such as Pro Tier · 50 RPS / 100 Burst, and SCENARIO_NAME for the default traffic scenario. Then rewrite the headlines, labels and paragraphs for your values, keeping the same length, tone and structure.
+### Who is the API Rate-Limit Policy & Burst Simulator template for?
+The API Rate-Limit Policy & Burst Simulator template suits backend architects, API platform leads, SREs and SaaS founders who need to pick a rate-limiting algorithm and defend the choice. It is built for people who care about fixed-window boundary spikes and exact HTTP 429 burst behavior, and it is a Pro template, so commercial and client use is covered.
 
-### Can I use the API Rate-Limit Policy & Burst Simulator for client work or a commercial product?
-The API Rate-Limit Policy & Burst Simulator is a Pro template. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and source code of the demos comes with Pro. Commercial and client use needs Pro; free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. The demo was built by Gemini 4 Neon in Antigravity.
+### Is the API Rate-Limit Policy & Burst Simulator template good for client work and commercial projects?
+The API Rate-Limit Policy & Burst Simulator is a Pro template, so commercial and client use is allowed, and the source code of the demos comes with Pro. The brief, stack and variables are public, while the full prompt is available to Pro members. Free templates and every DESIGN.md on VibeFather are for personal, non-commercial use only.
 
 ### How do I build an API Rate-Limit policy & burst simulator website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add api-rate-limit-policy-burst-simulator, replace [BRAND], [API_TAG], [DEFAULT_TIER] and [SCENARIO_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add api-rate-limit-policy-burst-simulator, replace [BRAND], [API_TAG], [DEFAULT_TIER] and [SCENARIO_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the API Rate-Limit Policy & Burst Simulator website template demo?
-The QuotaLab — API Rate-Limit Burst Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The GatePolicy — Edge Throttle & Bucket Sim case was built by GPT-6.3 Astra in Codex; the QuotaLab — API Rate-Limit Burst Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the API Rate-Limit Policy & Burst Simulator website template use?
 API Rate-Limit Policy & Burst Simulator is a single-page website template tailored for analytics and devtools, built with React, Tailwind CSS and Vite and data viz, interactive diagram and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

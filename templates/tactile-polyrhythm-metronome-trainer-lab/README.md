@@ -2,7 +2,7 @@
 
 > Horological Web Audio API polyrhythm trainer with rotating beat rings, rotary aluminum BPM dial, Tap Tempo, and speed ramp.
 
-<a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-polyrhythm-metronome-trainer-lab/755b8aea-2dff-4ba5-848e-a2dd4556f7d7/webp.15abf9fba9.webp" width="100%" alt="Tactile Polyrhythm Metronome Trainer Lab — Braun-Style Web Audio Polyrhythm Metronome built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-polyrhythm-metronome-trainer-lab/943de723-7d15-4a14-888e-f2bbf55fc5d3/webp.dc32052168.webp" width="100%" alt="Tactile Polyrhythm Metronome Trainer Lab — Braun-Style Web Audio Polyrhythm Metronome built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ An ultra-tactile industrial-horology Web Audio API polyrhythm and musical timing
 | Effects | Tactile Sound, Interactive Controls, Animation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?case=943de723-7d15-4a14-888e-f2bbf55fc5d3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/tactile-polyrhythm-metronome-trainer-lab/943de723-7d15-4a14-888e-f2bbf55fc5d3/shot_desktop.ed99964fb3.webp" width="100%" alt="Tactile Polyrhythm Metronome Trainer Lab — Metron 07 — Dual-Ring Acoustic Clock Lab, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Metron 07 — Dual-Ring Acoustic Clock Lab</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?case=943de723-7d15-4a14-888e-f2bbf55fc5d3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/tactile-polyrhythm-metronome-trainer-lab?case=755b8aea-2dff-4ba5-848e-a2dd4556f7d7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/tactile-polyrhythm-metronome-trainer-lab/755b8aea-2dff-4ba5-848e-a2dd4556f7d7/shot_desktop.aac6d4617b.webp" width="100%" alt="Tactile Polyrhythm Metronome Trainer Lab — ChronoPulse M4 — Polyrhythm Timing Desk, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>ChronoPulse M4 — Polyrhythm Timing Desk</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A drum teacher: set the brand to your studio name, save a few ratio presets for students and use the speed ramp for weekly tempo goals.
-- A rhythm game designer: rename the chassis code to your project title and use the step pads to sketch accent patterns for levels.
-- A composer's practice desk: set the default ratio label to a favorite hemiola and keep the woodblock and marimba timbres for score work.
-- A hardware-inspired UI portfolio piece: set the brand to your name and point the footer link to your own site instead of the template credit.
+- A drum teacher: set BRAND to your studio name, DEFAULT_RATIO to the 3:2 hemiola, and use the speed ramp for weekly timing drills.
+- A piano accompanist: rename CHASSIS_CODE to your ensemble, keep 4:3 and 5:4 presets, and mute Layer B for single-line practice.
+- A music producer: set BRAND to your production alias, use the swing fader for groove feel, and save presets under your BRAND_SLUG.
+- A rhythm student: keep the default aluminum look, set TIMBRE_NOTE to your practice goal, and start with 5:3 at a slow dial setting.
 
 ## FAQ
 
-### How does the polyrhythm metronome keep two different beat layers in time without drift?
-The Tactile Polyrhythm Metronome Trainer Lab schedules every hit with a Web Audio API lookahead clock, queuing notes about 100ms ahead on a short interval while the rings animate on the screen refresh. That separates sound timing from drawing, so Layer A and Layer B stay locked to the audio clock rather than the browser frame rate. The result is a steady polyrhythm even when the page is busy.
+### How do I change the polyrhythm ratio in the Tactile Polyrhythm Metronome Trainer Lab?
+The Tactile Polyrhythm Metronome Trainer Lab ships with presets for 3:2, 4:3, 5:4, 7:4, 5:3 and 6:5, and you can set any custom ratio from 2 to 12 beats against 2 to 12 beats for Layer A and Layer B. The starting groove is controlled by the DEFAULT_RATIO variable, which defaults to 3:2 Hemiola at 112 BPM, so set it to your own label before you publish.
 
-### Which polyrhythm ratios can I practice with this trainer?
-The Tactile Polyrhythm Metronome Trainer Lab ships with presets for 3:2, 4:3, 5:4, 7:4, 5:3 and 6:5, and you can set any custom ratio from 2 to 12 beats against 2 to 12 beats. Each layer has its own ring and its own row of accent, normal and mute step pads, so you can shape the two rhythms separately before playing them together.
+### Does the metronome need audio files or a backend to make sound?
+No. The Tactile Polyrhythm Metronome Trainer Lab synthesizes every sound in code with the Web Audio API, including woodblock, rimshot, brass bell, marimba and soft click timbres, so there are no external MP3s and no server. A lookahead scheduler schedules notes 100ms ahead on a 25ms interval while the rings animate, which keeps the pulse steady even when the browser is busy.
 
-### Can I use the metronome to build up speed for a difficult passage?
-Yes. The Practice Speed-Ramp Trainer in the Tactile Polyrhythm Metronome Trainer Lab raises the tempo automatically over a practice session, so you start at a comfortable BPM and let the dial climb while you keep the groove. You set the starting tempo on the rotary aluminum dial between 40 and 240 BPM, and the ramp takes over from there.
+### Can I use the Tactile Polyrhythm Metronome Trainer Lab for my own students or a music school?
+The Tactile Polyrhythm Metronome Trainer Lab is a Pro template, so commercial and client use needs Pro access, while free templates and every DESIGN.md are licensed for personal, non-commercial use. For a music school or teaching studio you can set BRAND and CHASSIS_CODE to your name, write a TIMBRE_NOTE badge that matches your method, and share the single-page trainer with students.
 
-### Does the metronome need audio files, or does it synthesize its own sounds?
-The Tactile Polyrhythm Metronome Trainer Lab synthesizes all five percussion timbres in code: woodblock, rimshot, brass bell, marimba and soft click. There are no external MP3s to host or load, so the page stays a static build and the sounds start as soon as the AudioContext is running. The timbre note badge on the faceplate names the engine.
+### How do Tap Tempo, the BPM dial and the speed ramp work together?
+The rotary brushed-aluminum dial sets tempo from 40 to 240 BPM, and the Tap Tempo pad lets you tap a tempo instead of turning the dial. The Practice Speed-Ramp Trainer raises the tempo automatically over a practice session, and the swing fader shifts the groove feel. Per-beat step pads for Layer A and Layer B let you mark each beat as accent, normal or mute.
 
-### What should I change first to make this metronome my own instrument?
-Start with the brand variables: set the brand name, the lowercase preset key used for saved settings, the engraved chassis code and the default ratio label on the faceplate. Then adjust the timbre note badge to describe your audio engine. The prompt keeps all copy in one content file, so these changes stay in one place and the layout, colors and motion remain as designed.
+### What should I change first in the Tactile Polyrhythm Metronome Trainer Lab template?
+Start with the variables: set BRAND to your instrument name, BRAND_SLUG to a lowercase preset key used for saved presets in the browser, CHASSIS_CODE to the engraved faceplate line, DEFAULT_RATIO to the groove you want open on load, and TIMBRE_NOTE to your engine status badge. Then rewrite the headlines and labels in the content file so the copy matches your brand rather than the default ChronoPulse unit.
 
 ### How do I build a tactile polyrhythm metronome trainer lab website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add tactile-polyrhythm-metronome-trainer-lab, replace [BRAND], [BRAND_SLUG], [CHASSIS_CODE] and [DEFAULT_RATIO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add tactile-polyrhythm-metronome-trainer-lab, replace [BRAND], [BRAND_SLUG], [CHASSIS_CODE] and [DEFAULT_RATIO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Tactile Polyrhythm Metronome Trainer Lab website template demo?
-The ChronoPulse M4 — Polyrhythm Timing Desk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The Metron 07 — Dual-Ring Acoustic Clock Lab case was built by GPT-6.3 Astra in Codex; the ChronoPulse M4 — Polyrhythm Timing Desk case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile Polyrhythm Metronome Trainer Lab website template use?
 Tactile Polyrhythm Metronome Trainer Lab is a single-page website template tailored for music tool and practice, built with React, Tailwind CSS and Vite and tactile sound, interactive controls and animation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

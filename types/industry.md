@@ -7,16 +7,16 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/artisanal-bean-to-bar-cacao-roastery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/artisanal-bean-to-bar-cacao-roastery/b881affc-b18c-428a-b222-e62dc5ccd05d/shot_desktop.c5583c54c1.webp" width="100%" alt="Artisanal Bean-to-Bar Cacao Roastery website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
-<b><a href="../templates/artisanal-bean-to-bar-cacao-roastery">Artisanal Bean-to-Bar Cacao Roastery</a></b> <sup>PRO</sup><br>
-<sub>Real-photo single-origin bean-to-bar craft cacao roastery with interactive terroir flavor map, conching lab, and tasting box builder.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/artisanal-bean-to-bar-cacao-roastery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/artisanal-bean-to-bar-cacao-roastery/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/architectural-cedar-outdoor-sauna-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/architectural-cedar-outdoor-sauna-studio/e73ccc00-6d9c-4fcf-9c7a-c56df85a1772/shot_desktop.108035755a.webp" width="100%" alt="Architectural Cedar Outdoor Sauna Studio website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/architectural-cedar-outdoor-sauna-studio">Architectural Cedar Outdoor Sauna Studio</a></b> <sup>PRO</sup><br>
 <sub>Real-photo bespoke hinoki cedar outdoor sauna studio with interactive cabin footprint configurator and contrast-bath timer.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/architectural-cedar-outdoor-sauna-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/architectural-cedar-outdoor-sauna-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/artisanal-bean-to-bar-cacao-roastery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/artisanal-bean-to-bar-cacao-roastery/b881affc-b18c-428a-b222-e62dc5ccd05d/shot_desktop.c5583c54c1.webp" width="100%" alt="Artisanal Bean-to-Bar Cacao Roastery website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
+<b><a href="../templates/artisanal-bean-to-bar-cacao-roastery">Artisanal Bean-to-Bar Cacao Roastery</a></b> <sup>PRO</sup><br>
+<sub>Real-photo single-origin bean-to-bar craft cacao roastery with interactive terroir flavor map, conching lab, and tasting box builder.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/artisanal-bean-to-bar-cacao-roastery?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/artisanal-bean-to-bar-cacao-roastery/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>

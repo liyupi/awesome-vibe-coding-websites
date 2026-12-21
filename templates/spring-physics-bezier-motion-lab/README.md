@@ -2,7 +2,7 @@
 
 > Interactive cubic-bezier handle editor and RK4 damped spring physics studio with live Canvas velocity graph and CSS/SwiftUI export.
 
-<a href="https://vibefather.ai/templates/spring-physics-bezier-motion-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/spring-physics-bezier-motion-lab/7fac6643-6b16-4051-b315-8734a3eddf78/webp.54748f3aba.webp" width="100%" alt="Spring Physics &amp; Bezier Motion Lab — Spring Physics &amp; Bezier Motion Lab built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/spring-physics-bezier-motion-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/spring-physics-bezier-motion-lab/fa126881-f792-42e6-a43a-741b2a28c4eb/webp.3716d615cf.webp" width="100%" alt="Spring Physics &amp; Bezier Motion Lab — Spring Physics &amp; Bezier Motion Lab built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/spring-physics-bezier-motion-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A tactile Swiss drafting-table motion engineering laboratory built for frontend 
 | Effects | Canvas Animation, Interactive Diagram, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/spring-physics-bezier-motion-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/spring-physics-bezier-motion-lab?case=fa126881-f792-42e6-a43a-741b2a28c4eb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/spring-physics-bezier-motion-lab/fa126881-f792-42e6-a43a-741b2a28c4eb/shot_desktop.a88734c31d.webp" width="100%" alt="Spring Physics &amp; Bezier Motion Lab — VelourCurve — UI Motion Physics &amp; Easing Studio, built by GPT-6.3 Astra in Codex"></a><br>
+<b>VelourCurve — UI Motion Physics &amp; Easing Studio</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/spring-physics-bezier-motion-lab?case=fa126881-f792-42e6-a43a-741b2a28c4eb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/spring-physics-bezier-motion-lab?case=7fac6643-6b16-4051-b315-8734a3eddf78&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/spring-physics-bezier-motion-lab/7fac6643-6b16-4051-b315-8734a3eddf78/shot_desktop.5c74273e8f.webp" width="100%" alt="Spring Physics &amp; Bezier Motion Lab — KinetixLab — Spring &amp; Cubic-Bezier Motion Workbench, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>KinetixLab — Spring &amp; Cubic-Bezier Motion Workbench</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design-system team: set BRAND to your library name and DEFAULT_PRESET to your house spring, then export linear() strings as shared easing tokens.
-- A mobile product team shipping iOS: keep the SwiftUI .spring() export and tune Stiffness, Damping and Mass until the Drawer Slide and Modal Scale-Pop match native feel.
-- A motion design studio pitching clients: rename BRAND and ENGINE_BADGE, save client curves in the Custom Easing Library, and replay the four testbeds in Slow-Mo during reviews.
-- A frontend bootcamp or workshop: set DEFAULT_PRESET to a deliberately bouncy spring and have students read Damping Ratio, Settling Time and Peak Overshoot off the Canvas graph.
+- A design-system team: set BRAND to your library name and DEFAULT_PRESET to your standard easing, then export tokens for every component.
+- A product design studio: rename the four testbeds to your own drawer, modal, list and toggle patterns so clients feel real transitions.
+- A frontend educator: use the slow-mo and space-replay controls to walk students through damping ratio and settling time live.
+- A mobile app team: set EXPORT_TARGET to SwiftUI and tune springs that match your native navigation and sheet animations.
 
 ## FAQ
 
-### How do I export a spring animation to CSS from the Spring Physics & Bezier Motion Lab?
-The Spring Physics & Bezier Motion Lab exports production code in one click. Tune Stiffness, Damping, Mass and Initial Velocity until the live Canvas velocity graph and the four UI testbeds feel right, then copy the generated CSS linear() or cubic-bezier() string, a Motion spring config, or a SwiftUI .spring() call. The exported CSS token comment uses your BRAND_SLUG, so the easing drops straight into a design system.
+### What can I actually do with the Spring Physics & Bezier Motion Lab template?
+The Spring Physics & Bezier Motion Lab template is an interactive motion engineering workbench. You drag dual-handle SVG cubic-bezier curves, tune stiffness, damping, mass and initial velocity on a real RK4 damped spring solver, and watch a live 60fps Canvas velocity and acceleration graph. Four UI testbeds (drawer slide, modal scale-pop, staggered list cascade, magnetic pill toggle) let you feel each setting, and you export CSS linear(), cubic-bezier(), Motion spring config or SwiftUI .spring() code in one click.
 
-### What do the Damping Ratio, Settling Time and Peak Overshoot numbers mean in the motion lab?
-The Spring Physics & Bezier Motion Lab runs a real RK4 damped harmonic spring solver and reports telemetry from it. Damping Ratio (zeta) tells you whether the motion is underdamped, critically damped or overdamped. Settling Time in milliseconds shows when the animation effectively stops, and Peak Overshoot (%) shows how far past the target it travels. Use these to match the feel of native iOS or Android transitions.
+### How do I export my easing curve as production CSS or SwiftUI code?
+The Spring Physics & Bezier Motion Lab template includes one-click production code export. Once a curve or spring feels right in the editor and testbeds, use the export panel to copy CSS linear() with generated multi-stop stops, a cubic-bezier() value, a Motion spring configuration, or a SwiftUI .spring() call. The exported CSS token comment uses your BRAND_SLUG, so paste it straight into your design system.
 
-### Can I compare a cubic-bezier curve against a spring side by side in the lab?
-Yes. The Spring Physics & Bezier Motion Lab includes a side-by-side Ghost Curve Comparator, so you can hold one easing as a reference while dragging the dual-handle SVG cubic-bezier editor. Both curves play against the same four micro-component stages: Drawer Slide, Modal Scale-Pop, Staggered List Cascade and Magnetic Pill Toggle. Slow-Mo at 0.25x, 0.5x or 1x and Space to replay make small differences easy to see.
+### Can I save my own easing presets and compare them side by side?
+Yes. The Spring Physics & Bezier Motion Lab template ships with a localStorage Custom Easing Library, so curves you save stay in the browser between visits. A Ghost Curve Comparator overlays a second curve against the active one, letting you compare two spring or bezier behaviors on the same UI testbeds before choosing which to export.
 
-### How do I save my own easing presets in the Spring Physics & Bezier Motion Lab?
-The Spring Physics & Bezier Motion Lab stores your curves in a localStorage Custom Easing Library, so presets survive a page reload in the same browser. Dial in a curve or spring, save it with a name, and the startup preset named by DEFAULT_PRESET loads first. To share presets with a team rather than one browser, copy the exported CSS linear(), Motion or SwiftUI code into your design system.
+### What do the damping ratio, settling time and peak overshoot readouts mean?
+The Spring Physics & Bezier Motion Lab template reports exact telemetry from its RK4 damped spring solver: damping ratio (zeta) tells you whether motion is underdamped, critically damped or overdamped; settling time in milliseconds estimates when the motion comes to rest; and peak overshoot percent shows how far past the target it travels. Use these numbers to tune stiffness, damping, mass and initial velocity instead of guessing.
 
-### How do I rebrand the Spring Physics & Bezier Motion Lab for my own design system?
-Set the six variables in the prompt before you generate: BRAND for the workbench name, BRAND_SLUG for the exported CSS token comment, DEFAULT_PRESET for the spring loaded on startup, ENGINE_BADGE for the top-bar physics pill, and EXPORT_TARGET for the header utility tag. Then rewrite the headlines, labels and paragraphs for your team in the content file. The Swiss graph-paper layout, colors and RK4 solver stay as described.
+### How do I rebrand the motion lab for my own design system or product?
+Set BRAND, BRAND_SLUG, ENGINE_BADGE, EXPORT_TARGET and DEFAULT_PRESET in the template's variables, then rewrite the headlines and labels to match. The Spring Physics & Bezier Motion Lab template keeps copy in a single content file, so you can swap the workbench name and default spring preset without touching the layout, colors or motion code. The exported CSS comment picks up BRAND_SLUG automatically.
 
 ### How do I build a spring physics & bezier motion lab website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add spring-physics-bezier-motion-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_PRESET] and [ENGINE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add spring-physics-bezier-motion-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_PRESET] and [ENGINE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Spring Physics & Bezier Motion Lab website template demo?
-The KinetixLab — Spring & Cubic-Bezier Motion Workbench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The VelourCurve — UI Motion Physics & Easing Studio case was built by GPT-6.3 Astra in Codex; the KinetixLab — Spring & Cubic-Bezier Motion Workbench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Spring Physics & Bezier Motion Lab website template use?
 Spring Physics & Bezier Motion Lab is a single-page website template tailored for design tool and interactive demo, built with React, Tailwind CSS and Vite and canvas animation, interactive diagram and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

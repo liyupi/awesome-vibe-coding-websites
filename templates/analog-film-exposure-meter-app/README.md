@@ -2,7 +2,7 @@
 
 > Zero-bezel mechanical film light meter PWA with coupled ISO, aperture, and shutter dials, reciprocity timer, and 36-frame roll log.
 
-<a href="https://vibefather.ai/templates/analog-film-exposure-meter-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/analog-film-exposure-meter-app/52b93376-1c0d-4837-b2c5-dda69d85abbd/webp.7ee94aa855.webp" width="100%" alt="Analog Film Exposure Meter App — Tactile Film Exposure Light Meter PWA built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/analog-film-exposure-meter-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/analog-film-exposure-meter-app/229912f0-0978-4f73-9db3-2414c3678ec7/webp.280b0a9e0f.webp" width="100%" alt="Analog Film Exposure Meter App — Tactile Film Exposure Light Meter PWA built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/analog-film-exposure-meter-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A tactile, zero-bezel precision mobile PWA engineered for 35mm and medium-format
 | Effects | Interactive Dials, Offline PWA |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/analog-film-exposure-meter-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/analog-film-exposure-meter-app?case=229912f0-0978-4f73-9db3-2414c3678ec7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/analog-film-exposure-meter-app/229912f0-0978-4f73-9db3-2414c3678ec7/shot_desktop.fcb2739283.webp" width="100%" alt="Analog Film Exposure Meter App — SilverStop — Rangefinder Light Meter &amp; Roll Log PWA, built by GPT-6.3 Astra in Codex"></a><br>
+<b>SilverStop — Rangefinder Light Meter &amp; Roll Log PWA</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/analog-film-exposure-meter-app?case=229912f0-0978-4f73-9db3-2414c3678ec7&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/analog-film-exposure-meter-app?case=52b93376-1c0d-4837-b2c5-dda69d85abbd&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/analog-film-exposure-meter-app/52b93376-1c0d-4837-b2c5-dda69d85abbd/shot_desktop.f4323cafe5.webp" width="100%" alt="Analog Film Exposure Meter App — LuxDial — Mechanical Film Exposure Meter PWA, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>LuxDial — Mechanical Film Exposure Meter PWA</b><br>
@@ -49,33 +54,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A large-format landscape shooter: set DEFAULT_STOCK to your sheet film, keep the reciprocity calculator, and tune the exponent for your long night exposures.
-- A photography workshop: set BRAND to the course name, use the Sunny-16 presets as teaching scenes, and export the 36-frame roll log as student homework.
-- A camera club tool: set DEFAULT_ROLL to the club's outing title and let members log aperture, shutter and ISO for each of the 36 frames.
-- A street photographer's pocket meter: set BRAND to your handle, default to a fast black-and-white stock, and rely on the EV needle and dial coupling at night.
+- A camera shop's in-store meter: set BRAND to the shop name, keep the Sunny-16 presets and print the CSV roll log as a free handout for customers.
+- A film photography course: set DEFAULT_STOCK to the emulsion students shoot, rename the scene presets to lesson exercises and have students log their first roll.
+- A large-format landscape shooter: set DEFAULT_ROLL to the trip, lean on the reciprocity timer and ND filters for long exposures, and export each sheet film frame.
+- A medium-format portrait studio: set BRAND to the studio, use exposure compensation for filter factors and keep the 36-frame log as a session record.
 
 ## FAQ
 
-### How does the Analog Film Exposure Meter App calculate exposure for a film camera?
-The Analog Film Exposure Meter App couples ISO from 25 to 6400, aperture from f/1.4 to f/22 and shutter speed from 1/4000s to 30s around a live analog EV needle. It uses the standard exposure formula EV100 = log2(N^2 / t) - log2(ISO / 100), so when you turn one dial the others shift to hold the same exposure. You set the scene light with one of the ten Sunny-16 presets, from Snow EV16 down to Candlelight EV4, then read the needle.
+### How does the exposure meter calculate EV from ISO, aperture and shutter speed?
+The Analog Film Exposure Meter App template computes EV100 with the standard photographic formula: EV equals log2 of aperture squared divided by shutter time, minus log2 of ISO divided by 100. The coupled dials keep ISO from 25 to 6400, aperture from f/1.4 to f/22 and shutter from 1/4000s to 30s in sync, and the analog needle moves as you turn any of them. The math lives in the prompt so the AI agent implements it exactly.
 
-### Can the Analog Film Exposure Meter App correct long exposures for reciprocity failure?
-Yes. The Analog Film Exposure Meter App includes a Schwarzschild reciprocity failure calculator that corrects the metered shutter time with t_corr = t^p, using an exponent between 1.26 and 1.34 depending on the selected film stock. Five generic emulsions are available. Once the corrected time is set, a live long-exposure buzzer timer counts it down, which matters for night and landscape work where metered times run into minutes.
+### Can I log my film frames and export them as a spreadsheet?
+Yes. The Analog Film Exposure Meter App template includes a 36-frame film roll log stored in the browser with localStorage, so entries survive a reload and work offline. Each frame records the exposure you metered, and one click exports the whole roll as a CSV file you can open in any spreadsheet. Set DEFAULT_ROLL and DEFAULT_STOCK to name your active roll and emulsion.
 
-### Does the Analog Film Exposure Meter App keep working without a signal?
-The Analog Film Exposure Meter App is built as an offline PWA with no backend and no external APIs, so it runs from the installed app without a connection. The 36-frame film roll log is stored in the browser's localStorage, so your frames survive a reload or a closed tab. You can export the whole roll as a CSV file with one click when you want it in a spreadsheet.
+### What is reciprocity failure and how does the long-exposure timer handle it?
+Reciprocity failure means very long exposures need more time than the meter suggests, and the Analog Film Exposure Meter App template corrects for it with a Schwarzschild calculation. It applies a correction exponent between 1.26 and 1.34 per generic film emulsion, then runs a live long-exposure buzzer timer so you know when to close the shutter. Five generic film stocks are included, with no real brand names.
 
-### What should I change first in the Analog Film Exposure Meter App template?
-Start with the three content variables: set BRAND to your meter's name, DEFAULT_STOCK to the film you shoot most, and DEFAULT_ROLL to the roll title you want shown on first open. The copy is written for the defaults LuxDial, Panchromatic 400 (B&W) and ROLL #12 · HARBOR FOG, so rewrite every headline and label to match your values before you touch layout, colors or type.
+### How do I rebrand the meter for my own film photography app?
+Change three variables in the prompt before you run it. BRAND sets the app name shown across the dial interface, DEFAULT_STOCK sets the starting film emulsion, and DEFAULT_ROLL sets the active roll title. The template also keeps all copy in one content file, so after the build you can swap headlines, labels and scene preset names without touching the components.
 
-### Can I use the Analog Film Exposure Meter App for a client project or a paid photography tool?
-Commercial and client use of the Analog Film Exposure Meter App needs a Pro membership, since the template is Pro and its full prompt plus demo source code come with Pro. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Pro templates like this one show the brief, stack and variables publicly and the full prompt to Pro members.
+### Can I use this template for a client's photography app or a commercial product?
+Commercial and client use of the Analog Film Exposure Meter App template requires Pro. Pro members see the full prompt and get the source code of the demos, while the brief, stack and variables are public. Free prompts and every DESIGN.md are licensed for personal, non-commercial use only. Check the licensing terms before you ship anything you charge for.
 
 ### How do I build an analog film exposure meter app template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add analog-film-exposure-meter-app, replace [BRAND], [DEFAULT_STOCK] and [DEFAULT_ROLL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add analog-film-exposure-meter-app, replace [BRAND], [DEFAULT_STOCK] and [DEFAULT_ROLL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Analog Film Exposure Meter App template demo?
-The LuxDial — Mechanical Film Exposure Meter PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The SilverStop — Rangefinder Light Meter & Roll Log PWA case was built by GPT-6.3 Astra in Codex; the LuxDial — Mechanical Film Exposure Meter PWA case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Analog Film Exposure Meter App template use?
 Analog Film Exposure Meter App is a single-page website template tailored for utility and photography, built with React, Tailwind CSS and Vite and interactive dials and offline pwa. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

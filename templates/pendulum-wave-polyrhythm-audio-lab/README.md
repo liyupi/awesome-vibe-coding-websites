@@ -2,7 +2,7 @@
 
 > Hypnotic 60fps Canvas 15-pendulum physics wave instrument triggering live Web Audio marimba and kalimba plucks across 5 musical scales.
 
-<a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/pendulum-wave-polyrhythm-audio-lab/b4a3d28f-511c-4ee1-a220-dcbdba3a2380/webp.dc20417bb8.webp" width="100%" alt="Pendulum Wave Polyrhythm Audio Lab — Pendulum Wave Physics &amp; Web Audio Lab built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/pendulum-wave-polyrhythm-audio-lab/7c479e04-3b63-4774-8913-df1fdcc7249a/webp.fd1765fda4.webp" width="100%" alt="Pendulum Wave Polyrhythm Audio Lab — Pendulum Wave Physics &amp; Web Audio Lab built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A hypnotic horological physics & generative music instrument uniting a 60fps HTM
 | Effects | Tactile Sound, Canvas Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?case=7c479e04-3b63-4774-8913-df1fdcc7249a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/pendulum-wave-polyrhythm-audio-lab/7c479e04-3b63-4774-8913-df1fdcc7249a/shot_desktop.3bbffdd392.webp" width="100%" alt="Pendulum Wave Polyrhythm Audio Lab — PhaseChime — Polyrhythmic Pendulum &amp; Kalimba Lab, built by GPT-6.3 Astra in Codex"></a><br>
+<b>PhaseChime — Polyrhythmic Pendulum &amp; Kalimba Lab</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?case=7c479e04-3b63-4774-8913-df1fdcc7249a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/pendulum-wave-polyrhythm-audio-lab?case=b4a3d28f-511c-4ee1-a220-dcbdba3a2380&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/pendulum-wave-polyrhythm-audio-lab/b4a3d28f-511c-4ee1-a220-dcbdba3a2380/shot_desktop.d5baf78952.webp" width="100%" alt="Pendulum Wave Polyrhythm Audio Lab — HarmonicArc — Pendulum Wave &amp; Web Audio Instrument, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>HarmonicArc — Pendulum Wave &amp; Web Audio Instrument</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A physics educator: set [BRAND] to your classroom name, keep the arc view and unison chips, and use the cycle scrubber to pause on double-helix alignments during lessons.
-- A meditation or sound-bath creator: set [DEFAULT_SCALE] to Japanese Hirajoshi and [CYCLE_SPEC] to a long cycle, then raise trail persistence for a slow ambient session.
-- A generative-music artist: keep [BRAND] as your alias, save several compositions under [BRAND_SLUG] presets and embed the lab as a playable portfolio piece.
-- A museum or science-center kiosk: set [PHYSICS_BADGE] to your exhibit label, keep the top-down spiral view and mute pendulums to guide visitors through one wave pattern.
+- A music educator: set BRAND to your studio name, DEFAULT_SCALE to Major Pentatonic, and use the phase scrubber to show students how polyrhythms line up at 25% and 50%.
+- A meditation or sound-bath creator: set BRAND to your practice, DEFAULT_SCALE to Lydian Dream, and tune Trail Persistence and Reverb Shimmer for a slower, softer chamber feel.
+- A generative-art portfolio: set PHYSICS_BADGE to your own credit line, keep the Top-Down Phase Spiral view as the centerpiece, and save your best compositions as presets.
+- A physics classroom demo: set BRAND to your course name and CYCLE_SPEC to your cycle length, then mute individual pendulums to isolate travelling waves and unison alignments.
 
 ## FAQ
 
-### How do I make a pendulum wave music website with AI?
-The Pendulum Wave Polyrhythm Audio Lab template gives an AI coding agent a complete brief: a 60fps Canvas simulation of 8 to 20 tuned pendulums, Web Audio marimba, kalimba and celesta voices, five musical scales and a cycle phase scrubber. Paste the prompt into Claude Code, Codex, Cursor or Gemini CLI, set [BRAND], [DEFAULT_SCALE] and [CYCLE_SPEC], then build. The demo was built with Gemini 4 Neon in Antigravity.
+### How do I make a generative music website with AI that plays sound from pendulum physics?
+Start with the Pendulum Wave Polyrhythm Audio Lab prompt on VibeFather and give it to an AI coding agent such as Claude Code, Codex, Cursor or Windsurf. The prompt specifies a 60fps Canvas pendulum wave whose zero-crossings trigger Web Audio marimba, kalimba and celesta notes across five scales. Set BRAND, DEFAULT_SCALE and CYCLE_SPEC to your own values, then run the build and open the static output.
 
-### What does the Pendulum Wave Polyrhythm Audio Lab actually include?
-The Pendulum Wave Polyrhythm Audio Lab template is a single-page instrument with a 60fps HTML5 Canvas pendulum-wave simulation, side-elevation arc and top-down phase spiral views, and Web Audio pitched percussion across Major Pentatonic, Lydian Dream, Japanese Hirajoshi, Minor 9th and Harmonic Overtone scales. It adds a 0% to 100% cycle phase scrubber with quick-jump chips, click-to-mute pendulums, trail persistence, reverb shimmer and localStorage saved compositions.
+### What can visitors actually do in the Pendulum Wave Polyrhythm Audio Lab?
+Visitors press Play to start the pendulum wave and hear each bob crossing the center meridian trigger a pitched note. They can scrub the Cycle Phase Scrubber from 0% to 100%, jump to the 25% Quad Wave, 33% Triple Braid or 50% Double Helix alignment, switch between Wood Marimba, Thumb Kalimba and Glass Celesta, mute individual pendulums, and adjust Trail Persistence and Reverb Shimmer.
 
-### Can I change the scales, timbres and number of pendulums in this audio lab?
-Yes. The Pendulum Wave Polyrhythm Audio Lab template ships with five scales and three timbres, Wood Marimba, Thumb Kalimba and Glass Celesta, and the prompt describes a pendulum count from 8 to 20. Set [DEFAULT_SCALE] to your starting scale and [CYCLE_SPEC] to your cycle note, then ask the agent to adjust the pendulum count or add a scale. The physics formula stays the same.
+### How do I change the musical scales and pendulum count in this audio lab template?
+The Pendulum Wave Polyrhythm Audio Lab ships with five scales: Major Pentatonic, Lydian Dream, Japanese Hirajoshi, Minor 9th and Harmonic Overtone. DEFAULT_SCALE sets the initial tuning, and CYCLE_SPEC carries the default cycle note shown in the interface. The prompt describes a simulation of 8 to 20 pendulums whose frequencies increment linearly, so the count and cycle length are set where the pendulum array is built.
 
-### How do I save and share a favorite pendulum composition?
-The Pendulum Wave Polyrhythm Audio Lab template saves compositions in the browser with localStorage, using [BRAND_SLUG] as the preset prefix. Visitors tune the scale, timbre, pendulum mutes and trail settings, then save the result and recall it later on the same browser. Presets stay on the visitor's device, so there is no account, backend or external API involved.
+### Can I use the Pendulum Wave Polyrhythm Audio Lab for a client project or a commercial release?
+The Pendulum Wave Polyrhythm Audio Lab is a Pro template. Commercial and client use needs Pro, which also gives you the full prompt, the publicly shown brief, stack and variables, and the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Every site is in English.
 
-### Can I use the Pendulum Wave Polyrhythm Audio Lab for a client project or commercial site?
-Commercial and client use of the Pendulum Wave Polyrhythm Audio Lab requires Pro. Pro members see the full prompt and get the demo source code, while the brief, stack and variables are public. Free prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. The site is built in English and the demo builds to static files.
+### How do I save and reload favorite pendulum compositions?
+The Pendulum Wave Polyrhythm Audio Lab stores saved compositions in the browser with localStorage, prefixed by BRAND_SLUG. Visitors build a pattern with the scale, timbre, pendulum toggles and phase settings, then save it as a preset. Because storage is local to the browser, presets do not travel between devices or visitors, and clearing site data removes them.
 
 ### How do I build a pendulum wave polyrhythm audio lab website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add pendulum-wave-polyrhythm-audio-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_SCALE] and [CYCLE_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add pendulum-wave-polyrhythm-audio-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_SCALE] and [CYCLE_SPEC] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Pendulum Wave Polyrhythm Audio Lab website template demo?
-The HarmonicArc — Pendulum Wave & Web Audio Instrument case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The PhaseChime — Polyrhythmic Pendulum & Kalimba Lab case was built by GPT-6.3 Astra in Codex; the HarmonicArc — Pendulum Wave & Web Audio Instrument case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Pendulum Wave Polyrhythm Audio Lab website template use?
 Pendulum Wave Polyrhythm Audio Lab is a single-page website template tailored for music tool and interactive demo, built with React, Tailwind CSS and Vite and tactile sound, canvas animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

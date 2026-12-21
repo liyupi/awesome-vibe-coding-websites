@@ -2,7 +2,7 @@
 
 > Bauhaus-aviation 16:9 hydrogen-electric regional seaplane pitch deck with island-hopping route range SVG and per-seat-mile cost modeler.
 
-<a href="https://vibefather.ai/templates/hydrogen-electric-seaplane-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/hydrogen-electric-seaplane-deck/2ef7fced-8f0c-441d-9a23-cb81beee5df5/webp.634d8e904f.webp" width="100%" alt="Hydrogen Electric Seaplane Deck — Hydrogen Electric Seaplane 16:9 Deck built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/hydrogen-electric-seaplane-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/hydrogen-electric-seaplane-deck/e6a6d46d-c03e-4859-9ad4-10910e757eb6/webp.1977aee2fa.webp" width="100%" alt="Hydrogen Electric Seaplane Deck — Hydrogen Electric Seaplane 16:9 Deck built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/hydrogen-electric-seaplane-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A crisp Bauhaus-aviation 16:9 interactive web presentation deck crafted for zero
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/hydrogen-electric-seaplane-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/hydrogen-electric-seaplane-deck?case=e6a6d46d-c03e-4859-9ad4-10910e757eb6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/hydrogen-electric-seaplane-deck/e6a6d46d-c03e-4859-9ad4-10910e757eb6/shot_desktop.c6fc505fb5.webp" width="100%" alt="Hydrogen Electric Seaplane Deck — CoveWing — Zero-Runway Regional Air Mobility, built by GPT-6.3 Astra in Codex"></a><br>
+<b>CoveWing — Zero-Runway Regional Air Mobility</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/hydrogen-electric-seaplane-deck?case=e6a6d46d-c03e-4859-9ad4-10910e757eb6&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/hydrogen-electric-seaplane-deck?case=2ef7fced-8f0c-441d-9a23-cb81beee5df5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/hydrogen-electric-seaplane-deck/2ef7fced-8f0c-441d-9a23-cb81beee5df5/shot_desktop.a1905d6908.webp" width="100%" alt="Hydrogen Electric Seaplane Deck — Skagerrak Aero — Hydrogen-Electric Seaplanes, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Skagerrak Aero — Hydrogen-Electric Seaplanes</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A hydrogen aviation startup: set BRAND to your company, AIRCRAFT_SPEC to your seating and range, and swap the corridor presets for the archipelagos you plan to serve.
-- A coastal island ferry operator: keep the route map but rewrite the cost modeler to compare your ferry timetable against a seaplane shuttle on time saved.
-- A port infrastructure fund: replace the raise badge with your infrastructure brief and turn the dock turnaround metric into your terminal and charging investment case.
-- A regional airline exploring zero-emission fleets: set the passenger load range to your cabin size and rewrite the propulsion blueprint labels for your chosen powertrain.
+- A coastal island commuter airline: set BRAND to your carrier, point the route explorer at your real archipelago corridors and adjust DOCK_METRIC to your harbor turnaround times.
+- A port infrastructure fund: replace RAISE_BADGE with your fund round and rewrite the cost modeler slides around dock electrification and liquid hydrogen storage rather than aircraft range.
+- A climate aviation startup founder: set AIRCRAFT_SPEC to your prototype's seating, range and emissions line, then swap the propulsion blueprint notes for your own powertrain layout.
+- A regional tourism operator: reframe the ferry time-saved slide around guest transfers between islands and set BRAND_SLUG so the partner email matches your booking domain.
 
 ## FAQ
 
-### What slides and interactive sections are in the Hydrogen Electric Seaplane Deck?
-The Hydrogen Electric Seaplane Deck is a 10-slide 16:9 web presentation for zero-emission regional seaplane makers. It includes an Archipelago Island-Hopping Route & Dock Turnaround Map SVG where you switch coastal corridors and set Passenger Load from 6 to 19 pax, an orthographic Twin-Float Wing-Strut Propulsion Blueprint SVG, and a live Per-Seat-Mile Operating Cost vs Jet-A Turboprop modeler.
+### What slides and interactive parts are in the Hydrogen Electric Seaplane Deck template?
+The Hydrogen Electric Seaplane Deck template is a 10-slide 16:9 presentation. It includes an Archipelago Island-Hopping Route and Dock Turnaround Map SVG on Slide 04, where you switch corridors such as Nordic Fjord Network, Aegean Island Arc and Pacific Northwest Sound, plus an orthographic Twin-Float Wing-Strut Propulsion Blueprint SVG and a live Per-Seat-Mile Operating Cost vs Jet-A Turboprop Modeler. Keyboard controls cover arrows, Space, G for the grid and N for presenter notes.
 
-### How do the route map and per-seat-mile cost modeler actually work?
-On Slide 04 you choose a coastal corridor such as Nordic Fjord Network, Aegean Island Arc or Pacific Northwest Sound, then adjust Passenger Load between 6 and 19 pax. The Hydrogen Electric Seaplane Deck live-plots Cruising Range in km, the 12-Minute Liquid-H₂ Dock Turnaround and Time Saved vs Ferry. The per-seat-mile modeler compares direct operating cost against a Jet-A turboprop.
+### How does the per-seat-mile operating cost modeler work in this pitch deck?
+The Per-Seat-Mile Operating Cost vs Jet-A Turboprop Modeler in the Hydrogen Electric Seaplane Deck compares your hydrogen-electric aircraft against an aging Jet-A turboprop. In the route explorer you adjust Passenger Load from 6 to 19 pax and switch coastal corridors, and the deck live-plots cruising range in km, the 12-Minute Liquid-H2 Dock Turnaround and Time Saved vs Ferry. The cost comparison uses the figures written in your content file, so replace the sample numbers with your own.
 
-### Can I present the Hydrogen Electric Seaplane Deck full screen to investors?
-Yes. The Hydrogen Electric Seaplane Deck locks into a strict 16:9 stage built for a 1440x900 desktop viewport with no overflow. Left and Right arrows, Space, Home and End move between slides, G opens the Slide Overview Grid and N shows Presenter Notes. On a 390x844 phone the same slides stack vertically for reading rather than presenting.
+### How do I change the brand name, aircraft spec and raise badge in the seaplane deck?
+The Hydrogen Electric Seaplane Deck template is driven by five variables: BRAND, BRAND_SLUG, DOCK_METRIC, RAISE_BADGE and AIRCRAFT_SPEC. Set BRAND to your seaplane company, BRAND_SLUG to your domain handle for the aviation partner email, AIRCRAFT_SPEC to your seating, range and emissions line, RAISE_BADGE to your round, and DOCK_METRIC to your harbor turnaround and noise figure. Keep all copy in one content file so every headline and label swaps at once.
 
-### How do I adapt the Hydrogen Electric Seaplane Deck for my own seaplane startup?
-The Hydrogen Electric Seaplane Deck is driven by four text variables: BRAND for your company name, AIRCRAFT_SPEC for seating, range and emissions, RAISE_BADGE for your investment round, and DOCK_METRIC for your harbor turnaround and noise figures. Set them in the content file, then rewrite every headline, paragraph and label so the copy matches your aircraft and numbers.
+### Can I use the Hydrogen Electric Seaplane Deck for a client pitch or an investor raise?
+The Hydrogen Electric Seaplane Deck template is a Pro template. Commercial and client use needs Pro, and Pro members get the full prompt plus the source code of the demos. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, so you can read the structure before you commit to adapting it for a client.
 
-### Can I use the Hydrogen Electric Seaplane Deck for a client pitch?
-Commercial and client use of the Hydrogen Electric Seaplane Deck needs Pro. Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the source code of the demos. Free prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
+### How do I present the seaplane deck full screen and move between slides?
+The Hydrogen Electric Seaplane Deck template locks into a strict 16:9 stage with no overflow at desktop size. Use Left and Right arrows or Space to move between slides, Home and End to jump to the first or last slide, G to open the Slide Overview Grid, and N to show presenter notes. On a phone the slides stack vertically, so the deck reads as a scrolling page rather than a full-screen presentation.
 
 ### How do I build a hydrogen electric seaplane deck template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add hydrogen-electric-seaplane-deck, replace [BRAND], [BRAND_SLUG], [AIRCRAFT_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add hydrogen-electric-seaplane-deck, replace [BRAND], [BRAND_SLUG], [AIRCRAFT_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Hydrogen Electric Seaplane Deck template demo?
-The Skagerrak Aero — Hydrogen-Electric Seaplanes case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The CoveWing — Zero-Runway Regional Air Mobility case was built by GPT-6.3 Astra in Codex; the Skagerrak Aero — Hydrogen-Electric Seaplanes case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Hydrogen Electric Seaplane Deck template use?
 Hydrogen Electric Seaplane Deck is a single-page website template tailored for pitch deck and investor, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

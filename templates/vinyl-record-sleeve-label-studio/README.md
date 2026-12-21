@@ -2,7 +2,7 @@
 
 > 12-inch vinyl LP sleeve, Japanese obi-strip & center label studio with 6 cover archetypes, spinning disc peek, and 2x PNG export.
 
-<a href="https://vibefather.ai/templates/vinyl-record-sleeve-label-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/vinyl-record-sleeve-label-studio/e1212163-5396-431c-b7f6-0d7a0a6ee8c9/webp.d34be662d6.webp" width="100%" alt="Vinyl Record Sleeve Label Studio — 12-Inch Vinyl LP Sleeve &amp; Obi Label Studio built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/vinyl-record-sleeve-label-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/vinyl-record-sleeve-label-studio/cb3e81ff-3a11-43d1-b63d-3ecd27194a58/webp.6a1b3d8a3b.webp" width="100%" alt="Vinyl Record Sleeve Label Studio — 12-Inch Vinyl LP Sleeve &amp; Obi Label Studio built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/vinyl-record-sleeve-label-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A tactile 12-inch vinyl LP record cover, Japanese obi-strip, and center disc lab
 | Effects | Export PNG, Interactive Controls |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/vinyl-record-sleeve-label-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/vinyl-record-sleeve-label-studio?case=cb3e81ff-3a11-43d1-b63d-3ecd27194a58&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/vinyl-record-sleeve-label-studio/cb3e81ff-3a11-43d1-b63d-3ecd27194a58/shot_desktop.64c9bbf745.webp" width="100%" alt="Vinyl Record Sleeve Label Studio — WaxCraft — Record Cover &amp; Label Designer, built by GPT-6.3 Astra in Codex"></a><br>
+<b>WaxCraft — Record Cover &amp; Label Designer</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/vinyl-record-sleeve-label-studio?case=cb3e81ff-3a11-43d1-b63d-3ecd27194a58&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/vinyl-record-sleeve-label-studio?case=e1212163-5396-431c-b7f6-0d7a0a6ee8c9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/vinyl-record-sleeve-label-studio/e1212163-5396-431c-b7f6-0d7a0a6ee8c9/shot_desktop.d5f3f42f13.webp" width="100%" alt="Vinyl Record Sleeve Label Studio — GroovePress — 12&quot; Vinyl Sleeve &amp; Obi Studio, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>GroovePress — 12&quot; Vinyl Sleeve &amp; Obi Studio</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For a jazz trio: set [BRAND] to your pressing name, [DEFAULT_ALBUM] to the record you are releasing, and keep the Mid-Century Jazz Offset archetype with the obi strip on.
-- For an electronic label: use the Risograph Duotone or Ambient Gradient Mesh cover, swap the back sleeve credits for remix and mastering notes, and export the center label for each pressing.
-- For a playlist curator: set [DEFAULT_ARTIST] to your handle, rename the tracklist to your mix sequence, and export the square sleeve as cover art for streaming and social posts.
-- For a graphic designer pitching sleeve work: duplicate the studio per client, change the palette to their brand colors, and export front, back and label PNGs as a three-view concept deck.
+- An independent jazz label: set BRAND to the label name, CATALOG_NO to your pressing code, and preload DEFAULT_ALBUM and DEFAULT_ARTIST with the next release so the studio opens on it.
+- A DJ or electronic producer: keep the Risograph Duotone and Ambient Gradient Mesh archetypes, replace the preloaded tracklist with your EP's running order, and export the center label for a 12-inch single.
+- A graphic designer pitching sleeve artwork: rename BRAND to your studio, raise the ring wear and grain sliders for a tactile proof, and send the 2x PNG exports of front, back and label in one set.
+- A playlist curator turning a mix into a physical object: set DEFAULT_ALBUM to the mix title, use the Japanese Obi Monograph archetype for the obi strip, and list the tracklist on the back sleeve view.
 
 ## FAQ
 
-### What does the Vinyl Record Sleeve Label Studio template actually make?
-The Vinyl Record Sleeve Label Studio template builds a single-page tool for designing 12-inch vinyl LP artwork. It covers a front sleeve with an optional Japanese obi strip, a back sleeve with tracklist and liner credits, and a center 33 RPM disc label, which you can download as 2x square PNGs at 2000×2000 px. Everything runs offline in the browser with no backend.
+### How do I design a vinyl record sleeve and center label with an AI coding agent?
+The Vinyl Record Sleeve Label Studio template gives an AI coding agent a full brief: a 12-inch sleeve, a Japanese obi strip and a 33 RPM center label, with six procedural cover archetypes and a three-view stage switcher. You set BRAND, DEFAULT_ARTIST, DEFAULT_ALBUM and CATALOG_NO, then edit the artist, album, catalog and tracklist fields in the studio itself.
 
-### How do I design a record sleeve and center label for my own release?
-Open the Vinyl Record Sleeve Label Studio template, enter your artist name, album title and catalog code, then paste your tracklist into the back sleeve editor. Choose one of the six cover archetypes, adjust the cardboard ring-wear and grain sliders for print texture, and toggle the obi strip on or off. Use the 3-View Stage Switcher to check front, back and label before exporting.
+### What are the six vinyl cover archetypes in the Vinyl Record Sleeve Label Studio template?
+The Vinyl Record Sleeve Label Studio template includes Mid-Century Jazz Offset, Japanese Obi Monograph, Swiss Geometric Minimal, Risograph Duotone, Ambient Gradient Mesh and Brutalist Press Catalog. Each archetype restyles the front sleeve, back tracklist and center disc label in the studio's archival cream, deep vinyl ink, jazz cobalt, obi vermilion and ochre gold palette, so you can move between a jazz pressing look and a Swiss or brutalist one without rebuilding the layout.
 
-### Can I export the vinyl artwork as a PNG for printing?
-The Vinyl Record Sleeve Label Studio template exports genuine offline PNG files at 2x resolution, 2000×2000 px square, using HTML5 Canvas. The export renders whichever view is active, so switch to the front sleeve, back sleeve or center label first and export each one you need. Downloads are prefixed with the brand slug, which you set in the content file.
+### Can I export a print-ready PNG of my record cover from this studio?
+The Vinyl Record Sleeve Label Studio template exports a 2000 by 2000 pixel square PNG at 2x resolution using an offline HTML5 Canvas engine. The export matches whichever view is active, so you can download the front 12-inch sleeve with its optional obi strip and ring wear, the back tracklist sleeve, or the circular center label. Files are named with the BRAND_SLUG prefix you set.
 
-### What are the six cover archetypes, and can I change the colors?
-The six procedural cover archetypes are Mid-Century Jazz Offset, Japanese Obi Monograph, Swiss Geometric Minimal, Risograph Duotone, Ambient Gradient Mesh and Brutalist Press Catalog. They are painted in Archival Sleeve Cream, Deep Vinyl Ink, Jazz Cobalt, Obi Vermilion and Ochre Gold. Changing those palette values in the content file recolors the sleeve, obi strip and label together.
+### How do I add a Japanese obi strip and vintage ring wear to the record sleeve?
+The Vinyl Record Sleeve Label Studio template has a toggleable vertical Japanese and English obi strip plus sliders for cardboard ring wear and grain. Turn the obi on to get the vertical strip along the sleeve edge, then raise the ring wear and grain sliders to add the archival cardboard texture. Both effects are rendered into the exported PNG, so the print file keeps the same worn look.
 
-### Can I use the Vinyl Record Sleeve Label Studio template for client artwork?
-The Vinyl Record Sleeve Label Studio template is a Pro template, and commercial or client use requires Pro. Pro members see the full prompt, the stack and the variables publicly, and get the demo source code. Free template prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0.
+### Can I use the Vinyl Record Sleeve Label Studio template for a client's album artwork?
+Commercial and client work with the Vinyl Record Sleeve Label Studio template needs Pro, because the template is a Pro one: its brief, stack and variables are public and the full prompt plus demo source code come to Pro members. Free templates' prompts and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0. For a client release, set BRAND and CATALOG_NO to their label details before exporting.
 
 ### How do I build a vinyl record sleeve label studio website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add vinyl-record-sleeve-label-studio, replace [BRAND], [BRAND_SLUG], [DEFAULT_ARTIST] and [DEFAULT_ALBUM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add vinyl-record-sleeve-label-studio, replace [BRAND], [BRAND_SLUG], [DEFAULT_ARTIST] and [DEFAULT_ALBUM] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Vinyl Record Sleeve Label Studio website template demo?
-The GroovePress — 12" Vinyl Sleeve & Obi Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The WaxCraft — Record Cover & Label Designer case was built by GPT-6.3 Astra in Codex; the GroovePress — 12" Vinyl Sleeve & Obi Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Vinyl Record Sleeve Label Studio website template use?
 Vinyl Record Sleeve Label Studio is a single-page website template tailored for music cover and graphic design, built with Canvas, React, Tailwind CSS and Vite and export png and interactive controls. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

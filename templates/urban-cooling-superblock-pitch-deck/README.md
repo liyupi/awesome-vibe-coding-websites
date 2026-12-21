@@ -2,7 +2,7 @@
 
 > Scandinavian daylight 16:9 pedestrian superblock masterplan deck with interactive canopy heat-island SVG slider and CAPEX payback model.
 
-<a href="https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/urban-cooling-superblock-pitch-deck/2b50c774-833f-469a-9e23-9537ca48f70f/webp.58ba4bba56.webp" width="100%" alt="Urban Cooling Superblock Pitch Deck — Urban Cooling Superblock 16:9 Pitch Deck built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/urban-cooling-superblock-pitch-deck/2998947d-8b75-490a-b782-c288f3ab0b74/webp.353964e959.webp" width="100%" alt="Urban Cooling Superblock Pitch Deck — Urban Cooling Superblock 16:9 Pitch Deck built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A luminous Scandinavian civic-architecture 16:9 interactive web presentation dec
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?case=2998947d-8b75-490a-b782-c288f3ab0b74&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/urban-cooling-superblock-pitch-deck/2998947d-8b75-490a-b782-c288f3ab0b74/shot_desktop.43defe88ca.webp" width="100%" alt="Urban Cooling Superblock Pitch Deck — Solgata Civic — Pedestrian Cooling District Deck, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Solgata Civic — Pedestrian Cooling District Deck</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?case=2998947d-8b75-490a-b782-c288f3ab0b74&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?case=2b50c774-833f-469a-9e23-9537ca48f70f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/urban-cooling-superblock-pitch-deck/2b50c774-833f-469a-9e23-9537ca48f70f/shot_desktop.e4c991237b.webp" width="100%" alt="Urban Cooling Superblock Pitch Deck — NordPlan — Urban Cooling Superblock Masterplan, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>NordPlan — Urban Cooling Superblock Masterplan</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A city climate office: set BRAND to your municipality, DISTRICT_SPEC to your pilot blocks and CLIMATE_GOAL to your heat target, then rebuild Slide 04 around your street section.
-- An urban design studio pitching a green bond: swap the CAPEX modeler assumptions for your project costs and link the footer credit to your practice site.
-- A pedestrian-district development trust: change PLAN_EDITION to your masterplan edition and rewrite the retail footfall slide for your high street tenants.
-- A landscape architecture firm: keep the canopy and permeable paving sliders, replace the car-lane control with your own street intervention and update the cooling metrics.
+- A municipal climate office: set BRAND to your city department, DISTRICT_SPEC to your pilot block and CLIMATE_GOAL to your own cooling and stormwater targets.
+- A landscape architecture studio: keep the canopy and paving sliders, then rewrite the street section labels for your planting palette and paving specification.
+- A green bond underwriter pitch: leave the CAPEX payback modeler in place and change the retail footfall assumptions to your district's ground-floor vacancy data.
+- A pedestrian-district development trust: use the 3x3 superblock plan to show the traffic-calming phasing and set PLAN_EDITION to your consultation round.
 
 ## FAQ
 
-### How does the interactive heat-island simulator on Slide 04 work?
-The Urban Cooling Superblock Pitch Deck's Slide 04 Street-Section Cross-Cut lets you drag three controls: Tree Canopy Coverage from 10% to 65%, Permeable Stone Paving from 15% to 85%, and Car-Lane Reallocation. The street-section drawing redraws live and computes a Summer Surface °C Drop, Stormwater Retention percentage and Ambient Street Noise in dBA, so you can show a committee the effect of each change during the presentation.
+### What can I change in the interactive heat-island simulator on the Urban Cooling Superblock Pitch Deck?
+The Street-Section Cross-Cut & Urban Heat-Island Simulator on slide 04 lets you drag three controls: Tree Canopy Coverage from 10% to 65%, Permeable Stone Paving from 15% to 85%, and Car-Lane Reallocation. Each drag redraws the street section and recalculates Summer Surface °C Drop, Stormwater Retention and Ambient Street Noise in dBA, so a committee can see the effect of a design choice as they change it.
 
-### Can I use this pitch deck for a real municipal client or a paid urban design project?
-The Urban Cooling Superblock Pitch Deck is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demo, which you can rebrand for a city, a development trust or a design studio. The free DESIGN.md and free templates' prompts are for personal, non-commercial use only.
+### How does the CAPEX and payback modeler work in the Urban Cooling Superblock Pitch Deck?
+The Municipal Superblock CAPEX, Retail Footfall Lift & 10-Year Payback Modeler is a live interactive chart inside the deck. You adjust the inputs and it recalculates the capital cost, the expected lift in ground-floor retail footfall and the payback across a 10-year horizon. It runs entirely in the browser with no backend, so the numbers update as you present and nothing needs a server.
 
-### How do I change the brand name, district figures and climate goal in the deck?
-The Urban Cooling Superblock Pitch Deck uses variables for the studio name, domain handle, district footprint, climate goal and plan edition. Set BRAND to your practice, DISTRICT_SPEC to your site summary, CLIMATE_GOAL to your cooling target and PLAN_EDITION to your masterplan header, then rewrite every headline and paragraph that quotes the defaults so the copy matches your numbers.
+### How do I present the Urban Cooling Superblock Pitch Deck in a meeting without a mouse?
+The deck locks into a strict 16:9 stage with keyboard navigation: Left and Right arrows move between slides, Space advances, Home and End jump to the first and last slide, G opens the slide overview grid and N shows presenter notes. On a 390x844 phone the slides stack vertically instead, so the same deck reads cleanly when someone opens it on mobile.
 
-### Which keys move between slides and how do I open the slide grid or presenter notes?
-The Urban Cooling Superblock Pitch Deck runs in a strict 16:9 stage with keyboard navigation: Left and Right arrows move between slides, Space advances, and Home and End jump to the first and last slide. Press G for the slide overview grid and N for presenter notes, which helps when you are presenting the heat-island simulator and CAPEX modeler live.
+### Can I rebrand the Urban Cooling Superblock Pitch Deck for my own studio and district?
+Yes. Five variables carry the identity: BRAND for the studio name, BRAND_SLUG for the lowercase domain handle used in the civic inquiry email, DISTRICT_SPEC for the district footprint on the cover, CLIMATE_GOAL for the headline cooling target and PLAN_EDITION for the masterplan header pill. The prompt keeps all copy in one content file, so you swap those values and rewrite the headlines and labels to match.
 
-### What does the CAPEX and retail footfall payback modeler show, and can I put in my own costs?
-The Municipal Superblock CAPEX, Retail Footfall Lift and 10-Year Payback Modeler is a live interactive slide that ties construction cost, ground-floor retail uplift and payback across ten years. You can replace the default assumptions with your project's figures in the content file so the modeler reflects your district's capex and expected footfall rather than the sample superblock.
+### Who is the Urban Cooling Superblock Pitch Deck template written for?
+The Urban Cooling Superblock Pitch Deck is built for urban design studios, municipal climate teams and pedestrian-district development trusts presenting to mayors, design committees and green bond underwriters. It argues the case for converting interior car lanes into shaded permeable pedestrian plazas, pairing a 3x3 superblock traffic-calming plan with cooling, stormwater and retail metrics in a sunlit Nordic visual style.
 
 ### How do I build an urban cooling superblock pitch deck template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add urban-cooling-superblock-pitch-deck, replace [BRAND], [BRAND_SLUG], [DISTRICT_SPEC] and [CLIMATE_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add urban-cooling-superblock-pitch-deck, replace [BRAND], [BRAND_SLUG], [DISTRICT_SPEC] and [CLIMATE_GOAL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Urban Cooling Superblock Pitch Deck template demo?
-The NordPlan — Urban Cooling Superblock Masterplan case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The Solgata Civic — Pedestrian Cooling District Deck case was built by GPT-6.3 Astra in Codex; the NordPlan — Urban Cooling Superblock Masterplan case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Urban Cooling Superblock Pitch Deck template use?
 Urban Cooling Superblock Pitch Deck is a single-page website template tailored for pitch deck and architecture, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

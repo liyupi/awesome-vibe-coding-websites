@@ -2,7 +2,7 @@
 
 > Visual node-graph GLSL shader compiler and Three.js 3D material IDE with 20+ procedural nodes, live code and 2K texture/GLSL export.
 
-<a href="https://vibefather.ai/templates/node-based-webgl-shader-graph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/node-based-webgl-shader-graph-lab/14c423d7-00cf-46ad-be34-5684afdfffa4/webp.4b6d2addd3.webp" width="100%" alt="Node-Based WebGL Shader Graph Lab — Visual GLSL Node Graph &amp; 3D Shader IDE built by GLM-5.4"></a>
+<a href="https://vibefather.ai/templates/node-based-webgl-shader-graph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/node-based-webgl-shader-graph-lab/492d58cc-dc35-437c-9f3e-54b0ca038358/webp.07c4839127.webp" width="100%" alt="Node-Based WebGL Shader Graph Lab — Visual GLSL Node Graph &amp; 3D Shader IDE built by GPT-6.3 Astra and GLM-5.4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/node-based-webgl-shader-graph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A browser-native visual shader authoring studio and real-time GLSL node-graph co
 | Effects | 3D / WebGL, Generative / Canvas, Drag & Physics |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/node-based-webgl-shader-graph-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/node-based-webgl-shader-graph-lab?case=492d58cc-dc35-437c-9f3e-54b0ca038358&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/node-based-webgl-shader-graph-lab/492d58cc-dc35-437c-9f3e-54b0ca038358/shot_desktop.fe546093cb.webp" width="100%" alt="Node-Based WebGL Shader Graph Lab — LuminaNode — Bioluminescent Voronoi, built by GPT-6.3 Astra in Codex"></a><br>
+<b>LuminaNode — Bioluminescent Voronoi</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/node-based-webgl-shader-graph-lab?case=492d58cc-dc35-437c-9f3e-54b0ca038358&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/node-based-webgl-shader-graph-lab?case=14c423d7-00cf-46ad-be34-5684afdfffa4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/node-based-webgl-shader-graph-lab/14c423d7-00cf-46ad-be34-5684afdfffa4/shot_desktop.6ac3ad9a0b.webp" width="100%" alt="Node-Based WebGL Shader Graph Lab — PrismGraph — Iridescent Domain Warp, built by GLM-5.4 in ZCode"></a><br>
 <b>PrismGraph — Iridescent Domain Warp</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A game studio's material library: set the brand to your studio, load the Anodized Brushed Titanium graph as the default, and export shaders into your engine.
-- A creative coding course: use the live GLSL drawer and six museum presets to teach node graphs, starting students on the Iridescent Domain Warp graph.
-- A technical artist's portfolio: keep the dark terminal styling, swap the six presets for your own material studies, and link the export buttons to downloadable shaders.
-- An interactive agency pitching WebGL work: rebrand as your studio, set the target API badge to your pipeline, and present the 2K texture bake as a deliverable.
+- A shader tooling startup: set BRAND to your studio name, SHADER_NAME to your flagship material, and TARGET_API to the engine your customers ship in.
+- A university graphics course: keep the six presets as teaching examples, use the live GLSL drawer to show students how each node compiles, and export graphs as exercises.
+- A game studio's material library: rename presets after your art direction, bake textures at your target EXPORT_RES, and export ShaderMaterial files for the team.
+- An interactive design agency: rebrand the top bar, load a client-specific graph as the default SHADER_NAME, and show the orbiting 3D preview during pitches.
 
 ## FAQ
 
-### What can I actually do with the Node-Based WebGL Shader Graph Lab template?
-The Node-Based WebGL Shader Graph Lab template is a browser-based shader authoring studio. You wire typed procedural nodes like Simplex Noise, Voronoi Cells, FBM, Domain Warping and Color Ramps on an infinite Bezier canvas, and a topological compiler emits GLSL fragment code that renders live on a Three.js preview mesh. You can switch between six preset graphs, inspect the generated GLSL, and export shaders, textures or graphs.
+### What can I actually do inside the Node-Based WebGL Shader Graph Lab template?
+The Node-Based WebGL Shader Graph Lab template is a browser shader authoring studio. You wire over 20 typed procedural nodes such as Simplex Noise, Voronoi Cells, FBM, Domain Warp, Fresnel and Color Ramps on a pan-and-zoom node canvas, and the compiler emits real GLSL fragment code that renders live on a Three.js mesh. It includes six preset material graphs, a live GLSL drawer, 50-step undo and redo, and exports.
 
 ### How do I export a shader or texture from the shader graph lab?
-The Node-Based WebGL Shader Graph Lab template includes four offline exports: a raw GLSL fragment file, a ready-to-drop Three.js ShaderMaterial TypeScript file, a 2048×2048 PNG texture baked through an offscreen WebGL render target, and a JSON graph you can save and reload. Exports run in the browser with no backend, so you can take the compiled shader into your own Three.js project.
+The Node-Based WebGL Shader Graph Lab template exports four ways: a raw GLSL fragment shader file, a ready-to-drop Three.js ShaderMaterial TypeScript file, a 2K PNG texture baked through an offscreen WebGL render target, and a JSON graph you can save and reload. The texture resolution label comes from the EXPORT_RES variable, which defaults to a 2048 by 2048 tiled bake.
 
-### How do I add my own procedural nodes to the shader graph?
-The Node-Based WebGL Shader Graph Lab template defines its node types in a registry that pairs each node with port types and a GLSL template. To add one, extend that registry with the new node's inputs, outputs and GLSL function, then reuse the compiler's type auto-casting between float and vec3. The compiler rejects cycles and extracts uniforms, so new nodes appear in the palette and compile like the built-in ones.
+### What do the BRAND, SHADER_NAME, TARGET_API and EXPORT_RES variables change?
+In the Node-Based WebGL Shader Graph Lab template, BRAND sets the shader studio name shown across the interface, SHADER_NAME sets the default graph title and the preset the studio opens on, TARGET_API sets the target graphics API badge, and EXPORT_RES sets the baked texture resolution label. Change all four to match your studio, then rewrite the surrounding headlines and labels to fit.
 
-### Can I use the shader graph lab for client work or commercial projects?
-The Node-Based WebGL Shader Graph Lab template is a Pro template. Pro membership covers commercial and client use and includes the source code of the demo, alongside the public brief, stack and variables. Free templates on VibeFather are for personal, non-commercial use under CC BY-NC 4.0, so agency or studio projects need Pro before you ship.
+### Can I use the shader graph lab for client work or a commercial product?
+Commercial and client use of the Node-Based WebGL Shader Graph Lab template needs Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use, while Pro templates show the brief, stack and variables publicly and give Pro members the full prompt plus the source code of the demos. The demos were built by GLM-5.4 in ZCode and GPT-6.3 Astra in Codex.
 
-### How do I rebrand the shader studio for my own graphics tool?
-The Node-Based WebGL Shader Graph Lab template uses variables for the studio name, the default shader title, the target API label and the texture bake resolution. Set the brand to your studio, choose which preset loads first, and update the target API badge to match your renderer. The prompt asks you to rewrite every headline and label for your values while keeping layout, colors and motion.
+### Which AI coding agent should I use to rebuild this shader IDE?
+The Node-Based WebGL Shader Graph Lab demos were built by GLM-5.4 in ZCode and GPT-6.3 Astra in Codex, and the published prompt works with any capable AI coding agent, including Claude Code, Cursor and Windsurf. The prompt names the stack, the node types, the GLSL library functions and the export formats, so the agent has enough detail to produce a working compiler rather than a static mockup.
 
 ### How do I build a Node-Based WebGL shader graph lab website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add node-based-webgl-shader-graph-lab, replace [BRAND], [SHADER_NAME], [TARGET_API] and [EXPORT_RES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add node-based-webgl-shader-graph-lab, replace [BRAND], [SHADER_NAME], [TARGET_API] and [EXPORT_RES] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Node-Based WebGL Shader Graph Lab website template demo?
-The PrismGraph — Iridescent Domain Warp case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added.
+The LuminaNode — Bioluminescent Voronoi case was built by GPT-6.3 Astra in Codex; the PrismGraph — Iridescent Domain Warp case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Node-Based WebGL Shader Graph Lab website template use?
 Node-Based WebGL Shader Graph Lab is a single-page website template tailored for showcasing work and teaching & explaining, built with React, Tailwind CSS and Three.js and 3d / webgl, generative / canvas and drag & physics. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

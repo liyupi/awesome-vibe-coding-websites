@@ -2,7 +2,7 @@
 
 > Museum-linen 16:9 architecture monograph publisher catalog deck with interactive Swiss binding & paper GSM spec SVG and print-run model.
 
-<a href="https://vibefather.ai/templates/architecture-book-publisher-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/architecture-book-publisher-deck/b08fc295-053b-4aa7-9f55-105514817656/webp.b54bff18b6.webp" width="100%" alt="Architecture Book Publisher Deck — Architecture Book Publisher 16:9 Deck built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/architecture-book-publisher-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/architecture-book-publisher-deck/9a62998f-8fd6-405b-a419-239217223257/webp.d713151631.webp" width="100%" alt="Architecture Book Publisher Deck — Architecture Book Publisher 16:9 Deck built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/architecture-book-publisher-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A refined museum-monograph 16:9 interactive web presentation deck crafted for in
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/architecture-book-publisher-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/architecture-book-publisher-deck?case=9a62998f-8fd6-405b-a419-239217223257&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/architecture-book-publisher-deck/9a62998f-8fd6-405b-a419-239217223257/shot_desktop.9cf86e4869.webp" width="100%" alt="Architecture Book Publisher Deck — Folio Nord — Independent Art &amp; Architecture Press, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Folio Nord — Independent Art &amp; Architecture Press</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/architecture-book-publisher-deck?case=9a62998f-8fd6-405b-a419-239217223257&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/architecture-book-publisher-deck?case=b08fc295-053b-4aa7-9f55-105514817656&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/architecture-book-publisher-deck/b08fc295-053b-4aa7-9f55-105514817656/shot_desktop.5a6ee6cf61.webp" width="100%" alt="Architecture Book Publisher Deck — Quarto &amp; Spine — Architectural Monograph Press, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Quarto &amp; Spine — Architectural Monograph Press</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An independent art-press imprint: set [BRAND] to your press, swap the seasonal monograph spreads for your own titles and point the pre-order modeler at your collector tier.
-- A museum bookstore buyer pitch: keep the binding visualizer, set [DIST_BADGE] to the shops you already supply and replace the print-run figures with the edition you are quoting.
-- An architectural studio commissioning a monograph: change [PRINT_CRAFT] to your trim and paper, and use the spine-width readout to settle page count before signing off.
-- A photography or design book publisher: keep the deck structure, replace the architecture spreads with your own catalog images and set [SEASON_LIST] to your list name.
+- A university architecture press: set BRAND to the imprint, SEASON_LIST to the current catalog and PRINT_CRAFT to your offset specification, then swap the monograph spreads for your own titles.
+- A museum bookstore buyer pitch: keep the binding visualizer, set DIST_BADGE to the shops you already supply and rewrite the print-run modeler around your edition sizes and patron pre-orders.
+- A photography or art-book imprint: change BRAND and the palette references in the copy, replace the architecture monograph cards with your own titles and keep the same binding and paper spec slide.
+- An independent publisher raising patron support: use the collector edition pre-order modeler to show unit economics, and set BRAND_SLUG so the trade catalog contact email matches your domain.
 
 ## FAQ
 
-### How does the interactive Swiss binding and paper GSM visualizer work in this architecture book publisher deck?
-Slide 04 of the Architecture Book Publisher Deck is a Swiss Lay-Flat Binding & Offset Paper GSM Spec Visualizer. You toggle between Exposed Smyth-Sewn, Quarter-Cloth Hardcover and Japanese Stab Binding, then slide Page Count from 160 to 480 pp and Paper Stock from 115 to 170 gsm. The SVG recalculates Spine Width in mm, Book Weight in grams and Lay-Flat Angle so buyers see the physical book change as specs move.
+### What does the Architecture Book Publisher Deck include beyond the slides?
+The Architecture Book Publisher Deck is a 10-slide 16:9 presentation for an independent architecture book publisher. Alongside the slides it carries an interactive Swiss Lay-Flat Binding and Paper GSM visualizer that switches between Exposed Smyth-Sewn, Quarter-Cloth Hardcover and Japanese Stab Binding, curated seasonal monograph spreads, and a live print-run and collector pre-order modeler.
 
-### Can I use the Architecture Book Publisher Deck for a client's publishing catalog or a paid project?
-Commercial and client use of the Architecture Book Publisher Deck requires Pro. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly, while the full prompt and the source code of the demos come with Pro membership. A publisher's seasonal catalog built for a paying client falls under Pro.
+### How does the binding and paper spec visualizer work?
+On Slide 04 of the Architecture Book Publisher Deck you pick a binding style, then slide Page Count between 160 and 480 pp and Paper Stock between 115 and 170 gsm. The SVG recalculates Spine Width in millimetres, Book Weight in grams and Lay-Flat Angle for that combination, so a museum bookstore buyer can see how a thicker paper changes the physical book.
 
-### What is the print-run economics and collector edition pre-order modeler on this deck?
-The Architecture Book Publisher Deck includes a live Offset Print-Run & Patron Pre-Order Margin Modeler. It lets you show unit economics for a physical monograph run alongside a collector edition pre-order tier, so museum bookstore buyers and print-edition patrons see cost, margin and pre-order figures in the deck itself rather than in a separate spreadsheet. You set the numbers in the content file.
+### Can I use the Architecture Book Publisher Deck for a client's press catalog?
+Commercial and client work needs Pro. The Architecture Book Publisher Deck is a Pro template: its brief, stack and variables are public, the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
 
-### How do I change the publisher name, season title and distribution badge in the Architecture Book Publisher Deck?
-Set [BRAND] to your press name, [BRAND_SLUG] to your domain handle for the trade catalog email, [SEASON_LIST] to your catalog season without calendar years, [PRINT_CRAFT] to your core print spec and [DIST_BADGE] to your bookshop reach. Keep all copy in one content file keyed by section, then rewrite every headline, paragraph and label to match your values while keeping the layout and tone.
+### How do I change the publisher name and season in the deck?
+Edit the variables in the content file: BRAND for the press name, BRAND_SLUG for the trade catalog email handle, SEASON_LIST for the seasonal catalog title, PRINT_CRAFT for the print specification subtitle and DIST_BADGE for the bookshop distribution credential. Rewrite the headlines and paragraphs to match your values, keeping the same length and museum-monograph tone.
 
-### Which keys navigate the slides in the Architecture Book Publisher Deck, and is there a grid or presenter view?
-The Architecture Book Publisher Deck supports Left and Right arrows, Space, Home and End for moving between the 10 slides. Press G for the Slide Overview Grid and N for Presenter Notes. On a 390x844 mobile viewport the deck stacks vertically instead of running the fixed 16:9 stage. The keyboard controls suit presenting to museum bookstore buyers from a laptop.
+### How do I move through the slides and present the deck?
+The Architecture Book Publisher Deck runs as a zero-overflow 16:9 stage. Use Left and Right arrows or Space to step through slides, Home and End to jump to the first or last, G to open the slide overview grid and N for presenter notes. On a 390-wide phone the slides stack vertically instead of presenting.
 
 ### How do I build an architecture book publisher deck template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add architecture-book-publisher-deck, replace [BRAND], [BRAND_SLUG], [SEASON_LIST] and [PRINT_CRAFT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add architecture-book-publisher-deck, replace [BRAND], [BRAND_SLUG], [SEASON_LIST] and [PRINT_CRAFT] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Architecture Book Publisher Deck template demo?
-The Quarto & Spine — Architectural Monograph Press case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The Folio Nord — Independent Art & Architecture Press case was built by GPT-6.3 Astra in Codex; the Quarto & Spine — Architectural Monograph Press case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Architecture Book Publisher Deck template use?
 Architecture Book Publisher Deck is a single-page website template tailored for pitch deck and publishing, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

@@ -1,0 +1,37 @@
+# 3D Christmas Toy Factory Assembly
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+Build a charming, mechanically captivating **Three.js 3D Santa's Toy Workshop & Interactive Conveyor Assembly Line** ('[WORKSHOP_TITLE]') crafting a special Golden-Tag Gift Crate for [RECIPIENT_NAME] signed by [SENDER_NAME] with dispatch note '[TOY_NOTE]'. Styled like a warm Pixar-meets-vintage-clockwork holiday workshop (`#110D10` warm timber factory twilight, `#1E1719` brass-bolted control desk, `#C82632` workshop enamel crimson, `#1C6B4B` toy-paint spruce green, `#EAB950` spinning overhead pulleys & wax-stamp gold, `#38BDF8` frosty skylight moonlight, `#F7F1E5` craft-tag cream), architect 24+ modular TypeScript files: (1) **Isometric Mechanical Workshop Hall & Winding Brass-Oak Conveyor Belt** — warm plank floor, timber rafters supporting rotating belt-driven overhead brass pulley shafts, frosted winter window panes with snow outside, and an elevated looping/L-shaped ribbed conveyor belt with animated rotating steel rollers & live counter display (`Toys Dispatched: 4,218+`); (2) **5 Sculpted 3D Toy Blueprints & 4 Synchronized Mechanical Stations** — procedural miniature 3D `Steam Train`, `Nutcracker`, `Rocking Horse`, `Starlight Robot`, and `Cozy Bear` ride along the belt through: Station 1 `Craft Chute` (dropping raw carved wood toys onto rollers), Station 2 `Color Spray Arch` (puffing colorful mist particles & tinting the toy to the selected paint!), Station 3 `Satin Ribbon Wrapper` (mechanical pincer arms lowering a wrapped festive gift box + bow over the toy!), and Station 4 `Golden Wax-Stamp Press & Sleigh Chute` (vertical pneumatic brass piston thumping down with golden spark burst before sliding the finished gift down the chute into Santa's sleigh crate!); (3) **4 Workshop Cameras Including `Follow Custom Crate Cam`** — `Workshop Isometric Hero`, `Spray & Wrap Station Close-Up`, **`Follow Custom Crate Cam`** (tracks your personalized golden-tagged gift crate through every single mechanical station!), and `Overhead Pulley View`; (4) **Tactile Operator Levers & Custom Gift Dispatch (`#gift=`)** — select `Toy Blueprint`, `Paint Color`, `Wrap Pattern`, `Belt Speed (0.5x–2x)`, and click **`Craft & Dispatch for [RECIPIENT_NAME]!`** to immediately spawn a glowing Golden-Tag special order on the line and copy a `#gift=` link (recipients watch THEIR OWN gift get built, wrapped, stamped & unveiled!!); and (5) **Procedural Workshop Marimba, Gear-Clatter & Pneumatic Stamp Audio + 20s Factory Tour `.webm` & Official North Pole Dispatch Tag PNG Export**!
+
+- Audience: Families, kids, playful teams, mechanical-toy fans, and holiday gift senders who love charming kinetic Rube-Goldberg worlds.
+- Goal: Deliver pure tactile mechanical joy—watching miniature 3D toys get painted, wrapped, stamped, and dispatched down a bustling wooden conveyor line with your friend's name right on the crate.
+- Tone: Playful storybook engineering: warm workshop wood, gleaming spinning brass pulleys, crisp enamel toy colors, cheerful marimba rhythms, and heartfelt delight.
+
+## Stack
+- Framework: Vite 5 + React 18 + TypeScript
+- Styling: Tailwind CSS 3.4
+- Libraries: three (MIT), @types/three (MIT), lucide-react (ISC), @fontsource/fraunces (OFL-1.1), @fontsource/plus-jakarta-sans (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './' and build: { sourcemap: false }. Split three into a dedicated vendor chunk.
+  - Bundle pure-Latin @fontsource/fraunces (600, 700), @fontsource/plus-jakarta-sans (400, 500, 600, 700), and @fontsource/jetbrains-mono (400, 500) locally in src/main.tsx.
+  - Architect 24+ modular TypeScript files across src/factory/ (workshopHall.ts timber factory room, frosty moonlit windows, spinning overhead brass pulley shafts & waiting sleigh bin, conveyorSystem.ts elevated oak-and-brass conveyor track with spinning rollers & smooth item path progress [0..1], toyBlueprints.ts 5 recognizable procedural 3D toys—Steam Train, Nutcracker, Rocking Horse, Starlight Robot & Cozy Bear—plus wrapped ribbon gift boxes with golden recipient tag, assemblyStations.ts animated Craft Chute, Spray Paint Arch with color mist particles, Ribbon Wrapper arms & Pneumatic Golden Wax-Stamp Press with spark burst, factoryEngine.ts Three.js controller with pixelRatio <= 1.5, OrbitControls, 4 cameras including live Follow Custom Crate Cam & 20s tour mode), src/audio/ (factoryAudio.ts Web Audio rhythmic conveyor tick, enamel spray hiss, mechanical wrapper whir, pneumatic wax-stamp thump, sleigh dispatch bell & playful workshop marimba motif + MediaStreamDestination), src/store/ (factoryStore.ts with #gift= encode/decode), src/exporters/ (exportFactory.ts 20s Factory Tour WebM + 2x Official North Pole Dispatch Manifest PNG), and src/components/ (FactoryHeader.tsx, WorkshopViewport.tsx, OperatorBenchDock.tsx, CustomCrateModal.tsx, ExportModal.tsx).
+  - Open immediately in 'Workshop Isometric Hero' with toys actively moving along the conveyor belt through the spray arch, ribbon wrapper, and pneumatic wax-stamp press, live dispatch counter ticking, and a prominent crimson-gold 'Craft Gift for [RECIPIENT_NAME]' action.
+  - Include a rich illustrated Canvas2D fallback when WebGL2 is unavailable, zero console errors, zero calendar years, and zero <a href='./'> links.
+  - Verify thoroughly in Playwright at 1440x900, 1920x1080, 390x844 mobile, and prefers-reduced-motion: switch toy blueprint & paint color, trigger Custom Gift Crate Dispatch in Follow Crate Cam, verify all 4 cameras & belt speed, test #gift= share state, and verify PNG/WebM export modal.
+
+## Variables
+- [WORKSHOP_TITLE] — Toy workshop title (default: "Workshop No. 4"). Invented North Pole toy assembly floor
+- [RECIPIENT_NAME] — Special order recipient (default: "Oliver"). Name stamped on the custom Golden-Tag gift crate
+- [SENDER_NAME] — Chief Elf / sender name (default: "Aunt Clara & Santa's Crew"). Signed on the official dispatch tag
+- [TOY_NOTE] — Dispatch tag message (default: "Built by hand, wrapped in gold, cleared for Christmas Eve sleigh."). Message printed on the dispatch certificate
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/3d-christmas-toy-factory-assembly in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/3d-christmas-toy-factory-assembly?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/3d-christmas-toy-factory-assembly · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

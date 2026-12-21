@@ -2,7 +2,7 @@
 
 > Offline 1024px 2x PNG and vector SVG app icon studio with ceramic/glass/metal lighting, glyph builder, and live Dock & Homescreen view.
 
-<a href="https://vibefather.ai/templates/app-icon-squircle-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/app-icon-squircle-png-studio/2a993048-d592-4022-ac50-39d95a15f78f/webp.e2e2faaa2a.webp" width="100%" alt="App Icon &amp; Squircle PNG Studio — Offline 1024px App Icon Squircle Studio built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/app-icon-squircle-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/app-icon-squircle-png-studio/00479c73-a7f2-4271-b7b9-78bde152ad35/webp.531aa0c87e.webp" width="100%" alt="App Icon &amp; Squircle PNG Studio — Offline 1024px App Icon Squircle Studio built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/app-icon-squircle-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A tactile industrial graphic studio for indie developers, iOS/macOS builders, an
 | Effects | Canvas Export, Live Preview |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/app-icon-squircle-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/app-icon-squircle-png-studio?case=00479c73-a7f2-4271-b7b9-78bde152ad35&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/app-icon-squircle-png-studio/00479c73-a7f2-4271-b7b9-78bde152ad35/shot_desktop.267c6229f1.webp" width="100%" alt="App Icon &amp; Squircle PNG Studio — GlyphForge — Tactile Launcher Icon PNG Studio, built by GPT-6.3 Astra in Codex"></a><br>
+<b>GlyphForge — Tactile Launcher Icon PNG Studio</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/app-icon-squircle-png-studio?case=00479c73-a7f2-4271-b7b9-78bde152ad35&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/app-icon-squircle-png-studio?case=2a993048-d592-4022-ac50-39d95a15f78f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/app-icon-squircle-png-studio/2a993048-d592-4022-ac50-39d95a15f78f/shot_desktop.dfcf6d252e.webp" width="100%" alt="App Icon &amp; Squircle PNG Studio — SquircleCraft — 1024px App Icon &amp; Favicon Studio, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>SquircleCraft — 1024px App Icon &amp; Favicon Studio</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An indie iOS developer: set [BRAND] to your studio name, [DEFAULT_MONOGRAM] to your initials and [BRAND_SLUG] to your handle so exported PNG and SVG files arrive correctly named.
-- A SaaS founder launching a product: load a Swiss Flat material preset, pick a geometric symbol from the 20 vector marks and proof it in the Live Context Proofing Strip before exporting.
-- A browser extension builder: keep the 16px favicon proof on the light and dark wallpaper in view while adjusting inner shadow, then export the standalone SVG for the extension manifest.
-- A product design team: save several material and light-angle variations into localStorage slots, then hand the chosen 1024px PNG and SVG to engineering as the final launcher asset.
+- An indie iOS developer: set BRAND to your app studio, DEFAULT_MONOGRAM to your initials, and pick a material preset so every launcher icon matches your App Store page.
+- A SaaS founder launching a product: set BRAND_SLUG to the product handle, choose a geometric symbol from the twenty marks, and export the 1024px PNG and 16px favicon together.
+- A browser extension builder: keep the Sharp Square and Circle Adaptive masks, set DEFAULT_PRESET to Swiss Flat, and use the 16px Browser Favicon proof to check legibility before export.
+- A product designer serving clients: set EXPORT_SPEC to your delivery spec, save several material variations in the icon slots, and hand over the standalone SVG alongside the PNG.
 
 ## FAQ
 
-### What does the App Icon & Squircle PNG Studio template actually export?
-The App Icon & Squircle PNG Studio template exports a 1024x1024 PNG, a 512x512 PNG and a standalone SVG file, all generated in the browser with no server involved. The SVG and the PNGs come from the same icon renderer, so the vector download and the raster exports match. Exported filenames use the [BRAND_SLUG] variable, so set it to your own handle before you download anything.
+### What does the App Icon & Squircle PNG Studio template actually make?
+The App Icon & Squircle PNG Studio template produces 1024x1024 squircle launcher icons and matching favicons. It combines a superellipse squircle mask engine with five surface materials, a directional light-angle dial, a dual-stop backdrop palette, twenty geometric vector symbols or a 1–2 character monogram, and a live proofing strip showing the icon at Dock, Homescreen and 16px favicon sizes. Exports are client-side 1024x1024 PNG, 512x512 PNG and standalone SVG files.
 
-### How do I make an iOS squircle app icon with AI instead of drawing one by hand?
-Start from the App Icon & Squircle PNG Studio prompt in an AI coding agent and you get a working studio rather than a single image. The squircle mask engine offers iOS Squircle, macOS Tile, Circle Adaptive and Sharp Square shapes, and you pick a material such as Matte Ceramic, Anodized Brushed Metal, Frosted Glass Prism, Deep Obsidian Specular or Swiss Flat, then adjust the light-angle dial and download the 1024px PNG.
+### Can I use the icons I export from this template in a real App Store submission?
+Yes. The App Icon & Squircle PNG Studio template downloads a genuine 1024x1024 PNG and a standalone SVG from your browser, generated client-side with no server round-trip, so the file you save is the file you upload. The template itself is a Pro template: commercial and client use of the prompt and the exported icons needs Pro, while free templates' prompts and every DESIGN.md are for personal, non-commercial use.
 
-### Can I check how my icon looks in the macOS Dock and at favicon size before exporting?
-Yes. The App Icon & Squircle PNG Studio template includes a Live Context Proofing Strip that shows the master 1024px icon next to a macOS Dock preview at 64px, a mobile grid and a 16px browser favicon on both light and dark wallpaper. That lets you catch thin strokes or low-contrast marks at small sizes before you commit to a 1024px PNG or SVG export.
+### How do I change the studio name, default monogram and export badge?
+Set BRAND to your studio name, BRAND_SLUG to your lowercase handle for exported filenames, DEFAULT_MONOGRAM to your 1–2 letters, DEFAULT_PRESET to the material and mark loaded on startup, and EXPORT_SPEC to the capability badge in the top bar. The template keeps copy in one content file, so rewriting headlines, labels and paragraphs for your values stays separate from the layout.
 
-### How do I put my own letters or symbol into the icon?
-The App Icon & Squircle PNG Studio template offers 20 geometric vector symbols or a monogram of one to two characters, with optical padding and inner shadow sliders to position the mark inside the squircle. Set the [DEFAULT_MONOGRAM] variable to your initials so the studio opens on your own mark, then tune the padding until the glyph sits visually centered rather than mathematically centered.
+### Does the App Icon & Squircle PNG Studio template need an internet connection or a backend?
+No. The App Icon & Squircle PNG Studio template is a static Vite and React build with no backend, no server code and no external APIs, so the studio runs offline once loaded. Saved icon variations persist in localStorage in the browser, and the PNG and SVG exports are rendered on the client, which means nothing is uploaded anywhere.
 
-### Does the icon studio save my work between sessions?
-The App Icon & Squircle PNG Studio template keeps saved icon variations in localStorage in your browser, so named slots survive a page reload on the same device. It also ships with 8 one-click curated starter presets, and the [DEFAULT_PRESET] variable sets which one loads on startup. Because storage is local, exports are the way to move an icon to another machine or hand it to a developer.
+### Which AI coding agent should I use to rebuild a squircle icon generator from this prompt?
+The App Icon & Squircle PNG Studio demos were built by Gemini 4 Neon in Antigravity and GPT-6.3 Astra in Codex, and the prompt is written to work with any AI coding agent that can run a Vite project, including Claude Code, Cursor, Windsurf, GitHub Copilot and Gemini CLI. You can also add the template with the VibeFather CLI command and edit the variables from there.
 
 ### How do I build an app icon & squircle PNG studio website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add app-icon-squircle-png-studio, replace [BRAND], [BRAND_SLUG], [DEFAULT_MONOGRAM] and [DEFAULT_PRESET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add app-icon-squircle-png-studio, replace [BRAND], [BRAND_SLUG], [DEFAULT_MONOGRAM] and [DEFAULT_PRESET] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the App Icon & Squircle PNG Studio website template demo?
-The SquircleCraft — 1024px App Icon & Favicon Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The GlyphForge — Tactile Launcher Icon PNG Studio case was built by GPT-6.3 Astra in Codex; the SquircleCraft — 1024px App Icon & Favicon Studio case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the App Icon & Squircle PNG Studio website template use?
 App Icon & Squircle PNG Studio is a single-page website template tailored for design tool and branding, built with React, Tailwind CSS and Vite and canvas export and live preview. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

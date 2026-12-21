@@ -2,7 +2,7 @@
 
 > Daylight Swiss API gateway rate-limiting simulator pitting Token Bucket, Leaky Bucket, Fixed Window, and Sliding Log against burst traffic.
 
-<a href="https://vibefather.ai/templates/rate-limit-algorithm-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/rate-limit-algorithm-sandbox/7b3f929d-555d-41f1-ab6e-d3807f0fae9b/webp.283911efc6.webp" width="100%" alt="Rate Limit Algorithm Sandbox — API Rate Limit Algorithm Sandbox Console built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/rate-limit-algorithm-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/rate-limit-algorithm-sandbox/815fab24-d214-4169-b4c3-145f2db5168c/webp.59d3676293.webp" width="100%" alt="Rate Limit Algorithm Sandbox — API Rate Limit Algorithm Sandbox Console built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/rate-limit-algorithm-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A precision daylight Swiss engineering console where backend architects and SREs
 | Effects | Simulation, Live Simulation, SVG Data Viz |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/rate-limit-algorithm-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/rate-limit-algorithm-sandbox?case=815fab24-d214-4169-b4c3-145f2db5168c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/rate-limit-algorithm-sandbox/815fab24-d214-4169-b4c3-145f2db5168c/shot_desktop.614efd88a4.webp" width="100%" alt="Rate Limit Algorithm Sandbox — QuotaBench — Edge Gateway Traffic Limiter Console, built by GPT-6.3 Astra in Codex"></a><br>
+<b>QuotaBench — Edge Gateway Traffic Limiter Console</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/rate-limit-algorithm-sandbox?case=815fab24-d214-4169-b4c3-145f2db5168c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/rate-limit-algorithm-sandbox?case=7b3f929d-555d-41f1-ab6e-d3807f0fae9b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/rate-limit-algorithm-sandbox/7b3f929d-555d-41f1-ab6e-d3807f0fae9b/shot_desktop.14cecf0bfd.webp" width="100%" alt="Rate Limit Algorithm Sandbox — ThrottleLab — API Rate Limit Algorithm Sandbox, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>ThrottleLab — API Rate Limit Algorithm Sandbox</b><br>
@@ -49,33 +54,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For an API platform team: set BRAND to your gateway name, ENDPOINT to your highest-traffic route, and DEFAULT_RPS to your published quota so the console mirrors your real policy.
-- For a payments infrastructure group: point ENDPOINT at an authorization route and use the Fixed-Window Boundary Spike scenario to brief stakeholders on why burst allowance matters at window edges.
-- For a developer education channel: keep the four-algorithm comparison and rewrite the intro copy to frame each traffic pattern as a lesson, using the copyable Redis Lua and Nginx snippets as take-home references.
-- For an SRE onboarding workshop: set BRAND to your internal reliability program and DEFAULT_RPS to a training quota, then have new engineers tune Burst Capacity and Refill Rate until the 429 ratio matches a target.
+- An API platform team: set BRAND to your gateway product, ENDPOINT to your busiest protected route, and DEFAULT_RPS to your published quota before demoing throttling to customers.
+- A payments infrastructure group: point ENDPOINT at your authorization route, raise Burst Capacity to match peak checkout traffic, and export the Redis Lua snippet for your edge layer.
+- A site reliability engineering team: use the Fixed-Window Boundary Spike scenario in the sandbox during incident reviews to show why a window counter double-admits traffic at the boundary.
+- A developer education creator: rename BRAND to your course or workshop, keep the four algorithms side by side, and walk students through the ledger to explain 200 versus 429 decisions.
 
 ## FAQ
 
-### What does the Rate Limit Algorithm Sandbox simulate, and which algorithms are compared?
-The Rate Limit Algorithm Sandbox is a client-side simulator that fires identical millisecond-timestamped request streams at four rate-limiting algorithms side by side: Token Bucket, Leaky Bucket, Fixed Window Counter, and Sliding Window Log. Each algorithm shows its own HTTP 200 OK versus HTTP 429 Too Many Requests ratio, dropped-request behavior, and burst fairness, so you can compare how the same traffic profile is handled by different throttling policies.
+### What rate-limiting algorithms can I compare in the Rate Limit Algorithm Sandbox?
+The Rate Limit Algorithm Sandbox runs four algorithms side by side against the same timestamped request stream: Token Bucket, Leaky Bucket, Fixed Window Counter and Sliding Window Log. Each one has its own animated SVG reservoir or window that drains and refills as traffic arrives, so you can watch how burst allowance and boundary behavior differ between them without writing any code.
 
-### How do I run a burst traffic test and what scenarios are available?
-The Rate Limit Algorithm Sandbox includes manual single requests, +25 micro-bursts, sustained RPS floods, and a Fixed-Window Boundary Spike scenario. You pick a traffic pattern, tune Quota Limit, Burst Capacity, Window Duration, and Refill Rate, then watch the animated SVG bucket and window reservoirs drain and refill while the request-decision ledger records each allow or reject. The Fixed-Window Boundary Spike is designed to expose the double-spike behavior at window edges.
+### How do I simulate a burst of traffic in the Rate Limit Algorithm Sandbox?
+The Rate Limit Algorithm Sandbox gives you manual single requests, a +25 micro-burst button, sustained RPS floods and a Fixed-Window Boundary Spike scenario. Fire any of them at the gateway header showing your ENDPOINT and the four algorithms respond in real time, logging HTTP 200 OK and HTTP 429 Too Many Requests decisions in the scrolling request ledger so you can compare outcomes.
 
-### Can I copy production-ready rate limiting code from the sandbox?
-Yes. The Rate Limit Algorithm Sandbox generates three code exports that reflect your current slider settings: an Atomic Redis Lua script, TypeScript Edge Middleware, and an Nginx limit_req configuration. Each export has a one-click copy action, so you can move from a simulated policy to a matching production snippet for your gateway or edge layer without rewriting the parameters by hand.
+### Can I get production code snippets for Redis, TypeScript or Nginx from the Rate Limit Algorithm Sandbox?
+Yes. The Rate Limit Algorithm Sandbox generates Atomic Redis Lua, TypeScript Edge Middleware and Nginx limit_req snippets that reflect your current Quota Limit, Burst Capacity, Window Duration and Refill Rate slider values. Each export has a one-click copy confirmation, so the config you tuned in the simulator matches what you paste into your gateway or edge worker.
 
-### Who is the Rate Limit Algorithm Sandbox template for?
-The Rate Limit Algorithm Sandbox is aimed at backend engineers, distributed systems architects, API platform leads, and site reliability engineers who design gateway throttling policies. It suits anyone who needs to explain or test how burst allowance and fixed-window boundary behavior affect real traffic, and who wants a shareable engineering console rather than a spreadsheet or a one-off script.
+### What should I change first in the Rate Limit Algorithm Sandbox for my own API?
+Set BRAND to your platform or workbench name, change ENDPOINT to the protected route you want to model, and adjust DEFAULT_RPS to your real baseline quota. Then tune the Quota Limit, Burst Capacity, Window Duration and Refill Rate sliders to match your gateway policy. The default copy is written for ThrottleLab and POST /v1/payments/authorize, so rewrite any headlines and labels that mention them.
 
-### How do I adapt the Rate Limit Algorithm Sandbox for my own API or company?
-Set the three content variables: BRAND for your console name, ENDPOINT for the protected route shown in the gateway header, and DEFAULT_RPS for the baseline quota badge. Then rewrite the headlines and labels in the content file to match your service. The simulation engine and all four algorithms stay as they are, and the Redis Lua, TypeScript, and Nginx exports follow whatever quota, burst, window, and refill values you set.
+### Can I use the Rate Limit Algorithm Sandbox for client work or a commercial developer tool?
+Commercial and client use of the Rate Limit Algorithm Sandbox requires Pro. Pro membership shows the full prompt, the stack and variables, and includes the demo source code. The prompt and every DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, so you can study the approach before deciding whether to build a paid internal console or client-facing tool.
 
 ### How do I build a rate limit algorithm sandbox website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add rate-limit-algorithm-sandbox, replace [BRAND], [ENDPOINT] and [DEFAULT_RPS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add rate-limit-algorithm-sandbox, replace [BRAND], [ENDPOINT] and [DEFAULT_RPS] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Rate Limit Algorithm Sandbox website template demo?
-The ThrottleLab — API Rate Limit Algorithm Sandbox case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The QuotaBench — Edge Gateway Traffic Limiter Console case was built by GPT-6.3 Astra in Codex; the ThrottleLab — API Rate Limit Algorithm Sandbox case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Rate Limit Algorithm Sandbox website template use?
 Rate Limit Algorithm Sandbox is a single-page website template tailored for devtools and developer tools, built with React, Tailwind CSS and Vite and simulation, live simulation and svg data viz. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

@@ -2,7 +2,7 @@
 
 > Three.js 3D CNC milling and 3D-print G-code simulator with live G0/G1/G2/G3 parser, animated spindle, pass scrubbing and cycle-time.
 
-<a href="https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-cnc-g-code-toolpath-simulator/87df6fb1-8ff7-44e3-86ac-570c6eafba57/webp.9ba15bc94c.webp" width="100%" alt="3D CNC G-Code Toolpath Simulator — 3D CNC &amp; 3D-Print G-Code Toolpath Studio built by GLM-5.4"></a>
+<a href="https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-cnc-g-code-toolpath-simulator/fd776158-7de1-4619-b81b-f97011ccdc24/webp.e13a627422.webp" width="100%" alt="3D CNC G-Code Toolpath Simulator — 3D CNC &amp; 3D-Print G-Code Toolpath Studio built by GPT-6.3 Astra and GLM-5.4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A precision browser CAM and G-code verification workbench combining a real RS-27
 | Effects | 3D / WebGL, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?case=fd776158-7de1-4619-b81b-f97011ccdc24&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-cnc-g-code-toolpath-simulator/fd776158-7de1-4619-b81b-f97011ccdc24/shot_desktop.e86d86572b.webp" width="100%" alt="3D CNC G-Code Toolpath Simulator — PathForge 3D — Precision Servo Flange, built by GPT-6.3 Astra in Codex"></a><br>
+<b>PathForge 3D — Precision Servo Flange</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?case=fd776158-7de1-4619-b81b-f97011ccdc24&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?case=87df6fb1-8ff7-44e3-86ac-570c6eafba57&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-cnc-g-code-toolpath-simulator/87df6fb1-8ff7-44e3-86ac-570c6eafba57/shot_desktop.c21ea7ff1d.webp" width="100%" alt="3D CNC G-Code Toolpath Simulator — MillTrace CAM — Billet Impeller Pocket, built by GLM-5.4 in ZCode"></a><br>
 <b>MillTrace CAM — Billet Impeller Pocket</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A machine-shop portfolio: set [BRAND] to your shop name, [PART_NAME] to a signature job, and export the 2x PNG renders for a capabilities page.
-- A CAM training course: load a student part, use the Z-pass scrubber and segment timeline to walk through each pass, and print the setup sheet as a handout.
-- A hardware startup demo: replace the preloaded programs with your own fixture toolpaths and use the feedrate heatmap to show cutting strategy to investors.
-- A 3D-printing maker site: switch to the additive Spiral Vase program, relabel [MACHINE_MODE] for your printer and show the 48-layer build as a teaching example.
+- A machine shop showing off five-axis work: set BRAND to your shop name, PART_NAME to a customer part, and MACHINE_MODE to the actual machine and material you run.
+- A mechanical engineering course: load a simple facing program, then have students scrub each Z-pass and read cycle time and rapid ratio before comparing edits.
+- A 3D-printing maker page: switch MACHINE_MODE to your printer, load the Spiral Vase program and use the additive extruder nozzle as the demo part.
+- A hardware startup pitch: set PART_NAME to your enclosure or bracket, keep the stock billet visible and export the studio PNG as a still for the deck.
 
 ## FAQ
 
-### What G-code commands can the 3D CNC Toolpath Simulator actually parse?
-The 3D CNC G-Code Toolpath Simulator includes a real RS-274 parser that reads G00, G01, G02 and G03 moves, including arcs defined with I/J center offsets or an R radius, plus G90 and G91 positioning, F feedrate, S spindle speed and comments. Editing any line in the code console re-parses the whole program and redraws the 3D toolpath and cycle time immediately.
+### Can I paste my own G-code into the 3D CNC G-Code Toolpath Simulator and watch it run?
+Yes. The 3D CNC G-Code Toolpath Simulator has an editable, syntax-highlighted console where you replace the loaded program with your own lines. It parses G00, G01, G02 and G03 moves, including arcs written with I/J center offsets or an R radius, plus G90/G91, F feedrate, S spindle speed and comments. Each edit re-renders the toolpath and cycle time, and the console flags syntax problems as you type.
 
-### Can I paste my own G-code program into the simulator instead of using the preloaded parts?
-Yes. The 3D CNC G-Code Toolpath Simulator opens with five complete multi-pass programs, including the Billet Impeller Pocket, Precision Servo Flange, Topographic Relief, Helical Gear Blank and Spiral Vase, but the code console is fully editable. Replace the lines with your own G00, G01, G02 and G03 moves and the parser rebuilds the toolpath, pass layers and telemetry from what you typed.
+### What do the rapid, cut, arc and plunge colors mean in the 3D viewport?
+The 3D CNC G-Code Toolpath Simulator colors every move by type: amber for rapid travel, cyan for cutting feed, emerald for finishing arcs and coral for plunge moves. A second color mode switches to a feedrate heatmap so you can see where the program runs fast or slow. You can also hide rapid travel and toggle the translucent stock billet and table grid.
 
-### How do I show a machined part and its toolpath in a portfolio or engineering presentation?
-The 3D CNC G-Code Toolpath Simulator is built for showing toolpaths clearly. Set the brand and part name to your own work, load the matching program, then use the 2x studio PNG export for stills or the printable machinist setup sheet for a PDF. The viewport dims completed passes and keeps upcoming moves visible, so a screenshot reads as a real machining sequence.
+### How does the Z-pass scrubber and playback speed work?
+The 3D CNC G-Code Toolpath Simulator indexes the program by Z-layer, so you can scrub to a single pass and inspect only that slice of the toolpath. A segment timeline adds play, pause, step and speed controls from 0.5x to 20x. Clicking any console line jumps the animated spindle to that exact XYZ position, and the active line highlights during playback.
 
-### What does the simulator show about cycle time and material removal?
-The 3D CNC G-Code Toolpath Simulator displays estimated cycle time in minutes and seconds, cutting versus rapid distance in millimeters, rapid ratio percentage, maximum depth, stock bounding envelope, live XYZ readout, active feedrate, spindle and tool states, and material removal rate in cubic centimeters per minute. These values update as you edit the program or scrub through passes.
+### What do the cycle time, rapid ratio and material removal readouts tell me?
+The machinist telemetry panel in the 3D CNC G-Code Toolpath Simulator estimates cycle time in minutes and seconds, splits cutting distance from rapid distance in millimeters, and shows rapid ratio, maximum depth, stock bounding envelope, live XYZ readout, active feed and speed states, and material removal rate. These are estimates from the parsed program, useful for comparing passes before you cut metal.
 
-### Can I use the 3D CNC G-Code Toolpath Simulator for client work or a commercial product page?
-The 3D CNC G-Code Toolpath Simulator is a Pro template, so commercial and client use requires Pro. Pro members see the full prompt and get the source code of the demos. The DESIGN.md is free for personal, non-commercial use under CC BY-NC 4.0, and the template brief, stack and variables are public on the page.
+### Can I export the toolpath, the G-code file and a setup sheet?
+Yes. The 3D CNC G-Code Toolpath Simulator exports the verified program as a .gcode file, a 2x high-DPI PNG render of the toolpath, a CSV log of move telemetry, and a printable machinist setup and tooling sheet. All exports run in the browser with no backend, so the workbench keeps working offline once the page is loaded.
 
 ### How do I build a 3D CNC G-Code toolpath simulator website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-cnc-g-code-toolpath-simulator, replace [BRAND], [PART_NAME], [MACHINE_MODE] and [UNITS_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-cnc-g-code-toolpath-simulator, replace [BRAND], [PART_NAME], [MACHINE_MODE] and [UNITS_LABEL] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D CNC G-Code Toolpath Simulator website template demo?
-The MillTrace CAM — Billet Impeller Pocket case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added.
+The PathForge 3D — Precision Servo Flange case was built by GPT-6.3 Astra in Codex; the MillTrace CAM — Billet Impeller Pocket case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D CNC G-Code Toolpath Simulator website template use?
 3D CNC G-Code Toolpath Simulator is a single-page website template tailored for showcasing work and teaching & explaining, built with React, Tailwind CSS and Three.js and 3d / webgl and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

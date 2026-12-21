@@ -2,7 +2,7 @@
 
 > Tactile polyphonic Web Audio 2-operator FM synthesizer with Carrier/Modulator ratio dials, playable keyboard, and live X-Y Lissajous CRT.
 
-<a href="https://vibefather.ai/templates/fm-synthesizer-lissajous-scope-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/fm-synthesizer-lissajous-scope-lab/054c9d0c-1633-46be-b050-5c7714568f6c/webp.b33424a107.webp" width="100%" alt="FM Synthesizer Lissajous Scope Lab — Web Audio FM Synth &amp; Lissajous Scope built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/fm-synthesizer-lissajous-scope-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/fm-synthesizer-lissajous-scope-lab/18daeb87-aaed-4931-98c2-d8caf23a9e37/webp.a0f4b789e0.webp" width="100%" alt="FM Synthesizer Lissajous Scope Lab — Web Audio FM Synth &amp; Lissajous Scope built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/fm-synthesizer-lissajous-scope-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A deeply tactile Japanese laboratory-instrument 2-Operator FM Synthesizer powere
 | Effects | Tactile Sound, Canvas Animation, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/fm-synthesizer-lissajous-scope-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/fm-synthesizer-lissajous-scope-lab?case=18daeb87-aaed-4931-98c2-d8caf23a9e37&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/fm-synthesizer-lissajous-scope-lab/18daeb87-aaed-4931-98c2-d8caf23a9e37/shot_desktop.b1e0cc9fa4.webp" width="100%" alt="FM Synthesizer Lissajous Scope Lab — RatioLab — Polyphonic FM &amp; Phase Scope Synth, built by GPT-6.3 Astra in Codex"></a><br>
+<b>RatioLab — Polyphonic FM &amp; Phase Scope Synth</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/fm-synthesizer-lissajous-scope-lab?case=18daeb87-aaed-4931-98c2-d8caf23a9e37&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/fm-synthesizer-lissajous-scope-lab?case=054c9d0c-1633-46be-b050-5c7714568f6c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/fm-synthesizer-lissajous-scope-lab/054c9d0c-1633-46be-b050-5c7714568f6c/shot_desktop.ea8b9bb96d.webp" width="100%" alt="FM Synthesizer Lissajous Scope Lab — LissaFM — 2-Op FM Synth &amp; Oscilloscope Bench, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>LissaFM — 2-Op FM Synth &amp; Oscilloscope Bench</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A synth plugin maker: set BRAND to your instrument name, DEFAULT_PATCH to your flagship sound and SCOPE_BADGE to your product spec line, then link the demo from your store page.
-- A sound-design teacher: rewrite PLAY_HINT as a lesson prompt and keep the six presets as listening examples so students hear how ratio changes reshape the Lissajous figure.
-- An electronic music artist: set BRAND to your project name and DEFAULT_PATCH to a signature patch, then save your own presets in localStorage as a shareable performance bench.
-- A Web Audio developer portfolio: set BRAND_SLUG to your handle for exported patch files and use the waveform and Lissajous scopes as the centrepiece of a DSP case study.
+- A synth teacher: set BRAND to your studio, DEFAULT_PATCH to the lesson patch, and use Arpeggiator Hold so students hear ratio changes while watching the Lissajous scope.
+- A sound-design course: keep the six FM presets as exercises and rewrite PLAY_HINT to walk learners through sweeping Modulation Index on the carrier scope.
+- A hardware-inspired instrument brand: set BRAND and BRAND_SLUG to your product name, and rewrite SCOPE_BADGE to describe your own two-operator architecture.
+- A Web Audio developer portfolio: keep the dual scopes and ratio dials, set BRAND to your handle, and use the localStorage patch saving as a working demo of browser audio.
 
 ## FAQ
 
-### How does the FM Synthesizer Lissajous Scope Lab make FM synthesis visible?
-The FM Synthesizer Lissajous Scope Lab plots two live Canvas displays from the same Web Audio signal: a time-domain waveform scope and an X-Y Lissajous oscilloscope comparing the carrier against the modulator. Sweep the Modulator Ratio between 0.5x and 12x or raise the Modulation Index from 0 to 12 and the Lissajous knot twists into new harmonic geometry while the sound changes with it.
+### How do I play the FM synthesizer without a MIDI keyboard?
+The FM Synthesizer Lissajous Scope Lab plays from three inputs: click or tap the two-octave piano keys from C3 to C5, press the QWERTY keys A, W, S, E, D, F, T, G, Y, H, U, J and K, or switch on Arpeggiator Hold so a pattern runs hands-free while you turn the Carrier and Modulator dials. The PLAY_HINT text under the keys tells visitors which of the three to use.
 
-### Can I play the FM Synthesizer Lissajous Scope Lab without a MIDI keyboard?
-Yes. The FM Synthesizer Lissajous Scope Lab is played with clickable two-octave piano keys from C3 to C5, with physical computer keys mapped across A, W, S, E, D, F, T, G, Y, H, U, J and K, or hands-free with the Arpeggiator Hold button. No MIDI hardware, backend or external API is needed; the synthesis engine runs entirely in the browser through the native Web Audio API.
+### What does the Lissajous oscilloscope actually show when I change the ratio?
+The Lissajous scope plots the carrier against the modulator in X and Y, so the shape reflects the harmonic relationship between the two operators. Sweeping the Modulator Ratio from 0.5x to 12x twists the figure into different geometric knots, and the Modulation Index from 0 to 12 thickens it. A second time-domain scope shows the same voice as a waveform.
 
-### What presets and patches come with the FM Synthesizer Lissajous Scope Lab?
-The FM Synthesizer Lissajous Scope Lab loads with the Glass Electric Tine patch and includes six FM presets: Glass Electric Tine, Bronze Tubular Bell, Wood Marimba, Warm FM Bass, Analog Brass Swell and Crystalline Pad. You can shape the carrier and modulator ADSR envelopes, ratio, fine detune, harmonic snap and modulation index, then save custom patches in the browser's localStorage for later sessions.
+### Can I save my own FM patches in the browser?
+The FM Synthesizer Lissajous Scope Lab saves custom patches in localStorage, so a sound you dial in stays available in the same browser after a reload. The BRAND_SLUG variable sets the lowercase handle used in the exported patch JSON filename. The six built-in presets, from Glass Electric Tine to Crystalline Pad, stay as starting points you can overwrite with your own settings.
 
-### How do I rebrand the FM Synthesizer Lissajous Scope Lab for my own synth project?
-Set BRAND to your synth name, BRAND_SLUG to your lowercase handle for exported patch filenames, DEFAULT_PATCH to the patch the lab opens with, SCOPE_BADGE to your top-panel telemetry line and PLAY_HINT to the keyboard instruction strip. The prompt keeps all copy in one content file, so you can rewrite the headlines and labels for your brand without touching the FM engine or the scope drawing.
+### How do I turn this synthesizer template into a branded instrument for my studio?
+Change BRAND to your studio or instrument name, BRAND_SLUG to the matching lowercase handle, DEFAULT_PATCH to the patch that loads first, SCOPE_BADGE to the spec line across the top panel and PLAY_HINT to your own keyboard instruction. The brief asks you to keep all copy in one content file, so a rebrand is a content edit rather than a rebuild of the panel.
 
-### Can I use the FM Synthesizer Lissajous Scope Lab for a commercial music tool or client project?
-The FM Synthesizer Lissajous Scope Lab is a Pro template. Its brief, stack and variables are public, but the full prompt and the demo source code come with Pro membership, which is what commercial and client use requires. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only, so check your plan before shipping a paid synth.
+### Does the FM synthesizer need a backend or external audio service to run?
+No. The FM Synthesizer Lissajous Scope Lab runs entirely on the native Web Audio API and two HTML5 Canvas displays, with no backend, server code or external APIs. The build produces static files, so you can host the instrument on any static host. Sound only starts after a visitor interacts with the page, which is normal browser behavior for Web Audio.
 
 ### How do I build a FM synthesizer lissajous scope lab website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add fm-synthesizer-lissajous-scope-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_PATCH] and [SCOPE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add fm-synthesizer-lissajous-scope-lab, replace [BRAND], [BRAND_SLUG], [DEFAULT_PATCH] and [SCOPE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the FM Synthesizer Lissajous Scope Lab website template demo?
-The LissaFM — 2-Op FM Synth & Oscilloscope Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The RatioLab — Polyphonic FM & Phase Scope Synth case was built by GPT-6.3 Astra in Codex; the LissaFM — 2-Op FM Synth & Oscilloscope Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the FM Synthesizer Lissajous Scope Lab website template use?
 FM Synthesizer Lissajous Scope Lab is a single-page website template tailored for music tool and interactive demo, built with React, Tailwind CSS and Vite and tactile sound, canvas animation and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

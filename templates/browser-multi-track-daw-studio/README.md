@@ -2,7 +2,7 @@
 
 > Real Web Audio 6-track DAW with piano-roll MIDI editor, arrangement timeline, EQ/reverb mixer, FFT scope and offline WAV export.
 
-<a href="https://vibefather.ai/templates/browser-multi-track-daw-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/browser-multi-track-daw-studio/e02ebd62-2a09-4b5a-b832-f63478406a13/webp.115ec7bc35.webp" width="100%" alt="Browser Multi-Track DAW Studio — Web Audio Multi-Track DAW &amp; Piano Roll built by GLM-5.4"></a>
+<a href="https://vibefather.ai/templates/browser-multi-track-daw-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/browser-multi-track-daw-studio/df8a67a1-87b2-4d0d-9259-7b897a3cb214/webp.a3eeb0b38c.webp" width="100%" alt="Browser Multi-Track DAW Studio — Web Audio Multi-Track DAW &amp; Piano Roll built by GPT-6.3 Astra and GLM-5.4"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/browser-multi-track-daw-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A full-featured browser digital audio workstation built entirely on procedural W
 | Effects | Tactile Sound, Drag & Physics, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/zcode.svg"><img src="https://vibefather.ai/icons/tools/zcode.svg" width="13" height="13" alt=""></picture> [GLM-5.4](../../models/glm-5-4.md) in ZCode |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/browser-multi-track-daw-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/browser-multi-track-daw-studio?case=df8a67a1-87b2-4d0d-9259-7b897a3cb214&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/browser-multi-track-daw-studio/df8a67a1-87b2-4d0d-9259-7b897a3cb214/shot_desktop.0a8abf2aeb.webp" width="100%" alt="Browser Multi-Track DAW Studio — KlangDeck — Tokyo Midnight Lo-Fi, built by GPT-6.3 Astra in Codex"></a><br>
+<b>KlangDeck — Tokyo Midnight Lo-Fi</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/browser-multi-track-daw-studio?case=df8a67a1-87b2-4d0d-9259-7b897a3cb214&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/browser-multi-track-daw-studio?case=e02ebd62-2a09-4b5a-b832-f63478406a13&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/browser-multi-track-daw-studio/e02ebd62-2a09-4b5a-b832-f63478406a13/shot_desktop.c2da4cb181.webp" width="100%" alt="Browser Multi-Track DAW Studio — Taktik Studio — Berlin Minimal Session, built by GLM-5.4 in ZCode"></a><br>
 <b>Taktik Studio — Berlin Minimal Session</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A game audio studio: set BRAND to your label, load a session that matches your soundtrack tempo and key, and use the WAV bounce to hand stems to your engine team.
-- A music production school: keep the Berlin Minimal session as the teaching example, then have students rebuild the drum kit and bass from the synth rack controls.
-- A beatmaker's portfolio: rename the sessions after your own releases, keep the piano roll and mixer visible, and link the JSON save files as downloadable project notes.
-- A Web Audio workshop demo: start from the Tokyo Lo-Fi Jazz session, walk through the lookahead scheduler and velocity lane, then let attendees export their own WAV.
+- A beatmaking educator: set BRAND to your teaching studio, load a simple session, and use the piano roll and velocity lane to demonstrate note timing and dynamics in class.
+- An indie game audio designer: keep the Texture FX and Pluck Arp tracks, rename SESSION_NAME to your game scene, and export short WAV loops for your project.
+- A lo-fi producer's portfolio: set DEFAULT_BPM to a slow tempo, choose a minor KEY_SIGNATURE, and preload a Tokyo-style session so visitors hear your sound on arrival.
+- A Web Audio workshop host: use the mixer and synth rack to show cutoff, resonance and reverb sends, then have students save sessions as JSON and compare patches.
 
 ## FAQ
 
-### Can an AI coding agent build a working multi-track DAW in the browser?
-Yes. The Browser Multi-Track DAW Studio template is a published prompt that Claude Code, Codex, Cursor, Windsurf, Gemini CLI or ZCode can follow to build a playable six-track studio with no audio files at all. Every sound is synthesized procedurally with Web Audio, so the agent writes the instruments, the scheduler, the piano roll and the mixer rather than wiring up samples.
+### What can I actually do in the Browser Multi-Track DAW Studio besides look at it?
+The Browser Multi-Track DAW Studio plays real synthesized music. You draw, drag and resize MIDI notes in the piano roll, arrange clips on a six-track timeline, switch patterns A to D, and shape each instrument on the mixer with 3-band EQ, pan, reverb and stereo delay sends. Five complete sessions load by default, and you can bounce a mastered stereo WAV file offline without any external audio samples.
 
-### What instruments and sections come with the Browser Multi-Track DAW Studio?
-The Browser Multi-Track DAW Studio template includes six live synthesized tracks: an 8-voice drum kit, an analog saw/sub bass, a detuned poly pad, a 2-operator FM lead, a pluck arpeggiator and a filtered texture channel. Three docked surfaces sit on top: the arrangement and pattern launcher, the piano-roll MIDI and drum step editor, and the mixer with synth rack, EQ, reverb and delay sends.
+### How does the offline WAV export work if there are no audio files in the template?
+The Browser Multi-Track DAW Studio renders the full four-bar loop through an OfflineAudioContext, then encodes the result as 16-bit stereo PCM in a WAV file. Every instrument is synthesized procedurally, so the export contains the same parts you hear in the browser, including the mixer EQ, reverb and delay settings, with no samples or server involved.
 
-### How do I export a WAV file from a DAW built with this prompt?
-The Browser Multi-Track DAW Studio prompt asks the agent to render a real stereo 16-bit WAV master with OfflineAudioContext and a RIFF encoder, so the bounce happens in the browser without a server. The same export area also saves the session as JSON and dumps MIDI events as text. Ask your agent to keep the offline render path intact if you edit the mixer or synth code.
+### Can I save my session and load it again later in the Browser Multi-Track DAW Studio?
+Yes. The Browser Multi-Track DAW Studio saves the current session as JSON, including notes, track settings and synth patch values, and loads it back into the same project. It also writes a MIDI-event CSV or text notation dump for each session. The template keeps fifty steps of undo and redo and stores your work in the browser between visits.
 
-### How do I customize the studio name, session and tempo for my own project?
-Replace four variables in the prompt before you run it: BRAND for the studio name, SESSION_NAME for the session loaded on first open, DEFAULT_BPM for the starting tempo and KEY_SIGNATURE for the scale highlight. The prompt also asks the agent to keep all copy in one content file, so headlines, labels and session titles can be swapped later without touching components.
+### How do I change the tempo, key and session name in the Browser Multi-Track DAW Studio template?
+Set DEFAULT_BPM, KEY_SIGNATURE and SESSION_NAME in the template variables, then update the matching headlines and labels in the content file. The Browser Multi-Track DAW Studio starts on the session and tempo you choose, and the piano roll highlights the scale rows for the key you set. BRAND controls the studio name shown across the transport bar and footer.
 
-### Can I use the Browser Multi-Track DAW Studio template for a client project?
-The Browser Multi-Track DAW Studio is a Pro template. Commercial and client work needs Pro, which also gives you the full prompt, the public brief, stack and variables, and the source code of the demos. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only.
+### Can I use the Browser Multi-Track DAW Studio for a client project or a commercial music tool?
+Commercial and client use of the Browser Multi-Track DAW Studio needs a Pro membership. The template is a Pro template, so the brief, stack and variables are public while the full prompt and the demo source code come with Pro. Free template prompts and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0.
 
 ### How do I build a browser Multi-Track DAW studio website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add browser-multi-track-daw-studio, replace [BRAND], [SESSION_NAME], [DEFAULT_BPM] and [KEY_SIGNATURE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add browser-multi-track-daw-studio, replace [BRAND], [SESSION_NAME], [DEFAULT_BPM] and [KEY_SIGNATURE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Browser Multi-Track DAW Studio website template demo?
-The Taktik Studio — Berlin Minimal Session case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added.
+The KlangDeck — Tokyo Midnight Lo-Fi case was built by GPT-6.3 Astra in Codex; the Taktik Studio — Berlin Minimal Session case was built by GLM-5.4 in ZCode. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Browser Multi-Track DAW Studio website template use?
 Browser Multi-Track DAW Studio is a single-page website template tailored for fun & play and showcasing work, built with React and Tailwind CSS and tactile sound, drag & physics and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

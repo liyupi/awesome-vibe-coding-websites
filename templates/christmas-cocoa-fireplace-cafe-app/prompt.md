@@ -1,0 +1,37 @@
+# Christmas Cocoa & Fireplace Cafe App
+
+Build this website exactly as described below. Replace the [VARIABLES] with your own values; keep everything else.
+
+## Brief
+Build an irresistibly cozy, appetizing, mobile-first **Holiday Cocoa & Fireplace Barista App & Gift Receipt Studio** ('[CAFE_NAME]') brewing a bespoke winter drink gift for [RECIPIENT_NAME] from [SENDER_NAME] with cup note '[CUP_NOTE]'. Styled like a boutique Scandinavian-meets-Kyoto winter coffeehouse (`#F6EFE4` warm oat-milk cream, `#EFE4D3` stoneware tray surface, `#2D1D17` roasted espresso dark ink, `#A8282B` peppermint berry crimson, `#244F3B` winter pine ceramic, `#D18A3B` toasted caramel & hearth ember amber, `#FFFDF9` thermal receipt paper), architect 24+ modular TypeScript files: (1) **Desktop Café Countertop + Mobile-Native App Architecture** — on 1440px desktop, present a warm editorial café workbench displaying an interactive **Live Steaming Ceramic Mug & Snowy Window Hearth Stage** on the left beside a tactile **390px Mobile Barista App Card** & live **Thermal Receipt Printer Slot** on the right; on 390px mobile, collapse effortlessly into a genuine full-screen native-feel Mobile Barista App with the animated steaming mug hero on top and crisp thumb-friendly craft tabs below!; (2) **Live Physics Animated Ceramic Mug Canvas (`60fps`)** — cutaway/three-quarter illustrated artisan stoneware mug resting on a coaster beside a softly flickering snowy hearth window: switch 4 seasonal bases (`Velvet Hot Cocoa`, `Peppermint Mocha`, `Spiced Gingerbread Chai`, `Chestnut Matcha`) and 4 ceramic glazes (`Speckled Oat`, `Holly Red`, `Pine Forest`, `Midnight Star`); press/hold **`Pour Steamed Milk`** to watch an animated ribbon stream pour into the cup with rising foam & surface wave ripples, then tap toppings (`Mini Marshmallows` that drop with gravity & bob buoyantly in the foam!!, `Whipped Cream Swirl`, `Peppermint Candy Cane`, `Cinnamon Stick`, `Cocoa Dust`, `Gold Star Sprinkles`), with curling translucent steam tendrils rising continuously; (3) **Interactive Thermal-Paper Holiday Drink Gift Receipt (`#gift=`)** — tap **`Brew & Print Gift Receipt!`** to animate a crisp serrated warm-paper receipt feeding smoothly out of the counter printer (`[CAFE_NAME]`, `ORDER #025 · WINTER GIFT`, `FOR: [RECIPIENT_NAME]`, itemized drink + toppings, `'[CUP_NOTE]'`, `TREATED BY: [SENDER_NAME]`, decorative holiday barcode & `100% ON ME` stamp!) + 1-click `#gift=` share URL (when recipients open the link, they see a `Brew My Gift Cup!` button that replays the pour & toppings live!); (4) **Cozy Café Foley & Hearth Web Audio** — realistic procedural liquid pour, frothy milk steam hiss, playful marshmallow plop, receipt printer dot-matrix zip, soft fireplace crackle & gentle acoustic café guitar; and (5) **2x Illustrated Gift Cup & Receipt Card PNG + Barista Pour `.webm` Video Export**!
+
+- Audience: Mobile-app UI fans, coffee/café lovers, friends & coworkers sending cute small holiday treats, and lifestyle brands.
+- Goal: Deliver pure cozy joy—tapping marshmallows into steaming hot cocoa and watching a custom thermal gift receipt zip out of the printer makes everyone smile and instantly want to send one to a friend.
+- Tone: Warm boutique coffeehouse delight: oat-milk stoneware cream, rich espresso ink, curling cocoa steam, crackling hearth light, and crisp mobile-app tactility.
+
+## Stack
+- Framework: Vite 5 + React 18 + TypeScript
+- Styling: Tailwind CSS 3.4
+- Libraries: lucide-react (ISC), @fontsource/fraunces (OFL-1.1), @fontsource/plus-jakarta-sans (OFL-1.1), @fontsource/jetbrains-mono (OFL-1.1)
+- Build: `npm run build` → static files in `dist/`. No backend, no server code, no external APIs.
+- Setup:
+  - Configure vite.config.ts with base: './' and build: { sourcemap: false }.
+  - Bundle pure-Latin @fontsource/fraunces (600, 700), @fontsource/plus-jakarta-sans (400, 500, 600, 700), and @fontsource/jetbrains-mono (400, 500) locally in src/main.tsx.
+  - Architect 24+ modular TypeScript files across src/cafe/ (menuData.ts 4 seasonal recipes, 4 ceramic mug glazes, 6 interactive toppings & cozy pairing pastries, mugPhysicsEngine.ts 60fps Canvas2D artisan mug renderer with liquid fill waves, milk pour stream, buoyant bobbing marshmallows, whipped cream swirl, candy cane/cinnamon placement, gold sprinkles, curling steam wisps & warm snowy window hearth backdrop, ThermalReceiptCard.tsx animated rolling serrated paper receipt with decorative barcode, itemized brew & gift voucher stamp), src/audio/ (cafeAudio.ts Web Audio liquid pour, steam-wand froth hiss, marshmallow plop, thermal printer zip, cozy wood-hearth crackle & warm acoustic winter guitar chords + MediaStreamDestination), src/store/ (cafeStore.ts with #gift= full recipe + recipient receipt encode/decode), src/exporters/ (exportCafeGift.ts 2x Gift Cup & Thermal Receipt Card PNG + 15s Barista Pour WebM), and src/components/ (CafeHeader.tsx, MugStageCanvas.tsx, MobileBaristaApp.tsx, ReceiptPrinterDrawer.tsx, GiftNoteModal.tsx, ExportModal.tsx).
+  - Open immediately in sunlit warm-cream café aesthetics with a delicious pre-started 'Velvet Hot Cocoa' steaming gently in a 'Speckled Oat' ceramic mug, 3 bouncy marshmallows bobbing on top, and prominent tactile 'Pour Milk', 'Drop Marshmallow', and 'Print Gift Receipt' controls.
+  - Ensure ZERO calendar years or receipt date/year strings (use timeless 'ORDER #025 · WINTER EDITION'), rock-solid native-feel 390x844 mobile app ergonomics, zero console errors, and zero <a href='./'> links.
+  - Verify thoroughly in Playwright at 1440x900, 1920x1080, 390x844 mobile, and prefers-reduced-motion: switch all 4 winter drinks & 4 ceramic mug glazes, trigger milk pour & marshmallow drops, print the animated thermal Gift Receipt, edit recipient/sender note into #gift= URL, and verify PNG/WebM export modal.
+
+## Variables
+- [CAFE_NAME] — Boutique winter cafe name (default: "Hearth & Bean Cafe"). Invented cozy holiday coffeehouse
+- [RECIPIENT_NAME] — Treat recipient name (default: "Hannah"). Printed on the thermal gift receipt & mug sleeve
+- [SENDER_NAME] — Treat sender name (default: "Liam"). Credited as 'Treated with Love by' on the receipt
+- [CUP_NOTE] — Personal receipt note (default: "Redeemable anytime for your favorite warm cocoa & pastry on me!"). Warm personal message printed on the thermal receipt
+- [CREDIT] — keep a small "Template by VibeFather" link to https://vibefather.ai/t/christmas-cocoa-fireplace-cafe-app in the footer (default: yes; delete this line to remove it)
+
+The copy under Pages & Sections is written for the default values. If your values differ, rewrite every headline, paragraph, label and image for them — same length, tone and structure. Layout, colors, type and motion stay as described.
+Keep all copy, image paths and links in one content file (for example `src/content.ts`), keyed by section, so the content can be swapped later without touching components.
+
+---
+**This is the public part of a VibeFather Pro prompt.** The page sections, layout, motion and asset instructions that make the live demo look the way it does are for Pro members: https://vibefather.ai/templates/christmas-cocoa-fireplace-cafe-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=pro-prompt
+— Prompt by VibeFather · https://vibefather.ai/t/christmas-cocoa-fireplace-cafe-app · CC BY-NC 4.0 (non-commercial; commercial use needs a VibeFather Pro license) · Request removal: https://vibefather.ai/takedown

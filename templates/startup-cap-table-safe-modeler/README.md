@@ -2,7 +2,7 @@
 
 > Daylight Swiss startup equity console modeling post-money SAFE stacking, option-pool shuffle, Series A dilution, and exit waterfall.
 
-<a href="https://vibefather.ai/templates/startup-cap-table-safe-modeler?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/startup-cap-table-safe-modeler/a21f31f7-9723-4470-a178-03f907440a47/webp.e5bfb0e998.webp" width="100%" alt="Startup Cap Table &amp; SAFE Modeler — Startup Cap Table &amp; SAFE Dilution Tool built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/startup-cap-table-safe-modeler?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/startup-cap-table-safe-modeler/cbec8a5c-d2a5-4ad0-8950-658fb8740b01/webp.ddca89f1ca.webp" width="100%" alt="Startup Cap Table &amp; SAFE Modeler — Startup Cap Table &amp; SAFE Dilution Tool built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/startup-cap-table-safe-modeler?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A daylight Swiss financial precision console for venture-backed founders and see
 | Effects | Calculator, Interactive Chart, Live Calculator |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/startup-cap-table-safe-modeler?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/startup-cap-table-safe-modeler?case=cbec8a5c-d2a5-4ad0-8950-658fb8740b01&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/startup-cap-table-safe-modeler/cbec8a5c-d2a5-4ad0-8950-658fb8740b01/shot_desktop.77ecc7acd9.webp" width="100%" alt="Startup Cap Table &amp; SAFE Modeler — ClearShare — Founder Equity &amp; Dilution Console, built by GPT-6.3 Astra in Codex"></a><br>
+<b>ClearShare — Founder Equity &amp; Dilution Console</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/startup-cap-table-safe-modeler?case=cbec8a5c-d2a5-4ad0-8950-658fb8740b01&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/startup-cap-table-safe-modeler?case=a21f31f7-9723-4470-a178-03f907440a47&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/startup-cap-table-safe-modeler/a21f31f7-9723-4470-a178-03f907440a47/shot_desktop.15dc4e3e98.webp" width="100%" alt="Startup Cap Table &amp; SAFE Modeler — CapLedger — Startup Cap Table &amp; SAFE Modeler, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>CapLedger — Startup Cap Table &amp; SAFE Modeler</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- For a seed-stage founder: set the brand and sample company to your startup, then load your actual SAFE caps and discounts to see dilution before the term sheet.
-- For an angel syndicate: rename the round label to your deal, add each member's SAFE amount, and export the CSV cap table to share with the group.
-- For a startup CFO: adjust the pool rule badge to your ESOP refresh target and compare pre-money versus post-money pool shuffle snapshots.
-- For a venture analyst: use the exit simulator range to stress-test 1x non-participating preference outcomes and copy the Markdown summary into an investment memo.
+- A seed-stage founder: set COMPANY_SAMPLE to your startup, replace the sample co-founder rows with your real split and enter each signed SAFE with its cap and discount.
+- An angel syndicate lead: use the scenario snapshots to save one cap table per portfolio company and export the CSV summary for your investment memo.
+- A startup CFO or finance lead: set ROUND_NAME to your live Series A terms and POOL_RULE to the pool policy in the term sheet, then compare pre- and post-money pool modes.
+- A seed VC analyst: keep the Exit Proceeds Simulator at the range you need and copy the Markdown summary into your deal review notes alongside the dilution waterfall.
 
 ## FAQ
 
-### How does the Startup Cap Table & SAFE Modeler calculate post-money SAFE conversions?
-The Startup Cap Table & SAFE Modeler computes each post-money SAFE's ownership as the SAFE amount divided by its effective cap, taking the lower of the valuation cap and the Series A discounted price. You can stack multiple SAFEs with different caps and discount rates, and the console shows the resulting ownership percentages at share level before any priced round closes.
+### How does the Startup Cap Table & SAFE Modeler calculate post-money SAFE dilution when founders stack several SAFEs?
+The Startup Cap Table & SAFE Modeler treats each post-money SAFE as an ownership percentage equal to the SAFE amount divided by its effective cap, which is the lower of the valuation cap and the Series A discounted price. Stacking SAFEs adds those percentages together before the priced round. The model then shows the resulting founder, investor and option pool ownership at the Series A share price, so you can see which cap is driving the dilution.
 
-### What is the option pool shuffle and how do I compare pre-money versus post-money in this template?
-The option pool shuffle is the practice of expanding the employee pool before a priced round, which shifts dilution onto founders. The Startup Cap Table & SAFE Modeler lets you toggle between pre-money and post-money pool expansion, sizes the pool algebraically so the final unallocated percentage hits your target, and shows exactly how each choice changes founder and investor ownership.
+### What does the option pool shuffle toggle actually change in the model?
+The Startup Cap Table & SAFE Modeler lets you choose whether the option pool expands before or after the priced round. In pre-money mode, the pool is sized so the final unallocated pool equals the target post-Series A percentage, which shifts dilution onto existing holders. In post-money mode, the pool is added after the round. The POOL_RULE variable sets the default badge, such as 10% Post-Money ESOP Refresh, and you can switch modes to compare outcomes.
 
-### Can I model an exit and see how liquidation preferences affect founder proceeds?
-Yes. The Startup Cap Table & SAFE Modeler includes an Exit Proceeds Simulator covering $10M to $500M with a 1x non-participating liquidation preference. It compares what preferred investors receive by taking their preference versus converting to common, and shows the resulting payout to each founder and SAFE holder across the exit range.
+### Can I model an exit and see what founders and SAFE holders actually receive?
+The Startup Cap Table & SAFE Modeler includes an Exit Proceeds Simulator covering $10M to $500M with a 1x non-participating liquidation preference. For each exit value it compares the preference payout against pro-rata conversion and pays each holder the higher amount. The interactive Dilution Waterfall SVG chart shows how proceeds split across founders, SAFE holders, Series A preferred and the option pool, so you can see where the preference stops mattering.
 
-### How do I save scenarios and export a term-sheet summary from the cap table tool?
-The Startup Cap Table & SAFE Modeler saves scenario snapshots in the browser's localStorage so you can return to a comparison later. It exports a CSV cap table download and a printable term-sheet summary through the browser, and you can copy a Markdown summary for sharing with co-founders or counsel.
+### How do I save different funding scenarios and export a summary for a term sheet?
+The Startup Cap Table & SAFE Modeler saves scenario snapshots in your browser's localStorage, so you can keep several cap structures side by side without a backend. From the console you can download the cap table as a CSV file named with the BRAND_SLUG prefix, or copy a Markdown term-sheet summary. Both exports use the current share-level numbers, which makes them easy to paste into an email or a board document.
 
-### Who is the Startup Cap Table & SAFE Modeler template designed for?
-The Startup Cap Table & SAFE Modeler template suits startup founders negotiating seed SAFEs or a Series A term sheet, angel syndicates, seed VC analysts and startup CFOs. It is a single-page React and Tailwind CSS console built in a daylight Swiss style, with no backend and no external APIs, so the math runs entirely in the browser.
+### What should I change first to use the Startup Cap Table & SAFE Modeler for my own startup?
+Set COMPANY_SAMPLE to your legal company name, ROUND_NAME to your active round label and POOL_RULE to the pool policy you are negotiating. Then replace BRAND and BRAND_SLUG with your console name and domain handle, which also renames the CSV export. After that, edit the co-founder rows and SAFE entries directly in the interface. The sample is Helios Robotics Inc. with a Series A at a $40.0M pre-money valuation, so clear those entries before sharing.
 
 ### How do I build a startup cap table & SAFE modeler website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add startup-cap-table-safe-modeler, replace [BRAND], [BRAND_SLUG], [COMPANY_SAMPLE] and [ROUND_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add startup-cap-table-safe-modeler, replace [BRAND], [BRAND_SLUG], [COMPANY_SAMPLE] and [ROUND_NAME] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Startup Cap Table & SAFE Modeler website template demo?
-The CapLedger — Startup Cap Table & SAFE Modeler case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The ClearShare — Founder Equity & Dilution Console case was built by GPT-6.3 Astra in Codex; the CapLedger — Startup Cap Table & SAFE Modeler case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Startup Cap Table & SAFE Modeler website template use?
 Startup Cap Table & SAFE Modeler is a single-page website template tailored for finance tool and investor, built with React, Tailwind CSS and Vite and calculator, interactive chart and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

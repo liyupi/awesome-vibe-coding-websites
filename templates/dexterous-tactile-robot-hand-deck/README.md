@@ -2,7 +2,7 @@
 
 > Anodized hardware-monograph 16:9 20-DOF tactile robot hand pitch deck with fingertip pressure heatmap SVG and factory payback modeler.
 
-<a href="https://vibefather.ai/templates/dexterous-tactile-robot-hand-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/dexterous-tactile-robot-hand-deck/6131eb5e-0934-4685-b58c-d1f8acb5e564/webp.0d4cf3fb76.webp" width="100%" alt="Dexterous Tactile Robot Hand Deck — Dexterous Tactile Robot Hand 16:9 PPT built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/dexterous-tactile-robot-hand-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/dexterous-tactile-robot-hand-deck/91afb4f8-e190-41e9-bb72-e4b8f9119e1b/webp.02e40a145b.webp" width="100%" alt="Dexterous Tactile Robot Hand Deck — Dexterous Tactile Robot Hand 16:9 PPT built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/dexterous-tactile-robot-hand-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A surgical anodized-hardware 16:9 interactive web presentation deck crafted for 
 | Effects | Interactive Diagram, Interactive Chart, Keyboard Navigation |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/dexterous-tactile-robot-hand-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/dexterous-tactile-robot-hand-deck?case=91afb4f8-e190-41e9-bb72-e4b8f9119e1b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/dexterous-tactile-robot-hand-deck/91afb4f8-e190-41e9-bb72-e4b8f9119e1b/shot_desktop.c7b5e977db.webp" width="100%" alt="Dexterous Tactile Robot Hand Deck — Palmaris Robotics — Tendon-Driven Tactile Hands, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Palmaris Robotics — Tendon-Driven Tactile Hands</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/dexterous-tactile-robot-hand-deck?case=91afb4f8-e190-41e9-bb72-e4b8f9119e1b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/dexterous-tactile-robot-hand-deck?case=6131eb5e-0934-4685-b58c-d1f8acb5e564&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/dexterous-tactile-robot-hand-deck/6131eb5e-0934-4685-b58c-d1f8acb5e564/shot_desktop.d049136626.webp" width="100%" alt="Dexterous Tactile Robot Hand Deck — KinetiGrip — 20-DOF Dexterous Tactile Hand, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>KinetiGrip — 20-DOF Dexterous Tactile Hand</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- An industrial gripper startup: set BRAND to your company, replace the tactile heatmap grips with your pick-and-place tasks, and point the payback modeler at your cycle times.
-- A surgical robotics team: swap HARDWARE_SPEC for your instrument DOF and force sensitivity, and retitle the tendon cutaway for your wrist mechanism.
-- A logistics automation founder: change RAISE_BADGE to your round, rewrite the grasp scenarios for parcel handling, and set PAYBACK_METRIC to your warehouse deployment figures.
-- An embodied-AI researcher: keep the Swiss layout, replace the factory payback modeler with a benchmark table, and use the cutaway for your sensor stack.
+- A surgical robotics startup: set BRAND to your company, swap HARDWARE_SPEC for your instrument DOF and sensor resolution, and replace the heatmap grip modes with your own force profiles.
+- An industrial gripper maker pitching assembly line VPs: rewrite PAYBACK_METRIC around your cycle time and change the payback modeler inputs to match your shift structure.
+- A university embodied-AI lab: keep the tactile heatmap and actuator cutaway, set RAISE_BADGE to your program name, and replace the payback slides with experiment results.
+- A logistics automation founder: retarget the deck copy from factory shifts to warehouse picking, and set the heatmap modes to parcel weights and grasp types you handle.
 
 ## FAQ
 
-### What slides and interactive sections does the Dexterous Tactile Robot Hand Deck include?
-The Dexterous Tactile Robot Hand Deck is a 10-slide 16:9 presentation covering the hand's 20-DOF tendon grip, a fingertip tactile taxel heatmap that switches between eggshell pinch, wire-harness routing, screwdriver rotation and power grasp, an orthographic forearm tendon actuator cutaway, and a factory shift payback modeler. Navigation works with the arrow keys, Space, G, N, Home and End.
+### What is included in the Dexterous Tactile Robot Hand Deck template?
+The Dexterous Tactile Robot Hand Deck template is a 10-slide 16:9 interactive presentation for robotics and embodied-AI pitches. It includes keyboard and grid navigation, a 20-DOF Tendon Grip and Fingertip Tactile Pressure Heatmap SVG with four grip modes, an orthographic forearm tendon actuator cutaway, and a live Factory Shift Payback, MTBF Uptime and CapEx ROI Modeler. The brief, stack and variables are public; the full prompt and demo source come with Pro.
 
-### How do I change the robot hand specs and raise badge for my own startup?
-Set BRAND to your robotics company name, BRAND_SLUG to your domain handle for the investor contact email, HARDWARE_SPEC to your DOF and sensor telemetry, RAISE_BADGE to your round, and PAYBACK_METRIC to your deployment proof. The prompt asks you to keep all copy in one content file so headlines, labels and paragraphs can be rewritten for your values without touching layout or motion.
+### How do I change the robot hand specs and funding badge in this deck?
+Edit the five variables in the content file: BRAND for your company name, BRAND_SLUG for the investor contact email, HARDWARE_SPEC for the DOF and sensor telemetry on the cover, RAISE_BADGE for the header pill, and PAYBACK_METRIC for the unit-economics readout. The prompt asks you to rewrite every headline, paragraph and label to match your new values while keeping layout, colors, type and motion unchanged.
 
-### Can I use the Dexterous Tactile Robot Hand Deck for an investor pitch or client work?
-The Dexterous Tactile Robot Hand Deck is a Pro template, so commercial and client use requires Pro membership. Pro members see the full prompt and get the source code of the demo. The published brief, stack and variables are visible to everyone, while free prompts and DESIGN.md files are licensed for personal, non-commercial use only.
+### Can I use the Dexterous Tactile Robot Hand Deck for a client pitch?
+Commercial and client use of the Dexterous Tactile Robot Hand Deck template requires Pro. The free prompt and every DESIGN.md are licensed for personal, non-commercial use under CC BY-NC 4.0. Pro templates show the brief, stack and variables publicly and the full prompt to Pro members, and source code of the demos comes with Pro.
 
-### How does the fingertip pressure heatmap and factory payback modeler work in the deck?
-The heatmap SVG on slide four shows animated normal and shear force rings at each fingertip, switching between four grip scenarios at 0.4 N, 4.2 N, 6.8 N and a 25 kg power grasp. The factory shift payback modeler lets you adjust shift and uptime assumptions to read out CapEx payback, so the deck responds live to questions during a pitch.
+### Which AI coding agents built the Dexterous Tactile Robot Hand Deck demos?
+Two live demos were built from the same prompt: KinetiGrip — 20-DOF Dexterous Tactile Hand by Gemini 4 Neon in Antigravity, and Palmaris Robotics — Tendon-Driven Tactile Hands by GPT-6.3 Astra in Codex. You can open both on the page to compare how each agent handled the tactile heatmap, the actuator cutaway and the payback modeler before choosing which to start from.
 
-### Which AI coding tools can build this robotics pitch deck from the prompt?
-The live KinetiGrip demo of the Dexterous Tactile Robot Hand Deck was built with Gemini 4 Neon in Antigravity. The prompt is plain enough to paste into Claude Code, Codex, Cursor, Windsurf, GitHub Copilot or Gemini CLI, and VibeFather's model comparison pages show how each one handled similar template prompts.
+### How do I present this deck live and navigate between slides?
+The Dexterous Tactile Robot Hand Deck runs as a static site with no backend. Use the left and right arrow keys, Space, Home and End to move between slides, G to open the Slide Overview Grid, and N to show Presenter Notes. On a 390x844 mobile screen the slides stack vertically. Build with npm run build and deploy the dist folder to any static host.
 
 ### How do I build a dexterous tactile robot hand deck template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add dexterous-tactile-robot-hand-deck, replace [BRAND], [BRAND_SLUG], [HARDWARE_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add dexterous-tactile-robot-hand-deck, replace [BRAND], [BRAND_SLUG], [HARDWARE_SPEC] and [RAISE_BADGE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Dexterous Tactile Robot Hand Deck template demo?
-The KinetiGrip — 20-DOF Dexterous Tactile Hand case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The Palmaris Robotics — Tendon-Driven Tactile Hands case was built by GPT-6.3 Astra in Codex; the KinetiGrip — 20-DOF Dexterous Tactile Hand case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Dexterous Tactile Robot Hand Deck template use?
 Dexterous Tactile Robot Hand Deck is a single-page website template tailored for pitch deck and deep tech, built with React, Tailwind CSS and Vite and interactive diagram, interactive chart and keyboard navigation. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

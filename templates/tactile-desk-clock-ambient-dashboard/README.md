@@ -2,7 +2,7 @@
 
 > Mechanical split-flap & analog desk clock with Pomodoro timer, Web Audio chime, and world zones.
 
-<a href="https://vibefather.ai/templates/tactile-desk-clock-ambient-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-desk-clock-ambient-dashboard/afd0b280-8dfc-43b8-b0cf-933e824946c5/webp.82b4170807.webp" width="100%" alt="Tactile Desk Clock Ambient Dashboard — Mechanical Flip-Clock &amp; Ambient Focus Desk App built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/tactile-desk-clock-ambient-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/tactile-desk-clock-ambient-dashboard/08deb368-9c26-4724-bf0d-160731bbca0d/webp.e5501f5ac2.webp" width="100%" alt="Tactile Desk Clock Ambient Dashboard — Mechanical Flip-Clock &amp; Ambient Focus Desk App built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/tactile-desk-clock-ambient-dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ Tactile Desk Clock Ambient Dashboard is an industrial German-Swiss desktop timep
 | Effects | Micro-interactions, Tactile Sound |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Free for personal and non-commercial use (CC BY-NC 4.0) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-desk-clock-ambient-dashboard?case=08deb368-9c26-4724-bf0d-160731bbca0d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/tactile-desk-clock-ambient-dashboard/08deb368-9c26-4724-bf0d-160731bbca0d/shot_desktop.47cf73959c.webp" width="100%" alt="Tactile Desk Clock Ambient Dashboard — Taktwerk — Swiss Desk Chronograph, built by GPT-6.3 Astra in Codex"></a><br>
+<b>Taktwerk — Swiss Desk Chronograph</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/tactile-desk-clock-ambient-dashboard?case=08deb368-9c26-4724-bf0d-160731bbca0d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/tactile-desk-clock-ambient-dashboard?case=afd0b280-8dfc-43b8-b0cf-933e824946c5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/tactile-desk-clock-ambient-dashboard/afd0b280-8dfc-43b8-b0cf-933e824946c5/shot_desktop.01b2da2781.webp" width="100%" alt="Tactile Desk Clock Ambient Dashboard — Chrono 04 — Studio Flip &amp; Focus Clock, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>Chrono 04 — Studio Flip &amp; Focus Clock</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A writer's daily focus page: set the brand to your name, keep the 50 minute Deep Work preset, and list your three writing tasks in the Focus Queue each morning.
-- A design studio's second-monitor display: use the Signal Yellow chassis, set the city group to your client cities, and stamp your own mark on the bezel.
-- A remote team's shared tablet: set the world zones to teammates' cities and use the Pomodoro timer for standup or co-working blocks.
-- A personal branding site: rename the brand to your handle, choose the Analog Dial as the startup face, and keep Zen Fullscreen as the default view.
+- A freelance designer's focus station: set BRAND to your studio name and swap the three focus tasks for the day's client deliverables.
+- A writer's desk companion: keep the Analog Dial as DEFAULT_FACE and set DEFAULT_CITY_GROUP to your publisher's cities for deadline awareness.
+- A remote team's shared ambient screen: label MODEL_MARK with your team name and set the four world zones to where teammates work.
+- A hardware or product studio's lobby display: use the Signal Yellow chassis and put the current build or launch name in the focus queue.
 
 ## FAQ
 
-### What does the Tactile Desk Clock Ambient Dashboard include besides the clock?
-The Tactile Desk Clock Ambient Dashboard combines a split-flap flip clock and a Swiss analog chronograph face with a Pomodoro timer offering 25, 50 and 15 minute presets, a synthesized Web Audio tick and brass bell chime, four world city time zones with day and night indicators, and a three-item Today's Focus Queue saved in localStorage. Everything runs offline in one page.
+### How do I change the brand name, clock face and world cities in the Tactile Desk Clock Ambient Dashboard?
+The Tactile Desk Clock Ambient Dashboard is driven by four variables. Set BRAND to your instrument name, MODEL_MARK to the short silkscreen badge on the bezel, DEFAULT_FACE to either Mechanical Split-Flap or the Analog Dial, and DEFAULT_CITY_GROUP to the four world zones you want in the lower rail. Replace the default copy in the content file so headlines and labels match your values.
 
-### How do I change the clock face, chassis finish and time format?
-The Tactile Desk Clock Ambient Dashboard switches faces through the Face Switcher in the top control bar, toggling between Flip Clock and Analog Dial. The same bar holds the 12h and 24h toggle, three Chassis Finish dots for Warm Ivory, Matte Obsidian and Signal Yellow, the audio Mute control and the Zen Focus Fullscreen button. Zen Mode fades the chrome until you hover or press Esc.
+### Does the Tactile Desk Clock Ambient Dashboard play sound automatically, and can I turn the tick and chime off?
+The Tactile Desk Clock Ambient Dashboard does not autoplay audio. Its mechanical escapement tick and brass bell chime are synthesized in the browser with the Web Audio API and start only after you click, so nothing fires on page load. A Mute toggle stays visible at all times, and you can silence the tick and chime while keeping the Pomodoro timer running.
 
-### Can I customize the brand name and world city time zones in this template?
-Yes. The Tactile Desk Clock Ambient Dashboard exposes a brand name variable defaulting to Chrono 04, a chassis silkscreen mark defaulting to CH-04 AMBIENT TIMEPIECE, a startup face variable and a city group variable defaulting to San Francisco, London, Zurich and Tokyo. Edit these in the content file and rewrite the headings and labels to match your own instrument.
+### Can I use the Tactile Desk Clock Ambient Dashboard offline on a tablet or second monitor?
+Yes. The Tactile Desk Clock Ambient Dashboard is a static Vite and React build with no backend, no external APIs and self-hosted fonts, so it runs entirely in the browser. Build it once, open the page on a tablet or secondary monitor, and the split-flap or analog face, Pomodoro timer, world city strip and focus queue keep working without a network connection.
 
-### Does the clock chime or tick automatically when the page loads?
-No. The Tactile Desk Clock Ambient Dashboard initializes audio strictly inside user click handlers, so nothing plays on load. The mechanical escapement tick and the warm brass bell chime are synthesized locally with the Web Audio API, with no external audio files, and an always-visible Mute toggle sits in the top control bar so you can silence both.
+### How does the Pomodoro timer and Today's Focus Queue work in the Tactile Desk Clock Ambient Dashboard?
+The Pomodoro bay in the Tactile Desk Clock Ambient Dashboard offers three presets: 25m Focus, 50m Deep Work and 15m Rest, with Start, Pause and Reset buttons and a circular progress arc. The Today's Focus Queue holds three tasks beside the clock; you add, check off and clear completed items, and they persist in localStorage so they stay visible across reloads.
 
-### How do I add the Tactile Desk Clock Ambient Dashboard to a project?
-Run npx vibefather add tactile-desk-clock-ambient-dashboard to pull the template into your project, then install dependencies and start the Vite dev server. The Tactile Desk Clock Ambient Dashboard is free to use with its prompt for personal, non-commercial work under CC BY-NC 4.0, while commercial or client use requires a VibeFather Pro license.
+### Is the Tactile Desk Clock Ambient Dashboard template free, and which AI tools can build it?
+The Tactile Desk Clock Ambient Dashboard is a free template. Its prompt and DESIGN.md are free for personal, non-commercial use under CC BY-NC 4.0, while commercial or client work needs a VibeFather Pro license. The published demos were built by Gemini 4 Neon in Antigravity and GPT-6.3 Astra in Codex, and you can also paste the prompt into Claude Code, Cursor, Windsurf or GitHub Copilot.
 
 ### How do I build a tactile desk clock ambient dashboard template with AI?
-Copy the prompt from this page or run npx vibefather add tactile-desk-clock-ambient-dashboard, replace [BRAND], [MODEL_MARK], [DEFAULT_FACE] and [DEFAULT_CITY_GROUP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the prompt from this page or run npx vibefather add tactile-desk-clock-ambient-dashboard, replace [BRAND], [MODEL_MARK], [DEFAULT_FACE] and [DEFAULT_CITY_GROUP] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Tactile Desk Clock Ambient Dashboard template demo?
-The Chrono 04 — Studio Flip & Focus Clock case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The Taktwerk — Swiss Desk Chronograph case was built by GPT-6.3 Astra in Codex; the Chrono 04 — Studio Flip & Focus Clock case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Tactile Desk Clock Ambient Dashboard template use?
 Tactile Desk Clock Ambient Dashboard is a single-page website template tailored for fun & play and personal branding, built with React and Tailwind CSS and micro-interactions and tactile sound. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

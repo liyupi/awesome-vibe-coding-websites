@@ -2,7 +2,7 @@
 
 > Tactile machined-aluminum optical lens lab with live 9-blade SVG aperture iris, focal raytrace cone, and Canvas bokeh preview.
 
-<a href="https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/camera-lens-optical-depth-of-field-lab/0766a1f4-8015-488d-bc9c-7cba4701371a/webp.2aff4b40d5.webp" width="100%" alt="Camera Lens Optical Depth-of-Field Lab — Tactile Camera Lens &amp; Depth-of-Field Lab built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/camera-lens-optical-depth-of-field-lab/0ddc30ab-81d0-4b16-b43a-b1111418c598/webp.8dc39e63d4.webp" width="100%" alt="Camera Lens Optical Depth-of-Field Lab — Tactile Camera Lens &amp; Depth-of-Field Lab built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A tactile German optical-engineering hardware simulator for photographers, cinem
 | Effects | Interactive Diagram, Micro-interactions |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?case=0ddc30ab-81d0-4b16-b43a-b1111418c598&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/camera-lens-optical-depth-of-field-lab/0ddc30ab-81d0-4b16-b43a-b1111418c598/shot_desktop.4e852c82c0.webp" width="100%" alt="Camera Lens Optical Depth-of-Field Lab — FokalWerk C-85 — Cinema Iris &amp; Bokeh Instrument, built by GPT-6.3 Astra in Codex"></a><br>
+<b>FokalWerk C-85 — Cinema Iris &amp; Bokeh Instrument</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?case=0ddc30ab-81d0-4b16-b43a-b1111418c598&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/camera-lens-optical-depth-of-field-lab?case=0766a1f4-8015-488d-bc9c-7cba4701371a&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/camera-lens-optical-depth-of-field-lab/0766a1f4-8015-488d-bc9c-7cba4701371a/shot_desktop.392c019e73.webp" width="100%" alt="Camera Lens Optical Depth-of-Field Lab — OptikLab M-50 — Optical Depth-of-Field Bench, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>OptikLab M-50 — Optical Depth-of-Field Bench</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A camera rental house: set BRAND to your shop, list your real prime and zoom lenses as presets, and engrave your rental desk name in the faceplate subtitle.
-- A film school or photography course: keep the default optics, rename the brand to the course, and use the Copy Field Optics Card output in depth-of-field assignments.
-- A cinematographer's portfolio: set DEFAULT_FOCAL and DEFAULT_APERTURE to your go-to lens, then link the bokeh preview section to your reel.
-- A lens repair or calibration workshop: rebrand as your bench, use the iris blade counts to explain aperture service, and point the footer link to your booking page.
+- A camera rental house: set BRAND to your shop, list your primes in the six presets and use the Copy Field Optics Card as a depth-of-field cheat sheet for clients.
+- A film school or photography course: keep the default optics, set ENGRAVING to the lesson name and walk students through how sensor format and aperture move the near and far limits.
+- A cinematographer's portfolio: set BRAND to your reel name, DEFAULT_FOCAL and DEFAULT_APERTURE to your kit, and use the bokeh preview to show your look.
+- A lens repair or calibration shop: set BRAND to the workshop, use the iris blades and engraved scale to explain aperture mechanics, and link the field card to your service notes.
 
 ## FAQ
 
 ### What does the Camera Lens Optical Depth-of-Field Lab actually calculate?
-The Camera Lens Optical Depth-of-Field Lab runs thin-lens equations in the browser: hyperfocal distance, near and far depth-of-field limits, total DOF, background circle of confusion, and 35mm-equivalent field of view. You set sensor format (Medium Format 44x33, Full Frame 36x24, Super35, M43), focal length from 24mm to 135mm, f-stop from f/1.2 to f/16 in 1/3 stops, and focus distance from 0.4m to 20m.
+The Camera Lens Optical Depth-of-Field Lab computes real thin-lens optics in the browser: hyperfocal distance, near limit, far limit and total depth of field, plus background blur circle of confusion and 35mm-equivalent field of view across four sensor formats. The diagram redraws as you turn the aperture ring or change focal length and focus distance, so the numbers and the barrel scale always match.
 
-### Can I change the aperture blade count and see the iris move?
-Yes. The Camera Lens Optical Depth-of-Field Lab draws the mechanical aperture iris as an SVG and lets you switch blade counts between 5, 7, 9 and 11. Each blade pivots as you turn the aperture ring, so the opening changes shape as well as size. The blade count also shapes the polygonal bokeh in the Canvas preview, which is why a 5-blade lens renders pentagonal highlights and a 9-blade lens renders rounder ones.
+### How do I change the aperture blade count and f-stop range in the lens lab?
+The Camera Lens Optical Depth-of-Field Lab has an interactive SVG aperture iris you can set to 5, 7, 9 or 11 blades, and an aperture ring stepping in exact 1/3 stops from f/1.2 to f/16. Changing the ring pivots the blades and updates the bokeh preview, so polygonal highlights show the blade shape you picked. Set the starting values with DEFAULT_FOCAL and DEFAULT_APERTURE.
 
-### What are the lens presets and the Copy Field Optics Card for?
-The Camera Lens Optical Depth-of-Field Lab ships with six classic prime and cinema lens presets that load a starting focal length, aperture and format in one click. The Copy Field Optics Card button copies your current settings and the resulting depth-of-field figures as a text card, so you can paste them into a shot list, a client note or a focus-pulling sheet without retyping the numbers.
+### Can I put my own brand name on this optical lens simulator?
+Yes. The Camera Lens Optical Depth-of-Field Lab is built around four variables: BRAND for the instrument name, ENGRAVING for the technical subtitle engraved on the faceplate, DEFAULT_FOCAL for the starting focal length between 24mm and 135mm, and DEFAULT_APERTURE for the starting f-stop. The prompt asks the agent to rewrite every headline, label and paragraph to match your values.
 
-### How do I rebrand the lens lab for my own optical or camera business?
-The Camera Lens Optical Depth-of-Field Lab prompt exposes four variables: BRAND for the instrument name, ENGRAVING for the technical subtitle on the faceplate, DEFAULT_FOCAL for the opening focal length between 24 and 135, and DEFAULT_APERTURE for the starting f-stop. Set those in the content file, then rewrite the headline and section copy to match. The optical math, iris animation and bokeh preview stay as they are.
+### What are the six lens presets and the Copy Field Optics Card for?
+The Camera Lens Optical Depth-of-Field Lab ships with six classic prime and cinema lens presets that load a starting focal length, aperture and sensor format in one click. The Copy Field Optics Card button copies the current field setup, so a focus puller or photographer can paste the near limit, far limit, hyperfocal distance and total depth of field into notes or a shot list.
 
-### Can I use the Camera Lens Optical Depth-of-Field Lab for a commercial photography site?
-The Camera Lens Optical Depth-of-Field Lab is a Pro template. Commercial and client use needs Pro, which also gives you the full published prompt and the source code of the demos, while free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use. The demo was built by Gemini 4 Neon in Antigravity, and you can rebuild it with Claude Code, Codex, Cursor or Windsurf from the same prompt.
+### Which sensor formats can I compare in the depth-of-field diagram?
+The Camera Lens Optical Depth-of-Field Lab traces the optical cross-section for Medium Format 44x33, Full Frame 36x24, Super35 and M43. Switching format changes the circle-of-confusion used in the equations, so near and far limits shift for the same focal length, aperture and focus distance. Focal lengths run from 24mm to 135mm and focus distance from 0.4m to 20m.
 
 ### How do I build a camera lens optical Depth-of-Field lab website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add camera-lens-optical-depth-of-field-lab, replace [BRAND], [ENGRAVING], [DEFAULT_FOCAL] and [DEFAULT_APERTURE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add camera-lens-optical-depth-of-field-lab, replace [BRAND], [ENGRAVING], [DEFAULT_FOCAL] and [DEFAULT_APERTURE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Camera Lens Optical Depth-of-Field Lab website template demo?
-The OptikLab M-50 — Optical Depth-of-Field Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The FokalWerk C-85 — Cinema Iris & Bokeh Instrument case was built by GPT-6.3 Astra in Codex; the OptikLab M-50 — Optical Depth-of-Field Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Camera Lens Optical Depth-of-Field Lab website template use?
 Camera Lens Optical Depth-of-Field Lab is a single-page website template tailored for interactive demo and creative tool, built with Canvas, React, Tailwind CSS and Vite and interactive diagram and micro-interactions. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

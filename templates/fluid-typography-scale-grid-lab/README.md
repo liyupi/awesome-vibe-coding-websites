@@ -2,7 +2,7 @@
 
 > Swiss editorial typography workbench calculating modular ratios, CSS clamp() tokens, line-measure grades, and WCAG contrast.
 
-<a href="https://vibefather.ai/templates/fluid-typography-scale-grid-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/fluid-typography-scale-grid-lab/be810512-1aac-4d1a-b6ff-b4b7ec8dd833/webp.fe81e5a795.webp" width="100%" alt="Fluid Typography Scale &amp; Grid Lab — Swiss Fluid Typography &amp; CSS clamp() Lab built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/fluid-typography-scale-grid-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/fluid-typography-scale-grid-lab/574a0aaf-cf80-4279-a275-6faf36f13a26/webp.dce5d2d7e4.webp" width="100%" alt="Fluid Typography Scale &amp; Grid Lab — Swiss Fluid Typography &amp; CSS clamp() Lab built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/fluid-typography-scale-grid-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A tactile Swiss Bauhaus editorial typography & responsive optical-grid workbench
 | Effects | Live Preview, Interactive Diagram, Code Editor |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/fluid-typography-scale-grid-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/fluid-typography-scale-grid-lab?case=574a0aaf-cf80-4279-a275-6faf36f13a26&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/fluid-typography-scale-grid-lab/574a0aaf-cf80-4279-a275-6faf36f13a26/shot_desktop.55b9940a27.webp" width="100%" alt="Fluid Typography Scale &amp; Grid Lab — RasterForm — Swiss Optical Type System, built by GPT-6.3 Astra in Codex"></a><br>
+<b>RasterForm — Swiss Optical Type System</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/fluid-typography-scale-grid-lab?case=574a0aaf-cf80-4279-a275-6faf36f13a26&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/fluid-typography-scale-grid-lab?case=be810512-1aac-4d1a-b6ff-b4b7ec8dd833&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/fluid-typography-scale-grid-lab/be810512-1aac-4d1a-b6ff-b4b7ec8dd833/shot_desktop.6cce7673bf.webp" width="100%" alt="Fluid Typography Scale &amp; Grid Lab — GridType Lab — Fluid Scale &amp; Clamp Bench, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>GridType Lab — Fluid Scale &amp; Clamp Bench</b><br>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A design-system team: set [BRAND] to your library name and [DEFAULT_RATIO] to your house ratio, then export the Tailwind fontSize block as your type tokens.
-- An editorial studio: use [SPECIMEN_TITLE] for a client headline, pick a serif and grotesk pairing, and check the 45–75ch measure before handoff.
-- A frontend developer learning fluid type: keep the default grid toggles on, scrub 360px to 1440px, and copy the :root CSS into a side project.
-- A brand consultant: switch paper and ink colors to the client palette, run the WCAG AA/AAA checker, and save the Design Tokens JSON as the deliverable.
+- A design-system team at a product company: set BRAND to your system name, DEFAULT_RATIO to your house ratio and SPECIMEN_TITLE to a real UI heading, then export the Tailwind fontSize tokens into your config.
+- A freelance editorial designer: use the lab as a client-facing type specimen, swapping SPECIMEN_TITLE for the publication name and toggling the 12-column grid during reviews.
+- A frontend consultancy: rebrand SYSTEM_TAG to your accessibility audit label and use the WCAG contrast checker to document AA and AAA pairings for a client's palette.
+- A type foundry or font studio: replace the self-hosted font pairing with your own families, set DEFAULT_RATIO to your recommended scale, and share the JSON tokens with licensees.
 
 ## FAQ
 
-### How does the Fluid Typography Scale & Grid Lab calculate CSS clamp() values?
-The Fluid Typography Scale & Grid Lab uses exact CSS linear interpolation to build each token: a minimum rem size, an intercept rem plus a slope in viewport units, and a maximum rem size. You set your min and max viewports and a modular ratio from 1.125 Minor Second up to 1.618 Golden Ratio, and the workbench generates the matching clamp() for every step in the scale.
+### What does the Fluid Typography Scale & Grid Lab actually calculate for me?
+The Fluid Typography Scale & Grid Lab computes a modular type scale using CSS clamp() interpolation between a minimum and a maximum viewport width. You pick a ratio from 1.125 Minor Second to 1.618 Golden Ratio, set the viewport range, and the lab generates fluid font sizes with exact minimum, intercept and slope values. It also grades line length against a 45–75ch character measure, checks WCAG 2.1 AA and AAA contrast, and exports the result as production CSS, Tailwind fontSize tokens or W3C Design Tokens JSON.
 
-### Can I export the fluid type scale to Tailwind or design tokens?
-Yes. The Fluid Typography Scale & Grid Lab has one-click exporters for production CSS :root custom properties, a Tailwind fontSize configuration, and W3C Design Tokens JSON. Each export reflects the ratios, viewport bounds and font pairing currently set in the workbench, so you can paste the result straight into your stylesheet, tailwind config or token pipeline.
+### How do I copy the fluid type scale into my own CSS or Tailwind project?
+The Fluid Typography Scale & Grid Lab has one-click exporters for three formats. The Copy Production CSS option writes a ready :root block of custom properties holding each clamp() size. The Tailwind fontSize option returns a fontSize object you can paste into your Tailwind CSS config. The W3C Design Tokens JSON option gives you a structured token file for design-system tooling. All three reflect the ratio, viewport range and font pairing currently set on the specimen stage.
 
-### How do I check line length and contrast in the typography workbench?
-The Fluid Typography Scale & Grid Lab includes a live character-measure indicator that grades your specimen against the 45–75ch readability range as you scrub the viewport, plus a WCAG 2.1 AA and AAA contrast checker for your ink and paper colors. Both update as you change the type scale, so you can confirm a headline and body pairing reads well before copying the CSS.
+### Can I preview how the type scale looks at different screen widths before I commit?
+Yes. The Viewport Scrubbing Specimen Stage in the Fluid Typography Scale & Grid Lab lets you drag between 360px and 1440px and watch the specimen headline and body text reflow live. You can toggle a 4px or 8px baseline grid and a 12-column Swiss grid over the specimen, so you can judge whether the line heights sit on the baseline and whether the measure stays inside the 45–75ch readability band at every width.
 
-### Can I change the fonts and headline in the live specimen stage?
-The Fluid Typography Scale & Grid Lab ships with a self-hosted font pairing switcher covering Instrument Serif, Space Grotesk, Inter and JetBrains Mono, and the specimen headline defaults to "Clarity Through Proportion & Rhythm." You can swap the pairing and the specimen text, then toggle the 4px and 8px baseline grids and the 12-column Swiss grid to inspect the result.
+### How do I change the brand name, default ratio and specimen headline in the template?
+The Fluid Typography Scale & Grid Lab exposes four variables: BRAND, SYSTEM_TAG, DEFAULT_RATIO and SPECIMEN_TITLE. Set BRAND to your lab or studio name, SYSTEM_TAG to the technical badge in the top bar, DEFAULT_RATIO to the modular ratio the lab opens with, and SPECIMEN_TITLE to the headline shown in the live specimen stage. The prompt keeps all copy in one content file, so you can swap the remaining labels and paragraphs without touching layout or components.
 
-### Do I need Pro to use this typography template for client design systems?
-The Fluid Typography Scale & Grid Lab is a Pro template. Its brief, stack and variables are public, while the full prompt and the demo source code come with Pro membership. Free templates' prompts and every DESIGN.md are licensed CC BY-NC 4.0 for personal, non-commercial use; commercial and client work requires Pro.
+### Can I use the Fluid Typography Scale & Grid Lab for client design-system work?
+Commercial and client use of the Fluid Typography Scale & Grid Lab requires Pro. The template is a Pro template, which means its brief, stack and variables are public while the full prompt and the demo source code come with Pro membership. Free prompts and every DESIGN.md on VibeFather are licensed for personal, non-commercial use only. Once you have Pro, you can adapt the lab for a client's type system and hand over the exported CSS or Tailwind tokens.
 
 ### How do I build a fluid typography scale & grid lab website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add fluid-typography-scale-grid-lab, replace [BRAND], [SYSTEM_TAG], [DEFAULT_RATIO] and [SPECIMEN_TITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add fluid-typography-scale-grid-lab, replace [BRAND], [SYSTEM_TAG], [DEFAULT_RATIO] and [SPECIMEN_TITLE] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Fluid Typography Scale & Grid Lab website template demo?
-The GridType Lab — Fluid Scale & Clamp Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The RasterForm — Swiss Optical Type System case was built by GPT-6.3 Astra in Codex; the GridType Lab — Fluid Scale & Clamp Bench case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Fluid Typography Scale & Grid Lab website template use?
 Fluid Typography Scale & Grid Lab is a single-page website template tailored for creative tool and devtools, built with React, Tailwind CSS and Vite and live preview, interactive diagram and code editor. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

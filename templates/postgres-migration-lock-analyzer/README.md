@@ -2,7 +2,7 @@
 
 > Daylight Swiss Postgres DDL safety console analyzing ACCESS EXCLUSIVE lock queues, QPS contention timelines, and safe SQL rewrites.
 
-<a href="https://vibefather.ai/templates/postgres-migration-lock-analyzer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/postgres-migration-lock-analyzer/ed315091-27b3-48cf-8830-28a15ecaea97/webp.4a7cd7ffc7.webp" width="100%" alt="Postgres Migration Lock Analyzer — Postgres Zero-Downtime Lock Analyzer built by Gemini 4 Neon"></a>
+<a href="https://vibefather.ai/templates/postgres-migration-lock-analyzer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/postgres-migration-lock-analyzer/9f6c7b36-54fa-46a8-bb48-c20021687605/webp.3bec7d5d63.webp" width="100%" alt="Postgres Migration Lock Analyzer — Postgres Zero-Downtime Lock Analyzer built by GPT-6.3 Astra and Gemini 4 Neon"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/postgres-migration-lock-analyzer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,13 +16,18 @@ A daylight Swiss database reliability console built for backend engineers, DBAs,
 | Effects | Interactive Diagram, Live Calculator |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + lucide-react |
 | Pages | 1 |
-| Built with | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="13" height="13" alt=""> [Gemini 4 Neon](../../models/gemini-4-neon.md) in Antigravity |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/postgres-migration-lock-analyzer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/postgres-migration-lock-analyzer?case=9f6c7b36-54fa-46a8-bb48-c20021687605&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/postgres-migration-lock-analyzer/9f6c7b36-54fa-46a8-bb48-c20021687605/shot_desktop.c2963b9ad9.webp" width="100%" alt="Postgres Migration Lock Analyzer — SchemaSafe — Production DDL Lock &amp; Contention Console, built by GPT-6.3 Astra in Codex"></a><br>
+<b>SchemaSafe — Production DDL Lock &amp; Contention Console</b><br>
+<sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/postgres-migration-lock-analyzer?case=9f6c7b36-54fa-46a8-bb48-c20021687605&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/postgres-migration-lock-analyzer?case=ed315091-27b3-48cf-8830-28a15ecaea97&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/postgres-migration-lock-analyzer/ed315091-27b3-48cf-8830-28a15ecaea97/shot_desktop.87957b1feb.webp" width="100%" alt="Postgres Migration Lock Analyzer — LockGuard — Postgres Zero-Downtime Migration Analyzer, built by Gemini 4 Neon in Antigravity"></a><br>
 <b>LockGuard — Postgres Zero-Downtime Migration Analyzer</b><br>
@@ -51,33 +56,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A platform team at a payments company: set the cluster label to your orders primary and the guard policy to your lock_timeout standard, then preset your riskiest migration as the default.
-- A database consultancy: rename the brand to your practice, keep the audit history, and use the downloaded .sql plans as client-ready deliverables.
-- An engineering lead preparing a release: load the upcoming migration, tune table rows and QPS to production figures, and screenshot the contention timeline for the deploy review.
-- A startup with a small Postgres cluster: set the cluster profile to your app database and use the safe SQL export as a checklist before each schema change.
+- A platform team at a payments company: set DB_TARGET to your ledger primary and GUARD_POLICY to your lock_timeout rule, then preload the migration that once caused an incident.
+- A database consultancy: set BRAND to your practice name and BRAND_SLUG for exported files, and use the saved audit history to walk clients through each risky statement.
+- An internal DBA guild: set DEFAULT_MIGRATION to your team's standard FK-and-index template so every engineer starts from a known example.
+- A SaaS startup without a DBA: keep the safe expand-and-contract plan output and set GUARD_POLICY to a strict zero-downtime rule your founders can quote in review.
 
 ## FAQ
 
-### What Postgres lock hazards does the Postgres Migration Lock Analyzer template detect?
-The Postgres Migration Lock Analyzer template parses pasted or preset SQL statement-by-statement and flags at least eight real hazards: CREATE INDEX without CONCURRENTLY, ALTER COLUMN TYPE full table rewrites, ADD COLUMN NOT NULL with a volatile or missing default, ADD FOREIGN KEY and ADD CHECK without NOT VALID, SET NOT NULL without a prior check constraint, missing SET lock_timeout, and multi-DDL inside explicit BEGIN/COMMIT holding locks across statements. Each statement gets its exact Postgres lock mode, including ACCESS EXCLUSIVE, SHARE and SHARE UPDATE EXCLUSIVE.
+### What kinds of Postgres DDL hazards does the Postgres Migration Lock Analyzer detect?
+The Postgres Migration Lock Analyzer parses pasted or preset SQL statement by statement and flags at least eight real hazards: CREATE INDEX without CONCURRENTLY, ALTER COLUMN TYPE that rewrites the table, ADD COLUMN NOT NULL with a volatile or missing default, ADD FOREIGN KEY and ADD CHECK missing NOT VALID, SET NOT NULL without a prior check constraint, a missing SET lock_timeout, and multi-DDL inside an explicit BEGIN/COMMIT that holds locks across statements. Each statement gets its exact lock mode.
 
-### How does the Lock-Queue Contention Timeline work in the Postgres Migration Lock Analyzer template?
-The Postgres Migration Lock Analyzer template renders an interactive SVG timeline driven by three inputs: Table Rows (1M to 250M), Production QPS and Longest Active Analytical Query in seconds. The timeline shows how a queued ACCESS EXCLUSIVE lock blocks later reads and writes, so you can see the lock-queue pileup before deploy. Change the row count or QPS and the contention picture updates, which makes it easy to explain to a team why a seemingly small migration is risky.
+### How does the lock-queue contention timeline work in the Postgres Migration Lock Analyzer?
+The Postgres Migration Lock Analyzer renders an interactive SVG timeline driven by three inputs: Table Rows (1M to 250M), Production QPS, and Longest Active Analytical Query in seconds. It shows how an ACCESS EXCLUSIVE lock waits behind running queries and how every later request queues behind that wait, so you can see the pileup before it reaches production. Change the inputs and the timeline redraws.
 
-### Can the Postgres Migration Lock Analyzer template rewrite a dangerous migration into safe SQL?
-Yes. The Postgres Migration Lock Analyzer template synthesizes a Safe Zero-Downtime Multi-Step Expand-and-Contract SQL plan for the migration you paste, with SET lock_timeout and SET statement_timeout guards. You get one-click Copy Safe SQL and a Download .sql migration file export, and the exported filename uses your brand slug. Saved audit runs persist in localStorage, so you can return to a previous analysis and compare plans before a deploy window.
+### Does the Postgres Migration Lock Analyzer write safe zero-downtime SQL for me?
+Yes. The Postgres Migration Lock Analyzer synthesizes a multi-step expand-and-contract SQL plan for each risky statement, with SET lock_timeout and SET statement_timeout guards in place. You get one-click copy of the safe SQL and a download of a .sql migration file named from your BRAND_SLUG, so the rewrite can go straight into your migration folder after review.
 
-### Who is the Postgres Migration Lock Analyzer template for?
-The Postgres Migration Lock Analyzer template is built for backend engineers, DBAs, staff infrastructure architects and SaaS engineering leads running high-traffic PostgreSQL clusters. It suits teams that review DDL migrations before production and want a shared visual explanation of lock queues rather than a written warning. The Swiss, light, minimal console style keeps the focus on SQL and risk colors: crimson for danger, emerald for safe-concurrent, amber for caution.
+### Can I use the Postgres Migration Lock Analyzer for client work or inside my company?
+The Postgres Migration Lock Analyzer is a Pro template. Pro unlocks the full prompt and the source code of the demos for commercial and client use, while free prompts and every DESIGN.md stay under CC BY-NC 4.0 for personal, non-commercial use. The brief, stack and variables are public on the page, so you can check the fit before upgrading.
 
-### How do I adapt the Postgres Migration Lock Analyzer template to my own database and migration?
-Set the brand name, cluster profile label, default migration filename and guard policy in the template's content file, then rebuild. The cluster label appears in the header, the default migration loads in the SQL editor tab and the guard policy shows as a top-bar badge. The analyzer itself runs client-side with no backend or external APIs, so you can host the static build anywhere and keep your SQL inside the browser.
+### How do I rebrand the Postgres Migration Lock Analyzer for my own database team?
+Set BRAND and BRAND_SLUG to your tool name and domain handle, DB_TARGET to your cluster profile such as your primary and row count, GUARD_POLICY to your lock_timeout rule, and DEFAULT_MIGRATION to the migration file you want preloaded in the editor. Then rewrite the headlines and labels in the content file to match, keeping the layout and Swiss styling as described.
 
 ### How do I build a postgres migration lock analyzer website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add postgres-migration-lock-analyzer, replace [BRAND], [BRAND_SLUG], [DB_TARGET] and [DEFAULT_MIGRATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add postgres-migration-lock-analyzer, replace [BRAND], [BRAND_SLUG], [DB_TARGET] and [DEFAULT_MIGRATION] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Postgres Migration Lock Analyzer website template demo?
-The LockGuard — Postgres Zero-Downtime Migration Analyzer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added.
+The SchemaSafe — Production DDL Lock & Contention Console case was built by GPT-6.3 Astra in Codex; the LockGuard — Postgres Zero-Downtime Migration Analyzer case was built by Gemini 4 Neon in Antigravity. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Postgres Migration Lock Analyzer website template use?
 Postgres Migration Lock Analyzer is a single-page website template tailored for database and developer tools, built with React, Tailwind CSS and Vite and interactive diagram and live calculator. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.
