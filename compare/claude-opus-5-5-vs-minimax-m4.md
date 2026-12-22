@@ -104,13 +104,6 @@
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/physics-gesture-task-workspace/47f3aed3-6968-4498-8e71-f6b10ac3445f/shot_desktop.e4f4faf3b6.webp" width="100%" alt="Physics Gesture Task Workspace built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
-<td colspan="2"><b><a href="../templates/series-a-investor-pitch-deck">Series A Investor Pitch Deck</a></b> — <sub>12-slide dark-gold Series A pitch deck with interactive ARR &amp; runway slider, cohort curve and 16:9 PDF print.</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/series-a-investor-pitch-deck/b57dab68-8460-4142-9182-c50ec5d918a1/shot_desktop.d03abe5849.webp" width="100%" alt="Series A Investor Pitch Deck built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Claude Code</sub></td>
-<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/series-a-investor-pitch-deck/e94039be-9e4a-418b-8628-30264c823923/shot_desktop.b7701c4364.webp" width="100%" alt="Series A Investor Pitch Deck built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
-</tr>
-<tr>
 <td colspan="2"><b><a href="../templates/template-library-landing-page">Template Library Landing Page</a></b> — <sub>Near-black template-library landing with an auto-scrolling wall of browser demos and one acid-lime accent.</sub></td>
 </tr>
 <tr>
@@ -123,6 +116,13 @@
 <tr>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/pixelshell/e27f26ca-7ae6-45b2-a4ab-67e7f75f2643/shot_desktop.3c97e7dcfd.webp" width="100%" alt="Retro Desktop OS Portfolio built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Cursor</sub></td>
 <td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/retro-desktop-os-portfolio/e411c82e-b135-4649-b865-c1384d5c5cdd/shot_desktop.2d16579ccf.webp" width="100%" alt="Retro Desktop OS Portfolio built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
+</tr>
+<tr>
+<td colspan="2"><b><a href="../templates/series-a-investor-pitch-deck">Series A Investor Pitch Deck</a></b> — <sub>12-slide dark-gold Series A pitch deck with interactive ARR &amp; runway slider, cohort curve and 16:9 PDF print.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/series-a-investor-pitch-deck/b57dab68-8460-4142-9182-c50ec5d918a1/shot_desktop.d03abe5849.webp" width="100%" alt="Series A Investor Pitch Deck built by Claude Opus 5.5"></a><br><sub><img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Opus 5.5 · Claude Code</sub></td>
+<td width="50%" valign="top"><a href="https://vibefather.ai/compare/claude-opus-5-5-vs-minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=compare"><img src="https://media.vibefather.ai/t/series-a-investor-pitch-deck/e94039be-9e4a-418b-8628-30264c823923/shot_desktop.b7701c4364.webp" width="100%" alt="Series A Investor Pitch Deck built by MiniMax M4"></a><br><sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · MiniMax Code</sub></td>
 </tr>
 <tr>
 <td colspan="2"><b><a href="../templates/ceramics-shop-product-page">Ceramics Shop Product Page</a></b> — <sub>A calm single-product shop page where a glaze picker recolors a code-drawn ceramic set in real time.</sub></td>

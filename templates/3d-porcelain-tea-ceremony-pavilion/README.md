@@ -2,7 +2,7 @@
 
 > Serene Three.js 3D Japanese hinoki tea pavilion overlooking a snowy zen pond: scoop matcha, pour steaming kettle water, whisk jade foam.
 
-<a href="https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-porcelain-tea-ceremony-pavilion/f41c416c-ae5e-4321-a2a9-68bae6a8b75e/webp.5b5238bdb0.webp" width="100%" alt="3D Porcelain Tea Ceremony Pavilion — 3D Japanese Wabi-Sabi Tea Ceremony &amp; Matcha Pavilion built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/3d-porcelain-tea-ceremony-pavilion/f41c416c-ae5e-4321-a2a9-68bae6a8b75e/webp.5b5238bdb0.webp" width="100%" alt="3D Porcelain Tea Ceremony Pavilion — 3D Japanese Wabi-Sabi Tea Ceremony &amp; Matcha Pavilion built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ Find quiet winter stillness inside a handcrafted Japanese hinoki timber tea pavi
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -27,6 +27,11 @@ Find quiet winter stillness inside a handcrafted Japanese hinoki timber tea pavi
 <a href="https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?case=f41c416c-ae5e-4321-a2a9-68bae6a8b75e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-porcelain-tea-ceremony-pavilion/f41c416c-ae5e-4321-a2a9-68bae6a8b75e/shot_desktop.4cafbcda1e.webp" width="100%" alt="3D Porcelain Tea Ceremony Pavilion — Kiri Tea House — Kintsugi Bowl Ceremony for Kenji, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Kiri Tea House — Kintsugi Bowl Ceremony for Kenji</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?case=f41c416c-ae5e-4321-a2a9-68bae6a8b75e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?case=b1212553-5760-45a5-8617-ad9c26b38abb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/3d-porcelain-tea-ceremony-pavilion/b1212553-5760-45a5-8617-ad9c26b38abb/shot_desktop.c2f2b4e523.webp" width="100%" alt="3D Porcelain Tea Ceremony Pavilion — Seiran Pavilion — Winter Matcha Ritual for Hana, built by Claude Fable 5.2 in Claude Code"></a><br>
+<b>Seiran Pavilion — Winter Matcha Ritual for Hana</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 in Claude Code · <a href="https://vibefather.ai/templates/3d-porcelain-tea-ceremony-pavilion?case=b1212553-5760-45a5-8617-ad9c26b38abb&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A tea studio or matcha brand: set PAVILION_NAME to your house name, use the four glazes to show your bowl range and link the #gift= invitation to your booking page.
-- A mindfulness teacher or retreat host: keep the four-step ritual as a guided pause, set SCROLL_MOTTO to your teaching line and export the 20-second film for social posts.
-- A wedding or gift sender: set GUEST_NAME and HOST_NAME per recipient, write a personal SCROLL_MOTTO and send the #gift= link instead of a paper invitation.
-- A Japanese craft gallery: switch to the Chawan Whisk Macro camera, use Kyoto Celadon and Kintsugi Gold Vein glazes and export the 2x tea folio PNG as a product card.
+- A tea ceremony school: set PAVILION_NAME to your dojo, HOST_NAME to the sensei, and SCROLL_MOTTO to a teaching proverb for students practicing the four-step ritual.
+- A wedding or anniversary gift: set GUEST_NAME to the couple, HOST_NAME to the sender, and share the #gift= link so they open a private ceremony.
+- A ceramics studio: keep the four glazes and rewrite the bowl labels to your own stoneware range, then export the folio PNG as a product card.
+- A wellness or meditation brand: switch the default atmosphere to Moonlit Candle Tea and set SCROLL_MOTTO to your own calm-focused line for a landing page.
 
 ## FAQ
 
-### What can I actually do inside the 3D Porcelain Tea Ceremony Pavilion?
-The 3D Porcelain Tea Ceremony Pavilion walks you through a four-step tea ritual in a Three.js hinoki tea house: scoop matcha, pour steaming water from a cast-iron tetsubin kettle, whisk jade foam with a bamboo chasen, then present the bowl to your guest. You can switch between four ceramic glazes, four meditative cameras and three seasonal atmospheres while procedural koto and bamboo water sounds play.
+### How do I change the pavilion name, guest and host on the tea ceremony page?
+The 3D Porcelain Tea Ceremony Pavilion template exposes four variables: PAVILION_NAME, GUEST_NAME, HOST_NAME and SCROLL_MOTTO. Set PAVILION_NAME to your tea house, GUEST_NAME to the person being served, HOST_NAME to the signature on the invitation, and SCROLL_MOTTO to the proverb that appears on the hanging scroll. The prompt asks you to rewrite every headline, paragraph and label that references them so the copy stays consistent.
 
-### How do I change the guest name, host name and scroll motto on the tea invitation?
-The 3D Porcelain Tea Ceremony Pavilion uses four variables: PAVILION_NAME, GUEST_NAME, HOST_NAME and SCROLL_MOTTO. Set them in the content file the prompt asks you to keep, and the pavilion title, hanging kakemono scroll, invitation card and host hanko signature all update. The defaults are Seiran Tea Pavilion, Hana, Sora and Peace in a single quiet bowl.
+### What can visitors actually do in the 3D tea ceremony scene?
+Visitors perform a four-step ritual: scoop matcha with the bamboo chashaku, tilt the cast-iron tetsubin to pour steaming water, whisk jade foam with the bamboo chasen, and present the bowl to the named guest. They can switch the chawan between Kyoto Celadon, Black Raku, Kintsugi Gold Vein and Shino Snow glazes, move between four meditative cameras, and change the atmosphere between Winter Snow Morning, Golden Autumn Maple and Moonlit Candle Tea.
 
-### Can I send someone a link that opens their own tea ceremony?
-Yes. The 3D Porcelain Tea Ceremony Pavilion encodes the invitation in a #gift= link, so the guest name, host name and scroll motto travel with the URL. Send that link and the recipient opens the pavilion with the ceremony already addressed to them. The same settings also drive the hanging scroll and the exported invitation card.
+### Can I send the tea ceremony as an invitation link to someone?
+Yes. The 3D Porcelain Tea Ceremony Pavilion template encodes the invitation into a #gift= link, so you can share a ceremony addressed to a specific guest and host with a chosen scroll motto. The same page exports a 20-second ceremony film as a .webm file and a 2x editorial tea folio PNG, which suits sending a keepsake rather than an interactive session.
 
-### Can I export the tea ceremony as a video or an image?
-The 3D Porcelain Tea Ceremony Pavilion exports a 20-second ceremony film as a .webm file and a 2x editorial tea folio as a PNG. Both come from the export modal, with audio captured through the browser's media stream. The PNG suits a printed or posted invitation; the WebM suits sharing the ritual as a short clip.
+### How do I use the 3D Porcelain Tea Ceremony Pavilion for a client project?
+Commercial and client use of the 3D Porcelain Tea Ceremony Pavilion template needs a Pro membership, which also unlocks the full prompt and the demo source code. Free templates' prompts and every DESIGN.md are licensed for personal, non-commercial use only. For a client, set the four variables to their tea house, guest and motto, then review the copy the prompt asks you to rewrite around those values.
 
-### What happens if my browser cannot run the 3D tea pavilion?
-The 3D Porcelain Tea Ceremony Pavilion includes an illustrated Canvas2D tea-pavilion fallback for browsers without WebGL2. The scene is drawn in two dimensions instead of Three.js, so the pavilion still opens and the ceremony still reads. The prompt also asks for zero console errors, so the fallback path is meant to be clean rather than broken.
+### What happens if a visitor's browser cannot run the 3D tea pavilion?
+The 3D Porcelain Tea Ceremony Pavilion template includes a Canvas2D illustrated tea-pavilion fallback for browsers without WebGL2. The prompt also caps the Three.js pixel ratio at 1.5 and splits Three.js into its own vendor chunk, which keeps the scene reasonable on laptops and phones. Audio is procedural Web Audio, covering the bamboo shishi-odoshi clack, pouring water, whisk rustle and pentatonic koto.
 
 ### How do I build a 3D porcelain tea ceremony pavilion website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add 3d-porcelain-tea-ceremony-pavilion, replace [PAVILION_NAME], [GUEST_NAME], [HOST_NAME] and [SCROLL_MOTTO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add 3d-porcelain-tea-ceremony-pavilion, replace [PAVILION_NAME], [GUEST_NAME], [HOST_NAME] and [SCROLL_MOTTO] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the 3D Porcelain Tea Ceremony Pavilion website template demo?
-The Kiri Tea House — Kintsugi Bowl Ceremony for Kenji case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Kiri Tea House — Kintsugi Bowl Ceremony for Kenji case was built by GPT-6.3 Astra in Codex; the Seiran Pavilion — Winter Matcha Ritual for Hana case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the 3D Porcelain Tea Ceremony Pavilion website template use?
 3D Porcelain Tea Ceremony Pavilion is a single-page website template tailored for showcasing work and product launches, built with React, Three.js and Tailwind CSS and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

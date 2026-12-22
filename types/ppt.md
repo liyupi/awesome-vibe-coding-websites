@@ -77,24 +77,24 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/adaptive-reuse-museum-masterplan-deck/168c7eb8-cd82-427c-8993-3f2d2b937bbb/shot_desktop.1dadde7bf7.webp" width="100%" alt="Adaptive-Reuse Museum Masterplan Deck website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
+<b><a href="../templates/adaptive-reuse-museum-masterplan-deck">Adaptive-Reuse Museum Masterplan Deck</a></b> <sup>PRO</sup><br>
+<sub>Monolithic travertine 16:9 adaptive-reuse industrial museum competition deck with interactive clerestory lux conservation louver SVG.</sub><br>
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/adaptive-reuse-museum-masterplan-deck/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/precision-agrivoltaic-solar-farm-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/precision-agrivoltaic-solar-farm-deck/f8d1be55-6c27-4390-b9d5-a8de2fe81e00/shot_desktop.f07953fbfb.webp" width="100%" alt="Precision Agrivoltaic Solar Farm Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/precision-agrivoltaic-solar-farm-deck">Precision Agrivoltaic Solar Farm Deck</a></b> <sup>PRO</sup><br>
 <sub>Interactive 16:9 elevated bifacial solar and specialty crop agrivoltaics pitch deck with SVG canopy microclimate lab and yield modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/precision-agrivoltaic-solar-farm-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/precision-agrivoltaic-solar-farm-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/green-hydrogen-steel-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/green-hydrogen-steel-pitch-deck/727c8aa9-22ee-40f5-97c0-76425370505c/shot_desktop.fff57d0fa9.webp" width="100%" alt="Green Hydrogen Steel Pitch Deck website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
 <b><a href="../templates/green-hydrogen-steel-pitch-deck">Green Hydrogen Steel Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Foundry-editorial 16:9 green-hydrogen direct-reduction steelmaking pitch deck with interactive CO2 waterfall SVG and CBAM tariff modeler.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/green-hydrogen-steel-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/green-hydrogen-steel-pitch-deck/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/adaptive-reuse-museum-masterplan-deck/168c7eb8-cd82-427c-8993-3f2d2b937bbb/shot_desktop.1dadde7bf7.webp" width="100%" alt="Adaptive-Reuse Museum Masterplan Deck website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
-<b><a href="../templates/adaptive-reuse-museum-masterplan-deck">Adaptive-Reuse Museum Masterplan Deck</a></b> <sup>PRO</sup><br>
-<sub>Monolithic travertine 16:9 adaptive-reuse industrial museum competition deck with interactive clerestory lux conservation louver SVG.</sub><br>
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/adaptive-reuse-museum-masterplan-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types">Live demo</a> · <a href="../templates/adaptive-reuse-museum-masterplan-deck/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=types"><img src="https://media.vibefather.ai/t/urban-cooling-superblock-pitch-deck/2998947d-8b75-490a-b782-c288f3ab0b74/shot_desktop.43defe88ca.webp" width="100%" alt="Urban Cooling Superblock Pitch Deck website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>

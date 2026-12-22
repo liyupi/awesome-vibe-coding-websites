@@ -49,16 +49,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/career-switcher-skills-first-resume/6b141bd6-0720-47a9-b111-0dcabb83c875/shot_desktop.d0a845c4e4.webp" width="100%" alt="Career Switcher Skills First Resume website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/career-switcher-skills-first-resume">Career Switcher Skills First Resume</a></b><br>
+<sub>Dual-mode interactive skills-first resume and ATS-printable PDF CV for career pivoters, with a Skill Bridge Mapper and Capstone Proofs.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/career-switcher-skills-first-resume/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/pet-care-vaccine-tracker-mobile-app/ffe9ba79-c55e-48bf-adbb-e6ee6280dd2d/shot_desktop.1c5f0dc562.webp" width="100%" alt="Pet Care Vaccine Tracker Mobile App website template — live demo built by MiniMax M4 and Kimi K3.1 Pro"></a><br>
 <b><a href="../templates/pet-care-vaccine-tracker-mobile-app">Pet Care Vaccine Tracker Mobile App</a></b><br>
 <sub>Mobile-first pet health &amp; vaccine tracker PWA with studio pet portraits, multi-pet switcher, reminders, weight chart, and vet card.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/pet-care-vaccine-tracker-mobile-app?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/pet-care-vaccine-tracker-mobile-app/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/fintech-cross-border-payments-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/fintech-cross-border-payments-deck/17059bb0-735d-43a8-a8ce-22c71de1e41f/shot_desktop.67eedbf3d1.webp" width="100%" alt="Fintech Cross Border Payments Deck website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/fintech-cross-border-payments-deck">Fintech Cross Border Payments Deck</a></b> <sup>PRO</sup><br>
-<sub>Interactive 16:9 Swiss treasury fintech pitch deck with a live FX corridor spread simulator, liquidity schematic, and GMV ROI model.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/fintech-cross-border-payments-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/fintech-cross-border-payments-deck/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -69,52 +69,52 @@
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/kimi.svg"><img src="https://vibefather.ai/icons/tools/kimi.svg" width="12" height="12" alt=""></picture>&nbsp;Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/student-grad-school-academic-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/student-grad-school-academic-cv/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/fintech-cross-border-payments-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/fintech-cross-border-payments-deck/17059bb0-735d-43a8-a8ce-22c71de1e41f/shot_desktop.67eedbf3d1.webp" width="100%" alt="Fintech Cross Border Payments Deck website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
+<b><a href="../templates/fintech-cross-border-payments-deck">Fintech Cross Border Payments Deck</a></b> <sup>PRO</sup><br>
+<sub>Interactive 16:9 Swiss treasury fintech pitch deck with a live FX corridor spread simulator, liquidity schematic, and GMV ROI model.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/fintech-cross-border-payments-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/fintech-cross-border-payments-deck/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/benchmark-chart-card-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/benchmark-chart-card-png-studio/92834372-eb81-422f-867e-afed0f4ff2ec/shot_desktop.0a3d8719bc.webp" width="100%" alt="Benchmark Chart Card PNG Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/benchmark-chart-card-png-studio">Benchmark Chart Card PNG Studio</a></b> <sup>PRO</sup><br>
 <sub>Offline 2x PNG and vector SVG studio crafting editorial benchmark bar, grouped comparison, and Pareto frontier chart cards for decks.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/benchmark-chart-card-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/benchmark-chart-card-png-studio/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/api-response-showcase-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/api-response-showcase-card-studio/bd4449c1-2c97-4c0f-be68-d734c8d0da07/shot_desktop.15a229f665.webp" width="100%" alt="API Response Showcase Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/api-response-showcase-card-studio">API Response Showcase Card Studio</a></b> <sup>PRO</sup><br>
 <sub>Offline 2x PNG and vector SVG studio crafting clean HTTP request and syntax-highlighted JSON response cards for docs and launch posts.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/api-response-showcase-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/api-response-showcase-card-studio/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/system-architecture-diagram-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/system-architecture-diagram-studio/8cd5f6c2-1ac6-443a-bb17-1cd38105c6e5/shot_desktop.4413d01bc4.webp" width="100%" alt="System Architecture Diagram Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/system-architecture-diagram-studio">System Architecture Diagram Studio</a></b> <sup>PRO</sup><br>
 <sub>Offline 2x PNG and vector SVG studio crafting clean SaaS system-architecture diagrams with editable tier nodes, latencies, and Mermaid.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/system-architecture-diagram-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/system-architecture-diagram-studio/prompt.md">Prompt</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/feedback-roadmap-changelog-hub?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/feedback-roadmap-changelog-hub/9b81bd80-f2e6-4bc6-8f90-7f5e410c36c5/shot_desktop.92cbd6d781.webp" width="100%" alt="Feedback Roadmap Changelog Hub website template — live demo built by MiniMax M4 and GPT-6.2 Sol"></a><br>
+<b><a href="../templates/feedback-roadmap-changelog-hub">Feedback Roadmap Changelog Hub</a></b><br>
+<sub>Public SaaS feature voting board, 3-column Kanban roadmap and visual changelog with live duplicate hints and admin bar.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <a href="https://vibefather.ai/templates/feedback-roadmap-changelog-hub?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/feedback-roadmap-changelog-hub/prompt.md">Prompt</a></sub>
+</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/career-switcher-skills-first-resume/6b141bd6-0720-47a9-b111-0dcabb83c875/shot_desktop.d0a845c4e4.webp" width="100%" alt="Career Switcher Skills First Resume website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
-<b><a href="../templates/career-switcher-skills-first-resume">Career Switcher Skills First Resume</a></b><br>
-<sub>Dual-mode interactive skills-first resume and ATS-printable PDF CV for career pivoters, with a Skill Bridge Mapper and Capstone Proofs.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/career-switcher-skills-first-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/career-switcher-skills-first-resume/prompt.md">Prompt</a></sub>
-</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/artisanal-sourdough-bakery-mill-house/9659af5d-7892-4ce7-89d1-80b1db2a786d/shot_desktop.06974bf10f.webp" width="100%" alt="Artisanal Sourdough Bakery Mill House website template — live demo built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="../templates/artisanal-sourdough-bakery-mill-house">Artisanal Sourdough Bakery Mill House</a></b> <sup>PRO</sup><br>
 <sub>Daylight editorial website for a stone-milled grain sourdough bakery with 4 real photos, live oven schedule, and loaf pre-order.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/artisanal-sourdough-bakery-mill-house?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/artisanal-sourdough-bakery-mill-house/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/urban-micro-mobility-proposal-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/urban-micro-mobility-proposal-deck/10c3f57b-e51b-4247-8c3f-e3f82409fabd/shot_desktop.f0c7a10722.webp" width="100%" alt="Urban Micro Mobility Proposal Deck website template — live demo built by MiniMax M4 and Gemini 4 Neon"></a><br>
 <b><a href="../templates/urban-micro-mobility-proposal-deck">Urban Micro Mobility Proposal Deck</a></b> <sup>PRO</sup><br>
 <sub>Interactive 16:9 civic micro-mobility proposal deck with a city fleet rebalancing simulator, hardware cutaway, and CO2 ROI model.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/urban-micro-mobility-proposal-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/urban-micro-mobility-proposal-deck/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/feedback-roadmap-changelog-hub?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/feedback-roadmap-changelog-hub/9b81bd80-f2e6-4bc6-8f90-7f5e410c36c5/shot_desktop.92cbd6d781.webp" width="100%" alt="Feedback Roadmap Changelog Hub website template — live demo built by MiniMax M4 and GPT-6.2 Sol"></a><br>
-<b><a href="../templates/feedback-roadmap-changelog-hub">Feedback Roadmap Changelog Hub</a></b><br>
-<sub>Public SaaS feature voting board, 3-column Kanban roadmap and visual changelog with live duplicate hints and admin bar.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/minimax.svg" width="12" height="12" alt="">&nbsp;MiniMax M4 · <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <a href="https://vibefather.ai/templates/feedback-roadmap-changelog-hub?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/feedback-roadmap-changelog-hub/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -153,24 +153,24 @@
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/developer-profile-banner-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/developer-profile-banner-png-studio/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/principal-game-engine-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/principal-game-engine-engineer-resume/273b6afb-b52d-4fdf-91f1-038796c2d0c6/shot_desktop.53f8624b0a.webp" width="100%" alt="Principal Game Engine Engineer Resume website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/principal-game-engine-engineer-resume">Principal Game Engine Engineer Resume</a></b> <sup>PRO</sup><br>
+<sub>Dual-mode interactive C++ and Vulkan rendering engineer dossier with GPU frame-budget inspector and print-clean single-column ATS resume.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/principal-game-engine-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/principal-game-engine-engineer-resume/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/kubernetes-pod-scheduling-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/kubernetes-pod-scheduling-simulator/189a3528-94bb-4dee-b2c1-b33cd22c2b1f/shot_desktop.0bf7aba2ee.webp" width="100%" alt="Kubernetes Pod Scheduling Simulator website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/kubernetes-pod-scheduling-simulator">Kubernetes Pod Scheduling Simulator</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss cluster scheduling workbench visualizing live pod bin-packing, node taints, anti-affinity, drain cascades, and YAML export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/kubernetes-pod-scheduling-simulator?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/kubernetes-pod-scheduling-simulator/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/staff-compiler-engineer-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/staff-compiler-engineer-ats-resume/d519d062-aee3-4f9e-b564-bec6702434a6/shot_desktop.76a8aa9593.webp" width="100%" alt="Staff Compiler Engineer ATS Resume website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/staff-compiler-engineer-ats-resume">Staff Compiler Engineer ATS Resume</a></b> <sup>PRO</sup><br>
 <sub>Dual-mode interactive compiler and MLIR/JIT systems engineer dossier with IR pass speedup visualizer and print-clean ATS resume.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/staff-compiler-engineer-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/staff-compiler-engineer-ats-resume/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/biotech-clinical-director-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/biotech-clinical-director-ats-resume/4e6a5b9e-3330-49cb-9c93-2636bff4e7e5/shot_desktop.8639035841.webp" width="100%" alt="Biotech Clinical Director ATS Resume website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/biotech-clinical-director-ats-resume">Biotech Clinical Director ATS Resume</a></b> <sup>PRO</sup><br>
-<sub>Dual-mode interactive clinical development executive dossier and print-clean ATS resume with Phase I–III trial ledger and plain-text export.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/biotech-clinical-director-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/biotech-clinical-director-ats-resume/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
@@ -179,12 +179,12 @@
 
 | Template | What it is | Built with | |
 |---|---|---|---|
+| [Biotech Clinical Director ATS Resume](../templates/biotech-clinical-director-ats-resume) <sup>PRO</sup> | Dual-mode interactive clinical development executive dossier and print-clean ATS resume with Phase I–III trial ledger and plain-text export. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/biotech-clinical-director-ats-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/biotech-clinical-director-ats-resume/prompt.md) |
 | [Pricing Tier Comparison Card Studio](../templates/pricing-tier-comparison-card-studio) <sup>PRO</sup> | Offline 2x PNG and vector SVG studio crafting clean SaaS pricing tier comparison cards for pitch decks, documentation, and launch posts. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/pricing-tier-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/pricing-tier-comparison-card-studio/prompt.md) |
-| [Principal Game Engine Engineer Resume](../templates/principal-game-engine-engineer-resume) <sup>PRO</sup> | Dual-mode interactive C++ and Vulkan rendering engineer dossier with GPU frame-budget inspector and print-clean single-column ATS resume. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/principal-game-engine-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/principal-game-engine-engineer-resume/prompt.md) |
 | [Product Roadmap Timeline Card Studio](../templates/product-roadmap-timeline-card-studio) <sup>PRO</sup> | Offline 2x PNG and vector SVG studio crafting clean multi-swimlane product roadmap and milestone cards for decks and updates. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/product-roadmap-timeline-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/product-roadmap-timeline-card-studio/prompt.md) |
+| [Rate Limit Algorithm Sandbox](../templates/rate-limit-algorithm-sandbox) <sup>PRO</sup> | Daylight Swiss API gateway rate-limiting simulator pitting Token Bucket, Leaky Bucket, Fixed Window, and Sliding Log against burst traffic. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/rate-limit-algorithm-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/rate-limit-algorithm-sandbox/prompt.md) |
 | [Silicon Photonics Optical Pitch Deck](../templates/silicon-photonics-optical-pitch-deck) <sup>PRO</sup> | Interactive 16:9 co-packaged silicon photonics pitch deck with SVG waveguide die schematic, pJ-per-bit cluster calculator, and notes. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/silicon-photonics-optical-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/silicon-photonics-optical-pitch-deck/prompt.md) |
 | [Applied Cryptographer Research CV](../templates/applied-cryptographer-research-cv) <sup>PRO</sup> | Dual-mode interactive zero-knowledge and applied cryptography researcher dossier with proof benchmarks, BibTeX index, and print ATS CV. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/applied-cryptographer-research-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/applied-cryptographer-research-cv/prompt.md) |
-| [Rate Limit Algorithm Sandbox](../templates/rate-limit-algorithm-sandbox) <sup>PRO</sup> | Daylight Swiss API gateway rate-limiting simulator pitting Token Bucket, Leaky Bucket, Fixed Window, and Sliding Log against burst traffic. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/rate-limit-algorithm-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/rate-limit-algorithm-sandbox/prompt.md) |
 | [DNS Propagation Record Inspector](../templates/dns-propagation-record-inspector) <sup>PRO</sup> | Daylight Swiss interactive DNS resolver tracer and zone-file workbench with recursive hop waterfall, SPF/DMARC lint, and PoP matrix. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/dns-propagation-record-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/dns-propagation-record-inspector/prompt.md) |
 | [Changelog Release Card PNG Studio](../templates/changelog-release-card-png-studio) <sup>PRO</sup> | Offline 2x PNG and vector SVG studio for SaaS founders crafting crisp release announcement cards with NEW/IMPROVED/FIXED tags and themes. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/changelog-release-card-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/changelog-release-card-png-studio/prompt.md) |
 | [Code Diff Comparison Card Studio](../templates/code-diff-comparison-card-studio) <sup>PRO</sup> | Offline 2x PNG and vector SVG studio crafting syntax-highlighted before-and-after code diff cards for threads, docs, and slides. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/code-diff-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/code-diff-comparison-card-studio/prompt.md) |

@@ -55,32 +55,32 @@
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.2 Sol · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/vertical-hydroponic-greenhouse-farm-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/vertical-hydroponic-greenhouse-farm-deck/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/saas-cohort-retention-ndr-analytics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/saas-cohort-retention-ndr-analytics-lab/50300962-8333-4afe-83dc-87f439abc96f/shot_desktop.2df361c97b.webp" width="100%" alt="SaaS Cohort Retention NDR Analytics Lab website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/saas-cohort-retention-ndr-analytics-lab">SaaS Cohort Retention NDR Analytics Lab</a></b> <sup>PRO</sup><br>
+<sub>Daylight Swiss SaaS CFO console with 12-month triangular NDR cohort heatmap, ARR bridge waterfall, and LTV:CAC simulator.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/saas-cohort-retention-ndr-analytics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/saas-cohort-retention-ndr-analytics-lab/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/staff-ai-systems-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/staff-ai-systems-engineer-resume/ed000586-bd48-46e0-88d6-2a463b0fb470/shot_desktop.8179a5f1bf.webp" width="100%" alt="Staff AI Systems Engineer Resume website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/staff-ai-systems-engineer-resume">Staff AI Systems Engineer Resume</a></b> <sup>PRO</sup><br>
 <sub>Dual-mode interactive web dossier and 1-page ATS print PDF resume for Staff ML/LLM infrastructure engineers with role filter.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/staff-ai-systems-engineer-resume?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/staff-ai-systems-engineer-resume/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/product-feature-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/product-feature-comparison-card-studio/5278d18a-b914-423e-beff-e4d6b278622b/shot_desktop.b248b3c75b.webp" width="100%" alt="Product Feature Comparison Card Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/product-feature-comparison-card-studio">Product Feature Comparison Card Studio</a></b> <sup>PRO</sup><br>
 <sub>Offline 2x PNG/SVG side-by-side product feature comparison graphic studio with 5 skins, custom rows, and instant export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/product-feature-comparison-card-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/product-feature-comparison-card-studio/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/precision-fermentation-bio-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/precision-fermentation-bio-foundry/e1a88149-606d-42cd-8130-c74870b621e1/shot_desktop.eb2eed3986.webp" width="100%" alt="Precision Fermentation Bio-Foundry website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/precision-fermentation-bio-foundry">Precision Fermentation Bio-Foundry</a></b> <sup>PRO</sup><br>
 <sub>Warm scientific 16:9 precision fermentation bio-foundry pitch deck with interactive bioreactor scale cost-parity SVG and offtake modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/precision-fermentation-bio-foundry?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/precision-fermentation-bio-foundry/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/box-breathing-calm-pacer-pwa?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/box-breathing-calm-pacer-pwa/bc66076e-043c-44d1-b889-160f91cabfc5/shot_desktop.af13a96b09.webp" width="100%" alt="Box Breathing &amp; Calm Pacer PWA website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/box-breathing-calm-pacer-pwa">Box Breathing &amp; Calm Pacer PWA</a></b> <sup>PRO</sup><br>
-<sub>Zero-bezel daylight eucalyptus mobile breathwork PWA guiding Box, Physiological Sigh, and 4-7-8 cycles with Web Audio singing-bowl cues.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/box-breathing-calm-pacer-pwa?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/box-breathing-calm-pacer-pwa/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/rag-chunking-retrieval-sandbox?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/rag-chunking-retrieval-sandbox/e0cc04e4-df65-4a7b-abf9-8aeb6672bc44/shot_desktop.22cb5fd8af.webp" width="100%" alt="RAG Chunking &amp; Retrieval Sandbox website template — live demo built by Gemini 4 Neon"></a><br>
@@ -91,16 +91,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/box-breathing-calm-pacer-pwa?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/box-breathing-calm-pacer-pwa/bc66076e-043c-44d1-b889-160f91cabfc5/shot_desktop.af13a96b09.webp" width="100%" alt="Box Breathing &amp; Calm Pacer PWA website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/box-breathing-calm-pacer-pwa">Box Breathing &amp; Calm Pacer PWA</a></b> <sup>PRO</sup><br>
+<sub>Zero-bezel daylight eucalyptus mobile breathwork PWA guiding Box, Physiological Sigh, and 4-7-8 cycles with Web Audio singing-bowl cues.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/box-breathing-calm-pacer-pwa?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/box-breathing-calm-pacer-pwa/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/multi-cloud-ai-gpu-finops-spend-console/dcfe9418-5f72-411f-8fb4-d1c2e4c81e46/shot_desktop.0d654ff582.webp" width="100%" alt="Multi-Cloud AI GPU FinOps Spend Console website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
 <b><a href="../templates/multi-cloud-ai-gpu-finops-spend-console">Multi-Cloud AI GPU FinOps Spend Console</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss AI GPU FinOps workbench tracking cluster utilization, idle node waste, and live reserved vs spot savings.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/multi-cloud-ai-gpu-finops-spend-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/multi-cloud-ai-gpu-finops-spend-console/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/saas-cohort-retention-ndr-analytics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/saas-cohort-retention-ndr-analytics-lab/50300962-8333-4afe-83dc-87f439abc96f/shot_desktop.2df361c97b.webp" width="100%" alt="SaaS Cohort Retention NDR Analytics Lab website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/saas-cohort-retention-ndr-analytics-lab">SaaS Cohort Retention NDR Analytics Lab</a></b> <sup>PRO</sup><br>
-<sub>Daylight Swiss SaaS CFO console with 12-month triangular NDR cohort heatmap, ARR bridge waterfall, and LTV:CAC simulator.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/saas-cohort-retention-ndr-analytics-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/saas-cohort-retention-ndr-analytics-lab/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
@@ -119,38 +119,38 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/websocket-event-stream-debugger?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/websocket-event-stream-debugger/659dde21-5c45-4fa2-8e82-dd7e4036bcaf/shot_desktop.5a187b4b4e.webp" width="100%" alt="WebSocket Event Stream Debugger website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/websocket-event-stream-debugger">WebSocket Event Stream Debugger</a></b> <sup>PRO</sup><br>
+<sub>Daylight Swiss WebSocket &amp; SSE stream debugger with live JSON frame filtering, payload diffs, p99 jitter SVG, and NDJSON export.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/websocket-event-stream-debugger?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/websocket-event-stream-debugger/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/dexterous-tactile-robot-hand-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/dexterous-tactile-robot-hand-deck/91afb4f8-e190-41e9-bb72-e4b8f9119e1b/shot_desktop.c7b5e977db.webp" width="100%" alt="Dexterous Tactile Robot Hand Deck website template — live demo built by GPT-6.3 Astra and Gemini 4 Neon"></a><br>
 <b><a href="../templates/dexterous-tactile-robot-hand-deck">Dexterous Tactile Robot Hand Deck</a></b> <sup>PRO</sup><br>
 <sub>Anodized hardware-monograph 16:9 20-DOF tactile robot hand pitch deck with fingertip pressure heatmap SVG and factory payback modeler.</sub><br>
 <sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra · <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/dexterous-tactile-robot-hand-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/dexterous-tactile-robot-hand-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/cron-schedule-dst-collision-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/cron-schedule-dst-collision-lab/479fcc7b-85f4-447a-8c34-e4f6b6104037/shot_desktop.5c36a0332e.webp" width="100%" alt="Cron Schedule &amp; DST Collision Lab website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/cron-schedule-dst-collision-lab">Cron Schedule &amp; DST Collision Lab</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss cron expression debugger parsing 5-field schedules across timezones, detecting DST skip/duplicate hazards, and YAML export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/cron-schedule-dst-collision-lab?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/cron-schedule-dst-collision-lab/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/urban-e-cargo-fleet-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/urban-e-cargo-fleet-pitch-deck/7728e98f-2e16-47ca-a2bd-699de0a0f673/shot_desktop.2df86aa562.webp" width="100%" alt="Urban E-Cargo Fleet Pitch Deck website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/urban-e-cargo-fleet-pitch-deck">Urban E-Cargo Fleet Pitch Deck</a></b> <sup>PRO</sup><br>
 <sub>Swiss 16:9 swappable-battery e-cargo logistics pitch deck with diesel-van vs micro-hub parcel density SVG and unit-cost modeler.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/urban-e-cargo-fleet-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/urban-e-cargo-fleet-pitch-deck/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/ai-token-cache-finops-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/ai-token-cache-finops-studio/c317fbb5-5e0f-472b-92d9-bf4b9383422a/shot_desktop.71184242c0.webp" width="100%" alt="AI Token Cache FinOps Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/ai-token-cache-finops-studio">AI Token Cache FinOps Studio</a></b> <sup>PRO</sup><br>
 <sub>Daylight Swiss AI FinOps console modeling multi-turn prompt cache savings, batch 50% pricing, token ratios, and self-hosted GPU breakeven.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/ai-token-cache-finops-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/ai-token-cache-finops-studio/prompt.md">Prompt</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/oauth-2-1-pkce-jwt-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/oauth-2-1-pkce-jwt-inspector/5c662064-1b07-45c3-a65e-7891593a9f32/shot_desktop.9408326a47.webp" width="100%" alt="OAuth 2.1 PKCE &amp; JWT Inspector website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/oauth-2-1-pkce-jwt-inspector">OAuth 2.1 PKCE &amp; JWT Inspector</a></b> <sup>PRO</sup><br>
-<sub>Daylight Swiss browser-local JWT decoder, real Web Crypto HMAC-SHA256 verifier, OAuth 2.1 PKCE SHA-256 flow simulator, and claim auditor.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/oauth-2-1-pkce-jwt-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/oauth-2-1-pkce-jwt-inspector/prompt.md">Prompt</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/webhook-backoff-dlq-replay-console?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/webhook-backoff-dlq-replay-console/53596155-0319-4d1b-a5fc-b48230823841/shot_desktop.24d0df1934.webp" width="100%" alt="Webhook Backoff &amp; DLQ Replay Console website template — live demo built by Gemini 4 Neon"></a><br>
@@ -161,16 +161,16 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/oauth-2-1-pkce-jwt-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/oauth-2-1-pkce-jwt-inspector/5c662064-1b07-45c3-a65e-7891593a9f32/shot_desktop.9408326a47.webp" width="100%" alt="OAuth 2.1 PKCE &amp; JWT Inspector website template — live demo built by Gemini 4 Neon"></a><br>
+<b><a href="../templates/oauth-2-1-pkce-jwt-inspector">OAuth 2.1 PKCE &amp; JWT Inspector</a></b> <sup>PRO</sup><br>
+<sub>Daylight Swiss browser-local JWT decoder, real Web Crypto HMAC-SHA256 verifier, OAuth 2.1 PKCE SHA-256 flow simulator, and claim auditor.</sub><br>
+<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/oauth-2-1-pkce-jwt-inspector?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/oauth-2-1-pkce-jwt-inspector/prompt.md">Prompt</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/opengraph-social-preview-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/opengraph-social-preview-banner-studio/83ef09eb-89fa-43aa-a5e4-25046c705ff8/shot_desktop.3ec8218ec2.webp" width="100%" alt="OpenGraph Social Preview Banner Studio website template — live demo built by Gemini 4 Neon"></a><br>
 <b><a href="../templates/opengraph-social-preview-banner-studio">OpenGraph Social Preview Banner Studio</a></b> <sup>PRO</sup><br>
 <sub>Offline 1200x630 OpenGraph &amp; X/LinkedIn social preview card studio with 6 design themes, live unfurl simulator, and 2x PNG export.</sub><br>
 <sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/opengraph-social-preview-banner-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/opengraph-social-preview-banner-studio/prompt.md">Prompt</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/quantitative-researcher-dual-mode-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles"><img src="https://media.vibefather.ai/t/quantitative-researcher-dual-mode-cv/8b62500f-bd3d-4c21-97a0-84c134d8cb20/shot_desktop.4054c8da30.webp" width="100%" alt="Quantitative Researcher Dual-Mode CV website template — live demo built by Gemini 4 Neon"></a><br>
-<b><a href="../templates/quantitative-researcher-dual-mode-cv">Quantitative Researcher Dual-Mode CV</a></b> <sup>PRO</sup><br>
-<sub>Swiss institutional quantitative researcher resume with interactive alpha track-record drawer, BibTeX papers, and 1-click ATS print mode.</sub><br>
-<sub><img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt="">&nbsp;Gemini 4 Neon · <a href="https://vibefather.ai/templates/quantitative-researcher-dual-mode-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles">Live demo</a> · <a href="../templates/quantitative-researcher-dual-mode-cv/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
@@ -179,13 +179,13 @@
 
 | Template | What it is | Built with | |
 |---|---|---|---|
+| [Quantitative Researcher Dual-Mode CV](../templates/quantitative-researcher-dual-mode-cv) <sup>PRO</sup> | Swiss institutional quantitative researcher resume with interactive alpha track-record drawer, BibTeX papers, and 1-click ATS print mode. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/quantitative-researcher-dual-mode-cv?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/quantitative-researcher-dual-mode-cv/prompt.md) |
 | [Postgres Migration Lock Analyzer](../templates/postgres-migration-lock-analyzer) <sup>PRO</sup> | Daylight Swiss Postgres DDL safety console analyzing ACCESS EXCLUSIVE lock queues, QPS contention timelines, and safe SQL rewrites. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/postgres-migration-lock-analyzer?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/postgres-migration-lock-analyzer/prompt.md) |
 | [Terminal CLI Command Card PNG Studio](../templates/terminal-cli-command-card-png-studio) <sup>PRO</sup> | Offline 2x PNG/SVG aesthetic terminal window & CLI output demo card studio with 6 color themes and instant Retina download. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/terminal-cli-command-card-png-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/terminal-cli-command-card-png-studio/prompt.md) |
 | [Urban Cooling Superblock Pitch Deck](../templates/urban-cooling-superblock-pitch-deck) <sup>PRO</sup> | Scandinavian daylight 16:9 pedestrian superblock masterplan deck with interactive canopy heat-island SVG slider and CAPEX payback model. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/urban-cooling-superblock-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/urban-cooling-superblock-pitch-deck/prompt.md) |
 | [SQL Query Plan Index Optimizer Studio](../templates/sql-query-plan-index-optimizer-studio) <sup>PRO</sup> | Daylight Swiss SQL workbench to inspect EXPLAIN ANALYZE plan trees, simulate composite indexes, and export concurrent DDL. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/sql-query-plan-index-optimizer-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/sql-query-plan-index-optimizer-studio/prompt.md) |
 | [Brand Identity System Playbook Deck](../templates/brand-identity-system-playbook-deck) <sup>PRO</sup> | Neo-Swiss 16:9 brand architecture playbook deck with live Brand Voice Spectrum slider, interactive WCAG contrast matrix, and logo grid. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/brand-identity-system-playbook-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/brand-identity-system-playbook-deck/prompt.md) |
 | [Direct Air Carbon Mineralization Deck](../templates/direct-air-carbon-mineralization-deck) <sup>PRO</sup> | 16:9 climate deep-tech pitch deck for basalt carbon mineralization with interactive $/tCO2 scale curve and CDR offtake IRR. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/direct-air-carbon-mineralization-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/direct-air-carbon-mineralization-deck/prompt.md) |
-| [WebSocket Event Stream Debugger](../templates/websocket-event-stream-debugger) <sup>PRO</sup> | Daylight Swiss WebSocket & SSE stream debugger with live JSON frame filtering, payload diffs, p99 jitter SVG, and NDJSON export. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/websocket-event-stream-debugger?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/websocket-event-stream-debugger/prompt.md) |
 | [Hydrogen Electric Seaplane Deck](../templates/hydrogen-electric-seaplane-deck) <sup>PRO</sup> | Bauhaus-aviation 16:9 hydrogen-electric regional seaplane pitch deck with island-hopping route range SVG and per-seat-mile cost modeler. | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture> GPT-6.3 Astra, <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/hydrogen-electric-seaplane-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/hydrogen-electric-seaplane-deck/prompt.md) |
 | [Orbital Microgravity Foundry Deck](../templates/orbital-microgravity-foundry-deck) <sup>PRO</sup> | Aerospace-monograph 16:9 orbital manufacturing pitch deck with ZBLAN crystal purity lab, capsule cutaway SVG, and rideshare yield modeler. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/orbital-microgravity-foundry-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/orbital-microgravity-foundry-deck/prompt.md) |
 | [Offshore Kelp Blue-Carbon Deck](../templates/offshore-kelp-blue-carbon-deck) <sup>PRO</sup> | Nautical-chart 16:9 offshore kelp carbon-sink farm pitch deck with bathymetric upwelling depth SVG and blue-carbon credit IRR modeler. | <img src="https://vibefather.ai/icons/tools/gemini.svg" width="12" height="12" alt=""> Gemini 4 Neon | [Live demo](https://vibefather.ai/templates/offshore-kelp-blue-carbon-deck?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=styles) · [Prompt](../templates/offshore-kelp-blue-carbon-deck/prompt.md) |

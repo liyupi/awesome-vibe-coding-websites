@@ -4,7 +4,7 @@
 
 [See them live on VibeFather →](https://vibefather.ai/models/claude-sonnet-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
-**Compare Claude Sonnet 5.5 with:** [Claude Opus 5.5](../compare/claude-opus-5-5-vs-claude-sonnet-5-5.md) <sub>35</sub> · [DeepSeek V4.1 Flash](../compare/claude-sonnet-5-5-vs-deepseek-v4-1-flash.md) <sub>14</sub> · [Kimi K3.1 Pro](../compare/claude-sonnet-5-5-vs-kimi-k3-1-pro.md) <sub>10</sub> · [MiniMax M4](../compare/claude-sonnet-5-5-vs-minimax-m4.md) <sub>9</sub> · [GLM-5.4](../compare/claude-sonnet-5-5-vs-glm-5-4.md) <sub>9</sub> · [Gemini 4 Carbon](../compare/claude-sonnet-5-5-vs-gemini-4-carbon.md) <sub>8</sub> · [Gemini 4 Neon](../compare/claude-sonnet-5-5-vs-gemini-4-neon.md) <sub>8</sub> · [GPT-6 Astra](../compare/claude-sonnet-5-5-vs-gpt-6-astra.md) <sub>4</sub> · [GPT-6.2 Sol](../compare/claude-sonnet-5-5-vs-gpt-6-2-sol.md) <sub>3</sub> · [GPT-6.3 Astra](../compare/claude-sonnet-5-5-vs-gpt-6-3-astra.md) <sub>2</sub>
+**Compare Claude Sonnet 5.5 with:** [MiniMax M4](../compare/claude-sonnet-5-5-vs-minimax-m4.md) <sub>9</sub> · [GLM-5.4](../compare/claude-sonnet-5-5-vs-glm-5-4.md) <sub>9</sub> · [Gemini 4 Neon](../compare/claude-sonnet-5-5-vs-gemini-4-neon.md) <sub>8</sub> · [Gemini 4 Carbon](../compare/claude-sonnet-5-5-vs-gemini-4-carbon.md) <sub>8</sub> · [GPT-6.2 Sol](../compare/claude-sonnet-5-5-vs-gpt-6-2-sol.md) <sub>3</sub> · [Kimi K3.1 Pro](../compare/claude-sonnet-5-5-vs-kimi-k3-1-pro.md) <sub>10</sub> · [Claude Opus 5.5](../compare/claude-opus-5-5-vs-claude-sonnet-5-5.md) <sub>35</sub> · [DeepSeek V4.1 Flash](../compare/claude-sonnet-5-5-vs-deepseek-v4-1-flash.md) <sub>14</sub> · [GPT-6 Astra](../compare/claude-sonnet-5-5-vs-gpt-6-astra.md) <sub>4</sub> · [GPT-6.3 Astra](../compare/claude-sonnet-5-5-vs-gpt-6-3-astra.md) <sub>2</sub>
 
 <table>
 <tr>
@@ -105,14 +105,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/how-the-internet-works-explainer?case=52f411f9-da8c-475b-b65b-45ce35470384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/how-the-internet-works-explainer/52f411f9-da8c-475b-b65b-45ce35470384/shot_desktop.85379ff973.webp" width="100%" alt="How the Internet Works Explainer built by Claude Sonnet 5.5 in Cursor"></a><br>
-<b><a href="../templates/how-the-internet-works-explainer">How the Internet Works Explainer</a></b><br>
-<sub>School computing lesson · Cursor · <a href="https://vibefather.ai/templates/how-the-internet-works-explainer?case=52f411f9-da8c-475b-b65b-45ce35470384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/3d-photo-gallery?case=3acaa987-5182-4c2f-aa45-ceb89403a5de&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/3d-photo-gallery/3acaa987-5182-4c2f-aa45-ceb89403a5de/shot_desktop.025b5c2cd1.webp" width="100%" alt="3D Photo Gallery built by Claude Sonnet 5.5 in Cursor"></a><br>
 <b><a href="../templates/3d-photo-gallery">3D Photo Gallery</a></b><br>
 <sub>Landscape print shop · Cursor · <a href="https://vibefather.ai/templates/3d-photo-gallery?case=3acaa987-5182-4c2f-aa45-ceb89403a5de&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/how-the-internet-works-explainer?case=52f411f9-da8c-475b-b65b-45ce35470384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/how-the-internet-works-explainer/52f411f9-da8c-475b-b65b-45ce35470384/shot_desktop.85379ff973.webp" width="100%" alt="How the Internet Works Explainer built by Claude Sonnet 5.5 in Cursor"></a><br>
+<b><a href="../templates/how-the-internet-works-explainer">How the Internet Works Explainer</a></b><br>
+<sub>School computing lesson · Cursor · <a href="https://vibefather.ai/templates/how-the-internet-works-explainer?case=52f411f9-da8c-475b-b65b-45ce35470384&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>

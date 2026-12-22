@@ -2,7 +2,7 @@
 
 > Cinematic Three.js 3D snowy Paris boulevard: ruby-and-gold illuminated trees leading to a glowing triumphal arch, bistro POV, French.
 
-<a href="https://vibefather.ai/templates/paris-champs-christmas-light-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/paris-champs-christmas-light-cinema/c90d80ef-53fa-4a63-b0fe-4118010e14a4/webp.3611832543.webp" width="100%" alt="Paris Champs Christmas Light Cinema — 3D Paris Christmas Boulevard Illumination Snowfall Cinema built by GPT-6.3 Astra"></a>
+<a href="https://vibefather.ai/templates/paris-champs-christmas-light-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-cover"><img src="https://media.vibefather.ai/t/paris-champs-christmas-light-cinema/c90d80ef-53fa-4a63-b0fe-4118010e14a4/webp.3611832543.webp" width="100%" alt="Paris Champs Christmas Light Cinema — 3D Paris Christmas Boulevard Illumination Snowfall Cinema built by GPT-6.3 Astra and Claude Fable 5.2"></a>
 
 **[▶ Live demo on VibeFather](https://vibefather.ai/templates/paris-champs-christmas-light-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-top)** · [prompt.md](prompt.md) · [中文译文](prompt.zh-CN.md) · [DESIGN.md](DESIGN.md)
 
@@ -16,7 +16,7 @@ Experience a luminous snowy Christmas Eve on a grand Parisian Haussmann boulevar
 | Effects | 3D / WebGL, Tactile Sound, Generative / Canvas |
 | Stack | Vite 5 + React 18 + TypeScript + Tailwind CSS 3.4 + three + lucide-react |
 | Pages | 1 |
-| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex |
+| Built with | <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="13" height="13" alt=""></picture> [GPT-6.3 Astra](../../models/gpt-6-3-astra.md) in Codex, <img src="https://vibefather.ai/icons/tools/claude.svg" width="13" height="13" alt=""> [Claude Fable 5.2](../../models/claude-fable-5-2.md) in Claude Code |
 | Access | Pro — brief, stack and variables are public; [full prompt with VibeFather Pro](https://vibefather.ai/templates/paris-champs-christmas-light-cinema?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-access) |
 
 ## Live demos
@@ -27,6 +27,11 @@ Experience a luminous snowy Christmas Eve on a grand Parisian Haussmann boulevar
 <a href="https://vibefather.ai/templates/paris-champs-christmas-light-cinema?case=c90d80ef-53fa-4a63-b0fe-4118010e14a4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/paris-champs-christmas-light-cinema/c90d80ef-53fa-4a63-b0fe-4118010e14a4/shot_desktop.e664420b79.webp" width="100%" alt="Paris Champs Christmas Light Cinema — Avenue Lumiere — Paris Holiday Film for Camille, built by GPT-6.3 Astra in Codex"></a><br>
 <b>Avenue Lumiere — Paris Holiday Film for Camille</b><br>
 <sub>Built by <picture><source media="(prefers-color-scheme: dark)" srcset="https://vibefather.ai/icons/tools-dark/chatgpt.svg"><img src="https://vibefather.ai/icons/tools/chatgpt.svg" width="12" height="12" alt=""></picture>&nbsp;GPT-6.3 Astra in Codex · <a href="https://vibefather.ai/templates/paris-champs-christmas-light-cinema?case=c90d80ef-53fa-4a63-b0fe-4118010e14a4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/paris-champs-christmas-light-cinema?case=000067d1-9871-4140-bd75-ceb2c0f011a9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case"><img src="https://media.vibefather.ai/t/paris-champs-christmas-light-cinema/000067d1-9871-4140-bd75-ceb2c0f011a9/shot_desktop.7aebd52fdc.webp" width="100%" alt="Paris Champs Christmas Light Cinema — Grand Boulevard Etoile — Winter Cinema for Theo, built by Claude Fable 5.2 in Claude Code"></a><br>
+<b>Grand Boulevard Etoile — Winter Cinema for Theo</b><br>
+<sub>Built by <img src="https://vibefather.ai/icons/tools/claude.svg" width="12" height="12" alt="">&nbsp;Claude Fable 5.2 in Claude Code · <a href="https://vibefather.ai/templates/paris-champs-christmas-light-cinema?case=000067d1-9871-4140-bd75-ceb2c0f011a9&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=template-case">Open live demo</a></sub>
 </td>
 </tr>
 </table>
@@ -50,33 +55,33 @@ Replace these in the prompt with your own values; everything else stays as writt
 
 ## Make it yours
 
-- A luxury hotel group: set [AVENUE_NAME] to your property, swap the patisserie vitrines for your lobby imagery and send guests a #gift= banner with their booking name.
-- A wedding planner: rename the avenue after the couple, print their names in [SENDER_NAME] and export the 20-second director reel as a save-the-date film.
-- A travel brand: keep the triumphal arch hero camera, set [AVENUE_GREETING] to your campaign line and export the 2x postcard PNG for social posts.
-- A personal gift sender: set [CARD_WISH] to your own holiday note, pick the Bistro Terrace POV camera and share the #gift= link instead of a card.
+- A luxury hotel group: set AVENUE_NAME to your Paris property, make AVENUE_GREETING the seasonal suite offer and swap CARD_WISH for a booking invitation.
+- A wedding planner: use SENDER_NAME as the couple, CARD_WISH as their message and share the #gift= link as a save-the-date.
+- A travel creator: keep the Bistro Terrace POV camera, rename the avenue after your channel and export the 20-second film as a reel.
+- A boutique patisserie: change the vitrine copy to your own pastries, set the banner to your shop name and print the postcard PNG as a gift card.
 
 ## FAQ
 
-### How do I put my own name and message on the illuminated Paris avenue banner?
-The Paris Champs Christmas Light Cinema template uses two variables for the banner: [AVENUE_GREETING] sets the glowing text above the boulevard, and [AVENUE_NAME] sets the avenue title. The shareable #gift= link also carries a personalized greeting, so you can send someone a link that opens with their own message lit up over the snowy street. Set the defaults in the content file, then rewrite every headline and label that mentions them.
+### How do I personalize the illuminated Paris banner and postcard with my own names?
+The Paris Champs Christmas Light Cinema template uses four variables: AVENUE_NAME for the boulevard title, AVENUE_GREETING for the glowing banner above the street, SENDER_NAME for the postcard signature and CARD_WISH for the printed holiday message. Set them in the content file before you build, then rewrite the surrounding headlines and labels so the copy matches your names. The #gift= link encodes the same values so a shared URL opens with your banner.
 
-### What can I do with the five cameras and the 20-second director reel?
-The Paris Champs Christmas Light Cinema template ships five film-grade camera rigs: Boulevard Triumphal Hero, Bistro Terrace POV, Classic Sedan Cruise, Patisserie Vitrine Dolly and Haussmann Aerial Drone. You switch between them while the scene plays, or let the automated director reel cut through them for a 20-second sequence. That reel is what you export as a 60fps .webm film, alongside a 2x Paris postcard PNG carrying your [SENDER_NAME] signature and [CARD_WISH] note.
+### Can I send this snowy Paris scene to someone as a gift link?
+Yes. The Paris Champs Christmas Light Cinema template encodes the banner and postcard values into a shareable #gift= link, so whoever opens it sees your avenue name, greeting and signature already in place. You can also export a 20-second 60fps Cinema WebM film and a 2x Parisian postcard PNG to send directly. Both exports use the same AVENUE_GREETING, SENDER_NAME and CARD_WISH values.
 
-### Can I use the Paris Champs Christmas Light Cinema for a client holiday campaign?
-The Paris Champs Christmas Light Cinema template is a Pro template, and commercial or client use requires Pro. Pro membership shows the full prompt and includes the source code of the demos, so you can rebrand the avenue, banner and postcard for a client campaign. Free prompts and DESIGN.md files on VibeFather are licensed for personal, non-commercial use only.
+### What are the five camera views in the Paris Christmas boulevard scene?
+The Paris Champs Christmas Light Cinema template ships five film-grade cameras: Boulevard Triumphal Hero, Bistro Terrace POV looking past café candle tables down the lit avenue, Classic Sedan Cruise, Patisserie Vitrine Dolly and Haussmann Aerial Drone. The scene opens on Boulevard Triumphal Hero with the Crimson & Gold palette framing the tree tunnel toward the triumphal arch. An automated 20-second director reel cuts through the cameras for you.
 
-### Does the snowy Paris scene still work on a phone without WebGL2?
-The Paris Champs Christmas Light Cinema template renders in Three.js and caps pixel ratio at 1.5 to keep the boulevard smooth, and it includes an illustrated Canvas2D fallback for devices where WebGL2 is unavailable. The site is a single page with no backend, so it builds to static files and can be hosted anywhere. Check the camera switching and the banner drawer on a real phone before you share a #gift= link.
+### How do I switch the tree light palette from crimson and gold to something else?
+The Paris Champs Christmas Light Cinema template wraps 18 winter trees in instanced LED cascade lights across three palettes: Crimson & Gold, Champagne Lumiere and Midnight Sapphire. The palette is a scene setting rather than a text variable, so ask your AI agent to change the default palette in the scene controller or expose it as a new control in the director dock. The rest of the boulevard, arch and snow stay as they are.
 
-### How do I change the light colours, snowfall and music in the Paris scene?
-The Paris Champs Christmas Light Cinema template wraps 1,800+ instanced LEDs across 18 trees in three palettes: Crimson & Gold, Champagne Lumiere and Midnight Sapphire. Live controls cover Snowfall, Canopy Sparkle and Traffic Tempo, and the audio layer is procedural French musette accordion and chanson piano generated in the browser. Change the palette and the audio mix first, then rewrite the banner, postcard signature and wish so the copy matches your occasion.
+### Can I use the Paris Christmas cinema template for a client holiday campaign?
+Commercial and client work with the Paris Champs Christmas Light Cinema template requires Pro, which also gives you the full prompt and the demo source code. Free prompts and DESIGN.md files are for personal, non-commercial use only. A Pro license lets you set AVENUE_NAME, AVENUE_GREETING, SENDER_NAME and CARD_WISH to a brand and ship the exported film and postcard as campaign assets.
 
 ### How do I build a paris champs christmas light cinema website template with AI?
-Copy the full prompt (Pro) from this page or run npx vibefather add paris-champs-christmas-light-cinema, replace [AVENUE_NAME], [AVENUE_GREETING], [SENDER_NAME] and [CARD_WISH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demo was built from exactly that text.
+Copy the full prompt (Pro) from this page or run npx vibefather add paris-champs-christmas-light-cinema, replace [AVENUE_NAME], [AVENUE_GREETING], [SENDER_NAME] and [CARD_WISH] with your own content, and paste it into Claude Code, Codex, Cursor or another AI coding agent. The live demos were built from exactly that text.
 
 ### Which AI model built the Paris Champs Christmas Light Cinema website template demo?
-The Avenue Lumiere — Paris Holiday Film for Camille case was built by GPT-6.3 Astra in Codex. Each build used the published prompt with nothing added.
+The Avenue Lumiere — Paris Holiday Film for Camille case was built by GPT-6.3 Astra in Codex; the Grand Boulevard Etoile — Winter Cinema for Theo case was built by Claude Fable 5.2 in Claude Code. Each build used the published prompt with nothing added, so you can compare the models side by side.
 
 ### What tech stack and pages does the Paris Champs Christmas Light Cinema website template use?
 Paris Champs Christmas Light Cinema is a single-page website template tailored for showcasing work and product launches, built with React, Three.js and Tailwind CSS and 3d / webgl, tactile sound and generative / canvas. The prompt fixes the stack so every AI tool builds the same kind of project, and the result runs as a static site you can host anywhere.

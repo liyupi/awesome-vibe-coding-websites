@@ -4,7 +4,7 @@
 
 [See them live on VibeFather →](https://vibefather.ai/models/gpt-6-2-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
-**Compare GPT-6.2 Astra with:** [Gemini 4 Neon](../compare/gemini-4-neon-vs-gpt-6-2-astra.md) <sub>5</sub> · [Kimi K3.1 Pro](../compare/gpt-6-2-astra-vs-kimi-k3-1-pro.md) <sub>2</sub> · [GLM-5.4](../compare/glm-5-4-vs-gpt-6-2-astra.md) <sub>1</sub> · [MiniMax M4](../compare/gpt-6-2-astra-vs-minimax-m4.md) <sub>1</sub>
+**Compare GPT-6.2 Astra with:** [Gemini 4 Neon](../compare/gemini-4-neon-vs-gpt-6-2-astra.md) <sub>5</sub> · [GLM-5.4](../compare/glm-5-4-vs-gpt-6-2-astra.md) <sub>1</sub> · [Kimi K3.1 Pro](../compare/gpt-6-2-astra-vs-kimi-k3-1-pro.md) <sub>2</sub> · [MiniMax M4](../compare/gpt-6-2-astra-vs-minimax-m4.md) <sub>1</sub>
 
 <table>
 <tr>

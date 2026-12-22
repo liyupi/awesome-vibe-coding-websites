@@ -4,7 +4,7 @@
 
 [See them live on VibeFather →](https://vibefather.ai/models/gpt-6-1-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
-**Compare GPT-6.1 Sol with:** [GLM-5.3](../compare/glm-5-3-vs-gpt-6-1-sol.md) <sub>10</sub> · [MiniMax M4](../compare/gpt-6-1-sol-vs-minimax-m4.md) <sub>5</sub> · [Gemini 4 Neon](../compare/gemini-4-neon-vs-gpt-6-1-sol.md) <sub>3</sub> · [Kimi K3.1 Pro](../compare/gpt-6-1-sol-vs-kimi-k3-1-pro.md) <sub>3</sub> · [GLM-5.4](../compare/glm-5-4-vs-gpt-6-1-sol.md) <sub>1</sub>
+**Compare GPT-6.1 Sol with:** [MiniMax M4](../compare/gpt-6-1-sol-vs-minimax-m4.md) <sub>5</sub> · [Gemini 4 Neon](../compare/gemini-4-neon-vs-gpt-6-1-sol.md) <sub>3</sub> · [Kimi K3.1 Pro](../compare/gpt-6-1-sol-vs-kimi-k3-1-pro.md) <sub>3</sub> · [GLM-5.3](../compare/glm-5-3-vs-gpt-6-1-sol.md) <sub>10</sub> · [GLM-5.4](../compare/glm-5-4-vs-gpt-6-1-sol.md) <sub>1</sub>
 
 <table>
 <tr>
@@ -98,16 +98,16 @@
 <sub>Everyday road runner · Codex · <a href="https://vibefather.ai/templates/running-shoe-product-launch-page?case=be5f8e32-5111-453d-9325-31aaa273d41c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/geometric-art-school-website?case=39850639-35c1-483e-9061-2a3691d12cf0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/geometric-art-school-website/39850639-35c1-483e-9061-2a3691d12cf0/shot_desktop.bc0e4715fc.webp" width="100%" alt="Geometric Art School Website built by GPT-6.1 Sol in Codex"></a><br>
-<b><a href="../templates/geometric-art-school-website">Geometric Art School Website</a></b><br>
-<sub>Independent design school · Codex · <a href="https://vibefather.ai/templates/geometric-art-school-website?case=39850639-35c1-483e-9061-2a3691d12cf0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/jelly-squish-physics-toy?case=2e7f616b-19ae-40f6-8746-ac23e171ebc0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/jelly-squish-physics-toy/2e7f616b-19ae-40f6-8746-ac23e171ebc0/shot_desktop.c45c9d6036.webp" width="100%" alt="Jelly Squish Physics Toy built by GPT-6.1 Sol in Codex"></a><br>
+<b><a href="../templates/jelly-squish-physics-toy">Jelly Squish Physics Toy</a></b><br>
+<sub>Tropical jelly tasting room · Codex · <a href="https://vibefather.ai/templates/jelly-squish-physics-toy?case=2e7f616b-19ae-40f6-8746-ac23e171ebc0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/jelly-squish-physics-toy?case=2e7f616b-19ae-40f6-8746-ac23e171ebc0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/jelly-squish-physics-toy/2e7f616b-19ae-40f6-8746-ac23e171ebc0/shot_desktop.c45c9d6036.webp" width="100%" alt="Jelly Squish Physics Toy built by GPT-6.1 Sol in Codex"></a><br>
-<b><a href="../templates/jelly-squish-physics-toy">Jelly Squish Physics Toy</a></b><br>
-<sub>Tropical jelly tasting room · Codex · <a href="https://vibefather.ai/templates/jelly-squish-physics-toy?case=2e7f616b-19ae-40f6-8746-ac23e171ebc0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+<a href="https://vibefather.ai/templates/geometric-art-school-website?case=39850639-35c1-483e-9061-2a3691d12cf0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/geometric-art-school-website/39850639-35c1-483e-9061-2a3691d12cf0/shot_desktop.bc0e4715fc.webp" width="100%" alt="Geometric Art School Website built by GPT-6.1 Sol in Codex"></a><br>
+<b><a href="../templates/geometric-art-school-website">Geometric Art School Website</a></b><br>
+<sub>Independent design school · Codex · <a href="https://vibefather.ai/templates/geometric-art-school-website?case=39850639-35c1-483e-9061-2a3691d12cf0&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/retro-roller-rink-website?case=0caf2525-f9d6-41e4-a6f1-f7356df0fa14&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/retro-roller-rink-website/0caf2525-f9d6-41e4-a6f1-f7356df0fa14/shot_desktop.5cdc80229f.webp" width="100%" alt="Retro Roller Rink Website built by GPT-6.1 Sol in Codex"></a><br>

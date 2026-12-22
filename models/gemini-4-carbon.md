@@ -4,7 +4,7 @@
 
 [See them live on VibeFather →](https://vibefather.ai/models/gemini-4-carbon?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
-**Compare Gemini 4 Carbon with:** [Claude Opus 5.5](../compare/claude-opus-5-5-vs-gemini-4-carbon.md) <sub>15</sub> · [GLM-5.4](../compare/gemini-4-carbon-vs-glm-5-4.md) <sub>7</sub> · [Kimi K3.1 Pro](../compare/gemini-4-carbon-vs-kimi-k3-1-pro.md) <sub>7</sub> · [Claude Sonnet 5.5](../compare/claude-sonnet-5-5-vs-gemini-4-carbon.md) <sub>8</sub> · [MiniMax M4](../compare/gemini-4-carbon-vs-minimax-m4.md) <sub>7</sub> · [GPT-6 Astra](../compare/gemini-4-carbon-vs-gpt-6-astra.md) <sub>5</sub> · [GPT-6.3 Astra](../compare/gemini-4-carbon-vs-gpt-6-3-astra.md) <sub>1</sub> · [GPT-6.2 Sol](../compare/gemini-4-carbon-vs-gpt-6-2-sol.md) <sub>1</sub>
+**Compare Gemini 4 Carbon with:** [MiniMax M4](../compare/gemini-4-carbon-vs-minimax-m4.md) <sub>7</sub> · [GPT-6.3 Astra](../compare/gemini-4-carbon-vs-gpt-6-3-astra.md) <sub>1</sub> · [GLM-5.4](../compare/gemini-4-carbon-vs-glm-5-4.md) <sub>7</sub> · [GPT-6.2 Sol](../compare/gemini-4-carbon-vs-gpt-6-2-sol.md) <sub>1</sub> · [Kimi K3.1 Pro](../compare/gemini-4-carbon-vs-kimi-k3-1-pro.md) <sub>7</sub> · [Claude Opus 5.5](../compare/claude-opus-5-5-vs-gemini-4-carbon.md) <sub>15</sub> · [Claude Sonnet 5.5](../compare/claude-sonnet-5-5-vs-gemini-4-carbon.md) <sub>8</sub> · [GPT-6 Astra](../compare/gemini-4-carbon-vs-gpt-6-astra.md) <sub>5</sub>
 
 <table>
 <tr>
@@ -57,14 +57,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/generative-art-studio-website?case=77e9fef4-713f-4300-bba7-1aabddee72a1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/generative-art-studio-website/77e9fef4-713f-4300-bba7-1aabddee72a1/shot_desktop.a401f75c10.webp" width="100%" alt="Generative Art Studio Website built by Gemini 4 Carbon in Cursor"></a><br>
-<b><a href="../templates/generative-art-studio-website">Generative Art Studio Website</a></b><br>
-<sub>Generative print studio · Cursor · <a href="https://vibefather.ai/templates/generative-art-studio-website?case=77e9fef4-713f-4300-bba7-1aabddee72a1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/retro-desktop-os-portfolio?case=cea14c66-27cc-4cc6-a3bf-dde741843285&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/retro-desktop-os-portfolio/cea14c66-27cc-4cc6-a3bf-dde741843285/shot_desktop.0790dbc0a8.webp" width="100%" alt="Retro Desktop OS Portfolio built by Gemini 4 Carbon in Cursor"></a><br>
 <b><a href="../templates/retro-desktop-os-portfolio">Retro Desktop OS Portfolio</a></b> <sup>PRO</sup><br>
 <sub>Motion designer portfolio · Cursor · <a href="https://vibefather.ai/templates/retro-desktop-os-portfolio?case=cea14c66-27cc-4cc6-a3bf-dde741843285&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/generative-art-studio-website?case=77e9fef4-713f-4300-bba7-1aabddee72a1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/generative-art-studio-website/77e9fef4-713f-4300-bba7-1aabddee72a1/shot_desktop.a401f75c10.webp" width="100%" alt="Generative Art Studio Website built by Gemini 4 Carbon in Cursor"></a><br>
+<b><a href="../templates/generative-art-studio-website">Generative Art Studio Website</a></b><br>
+<sub>Generative print studio · Cursor · <a href="https://vibefather.ai/templates/generative-art-studio-website?case=77e9fef4-713f-4300-bba7-1aabddee72a1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 </tr>
 <tr>

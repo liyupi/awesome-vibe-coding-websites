@@ -4,7 +4,7 @@
 
 [See them live on VibeFather →](https://vibefather.ai/models/claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model)
 
-**Compare Claude Opus 5.5 with:** [Claude Sonnet 5.5](../compare/claude-opus-5-5-vs-claude-sonnet-5-5.md) <sub>35</sub> · [MiniMax M4](../compare/claude-opus-5-5-vs-minimax-m4.md) <sub>23</sub> · [Gemini 4 Neon](../compare/claude-opus-5-5-vs-gemini-4-neon.md) <sub>18</sub> · [Kimi K3.1 Pro](../compare/claude-opus-5-5-vs-kimi-k3-1-pro.md) <sub>16</sub> · [Gemini 4 Carbon](../compare/claude-opus-5-5-vs-gemini-4-carbon.md) <sub>15</sub> · [GLM-5.4](../compare/claude-opus-5-5-vs-glm-5-4.md) <sub>13</sub> · [DeepSeek V4.1 Flash](../compare/claude-opus-5-5-vs-deepseek-v4-1-flash.md) <sub>13</sub> · [Claude Fable 5.2](../compare/claude-fable-5-2-vs-claude-opus-5-5.md) <sub>5</sub> · [GPT-6.3 Astra](../compare/claude-opus-5-5-vs-gpt-6-3-astra.md) <sub>4</sub> · [GPT-6.2 Sol](../compare/claude-opus-5-5-vs-gpt-6-2-sol.md) <sub>4</sub> · [GPT-6 Astra](../compare/claude-opus-5-5-vs-gpt-6-astra.md) <sub>5</sub>
+**Compare Claude Opus 5.5 with:** [MiniMax M4](../compare/claude-opus-5-5-vs-minimax-m4.md) <sub>23</sub> · [GPT-6.3 Astra](../compare/claude-opus-5-5-vs-gpt-6-3-astra.md) <sub>4</sub> · [GLM-5.4](../compare/claude-opus-5-5-vs-glm-5-4.md) <sub>13</sub> · [Gemini 4 Neon](../compare/claude-opus-5-5-vs-gemini-4-neon.md) <sub>18</sub> · [Gemini 4 Carbon](../compare/claude-opus-5-5-vs-gemini-4-carbon.md) <sub>15</sub> · [GPT-6.2 Sol](../compare/claude-opus-5-5-vs-gpt-6-2-sol.md) <sub>4</sub> · [Kimi K3.1 Pro](../compare/claude-opus-5-5-vs-kimi-k3-1-pro.md) <sub>16</sub> · [Claude Fable 5.2](../compare/claude-fable-5-2-vs-claude-opus-5-5.md) <sub>5</sub> · [Claude Sonnet 5.5](../compare/claude-opus-5-5-vs-claude-sonnet-5-5.md) <sub>35</sub> · [DeepSeek V4.1 Flash](../compare/claude-opus-5-5-vs-deepseek-v4-1-flash.md) <sub>13</sub> · [GPT-6 Astra](../compare/claude-opus-5-5-vs-gpt-6-astra.md) <sub>5</sub>
 
 <table>
 <tr>
@@ -50,64 +50,64 @@
 <sub>Generative print studio · Claude Code · <a href="https://vibefather.ai/templates/generative-art-studio-website?case=c62e2ed1-320b-4330-9f53-58767ac3e94f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/tactile-saas-landing-page?case=f4af3ca8-39e9-40cc-93a0-bead7f15e787&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/tactile-saas-landing-page/f4af3ca8-39e9-40cc-93a0-bead7f15e787/shot_desktop.af5c15fff4.webp" width="100%" alt="Tactile SaaS Landing Page built by Claude Opus 5.5 in Claude Code"></a><br>
-<b><a href="../templates/tactile-saas-landing-page">Tactile SaaS Landing Page</a></b> <sup>PRO</sup><br>
-<sub>AI design workflow tool · Claude Code · <a href="https://vibefather.ai/templates/tactile-saas-landing-page?case=f4af3ca8-39e9-40cc-93a0-bead7f15e787&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/webgl-gradient-saas-landing-page?case=1b3140e8-b296-4551-9fb2-bc60de751b4f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/webgl-gradient-saas-landing-page/1b3140e8-b296-4551-9fb2-bc60de751b4f/shot_desktop.a80541f05b.webp" width="100%" alt="WebGL Gradient SaaS Landing Page built by Claude Opus 5.5 in Claude Code"></a><br>
 <b><a href="../templates/webgl-gradient-saas-landing-page">WebGL Gradient SaaS Landing Page</a></b><br>
 <sub>Finance close software · Claude Code · <a href="https://vibefather.ai/templates/webgl-gradient-saas-landing-page?case=1b3140e8-b296-4551-9fb2-bc60de751b4f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/isometric-3d-room-portfolio?case=b2acc2a0-84ad-4fc3-a6d3-85fe9f297357&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/isometric-3d-room-portfolio/b2acc2a0-84ad-4fc3-a6d3-85fe9f297357/shot_desktop.28bc0f01af.webp" width="100%" alt="Isometric 3D Room Portfolio built by Claude Opus 5.5 in Claude Code"></a><br>
 <b><a href="../templates/isometric-3d-room-portfolio">Isometric 3D Room Portfolio</a></b><br>
 <sub>Creative front-end developer · Claude Code · <a href="https://vibefather.ai/templates/isometric-3d-room-portfolio?case=b2acc2a0-84ad-4fc3-a6d3-85fe9f297357&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/koi-pond-web-toy?case=8efc33b2-f202-41e2-95ec-7e2b006fab13&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/koi-pond-web-toy/8efc33b2-f202-41e2-95ec-7e2b006fab13/shot_desktop.a3b20c2211.webp" width="100%" alt="Koi Pond Web Toy built by Claude Opus 5.5 in Claude Code"></a><br>
 <b><a href="../templates/koi-pond-web-toy">Koi Pond Web Toy</a></b><br>
 <sub>Summer night study pond · Claude Code · <a href="https://vibefather.ai/templates/koi-pond-web-toy?case=8efc33b2-f202-41e2-95ec-7e2b006fab13&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/zen-ink-editorial-business-deck?case=aea58fdf-19c2-47d2-9d94-d020ce6db88e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/zen-ink-editorial-business-deck/aea58fdf-19c2-47d2-9d94-d020ce6db88e/shot_desktop.4c43e5355d.webp" width="100%" alt="Zen Ink Editorial Business Deck built by Claude Opus 5.5 in Claude Code"></a><br>
-<b><a href="../templates/zen-ink-editorial-business-deck">Zen Ink Editorial Business Deck</a></b> <sup>PRO</sup><br>
-<sub>Kuro &amp; Ma — Cultural Keynote · Claude Code · <a href="https://vibefather.ai/templates/zen-ink-editorial-business-deck?case=aea58fdf-19c2-47d2-9d94-d020ce6db88e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/tactile-saas-landing-page?case=f4af3ca8-39e9-40cc-93a0-bead7f15e787&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/tactile-saas-landing-page/f4af3ca8-39e9-40cc-93a0-bead7f15e787/shot_desktop.af5c15fff4.webp" width="100%" alt="Tactile SaaS Landing Page built by Claude Opus 5.5 in Claude Code"></a><br>
+<b><a href="../templates/tactile-saas-landing-page">Tactile SaaS Landing Page</a></b> <sup>PRO</sup><br>
+<sub>AI design workflow tool · Claude Code · <a href="https://vibefather.ai/templates/tactile-saas-landing-page?case=f4af3ca8-39e9-40cc-93a0-bead7f15e787&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/interactive-lesson-slides?case=4188fe48-fb9e-4033-8327-bb2c87c97d5c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/interactive-lesson-slides/4188fe48-fb9e-4033-8327-bb2c87c97d5c/shot_desktop.3985efd5ef.webp" width="100%" alt="Interactive Lesson Slides built by Claude Opus 5.5 in Claude Code"></a><br>
 <b><a href="../templates/interactive-lesson-slides">Interactive Lesson Slides</a></b><br>
 <sub>Sorting lesson for beginners · Claude Code · <a href="https://vibefather.ai/templates/interactive-lesson-slides?case=4188fe48-fb9e-4033-8327-bb2c87c97d5c&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-<td width="50%" valign="top">
-<a href="https://vibefather.ai/templates/geothermal-lithium-brine-deck?case=95141e98-ec12-49f6-990e-a7eaf8351e18&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/geothermal-lithium-brine-deck/95141e98-ec12-49f6-990e-a7eaf8351e18/shot_desktop.c326af3f67.webp" width="100%" alt="Geothermal Lithium Brine Deck built by Claude Opus 5.5 in Claude Code"></a><br>
-<b><a href="../templates/geothermal-lithium-brine-deck">Geothermal Lithium Brine Deck</a></b> <sup>PRO</sup><br>
-<sub>SalaraLith — Geothermal Direct Lithium Extraction Deck · Claude Code · <a href="https://vibefather.ai/templates/geothermal-lithium-brine-deck?case=95141e98-ec12-49f6-990e-a7eaf8351e18&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
-</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/zen-ink-editorial-business-deck?case=aea58fdf-19c2-47d2-9d94-d020ce6db88e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/zen-ink-editorial-business-deck/aea58fdf-19c2-47d2-9d94-d020ce6db88e/shot_desktop.4c43e5355d.webp" width="100%" alt="Zen Ink Editorial Business Deck built by Claude Opus 5.5 in Claude Code"></a><br>
+<b><a href="../templates/zen-ink-editorial-business-deck">Zen Ink Editorial Business Deck</a></b> <sup>PRO</sup><br>
+<sub>Kuro &amp; Ma — Cultural Keynote · Claude Code · <a href="https://vibefather.ai/templates/zen-ink-editorial-business-deck?case=aea58fdf-19c2-47d2-9d94-d020ce6db88e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/liquid-glass-product-page?case=3eb3df01-6006-4d7c-81d6-a8a840642a3f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/meniscus/3eb3df01-6006-4d7c-81d6-a8a840642a3f/shot_desktop.c241f4a425.webp" width="100%" alt="Liquid Glass Product Page built by Claude Opus 5.5 in Cursor"></a><br>
 <b><a href="../templates/liquid-glass-product-page">Liquid Glass Product Page</a></b> <sup>PRO</sup><br>
 <sub>Glass room speaker · Cursor · <a href="https://vibefather.ai/templates/liquid-glass-product-page?case=3eb3df01-6006-4d7c-81d6-a8a840642a3f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?case=d0990008-2054-41e5-bc6e-c4cf61b7b61f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/y2k-chrome-fashion-drop-page/d0990008-2054-41e5-bc6e-c4cf61b7b61f/shot_desktop.3ec57d41a5.webp" width="100%" alt="Y2K Chrome Fashion Drop Page built by Claude Opus 5.5 in Claude Code"></a><br>
 <b><a href="../templates/y2k-chrome-fashion-drop-page">Y2K Chrome Fashion Drop Page</a></b><br>
 <sub>Streetwear label capsule · Claude Code · <a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?case=d0990008-2054-41e5-bc6e-c4cf61b7b61f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/bento-grid-saas-landing-page?case=97c3aaad-f62b-4165-b3ef-7713ff21a4f5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/oatmeal/97c3aaad-f62b-4165-b3ef-7713ff21a4f5/shot_desktop.fc5894f1e7.webp" width="100%" alt="Bento Grid SaaS Landing Page built by Claude Opus 5.5 in Cursor"></a><br>
 <b><a href="../templates/bento-grid-saas-landing-page">Bento Grid SaaS Landing Page</a></b><br>
 <sub>Small-shop cash-flow app · Cursor · <a href="https://vibefather.ai/templates/bento-grid-saas-landing-page?case=97c3aaad-f62b-4165-b3ef-7713ff21a4f5&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vibefather.ai/templates/geothermal-lithium-brine-deck?case=95141e98-ec12-49f6-990e-a7eaf8351e18&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/geothermal-lithium-brine-deck/95141e98-ec12-49f6-990e-a7eaf8351e18/shot_desktop.c326af3f67.webp" width="100%" alt="Geothermal Lithium Brine Deck built by Claude Opus 5.5 in Claude Code"></a><br>
+<b><a href="../templates/geothermal-lithium-brine-deck">Geothermal Lithium Brine Deck</a></b> <sup>PRO</sup><br>
+<sub>SalaraLith — Geothermal Direct Lithium Extraction Deck · Claude Code · <a href="https://vibefather.ai/templates/geothermal-lithium-brine-deck?case=95141e98-ec12-49f6-990e-a7eaf8351e18&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model">Live demo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://vibefather.ai/templates/annual-report-data-story?case=358dff4a-4625-4046-8601-4e6d1fe10b5e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model"><img src="https://media.vibefather.ai/t/annual-report-data-story/358dff4a-4625-4046-8601-4e6d1fe10b5e/shot_desktop.e88877d996.webp" width="100%" alt="Annual Report Data Story built by Claude Opus 5.5 in Claude Code"></a><br>
@@ -157,33 +157,33 @@
 
 | Template | Content | Tool | |
 |---|---|---|---|
-| [Tactile Audio Hardware Launch Page](../templates/tactile-audio-hardware-launch-page) | Portable pocket synth launch | Claude Code | [Live demo](https://vibefather.ai/templates/tactile-audio-hardware-launch-page?case=55a16835-9c80-4473-9b9b-e68d78dc67e1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [Boutique Hotel Website](../templates/boutique-hotel-website) | Coastal boutique hotel | Cursor | [Live demo](https://vibefather.ai/templates/boutique-hotel-website?case=00d2a3dd-1494-4691-af41-5459b63ac59f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [AI Image Generator Landing Page](../templates/ai-image-generator-landing-page) | AI image generator app | Claude Code | [Live demo](https://vibefather.ai/templates/ai-image-generator-landing-page?case=ad255b62-71d1-4921-9d6b-f983931801d8&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Dark Developer Tool Launch Page](../templates/dark-developer-tool-launch-page) | Code review CLI | Claude Code | [Live demo](https://vibefather.ai/templates/dark-developer-tool-launch-page?case=80c96b0a-7fb8-48cf-92f1-200d451c5030&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Boutique Hotel Website](../templates/boutique-hotel-website) | Coastal boutique hotel | Cursor | [Live demo](https://vibefather.ai/templates/boutique-hotel-website?case=00d2a3dd-1494-4691-af41-5459b63ac59f&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Bento Grid SaaS Landing Page](../templates/bento-grid-saas-landing-page) | Team analytics tool | Cursor | [Live demo](https://vibefather.ai/templates/bento-grid-saas-landing-page?case=338c0197-e778-41ef-b62b-8633e8214053&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Neo-Brutalist Blog and Portfolio](../templates/neo-brutalist-blog-and-portfolio) | Food writer and printmaker | Cursor | [Live demo](https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?case=52eff5b3-4807-4d1f-993b-691bb5412aef&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Neo-Brutalist Blog and Portfolio](../templates/neo-brutalist-blog-and-portfolio) | Writer and illustrator | Cursor | [Live demo](https://vibefather.ai/templates/neo-brutalist-blog-and-portfolio?case=95b6de1a-5ae4-4fff-a146-bf26b7084d23&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [Dark Developer Tool Launch Page](../templates/dark-developer-tool-launch-page) | Code review CLI | Claude Code | [Live demo](https://vibefather.ai/templates/dark-developer-tool-launch-page?case=80c96b0a-7fb8-48cf-92f1-200d451c5030&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [Bento Grid SaaS Landing Page](../templates/bento-grid-saas-landing-page) | Team analytics tool | Cursor | [Live demo](https://vibefather.ai/templates/bento-grid-saas-landing-page?case=338c0197-e778-41ef-b62b-8633e8214053&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Tactile Audio Hardware Launch Page](../templates/tactile-audio-hardware-launch-page) | Portable pocket synth launch | Claude Code | [Live demo](https://vibefather.ai/templates/tactile-audio-hardware-launch-page?case=55a16835-9c80-4473-9b9b-e68d78dc67e1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Kinetic Typography Portfolio](../templates/kinetic-typography-portfolio) | Motion designer | Claude Code | [Live demo](https://vibefather.ai/templates/kinetic-typography-portfolio?case=9ef4ff22-e500-40af-870d-2ca57afb7a1d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Habit Tracker App Landing Page](../templates/habit-tracker-app-landing-page) | Habit tracker app | Cursor | [Live demo](https://vibefather.ai/templates/habit-tracker-app-landing-page?case=3524132d-32e3-43aa-95ac-0cf58464516d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [Podcast Episode Companion Page](../templates/podcast-episode-companion-page) | Ice company history | Cursor | [Live demo](https://vibefather.ai/templates/podcast-episode-companion-page?case=f1f0a8ca-cd60-4325-b8c3-3f31f77d2061&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Physics Playground Landing Page](../templates/physics-playground-landing-page) | Collaborative design canvas | Claude Code | [Live demo](https://vibefather.ai/templates/physics-playground-landing-page?case=9126a881-09a8-4bb2-adbf-a16a6d5d143d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [Physics Gesture Task Workspace](../templates/physics-gesture-task-workspace) | Product designer sprint workspace | Claude Code | [Live demo](https://vibefather.ai/templates/physics-gesture-task-workspace?case=daad9aad-9a71-4208-8981-fa8786d76bfe&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Podcast Episode Companion Page](../templates/podcast-episode-companion-page) | Ice company history | Cursor | [Live demo](https://vibefather.ai/templates/podcast-episode-companion-page?case=f1f0a8ca-cd60-4325-b8c3-3f31f77d2061&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Nonprofit Donation Page](../templates/nonprofit-donation-page) | River clean-up campaign | Cursor | [Live demo](https://vibefather.ai/templates/nonprofit-donation-page?case=e0eafca1-2a9d-4df2-936a-c9d46d00715e&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [Mechanical Morse Telegraph Lab](../templates/mechanical-morse-telegraph-lab) | BrassKey — Mechanical CW Telegraph & Paper-Tape Lab | Claude Code | [Live demo](https://vibefather.ai/templates/mechanical-morse-telegraph-lab?case=2f897b09-3945-454c-b066-c4d1400ae949&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Physics Gesture Task Workspace](../templates/physics-gesture-task-workspace) | Product designer sprint workspace | Claude Code | [Live demo](https://vibefather.ai/templates/physics-gesture-task-workspace?case=daad9aad-9a71-4208-8981-fa8786d76bfe&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Interactive Mascot World Landing Page](../templates/interactive-mascot-world-landing-page) | Household budgeting app | Claude Code | [Live demo](https://vibefather.ai/templates/interactive-mascot-world-landing-page?case=163fee11-6a06-461b-b351-baeee263126d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [Series A Investor Pitch Deck](../templates/series-a-investor-pitch-deck) | Developer infrastructure startup | Claude Code | [Live demo](https://vibefather.ai/templates/series-a-investor-pitch-deck?case=b57dab68-8460-4142-9182-c50ec5d918a1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Template Library Landing Page](../templates/template-library-landing-page) | Icon and illustration library | Cursor | [Live demo](https://vibefather.ai/templates/template-library-landing-page?case=79918b95-184f-47c6-a03a-b9600b0821f3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Retro Desktop OS Portfolio](../templates/retro-desktop-os-portfolio) | Motion designer portfolio | Cursor | [Live demo](https://vibefather.ai/templates/retro-desktop-os-portfolio?case=e27f26ca-7ae6-45b2-a4ab-67e7f75f2643&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Mechanical Morse Telegraph Lab](../templates/mechanical-morse-telegraph-lab) | BrassKey — Mechanical CW Telegraph & Paper-Tape Lab | Claude Code | [Live demo](https://vibefather.ai/templates/mechanical-morse-telegraph-lab?case=2f897b09-3945-454c-b066-c4d1400ae949&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Sorting Algorithms Visualizer](../templates/sorting-algorithms-visualizer) | Sorting numbered cards | Claude Code | [Live demo](https://vibefather.ai/templates/sorting-algorithms-visualizer?case=f6c7f3cf-3fe4-46b6-ad4c-66ea6694496b&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Music Theory Interactive Lesson](../templates/music-theory-interactive-lesson) | Intervals and chords | Claude Code | [Live demo](https://vibefather.ai/templates/music-theory-interactive-lesson?case=af0603c9-6944-49b1-a393-b071ab0ea5ca&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [Carbon Cycle Scroll Explainer](../templates/carbon-cycle-scroll-explainer) | The carbon cycle | Claude Code | [Live demo](https://vibefather.ai/templates/carbon-cycle-scroll-explainer?case=eb01a183-6ea2-49da-b6d8-8cb5a4f948aa&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Series A Investor Pitch Deck](../templates/series-a-investor-pitch-deck) | Developer infrastructure startup | Claude Code | [Live demo](https://vibefather.ai/templates/series-a-investor-pitch-deck?case=b57dab68-8460-4142-9182-c50ec5d918a1&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Ceramics Shop Product Page](../templates/ceramics-shop-product-page) | Ceramic pour-over set | Cursor | [Live demo](https://vibefather.ai/templates/ceramics-shop-product-page?case=57f0c0f3-25f9-40df-97dd-11431b0fae64&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
-| [Brand Rebrand Reveal Presentation](../templates/brand-rebrand-reveal-presentation) | Verve Treasury — Rebrand Reveal | Claude Code | [Live demo](https://vibefather.ai/templates/brand-rebrand-reveal-presentation?case=b8cf50e4-358f-46a4-a2d3-9d6d22e3976d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Carbon Cycle Scroll Explainer](../templates/carbon-cycle-scroll-explainer) | The carbon cycle | Claude Code | [Live demo](https://vibefather.ai/templates/carbon-cycle-scroll-explainer?case=eb01a183-6ea2-49da-b6d8-8cb5a4f948aa&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Swiss Design Agency Portfolio](../templates/swiss-design-agency-portfolio) | Graphic design studio | Cursor | [Live demo](https://vibefather.ai/templates/swiss-design-agency-portfolio?case=2d68caf9-8ad0-44b7-8c9d-36f9c0b45125&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Interactive Science Explainer](../templates/interactive-science-explainer) | Industrial hearing protection | Claude Code | [Live demo](https://vibefather.ai/templates/interactive-science-explainer?case=1ef9a114-6fc0-4ff1-a3ef-f51c59c67d63&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Boxing and Strength Gym Website](../templates/boxing-and-strength-gym-website) | Boxing and strength gym | Cursor | [Live demo](https://vibefather.ai/templates/boxing-and-strength-gym-website?case=334702f0-0981-4390-9b1a-60e47104f5c3&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Infinite Canvas Moodboard](../templates/infinite-canvas-moodboard) | Coastal hotel rebrand | Claude Code | [Live demo](https://vibefather.ai/templates/infinite-canvas-moodboard?case=4e8dfefa-b5b5-4349-b33f-ecf48bd92886&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
+| [Brand Rebrand Reveal Presentation](../templates/brand-rebrand-reveal-presentation) | Verve Treasury — Rebrand Reveal | Claude Code | [Live demo](https://vibefather.ai/templates/brand-rebrand-reveal-presentation?case=b8cf50e4-358f-46a4-a2d3-9d6d22e3976d&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [3D Photo Gallery](../templates/3d-photo-gallery) | Photography archive exhibition | Cursor | [Live demo](https://vibefather.ai/templates/3d-photo-gallery?case=bb1823f3-6052-4734-9df0-39a226355199&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [How the Human Heart Works](../templates/how-the-human-heart-works) | Human heart | Claude Code | [Live demo](https://vibefather.ai/templates/how-the-human-heart-works?case=f30c9872-d1dc-4886-995b-5fe9452eb4a4&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
 | [Template Library Landing Page](../templates/template-library-landing-page) | Website template library | Cursor | [Live demo](https://vibefather.ai/templates/template-library-landing-page?case=6d74b1e8-61ef-4995-9312-cc976ab35452&utm_source=github&utm_medium=readme&utm_campaign=awesome-vibe-coding-websites&utm_content=model) |
